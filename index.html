@@ -60,6 +60,9 @@ const COMMON=[['Morfoloji ve yapı','morfoloji|görünüm|özellik|tanım|yapı|
 function template(r){
  if(r.kingdom==='Fungi')return['Mantar',COMMON.filter(x=>x[0]!=='Davranış')];
  if(r.kingdom==='Plantae')return['Bitki',COMMON.filter(x=>x[0]!=='Davranış')];
+ if(r.class==='Amphibia')return['Amfibi',COMMON];
+ if(r.class==='Mammalia')return['Memeli',COMMON];
+ if(r.class==='Insecta')return['Böcek',COMMON];
  if(r.class==='Aves')return['Kuş',COMMON];
  return['Canlı',COMMON];
 }
@@ -97,14 +100,16 @@ async function show(term){
   M.innerHTML=`<h1>${esc(r.canonicalName)}</h1><p class="m">${esc(page?.title||'')} (${kind} kalıbı)</p>
   <div class="cols"><div><section class="p"><h2>Sınıflandırma</h2><ol>${ranks.map((x,i)=>`<li style="padding-left:${i*12}px"><small>${x[0]}</small> <button data-n="${esc(x[1])}">${esc(x[1])}</button></li>`).join('')}</ol><p><a href="https://www.gbif.org/species/${+key}" target="_blank" rel="noopener">GBIF kaydı</a></p></section></div>
   <div><section class="p" id="photo"><h2>Fotoğraf</h2><p class="m">Yükleniyor…</p></section><section class="p" id="info"><p class="m">Metin yükleniyor…</p></section></div>
-  <div><section class="p"><h2>Kayıtlı gözlemler</h2><div class="map">${[0,1].map(x=>`<img alt="" src="https://tile.gbif.org/4326/omt/0/${x}/0@1x.png?style=gbif-dark"><img alt="Dağılım haritası" src="https://api.gbif.org/v2/map/occurrence/density/0/${x}/0@1x.png?srs=EPSG:4326&taxonKey=${+key}&style=green.point" style="left:${x*50}%">`).join('').replace(/(<img alt="" [^>]+)>(<img[^>]+style="(left:\d+%)">)/g,'$1 style="$3">$2')}</div><small>GBIF verisi. Noktalar gözlem yeridir, doğal yayılışın kesin sınırı değildir. Altlık © OpenMapTiles, © OpenStreetMap katkıcıları.</small></section><section class="p" id="iucn" hidden></section><section class="p" id="pm"><h2>PubMed makaleleri</h2><p class="m">Yükleniyor…</p></section><section class="p"><h2>Kaynaklar</h2><a href="https://www.gbif.org/species/${+key}" target="_blank" rel="noopener">GBIF: sınıflandırma ve gözlemler</a>${page?`<br><a href="https://tr.wikipedia.org/wiki/${encodeURIComponent(page.title)}" target="_blank" rel="noopener">Vikipedi: metin</a>`:''}</section></div></div>`;
-  extra(r.canonicalName,page,id);photo(key,page,id);info(page,tpl,id);
+  <div><section class="p"><h2>Kayıtlı gözlemler</h2><div class="map">${[0,1].map(x=>`<img alt="" src="https://tile.gbif.org/4326/omt/0/${x}/0@1x.png?style=gbif-dark"><img onerror="this.remove()" alt="Dağılım haritası" src="https://api.gbif.org/v2/map/occurrence/density/0/${x}/0@1x.png?srs=EPSG:4326&taxonKey=${+key}&style=green.point" style="left:${x*50}%">`).join('').replace(/(<img alt="" [^>]+)>(<img[^>]+style="(left:\d+%)">)/g,'$1 style="$3">$2')}</div><small>GBIF verisi. Noktalar gözlem yeridir, doğal yayılışın kesin sınırı değildir. Altlık © OpenMapTiles, © OpenStreetMap katkıcıları.</small></section><section class="p" id="iucn" hidden></section><section class="p" id="pm"><h2>PubMed makaleleri</h2><p class="m">Yükleniyor…</p></section><section class="p"><h2>Kaynaklar</h2><a href="https://www.gbif.org/species/${+key}" target="_blank" rel="noopener">GBIF: sınıflandırma ve gözlemler</a>${page?`<br><a href="https://tr.wikipedia.org/wiki/${encodeURIComponent(page.title)}" target="_blank" rel="noopener">Vikipedi: metin</a>`:''}</section></div></div>`;
+  extra(r.canonicalName,key,page,id);photo(key,page,id);info(page,tpl,id);
  }catch(e){if(id===run)M.innerHTML='<p>Veri kaynağına ulaşılamadı. İnternet bağlantını kontrol edip yeniden ara.</p>'}
 }
-async function extra(name,page,id){
+async function extra(name,key,page,id){
  const E='https://eutils.ncbi.nlm.nih.gov/entrez/eutils/';
  (async()=>{let out='<p class="m">Makale bulunamadı.</p>';
-  try{const s=await get(E+'esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term='+encodeURIComponent('"'+name+'"[Title/Abstract]')),ids=s.esearchresult.idlist;
+  try{const syn=await get(G+'species/'+key+'/synonyms?limit=10').then(d=>d.results.map(x=>x.canonicalName).filter(Boolean)).catch(()=>[]);
+   const q=[...new Set([name,...syn])].slice(0,6).map(n=>'"'+n+'"[Title/Abstract]').join(' OR ');
+   const s=await get(E+'esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term='+encodeURIComponent(q)),ids=s.esearchresult.idlist;
    if(ids.length){const d=await get(E+'esummary.fcgi?db=pubmed&retmode=json&id='+ids.join(','));
     out=ids.map(i=>`<p><a href="https://pubmed.ncbi.nlm.nih.gov/${+i}/" target="_blank" rel="noopener">${esc(d.result[i].title)}</a><br><small>${esc(d.result[i].source)}, ${esc(d.result[i].pubdate.slice(0,4))}</small></p>`).join('')}
   }catch(e){out='<p class="m">PubMed alınamadı.</p>'}
@@ -112,7 +117,7 @@ async function extra(name,page,id){
  if(page)try{const d=await get(WD+'action=wbgetentities&props=claims&ids='+page.qid);
   const c=d.entities[page.qid].claims.P141,s=(c?.find(x=>x.rank==='preferred')||c?.[0])?.mainsnak.datavalue.value.id;
   if(!s)return;const l=await get(WD+'action=wbgetentities&props=labels&languages=tr|en&ids='+s),x=l.entities[s].labels;
-  if(id===run){const el=$('#iucn');el.hidden=false;el.innerHTML=`<h2>Koruma durumu</h2>${esc((x.tr||x.en).value)}<br><small>IUCN kategorisi, Wikidata kaydından</small>`}
+  if(id===run){const el=$('#iucn');el.hidden=false;el.innerHTML=`<h2>Koruma durumu</h2>${esc((s=>({'extinct':'Soyu tükenmiş','extinct in the wild':'Doğada tükenmiş','critically endangered':'Kritik tehlikede','endangered':'Tehlikede','vulnerable':'Hassas','near threatened':'Tehdide yakın','least concern':'Asgari endişe','data deficient':'Veri yetersiz'})[s.toLowerCase()]||s)((x.tr||x.en).value))}<br><small>IUCN kategorisi, Wikidata kaydından</small>`}
  }catch(e){}
 }
 async function commons(title){
