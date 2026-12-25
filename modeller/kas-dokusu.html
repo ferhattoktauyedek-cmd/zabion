@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Kas Dokusu - 3B Gerçekçi Biyoloji Modeli</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  html, body {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    background-color: #071024;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #f1f5f9;
+  }
+  #canvas-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    touch-action: none;
+  }
+  canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+  }
+  #top-bar {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    right: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    pointer-events: none;
+    z-index: 10;
+  }
+  .title-badge {
+    background: rgba(11, 23, 48, 0.85);
+    border: 1px solid rgba(96, 165, 250, 0.35);
+    border-radius: 10px;
+    padding: 6px 12px;
+    backdrop-filter: blur(8px);
+    pointer-events: auto;
+  }
+  .title-badge h1 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #93c5fd;
+    letter-spacing: 0.3px;
+  }
+  .title-badge p {
+    font-size: 11px;
+    color: #94a3b8;
+  }
+  .controls-group {
+    display: flex;
+    gap: 6px;
+    pointer-events: auto;
+  }
+  button {
+    background: rgba(15, 31, 64, 0.88);
+    color: #e2e8f0;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(6px);
+  }
+  button:hover, button:active {
+    background: rgba(37, 99, 235, 0.45);
+    border-color: #60a5fa;
+    color: #ffffff;
+  }
+  button.active {
+    background: rgba(37, 99, 235, 0.65);
+    border-color: #93c5fd;
+    color: #ffffff;
+  }
+  #info-card {
+    position: absolute;
+    bottom: 34px;
+    left: 12px;
+    right: 12px;
+    max-width: 440px;
+    margin: 0 auto;
+    background: rgba(10, 22, 46, 0.92);
+    border: 1px solid rgba(96, 165, 250, 0.45);
+    border-radius: 12px;
+    padding: 10px 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+    z-index: 15;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+  #info-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+  }
+  #part-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  #part-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    flex-shrink: 0;
+  }
+  #part-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #f8fafc;
+  }
+  #part-desc {
+    font-size: 12px;
+    line-height: 1.45;
+    color: #cbd5e1;
+  }
+  #footer-note {
+    position: absolute;
+    bottom: 6px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(148, 163, 184, 0.85);
+    letter-spacing: 0.4px;
+    pointer-events: none;
+    z-index: 10;
+  }
+  @media (max-height: 430px) {
+    #top-bar { top: 6px; left: 8px; right: 8px; }
+    .title-badge { padding: 4px 8px; }
+    .title-badge h1 { font-size: 12px; }
+    .title-badge p { display: none; }
+    button { padding: 4px 8px; font-size: 10px; }
+    #info-card { bottom: 24px; padding: 7px 10px; }
+    #part-name { font-size: 12px; }
+    #part-desc { font-size: 11px; line-height: 1.3; }
+    #footer-note { bottom: 3px; font-size: 10px; }
+  }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+<div id="canvas-container">
+  <div id="top-bar">
+    <div class="title-badge">
+      <h1>İskelet Kas Dokusu (3B Kesit)</h1>
+      <p>Döndürmek için sürükle • Parçalara dokun</p>
+    </div>
+    <div class="controls-group">
+      <button id="btn-contract" class="active">Kasılma: Açık</button>
+      <button id="btn-reset">Sıfırla</button>
+    </div>
+  </div>
+
+  <div id="info-card">
+    <div id="info-header">
+      <div id="part-title-wrap">
+        <span id="part-dot" style="background-color: #60a5fa;"></span>
+        <span id="part-name">Bir Kas Yapısına Dokunun</span>
+      </div>
+    </div>
+    <div id="part-desc">İskelet kasının hiyerarşik katmanlarını ve kasılma birimlerini incelemek için model üzerindeki herhangi bir bölüme tıklayın veya dokunun.</div>
+  </div>
+
+  <div id="footer-note">Temsilî model, ölçekli değil</div>
+</div>
+
+<script>
+(function() {
+  const container = document.getElementById('canvas-container');
+  const partDot = document.getElementById('part-dot');
+  const partNameEl = document.getElementById('part-name');
+  const partDescEl = document.getElementById('part-desc');
+  const btnContract = document.getElementById('btn-contract');
+  const btnReset = document.getElementById('btn-reset');
+
+  // Sahne, Kamera ve Renderer
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x071024);
+  scene.fog = new THREE.FogExp2(0x071024, 0.022);
+
+  const camera = new THREE.PerspectiveCamera(42, container.clientWidth / container.clientHeight, 0.1, 120);
+  const initialCamPos = new THREE.Vector3(9.5, 5.2, 11.5);
+  camera.position.copy(initialCamPos);
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  container.appendChild(renderer.domElement);
+
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.06;
+  controls.minDistance = 4.5;
+  controls.maxDistance = 26;
+  controls.target.set(0.4, 0, 0);
+
+  // Işıklandırma (Gerçekçi Doku Derinliği İçin)
+  const hemiLight = new THREE.HemisphereLight(0xdbeafe, 0x1e1b4b, 0.75);
+  scene.add(hemiLight);
+
+  const keyLight = new THREE.DirectionalLight(0xfff7ed, 1.35);
+  keyLight.position.set(10, 14, 12);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.width = 1024;
+  keyLight.shadow.mapSize.height = 1024;
+  scene.add(keyLight);
+
+  const rimLight = new THREE.DirectionalLight(0x38bdf8, 0.75);
+  rimLight.position.set(-12, -6, -10);
+  scene.add(rimLight);
+
+  const fillLight = new THREE.PointLight(0xfca5a5, 0.55, 25);
+  fillLight.position.set(6, -4, 8);
+  scene.add(fillLight);
+
+  // Prosedürel Organik Doku Oluşturucu (CanvasTexture)
+  function createOrganicTexture(baseHex, veinHex, noiseScale, striation) {
+    const canvas = document.createElement('canvas');
+    canvas.width = 256;
+    canvas.height = 256;
+    const ctx = canvas.getContext('2d');
+
+    ctx.fillStyle = baseHex;
+    ctx.fillRect(0, 0, 256, 256);
+
+    // Lifsi çizgiler veya kollajen ağı
+    for (let i = 0; i < 650; i++) {
+      ctx.strokeStyle = veinHex;
+      ctx.globalAlpha = 0.08 + Math.random() * 0.14;
+      ctx.lineWidth = 0.6 + Math.random() * 1.4;
+      ctx.beginPath();
+      if (striation) {
+        const y = Math.random() * 256;
+        ctx.moveTo(0, y);
+        ctx.bezierCurveTo(85, y + (Math.random() - 0.5) * 6, 170, y + (Math.random() - 0.5) * 6, 256, y);
+      } else {
+        const x = Math.random() * 256;
+        const y = Math.random() * 256;
+        ctx.arc(x, y, 2 + Math.random() * noiseScale, 0, Math.PI * 2);
+      }
+      ctx.stroke();
+    }
+
+    const tex = new THREE.CanvasTexture(canvas);
+    tex.wrapS = THREE.RepeatWrapping;
+    tex.wrapT = THREE.RepeatWrapping;
+    return tex;
+  }
+
+  const fasciaTex = createOrganicTexture('#e2e8f0', '#94a3b8', 10, false);
+  const muscleTex = createOrganicTexture('#b91c1c', '#7f1d1d', 6, true);
+  const perimysiumTex = createOrganicTexture('#f59e0b', '#b45309', 8, false);
+  const sarcolemmaTex = createOrganicTexture('#ec4899', '#9d174d', 5, true);
+
+  // Biyolojik Yapı Verileri
+  const partData = {
+    tendon: {
+      name: "Tendon (Kas Kirişi)",
+      color: "#e2e8f0",
+      desc: "Sıkı düzenli bağ dokusundan oluşur; kasın ürettiği kasılma kuvvetini kemiklere ileterek hareketi sağlar."
+    },
+    epimisyum: {
+      name: "Epimisyum (Dış Kas Kılıfı)",
+      color: "#cbd5e1",
+      desc: "Tüm kası dıştan saran yoğun bağ dokusu kılıfıdır; kası çevre dokulardan ayırır ve sürtünmeyi azaltır."
+    },
+    perimisyum: {
+      name: "Perimisyum",
+      color: "#f59e0b",
+      desc: "Kas lifi demetlerini (fasikülleri) çevreleyen bağ dokusudur; içinden kas içine giren damar ve sinirler geçer."
+    },
+    fasikul: {
+      name: "Fasikül (Kas Lifi Demeti)",
+      color: "#dc2626",
+      desc: "Perimisyum ile sarılı, paralel dizilmiş onlarca kas lifinden (hücresinden) oluşan fonksiyonel demettir."
+    },
+    kanDamari: {
+      name: "Kan Damarları (Atardamar ve Toplardamar)",
+      color: "#3b82f6",
+      desc: "Kas hücrelerine kasılma için gerekli oksijen ve glikozu taşır; oluşan karbondioksit ve metabolik atıkları uzaklaştırır."
+    },
+    sarkolemma: {
+      name: "Sarkolemma (Kas Lifi Zarı) ve Endomisyum",
+      color: "#ec4899",
+      desc: "Tek bir kas hücresini çevreleyen özelleşmiş hücre zarıdır; sinirsel uyarıyı (aksiyon potansiyelini) hücre boyunca iletir."
+    },
+    cekirdek: {
+      name: "Hücre Çekirdeği (Çok Çekirdekli Yapı)",
+      color: "#a855f7",
+      desc: "İskelet kas lifleri çok çekirdeklidir ve çekirdekler zarın (sarkolemmanın) hemen altında, çevreye itilmiş hâlde bulunur."
+    },
+    mitokondri: {
+      name: "Sarkozom (Kas Mitokondrisi)",
+      color: "#10b981",
+      desc: "Kas kasılması ve gevşemesi için yüksek miktarda gereken ATP enerjisini oksijenli solunumla üretir."
+    },
+    miyofibril: {
+      name: "Miyofibril (Kasılma Telciği)",
+      color: "#fb7185",
+      desc: "Kas lifi sitoplazması (sarkoplazma) boyunca uzanan, aktin ve miyozin iplikçiklerinden oluşan silindirik kasılma birimleridir."
+    },
+    miyozin: {
+      name: "Miyozin İplikçiği (Kalın Filament)",
+      color: "#f97316",
+      desc: "Sarkomerin merkezinde (A bandı) yer alan kalın protein filamentidir; ATP harcayarak aktin iplikçiklerini merkeze çeker."
+    },
+    aktin: {
+      name: "Aktin İplikçiği (İnce Filament)",
+      color: "#38bdf8",
+      desc: "Z çizgilerine tutunan ince protein filamentidir; kasılma sırasında miyozin başları tarafından çekilerek sarkomeri kısaltır."
+    },
+    zCizgisi: {
+      name: "Z Çizgisi (Sarkomer Sınırı)",
+      color: "#fde047",
+      desc: "İki komşu sarkomeri birbirinden ayıran ve aktin filamentlerinin tutunduğu protein diskidir; kasılmada birbirine yaklaşır."
+    }
+  };
+
+  const interactiveMeshes = [];
+  const mainGroup = new THREE.Group();
+  scene.add(mainGroup);
+
+  function registerInteractive(mesh, key) {
+    mesh.userData.partKey = key;
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    interactiveMeshes.push(mesh);
+  }
+
+  // 1. TENDON (Sol uçta kemiğe bağlanan konik lifli yapı)
+  const tendonPoints = [];
+  for (let i = 0; i <= 16; i++) {
+    const t = i / 16;
+    const x = -6.8 + t * 2.8;
+    const r = 0.55 + Math.pow(t, 1.8) * 1.65;
+    tendonPoints.push(new THREE.Vector2(r, x));
+  }
+  const tendonGeo = new THREE.LatheGeometry(tendonPoints, 40);
+  tendonGeo.rotateZ(-Math.PI / 2);
+  const tendonMat = new THREE.MeshStandardMaterial({
+    color: 0xe2e8f0,
+    map: fasciaTex,
+    roughness: 0.42,
+    metalness: 0.05
+  });
+  const tendonMesh = new THREE.Mesh(tendonGeo, tendonMat);
+  mainGroup.add(tendonMesh);
+  registerInteractive(tendonMesh, 'tendon');
+
+  // 2. EPİMİSYUM (Dış zar kılıfı)
+  const epiGeo = new THREE.CylinderGeometry(2.22, 2.22, 4.2, 48, 1, true);
+  epiGeo.rotateZ(-Math.PI / 2);
+  const epiMat = new THREE.MeshStandardMaterial({
+    color: 0xcbd5e1,
+    map: fasciaTex,
+    roughness: 0.35,
+    metalness: 0.05,
+    side: THREE.DoubleSide,
+    transparent: true,
+    opacity: 0.88
+  });
+  const epiMesh = new THREE.Mesh(epiGeo, epiMat);
+  epiMesh.position.set(-1.9, 0, 0);
+  mainGroup.add(epiMesh);
+  registerInteractive(epiMesh, 'epimisyum');
+
+  // Kas Gövdesi İç Dolgusu (Epimisyum içi kesit yüzeyi)
+  const muscleBodyGeo = new THREE.CylinderGeometry(2.18, 2.18, 4.15, 48);
+  muscleBodyGeo.rotateZ(-Math.PI / 2);
+  const muscleBodyMat = new THREE.MeshStandardMaterial({
+    color: 0x991b1b,
+    map: muscleTex,
+    roughness: 0.55
+  });
+  const muscleBodyMesh = new THREE.Mesh(muscleBodyGeo, muscleBodyMat);
+  muscleBodyMesh.position.set(-1.92, 0, 0);
+  mainGroup.add(muscleBodyMesh);
+  registerInteractive(muscleBodyMesh, 'fasikul');
+
+  // 3. FASİKÜLLER VE PERİMİSYUM (Teleskopik dışarı uzayan demetler)
+  const fasciclePositions = [
+    { y: 1.05, z: 0.65, r: 0.68, len: 3.6, xOff: -0.4 },
+    { y: 1.15, z: -0.75, r: 0.64, len: 3.4, xOff: -0.5 },
+    { y: -0.15, z: 1.25, r: 0.66, len: 3.8, xOff: -0.3 },
+    { y: -1.15, z: 0.55, r: 0.65, len: 3.5, xOff: -0.45 },
+    { y: -1.05, z: -0.85, r: 0.67, len: 3.3, xOff: -0.55 },
+    { y: 0.1, z: -1.25, r: 0.62, len: 3.5, xOff: -0.45 }
+  ];
+
+  fasciclePositions.forEach(fp => {
+    // Perimisyum kılıfı
+    const periGeo = new THREE.CylinderGeometry(fp.r + 0.03, fp.r + 0.03, fp.len, 32, 1, true);
+    periGeo.rotateZ(-Math.PI / 2);
+    const periMat = new THREE.MeshStandardMaterial({
+      color: 0xf59e0b,
+      map: perimysiumTex,
+      roughness: 0.45,
+      side: THREE.DoubleSide
+    });
+    const periMesh = new THREE.Mesh(periGeo, periMat);
+    periMesh.position.set(fp.xOff, fp.y, fp.z);
+    mainGroup.add(periMesh);
+    registerInteractive(periMesh, 'perimisyum');
+
+    // Fasikül kas lifi demeti dolgusu
+    const fasGeo = new THREE.CylinderGeometry(fp.r, fp.r, fp.len - 0.04, 32);
+    fasGeo.rotateZ(-Math.PI / 2);
+    const fasMat = new THREE.MeshStandardMaterial({
+      color: 0xdc2626,
+      map: muscleTex,
+      roughness: 0.5
+    });
+    const fasMesh = new THREE.Mesh(fasGeo, fasMat);
+    fasMesh.position.set(fp.xOff, fp.y, fp.z);
+    mainGroup.add(fasMesh);
+    registerInteractive(fasMesh, 'fasikul');
+  });
+
+  // 4. KAN DAMARLARI (Perimisyum arasından uzanan atardamar ve toplardamar)
+  function createVessel(pointsArr, radius, hexColor) {
+    const curve = new THREE.CatmullRomCurve3(pointsArr);
+    const geo = new THREE.TubeGeometry(curve, 36, radius, 12, false);
+    const mat = new THREE.MeshStandardMaterial({
+      color: hexColor,
+      roughness: 0.3,
+      metalness: 0.1
+    });
+    const mesh = new THREE.Mesh(geo, mat);
+    mainGroup.add(mesh);
+    registerInteractive(mesh, 'kanDamari');
+  }
+
+  createVessel([
+    new THREE.Vector3(-2.5, 1.65, 0.3),
+    new THREE.Vector3(-0.6, 1.58, 0.25),
+    new THREE.Vector3(0.8, 1.48, 0.15),
+    new THREE.Vector3(1.5, 1.35, -0.05)
+  ], 0.085, 0xef4444);
+
+  createVessel([
+    new THREE.Vector3(-2.5, 1.52, 0.45),
+    new THREE.Vector3(-0.5, 1.45, 0.42),
+    new THREE.Vector3(0.9, 1.32, 0.32),
+    new THREE.Vector3(1.55, 1.18, 0.15)
+  ], 0.095, 0x3b82f6);
+
+  // 5. TEKİL KAS LİFİ (Merkezden sağa doğru teleskopik uzanan dev kas hücresi)
+  const fiberY = 0.0;
+  const fiberZ = 0.0;
+
+  // Ana fasikül kapsülü (merkezdeki fasikül)
+  const centerPeriGeo = new THREE.CylinderGeometry(0.76, 0.76, 3.6, 36, 1, true);
+  centerPeriGeo.rotateZ(-Math.PI / 2);
+  const centerPeriMat = new THREE.MeshStandardMaterial({
+    color: 0xf59e0b,
+    map: perimysiumTex,
+    roughness: 0.45,
+    side: THREE.DoubleSide
+  });
+  const centerPeri = new THREE.Mesh(centerPeriGeo, centerPeriMat);
+  centerPeri.position.set(0.1, fiberY, fiberZ);
+  mainGroup.add(centerPeri);
+  registerInteractive(centerPeri, 'perimisyum');
+
+  // Merkez fasikül içindeki yardımcı lifler
+  const subOffsets = [
+    [0.42, 0.25], [0.42, -0.25], [-0.42, 0.25], [-0.42, -0.25], [0.0, 0.48], [0.0, -0.48]
+  ];
+  subOffsets.forEach(([sy, sz]) => {
+    const subGeo = new THREE.CylinderGeometry(0.21, 0.21, 3.65, 20);
+    subGeo.rotateZ(-Math.PI / 2);
+    const subMat = new THREE.MeshStandardMaterial({
+      color: 0xe11d48,
+      map: muscleTex,
+      roughness: 0.48
+    });
+    const subMesh = new THREE.Mesh(subGeo, subMat);
+    subMesh.position.set(0.15, sy, sz);
+    mainGroup.add(subMesh);
+    registerInteractive(subMesh, 'fasikul');
+  });
+
+  // Dışarı uzatılmış ana Kas Lifi ve Sarkolemma Zarı
+  const sarcoGeo = new THREE.CylinderGeometry(0.36, 0.36, 3.8, 36, 1, true);
+  sarcoGeo.rotateZ(-Math.PI / 2);
+  const sarcoMat = new THREE.MeshStandardMaterial({
+    color: 0xec4899,
+    map: sarcolemmaTex,
+    roughness: 0.35,
+    side: THREE.DoubleSide,
+    transparent: true,
+    opacity: 0.85
+  });
+  const sarcoMesh = new THREE.Mesh(sarcoGeo, sarcoMat);
+  sarcoMesh.position.set(2.3, fiberY, fiberZ);
+  mainGroup.add(sarcoMesh);
+  registerInteractive(sarcoMesh, 'sarkolemma');
+
+  // Sarkolemma altı çoklu çekirdekler (Periferik nukleuslar)
+  const nucleusPositions = [
+    { x: 1.5, angle: 0.7 },
+    { x: 2.6, angle: 2.4 },
+    { x: 3.4, angle: -1.1 },
+    { x: 2.1, angle: -2.5 }
+  ];
+  nucleusPositions.forEach(np => {
+    const nucGeo = new THREE.SphereGeometry(0.11, 20, 16);
+    nucGeo.scale(2.1, 0.65, 0.85);
+    const nucMat = new THREE.MeshStandardMaterial({
+      color: 0xa855f7,
+      roughness: 0.3,
+      emissive: 0x581c87,
+      emissiveIntensity: 0.25
+    });
+    const nucMesh = new THREE.Mesh(nucGeo, nucMat);
+    nucMesh.position.set(
+      np.x,
+      Math.sin(np.angle) * 0.31,
+      Math.cos(np.angle) * 0.31
+    );
+    nucMesh.rotation.x = -np.angle;
+    mainGroup.add(nucMesh);
+    registerInteractive(nucMesh, 'cekirdek');
+  });
+
+  // Sarkozomlar (Kas Mitokondrileri)
+  const mitoPositions = [
+    { x: 1.8, angle: 1.6 },
+    { x: 2.9, angle: -0.3 },
+    { x: 3.7, angle: 1.8 },
+    { x: 2.3, angle: -1.8 }
+  ];
+  mitoPositions.forEach(mp => {
+    const mitoGeo = new THREE.CylinderGeometry(0.055, 0.055, 0.22, 16);
+    mitoGeo.rotateZ(Math.PI / 2);
+    const mitoMat = new THREE.MeshStandardMaterial({
+      color: 0x10b981,
+      roughness: 0.35,
+      emissive: 0x065f46,
+      emissiveIntensity: 0.25
+    });
+    const mitoMesh = new THREE.Mesh(mitoGeo, mitoMat);
+    mitoMesh.position.set(
+      mp.x,
+      Math.sin(mp.angle) * 0.25,
+      Math.cos(mp.angle) * 0.25
+    );
+    mainGroup.add(mitoMesh);
+    registerInteractive(mitoMesh, 'mitokondri');
+  });
+
+  // 6. MİYOFİBRİLLER (Kas lifi içinden sağa doğru uzanan kasılma telcikleri)
+  const myofibrilOffsets = [
+    { y: 0.14, z: 0.12, len: 3.2, x: 3.2 },
+    { y: -0.14, z: 0.12, len: 3.0, x: 3.1 },
+    { y: 0.14, z: -0.12, len: 3.1, x: 3.15 },
+    { y: -0.14, z: -0.12, len: 2.9, x: 3.05 }
+  ];
+
+  myofibrilOffsets.forEach(mf => {
+    const mfGeo = new THREE.CylinderGeometry(0.085, 0.085, mf.len, 24);
+    mfGeo.rotateZ(-Math.PI / 2);
+    const mfMat = new THREE.MeshStandardMaterial({
+      color: 0xfb7185,
+      map: sarcolemmaTex,
+      roughness: 0.4
+    });
+    const mfMesh = new THREE.Mesh(mfGeo, mfMat);
+    mfMesh.position.set(mf.x, mf.y, mf.z);
+    mainGroup.add(mfMesh);
+    registerInteractive(mfMesh, 'miyofibril');
+  });
+
+  // 7. SARKOMER DETAYI (En sağ uçta mikroskobik Aktin, Miyozin ve Z Çizgisi yapısı)
+  const sarcomereCenterX = 5.65;
+  const sarcomereGroup = new THREE.Group();
+  sarcomereGroup.position.set(sarcomereCenterX, 0, 0);
+  mainGroup.add(sarcomereGroup);
+
+  // Z Çizgileri (Sol ve Sağ Sınır Diskleri)
+  const zDiskGeo = new THREE.CylinderGeometry(0.32, 0.32, 0.05, 32);
+  zDiskGeo.rotateZ(-Math.PI / 2);
+  const zDiskMat = new THREE.MeshStandardMaterial({
+    color: 0xfde047,
+    roughness: 0.3,
+    emissive: 0xca8a04,
+    emissiveIntensity: 0.2
+  });
+
+  const leftZ = new THREE.Mesh(zDiskGeo, zDiskMat);
+  leftZ.position.set(-0.95, 0, 0);
+  sarcomereGroup.add(leftZ);
+  registerInteractive(leftZ, 'zCizgisi');
+
+  const rightZ = new THREE.Mesh(zDiskGeo, zDiskMat);
+  rightZ.position.set(0.95, 0, 0);
+  sarcomereGroup.add(rightZ);
+  registerInteractive(rightZ, 'zCizgisi');
+
+  // Miyozin İplikçikleri (Kalın Filamentler - Ortada sabit)
+  const myosinCoords = [
+    [0, 0], [0.16, 0], [-0.16, 0], [0, 0.16], [0, -0.16]
+  ];
+  const myosinMat = new THREE.MeshStandardMaterial({
+    color: 0xf97316,
+    roughness: 0.35
+  });
+  myosinCoords.forEach(([my, mz]) => {
+    const myoGeo = new THREE.CylinderGeometry(0.026, 0.026, 1.05, 16);
+    myoGeo.rotateZ(-Math.PI / 2);
+    const myoMesh = new THREE.Mesh(myoGeo, myosinMat);
+    myoMesh.position.set(0, my, mz);
+    sarcomereGroup.add(myoMesh);
+    registerInteractive(myoMesh, 'miyozin');
+  });
+
+  // Aktin İplikçikleri (İnce Filamentler - Z çizgilerine bağlı, kasılmada içeri kayar)
+  const actinCoords = [
+    [0.08, 0.08], [-0.08, 0.08], [0.08, -0.08], [-0.08, -0.08],
+    [0.22, 0.12], [-0.22, 0.12], [0.22, -0.12], [-0.22, -0.12]
+  ];
+  const actinMat = new THREE.MeshStandardMaterial({
+    color: 0x38bdf8,
+    roughness: 0.3
+  });
+
+  const leftActins = new THREE.Group();
+  const rightActins = new THREE.Group();
+  sarcomereGroup.add(leftActins);
+  sarcomereGroup.add(rightActins);
+
+  actinCoords.forEach(([ay, az]) => {
+    const actGeo = new THREE.CylinderGeometry(0.013, 0.013, 0.72, 12);
+    actGeo.rotateZ(-Math.PI / 2);
+
+    const lAct = new THREE.Mesh(actGeo, actinMat);
+    lAct.position.set(-0.59, ay, az);
+    leftActins.add(lAct);
+    registerInteractive(lAct, 'aktin');
+
+    const rAct = new THREE.Mesh(actGeo, actinMat);
+    rAct.position.set(0.59, ay, az);
+    rightActins.add(rAct);
+    registerInteractive(rAct, 'aktin');
+  });
+
+  // Etkileşim (Raycaster ile Dokunma/Tıklama ve Vurgulama)
+  const raycaster = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let selectedKey = null;
+  let pointerDownPos = { x: 0, y: 0 };
+
+  function updateSelectionVisuals(targetKey) {
+    selectedKey = targetKey;
+    interactiveMeshes.forEach(mesh => {
+      if (!mesh.material || !mesh.material.emissive) return;
+      if (mesh.userData.partKey === targetKey) {
+        mesh.material.emissive.setHex(0x38bdf8);
+        mesh.material.emissiveIntensity = 0.45;
+      } else {
+        // Orijinal hafif ışıltıları koru
+        if (mesh.userData.partKey === 'cekirdek') {
+          mesh.material.emissive.setHex(0x581c87);
+          mesh.material.emissiveIntensity = 0.25;
+        } else if (mesh.userData.partKey === 'mitokondri') {
+          mesh.material.emissive.setHex(0x065f46);
+          mesh.material.emissiveIntensity = 0.25;
+        } else if (mesh.userData.partKey === 'zCizgisi') {
+          mesh.material.emissive.setHex(0xca8a04);
+          mesh.material.emissiveIntensity = 0.2;
+        } else {
+          mesh.material.emissive.setHex(0x000000);
+          mesh.material.emissiveIntensity = 0;
+        }
+      }
+    });
+
+    if (targetKey && partData[targetKey]) {
+      const info = partData[targetKey];
+      partDot.style.backgroundColor = info.color;
+      partNameEl.textContent = info.name;
+      partDescEl.textContent = info.desc;
+    }
+  }
+
+  renderer.domElement.addEventListener('pointerdown', (e) => {
+    pointerDownPos.x = e.clientX;
+    pointerDownPos.y = e.clientY;
+  });
+
+  renderer.domElement.addEventListener('pointerup', (e) => {
+    const moveDist = Math.hypot(e.clientX - pointerDownPos.x, e.clientY - pointerDownPos.y);
+    // Sürükleme değilse (tıklama/dokunma ise) seçim yap
+    if (moveDist < 6) {
+      const rect = renderer.domElement.getBoundingClientRect();
+      pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+      raycaster.setFromCamera(pointer, camera);
+      const intersects = raycaster.intersectObjects(interactiveMeshes, false);
+
+      if (intersects.length > 0) {
+        const hitKey = intersects[0].object.userData.partKey;
+        updateSelectionVisuals(hitKey);
+      }
+    }
+  });
+
+  // Kasılma Animasyonu Kontrolü
+  let isContracting = true;
+  btnContract.addEventListener('click', () => {
+    isContracting = !isContracting;
+    btnContract.textContent = isContracting ? 'Kasılma: Açık' : 'Kasılma: Kapalı';
+    btnContract.classList.toggle('active', isContracting);
+  });
+
+  btnReset.addEventListener('click', () => {
+    camera.position.copy(initialCamPos);
+    controls.target.set(0.4, 0, 0);
+    controls.update();
+    updateSelectionVisuals(null);
+    partDot.style.backgroundColor = '#60a5fa';
+    partNameEl.textContent = 'Bir Kas Yapısına Dokunun';
+    partDescEl.textContent = 'İskelet kasının hiyerarşik katmanlarını ve kasılma birimlerini incelemek için model üzerindeki herhangi bir bölüme tıklayın veya dokunun.';
+  });
+
+  // Pencere Boyutu Değişimi (380px ve Tam Ekran Uyumu)
+  function onResize() {
+    const w = container.clientWidth;
+    const h = container.clientHeight;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  }
+  window.addEventListener('resize', onResize);
+
+  // Animasyon Döngüsü (Kayan İplikçikler Hipotezi)
+  const clock = new THREE.Clock();
+  function animate() {
+    requestAnimationFrame(animate);
+    const t = clock.getElapsedTime();
+
+    if (isContracting) {
+      // Kasılma döngüsü (0 ile 1 arasında yumuşak sinüzoidal hareket)
+      const cycle = (Math.sin(t * 2.2) + 1) * 0.5;
+      const slideOffset = cycle * 0.22;
+
+      // Z çizgileri ve aktin iplikçikleri sarkomer merkezine doğru kayar
+      leftZ.position.x = -0.95 + slideOffset;
+      rightZ.position.x = 0.95 - slideOffset;
+      leftActins.position.x = slideOffset;
+      rightActins.position.x = -slideOffset;
+
+      // Kas gövdesinde hafif enine kalınlaşma ve boyca kısalma efekti
+      const scaleX = 1 - cycle * 0.035;
+      const scaleYZ = 1 + cycle * 0.028;
+      muscleBodyMesh.scale.set(scaleX, scaleYZ, scaleYZ);
+      epiMesh.scale.set(scaleX, scaleYZ, scaleYZ);
+    }
+
+    controls.update();
+    renderer.render(scene, camera);
+  }
+
+  animate();
+})();
+</script>
+</body>
+</html>
