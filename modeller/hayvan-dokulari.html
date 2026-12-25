@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Hayvan Dokuları - Etkileşimli 3B Biyoloji Modeli</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html, body {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    background-color: #070d1d;
+    color: #f1f5f9;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    overflow: hidden;
+    user-select: none;
+  }
+  #canvas-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    background: radial-gradient(circle at 50% 45%, #111e3d 0%, #070d1d 85%);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+  }
+  #top-bar {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    right: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    pointer-events: none;
+    z-index: 10;
+  }
+  .title-badge {
+    background: rgba(11, 20, 44, 0.82);
+    border: 1px solid rgba(99, 148, 255, 0.28);
+    backdrop-filter: blur(8px);
+    padding: 6px 12px;
+    border-radius: 10px;
+    pointer-events: auto;
+  }
+  .title-badge h1 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #e2e8f0;
+    letter-spacing: 0.3px;
+  }
+  .title-badge p {
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 1px;
+  }
+  .controls-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    pointer-events: auto;
+  }
+  .btn {
+    background: rgba(15, 29, 62, 0.85);
+    color: #cbd5e1;
+    border: 1px solid rgba(99, 148, 255, 0.3);
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(6px);
+  }
+  .btn:hover, .btn.active {
+    background: rgba(37, 99, 235, 0.45);
+    color: #ffffff;
+    border-color: #60a5fa;
+  }
+  #info-card {
+    position: absolute;
+    bottom: 34px;
+    left: 12px;
+    right: 12px;
+    max-width: 440px;
+    margin: 0 auto;
+    background: rgba(10, 19, 42, 0.9);
+    border: 1px solid rgba(96, 165, 250, 0.42);
+    border-radius: 12px;
+    padding: 10px 14px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    z-index: 15;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+  #info-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .part-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  #part-color-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #38bdf8;
+    flex-shrink: 0;
+    box-shadow: 0 0 8px currentColor;
+  }
+  #part-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+  #part-category {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    border-radius: 5px;
+    background: rgba(56, 189, 248, 0.18);
+    color: #7dd3fc;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+  }
+  #part-desc {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #cbd5e1;
+  }
+  #footer-note {
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 11px;
+    color: #94a3b8;
+    letter-spacing: 0.3px;
+    pointer-events: none;
+    z-index: 10;
+  }
+  @media (max-height: 430px) {
+    #top-bar { top: 6px; left: 8px; right: 8px; }
+    .title-badge { padding: 4px 8px; }
+    .title-badge h1 { font-size: 12px; }
+    .title-badge p { display: none; }
+    .btn { padding: 4px 7px; font-size: 10px; }
+    #info-card { bottom: 26px; padding: 7px 10px; }
+    #part-name { font-size: 12px; }
+    #part-desc { font-size: 11px; line-height: 1.3; }
+    #footer-note { bottom: 4px; font-size: 10px; }
+  }
+</style>
+</head>
+<body>
+<div id="canvas-container">
+  <div id="top-bar">
+    <div class="title-badge">
+      <h1>Hayvan Dokuları (4 Temel Doku)</h1>
+      <p>İncelemek için bir dokuya veya hücresel yapıya dokunun</p>
+    </div>
+    <div class="controls-group">
+      <button class="btn active" data-focus="all">Tümü</button>
+      <button class="btn" data-focus="epitel">Epitel</button>
+      <button class="btn" data-focus="bag">Bağ Doku</button>
+      <button class="btn" data-focus="kas">Kas Doku</button>
+      <button class="btn" data-focus="sinir">Sinir Doku</button>
+      <button class="btn" id="btn-reset">Sıfırla</button>
+    </div>
+  </div>
+
+  <div id="info-card">
+    <div id="info-header">
+      <div class="part-title-wrap">
+        <span id="part-color-dot"></span>
+        <span id="part-name">Hayvan Dokuları Genel Görünüm</span>
+      </div>
+      <span id="part-category">4 Ana Grup</span>
+    </div>
+    <div id="part-desc">Vücut yüzeylerini örten Epitel Doku, organları destekleyen Bağ Doku, hareketi sağlayan Kas Doku ve uyartıları ileten Sinir Doku parçalarına dokunarak görevlerini inceleyin.</div>
+  </div>
+
+  <div id="footer-note">Temsilî model, ölçekli değil</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function() {
+  const container = document.getElementById('canvas-container');
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x070d1d);
+  scene.fog = new THREE.FogExp2(0x070d1d, 0.018);
+
+  const camera = new THREE.PerspectiveCamera(
+    45,
+    container.clientWidth / container.clientHeight,
+    0.1,
+    1000
+  );
+  camera.position.set(0, 7.5, 16.5);
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  container.appendChild(renderer.domElement);
+
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.07;
+  controls.enablePan = true;
+  controls.minDistance = 5;
+  controls.maxDistance = 32;
+  controls.maxPolarAngle = Math.PI * 0.85;
+  controls.target.set(0, 0.5, 0);
+
+  // Aydınlatma
+  const ambientLight = new THREE.AmbientLight(0xdbeafe, 0.65);
+  scene.add(ambientLight);
+
+  const dirLight = new THREE.DirectionalLight(0xffffff, 0.9);
+  dirLight.position.set(10, 18, 12);
+  dirLight.castShadow = true;
+  dirLight.shadow.mapSize.width = 1024;
+  dirLight.shadow.mapSize.height = 1024;
+  scene.add(dirLight);
+
+  const rimLight = new THREE.DirectionalLight(0x60a5fa, 0.45);
+  rimLight.position.set(-12, 6, -10);
+  scene.add(rimLight);
+
+  // Tıklanabilir nesneler ve bilgi sözlüğü
+  const interactiveMeshes = [];
+  const tissueGroups = {
+    epitel: new THREE.Group(),
+    bag: new THREE.Group(),
+    kas: new THREE.Group(),
+    sinir: new THREE.Group()
+  };
+
+  Object.values(tissueGroups).forEach(g => scene.add(g));
+
+  // Ortak platform tabanı (4 bölmeli dairesel/kare ince altlık)
+  const baseGeo = new THREE.CylinderGeometry(8.6, 8.9, 0.25, 64);
+  const baseMat = new THREE.MeshStandardMaterial({
+    color: 0x0f1c3a,
+    roughness: 0.6,
+    metalness: 0.2
+  });
+  const baseMesh = new THREE.Mesh(baseGeo, baseMat);
+  baseMesh.position.y = -0.35;
+  baseMesh.receiveShadow = true;
+  scene.add(baseMesh);
+
+  // Ayırıcı ince çizgiler
+  const divMat = new THREE.MeshBasicMaterial({ color: 0x254078 });
+  const div1 = new THREE.Mesh(new THREE.BoxGeometry(17.0, 0.04, 0.06), divMat);
+  div1.position.y = -0.21;
+  scene.add(div1);
+  const div2 = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.04, 17.0), divMat);
+  div2.position.y = -0.21;
+  scene.add(div2);
+
+  function registerPart(mesh, info) {
+    mesh.userData = info;
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    interactiveMeshes.push(mesh);
+  }
+
+  // ==========================================
+  // 1. EPİTEL DOKU (Sol Ön Bölge: x = -3.6, z = 3.2)
+  // ==========================================
+  const epitelGroup = tissueGroups.epitel;
+  epitelGroup.position.set(-3.6, 0, 3.2);
+
+  // Taban Zarı (Bazal Lamina)
+  const basalGeo = new THREE.BoxGeometry(4.6, 0.35, 3.6);
+  const basalMat = new THREE.MeshStandardMaterial({ color: 0x0284c7, roughness: 0.4 });
+  const basalMesh = new THREE.Mesh(basalGeo, basalMat);
+  basalMesh.position.set(0, 0, 0);
+  registerPart(basalMesh, {
+    name: "Taban Zarı (Bazal Lamina)",
+    category: "Epitel Doku",
+    color: "#0284c7",
+    desc: "Epitel hücrelerini alttaki bağ dokusuna bağlayan, madde alışverişini düzenleyen destek tabakasıdır."
+  });
+  epitelGroup.add(basalMesh);
+
+  // Prizmatik Epitel Hücreleri (Sıkı dizilimli hücreler + mikrovilluslar)
+  const epiCellMat = new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: 0.35 });
+  const epiNucMat = new THREE.MeshStandardMaterial({ color: 0x1e3a8a, roughness: 0.3 });
+  const ciliaMat = new THREE.MeshStandardMaterial({ color: 0xbae6fd, roughness: 0.25 });
+
+  for (let ix = -1.5; ix <= 1.5; ix += 1.0) {
+    for (let iz = -1.0; iz <= 1.0; iz += 1.0) {
+      const cellGeo = new THREE.BoxGeometry(0.92, 1.85, 0.92);
+      const cellMesh = new THREE.Mesh(cellGeo, epiCellMat.clone());
+      cellMesh.position.set(ix, 1.12, iz);
+      registerPart(cellMesh, {
+        name: "Epitel Hücresi (Prizmatik Epitel)",
+        category: "Epitel Doku",
+        color: "#38bdf8",
+        desc: "Hücreler arası boşluğu yok denecek kadar az olan, vücut yüzeylerini örten, koruma, emilim ve salgı yapan hücrelerdir."
+      });
+      epitelGroup.add(cellMesh);
+
+      // Hücre çekirdeği
+      const nucGeo = new THREE.SphereGeometry(0.22, 14, 14);
+      const nucMesh = new THREE.Mesh(nucGeo, epiNucMat);
+      nucMesh.scale.set(1, 1.3, 1);
+      nucMesh.position.set(ix, 0.85, iz);
+      registerPart(nucMesh, {
+        name: "Epitel Hücre Çekirdeği",
+        category: "Epitel Doku",
+        color: "#1e3a8a",
+        desc: "Epitel hücresinin metabolik faaliyetlerini ve bölünmesini yöneten merkezdir."
+      });
+      epitelGroup.add(nucMesh);
+
+      // Mikrovillus / Siller
+      for (let mx = -0.25; mx <= 0.25; mx += 0.25) {
+        for (let mz = -0.25; mz <= 0.25; mz += 0.25) {
+          const villusGeo = new THREE.CylinderGeometry(0.035, 0.04, 0.35, 8);
+          const villusMesh = new THREE.Mesh(villusGeo, ciliaMat);
+          villusMesh.position.set(ix + mx, 2.2, iz + mz);
+          registerPart(villusMesh, {
+            name: "Mikrovillus / Siller",
+            category: "Epitel Doku",
+            color: "#bae6fd",
+            desc: "Epitel hücrelerinin serbest yüzeyinde bulunan, emilim yüzeyini artıran veya mukusu hareket ettiren sitoplazmik uzantılardır."
+          });
+          epitelGroup.add(villusMesh);
+        }
+      }
+    }
+  }
+
+  // ==========================================
+  // 2. BAĞ DOKU (Sağ Ön Bölge: x = 3.6, z = 3.2)
+  // ==========================================
+  const bagGroup = tissueGroups.bag;
+  bagGroup.position.set(3.6, 0, 3.2);
+
+  // Ara Madde (Matriks - Yarı saydam jel blok)
+  const matrixGeo = new THREE.BoxGeometry(4.6, 2.2, 3.6);
+  const matrixMat = new THREE.MeshPhysicalMaterial({
+    color: 0xfbbf24,
+    transparent: true,
+    opacity: 0.22,
+    roughness: 0.2,
+    depthWrite: false
+  });
+  const matrixMesh = new THREE.Mesh(matrixGeo, matrixMat);
+  matrixMesh.position.set(0, 1.0, 0);
+  registerPart(matrixMesh, {
+    name: "Bağ Doku Ara Maddesi (Matriks)",
+    category: "Bağ Doku",
+    color: "#fbbf24",
+    desc: "Hücreler arasını dolduran, protein lifleri ve doku sıvısı içeren, dokuya esneklik ve dayanıklılık kazandıran temel maddedir."
+  });
+  bagGroup.add(matrixMesh);
+
+  // Kolajen Lifler (Kalın pembe/krem demetler)
+  const collagenMat = new THREE.MeshStandardMaterial({ color: 0xfde047, roughness: 0.4 });
+  const collagenCoords = [
+    [[-2.0, 0.4, -1.2], [2.0, 1.6, 1.1]],
+    [[-1.8, 1.5, 1.0], [1.9, 0.5, -1.0]],
+    [[-2.0, 0.9, 0.1], [2.0, 1.1, -0.2]]
+  ];
+  collagenCoords.forEach(pair => {
+    const p1 = new THREE.Vector3(...pair[0]);
+    const p2 = new THREE.Vector3(...pair[1]);
+    const dir = new THREE.Vector3().subVectors(p2, p1);
+    const len = dir.length();
+    const cylGeo = new THREE.CylinderGeometry(0.14, 0.14, len, 12);
+    const cylMesh = new THREE.Mesh(cylGeo, collagenMat);
+    cylMesh.position.copy(p1).add(p2).multiplyScalar(0.5);
+    cylMesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());
+    registerPart(cylMesh, {
+      name: "Kolajen Lifler",
+      category: "Bağ Doku",
+      color: "#fde047",
+      desc: "Gerilmeye ve çekmeye karşı çok yüksek direnç gösteren, dokulara mekanik sağlamlık veren kalın protein lifleridir."
+    });
+    bagGroup.add(cylMesh);
+  });
+
+  // Elastik Lifler (İnce yeşil kıvrımlı lifler)
+  const elasticMat = new THREE.MeshStandardMaterial({ color: 0x34d399, roughness: 0.3 });
+  for (let i = 0; i < 4; i++) {
+    const curve = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(-1.8, 0.3 + i * 0.4, -1.3 + i * 0.6),
+      new THREE.Vector3(-0.5, 1.2 - i * 0.2, -0.4 + i * 0.3),
+      new THREE.Vector3(0.8, 0.4 + i * 0.3, 0.5 - i * 0.4),
+      new THREE.Vector3(1.9, 1.4 - i * 0.2, 1.2 - i * 0.5)
+    ]);
+    const tubeGeo = new THREE.TubeGeometry(curve, 24, 0.045, 8, false);
+    const tubeMesh = new THREE.Mesh(tubeGeo, elasticMat);
+    registerPart(tubeMesh, {
+      name: "Elastik Lifler",
+      category: "Bağ Doku",
+      color: "#34d399",
+      desc: "Esneyip tekrar eski haline dönebilen elastin proteininden yapılmış, dokulara esneklik sağlayan ince liflerdir."
+    });
+    bagGroup.add(tubeMesh);
+  }
+
+  // Fibroblast Hücreleri (Yıldızımsı/iğsi sarı-turuncu hücreler)
+  const fibroMat = new THREE.MeshStandardMaterial({ color: 0xf97316, roughness: 0.35 });
+  const fibroPos = [[-1.0, 0.7, -0.6], [0.9, 1.3, 0.5], [-0.2, 1.5, -0.8]];
+  fibroPos.forEach(pos => {
+    const fGeo = new THREE.OctahedronGeometry(0.36, 1);
+    const fMesh = new THREE.Mesh(fGeo, fibroMat);
+    fMesh.scale.set(1.5, 0.7, 1.1);
+    fMesh.position.set(...pos);
+    registerPart(fMesh, {
+      name: "Fibroblast Hücresi",
+      category: "Bağ Doku",
+      color: "#f97316",
+      desc: "Bağ dokusunun temel hücreleridir; kolajen ve elastik lifler ile ara madde proteinlerini sentezler."
+    });
+    bagGroup.add(fMesh);
+  });
+
+  // Makrofaj Hücresi (Büyük mor savunma hücresi)
+  const macroGeo = new THREE.DodecahedronGeometry(0.45, 1);
+  const macroMat = new THREE.MeshStandardMaterial({ color: 0xa855f7, roughness: 0.4 });
+  const macroMesh = new THREE.Mesh(macroGeo, macroMat);
+  macroMesh.position.set(1.1, 0.6, -0.7);
+  registerPart(macroMesh, {
+    name: "Makrofaj Hücresi",
+    category: "Bağ Doku",
+    color: "#a855f7",
+    desc: "Vücuda giren mikroorganizmaları ve hücresel atıkları fagositoz yoluyla yutarak bağışıklık sağlayan savunma hücresidir."
+  });
+  bagGroup.add(macroMesh);
+
+  // ==========================================
+  // 3. KAS DOKU (Sol Arka Bölge: x = -3.6, z = -3.2)
+  // ==========================================
+  const kasGroup = tissueGroups.kas;
+  kasGroup.position.set(-3.6, 0, -3.2);
+
+  // Kas Lifleri (Silindirik demet + enine bantlaşmalar + kenarda çoklu çekirdek)
+  const fiberMat = new THREE.MeshStandardMaterial({ color: 0xef4444, roughness: 0.35 });
+  const bandMat = new THREE.MeshStandardMaterial({ color: 0x991b1b, roughness: 0.4 });
+  const muscleNucMat = new THREE.MeshStandardMaterial({ color: 0xfef08a, roughness: 0.3 });
+
+  const fiberOffsets = [
+    [0, 0.65, -0.8],
+    [0, 0.65, 0.0],
+    [0, 0.65, 0.8],
+    [0, 1.4, -0.4],
+    [0, 1.4, 0.4]
+  ];
+
+  fiberOffsets.forEach((off, idx) => {
+    const fGeo = new THREE.CylinderGeometry(0.36, 0.36, 4.4, 20);
+    const fMesh = new THREE.Mesh(fGeo, fiberMat);
+    fMesh.rotation.z = Math.PI / 2;
+    fMesh.position.set(off[0], off[1], off[2]);
+    registerPart(fMesh, {
+      name: "Kas Lifi (Miyofibril Demeti)",
+      category: "Kas Doku",
+      color: "#ef4444",
+      desc: "Aktin ve miyozin protein filamentlerinden oluşan, kasılarak vücut ve organ hareketlerini sağlayan uzun kas hücresidir."
+    });
+    kasGroup.add(fMesh);
+
+    // Enine Bantlaşma (Aktin-Miyozin koyu bantları)
+    for (let bx = -1.9; bx <= 1.9; bx += 0.42) {
+      const bGeo = new THREE.CylinderGeometry(0.372, 0.372, 0.12, 20);
+      const bMesh = new THREE.Mesh(bGeo, bandMat);
+      bMesh.rotation.z = Math.PI / 2;
+      bMesh.position.set(bx, off[1], off[2]);
+      registerPart(bMesh, {
+        name: "Enine Bantlaşma (Aktin-Miyozin)",
+        category: "Kas Doku",
+        color: "#991b1b",
+        desc: "Aktin ve miyozin iplikçiklerinin düzenli dizilimi sonucu oluşan ve kasılmayı sağlayan açık-koyu şeritlerdir."
+      });
+      kasGroup.add(bMesh);
+    }
+
+    // Sarkolemma altında çok sayıda çekirdek
+    [-1.2, 0.3, 1.5].forEach(nx => {
+      const mnGeo = new THREE.SphereGeometry(0.11, 10, 10);
+      const mnMesh = new THREE.Mesh(mnGeo, muscleNucMat);
+      mnMesh.scale.set(1.8, 0.6, 0.8);
+      mnMesh.position.set(nx, off[1] + 0.32, off[2] + (idx % 2 === 0 ? 0.15 : -0.15));
+      registerPart(mnMesh, {
+        name: "Kas Lifi Çekirdeği",
+        category: "Kas Doku",
+        color: "#fef08a",
+        desc: "Çizgili kas hücrelerinde hücre zarının (sarkolemma) hemen altında yer alan çok sayıdaki çekirdeklerden biridir."
+      });
+      kasGroup.add(mnMesh);
+    });
+  });
+
+  // ==========================================
+  // 4. SİNİR DOKU (Sağ Arka Bölge: x = 3.6, z = -3.2)
+  // ==========================================
+  const sinirGroup = tissueGroups.sinir;
+  sinirGroup.position.set(3.6, 0, -3.2);
+
+  // Nöron Hücre Gövdesi (Soma)
+  const somaGeo = new THREE.SphereGeometry(0.85, 24, 24);
+  const somaMat = new THREE.MeshStandardMaterial({ color: 0x10b981, roughness: 0.35 });
+  const somaMesh = new THREE.Mesh(somaGeo, somaMat);
+  somaMesh.scale.set(1.1, 0.85, 1.1);
+  somaMesh.position.set(-1.3, 1.1, 0);
+  registerPart(somaMesh, {
+    name: "Hücre Gövdesi (Soma)",
+    category: "Sinir Doku",
+    color: "#10b981",
+    desc: "Nöronun çekirdek ve organellerini barındıran, gelen uyartıları değerlendirip aksona aktaran ana merkezidir."
+  });
+  sinirGroup.add(somaMesh);
+
+  // Nöron Çekirdeği
+  const nNucGeo = new THREE.SphereGeometry(0.32, 16, 16);
+  const nNucMat = new THREE.MeshStandardMaterial({ color: 0x064e3b, roughness: 0.3 });
+  const nNucMesh = new THREE.Mesh(nNucGeo, nNucMat);
+  nNucMesh.position.set(-1.3, 1.25, 0);
+  registerPart(nNucMesh, {
+    name: "Nöron Çekirdeği",
+    category: "Sinir Doku",
+    color: "#064e3b",
+    desc: "Sinir hücresinin genetik bilgisini taşıyan ve nörotransmitter üretimini yöneten merkezdir."
+  });
+  sinirGroup.add(nNucMesh);
+
+  // Dendritler (Kısa dallanan uzantılar)
+  const dendriteMat = new THREE.MeshStandardMaterial({ color: 0x6ee7b7, roughness: 0.35 });
+  const dendriteDirs = [
+    [-2.3, 1.6, -0.8],
+    [-2.4, 1.2, 0.7],
+    [-1.9, 1.9, 0.1],
+    [-1.7, 0.6, -1.0],
+    [-1.8, 0.7, 0.9]
+  ];
+  dendriteDirs.forEach(pt => {
+    const start = new THREE.Vector3(-1.3, 1.1, 0);
+    const end = new THREE.Vector3(...pt);
+    const dir = new THREE.Vector3().subVectors(end, start);
+    const len = dir.length();
+    const dGeo = new THREE.CylinderGeometry(0.05, 0.14, len, 10);
+    const dMesh = new THREE.Mesh(dGeo, dendriteMat);
+    dMesh.position.copy(start).add(end).multiplyScalar(0.5);
+    dMesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());
+    registerPart(dMesh, {
+      name: "Dendritler",
+      category: "Sinir Doku",
+      color: "#6ee7b7",
+      desc: "Diğer nöronlardan veya duyu reseptörlerinden gelen elektrokimyasal uyartıları alıp hücre gövdesine ileten kısa uzantılardır."
+    });
+    sinirGroup.add(dMesh);
+  });
+
+  // Akson (Uzun iletim uzantısı)
+  const axonGeo = new THREE.CylinderGeometry(0.11, 0.11, 3.1, 16);
+  const axonMat = new THREE.MeshStandardMaterial({ color: 0x059669, roughness: 0.3 });
+  const axonMesh = new THREE.Mesh(axonGeo, axonMat);
+  axonMesh.rotation.z = Math.PI / 2;
+  axonMesh.position.set(0.6, 1.1, 0);
+  registerPart(axonMesh, {
+    name: "Akson",
+    category: "Sinir Doku",
+    color: "#059669",
+    desc: "Hücre gövdesinden aldığı aksiyon potansiyelini (impulsu) akson uçlarına doğru tek yönde ileten uzun uzantıdır."
+  });
+  sinirGroup.add(axonMesh);
+
+  // Miyelin Kılıf (Schwann hücrelerinin oluşturduğu boğumlu yalıtım)
+  const myelinMat = new THREE.MeshStandardMaterial({ color: 0xfacc15, roughness: 0.3 });
+  [-0.1, 0.75, 1.6].forEach(mx => {
+    const mGeo = new THREE.CylinderGeometry(0.24, 0.24, 0.62, 16);
+    const mMesh = new THREE.Mesh(mGeo, myelinMat);
+    mMesh.rotation.z = Math.PI / 2;
+    mMesh.position.set(mx, 1.1, 0);
+    registerPart(mMesh, {
+      name: "Miyelin Kılıf (ve Ranvier Boğumları)",
+      category: "Sinir Doku",
+      color: "#facc15",
+      desc: "Aksonu saran lipit ağırlıklı yalıtkan kılıftır; uyartıların boğumlardan atlamalı iletilerek çok daha hızlı taşınmasını sağlar."
+    });
+    sinirGroup.add(mMesh);
+  });
+
+  // Akson Uçları (Sinaptik Yumrular)
+  const termMat = new THREE.MeshStandardMaterial({ color: 0x34d399, roughness: 0.3 });
+  const termTargets = [
+    [2.5, 1.5, -0.5],
+    [2.6, 1.1, 0.4],
+    [2.4, 0.7, -0.1]
+  ];
+  termTargets.forEach(tPt => {
+    const start = new THREE.Vector3(2.05, 1.1, 0);
+    const end = new THREE.Vector3(...tPt);
+    const dir = new THREE.Vector3().subVectors(end, start);
+    const len = dir.length();
+    const bGeo = new THREE.CylinderGeometry(0.04, 0.08, len, 8);
+    const bMesh = new THREE.Mesh(bGeo, termMat);
+    bMesh.position.copy(start).add(end).multiplyScalar(0.5);
+    bMesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());
+    registerPart(bMesh, {
+      name: "Akson Uçları (Sinaptik Yumru)",
+      category: "Sinir Doku",
+      color: "#34d399",
+      desc: "Nörotransmitter maddeleri sinaps boşluğuna salgılayarak uyartıyı hedef hücreye aktaran uç dallanmalardır."
+    });
+    sinirGroup.add(bMesh);
+
+    const bulbGeo = new THREE.SphereGeometry(0.12, 10, 10);
+    const bulbMesh = new THREE.Mesh(bulbGeo, termMat);
+    bulbMesh.position.copy(end);
+    registerPart(bulbMesh, {
+      name: "Akson Uçları (Sinaptik Yumru)",
+      category: "Sinir Doku",
+      color: "#34d399",
+      desc: "Nörotransmitter maddeleri sinaps boşluğuna salgılayarak uyartıyı hedef hücreye aktaran uç dallanmalardır."
+    });
+    sinirGroup.add(bulbMesh);
+  });
+
+  // İmpuls (Sinir uyartısı ışığı animasyonu için küçük küre)
+  const impulseGeo = new THREE.SphereGeometry(0.16, 12, 12);
+  const impulseMat = new THREE.MeshBasicMaterial({ color: 0x38bdf8 });
+  const impulseMesh = new THREE.Mesh(impulseGeo, impulseMat);
+  impulseMesh.position.set(-0.6, 1.1, 0);
+  sinirGroup.add(impulseMesh);
+
+  // ==========================================
+  // ETKİLEŞİM VE SEÇİM YÖNETİMİ
+  // ==========================================
+  const raycaster = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let selectedMesh = null;
+  let originalEmissive = new THREE.Color(0x000000);
+
+  const partNameEl = document.getElementById('part-name');
+  const partCatEl = document.getElementById('part-category');
+  const partDescEl = document.getElementById('part-desc');
+  const partDotEl = document.getElementById('part-color-dot');
+
+  function updateInfoCard(info) {
+    partNameEl.textContent = info.name;
+    partCatEl.textContent = info.category;
+    partDescEl.textContent = info.desc;
+    partDotEl.style.backgroundColor = info.color;
+    partDotEl.style.color = info.color;
+  }
+
+  function clearSelection() {
+    if (selectedMesh && selectedMesh.material && selectedMesh.material.emissive) {
+      selectedMesh.material.emissive.copy(originalEmissive);
+    }
+    selectedMesh = null;
+  }
+
+  function handleSelect(clientX, clientY) {
+    const rect = renderer.domElement.getBoundingClientRect();
+    pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+    pointer.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+
+    raycaster.setFromCamera(pointer, camera);
+    const intersects = raycaster.intersectObjects(interactiveMeshes, false);
+
+    if (intersects.length > 0) {
+      const hit = intersects[0].object;
+      clearSelection();
+      selectedMesh = hit;
+      if (selectedMesh.material && selectedMesh.material.emissive) {
+        originalEmissive.copy(selectedMesh.material.emissive);
+        selectedMesh.material.emissive.setHex(0x334155);
+      }
+      updateInfoCard(hit.userData);
+    }
+  }
+
+  // Dokunma ve tıklama ayrımı (sürükleme ile tıklamayı karıştırmamak için)
+  let downPos = { x: 0, y: 0 };
+  renderer.domElement.addEventListener('pointerdown', (e) => {
+    downPos.x = e.clientX;
+    downPos.y = e.clientY;
+  });
+
+  renderer.domElement.addEventListener('pointerup', (e) => {
+    const dist = Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y);
+    if (dist < 6) {
+      handleSelect(e.clientX, e.clientY);
+    }
+  });
+
+  // Odaklanma Butonları
+  let targetCamPos = new THREE.Vector3(0, 7.5, 16.5);
+  let targetLookAt = new THREE.Vector3(0, 0.5, 0);
+  let isTransitioning = false;
+
+  const focusPresets = {
+    all: {
+      cam: new THREE.Vector3(0, 7.5, 16.5),
+      look: new THREE.Vector3(0, 0.5, 0),
+      info: {
+        name: "Hayvan Dokuları Genel Görünüm",
+        category: "4 Ana Grup",
+        color: "#38bdf8",
+        desc: "Epitel, Bağ, Kas ve Sinir dokularının yapısal özelliklerini ve organellerini incelemek için herhangi bir parçaya dokunun."
+      }
+    },
+    epitel: {
+      cam: new THREE.Vector3(-3.6, 4.2, 8.8),
+      look: new THREE.Vector3(-3.6, 1.0, 3.2),
+      info: {
+        name: "Epitel Doku",
+        category: "Örtü ve Salgı",
+        color: "#38bdf8",
+        desc: "Vücudun dışını ve iç organların yüzeylerini örten, hücreleri birbirine sıkıca bağlı, kan damarı içermeyen dokudur."
+      }
+    },
+    bag: {
+      cam: new THREE.Vector3(3.6, 4.2, 8.8),
+      look: new THREE.Vector3(3.6, 1.0, 3.2),
+      info: {
+        name: "Bağ Doku",
+        category: "Destek ve Koruma",
+        color: "#fbbf24",
+        desc: "Bol ara madde (matriks), kolajen/elastik lifler ve çeşitli savunma-onarım hücreleri içeren, diğer dokuları birleştiren dokudur."
+      }
+    },
+    kas: {
+      cam: new THREE.Vector3(-3.6, 4.2, 2.2),
+      look: new THREE.Vector3(-3.6, 0.9, -3.2),
+      info: {
+        name: "Kas Doku",
+        category: "Hareket ve Kasılma",
+        color: "#ef4444",
+        desc: "Aktin ve miyozin proteinleri sayesinde kimyasal enerjiyi mekanik enerjiye dönüştürerek kasılmayı sağlayan dokudur."
+      }
+    },
+    sinir: {
+      cam: new THREE.Vector3(3.6, 4.2, 2.2),
+      look: new THREE.Vector3(3.6, 1.0, -3.2),
+      info: {
+        name: "Sinir Doku",
+        category: "İletim ve Denetim",
+        color: "#10b981",
+        desc: "İç ve dış ortamdan gelen uyarıları elektrokimyasal impulslar halinde alıp merkezi sinir sistemine ve tepki organlarına ileten dokudur."
+      }
+    }
+  };
+
+  document.querySelectorAll('.btn[data-focus]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.btn[data-focus]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const key = btn.getAttribute('data-focus');
+      const preset = focusPresets[key];
+      if (preset) {
+        clearSelection();
+        targetCamPos.copy(preset.cam);
+        targetLookAt.copy(preset.look);
+        isTransitioning = true;
+        updateInfoCard(preset.info);
+      }
+    });
+  });
+
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    document.querySelectorAll('.btn[data-focus]').forEach(b => b.classList.remove('active'));
+    document.querySelector('.btn[data-focus="all"]').classList.add('active');
+    clearSelection();
+    targetCamPos.copy(focusPresets.all.cam);
+    targetLookAt.copy(focusPresets.all.look);
+    isTransitioning = true;
+    updateInfoCard(focusPresets.all.info);
+  });
+
+  // Ekran boyutu değişimi (380 px yükseklik dahil duyarlı)
+  function onResize() {
+    const w = container.clientWidth;
+    const h = container.clientHeight;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  }
+  window.addEventListener('resize', onResize);
+
+  // Animasyon döngüsü
+  const clock = new THREE.Clock();
+  function animate() {
+    requestAnimationFrame(animate);
+    const elapsed = clock.getElapsedTime();
+
+    // Sinir dokusunda impuls akışı animasyonu
+    const progress = (elapsed * 0.85) % 1;
+    impulseMesh.position.x = -0.6 + progress * 2.7;
+
+    // Kas liflerinde hafif kasılma/gevşeme ritmi
+    const pulse = 1 + Math.sin(elapsed * 2.5) * 0.025;
+    kasGroup.scale.set(1 / Math.sqrt(pulse), pulse, pulse);
+
+    if (isTransitioning) {
+      camera.position.lerp(targetCamPos, 0.08);
+      controls.target.lerp(targetLookAt, 0.08);
+      if (camera.position.distanceTo(targetCamPos) < 0.05) {
+        isTransitioning = false;
+      }
+    }
+
+    controls.update();
+    renderer.render(scene, camera);
+  }
+
+  animate();
+})();
+</script>
+</body>
+</html>
