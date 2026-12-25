@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Fibröz kıkırdak - 3B Biyoloji Modeli</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    width: 100%; height: 100%; min-height: 380px;
+    background: #021014; color: #e2f1f4;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow: hidden; user-select: none;
+  }
+  #app { position: relative; width: 100%; height: 100%; min-height: 380px; }
+  #canvas-wrap { position: absolute; inset: 0; cursor: grab; }
+  #canvas-wrap:active { cursor: grabbing; }
+  canvas { display: block; width: 100%; height: 100%; }
+
+  .header {
+    position: absolute; top: 8px; left: 8px; right: 8px;
+    display: flex; justify-content: space-between; align-items: flex-start;
+    gap: 8px; pointer-events: none; z-index: 10;
+  }
+  .title-box {
+    background: rgba(2, 16, 20, 0.84);
+    border: 1px solid rgba(79, 209, 197, 0.35);
+    border-radius: 10px; padding: 6px 10px;
+    backdrop-filter: blur(6px); max-width: 65%;
+  }
+  .title-box h1 {
+    font-size: clamp(13px, 2.6vw, 17px); font-weight: 700;
+    color: #4fd1c5; letter-spacing: 0.2px; line-height: 1.2;
+  }
+  .title-box p {
+    font-size: clamp(10px, 1.9vw, 12px); color: #a8c7ce; margin-top: 2px;
+  }
+  .top-btns {
+    display: flex; gap: 6px; pointer-events: auto; flex-wrap: wrap; justify-content: flex-end;
+  }
+  .btn {
+    background: rgba(4, 28, 34, 0.9);
+    border: 1px solid rgba(79, 209, 197, 0.45);
+    color: #e2f1f4; border-radius: 8px;
+    padding: 6px 9px; font-size: 11px; font-weight: 600;
+    cursor: pointer; transition: all 0.18s ease;
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .btn:hover, .btn:active { background: rgba(79, 209, 197, 0.22); border-color: #4fd1c5; }
+  .btn.active { background: #4fd1c5; color: #021014; border-color: #4fd1c5; }
+
+  .parts-panel {
+    position: absolute; top: 64px; left: 8px;
+    width: clamp(148px, 26vw, 205px);
+    max-height: calc(100% - 175px);
+    background: rgba(2, 16, 20, 0.84);
+    border: 1px solid rgba(79, 209, 197, 0.3);
+    border-radius: 10px; padding: 6px;
+    overflow-y: auto; z-index: 10;
+    backdrop-filter: blur(6px);
+  }
+  .parts-panel::-webkit-scrollbar { width: 4px; }
+  .parts-panel::-webkit-scrollbar-thumb { background: rgba(79, 209, 197, 0.4); border-radius: 4px; }
+  .panel-title {
+    font-size: 10px; text-transform: uppercase; letter-spacing: 0.7px;
+    color: #4fd1c5; font-weight: 700; padding: 2px 4px 5px;
+    border-bottom: 1px solid rgba(79, 209, 197, 0.2); margin-bottom: 4px;
+  }
+  .part-item {
+    display: flex; align-items: center; gap: 6px;
+    padding: 5px 6px; border-radius: 6px;
+    font-size: 11px; color: #d5eaee; cursor: pointer;
+    transition: background 0.15s;
+  }
+  .part-item:hover { background: rgba(79, 209, 197, 0.15); }
+  .part-item.selected {
+    background: rgba(79, 209, 197, 0.28);
+    border: 1px solid rgba(79, 209, 197, 0.7);
+    color: #ffffff; font-weight: 600;
+  }
+  .swatch {
+    width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0;
+    border: 1px solid rgba(255,255,255,0.4);
+  }
+
+  .info-card {
+    position: absolute; top: 64px; right: 8px;
+    width: clamp(165px, 28vw, 240px);
+    background: rgba(2, 16, 20, 0.88);
+    border: 1px solid #4fd1c5;
+    border-radius: 10px; padding: 8px 10px;
+    z-index: 10; backdrop-filter: blur(6px);
+    transition: opacity 0.2s;
+  }
+  .info-card h2 {
+    font-size: 12.5px; color: #4fd1c5; font-weight: 700; margin-bottom: 3px;
+  }
+  .info-card p {
+    font-size: 11px; line-height: 1.38; color: #dceef1;
+  }
+
+  .mech-bar {
+    position: absolute; bottom: 22px; left: 8px; right: 8px;
+    background: rgba(2, 16, 20, 0.88);
+    border: 1px solid rgba(79, 209, 197, 0.38);
+    border-radius: 10px; padding: 6px 10px;
+    display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: 6px;
+    z-index: 10; backdrop-filter: blur(6px);
+  }
+  .mech-controls { display: flex; align-items: center; gap: 4px; }
+  .mech-btn {
+    background: rgba(79, 209, 197, 0.16);
+    border: 1px solid rgba(79, 209, 197, 0.5);
+    color: #e2f1f4; border-radius: 6px;
+    padding: 4px 8px; font-size: 11px; font-weight: 600; cursor: pointer;
+  }
+  .mech-btn:hover, .mech-btn.active { background: #4fd1c5; color: #021014; }
+  .step-badge {
+    font-size: 10.5px; font-weight: 700; color: #4fd1c5;
+    padding: 2px 6px; background: rgba(79, 209, 197, 0.12); border-radius: 5px;
+  }
+  .mech-desc {
+    flex: 1; min-width: 180px; font-size: 11px; color: #d6ecef; line-height: 1.3;
+  }
+
+  .footer-note {
+    position: absolute; bottom: 4px; left: 0; right: 0;
+    text-align: center; font-size: 10px; color: rgba(180, 212, 219, 0.75);
+    pointer-events: none; z-index: 9;
+  }
+
+  @media (max-height: 430px) {
+    .parts-panel { max-height: calc(100% - 148px); top: 54px; }
+    .info-card { top: 54px; padding: 6px 8px; }
+    .mech-bar { bottom: 18px; padding: 4px 8px; }
+  }
+  @media (max-width: 540px) {
+    .parts-panel { width: 132px; }
+    .info-card { width: 155px; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="canvas-wrap"></div>
+
+  <div class="header">
+    <div class="title-box">
+      <h1>Fibröz kıkırdak</h1>
+      <p>Kalın Tip I kollajen demetleri ve sıralı kondrositlerle aşırı basınca dirençli doku</p>
+    </div>
+    <div class="top-btns">
+      <button class="btn" id="btn-section" title="Kesit görünümünü aç/kapat">✂ Kesit</button>
+      <button class="btn" id="btn-reset" title="Kamerayı sıfırla">↺ Sıfırla</button>
+    </div>
+  </div>
+
+  <div class="parts-panel" id="parts-panel">
+    <div class="panel-title">Yapısal Parçalar</div>
+    <div id="parts-list"></div>
+  </div>
+
+  <div class="info-card" id="info-card">
+    <h2 id="info-title">Parça Seçin</h2>
+    <p id="info-desc">3B model üzerindeki herhangi bir yapıya dokunun veya sol listeden bir parça seçerek görevini inceleyin.</p>
+  </div>
+
+  <div class="mech-bar">
+    <div class="mech-controls">
+      <button class="mech-btn" id="btn-prev" title="Önceki adım">◀</button>
+      <button class="mech-btn active" id="btn-play" title="Oynat / Durdur">❚❚ Durdur</button>
+      <button class="mech-btn" id="btn-next" title="Sonraki adım">▶</button>
+      <span class="step-badge" id="step-badge">Adım 1/4</span>
+    </div>
+    <div class="mech-desc" id="mech-desc">1. Kalın Tip I kollajen demetleri kuvvet çizgileri boyunca paralel ve birbirine dokunmuş katmanlar hâlinde dizilir.</div>
+  </div>
+
+  <div class="footer-note">Temsilî model, ölçekli değil</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function() {
+  const wrap = document.getElementById('canvas-wrap');
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x021014);
+  scene.fog = new THREE.FogExp2(0x021014, 0.028);
+
+  const camera = new THREE.PerspectiveCamera(42, wrap.clientWidth / Math.max(wrap.clientHeight, 380), 0.1, 120);
+  const defaultCam = { theta: 0.62, phi: 1.05, radius: 10.0, target: new THREE.Vector3(0, 0, 0) };
+  let camState = { theta: defaultCam.theta, phi: defaultCam.phi, radius: defaultCam.radius, target: defaultCam.target.clone() };
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setSize(wrap.clientWidth, Math.max(wrap.clientHeight, 380));
+  renderer.localClippingEnabled = true;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  wrap.appendChild(renderer.domElement);
+
+  const hemiLight = new THREE.HemisphereLight(0x88e5dc, 0x092229, 0.72);
+  scene.add(hemiLight);
+
+  const keyLight = new THREE.DirectionalLight(0xffffff, 1.05);
+  keyLight.position.set(8, 12, 9);
+  scene.add(keyLight);
+
+  const fillLight = new THREE.DirectionalLight(0x4fd1c5, 0.45);
+  fillLight.position.set(-9, 4, 6);
+  scene.add(fillLight);
+
+  const rimLight = new THREE.DirectionalLight(0x90cdf4, 0.42);
+  rimLight.position.set(0, -7, -10);
+  scene.add(rimLight);
+
+  const clipPlane = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0.0);
+  let sectionActive = false;
+
+  const partRegistry = [];
+  const interactiveMeshes = [];
+  let selectedPartId = null;
+
+  function registerPart(id, name, colorHex, desc, meshes, onSectionFn) {
+    partRegistry.push({ id, name, colorHex, desc, meshes, onSectionFn });
+    meshes.forEach(m => {
+      m.userData.partId = id;
+      interactiveMeshes.push(m);
+    });
+  }
+
+  function makeMat(color, opts = {}) {
+    return new THREE.MeshStandardMaterial({
+      color: color,
+      roughness: opts.roughness !== undefined ? opts.roughness : 0.42,
+      metalness: opts.metalness !== undefined ? opts.metalness : 0.06,
+      transparent: !!opts.transparent,
+      opacity: opts.opacity !== undefined ? opts.opacity : 1.0,
+      side: opts.doubleSide ? THREE.DoubleSide : THREE.FrontSide,
+      emissive: new THREE.Color(opts.emissive || 0x000000),
+      emissiveIntensity: opts.emissiveIntensity || 0.0,
+      clippingPlanes: opts.noClip ? [] : (sectionActive ? [clipPlane] : []),
+      clipShadows: true
+    });
+  }
+
+  function displaceGeometry(geo, amp, freq) {
+    const pos = geo.attributes.position;
+    const v = new THREE.Vector3();
+    for (let i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i);
+      const n = Math.sin(v.x * freq + v.y * 1.7) * Math.cos(v.z * freq - v.x * 1.3) * amp;
+      v.addScaledVector(v.clone().normalize(), n);
+      pos.setXYZ(i, v.x, v.y, v.z);
+    }
+    geo.computeVertexNormals();
+    return geo;
+  }
+
+  function createArrowMesh(color) {
+    const g = new THREE.Group();
+    const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.42, 10), makeMat(color, { emissive: color, emissiveIntensity: 0.45, noClip: true }));
+    shaft.rotation.z = -Math.PI / 2;
+    const head = new THREE.Mesh(new THREE.ConeGeometry(0.095, 0.22, 12), makeMat(color, { emissive: color, emissiveIntensity: 0.55, noClip: true }));
+    head.rotation.z = -Math.PI / 2;
+    head.position.x = 0.28;
+    g.add(shaft, head);
+    return g;
+  }
+
+  const rootGroup = new THREE.Group();
+  scene.add(rootGroup);
+
+  const steps = ["1. Kalın Tip I kollajen demetleri kuvvet çizgileri boyunca paralel ve birbirine dokunmuş katmanlar hâlinde dizilir.", "2. Kondrositler kollajen demetleri arasındaki dar aralıklarda tek sıra (tespih dizisi) biçiminde yerleşir.", "3. Omurlar arası diskler veya menisküslere dikey basınç bindiğinde kollajen lifleri gerilerek yükü yanlara dağıtır.", "4. Perikondriyumu bulunmayan bu doku komşu sıkı bağ dokusu ve kemik yüzeyleriyle kesintisiz kaynaşır."];
+  let currentStep = 0;
+  let playing = true;
+  let stepTimer = 0;
+
+  
+  // 1. Kalın Paralel Tip I Kollajen Lif Demetleri (TubeGeometry - Asitofilik pembe demetler)
+  const bundleMeshes = [];
+  const bundleLayers = [-1.1, -0.55, 0.0, 0.55, 1.1];
+  bundleLayers.forEach((ly, lIdx) => {
+    for (let zIdx = -2; zIdx <= 2; zIdx++) {
+      const lz = zIdx * 0.62;
+      const pts = [];
+      for (let k = 0; k <= 8; k++) {
+        const px = -2.55 + (k / 8) * 5.1;
+        const wave = Math.sin(k * 0.9 + lIdx + zIdx) * 0.05;
+        pts.push(new THREE.Vector3(px, ly + wave, lz - wave * 0.5));
+      }
+      const m = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 30, 0.145, 10, false), makeMat(0xf472b6, { roughness: 0.36 }));
+      rootGroup.add(m);
+      bundleMeshes.push(m);
+    }
+  });
+  registerPart('tip1_kollajen', 'Kalın Tip I Kollajen Demetleri', '#f472b6', 'Fibröz kıkırdağa olağanüstü çekme ve yırtılma direnci kazandıran kalın, paralel dizilmiş Tip I kollajen demetleridir.', bundleMeshes);
+
+  // 2. Sınırlı Kıkırdak Matriksi (Lifler arası dar bölgeler)
+  const matrixGeo = displaceGeometry(new THREE.BoxGeometry(5.1, 2.65, 3.3, 14, 8, 10), 0.06, 1.4);
+  const matrixMesh = new THREE.Mesh(matrixGeo, makeMat(0x2dd4bf, { transparent: true, opacity: 0.2, roughness: 0.22, doubleSide: true }));
+  rootGroup.add(matrixMesh);
+  registerPart('matriks', 'Sınırlı Kıkırdak Matriksi', '#2dd4bf', 'Tip I kollajen demetleri arasında yalnızca kondrosit sıralarını çevreleyen az miktarda proteoglikan zengini ara maddedir.', [matrixMesh]);
+
+  // 3. Sıralı Kondrositler ve Dar Lakünler (Tespih dizisi görünümü)
+  const lacMeshes = [];
+  const cellMeshes = [];
+  const rowOffsets = [
+    [-0.82, 0.31], [-0.28, -0.31], [0.28, 0.31], [0.82, -0.31]
+  ];
+  rowOffsets.forEach(([ry, rz], rIdx) => {
+    for (let c = -2; c <= 2; c++) {
+      const cx = c * 0.85 + (rIdx % 2) * 0.18;
+      // Uzunlamasına dar lakün
+      const lacGeo = new THREE.SphereGeometry(0.24, 16, 12);
+      lacGeo.scale(1.45, 0.72, 0.82);
+      const lac = new THREE.Mesh(lacGeo, makeMat(0x38bdf8, { transparent: true, opacity: 0.38, doubleSide: true }));
+      lac.position.set(cx, ry, rz);
+      rootGroup.add(lac);
+      lacMeshes.push(lac);
+
+      // Sıralı kondrosit hücresi
+      const cellGeo = new THREE.SphereGeometry(0.15, 14, 12);
+      cellGeo.scale(1.3, 0.75, 0.82);
+      const cell = new THREE.Mesh(cellGeo, makeMat(0xfacc15, { roughness: 0.3 }));
+      cell.position.set(cx, ry, rz);
+      const nuc = new THREE.Mesh(new THREE.SphereGeometry(0.06, 10, 8), makeMat(0x78350f));
+      nuc.position.set(cx, ry, rz);
+      rootGroup.add(cell, nuc);
+      cellMeshes.push(cell, nuc);
+    }
+  });
+  registerPart('lakun', 'Sıralı Lakün Yuvaları', '#38bdf8', 'Kollajen demetleri arasındaki dar yarıklarda eksen boyunca sıralanan ince duvarlı lakün boşluklarıdır.', lacMeshes);
+  registerPart('kondrosit', 'Sıralı Kondrositler (İzogen Sıra)', '#facc15', 'Kalın kollajen demetleri arasında tek sıra hâlinde dizilen (tespih dizisi) ve yüksek basınca uyum sağlamış kondrositlerdir.', cellMeshes);
+
+  // 4. Geçiş Bölgesi Bağlantı Lifleri (Perikondriyum yoktur)
+  const transMeshes = [];
+  for (let i = 0; i < 6; i++) {
+    const z = -1.2 + i * 0.48;
+    const pts = [
+      new THREE.Vector3(-2.65, 1.38, z),
+      new THREE.Vector3(0, 1.44, z + 0.1),
+      new THREE.Vector3(2.65, 1.38, z)
+    ];
+    const m = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 20, 0.045, 8, false), makeMat(0xa78bfa, { roughness: 0.4 }));
+    rootGroup.add(m);
+    transMeshes.push(m);
+  }
+  registerPart('gecis_bolgesi', 'Perikondriyumsuz Geçiş Lifleri', '#a78bfa', 'Fibröz kıkırdakta perikondriyum bulunmaz; bunun yerine kollajen lifleri doğrudan komşu sıkı bağ dokusu ve kemikle kaynaşır.', transMeshes);
+
+  // Yük dağılımı okları ve gerilim tanecikleri
+  const topLoad = createArrowMesh(0xfbbf24);
+  topLoad.rotation.z = -Math.PI / 2;
+  const botLoad = createArrowMesh(0xfbbf24);
+  botLoad.rotation.z = Math.PI / 2;
+  const leftTension = createArrowMesh(0x4fd1c5);
+  leftTension.rotation.z = Math.PI;
+  const rightTension = createArrowMesh(0x4fd1c5);
+  rootGroup.add(topLoad, botLoad, leftTension, rightTension);
+
+  const stressDots = [];
+  for (let i = 0; i < 10; i++) {
+    const d = new THREE.Mesh(new THREE.SphereGeometry(0.055, 10, 10), makeMat(0x4fd1c5, { emissive: 0x14b8a6, emissiveIntensity: 0.7, noClip: true }));
+    rootGroup.add(d);
+    stressDots.push({ mesh: d, phase: i / 10, layer: bundleLayers[i % bundleLayers.length], dir: i % 2 === 0 ? 1 : -1 });
+  }
+
+  function updateMechanism(t, dt, step) {
+    const comp = (step === 2) ? (0.5 + 0.5 * Math.sin(t * 3.2)) : 0;
+    rootGroup.scale.y = 1 - comp * 0.08;
+    rootGroup.scale.x = 1 + comp * 0.05;
+
+    topLoad.visible = (step === 2);
+    botLoad.visible = (step === 2);
+    leftTension.visible = (step === 2 || step === 0);
+    rightTension.visible = (step === 2 || step === 0);
+
+    topLoad.position.set(0, 1.9 - comp * 0.25, 0.3);
+    botLoad.position.set(0, -1.9 + comp * 0.25, 0.3);
+    leftTension.position.set(-2.85 - comp * 0.25, 0, 0.3);
+    rightTension.position.set(2.85 + comp * 0.25, 0, 0.3);
+
+    stressDots.forEach(item => {
+      const p = (t * 0.45 + item.phase) % 1;
+      item.mesh.position.set(item.dir * p * 2.4, item.layer, 0.45);
+      item.mesh.material.color.setHex(step === 1 ? 0xfacc15 : 0x4fd1c5);
+    });
+  }
+
+
+  const partsListEl = document.getElementById('parts-list');
+  partRegistry.forEach(p => {
+    const div = document.createElement('div');
+    div.className = 'part-item';
+    div.dataset.id = p.id;
+    div.innerHTML = `<span class="swatch" style="background:${p.colorHex}"></span><span>${p.name}</span>`;
+    div.addEventListener('click', () => selectPart(p.id));
+    partsListEl.appendChild(div);
+  });
+
+  function selectPart(id) {
+    selectedPartId = id;
+    document.querySelectorAll('.part-item').forEach(el => {
+      el.classList.toggle('selected', el.dataset.id === id);
+    });
+    partRegistry.forEach(p => {
+      const isSel = p.id === id;
+      p.meshes.forEach(m => {
+        if (m.material && m.material.emissive) {
+          if (isSel) {
+            m.material.emissive.set(0x4fd1c5);
+            m.material.emissiveIntensity = 0.42;
+          } else {
+            m.material.emissive.setHex(m.userData.baseEmissive || 0x000000);
+            m.material.emissiveIntensity = m.userData.baseEmissiveInt || 0.0;
+          }
+        }
+      });
+    });
+    const found = partRegistry.find(p => p.id === id);
+    if (found) {
+      document.getElementById('info-title').textContent = found.name;
+      document.getElementById('info-desc').textContent = found.desc;
+    }
+  }
+
+  const btnSection = document.getElementById('btn-section');
+  btnSection.addEventListener('click', () => {
+    sectionActive = !sectionActive;
+    btnSection.classList.toggle('active', sectionActive);
+    rootGroup.traverse(obj => {
+      if (obj.isMesh && obj.material && !obj.userData.noClip) {
+        obj.material.clippingPlanes = sectionActive ? [clipPlane] : [];
+        obj.material.needsUpdate = true;
+      }
+    });
+    partRegistry.forEach(p => { if (p.onSectionFn) p.onSectionFn(sectionActive); });
+  });
+
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    camState.theta = defaultCam.theta;
+    camState.phi = defaultCam.phi;
+    camState.radius = defaultCam.radius;
+    camState.target.copy(defaultCam.target);
+  });
+
+  function setStep(idx) {
+    currentStep = (idx + steps.length) % steps.length;
+    stepTimer = 0;
+    document.getElementById('step-badge').textContent = `Adım ${currentStep + 1}/${steps.length}`;
+    document.getElementById('mech-desc').textContent = steps[currentStep];
+  }
+  const btnPlay = document.getElementById('btn-play');
+  btnPlay.addEventListener('click', () => {
+    playing = !playing;
+    btnPlay.textContent = playing ? '❚❚ Durdur' : '▶ Oynat';
+    btnPlay.classList.toggle('active', playing);
+  });
+  document.getElementById('btn-prev').addEventListener('click', () => setStep(currentStep - 1));
+  document.getElementById('btn-next').addEventListener('click', () => setStep(currentStep + 1));
+
+  function updateCamera() {
+    camState.phi = Math.max(0.22, Math.min(Math.PI - 0.22, camState.phi));
+    camState.radius = Math.max(3.5, Math.min(22, camState.radius));
+    camera.position.x = camState.target.x + camState.radius * Math.sin(camState.phi) * Math.cos(camState.theta);
+    camera.position.y = camState.target.y + camState.radius * Math.cos(camState.phi);
+    camera.position.z = camState.target.z + camState.radius * Math.sin(camState.phi) * Math.sin(camState.theta);
+    camera.lookAt(camState.target);
+  }
+  updateCamera();
+
+  const raycaster = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let pointers = new Map();
+  let prevPinchDist = 0;
+  let downPos = { x: 0, y: 0 };
+  let moved = false;
+
+  function pickAt(clientX, clientY) {
+    const rect = renderer.domElement.getBoundingClientRect();
+    pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+    pointer.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+    raycaster.setFromCamera(pointer, camera);
+    const hits = raycaster.intersectObjects(interactiveMeshes, false);
+    for (let i = 0; i < hits.length; i++) {
+      if (sectionActive && hits[i].point.x > 0.02 && !hits[i].object.userData.noClip) continue;
+      if (hits[i].object.userData.partId) {
+        selectPart(hits[i].object.userData.partId);
+        return;
+      }
+    }
+  }
+
+  wrap.addEventListener('pointerdown', e => {
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    downPos = { x: e.clientX, y: e.clientY };
+    moved = false;
+    if (pointers.size === 2) {
+      const pts = Array.from(pointers.values());
+      prevPinchDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+    }
+  });
+
+  wrap.addEventListener('pointermove', e => {
+    if (!pointers.has(e.pointerId)) return;
+    const prev = pointers.get(e.pointerId);
+    const dx = e.clientX - prev.x;
+    const dy = e.clientY - prev.y;
+    if (Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y) > 5) moved = true;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    if (pointers.size === 1) {
+      camState.theta -= dx * 0.0075;
+      camState.phi -= dy * 0.0075;
+      updateCamera();
+    } else if (pointers.size === 2) {
+      const pts = Array.from(pointers.values());
+      const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      if (prevPinchDist > 0) {
+        camState.radius *= (prevPinchDist / Math.max(dist, 1));
+        updateCamera();
+      }
+      prevPinchDist = dist;
+    }
+  });
+
+  function onPointerEnd(e) {
+    if (pointers.size === 1 && !moved) {
+      pickAt(e.clientX, e.clientY);
+    }
+    pointers.delete(e.pointerId);
+    if (pointers.size < 2) prevPinchDist = 0;
+  }
+  wrap.addEventListener('pointerup', onPointerEnd);
+  wrap.addEventListener('pointercancel', onPointerEnd);
+
+  wrap.addEventListener('wheel', e => {
+    e.preventDefault();
+    camState.radius += e.deltaY * 0.008;
+    updateCamera();
+  }, { passive: false });
+
+  window.addEventListener('resize', () => {
+    const w = wrap.clientWidth;
+    const h = Math.max(wrap.clientHeight, 380);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  });
+
+  const clock = new THREE.Clock();
+  function animate() {
+    requestAnimationFrame(animate);
+    const dt = Math.min(clock.getDelta(), 0.05);
+    const elapsed = clock.elapsedTime;
+    if (playing) {
+      stepTimer += dt;
+      if (stepTimer >= 4.2) setStep(currentStep + 1);
+    }
+    if (typeof updateMechanism === 'function') {
+      updateMechanism(elapsed, dt, currentStep, playing);
+    }
+    renderer.render(scene, camera);
+  }
+  if (partRegistry.length > 0) selectPart(partRegistry[0].id);
+  animate();
+})();
+</script>
+</body>
+</html>
