@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Kıkırdak dokusu - 3B Biyoloji Modeli</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    width: 100%; height: 100%; min-height: 380px;
+    background: #021014; color: #e2f1f4;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow: hidden; user-select: none;
+  }
+  #app { position: relative; width: 100%; height: 100%; min-height: 380px; }
+  #canvas-wrap { position: absolute; inset: 0; cursor: grab; }
+  #canvas-wrap:active { cursor: grabbing; }
+  canvas { display: block; width: 100%; height: 100%; }
+
+  .header {
+    position: absolute; top: 8px; left: 8px; right: 8px;
+    display: flex; justify-content: space-between; align-items: flex-start;
+    gap: 8px; pointer-events: none; z-index: 10;
+  }
+  .title-box {
+    background: rgba(2, 16, 20, 0.84);
+    border: 1px solid rgba(79, 209, 197, 0.35);
+    border-radius: 10px; padding: 6px 10px;
+    backdrop-filter: blur(6px); max-width: 65%;
+  }
+  .title-box h1 {
+    font-size: clamp(13px, 2.6vw, 17px); font-weight: 700;
+    color: #4fd1c5; letter-spacing: 0.2px; line-height: 1.2;
+  }
+  .title-box p {
+    font-size: clamp(10px, 1.9vw, 12px); color: #a8c7ce; margin-top: 2px;
+  }
+  .top-btns {
+    display: flex; gap: 6px; pointer-events: auto; flex-wrap: wrap; justify-content: flex-end;
+  }
+  .btn {
+    background: rgba(4, 28, 34, 0.9);
+    border: 1px solid rgba(79, 209, 197, 0.45);
+    color: #e2f1f4; border-radius: 8px;
+    padding: 6px 9px; font-size: 11px; font-weight: 600;
+    cursor: pointer; transition: all 0.18s ease;
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .btn:hover, .btn:active { background: rgba(79, 209, 197, 0.22); border-color: #4fd1c5; }
+  .btn.active { background: #4fd1c5; color: #021014; border-color: #4fd1c5; }
+
+  .parts-panel {
+    position: absolute; top: 64px; left: 8px;
+    width: clamp(148px, 26vw, 205px);
+    max-height: calc(100% - 175px);
+    background: rgba(2, 16, 20, 0.84);
+    border: 1px solid rgba(79, 209, 197, 0.3);
+    border-radius: 10px; padding: 6px;
+    overflow-y: auto; z-index: 10;
+    backdrop-filter: blur(6px);
+  }
+  .parts-panel::-webkit-scrollbar { width: 4px; }
+  .parts-panel::-webkit-scrollbar-thumb { background: rgba(79, 209, 197, 0.4); border-radius: 4px; }
+  .panel-title {
+    font-size: 10px; text-transform: uppercase; letter-spacing: 0.7px;
+    color: #4fd1c5; font-weight: 700; padding: 2px 4px 5px;
+    border-bottom: 1px solid rgba(79, 209, 197, 0.2); margin-bottom: 4px;
+  }
+  .part-item {
+    display: flex; align-items: center; gap: 6px;
+    padding: 5px 6px; border-radius: 6px;
+    font-size: 11px; color: #d5eaee; cursor: pointer;
+    transition: background 0.15s;
+  }
+  .part-item:hover { background: rgba(79, 209, 197, 0.15); }
+  .part-item.selected {
+    background: rgba(79, 209, 197, 0.28);
+    border: 1px solid rgba(79, 209, 197, 0.7);
+    color: #ffffff; font-weight: 600;
+  }
+  .swatch {
+    width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0;
+    border: 1px solid rgba(255,255,255,0.4);
+  }
+
+  .info-card {
+    position: absolute; top: 64px; right: 8px;
+    width: clamp(165px, 28vw, 240px);
+    background: rgba(2, 16, 20, 0.88);
+    border: 1px solid #4fd1c5;
+    border-radius: 10px; padding: 8px 10px;
+    z-index: 10; backdrop-filter: blur(6px);
+    transition: opacity 0.2s;
+  }
+  .info-card h2 {
+    font-size: 12.5px; color: #4fd1c5; font-weight: 700; margin-bottom: 3px;
+  }
+  .info-card p {
+    font-size: 11px; line-height: 1.38; color: #dceef1;
+  }
+
+  .mech-bar {
+    position: absolute; bottom: 22px; left: 8px; right: 8px;
+    background: rgba(2, 16, 20, 0.88);
+    border: 1px solid rgba(79, 209, 197, 0.38);
+    border-radius: 10px; padding: 6px 10px;
+    display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: 6px;
+    z-index: 10; backdrop-filter: blur(6px);
+  }
+  .mech-controls { display: flex; align-items: center; gap: 4px; }
+  .mech-btn {
+    background: rgba(79, 209, 197, 0.16);
+    border: 1px solid rgba(79, 209, 197, 0.5);
+    color: #e2f1f4; border-radius: 6px;
+    padding: 4px 8px; font-size: 11px; font-weight: 600; cursor: pointer;
+  }
+  .mech-btn:hover, .mech-btn.active { background: #4fd1c5; color: #021014; }
+  .step-badge {
+    font-size: 10.5px; font-weight: 700; color: #4fd1c5;
+    padding: 2px 6px; background: rgba(79, 209, 197, 0.12); border-radius: 5px;
+  }
+  .mech-desc {
+    flex: 1; min-width: 180px; font-size: 11px; color: #d6ecef; line-height: 1.3;
+  }
+
+  .footer-note {
+    position: absolute; bottom: 4px; left: 0; right: 0;
+    text-align: center; font-size: 10px; color: rgba(180, 212, 219, 0.75);
+    pointer-events: none; z-index: 9;
+  }
+
+  @media (max-height: 430px) {
+    .parts-panel { max-height: calc(100% - 148px); top: 54px; }
+    .info-card { top: 54px; padding: 6px 8px; }
+    .mech-bar { bottom: 18px; padding: 4px 8px; }
+  }
+  @media (max-width: 540px) {
+    .parts-panel { width: 132px; }
+    .info-card { width: 155px; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="canvas-wrap"></div>
+
+  <div class="header">
+    <div class="title-box">
+      <h1>Kıkırdak dokusu</h1>
+      <p>Damarsız, esnek ve basınca dayanıklı özelleşmiş destek dokusu</p>
+    </div>
+    <div class="top-btns">
+      <button class="btn" id="btn-section" title="Kesit görünümünü aç/kapat">✂ Kesit</button>
+      <button class="btn" id="btn-reset" title="Kamerayı sıfırla">↺ Sıfırla</button>
+    </div>
+  </div>
+
+  <div class="parts-panel" id="parts-panel">
+    <div class="panel-title">Yapısal Parçalar</div>
+    <div id="parts-list"></div>
+  </div>
+
+  <div class="info-card" id="info-card">
+    <h2 id="info-title">Parça Seçin</h2>
+    <p id="info-desc">3B model üzerindeki herhangi bir yapıya dokunun veya sol listeden bir parça seçerek görevini inceleyin.</p>
+  </div>
+
+  <div class="mech-bar">
+    <div class="mech-controls">
+      <button class="mech-btn" id="btn-prev" title="Önceki adım">◀</button>
+      <button class="mech-btn active" id="btn-play" title="Oynat / Durdur">❚❚ Durdur</button>
+      <button class="mech-btn" id="btn-next" title="Sonraki adım">▶</button>
+      <span class="step-badge" id="step-badge">Adım 1/4</span>
+    </div>
+    <div class="mech-desc" id="mech-desc">1. Kıkırdak dokusu kan damarı içermez; besin ve O₂ perikondriyumdaki kılcallardan matriksi geçerek difüzyonla ulaşır.</div>
+  </div>
+
+  <div class="footer-note">Temsilî model, ölçekli değil</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function() {
+  const wrap = document.getElementById('canvas-wrap');
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x021014);
+  scene.fog = new THREE.FogExp2(0x021014, 0.028);
+
+  const camera = new THREE.PerspectiveCamera(42, wrap.clientWidth / Math.max(wrap.clientHeight, 380), 0.1, 120);
+  const defaultCam = { theta: 0.62, phi: 1.05, radius: 10.0, target: new THREE.Vector3(0, 0, 0) };
+  let camState = { theta: defaultCam.theta, phi: defaultCam.phi, radius: defaultCam.radius, target: defaultCam.target.clone() };
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setSize(wrap.clientWidth, Math.max(wrap.clientHeight, 380));
+  renderer.localClippingEnabled = true;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  wrap.appendChild(renderer.domElement);
+
+  const hemiLight = new THREE.HemisphereLight(0x88e5dc, 0x092229, 0.72);
+  scene.add(hemiLight);
+
+  const keyLight = new THREE.DirectionalLight(0xffffff, 1.05);
+  keyLight.position.set(8, 12, 9);
+  scene.add(keyLight);
+
+  const fillLight = new THREE.DirectionalLight(0x4fd1c5, 0.45);
+  fillLight.position.set(-9, 4, 6);
+  scene.add(fillLight);
+
+  const rimLight = new THREE.DirectionalLight(0x90cdf4, 0.42);
+  rimLight.position.set(0, -7, -10);
+  scene.add(rimLight);
+
+  const clipPlane = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0.0);
+  let sectionActive = false;
+
+  const partRegistry = [];
+  const interactiveMeshes = [];
+  let selectedPartId = null;
+
+  function registerPart(id, name, colorHex, desc, meshes, onSectionFn) {
+    partRegistry.push({ id, name, colorHex, desc, meshes, onSectionFn });
+    meshes.forEach(m => {
+      m.userData.partId = id;
+      interactiveMeshes.push(m);
+    });
+  }
+
+  function makeMat(color, opts = {}) {
+    return new THREE.MeshStandardMaterial({
+      color: color,
+      roughness: opts.roughness !== undefined ? opts.roughness : 0.42,
+      metalness: opts.metalness !== undefined ? opts.metalness : 0.06,
+      transparent: !!opts.transparent,
+      opacity: opts.opacity !== undefined ? opts.opacity : 1.0,
+      side: opts.doubleSide ? THREE.DoubleSide : THREE.FrontSide,
+      emissive: new THREE.Color(opts.emissive || 0x000000),
+      emissiveIntensity: opts.emissiveIntensity || 0.0,
+      clippingPlanes: opts.noClip ? [] : (sectionActive ? [clipPlane] : []),
+      clipShadows: true
+    });
+  }
+
+  function displaceGeometry(geo, amp, freq) {
+    const pos = geo.attributes.position;
+    const v = new THREE.Vector3();
+    for (let i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i);
+      const n = Math.sin(v.x * freq + v.y * 1.7) * Math.cos(v.z * freq - v.x * 1.3) * amp;
+      v.addScaledVector(v.clone().normalize(), n);
+      pos.setXYZ(i, v.x, v.y, v.z);
+    }
+    geo.computeVertexNormals();
+    return geo;
+  }
+
+  function createArrowMesh(color) {
+    const g = new THREE.Group();
+    const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.42, 10), makeMat(color, { emissive: color, emissiveIntensity: 0.45, noClip: true }));
+    shaft.rotation.z = -Math.PI / 2;
+    const head = new THREE.Mesh(new THREE.ConeGeometry(0.095, 0.22, 12), makeMat(color, { emissive: color, emissiveIntensity: 0.55, noClip: true }));
+    head.rotation.z = -Math.PI / 2;
+    head.position.x = 0.28;
+    g.add(shaft, head);
+    return g;
+  }
+
+  const rootGroup = new THREE.Group();
+  scene.add(rootGroup);
+
+  const steps = ["1. Kıkırdak dokusu kan damarı içermez; besin ve O₂ perikondriyumdaki kılcallardan matriksi geçerek difüzyonla ulaşır.", "2. Kondroblastlar matriks içine kollajen ve proteoglikan salgılayarak lakün boşlukları içinde kondrositlere dönüşür.", "3. Proteoglikan agregatlarının negatif yükleri su moleküllerini tutarak dokuya yüksek sıkışma direnci (turgor) verir.", "4. Mekanik yük altında su geçici olarak yer değiştirir, yük kalkınca matriks yeniden su çekerek eski biçimine döner."];
+  let currentStep = 0;
+  let playing = true;
+  let stepTimer = 0;
+
+  
+  // 1. Perikondriyum (Dış fibröz + iç kondrojenik tabaka)
+  const periOuterGeo = displaceGeometry(new THREE.BoxGeometry(5.4, 0.42, 3.8, 16, 4, 12), 0.06, 1.8);
+  const periOuter = new THREE.Mesh(periOuterGeo, makeMat(0xf472b6, { roughness: 0.42 }));
+  periOuter.position.set(0, 1.48, 0);
+
+  const periInnerGeo = displaceGeometry(new THREE.BoxGeometry(5.3, 0.32, 3.7, 16, 4, 12), 0.05, 1.8);
+  const periInner = new THREE.Mesh(periInnerGeo, makeMat(0xfb7185, { transparent: true, opacity: 0.85 }));
+  periInner.position.set(0, 1.14, 0);
+  rootGroup.add(periOuter, periInner);
+  registerPart('perikondriyum', 'Perikondriyum (Kıkırdak Zarı)', '#f472b6', 'Kıkırdağı dıştan saran sıkı bağ dokusu kılıfıdır; kan damarları taşır ve iç katmanındaki kondroblastlarla kıkırdak büyümesini sağlar.', [periOuter, periInner]);
+
+  // 2. Perikondriyum İçindeki Besleyici Kan Damarı
+  const vesselCurve = new THREE.CatmullRomCurve3([
+    new THREE.Vector3(-2.6, 1.52, 0.8),
+    new THREE.Vector3(-0.8, 1.55, 0.55),
+    new THREE.Vector3(0.9, 1.50, 0.75),
+    new THREE.Vector3(2.6, 1.54, 0.6)
+  ]);
+  const vesselMesh = new THREE.Mesh(new THREE.TubeGeometry(vesselCurve, 30, 0.14, 14, false), makeMat(0xef4444, { roughness: 0.3 }));
+  rootGroup.add(vesselMesh);
+  registerPart('damar', 'Perikondriyum Kan Damarları', '#ef4444', 'Kıkırdak matriksinin kendisi damarsız olduğu için dokunun beslenmesi perikondriyumdaki bu damarlardan difüzyonla gerçekleşir.', [vesselMesh]);
+
+  // 3. Kondrin (Kıkırdak Ara Maddesi / Matriks)
+  const matrixGeo = displaceGeometry(new THREE.BoxGeometry(5.2, 2.3, 3.6, 16, 10, 12), 0.08, 1.4);
+  const matrixMesh = new THREE.Mesh(matrixGeo, makeMat(0x2dd4bf, { transparent: true, opacity: 0.28, roughness: 0.22, doubleSide: true }));
+  matrixMesh.position.set(0, -0.15, 0);
+  rootGroup.add(matrixMesh);
+  registerPart('kondrin', 'Kondrin (Kıkırdak Matriksi)', '#2dd4bf', 'Kondroitin sülfat, hyaluronik asit ve kollajen liflerden oluşan jelimsi ara maddedir; su tutarak basınca karşı direnç sağlar.', [matrixMesh]);
+
+  // 4. Lakün Boşlukları ve İçindeki Kondrositler (İzogen gruplar)
+  const lacunaMeshes = [];
+  const chondroMeshes = [];
+  const chondroGroups = [];
+  const groupCoords = [
+    [-1.45, 0.15, 0.65], [0.25, 0.25, -0.55], [1.55, 0.05, 0.45],
+    [-1.15, -0.75, -0.45], [0.65, -0.72, 0.58]
+  ];
+  groupCoords.forEach(([gx, gy, gz], idx) => {
+    // Lakün (Kapsül boşluğu)
+    const lacGeo = displaceGeometry(new THREE.SphereGeometry(0.48, 22, 18), 0.04, 3.2 + idx);
+    lacGeo.scale(1.15, 0.85, 1.0);
+    const lac = new THREE.Mesh(lacGeo, makeMat(0x38bdf8, { transparent: true, opacity: 0.34, doubleSide: true }));
+    lac.position.set(gx, gy, gz);
+    rootGroup.add(lac);
+    lacunaMeshes.push(lac);
+
+    // İkili/Üçlü Kondrosit Hücreleri
+    const offsets = [[-0.14, 0.04, 0], [0.15, -0.04, 0.05]];
+    offsets.forEach(([ox, oy, oz]) => {
+      const cell = new THREE.Mesh(new THREE.SphereGeometry(0.18, 16, 14), makeMat(0xfbbf24, { roughness: 0.32 }));
+      cell.scale.set(0.9, 1.1, 0.95);
+      cell.position.set(gx + ox, gy + oy, gz + oz);
+      const nuc = new THREE.Mesh(new THREE.SphereGeometry(0.075, 12, 10), makeMat(0x78350f));
+      nuc.position.copy(cell.position);
+      rootGroup.add(cell, nuc);
+      chondroMeshes.push(cell, nuc);
+      chondroGroups.push({ cell, nuc, baseY: gy + oy });
+    });
+  });
+  registerPart('lakun', 'Lakün (Hücre Kapsülü)', '#38bdf8', 'Kıkırdak ara maddesi içinde yer alan ve kondrositlerin içinde bulunduğu sıvı dolu mikro boşluklardır.', lacunaMeshes);
+  registerPart('kondrosit', 'Kondrosit Hücreleri', '#fbbf24', 'Lakünlerin içinde tekli, ikili veya dörtlü (izogen) gruplar hâlinde bulunan olgun kıkırdak hücreleridir; matriksi yeniler.', chondroMeshes);
+
+  // Difüzyon molekülleri ve mekanik yük okları
+  const diffDots = [];
+  for (let i = 0; i < 12; i++) {
+    const d = new THREE.Mesh(new THREE.SphereGeometry(0.05, 10, 10), makeMat(0x7dd3fc, { emissive: 0x0284c7, emissiveIntensity: 0.65, noClip: true }));
+    rootGroup.add(d);
+    diffDots.push({ mesh: d, phase: i / 12, x: -2.0 + (i % 6) * 0.8, z: (i % 2 === 0 ? 0.55 : -0.45) });
+  }
+  const loadArrow1 = createArrowMesh(0xfbbf24);
+  loadArrow1.rotation.z = -Math.PI / 2;
+  const loadArrow2 = createArrowMesh(0xfbbf24);
+  loadArrow2.rotation.z = -Math.PI / 2;
+  rootGroup.add(loadArrow1, loadArrow2);
+
+  function updateMechanism(t, dt, step) {
+    const compress = (step === 2 || step === 3) ? (0.5 + 0.5 * Math.sin(t * 3.0)) : 0;
+    rootGroup.scale.y = 1 - compress * 0.08;
+    rootGroup.scale.x = 1 + compress * 0.03;
+
+    loadArrow1.visible = (step === 2 || step === 3);
+    loadArrow2.visible = (step === 2 || step === 3);
+    loadArrow1.position.set(-1.1, 2.05 - compress * 0.28, 0.3);
+    loadArrow2.position.set(1.1, 2.05 - compress * 0.28, -0.3);
+
+    diffDots.forEach(item => {
+      const p = (t * 0.36 + item.phase) % 1;
+      if (step === 0) {
+        // Perikondriyumdan aşağıya difüzyon
+        item.mesh.material.color.setHex(0x38bdf8);
+        item.mesh.position.set(item.x, 1.45 - p * 2.35, item.z);
+      } else if (step === 1) {
+        // Kondrositlerden matriks salgılanması
+        item.mesh.material.color.setHex(0x34d399);
+        const ang = p * Math.PI * 2;
+        item.mesh.position.set(0.25 + Math.cos(ang) * (0.25 + p * 0.6), 0.25 + Math.sin(ang) * 0.4, -0.55);
+      } else {
+        // Su moleküllerinin sıkışma ve geri dönüş hareketi
+        item.mesh.material.color.setHex(0x22d3ee);
+        item.mesh.position.set(item.x + Math.sin(t * 3.0) * 0.25, -0.2 + Math.cos(item.phase * 6) * 0.65, item.z);
+      }
+    });
+  }
+
+
+  const partsListEl = document.getElementById('parts-list');
+  partRegistry.forEach(p => {
+    const div = document.createElement('div');
+    div.className = 'part-item';
+    div.dataset.id = p.id;
+    div.innerHTML = `<span class="swatch" style="background:${p.colorHex}"></span><span>${p.name}</span>`;
+    div.addEventListener('click', () => selectPart(p.id));
+    partsListEl.appendChild(div);
+  });
+
+  function selectPart(id) {
+    selectedPartId = id;
+    document.querySelectorAll('.part-item').forEach(el => {
+      el.classList.toggle('selected', el.dataset.id === id);
+    });
+    partRegistry.forEach(p => {
+      const isSel = p.id === id;
+      p.meshes.forEach(m => {
+        if (m.material && m.material.emissive) {
+          if (isSel) {
+            m.material.emissive.set(0x4fd1c5);
+            m.material.emissiveIntensity = 0.42;
+          } else {
+            m.material.emissive.setHex(m.userData.baseEmissive || 0x000000);
+            m.material.emissiveIntensity = m.userData.baseEmissiveInt || 0.0;
+          }
+        }
+      });
+    });
+    const found = partRegistry.find(p => p.id === id);
+    if (found) {
+      document.getElementById('info-title').textContent = found.name;
+      document.getElementById('info-desc').textContent = found.desc;
+    }
+  }
+
+  const btnSection = document.getElementById('btn-section');
+  btnSection.addEventListener('click', () => {
+    sectionActive = !sectionActive;
+    btnSection.classList.toggle('active', sectionActive);
+    rootGroup.traverse(obj => {
+      if (obj.isMesh && obj.material && !obj.userData.noClip) {
+        obj.material.clippingPlanes = sectionActive ? [clipPlane] : [];
+        obj.material.needsUpdate = true;
+      }
+    });
+    partRegistry.forEach(p => { if (p.onSectionFn) p.onSectionFn(sectionActive); });
+  });
+
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    camState.theta = defaultCam.theta;
+    camState.phi = defaultCam.phi;
+    camState.radius = defaultCam.radius;
+    camState.target.copy(defaultCam.target);
+  });
+
+  function setStep(idx) {
+    currentStep = (idx + steps.length) % steps.length;
+    stepTimer = 0;
+    document.getElementById('step-badge').textContent = `Adım ${currentStep + 1}/${steps.length}`;
+    document.getElementById('mech-desc').textContent = steps[currentStep];
+  }
+  const btnPlay = document.getElementById('btn-play');
+  btnPlay.addEventListener('click', () => {
+    playing = !playing;
+    btnPlay.textContent = playing ? '❚❚ Durdur' : '▶ Oynat';
+    btnPlay.classList.toggle('active', playing);
+  });
+  document.getElementById('btn-prev').addEventListener('click', () => setStep(currentStep - 1));
+  document.getElementById('btn-next').addEventListener('click', () => setStep(currentStep + 1));
+
+  function updateCamera() {
+    camState.phi = Math.max(0.22, Math.min(Math.PI - 0.22, camState.phi));
+    camState.radius = Math.max(3.5, Math.min(22, camState.radius));
+    camera.position.x = camState.target.x + camState.radius * Math.sin(camState.phi) * Math.cos(camState.theta);
+    camera.position.y = camState.target.y + camState.radius * Math.cos(camState.phi);
+    camera.position.z = camState.target.z + camState.radius * Math.sin(camState.phi) * Math.sin(camState.theta);
+    camera.lookAt(camState.target);
+  }
+  updateCamera();
+
+  const raycaster = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let pointers = new Map();
+  let prevPinchDist = 0;
+  let downPos = { x: 0, y: 0 };
+  let moved = false;
+
+  function pickAt(clientX, clientY) {
+    const rect = renderer.domElement.getBoundingClientRect();
+    pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+    pointer.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+    raycaster.setFromCamera(pointer, camera);
+    const hits = raycaster.intersectObjects(interactiveMeshes, false);
+    for (let i = 0; i < hits.length; i++) {
+      if (sectionActive && hits[i].point.x > 0.02 && !hits[i].object.userData.noClip) continue;
+      if (hits[i].object.userData.partId) {
+        selectPart(hits[i].object.userData.partId);
+        return;
+      }
+    }
+  }
+
+  wrap.addEventListener('pointerdown', e => {
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    downPos = { x: e.clientX, y: e.clientY };
+    moved = false;
+    if (pointers.size === 2) {
+      const pts = Array.from(pointers.values());
+      prevPinchDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+    }
+  });
+
+  wrap.addEventListener('pointermove', e => {
+    if (!pointers.has(e.pointerId)) return;
+    const prev = pointers.get(e.pointerId);
+    const dx = e.clientX - prev.x;
+    const dy = e.clientY - prev.y;
+    if (Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y) > 5) moved = true;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    if (pointers.size === 1) {
+      camState.theta -= dx * 0.0075;
+      camState.phi -= dy * 0.0075;
+      updateCamera();
+    } else if (pointers.size === 2) {
+      const pts = Array.from(activePointersArray(pointers));
+      const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      if (prevPinchDist > 0) {
+        camState.radius *= (prevPinchDist / Math.max(dist, 1));
+        updateCamera();
+      }
+      prevPinchDist = dist;
+    }
+  });
+
+  function activePointersArray(map) { return Array.from(map.values()); }
+
+  function onPointerEnd(e) {
+    if (pointers.size === 1 && !moved) {
+      pickAt(e.clientX, e.clientY);
+    }
+    pointers.delete(e.pointerId);
+    if (pointers.size < 2) prevPinchDist = 0;
+  }
+  wrap.addEventListener('pointerup', onPointerEnd);
+  wrap.addEventListener('pointercancel', onPointerEnd);
+
+  wrap.addEventListener('wheel', e => {
+    e.preventDefault();
+    camState.radius += e.deltaY * 0.008;
+    updateCamera();
+  }, { passive: false });
+
+  window.addEventListener('resize', () => {
+    const w = wrap.clientWidth;
+    const h = Math.max(wrap.clientHeight, 380);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  });
+
+  const clock = new THREE.Clock();
+  function animate() {
+    requestAnimationFrame(animate);
+    const dt = Math.min(clock.getDelta(), 0.05);
+    const elapsed = clock.elapsedTime;
+    if (playing) {
+      stepTimer += dt;
+      if (stepTimer >= 4.2) setStep(currentStep + 1);
+    }
+    if (typeof updateMechanism === 'function') {
+      updateMechanism(elapsed, dt, currentStep, playing);
+    }
+    renderer.render(scene, camera);
+  }
+  if (partRegistry.length > 0) selectPart(partRegistry[0].id);
+  animate();
+})();
+</script>
+</body>
+</html>
