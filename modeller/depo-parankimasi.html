@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Depo Parankiması 3B Biyoloji Modeli</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html, body {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    overflow: hidden;
+    background-color: #070d1d;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #f1f5f9;
+  }
+  #canvas-container {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+  }
+  #ui-header {
+    position: fixed;
+    top: 10px;
+    left: 12px;
+    right: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    pointer-events: none;
+    z-index: 10;
+    gap: 8px;
+  }
+  .title-box {
+    background: rgba(11, 20, 44, 0.84);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 10px;
+    padding: 7px 11px;
+    backdrop-filter: blur(6px);
+    max-width: 68%;
+  }
+  .title-box h1 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #38bdf8;
+    letter-spacing: 0.2px;
+    line-height: 1.2;
+  }
+  .title-box p {
+    font-size: 11px;
+    color: #cbd5e1;
+    margin-top: 2px;
+    line-height: 1.25;
+  }
+  .controls-box {
+    display: flex;
+    gap: 6px;
+    pointer-events: auto;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .btn {
+    background: rgba(15, 29, 64, 0.9);
+    color: #e2e8f0;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .btn:hover, .btn:active {
+    background: rgba(56, 189, 248, 0.25);
+    border-color: #38bdf8;
+  }
+  #info-card {
+    position: fixed;
+    bottom: 34px;
+    left: 12px;
+    right: 12px;
+    max-width: 440px;
+    margin: 0 auto;
+    background: rgba(11, 20, 44, 0.92);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    border-radius: 12px;
+    padding: 10px 13px;
+    backdrop-filter: blur(8px);
+    z-index: 15;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    transition: opacity 0.2s, transform 0.2s;
+  }
+  #info-card.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+  }
+  .info-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .info-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  #part-swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+  }
+  #part-name {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #f8fafc;
+  }
+  #close-info {
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 2px 5px;
+  }
+  #part-desc {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #cbd5e1;
+  }
+  #footer-note {
+    position: fixed;
+    bottom: 8px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 11px;
+    color: rgba(203, 213, 225, 0.72);
+    pointer-events: none;
+    z-index: 10;
+    letter-spacing: 0.2px;
+  }
+  @media (max-height: 430px) {
+    #ui-header {
+      top: 6px;
+      left: 8px;
+      right: 8px;
+    }
+    .title-box {
+      padding: 5px 8px;
+    }
+    .title-box h1 {
+      font-size: 12.5px;
+    }
+    .title-box p {
+      font-size: 10px;
+    }
+    .btn {
+      padding: 4px 8px;
+      font-size: 10px;
+    }
+    #info-card {
+      bottom: 26px;
+      padding: 7px 10px;
+    }
+    #part-name {
+      font-size: 12px;
+    }
+    #part-desc {
+      font-size: 11px;
+    }
+    #footer-note {
+      bottom: 4px;
+      font-size: 10px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div id="canvas-container"></div>
+
+<div id="ui-header">
+  <div class="title-box">
+    <h1>Depo Parankiması (Temel Doku)</h1>
+    <p>Döndürmek için sürükleyin, yakınlaştırın ve parçalara dokunun.</p>
+  </div>
+  <div class="controls-box">
+    <button class="btn" id="btn-explode">Kesit Aç / Kapat</button>
+    <button class="btn" id="btn-reset">Sıfırla</button>
+  </div>
+</div>
+
+<div id="info-card">
+  <div class="info-top">
+    <div class="info-title-wrap">
+      <span id="part-swatch" style="background:#38bdf8;"></span>
+      <span id="part-name">Depo Parankiması Hücresi</span>
+    </div>
+    <button id="close-info" aria-label="Kapat">×</button>
+  </div>
+  <p id="part-desc">Kök, gövde, tohum ve meyvelerde nişasta, protein, yağ ve su depolayan canlı, ince çeperli parankima dokusudur. İncelemek için bir yapıya dokunun.</p>
+</div>
+
+<div id="footer-note">Temsilî model, ölçekli değil</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function() {
+  const container = document.getElementById('canvas-container');
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x070d1d);
+  scene.fog = new THREE.FogExp2(0x070d1d, 0.022);
+
+  const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 100);
+  camera.position.set(0, 4.4, 8.8);
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  container.appendChild(renderer.domElement);
+
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.07;
+  controls.minDistance = 4.2;
+  controls.maxDistance = 16;
+  controls.maxPolarAngle = Math.PI * 0.85;
+  controls.target.set(0, 0.2, 0);
+
+  const ambientLight = new THREE.AmbientLight(0xdbeafe, 0.65);
+  scene.add(ambientLight);
+
+  const dirLight = new THREE.DirectionalLight(0xffffff, 0.95);
+  dirLight.position.set(6, 10, 7);
+  dirLight.castShadow = true;
+  scene.add(dirLight);
+
+  const rimLight = new THREE.DirectionalLight(0x38bdf8, 0.45);
+  rimLight.position.set(-7, -3, -6);
+  scene.add(rimLight);
+
+  const partData = {
+    cellWall: {
+      name: 'İnce Selüloz Çeper (Hücre Duvarı)',
+      color: '#4ade80',
+      desc: 'Bitki hücresine şekil veren, mekanik destek sağlayan ve madde geçişine izin veren esnek, ince birincil hücre duvarıdır.'
+    },
+    middleLamella: {
+      name: 'Orta Lamel (Pektin Tabakası)',
+      color: '#a3e635',
+      desc: 'Komşu depo parankiması hücrelerini birbirine yapıştıran, pektince zengin ince ara tabakadır.'
+    },
+    intercellularSpace: {
+      name: 'Hücreler Arası Boşluk',
+      color: '#38bdf8',
+      desc: 'Çok yüzlü parankima hücrelerinin köşe birleşimlerinde yer alan; gaz alışverişini (O₂ ve CO₂) sağlayan hava kanallarıdır.'
+    },
+    cytoplasm: {
+      name: 'Sitoplazma (Çeper Kenarında)',
+      color: '#2dd4bf',
+      desc: 'Merkezî kofulun ve depo taneciklerinin büyüklüğü nedeniyle hücre çeperine doğru ince bir tabaka hâlinde itilmiş canlı sıvıdır.'
+    },
+    vacuole: {
+      name: 'Büyük Merkezî Koful',
+      color: '#60a5fa',
+      desc: 'Su, suda çözünen şekerler, organik asitler ve yedek besin maddelerini depolayarak hücreye turgor basıncı kazandıran geniş kesedir.'
+    },
+    nucleus: {
+      name: 'Hücre Çekirdeği',
+      color: '#c084fc',
+      desc: 'Hücrenin metabolik faaliyetlerini, enzim sentezini ve besin depolama süreçlerini yöneten kalıtım merkezidir.'
+    },
+    amyloplast: {
+      name: 'Amiloplast (Nişasta Taneciği)',
+      color: '#fbbf24',
+      desc: 'Patates yumrusu, tahıl tohumu ve köklerde glikozun nişasta hâlinde yoğun olarak depolandığı renksiz lökoplast organelidir.'
+    },
+    oleosome: {
+      name: 'Oleozom (Yağ Damlacığı)',
+      color: '#fb923c',
+      desc: 'Ayçiçeği, zeytin ve ceviz gibi yağlı tohum ve meyvelerde enerji kaynağı olarak trigliserit (yağ) depolayan küresel yapılardır.'
+    },
+    aleurone: {
+      name: 'Aleuron Taneciği (Protein Deposu)',
+      color: '#f43f5e',
+      desc: 'Baklagil ve tahıl tohumlarının depo parankimasında çimlenme sırasında kullanılmak üzere yedek protein depolayan cisimciklerdir.'
+    },
+    plasmodesmata: {
+      name: 'Plazmodezma Geçitleri',
+      color: '#e879f9',
+      desc: 'Hücre çeperindeki mikroskobik kanallardan geçerek komşu parankima hücrelerinin sitoplazmalarını birbirine bağlayan köprülerdir.'
+    }
+  };
+
+  const interactiveMeshes = [];
+  const tissueGroup = new THREE.Group();
+  scene.add(tissueGroup);
+
+  function registerPart(mesh, key) {
+    mesh.userData.partKey = key;
+    interactiveMeshes.push(mesh);
+    return mesh;
+  }
+
+  function createHexWallGeometry(radius, height, thickness) {
+    const outerShape = new THREE.Shape();
+    for (let i = 0; i < 6; i++) {
+      const a = (Math.PI / 3) * i + Math.PI / 6;
+      const x = Math.cos(a) * radius;
+      const y = Math.sin(a) * radius;
+      if (i === 0) outerShape.moveTo(x, y);
+      else outerShape.lineTo(x, y);
+    }
+    outerShape.closePath();
+
+    const innerHole = new THREE.Path();
+    const innerR = radius - thickness;
+    for (let i = 0; i < 6; i++) {
+      const a = (Math.PI / 3) * i + Math.PI / 6;
+      const x = Math.cos(a) * innerR;
+      const y = Math.sin(a) * innerR;
+      if (i === 0) innerHole.moveTo(x, y);
+      else innerHole.lineTo(x, y);
+    }
+    innerHole.closePath();
+    outerShape.holes.push(innerHole);
+
+    const extrudeSettings = {
+      depth: height,
+      bevelEnabled: true,
+      bevelSegments: 2,
+      steps: 1,
+      bevelSize: 0.03,
+      bevelThickness: 0.03
+    };
+    const geom = new THREE.ExtrudeGeometry(outerShape, extrudeSettings);
+    geom.rotateX(-Math.PI / 2);
+    geom.translate(0, -height / 2, 0);
+    return geom;
+  }
+
+  function createHexSolidGeometry(radius, height) {
+    const shape = new THREE.Shape();
+    for (let i = 0; i < 6; i++) {
+      const a = (Math.PI / 3) * i + Math.PI / 6;
+      const x = Math.cos(a) * radius;
+      const y = Math.sin(a) * radius;
+      if (i === 0) shape.moveTo(x, y);
+      else shape.lineTo(x, y);
+    }
+    shape.closePath();
+    const geom = new THREE.ExtrudeGeometry(shape, { depth: height, bevelEnabled: false });
+    geom.rotateX(-Math.PI / 2);
+    geom.translate(0, -height / 2, 0);
+    return geom;
+  }
+
+  const R = 1.65;
+  const H = 1.95;
+  const dx = Math.sqrt(3) * R + 0.06;
+  const dz = 1.5 * R + 0.05;
+
+  const cellCoords = [
+    { x: 0, z: 0, main: true },
+    { x: dx, z: 0, main: false },
+    { x: -dx, z: 0, main: false },
+    { x: dx * 0.5, z: dz, main: false },
+    { x: -dx * 0.5, z: dz, main: false },
+    { x: dx * 0.5, z: -dz, main: false },
+    { x: -dx * 0.5, z: -dz, main: false }
+  ];
+
+  const mainCellGroup = new THREE.Group();
+  tissueGroup.add(mainCellGroup);
+
+  const neighborGroups = [];
+
+  cellCoords.forEach((coord, idx) => {
+    const cellContainer = new THREE.Group();
+    cellContainer.position.set(coord.x, 0, coord.z);
+    cellContainer.userData.basePos = new THREE.Vector3(coord.x, 0, coord.z);
+
+    if (coord.main) {
+      mainCellGroup.add(cellContainer);
+    } else {
+      tissueGroup.add(cellContainer);
+      neighborGroups.push(cellContainer);
+    }
+
+    const lamellaMat = new THREE.MeshStandardMaterial({
+      color: 0xa3e635,
+      roughness: 0.5,
+      metalness: 0.05
+    });
+    const lamellaMesh = new THREE.Mesh(createHexWallGeometry(R + 0.025, H + 0.02, 0.03), lamellaMat);
+    registerPart(lamellaMesh, 'middleLamella');
+    cellContainer.add(lamellaMesh);
+
+    const wallMat = new THREE.MeshStandardMaterial({
+      color: 0x22c55e,
+      roughness: 0.45,
+      metalness: 0.05
+    });
+    const wallMesh = new THREE.Mesh(createHexWallGeometry(R, H, 0.11), wallMat);
+    wallMesh.castShadow = true;
+    wallMesh.receiveShadow = true;
+    registerPart(wallMesh, 'cellWall');
+    cellContainer.add(wallMesh);
+
+    const floorMesh = new THREE.Mesh(
+      createHexSolidGeometry(R - 0.04, 0.08),
+      new THREE.MeshStandardMaterial({ color: 0x16a34a, roughness: 0.6 })
+    );
+    floorMesh.position.y = -H / 2 + 0.04;
+    registerPart(floorMesh, 'cellWall');
+    cellContainer.add(floorMesh);
+
+    const cytoMat = new THREE.MeshStandardMaterial({
+      color: 0x14b8a6,
+      transparent: true,
+      opacity: 0.52,
+      roughness: 0.35
+    });
+    const cytoMesh = new THREE.Mesh(createHexSolidGeometry(R - 0.12, H - 0.18), cytoMat);
+    cytoMesh.position.y = -0.04;
+    registerPart(cytoMesh, 'cytoplasm');
+    cellContainer.add(cytoMesh);
+
+    const vacuoleGeom = new THREE.SphereGeometry(coord.main ? 0.88 : 0.82, 28, 22);
+    vacuoleGeom.scale(1.12, 0.85, 1.05);
+    const vacuoleMat = new THREE.MeshPhysicalMaterial({
+      color: 0x3b82f6,
+      transparent: true,
+      opacity: 0.58,
+      roughness: 0.15,
+      metalness: 0.0,
+      clearcoat: 0.8
+    });
+    const vacuoleMesh = new THREE.Mesh(vacuoleGeom, vacuoleMat);
+    vacuoleMesh.position.set(coord.main ? -0.18 : 0.1, 0.02, -0.12);
+    registerPart(vacuoleMesh, 'vacuole');
+    cellContainer.add(vacuoleMesh);
+
+    const nucGeom = new THREE.SphereGeometry(0.26, 20, 16);
+    nucGeom.scale(1.15, 0.82, 0.9);
+    const nucMat = new THREE.MeshStandardMaterial({
+      color: 0xa855f7,
+      roughness: 0.35
+    });
+    const nucMesh = new THREE.Mesh(nucGeom, nucMat);
+    const angleN = idx * 1.1 + 0.6;
+    nucMesh.position.set(Math.cos(angleN) * 1.08, 0.25, Math.sin(angleN) * 1.08);
+    registerPart(nucMesh, 'nucleus');
+    cellContainer.add(nucMesh);
+
+    const starchPositions = coord.main
+      ? [
+          [0.65, 0.22, 0.55, 0.28],
+          [0.88, -0.18, 0.15, 0.25],
+          [0.42, -0.32, 0.85, 0.26],
+          [-0.75, 0.28, 0.68, 0.24],
+          [0.15, 0.36, 0.92, 0.22],
+          [0.95, 0.32, -0.35, 0.23]
+        ]
+      : [
+          [0.62, 0.18, 0.48, 0.24],
+          [-0.65, -0.15, 0.52, 0.23],
+          [0.25, 0.25, -0.78, 0.25],
+          [-0.55, 0.22, -0.62, 0.22]
+        ];
+
+    starchPositions.forEach((sp, sIdx) => {
+      const sGeom = new THREE.SphereGeometry(sp[3], 18, 14);
+      sGeom.scale(1.22, 0.86, 0.95);
+      const sMat = new THREE.MeshStandardMaterial({
+        color: 0xfbbf24,
+        roughness: 0.38,
+        metalness: 0.05
+      });
+      const sMesh = new THREE.Mesh(sGeom, sMat);
+      sMesh.position.set(sp[0], sp[1], sp[2]);
+      sMesh.rotation.set(sIdx * 0.5, sIdx * 0.8, 0.3);
+      registerPart(sMesh, 'amyloplast');
+      cellContainer.add(sMesh);
+    });
+
+    const oilPositions = coord.main
+      ? [
+          [-0.92, -0.25, -0.45, 0.16],
+          [-0.62, 0.38, -0.82, 0.15],
+          [0.35, 0.45, -0.88, 0.14],
+          [-0.98, 0.12, 0.18, 0.15]
+        ]
+      : [
+          [0.82, -0.22, -0.42, 0.14],
+          [-0.85, 0.25, 0.12, 0.14]
+        ];
+
+    oilPositions.forEach((op) => {
+      const oGeom = new THREE.SphereGeometry(op[3], 16, 14);
+      const oMat = new THREE.MeshPhysicalMaterial({
+        color: 0xf97316,
+        roughness: 0.15,
+        clearcoat: 0.9
+      });
+      const oMesh = new THREE.Mesh(oGeom, oMat);
+      oMesh.position.set(op[0], op[1], op[2]);
+      registerPart(oMesh, 'oleosome');
+      cellContainer.add(oMesh);
+    });
+
+    const proteinPositions = coord.main
+      ? [
+          [0.72, -0.35, -0.65],
+          [-0.32, -0.38, 0.98],
+          [0.98, 0.05, 0.58]
+        ]
+      : [
+          [-0.35, -0.32, 0.88],
+          [0.75, 0.28, 0.62]
+        ];
+
+    proteinPositions.forEach((pp, pIdx) => {
+      const pGeom = new THREE.DodecahedronGeometry(0.14, 0);
+      const pMat = new THREE.MeshStandardMaterial({
+        color: 0xf43f5e,
+        roughness: 0.4
+      });
+      const pMesh = new THREE.Mesh(pGeom, pMat);
+      pMesh.position.set(pp[0], pp[1], pp[2]);
+      pMesh.rotation.set(pIdx, pIdx * 0.7, 0);
+      registerPart(pMesh, 'aleurone');
+      cellContainer.add(pMesh);
+    });
+  });
+
+  const spaceAngles = [0, 1, 2, 3, 4, 5];
+  spaceAngles.forEach((i) => {
+    const a = (Math.PI / 3) * i + Math.PI / 6;
+    const dist = R + 0.03;
+    const spaceGeom = new THREE.CylinderGeometry(0.14, 0.14, H - 0.1, 12);
+    const spaceMat = new THREE.MeshStandardMaterial({
+      color: 0x38bdf8,
+      transparent: true,
+      opacity: 0.5,
+      emissive: 0x0284c7,
+      emissiveIntensity: 0.35
+    });
+    const spaceMesh = new THREE.Mesh(spaceGeom, spaceMat);
+    spaceMesh.position.set(Math.cos(a) * dist, 0, Math.sin(a) * dist);
+    registerPart(spaceMesh, 'intercellularSpace');
+    tissueGroup.add(spaceMesh);
+  });
+
+  for (let i = 0; i < 6; i++) {
+    const a = (Math.PI / 3) * i;
+    const dist = dx * 0.5;
+    [-0.25, 0.25].forEach((yOff) => {
+      const plasmoGeom = new THREE.CylinderGeometry(0.035, 0.035, 0.34, 10);
+      plasmoGeom.rotateZ(Math.PI / 2);
+      const plasmoMat = new THREE.MeshStandardMaterial({
+        color: 0xe879f9,
+        emissive: 0xa21caf,
+        emissiveIntensity: 0.4
+      });
+      const plasmoMesh = new THREE.Mesh(plasmoGeom, plasmoMat);
+      plasmoMesh.position.set(Math.cos(a) * dist, yOff, Math.sin(a) * dist);
+      plasmoMesh.rotation.y = -a;
+      registerPart(plasmoMesh, 'plasmodesmata');
+      tissueGroup.add(plasmoMesh);
+    });
+  }
+
+  let isExploded = false;
+  let explodeProgress = 0;
+
+  const btnExplode = document.getElementById('btn-explode');
+  const btnReset = document.getElementById('btn-reset');
+  const infoCard = document.getElementById('info-card');
+  const partNameEl = document.getElementById('part-name');
+  const partDescEl = document.getElementById('part-desc');
+  const partSwatchEl = document.getElementById('part-swatch');
+  const closeInfoBtn = document.getElementById('close-info');
+
+  btnExplode.addEventListener('click', () => {
+    isExploded = !isExploded;
+  });
+
+  btnReset.addEventListener('click', () => {
+    isExploded = false;
+    camera.position.set(0, 4.4, 8.8);
+    controls.target.set(0, 0.2, 0);
+    controls.update();
+    clearHighlight();
+    infoCard.classList.remove('hidden');
+    partSwatchEl.style.background = '#38bdf8';
+    partNameEl.textContent = 'Depo Parankiması Hücresi';
+    partDescEl.textContent = 'Kök, gövde, tohum ve meyvelerde nişasta, protein, yağ ve su depolayan canlı, ince çeperli parankima dokusudur. İncelemek için bir yapıya dokunun.';
+  });
+
+  closeInfoBtn.addEventListener('click', () => {
+    infoCard.classList.add('hidden');
+    clearHighlight();
+  });
+
+  let highlightedMeshes = [];
+
+  function clearHighlight() {
+    highlightedMeshes.forEach((m) => {
+      if (m.material && m.userData.origEmissive !== undefined) {
+        m.material.emissive.setHex(m.userData.origEmissive);
+        m.material.emissiveIntensity = m.userData.origEmissiveIntensity;
+      }
+    });
+    highlightedMeshes = [];
+  }
+
+  function selectPart(key) {
+    const data = partData[key];
+    if (!data) return;
+
+    clearHighlight();
+
+    interactiveMeshes.forEach((m) => {
+      if (m.userData.partKey === key && m.material && m.material.emissive) {
+        if (m.userData.origEmissive === undefined) {
+          m.userData.origEmissive = m.material.emissive.getHex();
+          m.userData.origEmissiveIntensity = m.material.emissiveIntensity || 0;
+        }
+        m.material.emissive.set(data.color);
+        m.material.emissiveIntensity = 0.45;
+        highlightedMeshes.push(m);
+      }
+    });
+
+    partSwatchEl.style.background = data.color;
+    partNameEl.textContent = data.name;
+    partDescEl.textContent = data.desc;
+    infoCard.classList.remove('hidden');
+  }
+
+  const raycaster = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let downPos = { x: 0, y: 0 };
+  let downTime = 0;
+
+  renderer.domElement.addEventListener('pointerdown', (e) => {
+    downPos.x = e.clientX;
+    downPos.y = e.clientY;
+    downTime = performance.now();
+  });
+
+  renderer.domElement.addEventListener('pointerup', (e) => {
+    const dist = Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y);
+    const dt = performance.now() - downTime;
+    if (dist < 8 && dt < 450) {
+      const rect = renderer.domElement.getBoundingClientRect();
+      pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+      raycaster.setFromCamera(pointer, camera);
+      const intersects = raycaster.intersectObjects(interactiveMeshes, false);
+      if (intersects.length > 0) {
+        const hitKey = intersects[0].object.userData.partKey;
+        selectPart(hitKey);
+      }
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+
+  const clock = new THREE.Clock();
+
+  function animate() {
+    requestAnimationFrame(animate);
+    const elapsed = clock.getElapsedTime();
+
+    const targetExplode = isExploded ? 1 : 0;
+    explodeProgress += (targetExplode - explodeProgress) * 0.08;
+
+    neighborGroups.forEach((grp) => {
+      const base = grp.userData.basePos;
+      const factor = 1 + explodeProgress * 0.48;
+      grp.position.set(base.x * factor, -explodeProgress * 0.28, base.z * factor);
+    });
+
+    mainCellGroup.position.y = explodeProgress * 0.25 + Math.sin(elapsed * 1.4) * 0.025;
+
+    controls.update();
+    renderer.render(scene, camera);
+  }
+
+  animate();
+})();
+</script>
+</body>
+</html>
