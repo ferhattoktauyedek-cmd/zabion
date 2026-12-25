@@ -620,9 +620,9 @@ let stop=()=>{};
 function open(){
  stop();
  M.innerHTML=`<div id="st"><h1>Model stüdyosu</h1>
- <h2>Model ara</h2><input id="aq" placeholder="Ör. mitokondri"><button data-a="ara">Ara</button>
+ <h2>Model ara</h2><input id="aq" placeholder="Ör. mitokondri"><button data-a="ara">Ara</button><button data-a="komut">Google’da HTML modeli oluştur</button>
  <label>Sketchfab API anahtarı (indirmek için; yalnızca bu cihazda saklanır)<input id="at" type="password" autocomplete="off"></label><ul id="al"></ul>
- <label class="sd">GLB, GLTF, OBJ, STL, PLY veya ZIP dosyası seçin ya da buraya sürükleyin. GLTF için .bin ve doku dosyalarını birlikte seçin.<input type="file" id="sf" multiple></label>
+ <label class="sd">HTML, GLB, GLTF, OBJ, STL, PLY veya ZIP dosyası seçin ya da buraya sürükleyin. GLTF için .bin ve doku dosyalarını birlikte seçin.<input type="file" id="sf" multiple></label>
  <p id="sm" role="status">BLEND ve FBX için: Blender’da açıp “glTF 2.0 (.glb)” olarak dışa aktarın.</p>
  <div id="sv"></div>
  <div class="sr"><button data-a="reset">Başlangıca dön</button><button data-a="full">Tam ekran</button><button data-a="bg">Arka plan</button><button data-a="play">Animasyon</button><button data-a="glb">GLB indir</button></div>
@@ -709,7 +709,7 @@ function open(){
   await js('https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.js');
   return Object.entries(fflate.unzipSync(new Uint8Array(await f.arrayBuffer()))).filter(([n])=>!n.endsWith('/')).map(([n,b])=>new File([b],n.split('/').pop()))
  }
- const al=async l=>{try{show(l.length===1?await unzip(l[0]):l)}catch(e){say('ZIP açılamadı.')}};
+ const al=async l=>{q('#sh')?.remove();if(l.length===1&&/\.html?$/i.test(l[0].name)){const f=cerceve(await l[0].text());f.id='sh';box.before(f);box.hidden=true;return say('HTML görünümü açıldı (yalnızca önizleme; kütüphaneye kaydedilmez).')}box.hidden=false;try{show(l.length===1?await unzip(l[0]):l)}catch(e){say('ZIP açılamadı.')}};
  q('#sf').onchange=e=>al([...e.target.files]);
  st.ondragover=e=>e.preventDefault();st.ondrop=e=>{e.preventDefault();al([...e.dataTransfer.files])};
  st.oninput=e=>{const{id,value:v}=e.target;if(id==='kq')return lib();if(!root)return;
@@ -718,10 +718,11 @@ function open(){
  st.onclick=async e=>{const t=e.target,D=t.dataset;try{
   if(D.v!==undefined)parts[+D.v].visible=t.checked;
   else if(D.p!==undefined)pick(+D.p);
-  else if(D.o){const r=await tx('readonly',s=>s.get(+D.o));if(await show(r.files,r.set)){q('#ka').value=r.ad;q('#kk').value=r.konu;q('#ks').value=r.kaynak;q('#ky').value=r.yontem}}
+  else if(D.o){q('#sh')?.remove();box.hidden=false;const r=await tx('readonly',s=>s.get(+D.o));if(await show(r.files,r.set)){q('#ka').value=r.ad;q('#kk').value=r.konu;q('#ks').value=r.kaynak;q('#ky').value=r.yontem}}
   else if(D.x){if(t.textContent==='Sil'){t.textContent='Silmeyi onayla';return}await tx('readwrite',s=>s.delete(+D.x));lib()}
   else if(D.s!==undefined)await indir(found[+D.s]);
   else if(D.a==='ara')await ara();
+  else if(D.a==='komut'){const k=q('#aq').value.trim();if(!k)return say('Önce yukarıya konuyu yazın.');htmlKomutu(k);say('Komut kopyalandı. Google’da boşsa yapıştırın. Gelen kodu .html dosyası olarak kaydedip buradan yükleyin.')}
   else if(D.a){if(!root)return say('Önce bir model açın.');
    if(D.a==='reset')reset();if(D.a==='full')box.requestFullscreen?.();if(D.a==='bg')box.style.background=['#eef2f4','#000','#06181a'][bg++%3];
    if(D.a==='play'){if(!mixer)return say('Bu dosyada animasyon yok.');playing=!playing}
@@ -737,11 +738,17 @@ const slug=n=>n.toLocaleLowerCase('tr').replace(/[çğıöşü]/g,c=>({ç:'c',ğ
 const REPO={g:{},m:{},t:{}};
 const repoReady=(async()=>{if(!location.hostname.endsWith('.github.io'))return;
  const base=`https://api.github.com/repos/${location.hostname.split('.')[0]}/${location.pathname.split('/').filter(x=>x&&!x.endsWith('.html'))[0]||location.hostname}/contents/`;
- for(const dir of['gorseller','modeller']){try{const r=await fetch(base+dir);if(!r.ok)continue;for(const f of await r.json()){const m=f.name.match(/^(.*)\.(jpe?g|png|webp|glb|txt)$/i);if(!m)continue;const k=slug(m[1]),u=dir+'/'+encodeURIComponent(f.name),e=m[2].toLowerCase();REPO[e==='glb'?'m':e==='txt'?'t':'g'][e==='txt'?dir+'/'+k:k]=u}}catch(e){}}
+ for(const dir of['gorseller','modeller']){try{const r=await fetch(base+dir);if(!r.ok)continue;for(const f of await r.json()){const m=f.name.match(/^(.*)\.(jpe?g|png|webp|glb|html|txt)$/i);if(!m)continue;const k=slug(m[1]),u=dir+'/'+encodeURIComponent(f.name),e=m[2].toLowerCase();REPO[e==='glb'||e==='html'?'m':e==='txt'?'t':'g'][e==='txt'?dir+'/'+k:k]=u}}catch(e){}}
  let n=0;for(const d of DT){const u=REPO.g[slug(d[1])];if(u){RI[d[1]]=u;n++}}
  if((n||Object.keys(REPO.m).length)&&location.hash==='#dokular')route();
 })();
+// konuya göre HTML komutu: panoya kopyalar ve Google yapay zekâ modunda açar
+function htmlKomutu(konu){const t=`"${konu}" konusu için etkileşimli bir 3B biyoloji modeli yap. Cevabın TEK bir .html dosyasının eksiksiz kodu olsun. Kurallar: CSS ve JavaScript dosyanın içinde olsun. Three.js r128 kullan (https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js); gerekirse OrbitControls için https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js. Harici görsel veya model dosyası, localStorage ve sunucu kullanma. Ekranı dolduran, 380 px yükseklikte de çalışan, koyu lacivert arka planlı olsun. Parmakla döndürme ve yakınlaştırma olsun. Yapının parçaları doğru biçim ve konumda, ayrı renklerde olsun; bir parçaya dokununca Türkçe adı ve kısa görevi görünsün. Altında "Temsilî model, ölçekli değil" yazsın. Kodu eksiltmeden ver.`;
+ navigator.clipboard?.writeText(t).catch(()=>{});window.open('https://www.google.com/search?udm=50&q='+encodeURIComponent(t),'_blank','noopener')}
+// HTML modeller yalıtılmış çerçevede çalışır: kayıtlı anahtarlara erişemez
+function cerceve(html){const f=document.createElement('iframe');f.setAttribute('sandbox','allow-scripts');f.title='HTML 3B görünüm';f.style.cssText='display:block;width:100%;height:380px;border:0;border-radius:12px;background:#08131f';f.srcdoc=html;return f}
 async function repoModel(S,url,note,live){
+ if(/\.html$/i.test(url)){S.innerHTML='<p class="not">Model yükleniyor…</p>';try{const r=await fetch(url);if(!r.ok)throw 0;const t=await r.text();if(!live())return;d3stop?.();d3stop=null;S.innerHTML='<p class="not">Yüklenen HTML görünümü, uzman doğrulaması yok.</p>';S.prepend(cerceve(t))}catch(e){S.innerHTML='<p class="not">HTML dosyası açılamadı.</p>'}return}
  const C='https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/',js=u=>new Promise((ok,no)=>{if(document.querySelector(`script[src="${u}"]`))return ok();const e=document.createElement('script');e.src=u;e.onload=ok;e.onerror=()=>{e.remove();no()};document.head.append(e)});
  S.innerHTML='<div class="uc"></div><p class="not">Model yükleniyor…</p>';const u=S.querySelector('.uc'),info=S.querySelector('.not');
  try{await load3();await js(C+'controls/OrbitControls.js');await js(C+'loaders/GLTFLoader.js');
@@ -807,13 +814,13 @@ let d;
 function cekmece(tur,ad){
  d?.remove();d=document.createElement('dialog');d.id='cek';const m=tur==='m';
  const kutu=(k,et)=>`<label>${et}<input type="password" data-k="${k}" value="${esc(ls(k))}" autocomplete="off"></label>`;
- d.innerHTML=`<button data-x="kapat">Kapat</button>${tur?`<h3>${esc(ad)}: ${m?'3B model':'görsel'}</h3><input data-q aria-label="Arama" value="${esc(ad.replace(/^(Mikroskop|Canlı) /,''))}"><button data-x="ara">Ara</button>${m?'':'<button data-x="google">Google Görseller’de aç</button><button data-x="yapistir">Kopyalanan görseli yapıştır</button>'}<label>veya dosya yükle<input type="file" data-f accept="${m?'.glb':'image/*'}"></label>${m?'':'<button data-x="komut">Yapay zekâ komutunu kopyala</button>'}<div class="iz"></div><p role="status"></p><div class="on"></div><button data-x="sil">Varsayılana dön</button>`:`<h3>Düzenleme anahtarı</h3><p>Yalnızca bu cihazda saklanır.</p>${kutu('ght','GitHub anahtarı')}<button data-x="sina">Kaydet ve sına</button><p role="status"></p>`}`;
+ d.innerHTML=`<button data-x="kapat">Kapat</button>${tur?`<h3>${esc(ad)}: ${m?'3B model':'görsel'}</h3><input data-q aria-label="Arama" value="${esc(ad.replace(/^(Mikroskop|Canlı) /,''))}"><button data-x="ara">Ara</button>${m?'<button data-x="html">Google’da HTML modeli oluştur</button>':''}${m?'':'<button data-x="google">Google Görseller’de aç</button><button data-x="yapistir">Kopyalanan görseli yapıştır</button>'}<label>veya dosya yükle${m?' (GLB ya da HTML)':''}<input type="file" data-f accept="${m?'.glb,.html,.htm,model/gltf-binary,text/html':'image/*'}"></label>${m?'':'<button data-x="komut">Yapay zekâ komutunu kopyala</button>'}<div class="iz"></div><p role="status"></p><div class="on"></div><button data-x="sil">Varsayılana dön</button>`:`<h3>Düzenleme anahtarı</h3><p>Yalnızca bu cihazda saklanır.</p>${kutu('ght','GitHub anahtarı')}<button data-x="sina">Kaydet ve sına</button>${kutu('sft','Sketchfab anahtarı (yazınca kaydedilir)')}<p role="status"></p>`}`;
  document.body.append(d);d.showModal();
  const q=s=>d.querySelector(s),say=t=>q('[role=status]').textContent=t,k=tur&&slug(ad),dir=m?'modeller':'gorseller';
  let bulunan=[],secim,mesgul=false,en='';
  let duzen;
  const yukle=f=>onay({blob:f,c:''});
- const onay=async s=>{secim=s;duzen=null;if(!m){q('.on').textContent='Görsel hazırlanıyor…';try{const al=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return r.blob()};const b=s.blob||await al(s.u).catch(()=>al(s.k));duzen=await editor(b);if(secim!==s)return}catch(e){q('.on').textContent='Bu görsel açılamadı. Başka bir görsel seçin.';return}}q('.on').innerHTML=`${m&&!ls('sft')?kutu('sft','Sketchfab anahtarı (bir kez girmeniz yeterli)'):''}<input data-c aria-label="Kaynak ve lisans" placeholder="Kaynak ve lisans" value="${esc(s.c)}"><button data-x="onay">Onayla ve yayımla</button>`;if(duzen)q('.on').prepend(duzen.el);q('.on').scrollIntoView()};
+ const onay=async s=>{secim=s;duzen=null;const html=m&&s.blob&&/\.html?$/i.test(s.blob.name);if(!m){q('.on').textContent='Görsel hazırlanıyor…';try{const al=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return r.blob()};const b=s.blob||await al(s.u).catch(()=>al(s.k));duzen=await editor(b);if(secim!==s)return}catch(e){q('.on').textContent='Bu görsel açılamadı. Başka bir görsel seçin.';return}}q('.on').innerHTML=`${m&&!s.blob&&!ls('sft')?kutu('sft','Sketchfab anahtarı (bir kez girmeniz yeterli)'):''}<input data-c aria-label="Kaynak ve lisans" placeholder="Kaynak ve lisans" value="${esc(s.c)}"><button data-x="onay">Onayla ve yayımla</button>`;if(duzen)q('.on').prepend(duzen.el);if(html)q('.on').prepend(cerceve(await s.blob.text()));q('.on').scrollIntoView()};
  if(!m)d.onpaste=e=>{const f=[...e.clipboardData.files].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();yukle(f)}};
  d.oninput=e=>{const n=e.target.dataset.k;if(n)set(n,e.target.value.trim())};
  d.onchange=e=>{const f=e.target.files?.[0];if(f)yukle(f)};
@@ -823,16 +830,18 @@ function cekmece(tur,ad){
    if(x==='sina'){const r=await gh('');const j=r.ok?await r.json():{};say(j.permissions?.push?'Anahtar geçerli. Güncelle düğmeleri açıldı.':'Bu anahtar depoya yazamıyor.');if(j.permissions?.push){set('ghok','1');set('duzen','1');route()}else set('ghok','')}
    if(x==='ara'){say('Aranıyor…');const t=q('[data-q]').value.trim();try{const w=await get(WP+'action=query&redirects=1&prop=langlinks&lllang=en&titles='+encodeURIComponent(t));en=Object.values(w.query.pages)[0].langlinks?.[0]['*']||t}catch(x){en=t}
     bulunan=await(m?modelAra:gorselAra)(!m&&ad.startsWith('Mikroskop ')?en+' histology':en);q('.iz').innerHTML=bulunan.map((s,i)=>`<button data-n="${i}">${s.k?`<img src="${esc(s.k)}" alt="" onerror="this.parentNode.remove()">`:''}<small>${esc(s.ad||s.c.split(',')[1]||'')}</small></button>`).join('');say(bulunan.length?`“${en}” sonuçları. Doğru yapı olduğunu siz kontrol edin.`:'Sonuç yok.')}
+   if(x==='html'){htmlKomutu(q('[data-q]').value.trim()||ad);say('Komut kopyalandı. Google’da boşsa yapıştırın. Gelen kodu .html dosyası olarak kaydedip buradan yükleyin.')}
    if(x==='google')window.open('https://www.google.com/search?udm=2&q='+encodeURIComponent(q('[data-q]').value.trim()+' şematik ve gerçek yazısız görseller'),'_blank','noopener');
    if(x==='yapistir'){let f;try{for(const i of await navigator.clipboard.read()){const t=i.types.find(t=>t.startsWith('image/'));if(t){f=await i.getType(t);break}}}catch(x){}if(f)yukle(f);else say('Panoda görsel yok. Görsele uzun basıp “Görseli kopyala” deyin veya indirip dosya olarak seçin.')}
    if(x==='komut'){const t=`Bilimsel eğitim illüstrasyonu: ${ad}. Kesitli 3B görünüm, doğru hücre yapıları, pembe-mor tonlar, koyu lacivert arka plan, 4:3, yazı ve filigran olmasın.`;try{await navigator.clipboard.writeText(t);say('Kopyalandı.')}catch(x){say(t)}}
    if(x==='onay'){say('Yayımlanıyor…');if(!m&&!duzen)throw Error('Görsel henüz hazır değil.');let blob=m?secim.blob||await modelIndir(secim):await duzen.al();
     if(!m)blob=await jpeg(blob);if(blob.size>25e6)throw Error('Dosya 25 MB’den büyük.');
+    const uz=m?(/\.html?$/i.test(secim.blob?.name||'')?'.html':'.glb'):'.jpg';
     const c=q('[data-c]').value.trim()||'Kaynak belirtilmedi';
-    await yaz(dir,k+(m?'.glb':'.jpg'),blob);await yaz(dir,k+'.txt',new Blob([c]));if(!m)await sil(dir,[k+'.png',k+'.jpeg',k+'.webp']);
-    const u=URL.createObjectURL(blob);if(m)REPO.m[k]=u;else{REPO.g[k]=u;RI[ad]=u}REPO.t[dir+'/'+k]=URL.createObjectURL(new Blob([c],{type:'text/plain;charset=utf-8'}));
+    await yaz(dir,k+uz,blob);if(m)await sil(dir,[k+(uz==='.html'?'.glb':'.html')]);await yaz(dir,k+'.txt',new Blob([c]));if(!m)await sil(dir,[k+'.png',k+'.jpeg',k+'.webp']);
+    const u=URL.createObjectURL(blob);if(m)REPO.m[k]=u+(uz==='.html'?'#.html':'');else{REPO.g[k]=u;RI[ad]=u}REPO.t[dir+'/'+k]=URL.createObjectURL(new Blob([c],{type:'text/plain;charset=utf-8'}));
     d.close();route()}
-   if(x==='sil'){if(b.textContent!=='Silmeyi onayla'){b.textContent='Silmeyi onayla';return}await sil(dir,['.glb','.jpg','.jpeg','.png','.webp','.txt'].map(s=>k+s));if(m)delete REPO.m[k];else{delete REPO.g[k];delete RI[ad]}d.close();location.reload()}
+   if(x==='sil'){if(b.textContent!=='Silmeyi onayla'){b.textContent='Silmeyi onayla';return}await sil(dir,['.glb','.html','.jpg','.jpeg','.png','.webp','.txt'].map(s=>k+s));if(m)delete REPO.m[k];else{delete REPO.g[k];delete RI[ad]}d.close();location.reload()}
   }catch(x){say(x?.message||'İşlem tamamlanamadı. Başka bir sonuç seçin.')}finally{mesgul=false}
  };
 }
@@ -853,8 +862,9 @@ async function kaynak(el,dir,n){const u=REPO.t[dir+'/'+slug(n)];if(!u||!REPO.g[s
  const ac=logo=>{uzun=true;document.getElementById('dz')?.remove();const b=document.createElement('button'),a=logo.getBoundingClientRect(),acik=ls('duzen');b.id='dz';b.textContent=acik?'Düzenlemeyi kapat':'Düzenlemeyi aç';
   b.style.cssText=`position:fixed;z-index:999;left:${Math.max(8,a.left)}px;top:${a.bottom+6}px;padding:12px 18px;border-radius:10px;border:1px solid #4fd1c5;background:#06181a;color:#fff;font:inherit`;
   b.onclick=()=>{b.remove();if(!acik&&!(ls('ghok')&&ls('ght')))return cekmece();set('duzen',acik?'':'1');M.querySelectorAll('.gun').forEach(x=>x.remove());M.querySelectorAll('[data-s]').forEach(x=>delete x.dataset.s);route()};
-  document.body.append(b)};
- document.addEventListener('pointerdown',e=>{const l=logoMu(e);if(e.target.id!=='dz')document.getElementById('dz')?.remove();uzun=false;birak();if(l){bx=e.clientX;by=e.clientY;sure=setTimeout(()=>ac(l),700)}});
+  const an=document.createElement('button');an.textContent='API anahtarları';an.style.cssText='margin-left:8px;padding:12px 18px';an.onclick=()=>{b.remove();cekmece()};
+  const kap=document.createElement('div');kap.id='dz';b.removeAttribute('id');kap.style.cssText=`position:fixed;z-index:999;left:${Math.max(8,Math.min(a.left,innerWidth-370))}px;top:${a.bottom+6}px;display:flex;flex-wrap:wrap;gap:8px;max-width:calc(100vw - 16px)`;b.style.position='static';an.style.marginLeft='0';b.onclick=(f=>()=>{kap.remove();f()})(b.onclick);an.onclick=()=>{kap.remove();cekmece()};kap.append(b,an);document.body.append(kap)};
+ document.addEventListener('pointerdown',e=>{const l=logoMu(e);if(!e.target.closest?.('#dz'))document.getElementById('dz')?.remove();uzun=false;birak();if(l){bx=e.clientX;by=e.clientY;sure=setTimeout(()=>ac(l),700)}});
  document.addEventListener('pointermove',e=>{if(Math.hypot(e.clientX-bx,e.clientY-by)>12)birak()});
  ['pointerup','pointercancel'].forEach(t=>document.addEventListener(t,birak));
  document.addEventListener('contextmenu',e=>{if(logoMu(e))e.preventDefault()});
