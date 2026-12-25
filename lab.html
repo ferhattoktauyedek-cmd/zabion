@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Laboratuvar</title>
+<style>*{box-sizing:border-box}html,body{margin:0;background:#021014;color:#eafffb;font:15px system-ui,sans-serif}
+header{display:flex;gap:8px;align-items:center;padding:8px;flex-wrap:wrap}header b{flex:1;font:20px Georgia,serif}
+button,select,input,textarea,a.d{font:inherit;color:#eafffb;background:#06181a;border:1px solid #2f6f6a;border-radius:10px;padding:8px 12px;text-decoration:none}
+button:active{transform:scale(.96)}button.on{background:#1fd6c4;color:#022}
+main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:8px;padding:8px}@media(max-width:850px){main{grid-template-columns:minmax(0,1fr)}}
+#s{height:68vh;min-height:320px;border:1px solid #2f6f6a;border-radius:14px;overflow:hidden;touch-action:none;background:radial-gradient(#0b3037,#021014 70%)}
+.r{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}textarea{width:100%;height:110px}label{display:block;margin:6px 0}input[type=range]{width:100%;accent-color:#1fd6c4}
+#bilgi{min-height:44px;color:#9ff5e8}.izle .duz{display:none}.izle main{grid-template-columns:minmax(0,1fr)}</style></head><body>
+<header><a class="d duz" href="index.html">← Site</a><b id="ad">Laboratuvar</b><button id="kes">Kesit</button><button id="don">Döndür</button><button id="sifir">Sıfırla</button></header>
+<main><div><div id="s"></div><div class="r"><button id="geri">◀</button><button id="oynat">Mekanizmayı oynat</button><button id="ileri">▶</button></div><p id="bilgi" role="status">Parçaya dokunun.</p><div class="r" id="liste"></div></div>
+<aside class="duz"><input id="konu" placeholder="Konu: ör. Golgi aygıtı" style="width:100%"><div class="r"><button id="komut">Tek komutu kopyala</button></div>
+<textarea id="yapistir" placeholder="Yapay zekânın cevabını buraya yapıştırın"></textarea><div class="r"><button id="kur">Modeli kur</button><input type="file" id="dosya" accept=".txt,.md,.json"></div>
+<div class="r"><select id="tip"></select><button id="ekle">Parça ekle</button><button id="sil">Seçileni sil</button></div><div id="ayar"></div>
+<div class="r"><button id="kaydet">Kaydet</button><select id="kayitlar"></select><button id="indir">Siteye yüklenecek HTML’i indir</button></div></aside></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const GOMULU=/*TARIF*/null;
+const $=i=>document.getElementById(i),V=(a=[0,0,0])=>new THREE.Vector3(...a);
+let tohum=7;const rs=()=>(tohum=tohum*16807%2147483647)/2147483647,ra=()=>rs()*2-1;
+const icinde=()=>{let p;do p=new THREE.Vector3(ra(),ra(),ra());while(p.length()>1);return p};
+const mal=p=>new THREE.MeshStandardMaterial({color:p.renk||'#4fd1c5',roughness:.45,metalness:.08,side:THREE.DoubleSide,transparent:p.saydam<1,opacity:p.saydam??1,depthWrite:!(p.saydam<.8)});
+const ag=(g,m)=>new THREE.Mesh(g,m);
+/* organik yüzey: köşeleri hafifçe dalgalandırır */
+function organik(g,k){const a=g.attributes.position,v=V();for(let i=0;i<a.count;i++){v.fromBufferAttribute(a,i);v.multiplyScalar(1+k*Math.sin(v.x*5.1)*Math.sin(v.y*4.3)*Math.sin(v.z*4.7));a.setXYZ(i,v.x,v.y,v.z)}g.computeVertexNormals();return g}
+const tup=(pts,r,m)=>ag(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),Math.max(24,pts.length*14),r,10),m);
+const top_=(r,m,p)=>{const o=ag(new THREE.SphereGeometry(r,20,14),m);if(p)o.position.copy(p);return o};
+/* parça kütüphanesi: her tip bir grup üretir, boyutu yaklaşık 1 birim yarıçaptır */
+const TIP={
+kabuk:(g,p,m)=>g.add(ag(organik(new THREE.SphereGeometry(1,96,64),.025),m)),
+cift_zar:(g,p,m)=>{for(const k of[1,.92]){const o=ag(organik(new THREE.SphereGeometry(k,96,64),.025),m.clone());g.add(o)}},
+kure:(g,p,m)=>g.add(top_(1,m)),
+kivrimli_zar:(g,p,m)=>{const geo=new THREE.SphereGeometry(1,160,96),a=geo.attributes.position,n=p.adet||8;for(let i=0;i<a.count;i++){const x=a.getX(i),y=a.getY(i),z=a.getZ(i),dalga=Math.pow(Math.max(0,Math.sin(x*n*Math.PI/2)),6),yan=Math.sin(x*n*Math.PI/4)>0?1:-1,k=y*yan>0?1-.8*dalga:1;a.setXYZ(i,x,y*k,z*(1-.15*dalga))}geo.computeVertexNormals();g.add(ag(geo,m))},
+kese_yigini:(g,p,m)=>{const n=p.adet||6;for(let i=0;i<n;i++){const t=i-(n-1)/2,pts=[];for(let j=0;j<=20;j++){const u=j/20*2-1;pts.push(new THREE.Vector2(Math.max(.001,(1-Math.abs(t)*.08)*Math.sin(j/20*Math.PI/2)),0))}const geo=new THREE.SphereGeometry(1,64,24),a=geo.attributes.position;for(let q=0;q<a.count;q++){const x=a.getX(q),z=a.getZ(q),d=x*x+z*z;a.setXYZ(q,x*(1-Math.abs(t)*.07),a.getY(q)*(.07+.05*d*d)+d*.35+t*.24,z*.65)}geo.computeVertexNormals();g.add(ag(geo,m))}},
+tanecik:(g,p,m)=>{const n=Math.min(p.adet||80,1500),geo=new THREE.SphereGeometry(p.yaricap||.04,10,8),im=new THREE.InstancedMesh(geo,m,n),o=new THREE.Object3D();for(let i=0;i<n;i++){o.position.copy(icinde());o.updateMatrix();im.setMatrixAt(i,o.matrix)}g.add(im)},
+kesecik:(g,p,m)=>{for(let i=0;i<(p.adet||14);i++){const c=icinde(),r=(p.yaricap||.12)*(.6+rs()*.7);g.add(top_(r,m,c));g.add(top_(r*.45,mal({renk:'#eafffb',saydam:.5}),c))}},
+ag_sistemi:(g,p,m)=>{for(let i=0;i<(p.adet||18);i++){const b=icinde(),pts=[b];for(let j=0;j<3;j++)pts.push(pts[j].clone().add(V([ra()*.4,ra()*.2,ra()*.4])).clampLength(0,1));g.add(tup(pts,p.yaricap||.045,m))}},
+tup:(g,p,m)=>g.add(tup((p.noktalar||[[-1,0,0],[-.3,.4,0],[.3,-.4,0],[1,0,0]]).map(V),p.yaricap||.08,m)),
+sarmal:(g,p,m)=>{const tur=p.adet||5,N=tur*24,A=[],B=[];for(let i=0;i<=N;i++){const y=i/N*2-1,t=i/24*Math.PI*2;A.push(V([Math.cos(t)*.3,y,Math.sin(t)*.3]));B.push(V([Math.cos(t+2.4)*.3,y,Math.sin(t+2.4)*.3]));if(i%3==0)g.add(tup([A[i],B[i]],.018,mal({renk:['#ff8a65','#ffd54f','#81c784','#64b5f6'][i/3%4]})))}g.add(tup(A,.05,m),tup(B,.05,m))},
+halka:(g,p,m)=>g.add(ag(new THREE.TorusGeometry(1,p.yaricap||.07,16,100),m)),
+cubuk:(g,p,m)=>{const r=p.yaricap||.3;g.add(ag(new THREE.CylinderGeometry(r,r,2,32,1,true),m),top_(r,m,V([0,1,0])),top_(r,m,V([0,-1,0])))},
+kamci:(g,p,m)=>{const pts=[];for(let i=0;i<=40;i++){const x=i/20-1;pts.push(V([x,Math.sin(x*7)*.18*(x+1)/2,0]))}g.add(tup(pts,p.yaricap||.04,m));g.userData.salin=1},
+lif_demeti:(g,p,m)=>{const n=p.adet||9;for(let i=0;i<n;i++){const t=i/n*Math.PI*2,x=Math.cos(t)*.3,z=Math.sin(t)*.3;g.add(tup([V([x,-1,z]),V([x,0,z]),V([x,1,z])],p.yaricap||.06,m))}},
+kapsit:(g,p,m)=>{const geo=new THREE.IcosahedronGeometry(1,p.adet>1?1:0);m.flatShading=true;g.add(ag(geo,m));const a=geo.attributes.position,var_=new Set();for(let i=0;i<a.count;i++){const v=V().fromBufferAttribute(a,i),k=v.toArray().map(x=>x.toFixed(2)).join();if(var_.has(k))continue;var_.add(k);g.add(tup([v,v.clone().multiplyScalar(1.28)],.025,m),top_(.07,m,v.clone().multiplyScalar(1.3)))}},
+gozenekler:(g,p,m)=>{const n=p.adet||30;for(let i=0;i<n;i++){const y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),t=i*2.39996,v=V([Math.cos(t)*r,y,Math.sin(t)*r]),o=ag(new THREE.TorusGeometry(p.yaricap||.09,.028,10,24),m);o.position.copy(v);o.lookAt(v.clone().multiplyScalar(2));g.add(o)}},
+hucre_sirasi:(g,p,m)=>{const n=p.adet||7,w=2/n;for(let i=0;i<n;i++){const x=-1+w*(i+.5),o=ag(new THREE.CylinderGeometry(w*.52,w*.52,.8,6),mal({renk:p.renk,saydam:.55}));o.position.x=x;g.add(o,top_(w*.22,mal({renk:'#7e57c2'}),V([x,-.12,0])))}}
+};
+const ORNEK={baslik:'Mitokondri',parcalar:[
+{tip:'kabuk',ad:'Dış zar',gorev:'Porinlerle küçük moleküllerin geçişine izin verir.',renk:'#e08a5b',saydam:.28,olcek:[2.4,1.2,1.2],kesilir:true},
+{tip:'kivrimli_zar',ad:'İç zar ve kristalar',gorev:'Elektron taşıma zinciri buradadır.',renk:'#ffb74d',olcek:[2.2,1.05,1.05],adet:9,kesilir:true},
+{tip:'tanecik',ad:'Ribozomlar',gorev:'Mitokondriye ait bazı proteinleri üretir.',renk:'#ffe082',olcek:[1.8,.6,.6],adet:110,yaricap:.02},
+{tip:'halka',ad:'mtDNA',gorev:'Halkasal genetik materyal.',renk:'#4fd1c5',olcek:[.28,.28,.28],konum:[-.7,0,.25],yaricap:.09}],
+adimlar:[{yazi:'Elektron taşıma zinciri protonları zarlar arası boşluğa pompalar.',vurgu:['İç zar ve kristalar'],yol:[[0,0,0],[.2,.6,0],[.2,1.1,0]],renk:'#64b5f6'},{yazi:'Protonlar ATP sentazdan matrikse dönerken ATP oluşur.',vurgu:['İç zar ve kristalar'],yol:[[.2,1.1,0],[.3,.5,0],[.4,0,0]],renk:'#aeea00'}]};
+let T,sec=-1,adim=-1,oynuyor=false,kesik=true,donuyor=false,gruplar=[],akis=[];
+const sahne=new THREE.Scene(),kam=new THREE.PerspectiveCamera(40,1,.1,100),ciz=new THREE.WebGLRenderer({antialias:true,alpha:true}),kok=new THREE.Group(),duzlem=new THREE.Plane(V([0,0,-1]),0);
+ciz.setPixelRatio(Math.min(devicePixelRatio,2));ciz.localClippingEnabled=true;$('s').append(ciz.domElement);sahne.add(kok,new THREE.HemisphereLight('#dffcff','#10242a',.85));
+for(const[c,i,p]of[['#fff4e0',.8,[4,5,6]],['#4fd1c5',.55,[-6,1,-3]],['#8a7cff',.3,[0,-6,2]]]){const l=new THREE.DirectionalLight(c,i);l.position.set(...p);sahne.add(l)}
+let uzak=8,ax=.3,ay=-.4;
+function kur(){kok.traverse(o=>{o.geometry?.dispose();o.material?.dispose?.()});kok.clear();akisSil();gruplar=[];tohum=7;
+ T.parcalar.forEach((p,i)=>{const g=new THREE.Group();(TIP[p.tip]||TIP.kure)(g,p,mal(p));g.position.fromArray(p.konum||[0,0,0]);g.rotation.set(...(p.donus||[0,0,0]).map(d=>d*Math.PI/180));g.scale.fromArray(p.olcek||[1,1,1]);
+  g.traverse(o=>{o.userData.i=i;if(o.material&&p.kesilir){o.material.userData.kes=1}});gruplar.push(g);kok.add(g)});
+ kesUygula();$('ad').textContent=T.baslik||'Model';$('liste').replaceChildren(...T.parcalar.map((p,i)=>{const b=document.createElement('button');b.textContent=p.ad||p.tip;b.onclick=()=>secim(i);return b}))}
+function kesUygula(){kok.traverse(o=>{if(o.material?.userData.kes){o.material.clippingPlanes=kesik?[duzlem]:[];o.material.needsUpdate=true}});$('kes').classList.toggle('on',kesik)}
+function vurgula(adlar){gruplar.forEach((g,i)=>g.traverse(o=>o.material?.emissive?.set(adlar.includes(i)?'#245f58':'#000000')))}
+function secim(i){sec=i;const p=T.parcalar[i];vurgula([i]);$('bilgi').textContent=p?(p.ad||p.tip)+': '+(p.gorev||''):'Parçaya dokunun.';[...$('liste').children].forEach((b,j)=>b.classList.toggle('on',i===j));ayarlar()}
+function ayarlar(){const a=$('ayar'),p=T.parcalar[sec];a.replaceChildren();if(!p)return;
+ const alan=(yazi,tur,deger,degis,ek={})=>{const l=document.createElement('label'),i=document.createElement('input');l.textContent=yazi;Object.assign(i,{type:tur,...ek});i.value=deger;if(tur==='text')i.style.width='100%';i.onchange=()=>{degis(i.value);kur();secim(sec)};l.append(i);a.append(l)};
+ alan('Ad','text',p.ad||'',v=>p.ad=v);alan('Görev','text',p.gorev||'',v=>p.gorev=v);alan('Renk','color',p.renk||'#4fd1c5',v=>p.renk=v);
+ alan('Görünürlük','range',p.saydam??1,v=>p.saydam=+v,{min:.1,max:1,step:.05});alan('Adet','range',p.adet||8,v=>p.adet=+v,{min:1,max:200,step:1});
+ ['olcek','konum','donus'].forEach((k,n)=>['X','Y','Z'].forEach((h,j)=>{p[k]=p[k]||(n?[0,0,0]:[1,1,1]);alan(['Boyut','Konum','Dönüş'][n]+' '+h,'range',p[k][j],v=>p[k][j]=+v,[{min:.05,max:3,step:.05},{min:-3,max:3,step:.05},{min:-180,max:180,step:5}][n])}))}
+function akisSil(){akis.forEach(a=>sahne.remove(a.o));akis=[]}
+function goster(n){const A=T.adimlar||[];if(!A.length)return $('bilgi').textContent='Bu modelde mekanizma adımı yok.';adim=(n+A.length)%A.length;const s=A[adim];akisSil();
+ vurgula(T.parcalar.map((p,i)=>(s.vurgu||[]).includes(p.ad)?i:-1));$('bilgi').textContent=`${adim+1}/${A.length} · ${s.yazi}`;
+ if(s.yol?.length>1){const c=new THREE.CatmullRomCurve3(s.yol.map(V));for(let i=0;i<12;i++){const o=top_(.06,new THREE.MeshBasicMaterial({color:s.renk||'#aeea00'}));sahne.add(o);akis.push({o,c,t:i/12})}}}
+let son=0;function dongu(t){requestAnimationFrame(dongu);const d=Math.min(.05,(t-son)/1000);son=t;const w=$('s').clientWidth,h=$('s').clientHeight;ciz.setSize(w,h,false);ciz.domElement.style.cssText='width:100%;height:100%';kam.aspect=w/h;kam.updateProjectionMatrix();
+ if(donuyor)ay+=d*.4;kam.position.set(Math.sin(ay)*Math.cos(ax),Math.sin(ax),Math.cos(ay)*Math.cos(ax)).multiplyScalar(uzak*Math.max(1,1/kam.aspect));kam.lookAt(0,0,0);
+ akis.forEach(a=>{a.t=(a.t+d*.3)%1;a.o.position.copy(a.c.getPoint(a.t))});gruplar.forEach(g=>{if(g.userData.salin)g.rotation.x=Math.sin(t/250)*.5});ciz.render(sahne,kam)}
+const el=ciz.domElement,P=new Map();let yol=0;
+el.onpointerdown=e=>{P.set(e.pointerId,[e.clientX,e.clientY]);el.setPointerCapture(e.pointerId);yol=0};
+el.onpointermove=e=>{const o=P.get(e.pointerId);if(!o)return;const y=[e.clientX,e.clientY];if(P.size===2){const[b]=[...P].filter(x=>x[0]!==e.pointerId).map(x=>x[1]);uzak*=Math.hypot(o[0]-b[0],o[1]-b[1])/(Math.hypot(y[0]-b[0],y[1]-b[1])||1)}else{ay-=(y[0]-o[0])*.01;ax=Math.max(-1.4,Math.min(1.4,ax+(y[1]-o[1])*.01))}yol+=Math.hypot(y[0]-o[0],y[1]-o[1]);uzak=Math.max(2,Math.min(30,uzak));P.set(e.pointerId,y)};
+el.onpointerup=el.onpointercancel=e=>{P.delete(e.pointerId);if(yol>6||e.type!=='pointerup')return;const r=el.getBoundingClientRect(),rc=new THREE.Raycaster();rc.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:1-(e.clientY-r.top)/r.height*2},kam);
+ /* dış kabuk arkasındaki parçaya da ulaşılır: saydam olmayan önceliklidir */
+ const h=rc.intersectObjects(kok.children,true).filter(x=>!(kesik&&x.object.material.userData.kes&&duzlem.distanceToPoint(x.point)<0)),s=h.find(x=>x.object.material.opacity>.6)||h[0];if(s)secim(s.object.userData.i)};
+el.onwheel=e=>{e.preventDefault();uzak=Math.max(2,Math.min(30,uzak*(1+e.deltaY*.001)))};
+$('kes').onclick=()=>{kesik=!kesik;kesUygula()};$('don').onclick=()=>$('don').classList.toggle('on',donuyor=!donuyor);$('sifir').onclick=()=>{uzak=8;ax=.3;ay=-.4;adim=-1;akisSil();secim(-1)};
+$('ileri').onclick=()=>goster(adim+1);$('geri').onclick=()=>goster(adim-1);let zaman;$('oynat').onclick=()=>{oynuyor=!oynuyor;$('oynat').classList.toggle('on',oynuyor);clearInterval(zaman);if(oynuyor){goster(adim+1);zaman=setInterval(()=>goster(adim+1),5000)}};
+const BAS=['Kısa tanım','Yapısı ve bölümleri','Görevi ve işleyişi','Diğer yapılarla ilişkisi','İlgili hastalıklar','Sık karıştırılan noktalar'];
+const komutMetni=k=>`Sen bir biyoloji atlası yazarısın. Konu: "${k}". TEK cevapta iki şeyi eksiksiz ver.
+1) BİLGİ: Doğru, sade Türkçe; ayrıntılı. Her başlık için [[BASLIK: ad]] satırı, metin, "Kaynaklar:" (eser, bağlantı, hangi bilgi), sonra [[SON]] satırı. Yalnızca açtığın kaynakları yaz; doğrulayamadığına DOĞRULANAMADI yaz. Başlıklar: ${BAS.join(', ')}.
+2) 3B TARİF: [[MODEL3B]] satırı, geçerli JSON, [[SON3B]] satırı. JSON: {"baslik":"","parcalar":[{"tip":"","ad":"","gorev":"","renk":"#rrggbb","konum":[0,0,0],"donus":[0,0,0],"olcek":[1,1,1],"adet":8,"yaricap":0.05,"saydam":1,"kesilir":false,"noktalar":[[0,0,0]]}],"adimlar":[{"yazi":"","vurgu":["parça adı"],"yol":[[0,0,0],[1,0,0]],"renk":"#rrggbb"}]}
+tip yalnızca şunlardan biri: ${Object.keys(TIP).join(', ')}. Her parça yaklaşık 1 birim yarıçaplıdır, olcek ile büyütülür; model -3 ile 3 arasında kalsın. Dış zarlar saydam 0.25-0.4 ve kesilir true olsun. Bilinen bütün alt yapıları ayrı parça yap (en az 8), çalışma mekanizmasını en az 4 adımda anlat. noktalar yalnızca tup içindir.`;
+$('komut').onclick=async()=>{const k=$('konu').value.trim();if(!k)return $('bilgi').textContent='Önce konuyu yazın.';const t=komutMetni(k);try{await navigator.clipboard.writeText(t);$('bilgi').textContent='Komut kopyalandı.'}catch(e){$('yapistir').value=t;$('bilgi').textContent='Kutudaki komutu kopyalayın.'}};
+function coz(m){const a=m.match(/\[\[\s*MODEL3B\s*\]\]([\s\S]*?)\[\[\s*SON3B\s*\]\]/i);let j=a?a[1]:m;j=j.slice(j.indexOf('{'),j.lastIndexOf('}')+1);const t=JSON.parse(j);if(!Array.isArray(t.parcalar)||!t.parcalar.length)throw 0;return t}
+$('kur').onclick=()=>{try{const t=coz($('yapistir').value),eski=T;T=t;try{kur()}catch(e){T=eski;kur();throw e}sec=-1;adim=-1;ayarlar();$('bilgi').textContent=T.parcalar.length+' parça kuruldu. Bilgi metni için aynı cevabı sitedeki Güncelle penceresine yapıştırın.'}catch(e){$('bilgi').textContent='Tarif okunamadı. [[MODEL3B]] ile [[SON3B]] arasının tamamını yapıştırın.'}};
+$('dosya').onchange=async e=>{const f=e.target.files[0];if(f){$('yapistir').value=await f.text();$('kur').click()}};
+$('tip').replaceChildren(...Object.keys(TIP).map(k=>new Option(k.replace(/_/g,' '),k)));
+$('ekle').onclick=()=>{T.parcalar.push({tip:$('tip').value,ad:$('tip').value,renk:'#4fd1c5'});kur();secim(T.parcalar.length-1)};
+$('sil').onclick=()=>{if(sec<0||T.parcalar.length<2)return;T.parcalar.splice(sec,1);kur();secim(-1)};
+const oku=()=>{try{return JSON.parse(localStorage.getItem('zlab'))||{}}catch(e){return{}}},liste=()=>$('kayitlar').replaceChildren(new Option('Kayıtlı modeller',''),...Object.keys(oku()).map(k=>new Option(k,k)));
+$('kaydet').onclick=()=>{try{localStorage.setItem('zlab',JSON.stringify({...oku(),[T.baslik||'Model']:T}));liste();$('bilgi').textContent='Kaydedildi (aynı adlı eskisinin yerine).'}catch(e){$('bilgi').textContent='Kaydedilemedi.'}};
+$('kayitlar').onchange=e=>{const t=oku()[e.target.value];if(t){T=t;kur();secim(-1)}};
+$('indir').onclick=async()=>{try{const s=await(await fetch(location.href)).text(),h=s.replace('/*TARIF*/null',()=>JSON.stringify(T).replace(/</g,'\\u003c')).replace('<body>','<body class="izle">'),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.download=(T.baslik||'model')+'.html';a.click()}catch(e){$('bilgi').textContent='İndirilemedi.'}};
+T=GOMULU||structuredClone(ORNEK);kur();liste();requestAnimationFrame(dongu);
+</script></body></html>

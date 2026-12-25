@@ -743,8 +743,13 @@ const repoReady=(async()=>{if(!location.hostname.endsWith('.github.io'))return;
  if((n||Object.keys(REPO.m).length)&&location.hash==='#dokular')route();
 })();
 // konuya göre HTML komutu: panoya kopyalar ve Google yapay zekâ modunda açar
-function htmlKomutu(konu){const t=`"${konu}" konusu için etkileşimli bir 3B biyoloji modeli yap. Cevabın TEK bir .html dosyasının eksiksiz kodu olsun. Kurallar: CSS ve JavaScript dosyanın içinde olsun. Three.js r128 kullan (https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js); gerekirse OrbitControls için https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js. Harici görsel veya model dosyası, localStorage ve sunucu kullanma. Ekranı dolduran, 380 px yükseklikte de çalışan, koyu lacivert arka planlı olsun. Parmakla döndürme ve yakınlaştırma olsun. Yapının parçaları doğru biçim ve konumda, ayrı renklerde olsun; bir parçaya dokununca Türkçe adı ve kısa görevi görünsün. Altında "Temsilî model, ölçekli değil" yazsın. Kodu eksiltmeden ver.`;
- navigator.clipboard?.writeText(t).catch(()=>{});window.open('https://www.google.com/search?udm=50&q='+encodeURIComponent(t),'_blank','noopener')}
+const KALITE=`KALİTE: Ders kitabı düzeyinde, çok ayrıntılı ve güzel olsun. Basit küre ve küp yığını yapma; gerçek biçimi LatheGeometry, TubeGeometry, ExtrudeGeometry ve köşeleri kaydırılmış organik yüzeylerle kur. Bilinen her alt yapıyı ayrı parça olarak göster, sayıları ve konumları bilimsel olarak tutarlı olsun. MeshStandardMaterial, yumuşak üç yönlü ışık, yarı saydam zarlar, içini gösteren kesit kullan.
+MEKANİZMA: Yapının çalışma mekanizmasını adım adım canlandır (hareket eden moleküller, oklar). Oynat, durdur, ileri ve geri düğmeleri olsun; her adımda kısa Türkçe açıklama görünsün.
+ARAYÜZ: Renkler koyu zemin #021014, vurgu #4fd1c5. Parça listesi olsun; parçaya dokununca ya da listeden seçince vurgulansın, Türkçe adı ve görevi yazsın. Kesiti aç/kapat ve görünümü sıfırla düğmeleri olsun. Telefon ve tablette taşmasın.`;
+const googleAc=t=>{const u=encodeURIComponent(t);window.open('https://www.google.com/search?udm=50'+(u.length<1800?'&q='+u:''),'_blank','noopener')};
+function htmlKomutu(konu){const t=`"${konu}" konusu için etkileşimli bir 3B biyoloji modeli yap. Cevabın TEK bir .html dosyasının eksiksiz kodu olsun. Kurallar: CSS ve JavaScript dosyanın içinde olsun. Three.js r128 kullan (https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js); gerekirse OrbitControls için https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js. Harici görsel veya model dosyası, localStorage ve sunucu kullanma. Ekranı dolduran, 380 px yükseklikte de çalışan, koyu lacivert arka planlı olsun. Parmakla döndürme ve yakınlaştırma olsun. Yapının parçaları doğru biçim ve konumda, ayrı renklerde olsun; bir parçaya dokununca Türkçe adı ve kısa görevi görünsün. Altında "Temsilî model, ölçekli değil" yazsın. Kodu eksiltmeden ver.
+${KALITE}`;
+ navigator.clipboard?.writeText(t).catch(()=>{});googleAc(t)}
 // HTML modeller yalıtılmış çerçevede çalışır: kayıtlı anahtarlara erişemez
 function cerceve(html){const f=document.createElement('iframe');f.setAttribute('sandbox','allow-scripts');f.title='HTML 3B görünüm';f.style.cssText='display:block;width:100%;height:380px;border:0;border-radius:12px;background:#08131f';f.srcdoc=html;return f}
 async function repoModel(S,url,note,live){
@@ -812,7 +817,8 @@ async function modelIndir(x){
 }
 // TOPLU MODEL: bir ana başlığın alt başlıkları için tek dosyada modeller, sonra sırayla yerleştirme
 function altBasliklar(ad){const i=DT.findIndex(x=>x[1]===ad),a=[];if(i<0)return a;for(let j=i+1;j<DT.length&&+DT[j][0]>+DT[i][0];j++)a.push(DT[j][1]);return a}
-function topluKomut(ad,adlar){return `"${ad}" başlığının şu alt konularının HER BİRİ için ayrı bir etkileşimli 3B biyoloji modeli yap: ${adlar.join(', ')}. Cevabın TEK bir kod bloğu olsun. Her modelden hemen önce tek satır olarak <!--MODEL: konunun adı--> yaz (adı yukarıdaki gibi aynen yaz), ardından <!DOCTYPE html> ile başlayıp </html> ile biten eksiksiz sayfayı ver. Her sayfa kendi başına çalışsın; CSS ve JavaScript içinde olsun. Three.js r128 kullan (https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js). Harici görsel veya model dosyası, localStorage ve sunucu kullanma. 380 px yükseklikte çalışsın, koyu lacivert arka plan, parmakla döndürme ve yakınlaştırma olsun. Parçalar ayrı renklerde olsun; dokununca Türkçe adı ve görevi görünsün. Altında "Temsilî model, ölçekli değil" yazsın. Kodları kısa tut ama eksiltme. Sığmazsa bir modeli yarım bırakma, kalan konuları sonraki mesajda aynı biçimde ver.`}
+function topluKomut(ad,adlar){return `"${ad}" başlığının şu alt konularının HER BİRİ için ayrı bir etkileşimli 3B biyoloji modeli yap: ${adlar.join(', ')}. Cevabın TEK bir kod bloğu olsun. Her modelden hemen önce tek satır olarak <!--MODEL: konunun adı--> yaz (adı yukarıdaki gibi aynen yaz), ardından <!DOCTYPE html> ile başlayıp </html> ile biten eksiksiz sayfayı ver. Her sayfa kendi başına çalışsın; CSS ve JavaScript içinde olsun. Three.js r128 kullan (https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js). Harici görsel veya model dosyası, localStorage ve sunucu kullanma. 380 px yükseklikte çalışsın, koyu lacivert arka plan, parmakla döndürme ve yakınlaştırma olsun. Parçalar ayrı renklerde olsun; dokununca Türkçe adı ve görevi görünsün. Altında "Temsilî model, ölçekli değil" yazsın. Kodları KISALTMA, ayrıntıdan ödün verme. Her mesajda yalnızca BİR ya da sığıyorsa iki model ver, yarım bırakma; ben DEVAM yazınca sıradakine geç.
+${KALITE}`}
 function ayikla(metin,adlar){const p=metin.split(/<!--\s*MODEL\s*:\s*(.*?)\s*-->/i),b=new Map();for(let i=1;i<p.length;i+=2){const n=adlar.find(a=>slug(a)===slug(p[i])),h=p[i+1].match(/(<!doctype html|<html)[\s\S]*<\/html>/i);if(n&&h)b.set(n,h[0])}return adlar.filter(a=>b.has(a)).map(a=>({ad:a,html:b.get(a)}))}
 function topluKur(dlg,ad){
  const adlar=altBasliklar(ad);if(!adlar.length)return;
@@ -834,7 +840,7 @@ function topluKur(dlg,ad){
  kutu.addEventListener('change',async e=>{e.stopPropagation();if(!e.target.matches('[data-toplu]'))return;for(const f of e.target.files)ekle(await f.text())});
  kutu.addEventListener('click',async e=>{
   const b=e.target.closest('[data-t]');if(!b)return;e.stopPropagation();if(mesgul)return;const t=b.dataset.t;
-  if(t==='komut'||t==='eksik'){const k=topluKomut(ad,t==='eksik'?adlar.filter(a=>!toplanan.has(a)):adlar);navigator.clipboard?.writeText(k).catch(()=>{});window.open('https://www.google.com/search?udm=50&q='+encodeURIComponent(k),'_blank','noopener');say('Komut kopyalandı. Google’da boşsa yapıştırın.')}
+  if(t==='komut'||t==='eksik'){const k=topluKomut(ad,t==='eksik'?adlar.filter(a=>!toplanan.has(a)):adlar);navigator.clipboard?.writeText(k).catch(()=>{});googleAc(k);say('Komut kopyalandı. Google’da boşsa yapıştırın.')}
   if(t==='don')bas();
   if(t==='atla'){n++;goster()}
   if(t==='basla'){mesgul=true;say('Mevcut modeller kontrol ediliyor…');await repoReady;mesgul=false;sira=adlar.filter(a=>toplanan.has(a)).map(a=>({ad:a,html:toplanan.get(a)}));n=0;goster()}
@@ -1182,4 +1188,6 @@ const gec=()=>{m.classList.remove('gec');void m.offsetWidth;m.classList.add('gec
 addEventListener('hashchange',gec);gec();
 m.addEventListener('animationend',e=>{if(e.target===m)m.classList.remove('gec')})})();
 </script>
+<script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));navigator.storage?.persist?.().catch(()=>{})}</script>
+<a class="bv-l" href="lab.html" style="left:max(12px,env(safe-area-inset-left));right:auto">🔬 Laboratuvar</a>
 </body></html>
