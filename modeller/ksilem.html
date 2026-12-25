@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Ksilem (Odun Boruları) — Gerçekçi 3B Biyoloji Modeli</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      overflow: hidden;
+      background-color: #061022;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #f1f5f9;
+    }
+
+    #canvas-container {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .top-bar {
+      position: fixed;
+      top: 10px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      pointer-events: none;
+      z-index: 10;
+      gap: 8px;
+    }
+
+    .title-badge {
+      background: rgba(9, 20, 42, 0.85);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 10px;
+      padding: 7px 11px;
+      pointer-events: auto;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+
+    .title-badge h1 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #38bdf8;
+      letter-spacing: 0.2px;
+      line-height: 1.2;
+    }
+
+    .title-badge p {
+      font-size: 11px;
+      color: #94a3b8;
+      margin-top: 2px;
+    }
+
+    .controls-group {
+      display: flex;
+      gap: 6px;
+      pointer-events: auto;
+    }
+
+    .btn {
+      background: rgba(9, 20, 42, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      color: #e2e8f0;
+      border-radius: 9px;
+      padding: 6px 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .btn:hover, .btn:active {
+      border-color: #38bdf8;
+      color: #ffffff;
+      background: rgba(18, 38, 74, 0.95);
+    }
+
+    .btn.active {
+      background: rgba(14, 116, 144, 0.88);
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    .legend-bar {
+      position: fixed;
+      top: 62px;
+      left: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      z-index: 10;
+      pointer-events: none;
+    }
+
+    .legend-item {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(9, 20, 42, 0.82);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 20px;
+      padding: 4px 10px 4px 7px;
+      font-size: 11px;
+      color: #e2e8f0;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+      width: fit-content;
+    }
+
+    .legend-item:hover, .legend-item.selected {
+      border-color: #38bdf8;
+      background: rgba(18, 38, 74, 0.96);
+      transform: translateX(2px);
+    }
+
+    .color-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .info-card {
+      position: fixed;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(92vw, 450px);
+      background: rgba(8, 18, 38, 0.93);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      border-radius: 12px;
+      padding: 10px 14px;
+      z-index: 15;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .info-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .info-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .info-swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      flex-shrink: 0;
+    }
+
+    .info-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    .info-close {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 16px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 2px 5px;
+    }
+
+    .info-close:hover {
+      color: #ffffff;
+    }
+
+    .info-desc {
+      font-size: 12px;
+      line-height: 1.42;
+      color: #cbd5e1;
+    }
+
+    .disclaimer {
+      position: fixed;
+      bottom: 6px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-size: 11px;
+      color: #64748b;
+      letter-spacing: 0.3px;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    @media (max-height: 440px) {
+      .top-bar { top: 6px; left: 8px; right: 8px; }
+      .title-badge { padding: 5px 9px; }
+      .title-badge h1 { font-size: 12.5px; }
+      .title-badge p { display: none; }
+      .btn { padding: 4px 8px; font-size: 10.5px; }
+      .legend-bar { top: 38px; left: 8px; gap: 3px; }
+      .legend-item { padding: 2px 7px 2px 5px; font-size: 9.8px; }
+      .color-dot { width: 8px; height: 8px; }
+      .info-card { bottom: 20px; padding: 7px 11px; width: min(94vw, 430px); }
+      .info-title { font-size: 12px; }
+      .info-desc { font-size: 10.8px; line-height: 1.3; }
+      .disclaimer { bottom: 3px; font-size: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <div class="top-bar">
+    <div class="title-badge">
+      <h1>Ksilem (Odun Boruları)</h1>
+      <p>Döndürün, yakınlaştırın ve parçalara dokunun</p>
+    </div>
+    <div class="controls-group">
+      <button id="btn-flow" class="btn active" title="Su ve mineral akışını aç/kapat">Akış: Açık</button>
+      <button id="btn-reset" class="btn" title="Kamerayı sıfırla">Sıfırla</button>
+    </div>
+  </div>
+
+  <div class="legend-bar" id="legend-bar"></div>
+
+  <div class="info-card" id="info-card">
+    <div class="info-header">
+      <div class="info-title-wrap">
+        <span class="info-swatch" id="info-swatch" style="background:#38bdf8;"></span>
+        <span class="info-title" id="info-title">Ksilem İletim Demeti</span>
+      </div>
+      <button class="info-close" id="info-close" title="Kapat">&times;</button>
+    </div>
+    <div class="info-desc" id="info-desc">
+      Kökten alınan su ve çözünmüş mineralleri gövde ve yapraklara tek yönlü (aşağıdan yukarıya) taşıyan dokudur. İncelemek için bir parçaya dokunun.
+    </div>
+  </div>
+
+  <div class="disclaimer">Temsilî model, ölçekli değil</div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script>
+    (function () {
+      "use strict";
+
+      const PARTS = {
+        trachea: {
+          id: "trachea",
+          name: "Trake (Ksilem Borusu)",
+          colorHex: "#d97706",
+          colorInt: 0xd97706,
+          description: "Geniş çaplı, uç uca eklenmiş cansız hücrelerden oluşan ana su iletim borusudur. Odunlaşmış kalın çeperi yüksek su gerilimine dayanır."
+        },
+        perforation: {
+          id: "perforation",
+          name: "Perforasyon Tablası (Delikli Ara Çeper)",
+          colorHex: "#facc15",
+          colorInt: 0xfacc15,
+          description: "Üst üste gelen trake elemanlarının ara çeperlerinin erimesiyle oluşan delikli geçittir; suyun kesintisiz ve hızlı yükselmesini sağlar."
+        },
+        lignin: {
+          id: "lignin",
+          name: "Lignin (Odun Özü) Sarmal & Halkaları",
+          colorHex: "#92400e",
+          colorInt: 0x92400e,
+          description: "Hücre çeperinin iç yüzeyinde sarmal ve halkasal biriken sert polimerdir. Terleme-çekim kuvveti altında borunun içe çökmesini engeller."
+        },
+        tracheid: {
+          id: "tracheid",
+          name: "Trakeit",
+          colorHex: "#ea580c",
+          colorInt: 0xea580c,
+          description: "Uçları sivri, iğ biçimli ve dar çaplı cansız iletim hücreleridir. Hem su taşınmasına katılır hem de bitkiye mekanik destek verir."
+        },
+        pits: {
+          id: "pits",
+          name: "Kenarlı Geçitler (Yan Çeper Delikleri)",
+          colorHex: "#2dd4bf",
+          colorInt: 0x2dd4bf,
+          description: "Lignin birikiminin olmadığı ince yan çeper açıklıklarıdır. Komşu trake ve trakeitler arasında yanal su ve mineral geçişini sağlar."
+        },
+        parenchyma: {
+          id: "parenchyma",
+          name: "Ksilem Parankiması",
+          colorHex: "#22c55e",
+          colorInt: 0x22c55e,
+          description: "Ksilemdeki tek canlı hücre grubudur. Nişasta ve su depolar; ayrıca iletim elemanlarına yanal madde aktarımı yapar."
+        },
+        sclerenchyma: {
+          id: "sclerenchyma",
+          name: "Ksilem Sklerankiması (Destek Lifleri)",
+          colorHex: "#a855f7",
+          colorInt: 0xa855f7,
+          description: "Çeperleri çok kalınlaşmış, dar lümenli ve sivri uçlu ölü destek hücreleridir. İletim demetine mekanik sağlamlık kazandırır."
+        },
+        water: {
+          id: "water",
+          name: "Su ve Mineral Akışı (Tek Yönlü)",
+          colorHex: "#38bdf8",
+          colorInt: 0x38bdf8,
+          description: "Kök basıncı, kılcallık ve terleme-çekim kuvveti etkisiyle su ve minerallerin kökten yapraklara doğru tek yönlü taşınımıdır."
+        }
+      };
+
+      // Prosedürel Doku (CanvasTexture + BumpMap) Üreticileri (Harici görsel kullanmadan gerçekçi yüzey dokusu)
+      function createWoodyTexture(baseHex, streakHex, bumpMode) {
+        const canvas = document.createElement("canvas");
+        canvas.width = 256;
+        canvas.height = 256;
+        const ctx = canvas.getContext("2d");
+
+        ctx.fillStyle = bumpMode ? "#808080" : baseHex;
+        ctx.fillRect(0, 0, 256, 256);
+
+        // Dikey selüloz mikrofibril lifleri ve odunsu çizgiler
+        for (let i = 0; i < 420; i++) {
+          const x = (i * 37) % 256;
+          const y = (i * 73) % 256;
+          const h = 18 + (i % 45);
+          ctx.fillStyle = bumpMode
+            ? (i % 2 === 0 ? "rgba(220,220,220,0.18)" : "rgba(40,40,40,0.22)")
+            : streakHex;
+          ctx.globalAlpha = bumpMode ? 0.35 : 0.16;
+          ctx.fillRect(x, y, 1.5, h);
+        }
+
+        // Mikro gözenekler
+        for (let i = 0; i < 140; i++) {
+          const x = (i * 53 + 17) % 256;
+          const y = (i * 97 + 11) % 256;
+          ctx.beginPath();
+          ctx.arc(x, y, 1.4, 0, Math.PI * 2);
+          ctx.fillStyle = bumpMode ? "rgba(20,20,20,0.45)" : "rgba(0,0,0,0.22)";
+          ctx.globalAlpha = 0.4;
+          ctx.fill();
+        }
+
+        const tex = new THREE.CanvasTexture(canvas);
+        tex.wrapS = THREE.RepeatWrapping;
+        tex.wrapT = THREE.RepeatWrapping;
+        tex.repeat.set(2, 3);
+        return tex;
+      }
+
+      function createCellularTexture() {
+        const canvas = document.createElement("canvas");
+        canvas.width = 256;
+        canvas.height = 256;
+        const ctx = canvas.getContext("2d");
+
+        ctx.fillStyle = "#22c55e";
+        ctx.fillRect(0, 0, 256, 256);
+
+        // Sitoplazmik granül ve organel dokusu
+        for (let i = 0; i < 260; i++) {
+          const x = (i * 61) % 256;
+          const y = (i * 89) % 256;
+          const r = 1.5 + (i % 4);
+          ctx.beginPath();
+          ctx.arc(x, y, r, 0, Math.PI * 2);
+          ctx.fillStyle = i % 3 === 0 ? "#86efac" : "#15803d";
+          ctx.globalAlpha = 0.24;
+          ctx.fill();
+        }
+
+        const tex = new THREE.CanvasTexture(canvas);
+        tex.wrapS = THREE.RepeatWrapping;
+        tex.wrapT = THREE.RepeatWrapping;
+        return tex;
+      }
+
+      const woodyColorMap = createWoodyTexture("#d97706", "#78350f", false);
+      const woodyBumpMap = createWoodyTexture("#808080", "#303030", true);
+      const tracheidColorMap = createWoodyTexture("#ea580c", "#7c2d12", false);
+      const sclerenchymaColorMap = createWoodyTexture("#a855f7", "#581c87", false);
+      const cellularMap = createCellularTexture();
+
+      // Sahne, Kamera ve Renderer
+      const container = document.getElementById("canvas-container");
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x061022);
+      scene.fog = new THREE.FogExp2(0x061022, 0.028);
+
+      const camera = new THREE.PerspectiveCamera(
+        43,
+        container.clientWidth / Math.max(container.clientHeight, 1),
+        0.1,
+        100
+      );
+      const defaultCamPos = new THREE.Vector3(6.6, 3.4, 8.0);
+      const defaultTarget = new THREE.Vector3(0, 0.05, 0);
+      camera.position.copy(defaultCamPos);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(container.clientWidth, container.clientHeight);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.08;
+      container.appendChild(renderer.domElement);
+
+      const controls = new THREE.OrbitControls(camera, renderer.domElement);
+      controls.target.copy(defaultTarget);
+      controls.enableDamping = true;
+      controls.dampingFactor = 0.07;
+      controls.rotateSpeed = 0.85;
+      controls.zoomSpeed = 0.95;
+      controls.panSpeed = 0.7;
+      controls.minDistance = 3.4;
+      controls.maxDistance = 19;
+      controls.maxPolarAngle = Math.PI * 0.93;
+      controls.update();
+
+      // Stüdyo Işıklandırması (Ana ışık, dolgu ışığı, kenar/rim ışığı)
+      const hemiLight = new THREE.HemisphereLight(0xe0f2fe, 0x0f172a, 0.75);
+      scene.add(hemiLight);
+
+      const keyLight = new THREE.DirectionalLight(0xffffff, 1.05);
+      keyLight.position.set(8, 12, 9);
+      keyLight.castShadow = true;
+      keyLight.shadow.mapSize.width = 1024;
+      keyLight.shadow.mapSize.height = 1024;
+      scene.add(keyLight);
+
+      const fillLight = new THREE.DirectionalLight(0x38bdf8, 0.45);
+      fillLight.position.set(-8, -3, 6);
+      scene.add(fillLight);
+
+      const rimLight = new THREE.DirectionalLight(0xfde68a, 0.55);
+      rimLight.position.set(-4, 8, -9);
+      scene.add(rimLight);
+
+      const interactiveMeshes = [];
+      const partMeshMap = {};
+      Object.keys(PARTS).forEach((k) => { partMeshMap[k] = []; });
+
+      function registerPartMesh(mesh, partKey) {
+        mesh.userData.partKey = partKey;
+        interactiveMeshes.push(mesh);
+        partMeshMap[partKey].push(mesh);
+      }
+
+      function makeMaterial(colorInt, opts = {}) {
+        return new THREE.MeshStandardMaterial({
+          color: colorInt,
+          map: opts.map || null,
+          bumpMap: opts.bumpMap || null,
+          bumpScale: opts.bumpScale || 0.025,
+          roughness: opts.roughness !== undefined ? opts.roughness : 0.46,
+          metalness: opts.metalness !== undefined ? opts.metalness : 0.06,
+          transparent: opts.transparent || false,
+          opacity: opts.opacity !== undefined ? opts.opacity : 1.0,
+          side: opts.side || THREE.FrontSide,
+          emissive: new THREE.Color(0x000000),
+          emissiveIntensity: 0
+        });
+      }
+
+      const xylemBundle = new THREE.Group();
+      scene.add(xylemBundle);
+
+      // 1. TRAKE (ANA ODUN BORUSU) — Kesitli, pürüzlü odunsu duvarlı silindir
+      const rOuter = 1.2;
+      const rInner = 0.96;
+      const vesselH = 5.5;
+      const thetaStart = Math.PI * 0.16;
+      const thetaLength = Math.PI * 1.54;
+
+      const tracheaGroup = new THREE.Group();
+      tracheaGroup.position.set(-0.25, 0, 0.25);
+      xylemBundle.add(tracheaGroup);
+
+      const tracheaMat = makeMaterial(PARTS.trachea.colorInt, {
+        map: woodyColorMap,
+        bumpMap: woodyBumpMap,
+        bumpScale: 0.032,
+        roughness: 0.52,
+        side: THREE.DoubleSide
+      });
+
+      const outerCyl = new THREE.Mesh(
+        new THREE.CylinderGeometry(rOuter, rOuter, vesselH, 48, 1, true, thetaStart, thetaLength),
+        tracheaMat
+      );
+      outerCyl.castShadow = true;
+      outerCyl.receiveShadow = true;
+      registerPartMesh(outerCyl, "trachea");
+      tracheaGroup.add(outerCyl);
+
+      const innerCyl = new THREE.Mesh(
+        new THREE.CylinderGeometry(rInner, rInner, vesselH, 48, 1, true, thetaStart, thetaLength),
+        tracheaMat
+      );
+      innerCyl.receiveShadow = true;
+      registerPartMesh(innerCyl, "trachea");
+      tracheaGroup.add(innerCyl);
+
+      // Üst ve alt kesit halkaları
+      const capGeo = new THREE.RingGeometry(rInner, rOuter, 48, 1, thetaStart, thetaLength);
+      const topCap = new THREE.Mesh(capGeo, tracheaMat);
+      topCap.rotation.x = -Math.PI / 2;
+      topCap.position.y = vesselH / 2;
+      registerPartMesh(topCap, "trachea");
+      tracheaGroup.add(topCap);
+
+      const botCap = new THREE.Mesh(capGeo, tracheaMat);
+      botCap.rotation.x = Math.PI / 2;
+      botCap.position.y = -vesselH / 2;
+      registerPartMesh(botCap, "trachea");
+      tracheaGroup.add(botCap);
+
+      // Kesit yan duvarları
+      const wallThick = rOuter - rInner;
+      const midR = (rOuter + rInner) / 2;
+      const cutGeo = new THREE.BoxGeometry(wallThick, vesselH, 0.045);
+
+      [thetaStart, thetaStart + thetaLength].forEach((ang) => {
+        const cutMesh = new THREE.Mesh(cutGeo, tracheaMat);
+        cutMesh.position.set(Math.sin(ang) * midR, 0, Math.cos(ang) * midR);
+        cutMesh.rotation.y = ang + Math.PI / 2;
+        registerPartMesh(cutMesh, "trachea");
+        tracheaGroup.add(cutMesh);
+      });
+
+      // 2. LİGNİN (ODUN ÖZÜ) SARMAL VE HALKASAL KALINLAŞMALARI
+      const ligninMat = makeMaterial(PARTS.lignin.colorInt, {
+        bumpMap: woodyBumpMap,
+        bumpScale: 0.02,
+        roughness: 0.34,
+        metalness: 0.14
+      });
+
+      // Alt bölmede halkasal (annular) lignin kalınlaşmaları
+      [-2.35, -1.75, -1.15, -0.58].forEach((yPos) => {
+        const ring = new THREE.Mesh(
+          new THREE.TorusGeometry(rInner + 0.008, 0.052, 14, 52, thetaLength),
+          ligninMat
+        );
+        ring.rotation.x = Math.PI / 2;
+        ring.rotation.z = -thetaStart + Math.PI / 2;
+        ring.position.y = yPos;
+        registerPartMesh(ring, "lignin");
+        tracheaGroup.add(ring);
+      });
+
+      // Üst bölmede sarmal (helikal/spiral) lignin kalınlaşması (TubeGeometry ile gerçek 3B yay)
+      const helixPoints = [];
+      const helixSteps = 110;
+      const turns = 2.6;
+      for (let i = 0; i <= helixSteps; i++) {
+        const t = i / helixSteps;
+        const a = thetaStart + 0.05 + (t * turns * Math.PI * 2);
+        // Sadece açık olmayan (kesit dışı) kısımlarda sürekli görünüm için açıyı sar
+        const wrappedA = thetaStart + ((a - thetaStart) % thetaLength);
+        const y = 0.45 + t * 2.05;
+        // Kesit boşluğundan atlamamak için y ekseninde bölünmüş yaylar çizelim
+        helixPoints.push(new THREE.Vector3(
+          Math.sin(wrappedA) * (rInner - 0.015),
+          y,
+          Math.cos(wrappedA) * (rInner - 0.015)
+        ));
+      }
+
+      // Kesit boşluğundan geçen uzun atlamaları önlemek için 3 ayrı sarmal yay segmenti oluştur
+      for (let s = 0; s < 3; s++) {
+        const segPts = [];
+        const segSteps = 32;
+        for (let i = 0; i <= segSteps; i++) {
+          const f = i / segSteps;
+          const ang = thetaStart + 0.04 + f * (thetaLength - 0.08);
+          const y = 0.42 + s * 0.72 + f * 0.58;
+          segPts.push(new THREE.Vector3(
+            Math.sin(ang) * (rInner - 0.012),
+            y,
+            Math.cos(ang) * (rInner - 0.012)
+          ));
+        }
+        const curve = new THREE.CatmullRomCurve3(segPts);
+        const tubeGeo = new THREE.TubeGeometry(curve, 36, 0.046, 10, false);
+        const helixMesh = new THREE.Mesh(tubeGeo, ligninMat);
+        registerPartMesh(helixMesh, "lignin");
+        tracheaGroup.add(helixMesh);
+      }
+
+      // 3. PERFORASYON TABLASI (DELİKLİ ARA ÇEPER) — İki trake hücresinin birleşim sınırı (y = 0)
+      const perfMat = makeMaterial(PARTS.perforation.colorInt, {
+        bumpMap: woodyBumpMap,
+        bumpScale: 0.015,
+        roughness: 0.32,
+        metalness: 0.1,
+        side: THREE.DoubleSide
+      });
+
+      const perfShape = new THREE.Shape();
+      perfShape.absarc(0, 0, rInner + 0.01, 0, Math.PI * 2, false);
+
+      const perfHoles = [
+        [0.0, 0.0, 0.21],
+        [0.46, 0.14, 0.17],
+        [-0.46, 0.14, 0.17],
+        [0.26, -0.44, 0.17],
+        [-0.26, -0.44, 0.17],
+        [0.25, 0.46, 0.16],
+        [-0.25, 0.46, 0.16]
+      ];
+      perfHoles.forEach(([hx, hy, hr]) => {
+        const holePath = new THREE.Path();
+        holePath.absarc(hx, hy, hr, 0, Math.PI * 2, true);
+        perfShape.holes.push(holePath);
+      });
+
+      const perfGeo = new THREE.ExtrudeGeometry(perfShape, {
+        depth: 0.09,
+        bevelEnabled: true,
+        bevelThickness: 0.016,
+        bevelSize: 0.016,
+        bevelSegments: 2,
+        curveSegments: 36
+      });
+      const perfMesh = new THREE.Mesh(perfGeo, perfMat);
+      perfMesh.rotation.x = Math.PI / 2;
+      perfMesh.position.y = 0.045;
+      registerPartMesh(perfMesh, "perforation");
+      tracheaGroup.add(perfMesh);
+
+      // 4. KENARLI GEÇİTLER (PITS) — Dış ve iç çeperde belirgin geçit halkaları ve gözenekleri
+      const pitRimMat = makeMaterial(PARTS.pits.colorInt, { roughness: 0.26, metalness: 0.16 });
+      const pitPoreMat = makeMaterial(0x042f2e, { roughness: 0.7 });
+
+      const pitOuterGeo = new THREE.TorusGeometry(0.088, 0.025, 10, 22);
+      const pitInnerGeo = new THREE.CylinderGeometry(0.056, 0.056, 0.06, 14);
+
+      const pitAngles = [0.85, 1.38, 1.92, 2.48, 3.05, 3.62, 4.18, 4.72];
+      const pitRows = [-2.05, -1.45, -0.85, 0.65, 1.35, 2.05];
+
+      pitRows.forEach((py, rIdx) => {
+        pitAngles.forEach((ang, cIdx) => {
+          if ((rIdx + cIdx) % 2 !== 0) return;
+          const pitUnit = new THREE.Group();
+          const rad = rOuter + 0.004;
+          pitUnit.position.set(Math.sin(ang) * rad, py, Math.cos(ang) * rad);
+          pitUnit.lookAt(Math.sin(ang) * (rad + 1), py, Math.cos(ang) * (rad + 1));
+
+          const rim = new THREE.Mesh(pitOuterGeo, pitRimMat);
+          const pore = new THREE.Mesh(pitInnerGeo, pitPoreMat);
+          pore.rotation.x = Math.PI / 2;
+
+          registerPartMesh(rim, "pits");
+          registerPartMesh(pore, "pits");
+          pitUnit.add(rim, pore);
+          tracheaGroup.add(pitUnit);
+        });
+      });
+
+      // 5. TRAKEİTLER — Uçları sivri, iğ biçimli odunlaşmış borucuklar (Biri yarım kesitli)
+      const tracheidMat = makeMaterial(PARTS.tracheid.colorInt, {
+        map: tracheidColorMap,
+        bumpMap: woodyBumpMap,
+        bumpScale: 0.026,
+        roughness: 0.48,
+        side: THREE.DoubleSide
+      });
+
+      function createTracheid(x, y, z, height, maxRadius, cutOpen) {
+        const group = new THREE.Group();
+        group.position.set(x, y, z);
+
+        const profile = [
+          new THREE.Vector2(0.008, -height / 2),
+          new THREE.Vector2(maxRadius * 0.52, -height * 0.35),
+          new THREE.Vector2(maxRadius, -height * 0.17),
+          new THREE.Vector2(maxRadius, height * 0.17),
+          new THREE.Vector2(maxRadius * 0.52, height * 0.35),
+          new THREE.Vector2(0.008, height / 2)
+        ];
+
+        const pStart = cutOpen ? Math.PI * 0.22 : 0;
+        const pLen = cutOpen ? Math.PI * 1.48 : Math.PI * 2;
+        const geo = new THREE.LatheGeometry(profile, 28, pStart, pLen);
+        const mesh = new THREE.Mesh(geo, tracheidMat);
+        mesh.castShadow = true;
+        registerPartMesh(mesh, "tracheid");
+        group.add(mesh);
+
+        // Trakeit yan duvarındaki geçit noktaları
+        for (let py = -height * 0.22; py <= height * 0.22; py += 0.44) {
+          const pRim = new THREE.Mesh(new THREE.TorusGeometry(0.048, 0.014, 8, 16), pitRimMat);
+          pRim.position.set(maxRadius * 0.96, py, 0.06);
+          pRim.rotation.y = Math.PI / 2;
+          registerPartMesh(pRim, "pits");
+          group.add(pRim);
+        }
+
+        xylemBundle.add(group);
+        return group;
+      }
+
+      createTracheid(1.52, 0.35, 0.42, 5.2, 0.35, true);
+      createTracheid(1.36, -0.45, -0.48, 5.0, 0.32, false);
+      createTracheid(-1.82, 0.15, -0.22, 5.1, 0.33, false);
+
+      // 6. KSİLEM PARANKİMASI — Canlı, yarı saydam, çekirdekli depo hücreleri
+      const parenMat = new THREE.MeshPhysicalMaterial({
+        color: PARTS.parenchyma.colorInt,
+        map: cellularMap,
+        roughness: 0.32,
+        metalness: 0.02,
+        transparent: true,
+        opacity: 0.86,
+        clearcoat: 0.25,
+        clearcoatRoughness: 0.3
+      });
+      const nucleusMat = makeMaterial(0x064e3b, { roughness: 0.25 });
+
+      const parenCells = [
+        [-1.62, -1.85, 0.78, 0.95, 0.85],
+        [-1.65, -0.95, 0.78, 0.98, 0.85],
+        [-1.62, -0.05, 0.78, 0.95, 0.85],
+        [-1.60,  0.85, 0.76, 0.92, 0.82],
+        [ 0.62, -1.95, -1.25, 0.92, 0.85],
+        [ 0.62, -1.02, -1.25, 0.94, 0.85],
+        [ 0.62, -0.08, -1.25, 0.92, 0.85],
+        [ 0.62,  0.85, -1.25, 0.90, 0.82]
+      ];
+
+      parenCells.forEach(([px, py, pz, sx, sy]) => {
+        const cellGeo = new THREE.SphereGeometry(0.41, 20, 18);
+        cellGeo.scale(sx * 0.86, sy, 0.84);
+        const cell = new THREE.Mesh(cellGeo, parenMat);
+        cell.position.set(px, py, pz);
+        registerPartMesh(cell, "parenchyma");
+        xylemBundle.add(cell);
+
+        const nucleus = new THREE.Mesh(new THREE.SphereGeometry(0.11, 12, 12), nucleusMat);
+        nucleus.position.set(px + 0.05, py, pz + 0.13);
+        registerPartMesh(nucleus, "parenchyma");
+        xylemBundle.add(nucleus);
+      });
+
+      // 7. KSİLEM SKLERANKİMASI (DESTEK LİFLERİ) — Kalın çeperli, çok dar lümenli destek demeti
+      const sclerenchymaMat = makeMaterial(PARTS.sclerenchyma.colorInt, {
+        map: sclerenchymaColorMap,
+        bumpMap: woodyBumpMap,
+        bumpScale: 0.025,
+        roughness: 0.44
+      });
+
+      const fiberCoords = [
+        [-0.55, -0.25, -1.52, 4.7],
+        [-0.22,  0.15, -1.62, 4.9],
+        [-0.85,  0.10, -1.35, 4.6],
+        [ 1.55, -0.20, -1.12, 4.5]
+      ];
+
+      fiberCoords.forEach(([fx, fy, fz, fh]) => {
+        const fiberProfile = [
+          new THREE.Vector2(0.005, -fh / 2),
+          new THREE.Vector2(0.15, -fh * 0.36),
+          new THREE.Vector2(0.19, 0),
+          new THREE.Vector2(0.15, fh * 0.36),
+          new THREE.Vector2(0.005, fh / 2)
+        ];
+        const fiberGeo = new THREE.LatheGeometry(fiberProfile, 14);
+        const fiberMesh = new THREE.Mesh(fiberGeo, sclerenchymaMat);
+        fiberMesh.position.set(fx, fy, fz);
+        fiberMesh.castShadow = true;
+        registerPartMesh(fiberMesh, "sclerenchyma");
+        xylemBundle.add(fiberMesh);
+      });
+
+      // 8. SU VE MİNERAL AKIŞI (YUKARI DOĞRU HAREKET EDEN SU MOLEKÜLLERİ, İYONLAR VE AKIŞ OKLARI)
+      const waterGroup = new THREE.Group();
+      waterGroup.position.set(-0.25, 0, 0.25);
+      xylemBundle.add(waterGroup);
+
+      const waterMat = new THREE.MeshStandardMaterial({
+        color: PARTS.water.colorInt,
+        roughness: 0.15,
+        metalness: 0.05,
+        transparent: true,
+        opacity: 0.9,
+        emissive: new THREE.Color(0x0284c7),
+        emissiveIntensity: 0.38
+      });
+
+      const ionMat = new THREE.MeshStandardMaterial({
+        color: 0xe0f2fe,
+        roughness: 0.2,
+        emissive: new THREE.Color(0x7dd3fc),
+        emissiveIntensity: 0.55
+      });
+
+      const particles = [];
+      const totalParticles = 38;
+
+      for (let i = 0; i < totalParticles; i++) {
+        const isMineralIon = i % 4 === 0;
+        const geo = isMineralIon
+          ? new THREE.OctahedronGeometry(0.062, 0)
+          : new THREE.SphereGeometry(0.082, 14, 14);
+        const pMesh = new THREE.Mesh(geo, isMineralIon ? ionMat : waterMat);
+
+        const angle = (i * 2.39996) % (Math.PI * 2);
+        const radius = 0.14 + (i % 5) * 0.135;
+        const y0 = -2.55 + (i / totalParticles) * 5.1;
+
+        pMesh.position.set(Math.cos(angle) * radius, y0, Math.sin(angle) * radius);
+        pMesh.userData.baseX = pMesh.position.x;
+        pMesh.userData.baseZ = pMesh.position.z;
+        pMesh.userData.speed = 0.017 + (i % 4) * 0.003;
+        pMesh.userData.phase = i * 0.65;
+
+        registerPartMesh(pMesh, "water");
+        waterGroup.add(pMesh);
+        particles.push(pMesh);
+      }
+
+      // Merkezde tek yönlü yukarı akış okları
+      const arrowGroup = new THREE.Group();
+      const shaftGeo = new THREE.CylinderGeometry(0.03, 0.03, 1.35, 12);
+      const headGeo = new THREE.ConeGeometry(0.105, 0.28, 16);
+
+      [-1.32, 1.38].forEach((ay) => {
+        const shaft = new THREE.Mesh(shaftGeo, waterMat);
+        shaft.position.y = ay;
+        const head = new THREE.Mesh(headGeo, waterMat);
+        head.position.y = ay + 0.78;
+        registerPartMesh(shaft, "water");
+        registerPartMesh(head, "water");
+        arrowGroup.add(shaft, head);
+      });
+      waterGroup.add(arrowGroup);
+
+      // Sol Üst Hızlı Parça Seçim Listesi (Legend)
+      const legendBar = document.getElementById("legend-bar");
+      const legendItems = {};
+
+      Object.values(PARTS).forEach((part) => {
+        const item = document.createElement("div");
+        item.className = "legend-item";
+        item.innerHTML = `<span class="color-dot" style="background:${part.colorHex};"></span><span>${part.name.split(" (")[0]}</span>`;
+        item.addEventListener("click", (e) => {
+          e.stopPropagation();
+          selectPart(part.id);
+        });
+        legendBar.appendChild(item);
+        legendItems[part.id] = item;
+      });
+
+      // Bilgi Kartı ve Vurgulama
+      const infoCard = document.getElementById("info-card");
+      const infoTitle = document.getElementById("info-title");
+      const infoDesc = document.getElementById("info-desc");
+      const infoSwatch = document.getElementById("info-swatch");
+      const infoClose = document.getElementById("info-close");
+
+      function clearHighlights() {
+        Object.keys(partMeshMap).forEach((key) => {
+          const isWater = key === "water";
+          partMeshMap[key].forEach((m) => {
+            if (m.material && m.material.emissive) {
+              m.material.emissive.setHex(isWater ? 0x0284c7 : 0x000000);
+              m.material.emissiveIntensity = isWater ? 0.38 : 0;
+            }
+          });
+          if (legendItems[key]) {
+            legendItems[key].classList.remove("selected");
+          }
+        });
+      }
+
+      function selectPart(partKey) {
+        if (!partKey || !PARTS[partKey]) return;
+        clearHighlights();
+
+        const part = PARTS[partKey];
+        infoTitle.textContent = part.name;
+        infoDesc.textContent = part.description;
+        infoSwatch.style.background = part.colorHex;
+        infoCard.style.display = "block";
+        infoCard.style.borderColor = part.colorHex;
+
+        if (legendItems[partKey]) {
+          legendItems[partKey].classList.add("selected");
+        }
+
+        partMeshMap[partKey].forEach((m) => {
+          if (m.material && m.material.emissive) {
+            m.material.emissive.setHex(part.colorInt);
+            m.material.emissiveIntensity = 0.45;
+          }
+        });
+      }
+
+      infoClose.addEventListener("click", () => {
+        infoCard.style.display = "none";
+        clearHighlights();
+      });
+
+      // Dokunma ve Tıklama Algılama (Raycaster)
+      const raycaster = new THREE.Raycaster();
+      const pointer = new THREE.Vector2();
+      let downPos = { x: 0, y: 0 };
+      let downTime = 0;
+
+      renderer.domElement.addEventListener("pointerdown", (e) => {
+        downPos.x = e.clientX;
+        downPos.y = e.clientY;
+        downTime = performance.now();
+      });
+
+      renderer.domElement.addEventListener("pointerup", (e) => {
+        const dist = Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y);
+        const dt = performance.now() - downTime;
+
+        if (dist < 8 && dt < 400) {
+          const rect = renderer.domElement.getBoundingClientRect();
+          pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+          pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+          raycaster.setFromCamera(pointer, camera);
+          const hits = raycaster.intersectObjects(interactiveMeshes, false);
+
+          if (hits.length > 0) {
+            selectPart(hits[0].object.userData.partKey);
+          }
+        }
+      });
+
+      // Üst Kontrol Düğmeleri
+      let isFlowing = true;
+      const btnFlow = document.getElementById("btn-flow");
+      const btnReset = document.getElementById("btn-reset");
+
+      btnFlow.addEventListener("click", () => {
+        isFlowing = !isFlowing;
+        btnFlow.textContent = isFlowing ? "Akış: Açık" : "Akış: Durdu";
+        btnFlow.classList.toggle("active", isFlowing);
+      });
+
+      btnReset.addEventListener("click", () => {
+        camera.position.copy(defaultCamPos);
+        controls.target.copy(defaultTarget);
+        controls.update();
+      });
+
+      // Pencere Boyutlandırma
+      function onResize() {
+        const w = container.clientWidth || window.innerWidth;
+        const h = Math.max(container.clientHeight || window.innerHeight, 1);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+        renderer.setSize(w, h);
+      }
+      window.addEventListener("resize", onResize);
+
+      // Animasyon Döngüsü
+      let tClock = 0;
+      function animate() {
+        requestAnimationFrame(animate);
+        tClock += 0.03;
+
+        if (isFlowing) {
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.position.y += p.userData.speed;
+            if (p.position.y > 2.7) {
+              p.position.y = -2.7;
+            }
+            p.position.x = p.userData.baseX + Math.sin(tClock + p.userData.phase) * 0.028;
+            p.position.z = p.userData.baseZ + Math.cos(tClock + p.userData.phase) * 0.028;
+          }
+          arrowGroup.position.y = Math.sin(tClock * 1.6) * 0.075;
+        }
+
+        controls.update();
+        renderer.render(scene, camera);
+      }
+
+      animate();
+    })();
+  </script>
+</body>
+</html>
