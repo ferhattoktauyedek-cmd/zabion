@@ -810,12 +810,49 @@ async function modelIndir(x){
  if(g.size>25e6)throw Error('Model 25 MB’den büyük, başka model seçin.');
  return(await fetch(g.url)).blob();
 }
+// TOPLU MODEL: bir ana başlığın alt başlıkları için tek dosyada modeller, sonra sırayla yerleştirme
+function altBasliklar(ad){const i=DT.findIndex(x=>x[1]===ad),a=[];if(i<0)return a;for(let j=i+1;j<DT.length&&+DT[j][0]>+DT[i][0];j++)a.push(DT[j][1]);return a}
+function topluKomut(ad,adlar){return `"${ad}" başlığının şu alt konularının HER BİRİ için ayrı bir etkileşimli 3B biyoloji modeli yap: ${adlar.join(', ')}. Cevabın TEK bir kod bloğu olsun. Her modelden hemen önce tek satır olarak <!--MODEL: konunun adı--> yaz (adı yukarıdaki gibi aynen yaz), ardından <!DOCTYPE html> ile başlayıp </html> ile biten eksiksiz sayfayı ver. Her sayfa kendi başına çalışsın; CSS ve JavaScript içinde olsun. Three.js r128 kullan (https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js). Harici görsel veya model dosyası, localStorage ve sunucu kullanma. 380 px yükseklikte çalışsın, koyu lacivert arka plan, parmakla döndürme ve yakınlaştırma olsun. Parçalar ayrı renklerde olsun; dokununca Türkçe adı ve görevi görünsün. Altında "Temsilî model, ölçekli değil" yazsın. Kodları kısa tut ama eksiltme. Sığmazsa bir modeli yarım bırakma, kalan konuları sonraki mesajda aynı biçimde ver.`}
+function ayikla(metin,adlar){const p=metin.split(/<!--\s*MODEL\s*:\s*(.*?)\s*-->/i),b=new Map();for(let i=1;i<p.length;i+=2){const n=adlar.find(a=>slug(a)===slug(p[i])),h=p[i+1].match(/(<!doctype html|<html)[\s\S]*<\/html>/i);if(n&&h)b.set(n,h[0])}return adlar.filter(a=>b.has(a)).map(a=>({ad:a,html:b.get(a)}))}
+function topluKur(dlg,ad){
+ const adlar=altBasliklar(ad);if(!adlar.length)return;
+ const kutu=document.createElement('section');dlg.querySelector('h3').after(kutu);
+ const toplanan=new Map();let sira=[],n=0,degisti=false,mesgul=false;
+ dlg.addEventListener('close',()=>{if(degisti)route()});
+ const q=s=>kutu.querySelector(s),say=t=>{const e=q('[data-durum]');if(e)e.textContent=t};
+ const ekle=metin=>{for(const m of ayikla(metin,adlar))toplanan.set(m.ad,m.html);const eksik=adlar.filter(a=>!toplanan.has(a));
+  say(`${toplanan.size}/${adlar.length} model hazır.${eksik.length?' Eksik: '+eksik.join(', '):''}`);q('[data-t="basla"]').disabled=!toplanan.size;q('[data-t="eksik"]').hidden=!eksik.length||!toplanan.size};
+ const bas=()=>{kutu.innerHTML=`<p><b>Alt başlıkların hepsi (${adlar.length}):</b> ${esc(adlar.join(', '))}</p><button data-t="komut">Google’da hepsini oluştur (tek dosya)</button><button data-t="eksik" hidden>Eksikleri iste</button><label>Gelen dosyayı seç (.html veya .txt)<input type="file" data-toplu accept=".html,.htm,.txt,text/html,text/plain" multiple></label><label>ya da kodu buraya yapıştır<textarea rows="3" style="display:block;width:100%"></textarea></label><p data-durum role="status"></p><button data-t="basla" disabled>Yerleştir</button><hr>`;if(toplanan.size)ekle('')};
+ const goster=async()=>{
+  if(n>=sira.length){kutu.innerHTML=`<p>Bitti.</p><button data-t="don">Listeye dön</button><hr>`;return}
+  const s=sira[n],k=slug(s.ad),eski=REPO.m[k];
+  kutu.innerHTML=`<h3>${n+1}/${sira.length}: ${esc(s.ad)}</h3>${eski?'<p>Bu başlıkta zaten bir model var. Hangisi kalsın?</p><p><b>Mevcut</b></p><div data-eski></div>':''}<p><b>Yeni</b></p><div data-yeni></div><p data-durum role="status"></p><button data-t="koy">${eski?'Yenisini koy':'Yerleştir'}</button><button data-t="atla">${eski?'Eskisi kalsın':'Atla'}</button><button data-t="don">Durdur</button><hr>`;
+  q('[data-yeni]').append(cerceve(s.html));dlg.scrollTop=0;
+  if(eski){const e=q('[data-eski]');repoModel(e,eski,undefined,()=>e.isConnected)}
+ };
+ kutu.addEventListener('input',e=>{e.stopPropagation();if(e.target.matches('textarea'))ekle(e.target.value)});
+ kutu.addEventListener('change',async e=>{e.stopPropagation();if(!e.target.matches('[data-toplu]'))return;for(const f of e.target.files)ekle(await f.text())});
+ kutu.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-t]');if(!b)return;e.stopPropagation();if(mesgul)return;const t=b.dataset.t;
+  if(t==='komut'||t==='eksik'){const k=topluKomut(ad,t==='eksik'?adlar.filter(a=>!toplanan.has(a)):adlar);navigator.clipboard?.writeText(k).catch(()=>{});window.open('https://www.google.com/search?udm=50&q='+encodeURIComponent(k),'_blank','noopener');say('Komut kopyalandı. Google’da boşsa yapıştırın.')}
+  if(t==='don')bas();
+  if(t==='atla'){n++;goster()}
+  if(t==='basla'){mesgul=true;say('Mevcut modeller kontrol ediliyor…');await repoReady;mesgul=false;sira=adlar.filter(a=>toplanan.has(a)).map(a=>({ad:a,html:toplanan.get(a)}));n=0;goster()}
+  if(t==='koy'){mesgul=true;say('Yayımlanıyor…');try{
+    const s=sira[n],k=slug(s.ad),blob=new Blob([s.html],{type:'text/html'}),c='Google yapay zekâ ile oluşturuldu; uzman doğrulaması yok.';
+    await yaz('modeller',k+'.html',blob);await sil('modeller',[k+'.glb']);await yaz('modeller',k+'.txt',new Blob([c]));
+    REPO.m[k]=URL.createObjectURL(blob)+'#.html';REPO.t['modeller/'+k]=URL.createObjectURL(new Blob([c],{type:'text/plain;charset=utf-8'}));degisti=true;n++;goster()
+   }catch(x){say(x?.message||'Kaydedilemedi, tekrar deneyin.')}finally{mesgul=false}}
+ });
+ bas();
+}
 let d;
 function cekmece(tur,ad){
  d?.remove();d=document.createElement('dialog');d.id='cek';const m=tur==='m';
  const kutu=(k,et)=>`<label>${et}<input type="password" data-k="${k}" value="${esc(ls(k))}" autocomplete="off"></label>`;
  d.innerHTML=`<button data-x="kapat">Kapat</button>${tur?`<h3>${esc(ad)}: ${m?'3B model':'görsel'}</h3><input data-q aria-label="Arama" value="${esc(ad.replace(/^(Mikroskop|Canlı) /,''))}"><button data-x="ara">Ara</button>${m?'<button data-x="html">Google’da HTML modeli oluştur</button>':''}${m?'':'<button data-x="google">Google Görseller’de aç</button><button data-x="yapistir">Kopyalanan görseli yapıştır</button>'}<label>veya dosya yükle${m?' (GLB ya da HTML)':''}<input type="file" data-f accept="${m?'.glb,.html,.htm,model/gltf-binary,text/html':'image/*'}"></label>${m?'':'<button data-x="komut">Yapay zekâ komutunu kopyala</button>'}<div class="iz"></div><p role="status"></p><div class="on"></div><button data-x="sil">Varsayılana dön</button>`:`<h3>Düzenleme anahtarı</h3><p>Yalnızca bu cihazda saklanır.</p>${kutu('ght','GitHub anahtarı')}<button data-x="sina">Kaydet ve sına</button>${kutu('sft','Sketchfab anahtarı (yazınca kaydedilir)')}<p role="status"></p>`}`;
  document.body.append(d);d.showModal();
+ if(tur==='m')topluKur(d,ad);
  const q=s=>d.querySelector(s),say=t=>q('[role=status]').textContent=t,k=tur&&slug(ad),dir=m?'modeller':'gorseller';
  let bulunan=[],secim,mesgul=false,en='';
  let duzen;
