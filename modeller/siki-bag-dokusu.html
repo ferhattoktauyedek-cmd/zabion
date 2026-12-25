@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Sıkı Bağ Dokusu - 3B Biyoloji Modeli</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html, body {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    background-color: #021014;
+    color: #e2f1f4;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    overflow: hidden;
+    user-select: none;
+  }
+  #canvas-container {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+  }
+  .ui-panel {
+    position: absolute;
+    background: rgba(2, 16, 20, 0.84);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(79, 209, 197, 0.28);
+    border-radius: 10px;
+    z-index: 10;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  }
+  /* Üst Başlık ve Hızlı Araçlar */
+  #header-bar {
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  #header-title {
+    display: flex;
+    flex-direction: column;
+  }
+  #header-title h1 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #4fd1c5;
+    letter-spacing: 0.3px;
+  }
+  #header-title span {
+    font-size: 11px;
+    color: #8bb8be;
+  }
+  .btn-group {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  button {
+    background: rgba(79, 209, 197, 0.12);
+    color: #e2f1f4;
+    border: 1px solid rgba(79, 209, 197, 0.4);
+    border-radius: 6px;
+    padding: 5px 9px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  button:hover {
+    background: rgba(79, 209, 197, 0.26);
+    border-color: #4fd1c5;
+  }
+  button.active {
+    background: #4fd1c5;
+    color: #021014;
+    border-color: #4fd1c5;
+  }
+  button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  /* Sol/Üst Parça Listesi */
+  #parts-panel {
+    top: 64px;
+    left: 10px;
+    width: 215px;
+    max-height: calc(100% - 190px);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  #parts-header {
+    padding: 7px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #4fd1c5;
+    border-bottom: 1px solid rgba(79, 209, 197, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+  }
+  #parts-list {
+    overflow-y: auto;
+    padding: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  #parts-list::-webkit-scrollbar {
+    width: 4px;
+  }
+  #parts-list::-webkit-scrollbar-thumb {
+    background: rgba(79, 209, 197, 0.35);
+    border-radius: 4px;
+  }
+  .part-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background 0.15s;
+  }
+  .part-item:hover {
+    background: rgba(79, 209, 197, 0.12);
+  }
+  .part-item.selected {
+    background: rgba(79, 209, 197, 0.22);
+    border-color: #4fd1c5;
+    color: #ffffff;
+    font-weight: 600;
+  }
+  .color-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 1px solid rgba(255,255,255,0.4);
+  }
+
+  /* Sağ Bilgi Kartı */
+  #info-panel {
+    top: 64px;
+    right: 10px;
+    width: 245px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  #info-badge {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #4fd1c5;
+    font-weight: 700;
+  }
+  #info-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+  #info-desc {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #b8d8de;
+  }
+
+  /* Alt Mekanizma Oynatıcı */
+  #mech-panel {
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(560px, calc(100% - 20px));
+    padding: 8px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  #mech-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  #mech-step-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #4fd1c5;
+  }
+  #mech-desc {
+    font-size: 11.5px;
+    line-height: 1.35;
+    color: #d6eef2;
+  }
+  .step-dots {
+    display: flex;
+    gap: 4px;
+  }
+  .step-dot {
+    width: 18px;
+    height: 4px;
+    border-radius: 2px;
+    background: rgba(79, 209, 197, 0.25);
+    transition: background 0.2s;
+  }
+  .step-dot.active {
+    background: #4fd1c5;
+  }
+
+  /* Alt Bilgi Notu */
+  #footer-note {
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 10.5px;
+    color: rgba(184, 216, 222, 0.75);
+    z-index: 10;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  /* Küçük Ekran / 380px Yükseklik Uyumluluğu */
+  @media (max-width: 720px), (max-height: 500px) {
+    #header-bar {
+      top: 6px;
+      left: 6px;
+      right: 6px;
+      padding: 6px 8px;
+    }
+    #header-title h1 { font-size: 13px; }
+    #header-title span { display: none; }
+    button { padding: 4px 7px; font-size: 10.5px; }
+
+    #parts-panel {
+      top: 46px;
+      left: 6px;
+      width: 165px;
+      max-height: calc(100% - 145px);
+    }
+    #parts-panel.collapsed #parts-list {
+      display: none;
+    }
+    .part-item { font-size: 10.5px; padding: 4px 6px; }
+
+    #info-panel {
+      top: 46px;
+      right: 6px;
+      width: 185px;
+      padding: 7px 9px;
+    }
+    #info-title { font-size: 12.5px; }
+    #info-desc { font-size: 10.5px; line-height: 1.3; }
+
+    #mech-panel {
+      bottom: 20px;
+      width: calc(100% - 12px);
+      padding: 6px 9px;
+      gap: 4px;
+    }
+    #mech-step-title { font-size: 11px; }
+    #mech-desc { font-size: 10.5px; line-height: 1.25; }
+    #footer-note { font-size: 9.5px; bottom: 2px; }
+  }
+</style>
+</head>
+<body>
+
+<div id="canvas-container"></div>
+
+<!-- Üst Kontrol Çubuğu -->
+<div id="header-bar" class="ui-panel">
+  <div id="header-title">
+    <h1>Sıkı Bağ Dokusu (Düzenli &amp; Düzensiz)</h1>
+    <span>İnteraktif 3B Histoloji &amp; Biyomekanik Modeli</span>
+  </div>
+  <div class="btn-group">
+    <button id="btn-tissue-type" title="Düzenli ve düzensiz lif dizilimi arasında geçiş yap">Tür: Düzenli (Tendon)</button>
+    <button id="btn-section" title="Doku blok kesitini aç/kapat">Kesit: Kapalı</button>
+    <button id="btn-reset" title="Kamerayı ve seçimi başlangıç konumuna getir">Görünümü Sıfırla</button>
+  </div>
+</div>
+
+<!-- Sol Parça Listesi -->
+<div id="parts-panel" class="ui-panel">
+  <div id="parts-header">
+    <span>Doku Yapıları (8)</span>
+    <span id="toggle-list-icon">▾</span>
+  </div>
+  <div id="parts-list"></div>
+</div>
+
+<!-- Sağ Parça Detay Kartı -->
+<div id="info-panel" class="ui-panel">
+  <div id="info-badge">Seçili Yapı</div>
+  <div id="info-title">Kollajen Lif Demetleri</div>
+  <div id="info-desc">Tip I kollajen moleküllerinin sıkı paketlenmesiyle oluşan, yüksek çekme direncine sahip paralel demetlerdir.</div>
+</div>
+
+<!-- Alt Mekanizma Kontrol Paneli -->
+<div id="mech-panel" class="ui-panel">
+  <div id="mech-top">
+    <div>
+      <div id="mech-step-title">Adım 1/4: Dinlenme Durumu ve Dalgalı Kıvrım (Crimp)</div>
+      <div class="step-dots" id="step-dots"></div>
+    </div>
+    <div class="btn-group">
+      <button id="btn-prev" title="Önceki Adım">◀ Geri</button>
+      <button id="btn-play" class="active" title="Animasyonu Oynat">▶ Oynat</button>
+      <button id="btn-pause" title="Animasyonu Durdur">❚❚ Durdur</button>
+      <button id="btn-next" title="Sonraki Adım">İleri ▶</button>
+    </div>
+  </div>
+  <div id="mech-desc">Gerilme yokken kollajen lif demetleri mikroskobik dalgalı (crimp) kıvrımlar hâlinde gevşek durur; fibrositler lif aralarında uzanır.</div>
+</div>
+
+<div id="footer-note">Temsilî model, ölçekli değil</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function() {
+  // --- VERİ TANIMLARI ---
+  const PARTS_DATA = [
+    {
+      id: 'collagen_bundle',
+      name: 'Kollajen Lif Demetleri (Tip I)',
+      color: '#f6ad55',
+      hex: 0xf6ad55,
+      desc: 'Sıkı bağ dokusunun ana hacmini oluşturan, çekme kuvvetine karşı olağanüstü dirençli kalın Tip I kollajen demetleridir.'
+    },
+    {
+      id: 'collagen_fibril',
+      name: 'Kollajen Fibrilleri (Alt Birimler)',
+      color: '#fbd38d',
+      hex: 0xfbd38d,
+      desc: 'Her bir lif demetinin içinde yer alan, tropokollajen moleküllerinin çapraz bağlanmasıyla oluşmuş ince protein telcikleridir.'
+    },
+    {
+      id: 'fibrocyte',
+      name: 'Fibrositler (Tendinositler)',
+      color: '#4fd1c5',
+      hex: 0x4fd1c5,
+      desc: 'Kollajen demetleri arasına sıkışmış, yassı çekirdekli ve kanatsı sitoplazma uzantılı olgun bağ dokusu hücreleridir.'
+    },
+    {
+      id: 'fibroblast',
+      name: 'Aktif Fibroblast',
+      color: '#38b2ac',
+      hex: 0x38b2ac,
+      desc: 'Doku onarımı ve yenilenmesi sırasında prokollajen ve temel madde proteoglikanlarını sentezleyen aktif hücredir.'
+    },
+    {
+      id: 'elastic_fiber',
+      name: 'Elastik Lifler',
+      color: '#b794f4',
+      hex: 0xb794f4,
+      desc: 'Elastin ve fibrillin proteinlerinden oluşan, gerilme sonrası dokunun ilk boyuna geri dönmesini sağlayan ince ağsı liflerdir.'
+    },
+    {
+      id: 'endotenon',
+      name: 'Endotenon (İç Bağ Dokusu Kılıfı)',
+      color: '#63b3ed',
+      hex: 0x63b3ed,
+      desc: 'Birincil ve ikincil kollajen fasiküllerini saran, içinden sinir ve kılcal damarların geçmesini sağlayan ince gevşek bağ dokusu zarıdır.'
+    },
+    {
+      id: 'epitenon',
+      name: 'Epitenon / Dış Kapsül Zarı',
+      color: '#4299e1',
+      hex: 0x4299e1,
+      desc: 'Tüm sıkı bağ dokusu demetini dıştan çevreleyen, sürtünmeyi azaltan ve dokuya mekanik bütünlük kazandıran koruyucu dış kılıftır.'
+    },
+    {
+      id: 'capillary',
+      name: 'Kılcal Kan Damarı ve Temel Madde',
+      color: '#fc8181',
+      hex: 0xfc8181,
+      desc: 'Endotenon bölmeleri boyunca uzanan seyrek kapiller damar ağı ve su tutucu glikozaminoglikan (GAG) içeren hücre dışı matrikstir.'
+    }
+  ];
+
+  const MECHANISM_STEPS = [
+    {
+      title: 'Adım 1/4: Dinlenme Durumu ve Dalgalı Kıvrım (Crimp)',
+      desc: 'Gerilme yokken Tip I kollajen demetleri dalgalı (crimp) kıvrımlar hâlindedir. Fibrositler lif aralarında sakin konumda bulunur.',
+      tension: 0.0,
+      moleculesActive: false,
+      repairActive: false
+    },
+    {
+      title: 'Adım 2/4: Mekanik Çekme Kuvveti ve Dalga Açılması',
+      desc: 'Kas kasılması veya dış yük uygulandığında (oklar), kollajen liflerindeki dalgalı kıvrımlar düzleşerek ilk esneme payını soğurur.',
+      tension: 0.55,
+      moleculesActive: true,
+      repairActive: false
+    },
+    {
+      title: 'Adım 3/4: Maksimum Gerilim Direnci ve Yük İletimi',
+      desc: 'Tamamen gerilen paralel kollajen demetleri çekme yükünü kemiğe veya organ duvarına iletir; elastik lifler gerilimi dengeler.',
+      tension: 1.0,
+      moleculesActive: true,
+      repairActive: false
+    },
+    {
+      title: 'Adım 4/4: Gevşeme ve Fibroblast Matriks Onarımı',
+      desc: 'Kuvvet kalktığında elastik lifler dokuyu eski kıvrımlı hâline döndürür; fibroblastlar mikro hasarları onarmak için prokollajen salgılar.',
+      tension: 0.15,
+      moleculesActive: false,
+      repairActive: true
+    }
+  ];
+
+  // --- SAHNE, KAMERA VE RENDERER ---
+  const container = document.getElementById('canvas-container');
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x021014);
+  scene.fog = new THREE.FogExp2(0x021014, 0.022);
+
+  const camera = new THREE.PerspectiveCamera(42, container.clientWidth / container.clientHeight, 0.1, 100);
+  const INITIAL_CAM_POS = new THREE.Vector3(7.2, 4.8, 8.8);
+  const INITIAL_TARGET = new THREE.Vector3(0, 0.2, 0);
+  camera.position.copy(INITIAL_CAM_POS);
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  container.appendChild(renderer.domElement);
+
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.target.copy(INITIAL_TARGET);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.06;
+  controls.minDistance = 3.5;
+  controls.maxDistance = 20;
+  controls.maxPolarAngle = Math.PI * 0.88;
+  controls.update();
+
+  // --- YUMUŞAK ÜÇ YÖNLÜ IŞIKLANDIRMA ---
+  const ambientLight = new THREE.AmbientLight(0x88c0d0, 0.48);
+  scene.add(ambientLight);
+
+  // 1. Ana Işık (Key Light)
+  const keyLight = new THREE.DirectionalLight(0xfff5e4, 1.15);
+  keyLight.position.set(8, 12, 7);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.width = 1024;
+  keyLight.shadow.mapSize.height = 1024;
+  keyLight.shadow.camera.near = 1;
+  keyLight.shadow.camera.far = 30;
+  const d = 7;
+  keyLight.shadow.camera.left = -d;
+  keyLight.shadow.camera.right = d;
+  keyLight.shadow.camera.top = d;
+  keyLight.shadow.camera.bottom = -d;
+  keyLight.shadow.bias = -0.0005;
+  scene.add(keyLight);
+
+  // 2. Dolgu Işığı (Fill Light - soğuk turkuaz ton)
+  const fillLight = new THREE.DirectionalLight(0x4fd1c5, 0.45);
+  fillLight.position.set(-9, 3, 6);
+  scene.add(fillLight);
+
+  // 3. Arka Kontur Işığı (Rim Light)
+  const rimLight = new THREE.DirectionalLight(0x90cdf4, 0.65);
+  rimLight.position.set(0, 6, -10);
+  scene.add(rimLight);
+
+  // --- PROSEDÜREL DOKU (BUMP/ROUGHNESS) ---
+  function createFibrousTexture() {
+    const canvas = document.createElement('canvas');
+    canvas.width = 256;
+    canvas.height = 256;
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#808080';
+    ctx.fillRect(0, 0, 256, 256);
+    for (let i = 0; i < 420; i++) {
+      const y = Math.random() * 256;
+      const shade = 100 + Math.floor(Math.random() * 110);
+      ctx.strokeStyle = `rgb(${shade},${shade},${shade})`;
+      ctx.lineWidth = 1 + Math.random() * 1.5;
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      for (let x = 0; x <= 256; x += 16) {
+        ctx.lineTo(x, y + Math.sin(x * 0.08 + i) * 1.8);
+      }
+      ctx.stroke();
+    }
+    const tex = new THREE.CanvasTexture(canvas);
+    tex.wrapS = THREE.RepeatWrapping;
+    tex.wrapT = THREE.RepeatWrapping;
+    tex.repeat.set(4, 2);
+    return tex;
+  }
+  const fibrousBump = createFibrousTexture();
+
+  // --- ETKİLEŞİM GRUPLARI ---
+  const partGroups = {};
+  const partMaterials = {};
+  const selectableMeshes = [];
+
+  PARTS_DATA.forEach(p => {
+    const grp = new THREE.Group();
+    grp.name = p.id;
+    scene.add(grp);
+    partGroups[p.id] = grp;
+  });
+
+  function registerMesh(mesh, partId) {
+    mesh.userData.partId = partId;
+    selectableMeshes.push(mesh);
+    partGroups[partId].add(mesh);
+  }
+
+  // Malzemeler
+  partMaterials.collagen_bundle = new THREE.MeshStandardMaterial({
+    color: 0xf6ad55,
+    roughness: 0.42,
+    metalness: 0.05,
+    bumpMap: fibrousBump,
+    bumpScale: 0.03
+  });
+
+  partMaterials.collagen_fibril = new THREE.MeshStandardMaterial({
+    color: 0xfbd38d,
+    roughness: 0.35,
+    metalness: 0.08,
+    bumpMap: fibrousBump,
+    bumpScale: 0.015
+  });
+
+  partMaterials.fibrocyte = new THREE.MeshStandardMaterial({
+    color: 0x4fd1c5,
+    roughness: 0.32,
+    metalness: 0.1
+  });
+
+  partMaterials.fibroblast = new THREE.MeshStandardMaterial({
+    color: 0x38b2ac,
+    roughness: 0.28,
+    metalness: 0.12
+  });
+
+  partMaterials.elastic_fiber = new THREE.MeshStandardMaterial({
+    color: 0xb794f4,
+    roughness: 0.35,
+    metalness: 0.1
+  });
+
+  partMaterials.endotenon = new THREE.MeshStandardMaterial({
+    color: 0x63b3ed,
+    roughness: 0.25,
+    metalness: 0.05,
+    transparent: true,
+    opacity: 0.34,
+    side: THREE.DoubleSide,
+    depthWrite: false
+  });
+
+  partMaterials.epitenon = new THREE.MeshStandardMaterial({
+    color: 0x4299e1,
+    roughness: 0.22,
+    metalness: 0.08,
+    transparent: true,
+    opacity: 0.28,
+    side: THREE.DoubleSide,
+    depthWrite: false
+  });
+
+  partMaterials.capillary = new THREE.MeshStandardMaterial({
+    color: 0xfc8181,
+    roughness: 0.3,
+    metalness: 0.1,
+    transparent: true,
+    opacity: 0.88
+  });
+
+  // --- DURUM DEĞİŞKENLERİ ---
+  let isRegular = true; // true: Sıkı Düzenli (Tendon), false: Sıkı Düzensiz (Dermis)
+  let isSectionOpen = false;
+  let selectedPartId = 'collagen_bundle';
+  let currentStep = 0;
+  let isPlaying = true;
+  let stepTimer = 0;
+  let animTime = 0;
+  let currentTension = 0;
+
+  // Dinamik güncellenecek nesne referansları
+  const dynamicBundles = [];
+  const dynamicFibrils = [];
+  const dynamicFibrocytes = [];
+  const dynamicElastic = [];
+  const forceArrows = [];
+  const procollagenParticles = [];
+  const bloodCells = [];
+  let epitenonMesh = null;
+  let endotenonGroup = null;
+  let matrixBaseMesh = null;
+
+  // --- YARDIMCI ORGANİK GEOMETRİ FONKSİYONLARI ---
+  function displaceOrganicGeometry(geo, amp = 0.06, freq = 3.0) {
+    const pos = geo.attributes.position;
+    const v = new THREE.Vector3();
+    for (let i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i);
+      const n = Math.sin(v.x * freq + v.y * 2.1) * Math.cos(v.z * freq - v.y * 1.7);
+      v.multiplyScalar(1 + n * amp);
+      pos.setXYZ(i, v.x, v.y, v.z);
+    }
+    geo.computeVertexNormals();
+  }
+
+  // Dalgalı (Crimp) Kollajen Eğrisi Üretici
+  function createCrimpPoints(baseY, baseZ, length, crimpAmp, irregularSeed, isIrregular) {
+    const pts = [];
+    const segs = 28;
+    for (let i = 0; i <= segs; i++) {
+      const t = i / segs;
+      const x = (t - 0.5) * length;
+      let y = baseY;
+      let z = baseZ;
+      if (!isIrregular) {
+        // Düzenli sıkı bağ dokusu: paralel dalgalı kıvrım (crimp)
+        y += Math.sin(t * Math.PI * 6) * crimpAmp;
+        z += Math.cos(t * Math.PI * 6) * (crimpAmp * 0.35);
+      } else {
+        // Düzensiz sıkı bağ dokusu: çok yönlü örgüsel kıvrım
+        const angle = irregularSeed * 2.4;
+        const wave = Math.sin(t * Math.PI * 4 + irregularSeed) * (0.45 + crimpAmp * 1.4);
+        const wave2 = Math.cos(t * Math.PI * 3 + irregularSeed * 1.7) * (0.35 + crimpAmp);
+        y += Math.cos(angle) * wave - Math.sin(angle) * wave2 * 0.5;
+        z += Math.sin(angle) * wave + Math.cos(angle) * wave2 * 0.5;
+      }
+      pts.push(new THREE.Vector3(x, y, z));
+    }
+    return pts;
+  }
+
+  // --- SAHNE GEOMETRİSİNİ İNŞA ETME ---
+  function buildTissueModel() {
+    // Önceki meshleri temizle
+    Object.values(partGroups).forEach(grp => {
+      while (grp.children.length > 0) {
+        const c = grp.children[0];
+        if (c.geometry) c.geometry.dispose();
+        grp.remove(c);
+      }
+    });
+    selectableMeshes.length = 0;
+    dynamicBundles.length = 0;
+    dynamicFibrils.length = 0;
+    dynamicFibrocytes.length = 0;
+    dynamicElastic.length = 0;
+    forceArrows.length = 0;
+    procollagenParticles.length = 0;
+    bloodCells.length = 0;
+
+    const L = 7.4; // Doku bloğu uzunluğu
+
+    // 1. KOLLAJEN LİF DEMETLERİ (TubeGeometry) & İÇ FİBRİLLER
+    const bundleCoords = isRegular ? [
+      { y: 0.72, z: 0.0, r: 0.34, seed: 0.1 },
+      { y: 0.32, z: 0.75, r: 0.32, seed: 0.8 },
+      { y: 0.32, z: -0.75, r: 0.32, seed: 1.5 },
+      { y: -0.35, z: 0.68, r: 0.33, seed: 2.2 },
+      { y: -0.35, z: -0.68, r: 0.33, seed: 2.9 },
+      { y: -0.75, z: 0.0, r: 0.34, seed: 3.6 },
+      { y: 0.02, z: 0.02, r: 0.36, seed: 4.3 } // Merkez ana fasikül
+    ] : [
+      { y: 0.65, z: 0.25, r: 0.29, seed: 0.4 },
+      { y: -0.55, z: -0.35, r: 0.30, seed: 1.3 },
+      { y: 0.15, z: -0.65, r: 0.28, seed: 2.1 },
+      { y: -0.15, z: 0.65, r: 0.29, seed: 3.0 },
+      { y: 0.55, z: -0.45, r: 0.27, seed: 3.9 },
+      { y: -0.60, z: 0.45, r: 0.28, seed: 4.8 },
+      { y: 0.0, z: 0.0, r: 0.31, seed: 5.5 }
+    ];
+
+    bundleCoords.forEach((b, idx) => {
+      // Kesit açıkken ön-üst bölgedeki demetler kısaltılır ki iç fibriller görünsün
+      const isCutBundle = isSectionOpen && (b.y > 0.1 && b.z >= -0.1);
+      const bundleLen = isCutBundle ? L * 0.52 : L;
+      const xOffset = isCutBundle ? -L * 0.24 : 0;
+
+      const pts = createCrimpPoints(b.y, b.z, bundleLen, 0.14, b.seed, !isRegular);
+      pts.forEach(p => p.x += xOffset);
+      const curve = new THREE.CatmullRomCurve3(pts);
+      const geo = new THREE.TubeGeometry(curve, 44, b.r, 16, false);
+      const mesh = new THREE.Mesh(geo, partMaterials.collagen_bundle);
+      mesh.castShadow = true;
+      mesh.receiveShadow = true;
+      registerMesh(mesh, 'collagen_bundle');
+
+      dynamicBundles.push({
+        mesh,
+        baseY: b.y,
+        baseZ: b.z,
+        radius: b.r,
+        len: bundleLen,
+        xOffset,
+        seed: b.seed
+      });
+
+      // Uç kesit yüzeyleri ve içten taşan KOLLAJEN FİBRİLLERİ (TubeGeometry)
+      const fibrilCount = isCutBundle ? 7 : 4;
+      for (let f = 0; f < fibrilCount; f++) {
+        const angle = (f / fibrilCount) * Math.PI * 2 + idx;
+        const radOffset = b.r * 0.52;
+        const fy = b.y + Math.sin(angle) * radOffset;
+        const fz = b.z + Math.cos(angle) * radOffset;
+        const fLen = isCutBundle ? L * 0.88 : L * 1.06;
+        const fPts = createCrimpPoints(fy, fz, fLen, 0.14, b.seed, !isRegular);
+        const fCurve = new THREE.CatmullRomCurve3(fPts);
+        const fGeo = new THREE.TubeGeometry(fCurve, 44, 0.055, 8, false);
+        const fMesh = new THREE.Mesh(fGeo, partMaterials.collagen_fibril);
+        fMesh.castShadow = true;
+        registerMesh(fMesh, 'collagen_fibril');
+
+        dynamicFibrils.push({
+          mesh: fMesh,
+          baseY: fy,
+          baseZ: fz,
+          len: fLen,
+          seed: b.seed
+        });
+      }
+    });
+
+    // 2. FİBROSİTLER (LatheGeometry ile mekik gövde + kanatsı uzantılar)
+    const lathePts = [];
+    for (let i = 0; i <= 14; i++) {
+      const t = i / 14;
+      const y = (t - 0.5) * 1.15;
+      const r = Math.sin(t * Math.PI) * 0.13 + 0.005;
+      lathePts.push(new THREE.Vector2(r, y));
+    }
+    const cellBodyGeo = new THREE.LatheGeometry(lathePts, 14);
+    cellBodyGeo.rotateZ(Math.PI / 2); // X eksenine hizala
+    cellBodyGeo.scale(1.0, 0.55, 1.35); // Kollajen demetleri arasında yassılaşmış form
+
+    const fibrocytePositions = [
+      { x: -1.8, y: 0.48, z: 0.38, rotY: 0.1 },
+      { x: 0.4, y: 0.50, z: -0.38, rotY: -0.15 },
+      { x: 1.9, y: -0.02, z: 0.42, rotY: 0.08 },
+      { x: -0.7, y: -0.52, z: 0.34, rotY: -0.1 },
+      { x: 1.3, y: -0.54, z: -0.36, rotY: 0.12 },
+      { x: -2.4, y: -0.05, z: -0.42, rotY: -0.08 }
+    ];
+
+    fibrocytePositions.forEach((fp, i) => {
+      const cellGroup = new THREE.Group();
+      const bodyMesh = new THREE.Mesh(cellBodyGeo.clone(), partMaterials.fibrocyte);
+      bodyMesh.castShadow = true;
+      registerMesh(bodyMesh, 'fibrocyte');
+
+      // Hücre çekirdeği (koyu turkuaz yassı elipsoid)
+      const nucGeo = new THREE.SphereGeometry(0.08, 12, 10);
+      nucGeo.scale(2.4, 0.45, 0.9);
+      const nucMat = new THREE.MeshStandardMaterial({
+        color: 0x1d4044,
+        roughness: 0.4,
+        emissive: 0x112a2e,
+        emissiveIntensity: 0.4
+      });
+      const nucMesh = new THREE.Mesh(nucGeo, nucMat);
+      nucMesh.userData.partId = 'fibrocyte';
+      selectableMeshes.push(nucMesh);
+
+      // Kanatsı sitoplazmik uzantılar (ExtrudeGeometry)
+      const wingShape = new THREE.Shape();
+      wingShape.moveTo(-0.35, 0);
+      wingShape.quadraticCurveTo(0, 0.16, 0.35, 0);
+      wingShape.quadraticCurveTo(0, -0.16, -0.35, 0);
+      const wingGeo = new THREE.ExtrudeGeometry(wingShape, { depth: 0.018, bevelEnabled: false });
+      wingGeo.rotateX(Math.PI / 2);
+      const wingMesh = new THREE.Mesh(wingGeo, partMaterials.fibrocyte);
+      wingMesh.userData.partId = 'fibrocyte';
+      selectableMeshes.push(wingMesh);
+
+      cellGroup.add(bodyMesh, nucMesh, wingMesh);
+      cellGroup.position.set(fp.x, fp.y, fp.z);
+      if (!isRegular) {
+        cellGroup.rotation.set(0.3 * Math.sin(i), fp.rotY + i * 0.5, 0.25 * Math.cos(i));
+      } else {
+        cellGroup.rotation.y = fp.rotY;
+      }
+      partGroups.fibrocyte.add(cellGroup);
+      dynamicFibrocytes.push({ group: cellGroup, basePos: new THREE.Vector3(fp.x, fp.y, fp.z), idx: i });
+    });
+
+    // 3. AKTİF FİBROBLAST (Daha dolgun, organelce zengin, organik yüzeyli onarım hücresi)
+    const fbGeo = new THREE.SphereGeometry(0.26, 20, 16);
+    fbGeo.scale(1.85, 0.85, 1.25);
+    displaceOrganicGeometry(fbGeo, 0.14, 4.5);
+    const fbMesh = new THREE.Mesh(fbGeo, partMaterials.fibroblast);
+    fbMesh.position.set(-0.2, 0.18, 0.36);
+    fbMesh.castShadow = true;
+    registerMesh(fbMesh, 'fibroblast');
+
+    // Fibroblastın yuvarlak aktif çekirdeği
+    const fbNucGeo = new THREE.SphereGeometry(0.11, 14, 12);
+    fbNucGeo.scale(1.4, 0.8, 1.0);
+    const fbNuc = new THREE.Mesh(fbNucGeo, new THREE.MeshStandardMaterial({ color: 0x0f292e, roughness: 0.3 }));
+    fbNuc.position.copy(fbMesh.position);
+    fbNuc.userData.partId = 'fibroblast';
+    selectableMeshes.push(fbNuc);
+    partGroups.fibroblast.add(fbNuc);
+
+    // 4. ELASTİK LİFLER (İnce ağsı dallanan TubeGeometry)
+    const elasticCount = isRegular ? 7 : 11;
+    for (let e = 0; e < elasticCount; e++) {
+      const ePts = [];
+      const segs = 20;
+      const startY = ((e % 3) - 1) * 0.58 + (Math.random() - 0.5) * 0.2;
+      const startZ = (Math.floor(e / 3) - 1.2) * 0.55;
+      for (let s = 0; s <= segs; s++) {
+        const t = s / segs;
+        const x = (t - 0.5) * (L * 0.94);
+        const y = startY + Math.sin(t * Math.PI * 5 + e * 1.4) * 0.26;
+        const z = startZ + Math.cos(t * Math.PI * 4 + e * 0.9) * 0.26;
+        ePts.push(new THREE.Vector3(x, y, z));
+      }
+      const eCurve = new THREE.CatmullRomCurve3(ePts);
+      const eGeo = new THREE.TubeGeometry(eCurve, 36, 0.022, 6, false);
+      const eMesh = new THREE.Mesh(eGeo, partMaterials.elastic_fiber);
+      registerMesh(eMesh, 'elastic_fiber');
+      dynamicElastic.push({ mesh: eMesh, baseY: startY, baseZ: startZ, len: L * 0.94, seed: e });
+    }
+
+    // 5. ENDOTENON (İç Fasikül Kılıfı - Yarı saydam organik zar silindirleri)
+    endotenonGroup = new THREE.Group();
+    const subSheaths = [
+      { y: 0.42, z: 0.36, r: 0.68 },
+      { y: -0.38, z: -0.34, r: 0.70 }
+    ];
+    subSheaths.forEach((sh, i) => {
+      const thetaLen = isSectionOpen && i === 0 ? Math.PI * 1.35 : Math.PI * 2;
+      const thetaStart = isSectionOpen && i === 0 ? Math.PI * 0.65 : 0;
+      const sGeo = new THREE.CylinderGeometry(sh.r, sh.r, L * 0.96, 24, 8, true, thetaStart, thetaLen);
+      sGeo.rotateZ(Math.PI / 2);
+      displaceOrganicGeometry(sGeo, 0.025, 2.5);
+      const sMesh = new THREE.Mesh(sGeo, partMaterials.endotenon);
+      sMesh.position.set(0, sh.y, sh.z);
+      registerMesh(sMesh, 'endotenon');
+    });
+
+    // 6. EPİTENON (Dış Koruyucu Kapsül Zarı - Kesit destekli)
+    const epiRadius = 1.46;
+    const epiThetaLen = isSectionOpen ? Math.PI * 1.42 : Math.PI * 2;
+    const epiThetaStart = isSectionOpen ? Math.PI * 0.58 : 0;
+    const epiGeo = new THREE.CylinderGeometry(epiRadius, epiRadius, L * 0.98, 36, 12, true, epiThetaStart, epiThetaLen);
+    epiGeo.rotateZ(Math.PI / 2);
+    displaceOrganicGeometry(epiGeo, 0.02, 2.0);
+    epitenonMesh = new THREE.Mesh(epiGeo, partMaterials.epitenon);
+    registerMesh(epitenonMesh, 'epitenon');
+
+    // 7. KILCAL KAN DAMARI VE TEMEL MADDE (Endotenon oluğunda uzanan kapiller + alyuvarlar)
+    const capPts = [];
+    for (let i = 0; i <= 24; i++) {
+      const t = i / 24;
+      const x = (t - 0.5) * (L * 0.96);
+      const y = 0.88 + Math.sin(t * Math.PI * 3) * 0.12;
+      const z = -0.58 + Math.cos(t * Math.PI * 3) * 0.12;
+      capPts.push(new THREE.Vector3(x, y, z));
+    }
+    const capCurve = new THREE.CatmullRomCurve3(capPts);
+    const capGeo = new THREE.TubeGeometry(capCurve, 36, 0.068, 10, false);
+    const capMesh = new THREE.Mesh(capGeo, partMaterials.capillary);
+    registerMesh(capMesh, 'capillary');
+
+    // Damar içinde akan eritrosit (alyuvar) diskleri
+    const rbcGeo = new THREE.CylinderGeometry(0.042, 0.042, 0.018, 12);
+    rbcGeo.rotateZ(Math.PI / 2);
+    const rbcMat = new THREE.MeshStandardMaterial({ color: 0xe53e3e, roughness: 0.35 });
+    for (let r = 0; r < 6; r++) {
+      const rbc = new THREE.Mesh(rbcGeo, rbcMat);
+      rbc.userData.partId = 'capillary';
+      selectableMeshes.push(rbc);
+      partGroups.capillary.add(rbc);
+      bloodCells.push({ mesh: rbc, curve: capCurve, offset: r / 6 });
+    }
+
+    // Temel madde (GAG jel tabakası - alt kesit yatağı)
+    const gelGeo = new THREE.CylinderGeometry(1.41, 1.41, L * 0.95, 28, 1, false, Math.PI * 0.65, Math.PI * 0.7);
+    gelGeo.rotateZ(Math.PI / 2);
+    const gelMat = new THREE.MeshStandardMaterial({
+      color: 0xfc8181,
+      transparent: true,
+      opacity: 0.14,
+      roughness: 0.15,
+      depthWrite: false
+    });
+    matrixBaseMesh = new THREE.Mesh(gelGeo, gelMat);
+    registerMesh(matrixBaseMesh, 'capillary');
+
+    // 8. MEKANİZMA GÖRSELLEŞTİRİCİLERİ (Çekme Kuvveti Okları & Prokollajen Molekülleri)
+    buildMechanismVisuals(L);
+
+    applyHighlight(selectedPartId);
+  }
+
+  function buildMechanismVisuals(L) {
+    // İki uçta çekme kuvveti okları
+    const arrowMat = new THREE.MeshStandardMaterial({
+      color: 0x4fd1c5,
+      emissive: 0x4fd1c5,
+      emissiveIntensity: 0.65,
+      roughness: 0.2
+    });
+    const shaftGeo = new THREE.CylinderGeometry(0.05, 0.05, 0.85, 10);
+    shaftGeo.rotateZ(Math.PI / 2);
+    const headGeo = new THREE.ConeGeometry(0.14, 0.32, 12);
+    headGeo.rotateZ(-Math.PI / 2);
+
+    [-1, 1].forEach(dir => {
+      const arrowGrp = new THREE.Group();
+      const shaft = new THREE.Mesh(shaftGeo, arrowMat);
+      const head = new THREE.Mesh(headGeo, arrowMat);
+      head.position.x = 0.52;
+      arrowGrp.add(shaft, head);
+      if (dir === -1) arrowGrp.rotation.y = Math.PI;
+      arrowGrp.position.set(dir * (L * 0.5 + 0.7), 0, 0);
+      arrowGrp.visible = false;
+      scene.add(arrowGrp);
+      forceArrows.push({ group: arrowGrp, dir, baseX: dir * (L * 0.5 + 0.7) });
+    });
+
+    // Fibroblasttan salınan prokollajen / GAG onarım molekülleri
+    const molGeo = new THREE.OctahedronGeometry(0.048, 1);
+    const molMat = new THREE.MeshStandardMaterial({
+      color: 0x81e6d9,
+      emissive: 0x38b2ac,
+      emissiveIntensity: 0.8
+    });
+    for (let m = 0; m < 16; m++) {
+      const mol = new THREE.Mesh(molGeo, molMat);
+      mol.visible = false;
+      scene.add(mol);
+      procollagenParticles.push({
+        mesh: mol,
+        phase: (m / 16) * Math.PI * 2,
+        angle: (m / 16) * Math.PI * 2,
+        speed: 0.8 + (m % 4) * 0.2
+      });
+    }
+  }
+
+  // --- PARÇA SEÇİMİ VE VURGULAMA ---
+  function applyHighlight(partId) {
+    selectedPartId = partId;
+    const partInfo = PARTS_DATA.find(p => p.id === partId);
+    if (partInfo) {
+      document.getElementById('info-title').textContent = partInfo.name;
+      document.getElementById('info-title').style.color = partInfo.color;
+      document.getElementById('info-desc').textContent = partInfo.desc;
+    }
+
+    document.querySelectorAll('.part-item').forEach(el => {
+      el.classList.toggle('selected', el.dataset.id === partId);
+    });
+
+    Object.entries(partMaterials).forEach(([id, mat]) => {
+      if (id === partId) {
+        mat.emissive = new THREE.Color(mat.color);
+        mat.emissiveIntensity = 0.38;
+      } else {
+        mat.emissive = new THREE.Color(0x000000);
+        mat.emissiveIntensity = 0.0;
+      }
+    });
+  }
+
+  // Parça Listesini DOM'a Ekle
+  const partsListEl = document.getElementById('parts-list');
+  PARTS_DATA.forEach(p => {
+    const item = document.createElement('div');
+    item.className = 'part-item' + (p.id === selectedPartId ? ' selected' : '');
+    item.dataset.id = p.id;
+    item.innerHTML = `<span class="color-dot" style="background:${p.color}"></span><span>${p.name.split(' (')[0]}</span>`;
+    item.addEventListener('click', () => applyHighlight(p.id));
+    partsListEl.appendChild(item);
+  });
+
+  // Mobil liste aç/kapat
+  document.getElementById('parts-header').addEventListener('click', () => {
+    const panel = document.getElementById('parts-panel');
+    panel.classList.toggle('collapsed');
+    document.getElementById('toggle-list-icon').textContent = panel.classList.contains('collapsed') ? '▸' : '▾';
+  });
+
+  // --- MEKANİZMA ADIM YÖNETİMİ ---
+  const stepDotsContainer = document.getElementById('step-dots');
+  MECHANISM_STEPS.forEach((_, idx) => {
+    const dot = document.createElement('div');
+    dot.className = 'step-dot' + (idx === 0 ? ' active' : '');
+    stepDotsContainer.appendChild(dot);
+  });
+
+  function updateMechanismUI() {
+    const step = MECHANISM_STEPS[currentStep];
+    document.getElementById('mech-step-title').textContent = step.title;
+    document.getElementById('mech-desc').textContent = step.desc;
+    document.querySelectorAll('.step-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === currentStep);
+    });
+  }
+
+  document.getElementById('btn-play').addEventListener('click', () => {
+    isPlaying = true;
+    document.getElementById('btn-play').classList.add('active');
+    document.getElementById('btn-pause').classList.remove('active');
+  });
+
+  document.getElementById('btn-pause').addEventListener('click', () => {
+    isPlaying = false;
+    document.getElementById('btn-pause').classList.add('active');
+    document.getElementById('btn-play').classList.remove('active');
+  });
+
+  document.getElementById('btn-next').addEventListener('click', () => {
+    currentStep = (currentStep + 1) % MECHANISM_STEPS.length;
+    stepTimer = 0;
+    updateMechanismUI();
+  });
+
+  document.getElementById('btn-prev').addEventListener('click', () => {
+    currentStep = (currentStep - 1 + MECHANISM_STEPS.length) % MECHANISM_STEPS.length;
+    stepTimer = 0;
+    updateMechanismUI();
+  });
+
+  // --- ÜST DÜĞMELER ---
+  const btnTissueType = document.getElementById('btn-tissue-type');
+  btnTissueType.addEventListener('click', () => {
+    isRegular = !isRegular;
+    btnTissueType.textContent = isRegular ? 'Tür: Düzenli (Tendon)' : 'Tür: Düzensiz (Dermis)';
+    btnTissueType.classList.toggle('active', !isRegular);
+    buildTissueModel();
+  });
+
+  const btnSection = document.getElementById('btn-section');
+  btnSection.addEventListener('click', () => {
+    isSectionOpen = !isSectionOpen;
+    btnSection.textContent = isSectionOpen ? 'Kesit: Açık' : 'Kesit: Kapalı';
+    btnSection.classList.toggle('active', isSectionOpen);
+    buildTissueModel();
+  });
+
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    camera.position.copy(INITIAL_CAM_POS);
+    controls.target.copy(INITIAL_TARGET);
+    controls.update();
+    applyHighlight('collagen_bundle');
+  });
+
+  // --- RAYCASTER (DOKUNMA VE TIKLAMA SEÇİMİ) ---
+  const raycaster = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let downPos = { x: 0, y: 0 };
+
+  renderer.domElement.addEventListener('pointerdown', (e) => {
+    downPos = { x: e.clientX, y: e.clientY };
+  });
+
+  renderer.domElement.addEventListener('pointerup', (e) => {
+    const dist = Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y);
+    if (dist > 6) return; // Sürükleme hareketini tıklama sayma
+
+    const rect = renderer.domElement.getBoundingClientRect();
+    pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+    pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+    raycaster.setFromCamera(pointer, camera);
+    const intersects = raycaster.intersectObjects(selectableMeshes, false);
+    if (intersects.length > 0) {
+      const hitPartId = intersects[0].object.userData.partId;
+      if (hitPartId) {
+        applyHighlight(hitPartId);
+      }
+    }
+  });
+
+  // --- ANİMASYON VE BİYOMEKANİK GÜNCELLEME DÖNGÜSÜ ---
+  let lastUpdatedTension = -1;
+
+  function updateBiomechanicalDeformation(tension) {
+    // Performans için gerilim belirgin değiştiğinde geometriyi güncelle
+    if (Math.abs(tension - lastUpdatedTension) < 0.004) return;
+    lastUpdatedTension = tension;
+
+    const crimpAmp = 0.14 * (1 - tension * 0.88);
+    const stretchX = 1 + tension * 0.09;
+    const radialSquash = 1 - tension * 0.045;
+
+    dynamicBundles.forEach(b => {
+      const pts = createCrimpPoints(b.baseY * radialSquash, b.baseZ * radialSquash, b.len * stretchX, crimpAmp, b.seed, !isRegular);
+      pts.forEach(p => p.x += b.xOffset * stretchX);
+      const curve = new THREE.CatmullRomCurve3(pts);
+      const newGeo = new THREE.TubeGeometry(curve, 44, b.radius * radialSquash, 16, false);
+      b.mesh.geometry.dispose();
+      b.mesh.geometry = newGeo;
+    });
+
+    dynamicFibrils.forEach(f => {
+      const pts = createCrimpPoints(f.baseY * radialSquash, f.baseZ * radialSquash, f.len * stretchX, crimpAmp, f.seed, !isRegular);
+      const curve = new THREE.CatmullRomCurve3(pts);
+      const newGeo = new THREE.TubeGeometry(curve, 44, 0.055 * radialSquash, 8, false);
+      f.mesh.geometry.dispose();
+      f.mesh.geometry = newGeo;
+    });
+
+    dynamicFibrocytes.forEach(fc => {
+      fc.group.position.x = fc.basePos.x * stretchX;
+      fc.group.position.y = fc.basePos.y * radialSquash;
+      fc.group.position.z = fc.basePos.z * radialSquash;
+      fc.group.scale.set(stretchX, radialSquash, radialSquash);
+    });
+
+    if (epitenonMesh) {
+      epitenonMesh.scale.set(stretchX, radialSquash, radialSquash);
+    }
+  }
+
+  const clock = new THREE.Clock();
+
+  function animate() {
+    requestAnimationFrame(animate);
+    const dt = Math.min(clock.getDelta(), 0.05);
+    animTime += dt;
+
+    if (isPlaying) {
+      stepTimer += dt;
+      if (stepTimer >= 4.2) {
+        stepTimer = 0;
+        currentStep = (currentStep + 1) % MECHANISM_STEPS.length;
+        updateMechanismUI();
+      }
+    }
+
+    const stepObj = MECHANISM_STEPS[currentStep];
+    currentTension += (stepObj.tension - currentTension) * Math.min(1, dt * 4.5);
+    updateBiomechanicalDeformation(currentTension);
+
+    // Çekme kuvveti oklarının animasyonu
+    forceArrows.forEach(arr => {
+      arr.group.visible = stepObj.moleculesActive;
+      if (stepObj.moleculesActive) {
+        const pulse = Math.sin(animTime * 5) * 0.22;
+        arr.group.position.x = arr.baseX * (1 + currentTension * 0.08) + arr.dir * pulse;
+        arr.group.scale.setScalar(0.85 + currentTension * 0.3);
+      }
+    });
+
+    // Fibroblast onarım molekülleri (Prokollajen) animasyonu
+    procollagenParticles.forEach(p => {
+      p.mesh.visible = stepObj.repairActive;
+      if (stepObj.repairActive) {
+        const t = ((animTime * p.speed + p.phase) % (Math.PI * 2)) / (Math.PI * 2);
+        const radius = 0.25 + t * 1.15;
+        p.mesh.position.set(
+          -0.2 + Math.cos(p.angle + animTime) * radius * 1.6,
+          0.18 + Math.sin(p.angle * 2) * radius * 0.65,
+          0.36 + Math.sin(p.angle + animTime) * radius * 0.65
+        );
+        p.mesh.scale.setScalar(Math.sin(t * Math.PI) * 1.1);
+      }
+    });
+
+    // Kılcal kan damarı içi eritrosit (alyuvar) akışı
+    bloodCells.forEach(bc => {
+      const u = (bc.offset + animTime * 0.12) % 1.0;
+      const pos = bc.curve.getPointAt(u);
+      const tangent = bc.curve.getTangentAt(u);
+      bc.mesh.position.copy(pos);
+      bc.mesh.quaternion.setFromUnitVectors(new THREE.Vector3(1, 0, 0), tangent);
+    });
+
+    controls.update();
+    renderer.render(scene, camera);
+  }
+
+  // --- PENCERE BOYUT DEĞİŞİMİ ---
+  window.addEventListener('resize', () => {
+    const w = container.clientWidth;
+    const h = container.clientHeight;
+    if (w === 0 || h === 0) return;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  });
+
+  // İlk kurulum ve başlatma
+  buildTissueModel();
+  updateMechanismUI();
+  animate();
+})();
+</script>
+</body>
+</html>
