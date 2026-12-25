@@ -6,88 +6,84 @@
 <title>Gevşek Bağ Dokusu - 3B Biyoloji Modeli</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; }
-  html, body { width: 100%; height: 100%; background: #021014; color: #e2f1f4; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow: hidden; }
-  #app { position: relative; width: 100%; height: 100%; min-height: 380px; display: flex; flex-direction: column; }
+  html, body { width: 100%; height: 100%; min-height: 380px; background: #021014; color: #e2e8f0; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; overflow: hidden; }
+  #app { position: relative; width: 100%; height: 100%; display: flex; flex-direction: column; }
   #canvas-wrap { position: relative; flex: 1; width: 100%; height: 100%; overflow: hidden; }
   canvas { display: block; width: 100%; height: 100%; touch-action: none; }
 
-  .top-bar {
-    position: absolute; top: 8px; left: 8px; right: 8px; z-index: 10;
-    display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; pointer-events: none;
-  }
-  .title-box {
-    background: rgba(2, 16, 20, 0.85); border: 1px solid rgba(79, 209, 197, 0.35);
-    border-radius: 8px; padding: 6px 10px; backdrop-filter: blur(6px); pointer-events: auto;
-  }
-  .title-box h1 { font-size: 14px; font-weight: 700; color: #4fd1c5; letter-spacing: 0.3px; }
-  .title-box p { font-size: 10px; color: #94b8c0; margin-top: 1px; }
-
-  .top-actions { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; pointer-events: auto; }
-  .btn {
-    background: rgba(6, 32, 39, 0.9); color: #d8eef2; border: 1px solid rgba(79, 209, 197, 0.4);
-    border-radius: 6px; padding: 5px 8px; font-size: 11px; font-weight: 600; cursor: pointer;
-    transition: all 0.15s ease; display: flex; align-items: center; gap: 4px;
-  }
-  .btn:hover, .btn.active { background: #4fd1c5; color: #021014; border-color: #4fd1c5; }
-
-  .parts-panel {
-    position: absolute; top: 54px; left: 8px; z-index: 10; width: 155px; max-height: calc(100% - 145px);
-    background: rgba(2, 16, 20, 0.85); border: 1px solid rgba(79, 209, 197, 0.3);
-    border-radius: 8px; padding: 6px; overflow-y: auto; backdrop-filter: blur(6px);
-  }
-  .parts-panel h2 { font-size: 11px; color: #4fd1c5; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid rgba(79, 209, 197, 0.2); }
-  .part-item {
-    display: flex; align-items: center; gap: 6px; padding: 4px 5px; border-radius: 5px;
-    font-size: 10.5px; cursor: pointer; transition: background 0.15s; margin-bottom: 2px;
-  }
-  .part-item:hover { background: rgba(79, 209, 197, 0.15); }
-  .part-item.selected { background: rgba(79, 209, 197, 0.28); border: 1px solid rgba(79, 209, 197, 0.6); font-weight: 600; color: #fff; }
-  .color-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(255,255,255,0.4); }
-
-  .info-card {
-    position: absolute; top: 54px; right: 8px; z-index: 10; width: 185px;
-    background: rgba(2, 16, 20, 0.9); border: 1px solid #4fd1c5;
-    border-radius: 8px; padding: 8px 10px; backdrop-filter: blur(6px);
-    box-shadow: 0 4px 16px rgba(0,0,0,0.5); display: none;
-  }
-  .info-card.visible { display: block; }
-  .info-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-  .info-card h3 { font-size: 12px; color: #4fd1c5; font-weight: 700; }
-  .close-info { background: none; border: none; color: #94b8c0; font-size: 14px; cursor: pointer; line-height: 1; }
-  .info-card p { font-size: 10.5px; line-height: 1.4; color: #d8eef2; }
-
-  .bottom-controls {
-    position: absolute; bottom: 20px; left: 8px; right: 8px; z-index: 10;
-    background: rgba(2, 16, 20, 0.88); border: 1px solid rgba(79, 209, 197, 0.35);
-    border-radius: 8px; padding: 6px 10px; backdrop-filter: blur(6px);
-    display: flex; flex-direction: column; gap: 4px;
-  }
-  .mech-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-  .mech-btns { display: flex; gap: 4px; flex-shrink: 0; }
-  .mech-btn {
-    background: rgba(10, 42, 50, 0.95); color: #4fd1c5; border: 1px solid rgba(79, 209, 197, 0.45);
-    border-radius: 5px; padding: 3px 7px; font-size: 10.5px; font-weight: 600; cursor: pointer;
-  }
-  .mech-btn:hover, .mech-btn.active { background: #4fd1c5; color: #021014; }
-  .step-badge { font-size: 10px; font-weight: 700; color: #4fd1c5; white-space: nowrap; }
-  .mech-desc { font-size: 10.5px; color: #d8eef2; line-height: 1.3; }
-
-  .footer-note {
-    position: absolute; bottom: 3px; left: 0; right: 0; text-align: center;
-    font-size: 9.5px; color: rgba(148, 184, 192, 0.75); pointer-events: none; z-index: 5;
+  .glass {
+    background: rgba(4, 24, 30, 0.84);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(79, 209, 197, 0.28);
+    border-radius: 10px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
   }
 
-  @media (max-width: 600px), (max-height: 440px) {
-    .parts-panel { width: 125px; top: 46px; max-height: calc(100% - 125px); padding: 4px; }
-    .part-item { font-size: 9.5px; padding: 3px 4px; }
-    .info-card { width: 155px; top: 46px; padding: 6px 8px; }
-    .info-card h3 { font-size: 11px; }
-    .info-card p { font-size: 9.5px; }
-    .title-box h1 { font-size: 12px; }
-    .title-box p { display: none; }
-    .btn { padding: 4px 6px; font-size: 10px; }
-    .bottom-controls { padding: 4px 8px; bottom: 17px; }
-    .mech-desc { font-size: 9.5px; }
+  #header {
+    position: absolute; top: 8px; left: 8px; right: 8px;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 7px 12px; z-index: 10; pointer-events: none; gap: 8px;
+  }
+  #header h1 { font-size: 14px; font-weight: 700; color: #4fd1c5; letter-spacing: 0.3px; }
+  #header span { font-size: 11px; color: #94a3b8; display: block; }
+  #top-btns { display: flex; gap: 6px; pointer-events: auto; flex-shrink: 0; }
+
+  button {
+    background: rgba(15, 48, 58, 0.85); color: #e2e8f0;
+    border: 1px solid rgba(79, 209, 197, 0.4);
+    border-radius: 7px; padding: 5px 9px; font-size: 11px; font-weight: 600;
+    cursor: pointer; transition: all 0.15s ease; white-space: nowrap;
+  }
+  button:hover { background: rgba(79, 209, 197, 0.25); border-color: #4fd1c5; }
+  button:active { transform: scale(0.96); }
+  button.active { background: #4fd1c5; color: #021014; border-color: #4fd1c5; }
+
+  #parts-panel {
+    position: absolute; top: 56px; left: 8px; width: 165px; max-height: calc(100% - 148px);
+    overflow-y: auto; padding: 6px; z-index: 10; display: flex; flex-direction: column; gap: 4px;
+  }
+  #parts-panel::-webkit-scrollbar { width: 4px; }
+  #parts-panel::-webkit-scrollbar-thumb { background: rgba(79, 209, 197, 0.4); border-radius: 4px; }
+  .part-title { font-size: 10px; text-transform: uppercase; color: #4fd1c5; letter-spacing: 0.6px; padding: 2px 4px; font-weight: 700; }
+  .part-btn {
+    display: flex; align-items: center; gap: 6px; text-align: left;
+    background: rgba(8, 34, 42, 0.7); border: 1px solid transparent;
+    padding: 5px 7px; border-radius: 6px; font-size: 11px; color: #cbd5e1;
+  }
+  .part-btn.selected { border-color: #4fd1c5; background: rgba(79, 209, 197, 0.2); color: #fff; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+
+  #info-card {
+    position: absolute; top: 56px; right: 8px; width: 215px; max-width: calc(100% - 185px);
+    padding: 9px 11px; z-index: 10; transition: opacity 0.2s;
+  }
+  #info-card h2 { font-size: 13px; color: #4fd1c5; margin-bottom: 4px; }
+  #info-card p { font-size: 11.5px; line-height: 1.4; color: #e2e8f0; }
+
+  #bottom-bar {
+    position: absolute; bottom: 20px; left: 8px; right: 8px;
+    padding: 7px 10px; z-index: 10;
+    display: flex; flex-direction: column; gap: 5px;
+  }
+  #mech-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  #mech-controls { display: flex; gap: 4px; align-items: center; flex-shrink: 0; }
+  #step-badge { font-size: 11px; font-weight: 700; color: #4fd1c5; padding: 0 4px; }
+  #mech-desc { font-size: 11.5px; color: #f1f5f9; flex: 1; min-width: 180px; line-height: 1.35; }
+
+  #footer-note {
+    position: absolute; bottom: 3px; left: 0; right: 0;
+    text-align: center; font-size: 10px; color: #64748b; pointer-events: none; z-index: 9;
+  }
+
+  @media (max-width: 540px) {
+    #parts-panel { width: 132px; max-height: calc(100% - 155px); }
+    #info-card { width: 180px; max-width: calc(100% - 152px); padding: 7px 9px; }
+    #info-card h2 { font-size: 12px; }
+    #info-card p { font-size: 10.5px; }
+    #header h1 { font-size: 12.5px; }
+    #header span { display: none; }
+    button { padding: 4px 7px; font-size: 10.5px; }
   }
 </style>
 </head>
@@ -95,43 +91,39 @@
 <div id="app">
   <div id="canvas-wrap"></div>
 
-  <div class="top-bar">
-    <div class="title-box">
+  <div id="header" class="glass">
+    <div>
       <h1>Gevşek Bağ Dokusu (Areolar Doku)</h1>
-      <p>Epitel altını dolduran, damar ve sinirlerce zengin esnek destek dokusu</p>
+      <span>Hücreler, lifler ve temel maddeden oluşan esnek destek ağı</span>
     </div>
-    <div class="top-actions">
-      <button class="btn" id="btn-cutaway" title="İç kesiti aç/kapat">✂️ Kesit</button>
-      <button class="btn" id="btn-reset" title="Kamerayı başlangıç açısına döndür">↺ Sıfırla</button>
+    <div id="top-btns">
+      <button id="btn-section" class="active">Kesit: Açık</button>
+      <button id="btn-reset">Sıfırla</button>
     </div>
   </div>
 
-  <div class="parts-panel" id="parts-panel">
-    <h2>Doku Bileşenleri</h2>
-    <div id="parts-list"></div>
+  <div id="parts-panel" class="glass">
+    <div class="part-title">Doku Yapıları</div>
   </div>
 
-  <div class="info-card" id="info-card">
-    <div class="info-card-header">
-      <h3 id="info-title">Parça Adı</h3>
-      <button class="close-info" id="close-info">✕</button>
-    </div>
-    <p id="info-desc">Açıklama</p>
+  <div id="info-card" class="glass">
+    <h2 id="info-name">Doku Parçası Seçin</h2>
+    <p id="info-desc">Yapıyı döndürmek için sürükleyin, yakınlaştırmak için kıstırın/kaydırın. Görevini görmek için bir parçaya dokunun veya listeden seçin.</p>
   </div>
 
-  <div class="bottom-controls">
-    <div class="mech-top">
-      <div class="mech-btns">
-        <button class="mech-btn" id="btn-prev">◀ Geri</button>
-        <button class="mech-btn active" id="btn-play">⏸ Durdur</button>
-        <button class="mech-btn" id="btn-next">İleri ▶</button>
+  <div id="bottom-bar" class="glass">
+    <div id="mech-row">
+      <div id="mech-controls">
+        <button id="btn-prev" title="Önceki Adım">◀ Geri</button>
+        <button id="btn-play" class="active" title="Oynat / Durdur">⏸ Durdur</button>
+        <button id="btn-next" title="Sonraki Adım">İleri ▶</button>
+        <span id="step-badge">Adım 1/4</span>
       </div>
-      <span class="step-badge" id="step-badge">Adım 1 / 4</span>
+      <div id="mech-desc">1. Madde Alışverişi: Kılcal damardan sızan O₂ ve besin molekülleri temel madde içinden çevre hücrelere difüzyonla ulaşır.</div>
     </div>
-    <div class="mech-desc" id="mech-desc">Kılcal damardan sızan oksijen ve besin molekülleri temel madde içine difüzyonla geçer.</div>
   </div>
 
-  <div class="footer-note">Temsilî model, ölçekli değil</div>
+  <div id="footer-note">Temsilî model, ölçekli değil</div>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -140,689 +132,759 @@
   const container = document.getElementById('canvas-wrap');
   const scene = new THREE.Scene();
   scene.background = new THREE.Color('#021014');
-  scene.fog = new THREE.FogExp2('#021014', 0.028);
+  scene.fog = new THREE.FogExp2('#021014', 0.022);
 
-  const camera = new THREE.PerspectiveCamera(42, container.clientWidth / container.clientHeight, 0.1, 100);
-  const defaultCamPos = new THREE.Vector3(7.2, 5.4, 8.2);
-  const defaultTarget = new THREE.Vector3(0, 0.1, 0);
-  camera.position.copy(defaultCamPos);
+  const camera = new THREE.PerspectiveCamera(42, container.clientWidth / container.clientHeight, 0.1, 120);
+  const defaultCam = { theta: 0.62, phi: 1.05, radius: 13.5, target: new THREE.Vector3(0, 0.2, 0) };
+  let camState = { ...defaultCam, target: defaultCam.target.clone() };
 
   const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setSize(container.clientWidth, container.clientHeight);
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.localClippingEnabled = true;
   container.appendChild(renderer.domElement);
 
-  const hemiLight = new THREE.HemisphereLight(0xdff8ff, 0x09242c, 0.85);
+  const clipPlane = new THREE.Plane(new THREE.Vector3(-0.7, 0, -0.7).normalize(), 2.8);
+  let sectionActive = true;
+
+  // Üç yönlü yumuşak aydınlatma
+  const hemiLight = new THREE.HemisphereLight(0x9be7e0, 0x091d24, 0.65);
   scene.add(hemiLight);
 
-  const dirLight1 = new THREE.DirectionalLight(0xffffff, 0.95);
-  dirLight1.position.set(8, 12, 7);
-  scene.add(dirLight1);
+  const keyLight = new THREE.DirectionalLight(0xffffff, 1.05);
+  keyLight.position.set(8, 12, 9);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.width = 1024;
+  keyLight.shadow.mapSize.height = 1024;
+  scene.add(keyLight);
 
-  const dirLight2 = new THREE.DirectionalLight(0x4fd1c5, 0.45);
-  dirLight2.position.set(-8, -4, -6);
-  scene.add(dirLight2);
+  const rimLight = new THREE.DirectionalLight(0x4fd1c5, 0.55);
+  rimLight.position.set(-9, 5, -8);
+  scene.add(rimLight);
 
-  const clipPlane = new THREE.Plane(new THREE.Vector3(-1, 0, -0.4).normalize(), 0.2);
-  let cutawayActive = false;
+  const fillLight = new THREE.PointLight(0xffb4a2, 0.45, 25);
+  fillLight.position.set(0, -5, 6);
+  scene.add(fillLight);
 
-  const PARTS_INFO = {
-    groundSubstance: {
-      name: 'Temel Madde (Ara Madde)',
-      color: '#1b6b7a',
-      desc: 'Hyalüronik asit ve proteoglikanlarca zengin jelimsi sıvıdır. Kılcal damarlar ile hücreler arasında besin, oksijen ve atık madde difüzyonunu sağlar.'
-    },
-    collagen: {
-      name: 'Kollajen Lifler',
-      color: '#f2b8a2',
-      desc: 'Kalın, dalgalı ve demetler halinde uzanan protein lifleridir. Dokuya yüksek gerilme direnci ve mekanik sağlamlık kazandırır.'
-    },
-    elastic: {
-      name: 'Elastik Lifler',
-      color: '#f6e05e',
-      desc: 'İnce, dallanan ve ağ oluşturan elastin lifleridir. Çekme veya baskı sonrasında dokunun eski biçimine geri dönmesini sağlar.'
-    },
-    reticular: {
-      name: 'Retiküler (Ağsı) Lifler',
-      color: '#a3bffa',
-      desc: 'Tip III kollajenden oluşan çok ince ağsı liflerdir. Kılcal damar ve hücrelerin çevresinde hassas bir destek iskeleti kurar.'
-    },
-    fibroblast: {
+  // Parça tanımları
+  const PARTS = [
+    {
+      id: 'fibroblast',
       name: 'Fibroblast Hücresi',
-      color: '#ed64a6',
-      desc: 'Yıldızsı uzantılı temel bağ dokusu hücresidir. Kollajen, elastik, retiküler lifleri ve jelimsi temel maddeyi sentezleyip salgılar.'
+      color: '#f472b6',
+      desc: 'Gevşek bağ dokusunun en yaygın yıldızsı/iğsi hücresidir. Kollajen, elastik ve retiküler lifler ile ara temel maddeyi sentezler; yara iyileşmesinde rol alır.'
     },
-    macrophage: {
-      name: 'Makrofaj Hücresi',
-      color: '#48bb78',
-      desc: 'Yalancı ayaklı (amipsi) savunma hücresidir. Dokuya giren bakteri, yabancı partikül ve yaşlı hücre artıklarını fagositozla yok eder.'
+    {
+      id: 'makrofaj',
+      name: 'Makrofaj (Histiyosit)',
+      color: '#a78bfa',
+      desc: 'Yalancı ayaklı (amöboid) savunma hücresidir. Dokuya giren bakteri, yabancı partikül ve ölü hücre artıklarını fagositozla sindirir; antijen sunar.'
     },
-    mastCell: {
+    {
+      id: 'mast',
       name: 'Mast Hücresi',
-      color: '#9f7aea',
-      desc: 'Sitoplazması yoğun granüllerle dolu hücredir. Histamin (damar geçirgenliğini artırır) ve heparin (kan pıhtılaşmasını önler) salgılar.'
+      color: '#fbbf24',
+      desc: 'Sitoplazması yoğun bazofilik granüllerle dolu bağışıklık hücresidir. Damar geçirgenliğini artıran histamin ve kanın pıhtılaşmasını önleyen heparin salgılar.'
     },
-    capillary: {
-      name: 'Kan Kılcalı (Kapiller)',
-      color: '#e53e3e',
-      desc: 'Tek katlı yassı endotelden oluşan ince damardır. Dokuya oksijen ve besin getirir, karbondioksit ve metabolik atıkları uzaklaştırır.'
+    {
+      id: 'plazma',
+      name: 'Plazma Hücresi',
+      color: '#38bdf8',
+      desc: 'B lenfositlerden farklılaşan, tekerlek parmağı kromatinli çekirdeğe sahip hücredir. Özgül antikor (immünoglobulin) üreterek hümoral bağışıklık sağlar.'
+    },
+    {
+      id: 'kollajen',
+      name: 'Kollajen Lif Demetleri',
+      color: '#f8fafc',
+      desc: 'Kalın, dalgalı ve demetler oluşturan protein liflerdir. Esnemeye karşı yüksek çekme direnci sağlayarak dokunun mekanik yırtılmasını engeller.'
+    },
+    {
+      id: 'elastik',
+      name: 'Elastik Lif Ağı',
+      color: '#fde047',
+      desc: 'İnce, dallanan ve ağ yapan elastin proteininden oluşur. Dokuya lastik gibi esneme ve gerilim kalkınca eski şekline dönme yeteneği kazandırır.'
+    },
+    {
+      id: 'retikuler',
+      name: 'Retiküler Lifler (Ağsı Lif)',
+      color: '#34d399',
+      desc: 'Tip III kollajenden oluşan çok ince ağsı liflerdir. Kılcal damarlar ve hücreler çevresinde hassas bir destek iskelesi oluşturur.'
+    },
+    {
+      id: 'kilcal',
+      name: 'Kan Kılcal Damarı',
+      color: '#ef4444',
+      desc: 'Tek katlı yassı endotel hücrelerinden oluşan ince damardır. Temel madde aracılığıyla hücrelere O₂ ve besin getirir, CO₂ ve atıkları uzaklaştırır.'
+    },
+    {
+      id: 'temelmadde',
+      name: 'Temel Madde (Matriks)',
+      color: '#2dd4bf',
+      desc: 'Hyaluronik asit, proteoglikanlar ve doku sıvısından oluşan yarı akışkan jel ortamdır. Madde difüzyonunu sağlar ve patojen yayılımını yavaşlatır.'
     }
-  };
+  ];
 
-  const partMeshes = {};
-  const interactiveObjects = [];
-  Object.keys(PARTS_INFO).forEach(k => partMeshes[k] = []);
+  const interactiveMeshes = [];
+  const partGroups = {};
+  PARTS.forEach(p => { partGroups[p.id] = []; });
 
-  function registerPart(key, mesh) {
-    mesh.userData.partKey = key;
-    partMeshes[key].push(mesh);
-    interactiveObjects.push(mesh);
+  function registerMesh(mesh, partId) {
+    mesh.userData.partId = partId;
+    interactiveMeshes.push(mesh);
+    partGroups[partId].push(mesh);
   }
 
-  function createOrganicBlob(rx, ry, rz, noiseAmp, segW = 28, segH = 20) {
-    const geom = new THREE.SphereGeometry(1, segW, segH);
-    const pos = geom.attributes.position;
+  // Organik vertex gürültü fonksiyonu
+  function organicNoise(geo, amp, freq) {
+    const pos = geo.attributes.position;
     const v = new THREE.Vector3();
     for (let i = 0; i < pos.count; i++) {
       v.fromBufferAttribute(pos, i);
-      const n = Math.sin(v.x * 3.7 + v.y * 2.3) * Math.cos(v.z * 3.1 + v.x * 1.9) * noiseAmp
-              + Math.sin(v.y * 5.2 - v.z * 4.1) * (noiseAmp * 0.45);
-      v.x *= rx * (1 + n);
-      v.y *= ry * (1 + n);
-      v.z *= rz * (1 + n);
+      const n = Math.sin(v.x * freq) * Math.cos(v.y * freq) * Math.sin(v.z * freq);
+      v.addScaledVector(v.clone().normalize(), n * amp);
       pos.setXYZ(i, v.x, v.y, v.z);
     }
-    geom.computeVertexNormals();
-    return geom;
+    geo.computeVertexNormals();
   }
 
-  const rootGroup = new THREE.Group();
-  scene.add(rootGroup);
+  // 1. Temel Madde (Kesitli yarı saydam doku bloğu)
+  const matrixGroup = new THREE.Group();
+  scene.add(matrixGroup);
 
-  const groundGeom = new THREE.BoxGeometry(6.8, 3.6, 5.4, 24, 14, 20);
-  const gPos = groundGeom.attributes.position;
-  for (let i = 0; i < gPos.count; i++) {
-    let x = gPos.getX(i), y = gPos.getY(i), z = gPos.getZ(i);
-    const wave = Math.sin(x * 0.9 + z * 0.7) * 0.12 + Math.cos(y * 1.4 + x * 0.6) * 0.08;
-    gPos.setXYZ(i, x + wave * 0.5, y + wave, z + wave * 0.5);
+  const blockGeo = new THREE.BoxGeometry(8.2, 5.2, 8.2, 16, 12, 16);
+  const bPos = blockGeo.attributes.position;
+  for (let i = 0; i < bPos.count; i++) {
+    const x = bPos.getX(i), y = bPos.getY(i), z = bPos.getZ(i);
+    const wave = 0.08 * Math.sin(x * 0.9 + z * 0.7) * Math.cos(y * 1.1);
+    bPos.setXYZ(i, x + wave, y + wave * 0.7, z - wave);
   }
-  groundGeom.computeVertexNormals();
+  blockGeo.computeVertexNormals();
 
-  const groundMat = new THREE.MeshStandardMaterial({
-    color: PARTS_INFO.groundSubstance.color,
+  const matrixMat = new THREE.MeshStandardMaterial({
+    color: 0x16697a,
+    transparent: true,
+    opacity: 0.16,
     roughness: 0.25,
     metalness: 0.05,
-    transparent: true,
-    opacity: 0.22,
+    side: THREE.DoubleSide,
     depthWrite: false,
-    side: THREE.DoubleSide
+    clippingPlanes: [clipPlane]
   });
-  const groundMesh = new THREE.Mesh(groundGeom, groundMat);
-  rootGroup.add(groundMesh);
-  registerPart('groundSubstance', groundMesh);
+  const matrixMesh = new THREE.Mesh(blockGeo, matrixMat);
+  matrixGroup.add(matrixMesh);
+  registerMesh(matrixMesh, 'temelmadde');
 
-  const edges = new THREE.EdgesGeometry(groundGeom, 25);
-  const lineMat = new THREE.LineBasicMaterial({ color: 0x4fd1c5, transparent: true, opacity: 0.18 });
-  rootGroup.add(new THREE.LineSegments(edges, lineMat));
+  const edgesGeo = new THREE.EdgesGeometry(blockGeo, 25);
+  const edgesMat = new THREE.LineBasicMaterial({ color: 0x4fd1c5, transparent: true, opacity: 0.22, clippingPlanes: [clipPlane] });
+  matrixGroup.add(new THREE.LineSegments(edgesGeo, edgesMat));
 
-  const capGroup = new THREE.Group();
+  // 2. Kan Kılcal Damarı (Endotel tüpü + çekirdekler + eritrositler)
   const capCurve = new THREE.CatmullRomCurve3([
-    new THREE.Vector3(-3.3, 0.85, -1.5),
-    new THREE.Vector3(-1.4, 0.55, -0.8),
-    new THREE.Vector3(0.4, 0.75, -1.1),
-    new THREE.Vector3(2.1, 0.45, -0.5),
-    new THREE.Vector3(3.3, 0.65, -0.9)
+    new THREE.Vector3(-4.2, -1.3, -2.5),
+    new THREE.Vector3(-1.5, -0.9, -1.2),
+    new THREE.Vector3(1.2, -0.5, 0.8),
+    new THREE.Vector3(4.1, -0.1, 2.4)
   ]);
-  const capTubeGeom = new THREE.TubeGeometry(capCurve, 48, 0.34, 18, false);
-  const capMat = new THREE.MeshStandardMaterial({
-    color: PARTS_INFO.capillary.color,
-    roughness: 0.35,
-    metalness: 0.08,
-    transparent: true,
-    opacity: 0.68,
-    side: THREE.DoubleSide
-  });
-  const capMesh = new THREE.Mesh(capTubeGeom, capMat);
-  capGroup.add(capMesh);
-  registerPart('capillary', capMesh);
 
-  const endoMat = new THREE.MeshStandardMaterial({ color: 0x9b2c2c, roughness: 0.4 });
-  [0.2, 0.5, 0.8].forEach((t, idx) => {
-    const pt = capCurve.getPoint(t);
-    const tang = capCurve.getTangent(t);
-    const nuc = new THREE.Mesh(createOrganicBlob(0.18, 0.06, 0.1, 0.12), endoMat);
-    nuc.position.copy(pt).add(new THREE.Vector3(0, idx % 2 === 0 ? 0.31 : -0.31, 0.12));
-    nuc.quaternion.setFromUnitVectors(new THREE.Vector3(1, 0, 0), tang);
-    capGroup.add(nuc);
-    registerPart('capillary', nuc);
+  const capOuterGeo = new THREE.TubeGeometry(capCurve, 64, 0.56, 24, false);
+  const capMat = new THREE.MeshStandardMaterial({
+    color: 0xdc2626,
+    transparent: true,
+    opacity: 0.55,
+    roughness: 0.35,
+    metalness: 0.1,
+    side: THREE.DoubleSide,
+    clippingPlanes: [clipPlane]
   });
+  const capMesh = new THREE.Mesh(capOuterGeo, capMat);
+  scene.add(capMesh);
+  registerMesh(capMesh, 'kilcal');
+
+  const capInnerGeo = new THREE.TubeGeometry(capCurve, 64, 0.44, 20, false);
+  const capInnerMat = new THREE.MeshStandardMaterial({
+    color: 0x7f1d1d,
+    roughness: 0.5,
+    side: THREE.BackSide,
+    clippingPlanes: [clipPlane]
+  });
+  const capInnerMesh = new THREE.Mesh(capInnerGeo, capInnerMat);
+  scene.add(capInnerMesh);
+  registerMesh(capInnerMesh, 'kilcal');
+
+  for (let i = 0; i < 6; i++) {
+    const t = 0.12 + i * 0.15;
+    const pt = capCurve.getPointAt(t);
+    const tang = capCurve.getTangentAt(t);
+    const nucGeo = new THREE.SphereGeometry(0.14, 14, 10);
+    nucGeo.scale(1.6, 0.45, 0.9);
+    const nucMat = new THREE.MeshStandardMaterial({ color: 0xfca5a5, roughness: 0.4, clippingPlanes: [clipPlane] });
+    const nuc = new THREE.Mesh(nucGeo, nucMat);
+    const radial = new THREE.Vector3(Math.sin(i * 2.1), Math.cos(i * 2.1), 0).cross(tang).normalize();
+    nuc.position.copy(pt).addScaledVector(radial, 0.48);
+    nuc.lookAt(pt.clone().add(tang));
+    scene.add(nuc);
+    registerMesh(nuc, 'kilcal');
+  }
 
   const rbcPoints = [];
   for (let i = 0; i <= 16; i++) {
-    const u = (i / 16) * Math.PI;
-    const r = Math.sin(u) * 0.21;
-    const y = Math.cos(u) * (0.04 + 0.06 * Math.sin(u) * Math.sin(u));
+    const a = (i / 16) * Math.PI;
+    const r = Math.sin(a) * 0.25;
+    const y = Math.cos(a) * (0.04 + 0.06 * Math.sin(a) * Math.sin(a));
     rbcPoints.push(new THREE.Vector2(r, y));
   }
-  const rbcGeom = new THREE.LatheGeometry(rbcPoints, 20);
-  const rbcMat = new THREE.MeshStandardMaterial({ color: 0xc53030, roughness: 0.3 });
+  const rbcGeo = new THREE.LatheGeometry(rbcPoints, 20);
+  const rbcMat = new THREE.MeshStandardMaterial({ color: 0xb91c1c, roughness: 0.3, clippingPlanes: [clipPlane] });
   const rbcs = [];
-  for (let i = 0; i < 4; i++) {
-    const rbc = new THREE.Mesh(rbcGeom, rbcMat);
-    rbc.userData.t = 0.12 + i * 0.23;
-    capGroup.add(rbc);
-    rbcs.push(rbc);
-    registerPart('capillary', rbc);
+  for (let i = 0; i < 6; i++) {
+    const rbc = new THREE.Mesh(rbcGeo, rbcMat);
+    scene.add(rbc);
+    registerMesh(rbc, 'kilcal');
+    rbcs.push({ mesh: rbc, offset: i / 6, rotOffset: i * 1.1 });
   }
-  rootGroup.add(capGroup);
 
-  const collagenMat = new THREE.MeshStandardMaterial({
-    color: PARTS_INFO.collagen.color,
+  // 3. Kollajen Lif Demetleri
+  const collagenBundles = [
+    [new THREE.Vector3(-3.8, 1.8, -1.8), new THREE.Vector3(-1.2, 1.4, -0.5), new THREE.Vector3(1.5, 1.7, 0.9), new THREE.Vector3(3.9, 1.2, 2.2)],
+    [new THREE.Vector3(-3.5, -0.2, 2.6), new THREE.Vector3(-1.0, 0.4, 1.2), new THREE.Vector3(1.6, 0.1, -0.4), new THREE.Vector3(3.8, 0.6, -2.1)],
+    [new THREE.Vector3(-2.4, 2.2, 2.4), new THREE.Vector3(-0.6, 1.0, 0.8), new THREE.Vector3(1.2, -0.4, -0.9), new THREE.Vector3(2.9, -1.8, -2.6)],
+    [new THREE.Vector3(3.4, 2.1, -1.2), new THREE.Vector3(1.1, 1.2, 0.2), new THREE.Vector3(-1.3, 0.3, 1.5), new THREE.Vector3(-3.6, -0.8, 2.8)]
+  ];
+
+  const colMat = new THREE.MeshStandardMaterial({
+    color: 0xf1f5f9,
     roughness: 0.42,
-    metalness: 0.05
-  });
-  const collagenPaths = [
-    [new THREE.Vector3(-3.1, -0.9, 1.6), new THREE.Vector3(-1.2, -0.5, 0.9), new THREE.Vector3(1.1, -0.8, 1.3), new THREE.Vector3(3.1, -0.4, 0.7)],
-    [new THREE.Vector3(-2.9, 1.2, 1.4), new THREE.Vector3(-0.8, 0.8, 1.8), new THREE.Vector3(1.3, 1.1, 1.1), new THREE.Vector3(3.0, 0.7, 1.6)],
-    [new THREE.Vector3(-2.4, -1.3, -1.7), new THREE.Vector3(-0.3, -1.0, -1.1), new THREE.Vector3(1.6, -1.2, -1.5), new THREE.Vector3(2.9, -0.9, -0.8)],
-    [new THREE.Vector3(-1.8, 0.2, 2.2), new THREE.Vector3(-0.5, -0.2, 0.4), new THREE.Vector3(0.9, 0.1, -1.2), new THREE.Vector3(2.2, -0.3, -2.2)]
-  ];
-
-  collagenPaths.forEach(pts => {
-    const baseCurve = new THREE.CatmullRomCurve3(pts);
-    for (let b = 0; b < 3; b++) {
-      const angle = (b / 3) * Math.PI * 2;
-      const subPts = [];
-      for (let s = 0; s <= 24; s++) {
-        const t = s / 24;
-        const p = baseCurve.getPoint(t);
-        const offset = 0.065;
-        p.y += Math.sin(t * 14 + angle) * offset;
-        p.z += Math.cos(t * 14 + angle) * offset;
-        subPts.push(p);
-      }
-      const subCurve = new THREE.CatmullRomCurve3(subPts);
-      const tube = new THREE.Mesh(new THREE.TubeGeometry(subCurve, 44, 0.068, 10, false), collagenMat);
-      rootGroup.add(tube);
-      registerPart('collagen', tube);
-    }
+    metalness: 0.05,
+    clippingPlanes: [clipPlane]
   });
 
-  const elasticMat = new THREE.MeshStandardMaterial({
-    color: PARTS_INFO.elastic.color,
-    roughness: 0.3,
-    metalness: 0.1
+  collagenBundles.forEach(pts => {
+    const offsets = [
+      new THREE.Vector3(0, 0.09, 0),
+      new THREE.Vector3(-0.08, -0.06, 0.06),
+      new THREE.Vector3(0.08, -0.06, -0.06)
+    ];
+    offsets.forEach(off => {
+      const shifted = pts.map((p, idx) => {
+        const wave = Math.sin(idx * 1.8) * 0.12;
+        return p.clone().add(off).add(new THREE.Vector3(0, wave, 0));
+      });
+      const curve = new THREE.CatmullRomCurve3(shifted);
+      const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 48, 0.085, 10, false), colMat);
+      tube.castShadow = true;
+      scene.add(tube);
+      registerMesh(tube, 'kollajen');
+    });
   });
+
+  // 4. Elastik Lif Ağı
   const elasticPaths = [
-    [new THREE.Vector3(-3.0, 0.1, -2.1), new THREE.Vector3(-0.6, 0.3, -0.2), new THREE.Vector3(1.8, -0.1, 1.7), new THREE.Vector3(3.1, 0.2, 2.2)],
-    [new THREE.Vector3(-2.6, 1.4, -0.5), new THREE.Vector3(-0.4, 0.1, 0.3), new THREE.Vector3(1.5, -1.1, 0.8), new THREE.Vector3(2.8, -1.4, 1.5)],
-    [new THREE.Vector3(-0.4, 0.1, 0.3), new THREE.Vector3(0.9, 0.9, 0.6), new THREE.Vector3(2.5, 1.4, 0.2)],
-    [new THREE.Vector3(-1.9, -1.4, 0.5), new THREE.Vector3(0.1, -0.3, -0.4), new THREE.Vector3(2.1, 0.8, -1.8)],
-    [new THREE.Vector3(0.1, -0.3, -0.4), new THREE.Vector3(-1.2, 0.6, -1.6), new THREE.Vector3(-2.7, 1.1, -2.0)]
+    [new THREE.Vector3(-3.6, 0.9, -2.8), new THREE.Vector3(-1.4, 1.9, -1.1), new THREE.Vector3(0.8, 0.8, 0.6), new THREE.Vector3(3.5, 1.9, 2.5)],
+    [new THREE.Vector3(-1.4, 1.9, -1.1), new THREE.Vector3(-0.2, 0.3, -2.2), new THREE.Vector3(2.1, -1.1, -1.5)],
+    [new THREE.Vector3(-3.2, -1.9, 1.2), new THREE.Vector3(-0.9, -0.5, 0.2), new THREE.Vector3(1.1, 1.3, -1.2), new THREE.Vector3(3.3, 0.2, -2.9)],
+    [new THREE.Vector3(-0.9, -0.5, 0.2), new THREE.Vector3(0.7, -1.8, 1.6), new THREE.Vector3(3.1, -1.5, 2.7)],
+    [new THREE.Vector3(-2.2, 2.1, 0.4), new THREE.Vector3(0.2, 1.5, 2.1), new THREE.Vector3(2.8, 0.9, 1.3)]
   ];
+
+  const elasMat = new THREE.MeshStandardMaterial({
+    color: 0xfde047,
+    emissive: 0x422006,
+    emissiveIntensity: 0.25,
+    roughness: 0.3,
+    clippingPlanes: [clipPlane]
+  });
+
   elasticPaths.forEach(pts => {
     const curve = new THREE.CatmullRomCurve3(pts);
-    const mesh = new THREE.Mesh(new THREE.TubeGeometry(curve, 36, 0.028, 8, false), elasticMat);
-    rootGroup.add(mesh);
-    registerPart('elastic', mesh);
+    const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 40, 0.036, 8, false), elasMat);
+    scene.add(tube);
+    registerMesh(tube, 'elastik');
   });
 
-  const reticularMat = new THREE.MeshStandardMaterial({
-    color: PARTS_INFO.reticular.color,
-    roughness: 0.35
+  // 5. Retiküler Lifler
+  const retMat = new THREE.MeshStandardMaterial({
+    color: 0x34d399,
+    roughness: 0.35,
+    clippingPlanes: [clipPlane]
   });
-  for (let i = 0; i < 9; i++) {
-    const t0 = 0.08 + (i / 9) * 0.82;
-    const center = capCurve.getPoint(t0);
-    const ringPts = [];
-    for (let k = 0; k <= 12; k++) {
-      const a = (k / 12) * Math.PI * 2;
-      const r = 0.42 + Math.sin(k * 3 + i) * 0.08;
-      ringPts.push(new THREE.Vector3(
-        center.x + Math.sin(a * 2) * 0.14,
-        center.y + Math.cos(a) * r,
-        center.z + Math.sin(a) * r
-      ));
-    }
-    const rCurve = new THREE.CatmullRomCurve3(ringPts, true);
-    const rMesh = new THREE.Mesh(new THREE.TubeGeometry(rCurve, 28, 0.016, 6, true), reticularMat);
-    rootGroup.add(rMesh);
-    registerPart('reticular', rMesh);
+  for (let i = 0; i < 8; i++) {
+    const t0 = i / 8;
+    const t1 = Math.min(1, t0 + 0.22);
+    const p0 = capCurve.getPointAt(t0);
+    const p1 = capCurve.getPointAt(t1);
+    const mid = p0.clone().lerp(p1, 0.5);
+    const ang = i * 1.4;
+    mid.x += Math.cos(ang) * 0.95;
+    mid.y += Math.sin(ang) * 0.95;
+    mid.z += Math.sin(ang * 0.7) * 0.85;
+    const curve = new THREE.CatmullRomCurve3([
+      p0.clone().add(new THREE.Vector3(0, 0.55 * Math.sin(ang), 0.55 * Math.cos(ang))),
+      mid,
+      p1.clone().add(new THREE.Vector3(0, -0.55 * Math.cos(ang), 0.55 * Math.sin(ang)))
+    ]);
+    const mesh = new THREE.Mesh(new THREE.TubeGeometry(curve, 24, 0.024, 7, false), retMat);
+    scene.add(mesh);
+    registerMesh(mesh, 'retikuler');
   }
 
-  function createFibroblast(pos, rotY) {
+  // 6. Fibroblast Hücreleri
+  function createFibroblast(pos, rotEuler, scale = 1) {
     const group = new THREE.Group();
     group.position.copy(pos);
-    group.rotation.y = rotY;
+    group.rotation.copy(rotEuler);
+    group.scale.setScalar(scale);
 
+    const bodyGeo = new THREE.SphereGeometry(0.45, 24, 18);
+    bodyGeo.scale(1.9, 0.55, 0.95);
+    organicNoise(bodyGeo, 0.07, 3.2);
     const bodyMat = new THREE.MeshStandardMaterial({
-      color: PARTS_INFO.fibroblast.color,
-      roughness: 0.4,
-      transparent: true,
-      opacity: 0.85
+      color: 0xf472b6,
+      roughness: 0.35,
+      metalness: 0.05,
+      clippingPlanes: [clipPlane]
     });
-    const nucMat = new THREE.MeshStandardMaterial({ color: 0x702459, roughness: 0.3 });
-
-    const body = new THREE.Mesh(createOrganicBlob(0.55, 0.22, 0.36, 0.18), bodyMat);
+    const body = new THREE.Mesh(bodyGeo, bodyMat);
+    body.castShadow = true;
     group.add(body);
-    registerPart('fibroblast', body);
-
-    const nuc = new THREE.Mesh(createOrganicBlob(0.24, 0.12, 0.16, 0.08), nucMat);
-    group.add(nuc);
-    registerPart('fibroblast', nuc);
+    registerMesh(body, 'fibroblast');
 
     const arms = [
-      [new THREE.Vector3(0.4, 0, 0.1), new THREE.Vector3(0.95, 0.15, 0.35), new THREE.Vector3(1.45, 0.1, 0.5)],
-      [new THREE.Vector3(-0.4, 0, -0.1), new THREE.Vector3(-0.9, -0.18, -0.3), new THREE.Vector3(-1.4, -0.1, -0.55)],
-      [new THREE.Vector3(0.1, 0.05, -0.25), new THREE.Vector3(0.35, 0.25, -0.85), new THREE.Vector3(0.55, 0.35, -1.25)],
-      [new THREE.Vector3(-0.15, -0.05, 0.25), new THREE.Vector3(-0.45, -0.22, 0.8), new THREE.Vector3(-0.6, -0.3, 1.15)]
+      [new THREE.Vector3(0.6, 0, 0), new THREE.Vector3(1.2, 0.22, 0.15), new THREE.Vector3(1.75, 0.38, 0.25)],
+      [new THREE.Vector3(-0.6, 0, 0), new THREE.Vector3(-1.25, -0.18, -0.12), new THREE.Vector3(-1.8, -0.32, -0.2)],
+      [new THREE.Vector3(0.15, 0.08, 0.32), new THREE.Vector3(0.45, 0.28, 0.85), new THREE.Vector3(0.68, 0.42, 1.25)],
+      [new THREE.Vector3(-0.2, -0.05, -0.32), new THREE.Vector3(-0.55, -0.24, -0.82), new THREE.Vector3(-0.82, -0.38, -1.2)]
     ];
     arms.forEach(pts => {
-      const curve = new THREE.CatmullRomCurve3(pts);
-      const armMesh = new THREE.Mesh(new THREE.TubeGeometry(curve, 16, 0.055, 8, false), bodyMat);
+      const c = new THREE.CatmullRomCurve3(pts);
+      const armMesh = new THREE.Mesh(new THREE.TubeGeometry(c, 16, 0.075, 8, false), bodyMat);
       group.add(armMesh);
-      registerPart('fibroblast', armMesh);
+      registerMesh(armMesh, 'fibroblast');
     });
 
-    rootGroup.add(group);
+    const nucGeo = new THREE.SphereGeometry(0.24, 18, 14);
+    nucGeo.scale(1.5, 0.65, 0.9);
+    const nucMat = new THREE.MeshStandardMaterial({ color: 0x9d174d, roughness: 0.4, clippingPlanes: [clipPlane] });
+    const nuc = new THREE.Mesh(nucGeo, nucMat);
+    nuc.position.y = 0.06;
+    group.add(nuc);
+    registerMesh(nuc, 'fibroblast');
+
+    scene.add(group);
     return group;
   }
 
-  const fibro1 = createFibroblast(new THREE.Vector3(-0.9, -0.25, 0.85), 0.4);
-  const fibro2 = createFibroblast(new THREE.Vector3(1.5, -0.65, -0.65), -0.8);
+  const fibro1 = createFibroblast(new THREE.Vector3(-1.4, 1.35, 0.3), new THREE.Euler(0.2, 0.5, -0.15), 1.0);
+  const fibro2 = createFibroblast(new THREE.Vector3(1.7, 0.85, -1.1), new THREE.Euler(-0.25, -0.6, 0.2), 0.92);
 
+  // 7. Makrofaj Hücresi
   const macroGroup = new THREE.Group();
-  macroGroup.position.set(0.65, 0.45, 0.85);
+  macroGroup.position.set(0.8, -0.35, 1.6);
+  scene.add(macroGroup);
+
+  const macroGeo = new THREE.IcosahedronGeometry(0.66, 3);
+  organicNoise(macroGeo, 0.16, 4.1);
   const macroMat = new THREE.MeshStandardMaterial({
-    color: PARTS_INFO.macrophage.color,
-    roughness: 0.48,
-    transparent: true,
-    opacity: 0.86
+    color: 0xa78bfa,
+    roughness: 0.45,
+    metalness: 0.05,
+    clippingPlanes: [clipPlane]
   });
-  const macroBody = new THREE.Mesh(createOrganicBlob(0.52, 0.42, 0.48, 0.28, 32, 24), macroMat);
+  const macroBody = new THREE.Mesh(macroGeo, macroMat);
+  macroBody.castShadow = true;
   macroGroup.add(macroBody);
-  registerPart('macrophage', macroBody);
+  registerMesh(macroBody, 'makrofaj');
 
-  const pseudoDirs = [
-    new THREE.Vector3(0.52, 0.15, 0.2),
-    new THREE.Vector3(-0.48, 0.22, 0.25),
-    new THREE.Vector3(0.18, -0.45, 0.32),
-    new THREE.Vector3(-0.2, 0.1, -0.5)
-  ];
-  pseudoDirs.forEach(d => {
-    const pMesh = new THREE.Mesh(createOrganicBlob(0.24, 0.18, 0.2, 0.22), macroMat);
-    pMesh.position.copy(d);
-    macroGroup.add(pMesh);
-    registerPart('macrophage', pMesh);
-  });
-
-  const macroNucMat = new THREE.MeshStandardMaterial({ color: 0x22543d, roughness: 0.35 });
-  const macroNuc = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.075, 12, 20, Math.PI * 1.35), macroNucMat);
-  macroNuc.rotation.x = 0.5;
-  macroGroup.add(macroNuc);
-  registerPart('macrophage', macroNuc);
-  rootGroup.add(macroGroup);
-
-  const mastGroup = new THREE.Group();
-  mastGroup.position.set(-1.75, 0.35, -0.15);
-  const mastMat = new THREE.MeshStandardMaterial({
-    color: PARTS_INFO.mastCell.color,
-    roughness: 0.38,
-    transparent: true,
-    opacity: 0.78
-  });
-  const mastBody = new THREE.Mesh(createOrganicBlob(0.45, 0.38, 0.42, 0.14), mastMat);
-  mastGroup.add(mastBody);
-  registerPart('mastCell', mastBody);
-
-  const mastNuc = new THREE.Mesh(new THREE.SphereGeometry(0.15, 16, 16), new THREE.MeshStandardMaterial({ color: 0x44337a }));
-  mastGroup.add(mastNuc);
-  registerPart('mastCell', mastNuc);
-
-  const granMat = new THREE.MeshStandardMaterial({ color: 0xfbd38d, emissive: 0x744210, emissiveIntensity: 0.35 });
-  const granules = [];
-  for (let i = 0; i < 18; i++) {
-    const phi = Math.acos(-1 + (2 * i) / 18);
-    const theta = Math.sqrt(18 * Math.PI) * phi;
-    const r = 0.26;
-    const g = new THREE.Mesh(new THREE.SphereGeometry(0.036, 8, 8), granMat);
-    const home = new THREE.Vector3(
-      r * Math.cos(theta) * Math.sin(phi),
-      r * Math.sin(theta) * Math.sin(phi),
-      r * Math.cos(phi)
-    );
-    g.position.copy(home);
-    g.userData.home = home.clone();
-    g.userData.dir = home.clone().normalize();
-    mastGroup.add(g);
-    granules.push(g);
-    registerPart('mastCell', g);
-  }
-  rootGroup.add(mastGroup);
-
-  const mechGroup = new THREE.Group();
-  rootGroup.add(mechGroup);
-
-  const nutrientMat = new THREE.MeshStandardMaterial({ color: 0x4fd1c5, emissive: 0x2c7a7b, emissiveIntensity: 0.6 });
-  const nutrients = [];
-  for (let i = 0; i < 14; i++) {
-    const m = new THREE.Mesh(new THREE.SphereGeometry(0.055, 10, 10), nutrientMat);
-    m.userData.phase = i / 14;
-    m.userData.start = capCurve.getPoint(0.15 + (i % 7) * 0.11);
-    m.userData.offset = new THREE.Vector3(
-      (Math.sin(i * 2.1) * 0.6),
-      -0.7 - (i % 4) * 0.35,
-      0.8 + (Math.cos(i * 1.7) * 0.9)
-    );
-    mechGroup.add(m);
-    nutrients.push(m);
+  for (let i = 0; i < 5; i++) {
+    const ang = (i / 5) * Math.PI * 2;
+    const pCurve = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(Math.cos(ang) * 0.45, Math.sin(ang * 2) * 0.15, Math.sin(ang) * 0.45),
+      new THREE.Vector3(Math.cos(ang) * 0.82, Math.sin(ang * 2) * 0.28, Math.sin(ang) * 0.82),
+      new THREE.Vector3(Math.cos(ang + 0.2) * 1.08, Math.sin(ang * 2) * 0.35, Math.sin(ang + 0.2) * 1.08)
+    ]);
+    const pod = new THREE.Mesh(new THREE.TubeGeometry(pCurve, 14, 0.13, 10, false), macroMat);
+    macroGroup.add(pod);
+    registerMesh(pod, 'makrofaj');
   }
 
-  const pathogenGroup = new THREE.Group();
-  const pathBody = new THREE.Mesh(
-    new THREE.CylinderGeometry(0.08, 0.08, 0.28, 12),
-    new THREE.MeshStandardMaterial({ color: 0xf6ad55, emissive: 0x9c4221, emissiveIntensity: 0.4 })
+  const kCurve = new THREE.CatmullRomCurve3([
+    new THREE.Vector3(-0.18, 0.12, 0),
+    new THREE.Vector3(0, 0.04, 0.06),
+    new THREE.Vector3(0.18, 0.12, 0)
+  ]);
+  const macroNuc = new THREE.Mesh(
+    new THREE.TubeGeometry(kCurve, 16, 0.14, 12, false),
+    new THREE.MeshStandardMaterial({ color: 0x4c1d95, roughness: 0.4, clippingPlanes: [clipPlane] })
   );
-  pathBody.rotation.z = 0.8;
-  pathogenGroup.add(pathBody);
-  mechGroup.add(pathogenGroup);
+  macroGroup.add(macroNuc);
+  registerMesh(macroNuc, 'makrofaj');
 
-  const arrows = [];
-  [0.25, 0.55, 0.8].forEach(t => {
-    const origin = capCurve.getPoint(t);
-    const dir = new THREE.Vector3(0.1, -0.65, 0.75).normalize();
-    const arrow = new THREE.ArrowHelper(dir, origin, 0.85, 0x4fd1c5, 0.2, 0.14);
-    mechGroup.add(arrow);
-    arrows.push(arrow);
+  // 8. Mast Hücresi
+  const mastGroup = new THREE.Group();
+  mastGroup.position.set(-1.85, -1.25, 0.85);
+  scene.add(mastGroup);
+
+  const mastGeo = new THREE.SphereGeometry(0.56, 24, 18);
+  mastGeo.scale(1.15, 0.95, 1.05);
+  organicNoise(mastGeo, 0.05, 3.5);
+  const mastMat = new THREE.MeshStandardMaterial({
+    color: 0xfbbf24,
+    transparent: true,
+    opacity: 0.72,
+    roughness: 0.3,
+    clippingPlanes: [clipPlane]
   });
+  const mastBody = new THREE.Mesh(mastGeo, mastMat);
+  mastGroup.add(mastBody);
+  registerMesh(mastBody, 'mast');
+
+  const mastNuc = new THREE.Mesh(
+    new THREE.SphereGeometry(0.2, 16, 12),
+    new THREE.MeshStandardMaterial({ color: 0x92400e, roughness: 0.4, clippingPlanes: [clipPlane] })
+  );
+  mastGroup.add(mastNuc);
+  registerMesh(mastNuc, 'mast');
+
+  const granMat = new THREE.MeshStandardMaterial({ color: 0xfef08a, emissive: 0x78350f, emissiveIntensity: 0.3, clippingPlanes: [clipPlane] });
+  for (let i = 0; i < 26; i++) {
+    const phi = Math.acos(1 - 2 * (i + 0.5) / 26);
+    const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+    const r = 0.28 + (i % 3) * 0.07;
+    const g = new THREE.Mesh(new THREE.SphereGeometry(0.052, 8, 8), granMat);
+    g.position.set(r * Math.sin(phi) * Math.cos(theta), r * Math.cos(phi), r * Math.sin(phi) * Math.sin(theta));
+    mastGroup.add(g);
+    registerMesh(g, 'mast');
+  }
+
+  // 9. Plazma Hücresi
+  const plasmaGroup = new THREE.Group();
+  plasmaGroup.position.set(2.15, -1.35, -0.75);
+  scene.add(plasmaGroup);
+
+  const plasmaGeo = new THREE.SphereGeometry(0.48, 22, 16);
+  plasmaGeo.scale(1.1, 1.2, 0.95);
+  organicNoise(plasmaGeo, 0.04, 3.0);
+  const plasmaMat = new THREE.MeshStandardMaterial({
+    color: 0x38bdf8,
+    transparent: true,
+    opacity: 0.78,
+    roughness: 0.32,
+    clippingPlanes: [clipPlane]
+  });
+  const plasmaBody = new THREE.Mesh(plasmaGeo, plasmaMat);
+  plasmaGroup.add(plasmaBody);
+  registerMesh(plasmaBody, 'plazma');
+
+  const plasmaNuc = new THREE.Mesh(
+    new THREE.SphereGeometry(0.19, 16, 12),
+    new THREE.MeshStandardMaterial({ color: 0x0369a1, roughness: 0.4, clippingPlanes: [clipPlane] })
+  );
+  plasmaNuc.position.set(-0.18, 0.14, 0.05);
+  plasmaGroup.add(plasmaNuc);
+  registerMesh(plasmaNuc, 'plazma');
+
+  // --- MEKANİZMA CANLANDIRMASI ---
+  const mechGroup = new THREE.Group();
+  scene.add(mechGroup);
 
   const STEPS = [
     {
-      title: 'Adım 1 / 4: Madde Alışverişi (Difüzyon)',
-      desc: 'Kan kılcalından sızan oksijen ve besin molekülleri, jelimsi temel madde içinden geçerek çevre hücrelere ulaşır.'
+      title: 'Adım 1/4: Madde Alışverişi ve Difüzyon',
+      desc: '1. Madde Alışverişi: Kılcal damardan sızan O₂ ve besin molekülleri (turkuaz kürecikler) temel madde içinden çevre hücrelere difüzyonla ulaşır.'
     },
     {
-      title: 'Adım 2 / 4: Lif ve Temel Madde Sentezi',
-      desc: 'Fibroblast hücreleri yeni kollajen ve elastik lif öncüllerini salgılayarak dokunun esnek desteğini yeniler.'
+      title: 'Adım 2/4: Bağışıklık Yanıtı ve Histamin Salgısı',
+      desc: '2. Bağışıklık Savunması: Mast hücresi histamin granülleri (altın tanecikler) salgılar; makrofaj yabancı patojenleri yakalayıp fagositozla yok eder.'
     },
     {
-      title: 'Adım 3 / 4: Bağışıklık Savunması (Fagositoz)',
-      desc: 'Dokuya sızan mikroorganizmalar makrofajların yalancı ayaklarıyla kuşatılır ve hücre içine alınarak parçalanır.'
+      title: 'Adım 3/4: Lif Sentezi ve Matriks Onarımı',
+      desc: '3. Lif Sentezi: Fibroblast hücreleri prokollajen ve elastin öncüleri (pembe moleküller) salgılayarak dokunun lif ağını yeniler.'
     },
     {
-      title: 'Adım 4 / 4: Yangısal Yanıt (Degranülasyon)',
-      desc: 'Uyarılan mast hücreleri granüllerindeki histamin ve heparini ortama salarak kılcal damar geçirgenliğini artırır.'
+      title: 'Adım 4/4: Mekanik Esneklik ve Geri Toplama',
+      desc: '4. Esnek Destek: Doku dış kuvvetle gerildiğinde elastik ve kollajen lifler esner; kuvvet kalkınca elastik lifler dokuyu eski haline döndürür.'
     }
   ];
 
   let currentStep = 0;
   let isPlaying = true;
-  let stepTimer = 0;
+  let clock = new THREE.Clock();
+  let animTime = 0;
 
-  const stepBadge = document.getElementById('step-badge');
-  const mechDesc = document.getElementById('mech-desc');
-  const btnPlay = document.getElementById('btn-play');
-  const btnPrev = document.getElementById('btn-prev');
-  const btnNext = document.getElementById('btn-next');
+  const step1Group = new THREE.Group();
+  mechGroup.add(step1Group);
+  const diffMols = [];
+  const diffMat = new THREE.MeshStandardMaterial({ color: 0x2dd4bf, emissive: 0x0d9488, emissiveIntensity: 0.6 });
+  for (let i = 0; i < 18; i++) {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.065, 10, 10), diffMat);
+    const t = 0.15 + (i % 6) * 0.14;
+    const base = capCurve.getPointAt(t);
+    const dir = new THREE.Vector3(Math.cos(i * 1.7), Math.abs(Math.sin(i * 1.3)) + 0.25, Math.sin(i * 1.9)).normalize();
+    step1Group.add(m);
+    diffMols.push({ mesh: m, base, dir, phase: (i / 18) * Math.PI * 2 });
+  }
+  const arrow1 = new THREE.ArrowHelper(new THREE.Vector3(0.3, 0.85, 0.4).normalize(), new THREE.Vector3(-0.3, -0.6, -0.3), 1.6, 0x4fd1c5, 0.32, 0.18);
+  const arrow2 = new THREE.ArrowHelper(new THREE.Vector3(-0.4, 0.8, 0.4).normalize(), new THREE.Vector3(1.2, -0.4, 0.8), 1.5, 0x4fd1c5, 0.32, 0.18);
+  step1Group.add(arrow1, arrow2);
+
+  const step2Group = new THREE.Group();
+  mechGroup.add(step2Group);
+  const histMols = [];
+  const histMat = new THREE.MeshStandardMaterial({ color: 0xfde047, emissive: 0xd97706, emissiveIntensity: 0.7 });
+  for (let i = 0; i < 14; i++) {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.058, 10, 10), histMat);
+    const dir = new THREE.Vector3(Math.cos(i * 0.9), Math.sin(i * 1.2) * 0.7 + 0.3, Math.sin(i * 0.9)).normalize();
+    step2Group.add(m);
+    histMols.push({ mesh: m, dir, phase: i * 0.45 });
+  }
+  const pathogen = new THREE.Mesh(
+    new THREE.DodecahedronGeometry(0.2, 0),
+    new THREE.MeshStandardMaterial({ color: 0x22c55e, emissive: 0x15803d, emissiveIntensity: 0.5 })
+  );
+  step2Group.add(pathogen);
+  const arrow3 = new THREE.ArrowHelper(new THREE.Vector3(-0.6, -0.4, 0.6).normalize(), new THREE.Vector3(2.1, 0.5, 0.4), 1.3, 0xa78bfa, 0.3, 0.17);
+  step2Group.add(arrow3);
+
+  const step3Group = new THREE.Group();
+  mechGroup.add(step3Group);
+  const proMols = [];
+  const proMat = new THREE.MeshStandardMaterial({ color: 0xf9a8d4, emissive: 0xdb2777, emissiveIntensity: 0.6 });
+  for (let i = 0; i < 14; i++) {
+    const m = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.18, 8), proMat);
+    const origin = i < 7 ? fibro1.position : fibro2.position;
+    const dir = new THREE.Vector3(Math.cos(i * 1.5), Math.sin(i * 1.1) * 0.6, Math.sin(i * 1.5)).normalize();
+    step3Group.add(m);
+    proMols.push({ mesh: m, origin, dir, phase: i * 0.5 });
+  }
+  const arrow4 = new THREE.ArrowHelper(new THREE.Vector3(0.8, 0.2, 0.5).normalize(), new THREE.Vector3(-1.4, 1.35, 0.3), 1.5, 0xf472b6, 0.3, 0.17);
+  step3Group.add(arrow4);
+
+  const step4Group = new THREE.Group();
+  mechGroup.add(step4Group);
+  const arrowStretchL = new THREE.ArrowHelper(new THREE.Vector3(-1, 0, 0), new THREE.Vector3(-2.5, 1.2, 0), 1.5, 0xfde047, 0.35, 0.2);
+  const arrowStretchR = new THREE.ArrowHelper(new THREE.Vector3(1, 0, 0), new THREE.Vector3(2.5, 1.2, 0), 1.5, 0xfde047, 0.35, 0.2);
+  step4Group.add(arrowStretchL, arrowStretchR);
 
   function updateStepUI() {
-    stepBadge.textContent = STEPS[currentStep].title.split(':')[0];
-    mechDesc.textContent = STEPS[currentStep].desc;
-    arrows.forEach(a => a.visible = (currentStep === 0));
-    pathogenGroup.visible = (currentStep === 2);
+    document.getElementById('step-badge').textContent = `Adım ${currentStep + 1}/4`;
+    document.getElementById('mech-desc').textContent = STEPS[currentStep].desc;
+    step1Group.visible = currentStep === 0;
+    step2Group.visible = currentStep === 1;
+    step3Group.visible = currentStep === 2;
+    step4Group.visible = currentStep === 3;
   }
   updateStepUI();
 
+  // --- PARÇA LİSTESİ VE SEÇİM VURGUSU ---
+  const partsPanel = document.getElementById('parts-panel');
+  const infoName = document.getElementById('info-name');
+  const infoDesc = document.getElementById('info-desc');
+  let selectedPartId = null;
+
+  PARTS.forEach(part => {
+    const btn = document.createElement('button');
+    btn.className = 'part-btn';
+    btn.dataset.id = part.id;
+    btn.innerHTML = `<span class="dot" style="background:${part.color}"></span><span>${part.name}</span>`;
+    btn.addEventListener('click', () => selectPart(part.id));
+    partsPanel.appendChild(btn);
+  });
+
+  function selectPart(partId) {
+    selectedPartId = partId;
+    document.querySelectorAll('.part-btn').forEach(b => {
+      b.classList.toggle('selected', b.dataset.id === partId);
+    });
+
+    PARTS.forEach(p => {
+      partGroups[p.id].forEach(mesh => {
+        if (mesh.material && mesh.material.emissive) {
+          mesh.material.emissive.setHex(p.id === 'elastik' ? 0x422006 : 0x000000);
+          mesh.material.emissiveIntensity = p.id === 'elastik' ? 0.25 : 0;
+        }
+      });
+    });
+
+    const found = PARTS.find(p => p.id === partId);
+    if (found) {
+      infoName.textContent = found.name;
+      infoDesc.textContent = found.desc;
+      partGroups[partId].forEach(mesh => {
+        if (mesh.material && mesh.material.emissive) {
+          mesh.material.emissive.setHex(0x4fd1c5);
+          mesh.material.emissiveIntensity = 0.45;
+        }
+      });
+    }
+  }
+
+  // --- KAMERA KONTROLLERİ ---
+  function updateCamera() {
+    camState.phi = Math.max(0.2, Math.min(Math.PI - 0.2, camState.phi));
+    camState.radius = Math.max(5.5, Math.min(24, camState.radius));
+    camera.position.x = camState.target.x + camState.radius * Math.sin(camState.phi) * Math.cos(camState.theta);
+    camera.position.y = camState.target.y + camState.radius * Math.cos(camState.phi);
+    camera.position.z = camState.target.z + camState.radius * Math.sin(camState.phi) * Math.sin(camState.theta);
+    camera.lookAt(camState.target);
+  }
+  updateCamera();
+
+  let pointers = new Map();
+  let lastPinchDist = 0;
+  let dragMoved = false;
+  let downPos = { x: 0, y: 0 };
+
+  const domEl = renderer.domElement;
+  domEl.addEventListener('pointerdown', e => {
+    domEl.setPointerCapture(e.pointerId);
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    downPos = { x: e.clientX, y: e.clientY };
+    dragMoved = false;
+    if (pointers.size === 2) {
+      const pts = Array.from(pointers.values());
+      lastPinchDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+    }
+  });
+
+  domEl.addEventListener('pointermove', e => {
+    if (!pointers.has(e.pointerId)) return;
+    const prev = pointers.get(e.pointerId);
+    const dx = e.clientX - prev.x;
+    const dy = e.clientY - prev.y;
+    if (Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y) > 5) dragMoved = true;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    if (pointers.size === 1) {
+      camState.theta -= dx * 0.0075;
+      camState.phi -= dy * 0.0075;
+      updateCamera();
+    } else if (pointers.size === 2) {
+      const pts = Array.from(pointers.values());
+      const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      if (lastPinchDist > 0) {
+        camState.radius *= lastPinchDist / Math.max(1, dist);
+        updateCamera();
+      }
+      lastPinchDist = dist;
+    }
+  });
+
+  const raycaster = new THREE.Raycaster();
+  const mouse = new THREE.Vector2();
+
+  domEl.addEventListener('pointerup', e => {
+    pointers.delete(e.pointerId);
+    if (pointers.size < 2) lastPinchDist = 0;
+    if (!dragMoved && pointers.size === 0) {
+      const rect = domEl.getBoundingClientRect();
+      mouse.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      mouse.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(mouse, camera);
+      const hits = raycaster.intersectObjects(interactiveMeshes, false);
+      for (let i = 0; i < hits.length; i++) {
+        const hit = hits[i];
+        if (!sectionActive || clipPlane.distanceToPoint(hit.point) >= -0.05) {
+          if (hit.object.userData.partId) {
+            selectPart(hit.object.userData.partId);
+            break;
+          }
+        }
+      }
+    }
+  });
+
+  domEl.addEventListener('wheel', e => {
+    e.preventDefault();
+    camState.radius += e.deltaY * 0.01;
+    updateCamera();
+  }, { passive: false });
+
+  document.getElementById('btn-section').addEventListener('click', function() {
+    sectionActive = !sectionActive;
+    this.textContent = sectionActive ? 'Kesit: Açık' : 'Kesit: Kapalı';
+    this.classList.toggle('active', sectionActive);
+    renderer.localClippingEnabled = sectionActive;
+  });
+
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    camState = { ...defaultCam, target: defaultCam.target.clone() };
+    updateCamera();
+  });
+
+  const btnPlay = document.getElementById('btn-play');
   btnPlay.addEventListener('click', () => {
     isPlaying = !isPlaying;
     btnPlay.textContent = isPlaying ? '⏸ Durdur' : '▶ Oynat';
     btnPlay.classList.toggle('active', isPlaying);
   });
 
-  btnPrev.addEventListener('click', () => {
-    currentStep = (currentStep - 1 + STEPS.length) % STEPS.length;
-    stepTimer = 0;
+  document.getElementById('btn-prev').addEventListener('click', () => {
+    currentStep = (currentStep + 3) % 4;
     updateStepUI();
   });
 
-  btnNext.addEventListener('click', () => {
-    currentStep = (currentStep + 1) % STEPS.length;
-    stepTimer = 0;
+  document.getElementById('btn-next').addEventListener('click', () => {
+    currentStep = (currentStep + 1) % 4;
     updateStepUI();
   });
 
-  const partsListEl = document.getElementById('parts-list');
-  const infoCard = document.getElementById('info-card');
-  const infoTitle = document.getElementById('info-title');
-  const infoDesc = document.getElementById('info-desc');
-  let selectedKey = null;
-
-  Object.entries(PARTS_INFO).forEach(([key, data]) => {
-    const item = document.createElement('div');
-    item.className = 'part-item';
-    item.dataset.key = key;
-    item.innerHTML = `<span class="color-dot" style="background:${data.color}"></span><span>${data.name}</span>`;
-    item.addEventListener('click', () => selectPart(key));
-    partsListEl.appendChild(item);
-  });
-
-  function selectPart(key) {
-    selectedKey = key;
-    document.querySelectorAll('.part-item').forEach(el => {
-      el.classList.toggle('selected', el.dataset.key === key);
-    });
-
-    Object.entries(partMeshes).forEach(([k, meshes]) => {
-      const isTarget = (k === key);
-      meshes.forEach(m => {
-        if (!m.material) return;
-        if (!m.userData.origEmissive) {
-          m.userData.origEmissive = m.material.emissive ? m.material.emissive.clone() : new THREE.Color(0x000000);
-          m.userData.origEmissiveInt = m.material.emissiveIntensity || 0;
-        }
-        if (m.material.emissive) {
-          if (isTarget) {
-            m.material.emissive.set('#4fd1c5');
-            m.material.emissiveIntensity = 0.45;
-          } else {
-            m.material.emissive.copy(m.userData.origEmissive);
-            m.material.emissiveIntensity = m.userData.origEmissiveInt;
-          }
-        }
-      });
-    });
-
-    if (key && PARTS_INFO[key]) {
-      infoTitle.textContent = PARTS_INFO[key].name;
-      infoDesc.textContent = PARTS_INFO[key].desc;
-      infoCard.classList.add('visible');
-    } else {
-      infoCard.classList.remove('visible');
-    }
-  }
-
-  document.getElementById('close-info').addEventListener('click', () => selectPart(null));
-
-  const btnCutaway = document.getElementById('btn-cutaway');
-  btnCutaway.addEventListener('click', () => {
-    cutawayActive = !cutawayActive;
-    btnCutaway.classList.toggle('active', cutawayActive);
-    rootGroup.traverse(obj => {
-      if (obj.isMesh && obj.material) {
-        obj.material.clippingPlanes = cutawayActive ? [clipPlane] : [];
-        obj.material.needsUpdate = true;
-      }
-    });
-  });
-
-  let spherical = new THREE.Spherical().setFromVector3(defaultCamPos.clone().sub(defaultTarget));
-  let targetSpherical = spherical.clone();
-  let panTarget = defaultTarget.clone();
-
-  document.getElementById('btn-reset').addEventListener('click', () => {
-    targetSpherical.setFromVector3(defaultCamPos.clone().sub(defaultTarget));
-    panTarget.copy(defaultTarget);
-    selectPart(null);
-  });
-
-  const raycaster = new THREE.Raycaster();
-  const pointer = new THREE.Vector2();
-  let isDragging = false;
-  let dragDistance = 0;
-  let prevPointers = [];
-  let prevPinchDist = 0;
-
-  const domElem = renderer.domElement;
-
-  domElem.addEventListener('pointerdown', (e) => {
-    isDragging = true;
-    dragDistance = 0;
-    prevPointers.push({ id: e.pointerId, x: e.clientX, y: e.clientY });
-    if (prevPointers.length === 2) {
-      prevPinchDist = Math.hypot(
-        prevPointers[0].x - prevPointers[1].x,
-        prevPointers[0].y - prevPointers[1].y
-      );
-    }
-  });
-
-  window.addEventListener('pointermove', (e) => {
-    if (!isDragging) return;
-    const idx = prevPointers.findIndex(p => p.id === e.pointerId);
-    if (idx === -1) return;
-
-    if (prevPointers.length === 1) {
-      const dx = e.clientX - prevPointers[0].x;
-      const dy = e.clientY - prevPointers[0].y;
-      dragDistance += Math.hypot(dx, dy);
-      targetSpherical.theta -= dx * 0.0075;
-      targetSpherical.phi = Math.max(0.2, Math.min(Math.PI - 0.2, targetSpherical.phi - dy * 0.0075));
-      prevPointers[0].x = e.clientX;
-      prevPointers[0].y = e.clientY;
-    } else if (prevPointers.length === 2) {
-      prevPointers[idx].x = e.clientX;
-      prevPointers[idx].y = e.clientY;
-      const dist = Math.hypot(
-        prevPointers[0].x - prevPointers[1].x,
-        prevPointers[0].y - prevPointers[1].y
-      );
-      if (prevPinchDist > 0) {
-        const delta = prevPinchDist - dist;
-        targetSpherical.radius = Math.max(4.5, Math.min(20, targetSpherical.radius + delta * 0.025));
-      }
-      prevPinchDist = dist;
-    }
-  });
-
-  window.addEventListener('pointerup', (e) => {
-    if (prevPointers.length === 1 && dragDistance < 6) {
-      const rect = domElem.getBoundingClientRect();
-      pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
-      pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
-      raycaster.setFromCamera(pointer, camera);
-      const hits = raycaster.intersectObjects(interactiveObjects, false);
-      if (hits.length > 0) {
-        const nonGround = hits.find(h => h.object.userData.partKey !== 'groundSubstance');
-        const chosen = nonGround || hits[0];
-        selectPart(chosen.object.userData.partKey);
-      }
-    }
-    prevPointers = prevPointers.filter(p => p.id !== e.pointerId);
-    if (prevPointers.length < 2) prevPinchDist = 0;
-    if (prevPointers.length === 0) isDragging = false;
-  });
-
-  domElem.addEventListener('wheel', (e) => {
-    e.preventDefault();
-    targetSpherical.radius = Math.max(4.5, Math.min(20, targetSpherical.radius + e.deltaY * 0.008));
-  }, { passive: false });
-
-  function onResize() {
-    if (!container) return;
-    const w = container.clientWidth;
-    const h = Math.max(container.clientHeight, 380);
-    camera.aspect = w / h;
+  window.addEventListener('resize', () => {
+    const w = container.clientWidth, h = container.clientHeight;
+    camera.aspect = w / Math.max(1, h);
     camera.updateProjectionMatrix();
     renderer.setSize(w, h);
-  }
-  window.addEventListener('resize', onResize);
-
-  const clock = new THREE.Clock();
+  });
 
   function animate() {
     requestAnimationFrame(animate);
-    const dt = Math.min(clock.getDelta(), 0.05);
-    const elapsed = clock.getElapsedTime();
+    const dt = clock.getDelta();
+    if (isPlaying) animTime += dt;
 
-    spherical.theta += (targetSpherical.theta - spherical.theta) * 0.12;
-    spherical.phi += (targetSpherical.phi - spherical.phi) * 0.12;
-    spherical.radius += (targetSpherical.radius - spherical.radius) * 0.12;
-    camera.position.setFromSpherical(spherical).add(panTarget);
-    camera.lookAt(panTarget);
-
-    rbcs.forEach(rbc => {
-      rbc.userData.t = (rbc.userData.t + dt * 0.14) % 1;
-      const pos = capCurve.getPoint(rbc.userData.t);
-      const tang = capCurve.getTangent(rbc.userData.t);
-      rbc.position.copy(pos);
-      rbc.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), tang);
+    rbcs.forEach(item => {
+      const u = (item.offset + animTime * 0.14) % 1;
+      const pos = capCurve.getPointAt(u);
+      const tang = capCurve.getTangentAt(u);
+      item.mesh.position.copy(pos);
+      item.mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), tang);
+      item.mesh.rotateX(0.35 * Math.sin(animTime * 2 + item.rotOffset));
     });
 
-    if (isPlaying) {
-      stepTimer += dt;
-      if (stepTimer > 5.5) {
-        stepTimer = 0;
-        currentStep = (currentStep + 1) % STEPS.length;
-        updateStepUI();
-      }
+    if (currentStep === 0) {
+      diffMols.forEach(d => {
+        const prog = ((animTime * 0.65 + d.phase) % 1);
+        d.mesh.position.copy(d.base).addScaledVector(d.dir, 0.55 + prog * 2.4);
+        d.mesh.scale.setScalar(1 - prog * 0.5);
+      });
+    } else if (currentStep === 1) {
+      histMols.forEach(h => {
+        const prog = ((animTime * 0.75 + h.phase) % 1);
+        h.mesh.position.copy(mastGroup.position).addScaledVector(h.dir, 0.4 + prog * 2.1);
+        h.mesh.scale.setScalar(1.1 - prog * 0.6);
+      });
+      const pCycle = (animTime * 0.45) % 1;
+      pathogen.position.set(2.3 - pCycle * 1.4, 0.7 - pCycle * 0.9, 0.3 + pCycle * 1.2);
+      pathogen.rotation.set(animTime * 1.5, animTime * 1.2, 0);
+      pathogen.scale.setScalar(pCycle > 0.75 ? Math.max(0.01, (1 - pCycle) * 4) : 1);
+    } else if (currentStep === 2) {
+      proMols.forEach(p => {
+        const prog = ((animTime * 0.6 + p.phase) % 1);
+        p.mesh.position.copy(p.origin).addScaledVector(p.dir, 0.45 + prog * 1.7);
+        p.mesh.rotation.set(animTime + p.phase, prog * 3, 0);
+      });
+    } else if (currentStep === 3) {
+      const stretch = 1 + 0.14 * Math.sin(animTime * 3.0);
+      scene.scale.set(stretch, 1 / Math.sqrt(stretch), 1 / Math.sqrt(stretch));
+      arrowStretchL.position.x = -2.3 * stretch;
+      arrowStretchR.position.x = 2.3 * stretch;
     }
 
-    const cycle = (stepTimer / 5.5);
-
-    nutrients.forEach((n, idx) => {
-      if (currentStep === 0) {
-        n.visible = true;
-        const p = (cycle * 1.4 + n.userData.phase) % 1;
-        n.position.copy(n.userData.start).addScaledVector(n.userData.offset, p);
-        n.scale.setScalar(1 - p * 0.35);
-      } else {
-        n.visible = (idx % 3 === 0);
-        n.position.copy(n.userData.start).addScaledVector(n.userData.offset, 0.5 + Math.sin(elapsed + idx) * 0.15);
-      }
-    });
-
-    const fibroPulse = currentStep === 1 ? (1 + Math.sin(elapsed * 6) * 0.08) : 1;
-    fibro1.scale.setScalar(fibroPulse);
-    fibro2.scale.setScalar(fibroPulse);
-
-    if (currentStep === 2) {
-      const approach = Math.min(1, cycle * 1.3);
-      pathogenGroup.position.lerpVectors(
-        new THREE.Vector3(1.85, 0.95, 1.55),
-        macroGroup.position,
-        approach
-      );
-      pathogenGroup.scale.setScalar(approach > 0.85 ? Math.max(0.01, 1 - (approach - 0.85) * 6.5) : 1);
-      macroGroup.scale.setScalar(1 + Math.sin(elapsed * 5) * 0.06);
-    } else {
-      macroGroup.scale.setScalar(1 + Math.sin(elapsed * 1.8) * 0.02);
+    if (currentStep !== 3) {
+      scene.scale.set(1, 1, 1);
     }
-
-    granules.forEach((g, idx) => {
-      if (currentStep === 3) {
-        const release = ((cycle * 1.3 + (idx % 5) * 0.12) % 1);
-        g.position.copy(g.userData.home).addScaledVector(g.userData.dir, release * 0.95);
-        g.scale.setScalar(1 - release * 0.4);
-      } else {
-        g.position.copy(g.userData.home);
-        g.scale.setScalar(1);
-      }
-    });
 
     renderer.render(scene, camera);
   }
-
   animate();
 })();
 </script>
