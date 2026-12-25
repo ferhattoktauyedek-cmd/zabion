@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Meristem Doku - 3B Biyoloji Modeli</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+  html, body {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    background-color: #071226;
+    color: #f1f5f9;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    overflow: hidden;
+  }
+  #app {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+  }
+  #header {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    right: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    pointer-events: none;
+    z-index: 10;
+  }
+  .title-box {
+    background: rgba(11, 25, 52, 0.84);
+    border: 1px solid rgba(94, 179, 255, 0.28);
+    border-radius: 10px;
+    padding: 8px 12px;
+    backdrop-filter: blur(6px);
+    max-width: 68%;
+  }
+  .title-box h1 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #38bdf8;
+    letter-spacing: 0.3px;
+  }
+  .title-box p {
+    font-size: 11px;
+    color: #cbd5e1;
+    margin-top: 2px;
+  }
+  .controls-group {
+    display: flex;
+    gap: 6px;
+    pointer-events: auto;
+  }
+  button.ui-btn {
+    background: rgba(15, 34, 68, 0.9);
+    color: #e2e8f0;
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+  }
+  button.ui-btn:active {
+    transform: scale(0.96);
+    background: rgba(56, 189, 248, 0.25);
+  }
+  #legend {
+    position: absolute;
+    top: 68px;
+    left: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 10;
+    max-height: calc(100% - 140px);
+    overflow-y: auto;
+    pointer-events: auto;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(11, 25, 52, 0.82);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-radius: 7px;
+    padding: 4px 8px;
+    font-size: 11px;
+    color: #e2e8f0;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .legend-item.active {
+    border-color: #38bdf8;
+    background: rgba(29, 78, 216, 0.35);
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  #info-panel {
+    position: absolute;
+    bottom: 28px;
+    left: 12px;
+    right: 12px;
+    background: rgba(9, 21, 44, 0.92);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    border-radius: 12px;
+    padding: 10px 14px;
+    z-index: 15;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  #info-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+  }
+  #part-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #7dd3fc;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  #part-badge {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+  }
+  #part-desc {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #e2e8f0;
+  }
+  #footer-note {
+    position: absolute;
+    bottom: 6px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 11px;
+    color: #94a3b8;
+    letter-spacing: 0.4px;
+    pointer-events: none;
+    z-index: 10;
+  }
+  @media (max-height: 440px) {
+    #legend {
+      display: none;
+    }
+    .title-box p {
+      display: none;
+    }
+    #info-panel {
+      padding: 7px 11px;
+      bottom: 24px;
+    }
+    #part-desc {
+      font-size: 11px;
+    }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="header">
+    <div class="title-box">
+      <h1>Meristem (Bölünür) Doku</h1>
+      <p>Kök ucu apikal meristemi ve genç meristem hücresi kesiti • Parçaya dokunun</p>
+    </div>
+    <div class="controls-group">
+      <button class="ui-btn" id="btn-mitosis">Mitoz: Açık</button>
+      <button class="ui-btn" id="btn-reset">Sıfırla</button>
+    </div>
+  </div>
+
+  <div id="legend"></div>
+
+  <div id="info-panel">
+    <div id="info-header">
+      <div id="part-title">
+        <span id="part-badge" style="background:#38bdf8;"></span>
+        <span id="part-name">Meristem Doku Genel Görünümü</span>
+      </div>
+    </div>
+    <div id="part-desc">Bitkilerin büyüme bölgelerinde yer alan, sürekli mitoz bölünme yeteneğine sahip canlı hücre topluluğudur. İncelemek için 3B modeldeki herhangi bir yapıya dokunun.</div>
+  </div>
+
+  <div id="footer-note">Temsilî model, ölçekli değil</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function() {
+  const container = document.getElementById('app');
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x071226);
+  scene.fog = new THREE.FogExp2(0x071226, 0.018);
+
+  const camera = new THREE.PerspectiveCamera(44, container.clientWidth / container.clientHeight, 0.1, 100);
+  const defaultCamPos = new THREE.Vector3(0, 1.4, 13.5);
+  camera.position.copy(defaultCamPos);
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  container.insertBefore(renderer.domElement, container.firstChild);
+
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.07;
+  controls.minDistance = 5.5;
+  controls.maxDistance = 24;
+  controls.target.set(0, 0.2, 0);
+
+  const ambientLight = new THREE.AmbientLight(0xdbeafe, 0.75);
+  scene.add(ambientLight);
+
+  const dirLight1 = new THREE.DirectionalLight(0xffffff, 0.95);
+  dirLight1.position.set(8, 12, 10);
+  scene.add(dirLight1);
+
+  const dirLight2 = new THREE.DirectionalLight(0x60a5fa, 0.45);
+  dirLight2.position.set(-9, -6, -8);
+  scene.add(dirLight2);
+
+  const PARTS_DATA = {
+    kaliptra: {
+      name: "Kaliptra (Yüksük)",
+      color: "#d97706",
+      hex: 0xd97706,
+      desc: "Kök ucundaki apikal meristemi toprak sürtünmesine ve mekanik zararlara karşı koruyan jelatinimsi salgı üreten koruyucu örtüdür."
+    },
+    apikal_meristem: {
+      name: "Apikal (Uç) Meristem Bölgesi",
+      color: "#22c55e",
+      hex: 0x22c55e,
+      desc: "Kök ve gövde uçlarında bulunan birincil meristemdir. Sürekli bölünerek bitkinin boyca uzamasını (primer büyüme) sağlar."
+    },
+    bolunen_hucre: {
+      name: "Mitoz Bölünme Geçiren Hücreler",
+      color: "#14b8a6",
+      hex: 0x14b8a6,
+      desc: "Hücreler arası boşluk bulundurmayan, sık dizilimli, ince selüloz çeperli ve hızlı bölünen canlı meristem hücreleridir."
+    },
+    buyuk_cekirdek: {
+      name: "Büyük Hücre Çekirdeği",
+      color: "#ef4444",
+      hex: 0xef4444,
+      desc: "Meristem hücrelerinde metabolizma ve DNA eşlenmesi çok hızlı olduğu için çekirdek hücre hacmine oranla oldukça büyüktür."
+    },
+    bol_sitoplazma: {
+      name: "Bol ve Yoğun Sitoplazma",
+      color: "#38bdf8",
+      hex: 0x38bdf8,
+      desc: "Organel ve enzim bakımından zengin, yoğun sitoplazmadır; hızlı protein sentezi ve enerji üretimini destekler."
+    },
+    kucuk_koful: {
+      name: "Küçük ve Çok Sayıda Koful",
+      color: "#a855f7",
+      hex: 0xa855f7,
+      desc: "Genç meristem hücrelerinde kofullar çok küçüktür veya henüz gelişmemiştir. Hücre yaşlanıp farklılaştıkça birleşerek büyürler."
+    },
+    ince_ceper: {
+      name: "İnce Selüloz Hücre Çeperi",
+      color: "#eab308",
+      hex: 0xeab308,
+      desc: "Hücrenin kolayca bölünmesine ve büyümesine izin veren esnek, ince yapılı birincil hücre duvarıdır."
+    }
+  };
+
+  const interactables = [];
+  const materialsByKey = {};
+
+  Object.keys(PARTS_DATA).forEach(key => {
+    materialsByKey[key] = [];
+  });
+
+  function registerMesh(mesh, key) {
+    mesh.userData.partKey = key;
+    interactables.push(mesh);
+    if (mesh.material) {
+      materialsByKey[key].push(mesh.material);
+    }
+  }
+
+  const rootGroup = new THREE.Group();
+  rootGroup.position.set(-2.9, 0.3, 0);
+  scene.add(rootGroup);
+
+  const upperTubeGeo = new THREE.CylinderGeometry(1.65, 1.55, 2.3, 32, 1, true);
+  const upperMat = new THREE.MeshStandardMaterial({
+    color: 0x15803d,
+    roughness: 0.55,
+    metalness: 0.08,
+    side: THREE.DoubleSide
+  });
+  const upperTube = new THREE.Mesh(upperTubeGeo, upperMat);
+  upperTube.position.y = 2.15;
+  registerMesh(upperTube, 'apikal_meristem');
+  rootGroup.add(upperTube);
+
+  const domeGeo = new THREE.SphereGeometry(1.55, 32, 24, 0, Math.PI * 2, Math.PI * 0.5, Math.PI * 0.5);
+  const domeMat = new THREE.MeshStandardMaterial({
+    color: 0x22c55e,
+    roughness: 0.45,
+    metalness: 0.08,
+    side: THREE.DoubleSide
+  });
+  const apikalDome = new THREE.Mesh(domeGeo, domeMat);
+  apikalDome.position.y = 1.0;
+  apikalDome.scale.set(1, 1.35, 1);
+  registerMesh(apikalDome, 'apikal_meristem');
+  rootGroup.add(apikalDome);
+
+  const cellRows = [
+    { y: 2.6, count: 9, r: 1.15, size: 0.34 },
+    { y: 1.95, count: 8, r: 1.05, size: 0.33 },
+    { y: 1.3, count: 7, r: 0.92, size: 0.31 },
+    { y: 0.65, count: 6, r: 0.72, size: 0.29 },
+    { y: 0.05, count: 4, r: 0.44, size: 0.27 },
+    { y: -0.45, count: 2, r: 0.18, size: 0.24 }
+  ];
+
+  const dividingCells = [];
+
+  cellRows.forEach((row, rIdx) => {
+    for (let i = 0; i < row.count; i++) {
+      const angle = (i / row.count) * Math.PI * 2 + rIdx * 0.4;
+      const cellHolder = new THREE.Group();
+      cellHolder.position.set(
+        Math.cos(angle) * row.r,
+        row.y,
+        Math.sin(angle) * row.r
+      );
+
+      const boxGeo = new THREE.BoxGeometry(row.size * 1.35, row.size * 1.25, row.size * 1.35);
+      const cellMat = new THREE.MeshStandardMaterial({
+        color: 0x14b8a6,
+        roughness: 0.35,
+        metalness: 0.1
+      });
+      const cellMesh = new THREE.Mesh(boxGeo, cellMat);
+      cellMesh.rotation.y = -angle;
+      registerMesh(cellMesh, 'bolunen_hucre');
+      cellHolder.add(cellMesh);
+
+      const nucGeo = new THREE.SphereGeometry(row.size * 0.36, 16, 16);
+      const nucMat = new THREE.MeshStandardMaterial({
+        color: 0xef4444,
+        roughness: 0.3
+      });
+      const nucMesh = new THREE.Mesh(nucGeo, nucMat);
+      nucMesh.position.z = row.size * 0.42;
+      registerMesh(nucMesh, 'buyuk_cekirdek');
+      cellHolder.add(nucMesh);
+
+      rootGroup.add(cellHolder);
+      if ((rIdx === 2 || rIdx === 3) && i % 2 === 0) {
+        dividingCells.push({ holder: cellHolder, baseScale: 1, phase: i + rIdx });
+      }
+    }
+  });
+
+  const kaliptraGroup = new THREE.Group();
+  kaliptraGroup.position.set(0, -1.15, 0);
+  rootGroup.add(kaliptraGroup);
+
+  const capPoints = [
+    new THREE.Vector2(0.01, -1.65),
+    new THREE.Vector2(0.65, -1.35),
+    new THREE.Vector2(1.25, -0.75),
+    new THREE.Vector2(1.62, 0.15),
+    new THREE.Vector2(1.78, 1.05),
+    new THREE.Vector2(1.58, 1.05),
+    new THREE.Vector2(1.38, 0.2),
+    new THREE.Vector2(0.95, -0.55),
+    new THREE.Vector2(0.45, -1.02),
+    new THREE.Vector2(0.01, -1.2)
+  ];
+  const kaliptraGeo = new THREE.LatheGeometry(capPoints, 32, 0, Math.PI * 1.55);
+  const kaliptraMat = new THREE.MeshStandardMaterial({
+    color: 0xd97706,
+    roughness: 0.5,
+    metalness: 0.05,
+    side: THREE.DoubleSide
+  });
+  const kaliptraMesh = new THREE.Mesh(kaliptraGeo, kaliptraMat);
+  kaliptraMesh.rotation.y = Math.PI * 0.22;
+  registerMesh(kaliptraMesh, 'kaliptra');
+  kaliptraGroup.add(kaliptraMesh);
+
+  for (let i = 0; i < 14; i++) {
+    const phi = (i / 14) * Math.PI * 1.5;
+    const rad = 1.58 + (i % 3) * 0.08;
+    const dropGeo = new THREE.DodecahedronGeometry(0.18, 0);
+    const dropMat = new THREE.MeshStandardMaterial({
+      color: 0xf59e0b,
+      roughness: 0.45
+    });
+    const drop = new THREE.Mesh(dropGeo, dropMat);
+    drop.position.set(Math.cos(phi) * rad, -0.2 + (i % 4) * 0.32, Math.sin(phi) * rad);
+    registerMesh(drop, 'kaliptra');
+    kaliptraGroup.add(drop);
+  }
+
+  const singleCellGroup = new THREE.Group();
+  singleCellGroup.position.set(2.8, 0.35, 0.3);
+  scene.add(singleCellGroup);
+
+  const w = 3.2, h = 3.4, d = 2.8;
+  const wallThickness = 0.14;
+  const wallMat = new THREE.MeshStandardMaterial({
+    color: 0xeab308,
+    roughness: 0.38,
+    metalness: 0.1
+  });
+
+  const wallPieces = [
+    { size: [w, wallThickness, d], pos: [0, -h/2, 0] },
+    { size: [w, wallThickness, d], pos: [0, h/2, 0] },
+    { size: [wallThickness, h, d], pos: [-w/2, 0, 0] },
+    { size: [wallThickness, h, d], pos: [w/2, 0, 0] },
+    { size: [w, h, wallThickness], pos: [0, 0, -d/2] }
+  ];
+
+  wallPieces.forEach(wp => {
+    const g = new THREE.BoxGeometry(wp.size[0], wp.size[1], wp.size[2]);
+    const m = new THREE.Mesh(g, wallMat.clone());
+    m.position.set(wp.pos[0], wp.pos[1], wp.pos[2]);
+    registerMesh(m, 'ince_ceper');
+    singleCellGroup.add(m);
+  });
+
+  const cytoGeo = new THREE.BoxGeometry(w - wallThickness * 2.1, h - wallThickness * 2.1, d * 0.72);
+  const cytoMat = new THREE.MeshStandardMaterial({
+    color: 0x38bdf8,
+    roughness: 0.25,
+    metalness: 0.05,
+    transparent: true,
+    opacity: 0.78
+  });
+  const cytoMesh = new THREE.Mesh(cytoGeo, cytoMat);
+  cytoMesh.position.set(0, 0, -0.22);
+  registerMesh(cytoMesh, 'bol_sitoplazma');
+  singleCellGroup.add(cytoMesh);
+
+  const bigNucleusGeo = new THREE.SphereGeometry(0.95, 32, 32);
+  const bigNucleusMat = new THREE.MeshStandardMaterial({
+    color: 0xef4444,
+    roughness: 0.28,
+    metalness: 0.12
+  });
+  const bigNucleus = new THREE.Mesh(bigNucleusGeo, bigNucleusMat);
+  bigNucleus.position.set(0, 0.05, 0.25);
+  registerMesh(bigNucleus, 'buyuk_cekirdek');
+  singleCellGroup.add(bigNucleus);
+
+  const nucleolusGeo = new THREE.SphereGeometry(0.32, 20, 20);
+  const nucleolusMat = new THREE.MeshStandardMaterial({
+    color: 0xfca5a5,
+    roughness: 0.2
+  });
+  const nucleolus = new THREE.Mesh(nucleolusGeo, nucleolusMat);
+  nucleolus.position.set(0.25, 0.2, 0.92);
+  registerMesh(nucleolus, 'buyuk_cekirdek');
+  singleCellGroup.add(nucleolus);
+
+  const vacuoleCoords = [
+    [-0.95, 0.95, 0.45, 0.22],
+    [0.92, 0.88, 0.5, 0.19],
+    [-0.88, -0.95, 0.48, 0.24],
+    [0.95, -0.85, 0.42, 0.21],
+    [-1.02, 0.02, 0.52, 0.17],
+    [0.98, 0.1, 0.46, 0.18]
+  ];
+
+  vacuoleCoords.forEach(vc => {
+    const vGeo = new THREE.SphereGeometry(vc[3], 20, 20);
+    const vMat = new THREE.MeshStandardMaterial({
+      color: 0xa855f7,
+      roughness: 0.2,
+      metalness: 0.15
+    });
+    const vMesh = new THREE.Mesh(vGeo, vMat);
+    vMesh.position.set(vc[0], vc[1], vc[2]);
+    registerMesh(vMesh, 'kucuk_koful');
+    singleCellGroup.add(vMesh);
+  });
+
+  const connMat = new THREE.LineDashedMaterial({
+    color: 0x64748b,
+    dashSize: 0.25,
+    gapSize: 0.15
+  });
+  const connGeo1 = new THREE.BufferGeometry().setFromPoints([
+    new THREE.Vector3(-1.85, 1.4, 0.5),
+    new THREE.Vector3(1.15, 2.05, 0.3)
+  ]);
+  const connGeo2 = new THREE.BufferGeometry().setFromPoints([
+    new THREE.Vector3(-1.85, 1.0, 0.5),
+    new THREE.Vector3(1.15, -1.35, 0.3)
+  ]);
+  const line1 = new THREE.Line(connGeo1, connMat);
+  const line2 = new THREE.Line(connGeo2, connMat);
+  line1.computeLineDistances();
+  line2.computeLineDistances();
+  scene.add(line1);
+  scene.add(line2);
+
+  const legendContainer = document.getElementById('legend');
+  const partBadge = document.getElementById('part-badge');
+  const partName = document.getElementById('part-name');
+  const partDesc = document.getElementById('part-desc');
+  let selectedKey = null;
+
+  Object.keys(PARTS_DATA).forEach(key => {
+    const item = document.createElement('div');
+    item.className = 'legend-item';
+    item.dataset.key = key;
+    item.innerHTML = `<span class="dot" style="background:${PARTS_DATA[key].color};"></span><span>${PARTS_DATA[key].name}</span>`;
+    item.addEventListener('click', () => selectPart(key));
+    legendContainer.appendChild(item);
+  });
+
+  function selectPart(key) {
+    selectedKey = key;
+    const data = PARTS_DATA[key];
+    partBadge.style.background = data.color;
+    partName.textContent = data.name;
+    partDesc.textContent = data.desc;
+
+    document.querySelectorAll('.legend-item').forEach(el => {
+      el.classList.toggle('active', el.dataset.key === key);
+    });
+
+    Object.keys(materialsByKey).forEach(k => {
+      const isSelected = (k === key);
+      materialsByKey[k].forEach(mat => {
+        if (mat.emissive) {
+          mat.emissive.setHex(isSelected ? PARTS_DATA[k].hex : 0x000000);
+          mat.emissiveIntensity = isSelected ? 0.42 : 0;
+        }
+      });
+    });
+  }
+
+  const raycaster = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let downPos = { x: 0, y: 0 };
+
+  renderer.domElement.addEventListener('pointerdown', (e) => {
+    downPos = { x: e.clientX, y: e.clientY };
+  });
+
+  renderer.domElement.addEventListener('pointerup', (e) => {
+    const dist = Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y);
+    if (dist > 6) return;
+
+    const rect = renderer.domElement.getBoundingClientRect();
+    pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+    pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+    raycaster.setFromCamera(pointer, camera);
+    const hits = raycaster.intersectObjects(interactables, false);
+    if (hits.length > 0) {
+      const hitKey = hits[0].object.userData.partKey;
+      if (hitKey) selectPart(hitKey);
+    }
+  });
+
+  let mitosisActive = true;
+  const btnMitosis = document.getElementById('btn-mitosis');
+  btnMitosis.addEventListener('click', () => {
+    mitosisActive = !mitosisActive;
+    btnMitosis.textContent = mitosisActive ? 'Mitoz: Açık' : 'Mitoz: Kapalı';
+  });
+
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    camera.position.copy(defaultCamPos);
+    controls.target.set(0, 0.2, 0);
+    controls.update();
+    selectedKey = null;
+    partBadge.style.background = '#38bdf8';
+    partName.textContent = 'Meristem Doku Genel Görünümü';
+    partDesc.textContent = 'Bitkilerin büyüme bölgelerinde yer alan, sürekli mitoz bölünme yeteneğine sahip canlı hücre topluluğudur. İncelemek için 3B modeldeki herhangi bir yapıya dokunun.';
+    document.querySelectorAll('.legend-item').forEach(el => el.classList.remove('active'));
+    Object.keys(materialsByKey).forEach(k => {
+      materialsByKey[k].forEach(mat => {
+        if (mat.emissive) {
+          mat.emissive.setHex(0x000000);
+          mat.emissiveIntensity = 0;
+        }
+      });
+    });
+  });
+
+  window.addEventListener('resize', () => {
+    const w = container.clientWidth;
+    const h = Math.max(container.clientHeight, 380);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  });
+
+  const clock = new THREE.Clock();
+  function animate() {
+    requestAnimationFrame(animate);
+    const t = clock.getElapsedTime();
+
+    if (mitosisActive) {
+      dividingCells.forEach(dc => {
+        const pulse = 1 + Math.sin(t * 3.2 + dc.phase) * 0.14;
+        dc.holder.scale.set(pulse, 1 / Math.sqrt(pulse), pulse);
+      });
+      bigNucleus.scale.setScalar(1 + Math.sin(t * 2.5) * 0.045);
+    }
+
+    singleCellGroup.rotation.y = Math.sin(t * 0.6) * 0.22;
+    controls.update();
+    renderer.render(scene, camera);
+  }
+
+  animate();
+})();
+</script>
+</body>
+</html>
