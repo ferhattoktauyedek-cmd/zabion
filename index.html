@@ -517,7 +517,7 @@ function three(box,d,pick){
 /* micro: yalnızca Commons dosyaları; kaynak ve lisans birlikte */
 async function micro(box,d){
  box.textContent='Commons’ta aranıyor…';
- try{const j=await(await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=1600&gsrsearch='+encodeURIComponent(d.commons))).json();
+ try{const j=await(await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=1600&gsrsearch='+encodeURIComponent(d.commons))).json();
   const L=Object.values(j.query?.pages||{}).filter(p=>/jpeg|png|tiff/.test(p.imageinfo?.[0].mime));if(!L.length){box.textContent='Uygun görüntü bulunamadı.';return}
   let i=0,z=1;const txt=v=>esc(String(v?.value||'belirtilmemiş').replace(/<[^>]*>/g,'').slice(0,300));
   const draw=()=>{const p=L[i],v=p.imageinfo[0],m=v.extmetadata||{};box.innerHTML=`<p class="bv-w">Arama sonucu: yapıyla eşleşmesi uzman tarafından doğrulanmadı.</p><div class="bv-m"><img src="${esc(v.thumburl)}" alt="${esc(p.title)}" style="width:${z*100}%"></div><div class="bv-b"><button data-a="-1">Önceki</button><button data-a="1">Sonraki</button><button data-z=".5">Yakınlaştır</button><button data-z="-.5">Uzaklaştır</button></div><p>${i+1}/${L.length}: ${txt(m.ImageDescription)}<br>Yazar: ${txt(m.Artist)}<br>Lisans: ${txt(m.LicenseShortName)}<br><a href="${esc(v.descriptionurl)}" target="_blank" rel="noopener">Kaynak sayfası</a> (boyama, büyütme ve ölçek için buraya bakın)</p>`};
@@ -700,9 +700,27 @@ const duz=t=>String(t||'').replace(/<[^>]*>/g,'').trim().slice(0,150);
 /* görsel motoru */
 async function gorselAra(q){
  const al=async u=>{try{return await(await fetch(u)).json()}catch(e){return{}}};
- const[c,o]=await Promise.all([al('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=1200&gsrsearch='+encodeURIComponent(q)),al('https://api.openverse.org/v1/images/?page_size=8&q='+encodeURIComponent(q))]);
+ const[c,o]=await Promise.all([al('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=1200&gsrsearch='+encodeURIComponent(q)),al('https://api.openverse.org/v1/images/?page_size=20&q='+encodeURIComponent(q))]);
  return[...Object.values(c.query?.pages||{}).map(p=>p.imageinfo?.[0]).filter(v=>v&&/jpeg|png|svg|tiff/.test(v.mime)).map(v=>{const m=v.extmetadata||{};return{k:v.thumburl,u:v.thumburl,c:`${duz(m.Artist?.value)||'Yapan belirtilmemiş'}, ${duz(m.LicenseShortName?.value)||'lisansı kontrol edin'}, ${v.descriptionurl}`}}),
   ...(o.results||[]).map(m=>({k:m.thumbnail,u:m.url,c:`${m.creator||'Yapan belirtilmemiş'}, CC ${m.license} ${m.license_version||''}, ${m.foreign_landing_url}`}))];
+}
+/* kırpma ve netleştirme */
+const netlestir=c=>{const n=document.createElement('canvas'),w=n.width=c.width,h=n.height=c.height,x=n.getContext('2d');x.drawImage(c,0,0);const im=x.getImageData(0,0,w,h),o=im.data,a=o.slice(),k=.5;
+ for(let y=1;y<h-1;y++)for(let i=(y*w+1)*4,son=(y*w+w-1)*4;i<son;i++){if(i%4===3)continue;o[i]=a[i]*(1+4*k)-k*(a[i-4]+a[i+4]+a[i-w*4]+a[i+w*4])}x.putImageData(im,0,0);return n};
+async function editor(blob){
+ const u=URL.createObjectURL(blob),img=new Image();img.src=u;try{await img.decode()}finally{URL.revokeObjectURL(u)}
+ const o=Math.min(1,1200/Math.max(img.naturalWidth,img.naturalHeight)),ham=document.createElement('canvas'),W=ham.width=Math.round(img.naturalWidth*o)||1200,H=ham.height=Math.round(img.naturalHeight*o)||900,hx=ham.getContext('2d');
+ hx.fillStyle='#fff';hx.fillRect(0,0,W,H);hx.drawImage(img,0,0,W,H);
+ const net=netlestir(ham),el=document.createElement('div');el.innerHTML='<p>Kırpmak için görselin üzerinde parmağınızı sürükleyin.</p><canvas style="max-width:100%;max-height:55vh;touch-action:none;display:block"></canvas><label><input type="checkbox" checked style="width:auto"> Netleştir</label><button type="button">Kırpmayı sıfırla</button>';
+ const c=el.querySelector('canvas'),cb=el.querySelector('input'),x=c.getContext('2d');c.width=W;c.height=H;
+ let k=null,bas=null;const kaynakC=()=>cb.checked?net:ham;
+ const ciz=()=>{x.drawImage(kaynakC(),0,0);if(!k)return;x.fillStyle='rgba(0,0,0,.6)';x.beginPath();x.rect(0,0,W,H);x.rect(...k);x.fill('evenodd');x.strokeStyle='#4fd1c5';x.lineWidth=Math.max(2,W/250);x.strokeRect(...k)};
+ const nokta=e=>{const b=c.getBoundingClientRect(),sinir=(v,en)=>Math.max(0,Math.min(en,v));return[sinir((e.clientX-b.left)*W/b.width,W),sinir((e.clientY-b.top)*H/b.height,H)]};
+ c.onpointerdown=e=>{bas=nokta(e);k=null;c.setPointerCapture(e.pointerId);ciz()};
+ c.onpointermove=e=>{if(!bas)return;const p=nokta(e);k=[Math.min(p[0],bas[0]),Math.min(p[1],bas[1]),Math.abs(p[0]-bas[0]),Math.abs(p[1]-bas[1])];ciz()};
+ c.onpointerup=c.onpointercancel=()=>{bas=null;if(k&&(k[2]<20||k[3]<20))k=null;ciz()};
+ cb.onchange=ciz;el.querySelector('button').onclick=()=>{k=null;ciz()};ciz();
+ return{el,al:()=>{const[a,b,w,h]=k||[0,0,W,H],n=document.createElement('canvas');n.width=Math.round(w);n.height=Math.round(h);n.getContext('2d').drawImage(kaynakC(),a,b,w,h,0,0,n.width,n.height);return new Promise(ok=>n.toBlob(ok,'image/jpeg',.92))}};
 }
 /* 3B motoru */
 async function modelAra(q){const j=await(await fetch('https://api.sketchfab.com/v3/search?type=models&downloadable=true&count=8&q='+encodeURIComponent(q))).json();
@@ -710,6 +728,7 @@ async function modelAra(q){const j=await(await fetch('https://api.sketchfab.com/
 async function modelIndir(x){
  if(!ls('sft'))throw Error('Sketchfab anahtarını girin.');
  const r=await fetch(`https://api.sketchfab.com/v3/models/${x.uid}/download`,{headers:{Authorization:'Token '+ls('sft')}});
+ if(r.status===401){set('sft','');throw Error('Sketchfab anahtarı geçersiz. Modeli tekrar seçip anahtarı yeniden girin.')}
  if(!r.ok)throw Error('Sketchfab indirme izni vermedi ('+r.status+').');
  const g=(await r.json()).glb;if(!g)throw Error('Bu modelin GLB dosyası yok, başka model seçin.');
  if(g.size>25e6)throw Error('Model 25 MB’den büyük, başka model seçin.');
@@ -719,21 +738,26 @@ let d;
 function cekmece(tur,ad){
  d?.remove();d=document.createElement('dialog');d.id='cek';const m=tur==='m';
  const kutu=(k,et)=>`<label>${et}<input type="password" data-k="${k}" value="${esc(ls(k))}" autocomplete="off"></label>`;
- d.innerHTML=`<button data-x="kapat">Kapat</button>${tur?`<h3>${esc(ad)}: ${m?'3B model':'görsel'}</h3>${m?kutu('sft','Sketchfab anahtarı'):''}<input data-q aria-label="Arama" value="${esc(ad)}"><button data-x="ara">Ara</button><label>veya dosya yükle<input type="file" data-f accept="${m?'.glb':'image/*'}"></label>${m?'':'<button data-x="komut">Yapay zekâ komutunu kopyala</button>'}<div class="iz"></div><p role="status"></p><div class="on"></div><button data-x="sil">Varsayılana dön</button>`:`<h3>Düzenleme anahtarı</h3><p>Yalnızca bu cihazda saklanır.</p>${kutu('ght','GitHub anahtarı')}<button data-x="sina">Kaydet ve sına</button><p role="status"></p>`}`;
+ d.innerHTML=`<button data-x="kapat">Kapat</button>${tur?`<h3>${esc(ad)}: ${m?'3B model':'görsel'}</h3><input data-q aria-label="Arama" value="${esc(ad)}"><button data-x="ara">Ara</button>${m?'':'<button data-x="google">Google Görseller’de aç</button><button data-x="yapistir">Kopyalanan görseli yapıştır</button>'}<label>veya dosya yükle<input type="file" data-f accept="${m?'.glb':'image/*'}"></label>${m?'':'<button data-x="komut">Yapay zekâ komutunu kopyala</button>'}<div class="iz"></div><p role="status"></p><div class="on"></div><button data-x="sil">Varsayılana dön</button>`:`<h3>Düzenleme anahtarı</h3><p>Yalnızca bu cihazda saklanır.</p>${kutu('ght','GitHub anahtarı')}<button data-x="sina">Kaydet ve sına</button><p role="status"></p>`}`;
  document.body.append(d);d.showModal();
  const q=s=>d.querySelector(s),say=t=>q('[role=status]').textContent=t,k=tur&&slug(ad),dir=m?'modeller':'gorseller';
  let bulunan=[],secim,mesgul=false,en='';
- const onay=s=>{secim=s;q('.on').innerHTML=`${s.on?`<img src="${esc(s.on)}" alt="Seçilen">`:''}<input data-c aria-label="Kaynak ve lisans" placeholder="Kaynak ve lisans" value="${esc(s.c)}"><button data-x="onay">Onayla ve yayımla</button>`;q('.on').scrollIntoView()};
+ let duzen;
+ const yukle=f=>onay({blob:f,c:''});
+ const onay=async s=>{secim=s;duzen=null;if(!m){q('.on').textContent='Görsel hazırlanıyor…';try{const al=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return r.blob()};const b=s.blob||await al(s.u).catch(()=>al(s.k));duzen=await editor(b);if(secim!==s)return}catch(e){q('.on').textContent='Bu görsel açılamadı. Başka bir görsel seçin.';return}}q('.on').innerHTML=`${m&&!ls('sft')?kutu('sft','Sketchfab anahtarı (bir kez girmeniz yeterli)'):''}<input data-c aria-label="Kaynak ve lisans" placeholder="Kaynak ve lisans" value="${esc(s.c)}"><button data-x="onay">Onayla ve yayımla</button>`;if(duzen)q('.on').prepend(duzen.el);q('.on').scrollIntoView()};
+ if(!m)d.onpaste=e=>{const f=[...e.clipboardData.files].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();yukle(f)}};
  d.oninput=e=>{const n=e.target.dataset.k;if(n)set(n,e.target.value.trim())};
- d.onchange=e=>{const f=e.target.files?.[0];if(f)onay({blob:f,on:m?'':URL.createObjectURL(f),c:''})};
+ d.onchange=e=>{const f=e.target.files?.[0];if(f)yukle(f)};
  d.onclick=async e=>{const b=e.target.closest('[data-x],[data-n]');if(!b||mesgul)return;const x=b.dataset.x;if(x==='kapat')return d.close();
-  if(b.dataset.n){const s=bulunan[+b.dataset.n];return onay({...s,on:s.k})}
+  if(b.dataset.n){const s=bulunan[+b.dataset.n];return onay(s)}
   mesgul=true;try{
-   if(x==='sina'){const r=await gh('');const j=r.ok?await r.json():{};say(j.permissions?.push?'Anahtar geçerli. Güncelle düğmeleri açıldı.':'Bu anahtar depoya yazamıyor.');if(j.permissions?.push){set('ghok','1');route()}else set('ghok','')}
+   if(x==='sina'){const r=await gh('');const j=r.ok?await r.json():{};say(j.permissions?.push?'Anahtar geçerli. Güncelle düğmeleri açıldı.':'Bu anahtar depoya yazamıyor.');if(j.permissions?.push){set('ghok','1');set('duzen','1');route()}else set('ghok','')}
    if(x==='ara'){say('Aranıyor…');const t=q('[data-q]').value.trim();try{const w=await get(WP+'action=query&redirects=1&prop=langlinks&lllang=en&titles='+encodeURIComponent(t));en=Object.values(w.query.pages)[0].langlinks?.[0]['*']||t}catch(x){en=t}
     bulunan=await(m?modelAra:gorselAra)(en);q('.iz').innerHTML=bulunan.map((s,i)=>`<button data-n="${i}">${s.k?`<img src="${esc(s.k)}" alt="">`:''}<small>${esc(s.ad||s.c.split(',')[1]||'')}</small></button>`).join('');say(bulunan.length?`“${en}” sonuçları. Doğru yapı olduğunu siz kontrol edin.`:'Sonuç yok.')}
+   if(x==='google')window.open('https://www.google.com/search?udm=2&q='+encodeURIComponent(q('[data-q]').value.trim()),'_blank','noopener');
+   if(x==='yapistir'){let f;try{for(const i of await navigator.clipboard.read()){const t=i.types.find(t=>t.startsWith('image/'));if(t){f=await i.getType(t);break}}}catch(x){}if(f)yukle(f);else say('Panoda görsel yok. Görsele uzun basıp “Görseli kopyala” deyin veya indirip dosya olarak seçin.')}
    if(x==='komut'){const t=`Bilimsel eğitim illüstrasyonu: ${ad}. Kesitli 3B görünüm, doğru hücre yapıları, pembe-mor tonlar, koyu lacivert arka plan, 4:3, yazı ve filigran olmasın.`;try{await navigator.clipboard.writeText(t);say('Kopyalandı.')}catch(x){say(t)}}
-   if(x==='onay'){say('Yayımlanıyor…');let blob=secim.blob||(m?await modelIndir(secim):await(await fetch(secim.u).then(r=>{if(!r.ok)throw 0;return r}).catch(()=>fetch(secim.k))).blob());
+   if(x==='onay'){say('Yayımlanıyor…');if(!m&&!duzen)throw Error('Görsel henüz hazır değil.');let blob=m?secim.blob||await modelIndir(secim):await duzen.al();
     if(!m)blob=await jpeg(blob);if(blob.size>25e6)throw Error('Dosya 25 MB’den büyük.');
     const c=q('[data-c]').value.trim()||'Kaynak belirtilmedi';
     await yaz(dir,k+(m?'.glb':'.jpg'),blob);await yaz(dir,k+'.txt',new Blob([c]));if(!m)await sil(dir,[k+'.png',k+'.jpeg',k+'.webp']);
@@ -744,7 +768,7 @@ function cekmece(tur,ad){
  };
 }
 function susle(){
- const yetki=ls('ghok')&&ls('ght');
+ const yetki=ls('duzen')&&ls('ghok')&&ls('ght');
  M.querySelectorAll('.alt button[data-i]').forEach(el=>{if(el.dataset.s)return;el.dataset.s=1;const n=DT[+el.dataset.i][1];if(yetki)el.insertAdjacentHTML('beforeend',`<span class="gun" data-gun="g" data-ad="${esc(n)}">Güncelle</span>`);kaynak(el,'gorseller',n)});
  const S=M.querySelector('#sahne');if(!S?.dataset.konu)return;
  const tab=S.dataset.tab,n=S.dataset.konu;if(tab!=='0'&&tab!=='2')return;
@@ -752,6 +776,21 @@ function susle(){
  if(tab==='2'){const s=S.querySelector('.sema');if(s&&!s.dataset.s){s.dataset.s=1;kaynak(s,'gorseller',n)}}
 }
 async function kaynak(el,dir,n){const u=REPO.t[dir+'/'+slug(n)];if(!u||!REPO.g[slug(n)])return;try{const t=await(await fetch(u)).text(),s=document.createElement('small');s.textContent='Kaynak: '+t.slice(0,200);el.append(s)}catch(e){}}
+/* logoya basılı tutunca düzenleme tuşu */
+{const logo=document.getElementById('home');let sure,uzun=false;
+ logo.draggable=false;logo.style.cssText+=';-webkit-touch-callout:none;user-select:none;-webkit-user-select:none;touch-action:manipulation';
+ const birak=()=>clearTimeout(sure);
+ const ac=()=>{uzun=true;document.getElementById('dz')?.remove();const b=document.createElement('button'),a=logo.getBoundingClientRect(),acik=ls('duzen');b.id='dz';b.textContent=acik?'Düzenlemeyi kapat':'Düzenlemeyi aç';
+  b.style.cssText=`position:fixed;z-index:999;left:${Math.max(8,a.left)}px;top:${a.bottom+6}px;padding:12px 18px;border-radius:10px;border:1px solid #4fd1c5;background:#06181a;color:#fff;font:inherit`;
+  b.onclick=()=>{b.remove();if(acik){set('duzen','');M.querySelectorAll('.gun').forEach(x=>x.remove());M.querySelectorAll('[data-s]').forEach(x=>delete x.dataset.s);route();return}
+   if(ls('ghok')&&ls('ght')){set('duzen','1');M.querySelectorAll('[data-s]').forEach(x=>delete x.dataset.s);route()}else cekmece()};
+  document.body.append(b)};
+ logo.addEventListener('pointerdown',()=>{uzun=false;birak();sure=setTimeout(ac,700)});
+ ['pointerup','pointerleave','pointercancel'].forEach(t=>logo.addEventListener(t,birak));
+ logo.addEventListener('contextmenu',e=>e.preventDefault());
+ logo.addEventListener('click',e=>{if(uzun){e.stopImmediatePropagation();e.preventDefault();uzun=false}},true);
+ document.addEventListener('pointerdown',e=>{if(e.target.id!=='dz'&&e.target!==logo)document.getElementById('dz')?.remove()});
+ const eski=document.getElementById('anahtar');if(eski)eski.style.display='none';}
 new MutationObserver(susle).observe(M,{childList:true,subtree:true});
 M.addEventListener('click',e=>{const b=e.target.closest('[data-gun]');if(!b)return;e.stopPropagation();e.preventDefault();cekmece(b.dataset.gun,b.dataset.ad)},true);
 document.addEventListener('click',e=>{if(e.target.id==='anahtar'){e.preventDefault();cekmece()}});
