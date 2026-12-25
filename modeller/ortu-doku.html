@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Örtü Doku (Epitel Doku) — 3B Etkileşimli Biyoloji Modeli</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      overflow: hidden;
+      background-color: #081226;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #e6f0ff;
+    }
+
+    #app {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      background: radial-gradient(circle at 50% 42%, #102447 0%, #081226 75%, #050b18 100%);
+    }
+
+    #canvas-container {
+      width: 100%;
+      height: 100%;
+      display: block;
+      touch-action: none;
+    }
+
+    .top-bar {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    .title-badge {
+      background: rgba(10, 22, 46, 0.82);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      backdrop-filter: blur(8px);
+      padding: 6px 12px;
+      border-radius: 10px;
+      pointer-events: auto;
+    }
+
+    .title-badge h1 {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: #38bdf8;
+    }
+
+    .title-badge p {
+      font-size: 11px;
+      color: #94a3b8;
+      margin-top: 1px;
+    }
+
+    .controls-group {
+      display: flex;
+      gap: 6px;
+      pointer-events: auto;
+    }
+
+    .btn {
+      background: rgba(15, 31, 61, 0.85);
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .btn:hover {
+      background: rgba(30, 58, 108, 0.9);
+      color: #ffffff;
+    }
+
+    .btn.active {
+      background: rgba(14, 165, 233, 0.25);
+      border-color: #38bdf8;
+      color: #7dd3fc;
+    }
+
+    #info-card {
+      position: absolute;
+      bottom: 30px;
+      left: 12px;
+      right: 12px;
+      max-width: 440px;
+      margin: 0 auto;
+      background: rgba(9, 20, 42, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(10px);
+      border-radius: 12px;
+      padding: 10px 14px;
+      z-index: 12;
+      transition: transform 0.22s ease, opacity 0.22s ease;
+    }
+
+    .info-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .info-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    #part-color-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background-color: #38bdf8;
+      box-shadow: 0 0 8px currentColor;
+    }
+
+    #part-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    #close-info {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 16px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 2px 6px;
+    }
+
+    #part-desc {
+      font-size: 12px;
+      line-height: 1.4;
+      color: #cbd5e1;
+    }
+
+    .footer-note {
+      position: absolute;
+      bottom: 8px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-size: 11px;
+      color: rgba(148, 163, 184, 0.78);
+      letter-spacing: 0.2px;
+      pointer-events: none;
+      z-index: 8;
+    }
+
+    @media (max-height: 430px) {
+      .top-bar {
+        top: 6px;
+        left: 8px;
+        right: 8px;
+      }
+      .title-badge {
+        padding: 4px 9px;
+      }
+      .title-badge h1 {
+        font-size: 12px;
+      }
+      .title-badge p {
+        display: none;
+      }
+      .btn {
+        padding: 4px 8px;
+        font-size: 10px;
+      }
+      #info-card {
+        bottom: 24px;
+        padding: 7px 11px;
+      }
+      #part-name {
+        font-size: 12px;
+      }
+      #part-desc {
+        font-size: 11px;
+        line-height: 1.3;
+      }
+      .footer-note {
+        bottom: 4px;
+        font-size: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="top-bar">
+      <div class="title-badge">
+        <h1>Örtü Doku (Tek Katlı Prizmatik Epitel)</h1>
+        <p>Döndürmek için sürükle • Yakınlaştırmak için kıstır • Parçaya dokun</p>
+      </div>
+      <div class="controls-group">
+        <button class="btn active" id="btn-all" data-filter="all">Tam Kesit</button>
+        <button class="btn" id="btn-cutaway" data-filter="cutaway">İç Yapı Kesiti</button>
+        <button class="btn" id="btn-reset">Sıfırla</button>
+      </div>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <div id="info-card">
+      <div class="info-header">
+        <div class="info-title-wrap">
+          <span id="part-color-dot"></span>
+          <span id="part-name">Örtü Doku (Epitel)</span>
+        </div>
+        <button id="close-info" title="Bilgiyi gizle">×</button>
+      </div>
+      <p id="part-desc">Vücudun dış yüzeyini ve iç boşluklarını örten, hücreleri birbirine sıkıca kenetlenmiş koruyucu ve emici dokudur. İncelemek için bir yapıya dokunun.</p>
+    </div>
+
+    <div class="footer-note">Temsilî model, ölçekli değil</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+  <script>
+    (function () {
+      const container = document.getElementById('canvas-container');
+      const infoCard = document.getElementById('info-card');
+      const partNameEl = document.getElementById('part-name');
+      const partDescEl = document.getElementById('part-desc');
+      const partDotEl = document.getElementById('part-color-dot');
+      const closeInfoBtn = document.getElementById('close-info');
+      const btnAll = document.getElementById('btn-all');
+      const btnCutaway = document.getElementById('btn-cutaway');
+      const btnReset = document.getElementById('btn-reset');
+
+      const scene = new THREE.Scene();
+
+      const camera = new THREE.PerspectiveCamera(
+        42,
+        container.clientWidth / Math.max(container.clientHeight, 1),
+        0.1,
+        100
+      );
+      const initialCamPos = new THREE.Vector3(6.8, 5.4, 7.6);
+      camera.position.copy(initialCamPos);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(container.clientWidth, container.clientHeight);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      container.appendChild(renderer.domElement);
+
+      const controls = new THREE.OrbitControls(camera, renderer.domElement);
+      controls.enableDamping = true;
+      controls.dampingFactor = 0.07;
+      controls.minDistance = 4.2;
+      controls.maxDistance = 16;
+      controls.maxPolarAngle = Math.PI * 0.85;
+      controls.target.set(0, 0.35, 0);
+      controls.update();
+
+      const ambientLight = new THREE.AmbientLight(0xdbeafe, 0.65);
+      scene.add(ambientLight);
+
+      const dirLight1 = new THREE.DirectionalLight(0xffffff, 0.95);
+      dirLight1.position.set(8, 12, 9);
+      dirLight1.castShadow = true;
+      dirLight1.shadow.mapSize.width = 1024;
+      dirLight1.shadow.mapSize.height = 1024;
+      scene.add(dirLight1);
+
+      const dirLight2 = new THREE.DirectionalLight(0x38bdf8, 0.42);
+      dirLight2.position.set(-8, 4, -7);
+      scene.add(dirLight2);
+
+      const bottomLight = new THREE.DirectionalLight(0x818cf8, 0.25);
+      bottomLight.position.set(0, -6, 2);
+      scene.add(bottomLight);
+
+      const PART_INFO = {
+        epitelHucre: {
+          name: 'Epitel Hücresi (Prizmatik)',
+          color: '#f59e0b',
+          desc: 'Birbirine sıkıca kenetlenmiş komşu hücrelerdir. Mikroorganizma girişini engeller, fiziksel koruma ve madde emilimi sağlar.'
+        },
+        cekirdek: {
+          name: 'Hücre Çekirdeği',
+          color: '#7c3aed',
+          desc: 'Prizmatik epitel hücrelerinde tabana yakın konumlanan, hücrenin yönetim ve kalıtım merkezidir.'
+        },
+        mikrovillus: {
+          name: 'Mikrovilluslar (Fırçamsı Kenar)',
+          color: '#fbbf24',
+          desc: 'Hücrenin serbest (apikal) yüzeyindeki parmaksı sitoplazma uzantılarıdır. Emilim yüzey alanını katbekat artırır.'
+        },
+        goblet: {
+          name: 'Goblet (Kadeh) Hücresi',
+          color: '#10b981',
+          desc: 'Epitel hücreleri arasına yerleşmiş tek hücreli salgı bezidir. Ürettiği mukus ile yüzeyi nemlendirir ve korur.'
+        },
+        sikiBaglanti: {
+          name: 'Sıkı Bağlantılar (Tight Junctions)',
+          color: '#38bdf8',
+          desc: 'Komşu epitel hücrelerinin zarlarını birbirine mühürleyen protein kompleksleridir; hücreler arasından sızıntıyı önler.'
+        },
+        bazalLamina: {
+          name: 'Taban Zarı (Bazal Lamina)',
+          color: '#ec4899',
+          desc: 'Epitel dokunun oturduğu ince protein tabakasıdır. Epitel hücrelerini alttaki bağ dokuya bağlar ve seçici süzgeç görevi görür.'
+        },
+        bagDoku: {
+          name: 'Alttaki Bağ Doku (Lamina Propria)',
+          color: '#e11d48',
+          desc: 'Epitel dokuya mekanik destek sağlayan ve içindeki kılcal damarlar aracılığıyla epitel hücrelerini besleyen dokudur.'
+        },
+        kilcalDamar: {
+          name: 'Kılcal Kan Damarı',
+          color: '#ef4444',
+          desc: 'Damar içermeyen örtü dokuya difüzyonla oksijen ve besin taşır; emilen maddeleri dolaşıma katar.'
+        }
+      };
+
+      const tissueGroup = new THREE.Group();
+      scene.add(tissueGroup);
+
+      const interactiveMeshes = [];
+      const frontRowObjects = [];
+
+      function registerPart(mesh, partKey, isFrontRow) {
+        mesh.userData.partKey = partKey;
+        mesh.userData.baseEmissive = mesh.material.emissive ? mesh.material.emissive.clone() : new THREE.Color(0x000000);
+        interactiveMeshes.push(mesh);
+        if (isFrontRow) {
+          frontRowObjects.push(mesh);
+        }
+      }
+
+      const cols = 3;
+      const rows = 3;
+      const cellW = 1.18;
+      const cellD = 1.18;
+      const cellH = 2.05;
+      const gap = 0.05;
+
+      const totalW = cols * cellW + (cols - 1) * gap;
+      const totalD = rows * cellD + (rows - 1) * gap;
+
+      const connectiveH = 0.85;
+      const connectiveGeo = new THREE.BoxGeometry(totalW + 0.36, connectiveH, totalD + 0.36);
+      const connectiveMat = new THREE.MeshStandardMaterial({
+        color: 0xbe123c,
+        roughness: 0.65,
+        metalness: 0.08
+      });
+      const connectiveMesh = new THREE.Mesh(connectiveGeo, connectiveMat);
+      connectiveMesh.position.set(0, -connectiveH / 2 - 0.16, 0);
+      connectiveMesh.receiveShadow = true;
+      tissueGroup.add(connectiveMesh);
+      registerPart(connectiveMesh, 'bagDoku', false);
+
+      const vesselMat = new THREE.MeshStandardMaterial({
+        color: 0xef4444,
+        roughness: 0.35,
+        metalness: 0.1
+      });
+      const vesselGeo1 = new THREE.CylinderGeometry(0.14, 0.14, totalW + 0.42, 18);
+      vesselGeo1.rotateZ(Math.PI / 2);
+      const vessel1 = new THREE.Mesh(vesselGeo1, vesselMat);
+      vessel1.position.set(0, -0.56, 0.65);
+      tissueGroup.add(vessel1);
+      registerPart(vessel1, 'kilcalDamar', false);
+
+      const vesselGeo2 = new THREE.CylinderGeometry(0.12, 0.12, totalD + 0.42, 18);
+      vesselGeo2.rotateX(Math.PI / 2);
+      const vessel2 = new THREE.Mesh(vesselGeo2, vesselMat);
+      vessel2.position.set(-0.7, -0.62, 0);
+      tissueGroup.add(vessel2);
+      registerPart(vessel2, 'kilcalDamar', false);
+
+      const basalH = 0.16;
+      const basalGeo = new THREE.BoxGeometry(totalW + 0.24, basalH, totalD + 0.24);
+      const basalMat = new THREE.MeshStandardMaterial({
+        color: 0xec4899,
+        roughness: 0.45,
+        metalness: 0.05
+      });
+      const basalMesh = new THREE.Mesh(basalGeo, basalMat);
+      basalMesh.position.set(0, -basalH / 2, 0);
+      basalMesh.receiveShadow = true;
+      tissueGroup.add(basalMesh);
+      registerPart(basalMesh, 'bazalLamina', false);
+
+      const nucleusGeo = new THREE.SphereGeometry(0.28, 22, 18);
+      nucleusGeo.scale(0.88, 1.35, 0.88);
+
+      const villusGeo = new THREE.CylinderGeometry(0.036, 0.044, 0.36, 10);
+
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const x = (c - (cols - 1) / 2) * (cellW + gap);
+          const z = (r - (rows - 1) / 2) * (cellD + gap);
+          const isFront = (r === rows - 1 && c === cols - 1) || (r === rows - 1 && c === 1);
+          const isGoblet = (r === 1 && c === 1);
+
+          if (isGoblet) {
+            const gobletGroup = new THREE.Group();
+            gobletGroup.position.set(x, cellH / 2, z);
+
+            const stemGeo = new THREE.CylinderGeometry(0.24, 0.18, cellH * 0.45, 20);
+            const gobletMat = new THREE.MeshStandardMaterial({
+              color: 0x10b981,
+              roughness: 0.35,
+              metalness: 0.05,
+              transparent: true,
+              opacity: 0.92
+            });
+            const stemMesh = new THREE.Mesh(stemGeo, gobletMat);
+            stemMesh.position.y = -cellH * 0.27;
+            gobletGroup.add(stemMesh);
+            registerPart(stemMesh, 'goblet', false);
+
+            const cupGeo = new THREE.SphereGeometry(0.48, 24, 20);
+            cupGeo.scale(1.0, 1.35, 1.0);
+            const cupMesh = new THREE.Mesh(cupGeo, gobletMat);
+            cupMesh.position.y = cellH * 0.16;
+            gobletGroup.add(cupMesh);
+            registerPart(cupMesh, 'goblet', false);
+
+            const mucusMat = new THREE.MeshStandardMaterial({
+              color: 0x6ee7b7,
+              roughness: 0.2,
+              emissive: 0x059669,
+              emissiveIntensity: 0.25
+            });
+            const drop1 = new THREE.Mesh(new THREE.SphereGeometry(0.16, 14, 14), mucusMat);
+            drop1.position.set(0, cellH * 0.56, 0);
+            gobletGroup.add(drop1);
+            registerPart(drop1, 'goblet', false);
+
+            const gNucMat = new THREE.MeshStandardMaterial({
+              color: 0x7c3aed,
+              roughness: 0.3
+            });
+            const gNuc = new THREE.Mesh(new THREE.SphereGeometry(0.18, 16, 14), gNucMat);
+            gNuc.scale.set(0.85, 1.2, 0.85);
+            gNuc.position.set(0, -cellH * 0.34, 0);
+            gobletGroup.add(gNuc);
+            registerPart(gNuc, 'cekirdek', false);
+
+            tissueGroup.add(gobletGroup);
+          } else {
+            const cellGeo = new THREE.BoxGeometry(cellW, cellH, cellD);
+            const cellMat = new THREE.MeshStandardMaterial({
+              color: 0xf59e0b,
+              roughness: 0.38,
+              metalness: 0.05,
+              transparent: true,
+              opacity: 0.76
+            });
+            const cellMesh = new THREE.Mesh(cellGeo, cellMat);
+            cellMesh.position.set(x, cellH / 2, z);
+            cellMesh.castShadow = true;
+            cellMesh.receiveShadow = true;
+            tissueGroup.add(cellMesh);
+            registerPart(cellMesh, 'epitelHucre', isFront);
+
+            const nucMat = new THREE.MeshStandardMaterial({
+              color: 0x7c3aed,
+              roughness: 0.32,
+              metalness: 0.08
+            });
+            const nucMesh = new THREE.Mesh(nucleusGeo, nucMat);
+            nucMesh.position.set(x, 0.58, z);
+            tissueGroup.add(nucMesh);
+            registerPart(nucMesh, 'cekirdek', false);
+
+            const villusMat = new THREE.MeshStandardMaterial({
+              color: 0xfbbf24,
+              roughness: 0.35
+            });
+            const vGrid = 4;
+            const vSpan = cellW * 0.72;
+            for (let vx = 0; vx < vGrid; vx++) {
+              for (let vz = 0; vz < vGrid; vz++) {
+                const px = x - vSpan / 2 + (vx / (vGrid - 1)) * vSpan;
+                const pz = z - vSpan / 2 + (vz / (vGrid - 1)) * vSpan;
+                const villus = new THREE.Mesh(villusGeo, villusMat);
+                villus.position.set(px, cellH + 0.16, pz);
+                tissueGroup.add(villus);
+                registerPart(villus, 'mikrovillus', isFront);
+              }
+            }
+          }
+        }
+      }
+
+      const junctionMat = new THREE.MeshStandardMaterial({
+        color: 0x38bdf8,
+        emissive: 0x0284c7,
+        emissiveIntensity: 0.3,
+        roughness: 0.25
+      });
+
+      for (let r = 0; r < rows - 1; r++) {
+        const zPos = (r - (rows - 1) / 2 + 0.5) * (cellD + gap);
+        const barGeo = new THREE.BoxGeometry(totalW - 0.06, 0.14, 0.08);
+        const bar = new THREE.Mesh(barGeo, junctionMat);
+        bar.position.set(0, cellH - 0.16, zPos);
+        tissueGroup.add(bar);
+        registerPart(bar, 'sikiBaglanti', r === rows - 2);
+      }
+
+      for (let c = 0; c < cols - 1; c++) {
+        const xPos = (c - (cols - 1) / 2 + 0.5) * (cellW + gap);
+        const barGeo = new THREE.BoxGeometry(0.08, 0.14, totalD - 0.06);
+        const bar = new THREE.Mesh(barGeo, junctionMat);
+        bar.position.set(xPos, cellH - 0.16, 0);
+        tissueGroup.add(bar);
+        registerPart(bar, 'sikiBaglanti', c === cols - 2);
+      }
+
+      const raycaster = new THREE.Raycaster();
+      const pointer = new THREE.Vector2();
+      let selectedPartKey = null;
+      let pointerDownPos = { x: 0, y: 0 };
+
+      function highlightPart(partKey) {
+        selectedPartKey = partKey;
+        interactiveMeshes.forEach((mesh) => {
+          if (!mesh.material || !mesh.material.emissive) return;
+          if (mesh.userData.partKey === partKey) {
+            mesh.material.emissive.setHex(0x38bdf8);
+            mesh.material.emissiveIntensity = 0.45;
+          } else {
+            mesh.material.emissive.copy(mesh.userData.baseEmissive);
+            mesh.material.emissiveIntensity = mesh.userData.partKey === 'sikiBaglanti' ? 0.3 : 0.0;
+          }
+        });
+
+        if (partKey && PART_INFO[partKey]) {
+          const info = PART_INFO[partKey];
+          partNameEl.textContent = info.name;
+          partDescEl.textContent = info.desc;
+          partDotEl.style.backgroundColor = info.color;
+          partDotEl.style.color = info.color;
+          infoCard.style.opacity = '1';
+          infoCard.style.transform = 'translateY(0)';
+        }
+      }
+
+      function onPointerDown(event) {
+        const clientX = event.touches ? event.touches[0].clientX : event.clientX;
+        const clientY = event.touches ? event.touches[0].clientY : event.clientY;
+        pointerDownPos.x = clientX;
+        pointerDownPos.y = clientY;
+      }
+
+      function onPointerUp(event) {
+        const clientX = event.changedTouches ? event.changedTouches[0].clientX : event.clientX;
+        const clientY = event.changedTouches ? event.changedTouches[0].clientY : event.clientY;
+
+        const moveDist = Math.hypot(clientX - pointerDownPos.x, clientY - pointerDownPos.y);
+        if (moveDist > 7) return;
+
+        const rect = renderer.domElement.getBoundingClientRect();
+        pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+        pointer.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+
+        raycaster.setFromCamera(pointer, camera);
+        const visibleTargets = interactiveMeshes.filter((m) => m.visible);
+        const intersects = raycaster.intersectObjects(visibleTargets, false);
+
+        if (intersects.length > 0) {
+          const hitKey = intersects[0].object.userData.partKey;
+          if (hitKey) {
+            highlightPart(hitKey);
+          }
+        }
+      }
+
+      renderer.domElement.addEventListener('pointerdown', onPointerDown);
+      renderer.domElement.addEventListener('pointerup', onPointerUp);
+
+      function setCutawayMode(isCutaway) {
+        frontRowObjects.forEach((obj) => {
+          obj.visible = !isCutaway;
+        });
+        btnAll.classList.toggle('active', !isCutaway);
+        btnCutaway.classList.toggle('active', isCutaway);
+      }
+
+      btnAll.addEventListener('click', () => setCutawayMode(false));
+      btnCutaway.addEventListener('click', () => setCutawayMode(true));
+
+      btnReset.addEventListener('click', () => {
+        setCutawayMode(false);
+        camera.position.copy(initialCamPos);
+        controls.target.set(0, 0.35, 0);
+        controls.update();
+        selectedPartKey = null;
+        interactiveMeshes.forEach((mesh) => {
+          if (mesh.material && mesh.material.emissive) {
+            mesh.material.emissive.copy(mesh.userData.baseEmissive);
+            mesh.material.emissiveIntensity = mesh.userData.partKey === 'sikiBaglanti' ? 0.3 : 0.0;
+          }
+        });
+        partNameEl.textContent = 'Örtü Doku (Epitel)';
+        partDescEl.textContent = 'Vücudun dış yüzeyini ve iç boşluklarını örten, hücreleri birbirine sıkıca kenetlenmiş koruyucu ve emici dokudur. İncelemek için bir yapıya dokunun.';
+        partDotEl.style.backgroundColor = '#38bdf8';
+        partDotEl.style.color = '#38bdf8';
+        infoCard.style.opacity = '1';
+        infoCard.style.transform = 'translateY(0)';
+      });
+
+      closeInfoBtn.addEventListener('click', () => {
+        infoCard.style.opacity = '0';
+        infoCard.style.transform = 'translateY(14px)';
+      });
+
+      function handleResize() {
+        const w = container.clientWidth;
+        const h = Math.max(container.clientHeight, 380);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+        renderer.setSize(w, h);
+      }
+      window.addEventListener('resize', handleResize);
+
+      const clock = new THREE.Clock();
+      function animate() {
+        requestAnimationFrame(animate);
+        const elapsed = clock.getElapsedTime();
+        tissueGroup.position.y = Math.sin(elapsed * 1.4) * 0.025;
+        controls.update();
+        renderer.render(scene, camera);
+      }
+
+      animate();
+    })();
+  </script>
+</body>
+</html>
