@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Salgı hücreleri</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none}
+html,body{width:100%;height:100%;min-height:380px;overflow:hidden;background:#071226;font-family:system-ui,-apple-system,sans-serif;color:#e6f1ff}
+#c{display:block;width:100%;height:100%;touch-action:none}
+#top{position:fixed;top:8px;left:8px;right:8px;display:flex;justify-content:space-between;align-items:center;pointer-events:none;z-index:10;gap:6px}
+.badge{background:rgba(10,25,52,.85);border:1px solid rgba(100,180,255,.3);border-radius:10px;padding:5px 10px;font-size:13px;font-weight:700;backdrop-filter:blur(4px)}
+#btn-reset{pointer-events:auto;background:rgba(24,58,110,.9);color:#e6f1ff;border:1px solid rgba(120,190,255,.4);border-radius:10px;padding:5px 10px;font-size:12px;font-weight:600;cursor:pointer}
+#btn-reset:active{transform:scale(.96)}
+#info{position:fixed;left:8px;right:8px;bottom:26px;background:rgba(9,22,46,.9);border:1px solid rgba(90,175,255,.35);border-radius:12px;padding:8px 12px;z-index:10;backdrop-filter:blur(6px);transition:border-color .2s}
+#info-title{font-size:14px;font-weight:700;color:#66d9ff;margin-bottom:2px}
+#info-desc{font-size:12px;line-height:1.35;color:#d6e6ff}
+#foot{position:fixed;bottom:5px;left:0;right:0;text-align:center;font-size:11px;color:rgba(190,215,255,.65);pointer-events:none;z-index:10}
+</style>
+</head>
+<body>
+<div id="top">
+  <div class="badge">Salgı hücreleri</div>
+  <button id="btn-reset" type="button">Sıfırla</button>
+</div>
+<canvas id="c"></canvas>
+<div id="info">
+  <div id="info-title">Parçaya dokunun</div>
+  <div id="info-desc">Döndürmek için sürükleyin, yakınlaştırmak için iki parmakla kıstırın.</div>
+</div>
+<div id="foot">Temsilî model, ölçekli değil</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+  const canvas = document.getElementById('c');
+  const renderer = new THREE.WebGLRenderer({canvas, antialias:true});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setClearColor(0x071226, 1);
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
+
+  const amb = new THREE.AmbientLight(0xffffff, 0.65);
+  scene.add(amb);
+  const dir1 = new THREE.DirectionalLight(0xffffff, 0.85);
+  dir1.position.set(6, 10, 8);
+  scene.add(dir1);
+  const dir2 = new THREE.DirectionalLight(0x88bbff, 0.45);
+  dir2.position.set(-7, -5, -6);
+  scene.add(dir2);
+
+  const root = new THREE.Group();
+  scene.add(root);
+
+  const pickables = [];
+  const matCache = [];
+  function addPart(mesh, name, desc){
+    mesh.userData = {name, desc, origEmissive: mesh.material.emissive ? mesh.material.emissive.getHex() : 0};
+    pickables.push(mesh);
+    if(mesh.material) matCache.push(mesh.material);
+    return mesh;
+  }
+
+  function stdMat(color, opts={}){
+    return new THREE.MeshStandardMaterial(Object.assign({
+      color, roughness:0.45, metalness:0.08, emissive:0x000000
+    }, opts));
+  }
+
+  
+  // Dış salgı hücresi gövdesi (kesitli kübik/prizmatik yapı)
+  const wallMat = stdMat(0x2e8b57, {transparent:true, opacity:0.35, side:THREE.DoubleSide});
+  const wallGeo = new THREE.BoxGeometry(3.2, 2.6, 2.8);
+  const wall = addPart(new THREE.Mesh(wallGeo, wallMat),
+    "Selüloz Hücre Çeperi",
+    "Salgı hücresini dış etkilere karşı korur ve hücreye mekanik destek sağlar.");
+  root.add(wall);
+
+  // Sitoplazma tabakası
+  const cytoMat = stdMat(0xf4d03f, {transparent:true, opacity:0.25});
+  const cyto = addPart(new THREE.Mesh(new THREE.BoxGeometry(2.95, 2.35, 2.55), cytoMat),
+    "Yoğun Sitoplazma",
+    "Metabolik faaliyetlerin yürütüldüğü, salgı üretimi için zengin organel barındıran sıvı ortamdır.");
+  root.add(cyto);
+
+  // Büyük hücre çekirdeği
+  const nuc = addPart(new THREE.Mesh(new THREE.SphereGeometry(0.62, 28, 28), stdMat(0x9b59b6)),
+    "Büyük Hücre Çekirdeği",
+    "Yoğun salgı proteini ve enzim sentezi için genetik bilgiyi yönetir.");
+  nuc.position.set(-0.65, -0.35, -0.35);
+  root.add(nuc);
+
+  // Endoplazmik Retikulum kıvrımları
+  const erGroup = new THREE.Group();
+  for(let i=0; i<3; i++){
+    const torus = addPart(
+      new THREE.Mesh(new THREE.TorusGeometry(0.75 + i*0.18, 0.06, 12, 32, Math.PI*1.15), stdMat(0xe67e22)),
+      "Granüllü Endoplazmik Retikulum",
+      "Salgılanacak protein ve enzim öncüllerinin sentezlenip taşındığı zar kanallarıdır."
+    );
+    torus.position.set(-0.55, -0.25, -0.25 + i*0.12);
+    torus.rotation.set(0.3, 0.4, -0.4);
+    erGroup.add(torus);
+  }
+  root.add(erGroup);
+
+  // Golgi Aygıtı kesecikleri
+  for(let i=0; i<4; i++){
+    const gDisk = addPart(
+      new THREE.Mesh(new THREE.CylinderGeometry(0.55 - i*0.05, 0.55 - i*0.05, 0.08, 24), stdMat(0x1abc9c)),
+      "Golgi Aygıtı",
+      "Üretilen salgı maddelerini işler, paketler ve salgı keseciklerine dönüştürür."
+    );
+    gDisk.position.set(0.55, 0.15 + i*0.15, 0.1);
+    gDisk.rotation.z = -0.35;
+    root.add(gDisk);
+  }
+
+  // Salgı kofulu / kesecikleri ve dışarı salınım
+  const vesCoords = [
+    [0.85, 0.78, 0.45, 0.2], [1.15, 0.95, 0.2, 0.18], [0.45, 0.92, 0.65, 0.16],
+    [1.35, 1.15, 0.55, 0.14], [1.65, 1.35, 0.4, 0.12]
+  ];
+  vesCoords.forEach(([x,y,z,r]) => {
+    const v = addPart(
+      new THREE.Mesh(new THREE.SphereGeometry(r, 20, 20), stdMat(0xff5e7e, {emissive:0x330812})),
+      "Salgı Kesecikleri (Kofullar)",
+      "Reçine, eterik yağ, nektar veya enzim gibi salgıları depolar ve ekzositozla hücre dışına taşır."
+    );
+    v.position.set(x, y, z);
+    root.add(v);
+  });
+
+  // Komşu parankima destek hücreleri (alt tabaka)
+  const base = addPart(
+    new THREE.Mesh(new THREE.BoxGeometry(3.5, 0.45, 3.1), stdMat(0x27ae60)),
+    "Taban Parankima Hücreleri",
+    "Salgı hücresine su ve besin maddesi ileterek salgı üretiminin sürmesini sağlar."
+  );
+  base.position.set(0, -1.55, 0);
+  root.add(base);
+
+
+  // Orbit & Pinch Touch/Pointer Controls
+  let theta = 0.55, phi = 1.15, radius = 7.6;
+  const initState = {theta, phi, radius};
+  function updateCam(){
+    phi = Math.max(0.18, Math.min(Math.PI - 0.18, phi));
+    radius = Math.max(3.2, Math.min(18, radius));
+    camera.position.set(
+      radius * Math.sin(phi) * Math.sin(theta),
+      radius * Math.cos(phi),
+      radius * Math.sin(phi) * Math.cos(theta)
+    );
+    camera.lookAt(0, 0, 0);
+  }
+  updateCam();
+
+  function resize(){
+    const w = window.innerWidth || 360;
+    const h = Math.max(window.innerHeight || 380, 380);
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+  }
+  window.addEventListener('resize', resize);
+  resize();
+
+  let pointers = new Map();
+  let lastDist = 0, lastMid = null, downPos = null, moved = false;
+
+  canvas.addEventListener('pointerdown', e => {
+    canvas.setPointerCapture(e.pointerId);
+    pointers.set(e.pointerId, {x:e.clientX, y:e.clientY});
+    if(pointers.size === 1){
+      downPos = {x:e.clientX, y:e.clientY};
+      moved = false;
+    } else if(pointers.size === 2){
+      const pts = Array.from(pointers.values());
+      lastDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+    }
+  });
+
+  canvas.addEventListener('pointermove', e => {
+    if(!pointers.has(e.pointerId)) return;
+    const prev = pointers.get(e.pointerId);
+    const curr = {x:e.clientX, y:e.clientY};
+    pointers.set(e.pointerId, curr);
+
+    if(pointers.size === 1){
+      const dx = curr.x - prev.x;
+      const dy = curr.y - prev.y;
+      if(downPos && Math.hypot(curr.x - downPos.x, curr.y - downPos.y) > 6) moved = true;
+      theta -= dx * 0.011;
+      phi -= dy * 0.011;
+      updateCam();
+    } else if(pointers.size === 2){
+      moved = true;
+      const pts = Array.from(pointers.values());
+      const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      if(lastDist > 0){
+        radius *= (lastDist / Math.max(dist, 1));
+        updateCam();
+      }
+      lastDist = dist;
+    }
+  });
+
+  function endPointer(e){
+    if(pointers.size === 1 && !moved && downPos){
+      selectAt(e.clientX, e.clientY);
+    }
+    pointers.delete(e.pointerId);
+    if(pointers.size < 2) lastDist = 0;
+  }
+  canvas.addEventListener('pointerup', endPointer);
+  canvas.addEventListener('pointercancel', e => { pointers.delete(e.pointerId); lastDist = 0; });
+  canvas.addEventListener('wheel', e => {
+    e.preventDefault();
+    radius += e.deltaY * 0.008;
+    updateCam();
+  }, {passive:false});
+
+  const raycaster = new THREE.Raycaster();
+  const ndc = new THREE.Vector2();
+  let selected = null;
+  const infoTitle = document.getElementById('info-title');
+  const infoDesc = document.getElementById('info-desc');
+  const infoBox = document.getElementById('info');
+
+  function clearSelection(){
+    if(selected && selected.material && selected.material.emissive){
+      selected.material.emissive.setHex(selected.userData.origEmissive);
+    }
+    selected = null;
+  }
+
+  function selectAt(cx, cy){
+    const rect = canvas.getBoundingClientRect();
+    ndc.x = ((cx - rect.left) / rect.width) * 2 - 1;
+    ndc.y = -((cy - rect.top) / rect.height) * 2 + 1;
+    raycaster.setFromCamera(ndc, camera);
+    const hits = raycaster.intersectObjects(pickables, false);
+    clearSelection();
+    if(hits.length > 0){
+      selected = hits[0].object;
+      if(selected.material && selected.material.emissive){
+        selected.material.emissive.setHex(0x2a4d7a);
+      }
+      infoTitle.textContent = selected.userData.name;
+      infoDesc.textContent = selected.userData.desc;
+      infoBox.style.borderColor = '#66d9ff';
+    } else {
+      infoTitle.textContent = 'Parçaya dokunun';
+      infoDesc.textContent = 'Döndürmek için sürükleyin, yakınlaştırmak için iki parmakla kıstırın.';
+      infoBox.style.borderColor = 'rgba(90,175,255,.35)';
+    }
+  }
+
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    theta = initState.theta; phi = initState.phi; radius = initState.radius;
+    updateCam();
+    clearSelection();
+    infoTitle.textContent = 'Parçaya dokunun';
+    infoDesc.textContent = 'Döndürmek için sürükleyin, yakınlaştırmak için iki parmakla kıstırın.';
+  });
+
+  function animate(){
+    requestAnimationFrame(animate);
+    renderer.render(scene, camera);
+  }
+  animate();
+})();
+</script>
+</body>
+</html>
