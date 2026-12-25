@@ -847,7 +847,61 @@ function topluKur(dlg,ad){
  bas();
 }
 let d;
-function cekmece(tur,ad){
+/* şifre kilidi: düzenleme ve anahtar bölümleri yeni cihazda şifreyle açılır */
+const acikMi=()=>!!(ls('acik')||(ls('ghok')&&ls('ght')));
+const acikIsaretle=()=>document.documentElement.classList.toggle('acik',acikMi());
+acikIsaretle();
+{const c=document.createElement('style');c.textContent='html:not(.acik) label:has(#at){display:none}#kl{background:#06181a;color:#fff;border:1px solid #4fd1c5;border-radius:12px;padding:18px;width:min(320px,90vw)}#kl input,#kl button{font:inherit;padding:10px;margin-top:10px;border-radius:8px}#kl input{width:100%;box-sizing:border-box}';document.head.append(c)}
+const ozet=async(sifre,tuz)=>{const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(sifre),'PBKDF2',false,['deriveBits']),b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode(tuz),iterations:300000},k,256);return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')};
+function sifrePenceresi(baslik,tamam){document.getElementById('kl')?.remove();const d=document.createElement('dialog');d.id='kl';d.innerHTML=`<b>${baslik}</b><input type="password" autocomplete="off"><p role="status"></p><button data-x="t">Tamam</button> <button data-x="v">Vazgeç</button>`;document.body.append(d);d.onclose=()=>d.remove();const i=d.querySelector('input'),say=t=>d.querySelector('p').textContent=t;
+ const git=async()=>{try{if(await tamam(i.value,say))d.close()}catch(e){say(e.message||'İşlem yapılamadı.')}};
+ d.onclick=e=>{const x=e.target.dataset.x;if(x==='v')d.close();if(x==='t')git()};i.onkeydown=e=>{if(e.key==='Enter')git()};d.showModal()}
+async function kilit(devam){if(acikMi())return devam();
+ let r;try{r=await fetch('ayar/kilit.txt?z='+Date.now(),{cache:'no-store'})}catch(e){return alert('Bağlantı yok, şifre kontrol edilemedi.')}
+ if(r.status===404)return devam();if(!r.ok)return alert('Şifre kontrol edilemedi ('+r.status+').');
+ const[tuz,dogru]=(await r.text()).trim().split(':');
+ sifrePenceresi('Şifre',async(v,say)=>{say('Kontrol ediliyor…');if(await ozet(v,tuz)!==dogru){say('Şifre yanlış.');return false}set('acik','1');acikIsaretle();setTimeout(devam);return true})}
+const sifreBelirle=()=>sifrePenceresi('Yeni şifre (en az 8 karakter)',async(v,say)=>{if(v.length<8){say('En az 8 karakter yazın.');return false}say('Kaydediliyor…');const tuz=crypto.randomUUID();await yaz('ayar','kilit.txt',new Blob([tuz+':'+await ozet(v,tuz)]));alert('Şifre kaydedildi. Yeni cihazlarda birkaç dakika sonra geçerli olur.');return true});
+/* bilgi motoru: kutulara Güncelle, yapıştır, başlıklara dağıt, onayla, yayımla */
+const SABLON=['Kısa tanım','Yapısı ve bölümleri','Görevi ve işleyişi','Diğer yapılarla ilişkisi','İlgili hastalıklar','Sık karıştırılan noktalar'];
+const BC={},bilgiAl=k=>BC[k]||(BC[k]=fetch('bilgi/'+k+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>{delete BC[k];return{}}));
+const bicim=t=>esc(t).replace(/https?:\/\/[^\s<)\]]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`).replace(/\n/g,'<br>');
+const kaynakli=t=>/https?:\/\/|kaynak/i.test(t);
+const UZ={'Kısa tanım':'3-4 cümle','Yapısı ve bölümleri':'her bölüm ayrı paragraf, en az 200 kelime','Görevi ve işleyişi':'adım adım, en az 200 kelime','Diğer yapılarla ilişkisi':'en az 100 kelime','İlgili hastalıklar':'her biri için neden ve sonuç; yoksa bunu yaz','Sık karıştırılan noktalar':'en az 3 madde: yanlış bilinen ve doğrusu'};
+const bKomut=(ad,bas)=>`Sen bir biyoloji atlası yazarısın. Konu: "${ad}".
+DİL: Doğru, akıcı ve sade Türkçe yaz. Yazım kurallarına uy. Bir terim ilk geçtiğinde Latince ya da İngilizcesini parantezde ver ve açıkla. Lise sonu ve üniversite başı okur anlayabilsin.
+BAŞLIKLAR (hepsini ayrı ve eksiksiz yaz; yanındaki miktar en az sınırdır):
+${bas.map(b=>'- '+b+': '+(UZ[b]||'en az 150 kelime, örneklerle')).join('\n')}
+KAYNAK: Önce ders kitaplarına (Alberts, OpenStax), NCBI Bookshelf, hakemli derlemelere ve resmî kurumlara bak. Vikipedi, blog ve forum ana kaynak olmasın. Her başlığın sonunda "Kaynaklar:" yaz; her kaynak için eser adı, yazar ya da kurum, yıl, tam bağlantı ve hangi bilgiyi oradan aldığını belirt. Yalnızca gerçekten açtığın kaynakları yaz, hiçbir şey uydurma. Doğrulayamadığın cümlenin sonuna DOĞRULANAMADI yaz.
+BİÇİM: Her bölümü ayrı satırda [[BASLIK: başlık adı]] ile başlat (adı aynen yaz), ayrı satırda [[SON]] ile bitir. Kısa olsun diye kesme. Sığmazsa bölümü yarıda bırakma, DEVAM yazmamı bekle.`;
+function bilgiPenceresi(k,ad,bas){document.getElementById('bp')?.remove();const d=document.createElement('dialog');d.id='bp';
+ d.innerHTML=`<h3>${esc(ad)}</h3><button data-x="g">Google’da sor</button> <button data-x="e">Eksikleri iste</button> <button data-x="v">Kapat</button><textarea placeholder="Cevabı buraya yapıştırın (parça parça da olur)"></textarea><label>ya da dosya yükleyin (.txt, .md)<input type="file" accept=".txt,.md,text/*"></label><button data-x="d">Başlıklara dağıt</button><p role="status"></p><div></div>`;
+ document.body.append(d);d.onclose=()=>d.remove();const q=s=>d.querySelector(s),say=t=>q('p[role]').textContent=t,bulunan={};
+ q('input[type=file]').onchange=async e=>{const f=e.target.files[0];if(f)q('textarea').value=await f.text()};
+ d.onclick=async e=>{const x=e.target.dataset?.x;if(!x)return;try{
+  if(x==='v')return d.close();
+  if(x==='g'||x==='e'){const l=x==='e'?bas.filter(b=>!bulunan[b]):bas;if(!l.length)return say('Eksik başlık yok.');const t=bKomut(ad,l);navigator.clipboard?.writeText(t).catch(()=>{});const u=encodeURIComponent(t);window.open('https://www.google.com/search?udm=50'+(u.length<1800?'&q='+u:''),'_blank','noopener');say('Komut kopyalandı. Google’da kutu boşsa uzun basıp yapıştırın.')}
+  if(x==='d'){for(const m of q('textarea').value.matchAll(/\[\[\s*BASLIK\s*:\s*(.*?)\s*\]\]([\s\S]*?)\[\[\s*SON\s*\]\]/gi)){const b=bas.find(b=>slug(b)===slug(m[1]));if(b&&m[2].trim())bulunan[b]=m[2].trim()}
+   const eski=await bilgiAl(k),var_=Object.keys(bulunan),eksik=bas.filter(b=>!bulunan[b]);
+   q('div').innerHTML=var_.map(b=>`<section><label><input type="checkbox" value="${esc(b)}"> <b>${esc(b)}</b> (onayla)</label>${kaynakli(bulunan[b])?'':'<p style="color:#ff8a8a">Kaynak yok!</p>'}<details><summary>Eski</summary><p>${eski[b]?bicim(eski[b]):'Kayıtlı metin yok.'}</p></details><p>${bicim(bulunan[b])}</p></section>`).join('')+(var_.length?'<button data-x="y">Onaylananları yayımla</button>':'');
+   say(var_.length?(eksik.length?'Eksik: '+eksik.join(', '):'Tüm başlıklar geldi.'):'Başlık bulunamadı. Metinde [[BASLIK: …]] ve [[SON]] satırları olmalı.')}
+  if(x==='y'){const s=[...d.querySelectorAll('input[type=checkbox]:checked')].map(i=>i.value);if(!s.length)return say('Önce en az bir başlığı onaylayın.');say('Yayımlanıyor…');
+   const r=await gh('/contents/bilgi/'+k+'.json');if(!r.ok&&r.status!==404)throw Error('Eski kayıt okunamadı ('+r.status+').');
+   const eski=r.ok?JSON.parse(new TextDecoder().decode(Uint8Array.from(atob((await r.json()).content.replace(/\s/g,'')),c=>c.charCodeAt(0)))):{},yeni={...eski};s.forEach(b=>yeni[b]=bulunan[b]);
+   await yaz('bilgi',k+'.json',new Blob([JSON.stringify(yeni)]));BC[k]=Promise.resolve(yeni);d.close();document.querySelectorAll('.kb').forEach(x=>x.remove());document.querySelectorAll('[data-bk]').forEach(x=>delete x.dataset.bk);bilgiSusle()}
+ }catch(err){say(err.message||'İşlem yapılamadı.')}}
+ d.showModal()}
+function bilgiDugme(kutu,k,ad,bas){const y=ls('duzen')&&ls('ghok')&&ls('ght'),v=kutu.querySelector(':scope>.bgd');if(!y)return v?.remove();if(v)return;const b=document.createElement('button');b.className='bgd';b.textContent='Güncelle';b.onclick=e=>{e.preventDefault();e.stopPropagation();bilgiPenceresi(k,ad,bas)};kutu.append(b)}
+function bilgiSusle(){
+ M.querySelectorAll('section.p>h2,section.kay>h3').forEach(h=>{const t=h.textContent;if(!/^(Genel bilgi|Doku hakkında)/.test(t))return;const s=h.parentNode,h1=M.querySelector('h1')?.textContent||'',ad=(t.split(': ')[1]||M.querySelector('.hcol b')?.textContent||h1.split('·').pop()).trim(),k=slug(ad);
+  bilgiDugme(s,k,ad,SABLON);if(s.dataset.bk)return;s.dataset.bk=1;bilgiAl(k).then(j=>{if(!Object.keys(j).length)return;const x=document.createElement('div');x.className='kb';x.innerHTML=Object.entries(j).map(([b,m])=>`<details><summary>${esc(b)}</summary><p>${bicim(m)}</p></details>`).join('');h.after(x)})});
+ const z=document.querySelector('#zo #zm');if(!z)return;const ad=z.closest('dialog').querySelector('h2').textContent,k='canli-'+slug(ad),sekme=z.closest('dialog').querySelector('#zb').textContent,bas=BOL_AD;
+ bilgiDugme(z.parentNode,k,ad,bas);if(z.querySelector(':scope>.kb'))return;const x=document.createElement('div');x.className='kb';z.prepend(x);bilgiAl(k).then(j=>{if(j[sekme])x.innerHTML=`<p>${bicim(j[sekme])}</p><hr>`})}
+const BOL_AD=['Genel Bakış','Temel Özellikler','Anatomi ve Yapı','Yaşam ve Davranış','Evrim ve Sınıflandırma','Ekoloji ve Çevre','Üreme ve Gelişim'];
+{const c=document.createElement('style');c.textContent='.bgd{margin:8px 0;padding:8px 14px;border-radius:8px;border:1px solid #4fd1c5;background:#06181a;color:#fff;font:inherit;cursor:pointer}#bp{width:min(640px,94vw);max-height:88vh;background:#06181a;color:#fff;border:1px solid #4fd1c5;border-radius:12px}#bp textarea{width:100%;height:140px;box-sizing:border-box;margin:10px 0}#bp button{padding:8px 12px;margin:4px 0}.kb{overflow-wrap:anywhere}';document.head.append(c)}
+new MutationObserver(bilgiSusle).observe(document.body,{childList:true,subtree:true});setTimeout(bilgiSusle);
+function cekmece(tur,ad){kilit(()=>cekmeceAc(tur,ad))}
+function cekmeceAc(tur,ad){
  d?.remove();d=document.createElement('dialog');d.id='cek';const m=tur==='m';
  const kutu=(k,et)=>`<label>${et}<input type="password" data-k="${k}" value="${esc(ls(k))}" autocomplete="off"></label>`;
  d.innerHTML=`<button data-x="kapat">Kapat</button>${tur?`<h3>${esc(ad)}: ${m?'3B model':'görsel'}</h3><input data-q aria-label="Arama" value="${esc(ad.replace(/^(Mikroskop|Canlı) /,''))}"><button data-x="ara">Ara</button>${m?'<button data-x="html">Google’da HTML modeli oluştur</button>':''}${m?'':'<button data-x="google">Google Görseller’de aç</button><button data-x="yapistir">Kopyalanan görseli yapıştır</button>'}<label>veya dosya yükle${m?' (GLB ya da HTML)':''}<input type="file" data-f accept="${m?'.glb,.html,.htm,model/gltf-binary,text/html':'image/*'}"></label>${m?'':'<button data-x="komut">Yapay zekâ komutunu kopyala</button>'}<div class="iz"></div><p role="status"></p><div class="on"></div><button data-x="sil">Varsayılana dön</button>`:`<h3>Düzenleme anahtarı</h3><p>Yalnızca bu cihazda saklanır.</p>${kutu('ght','GitHub anahtarı')}<button data-x="sina">Kaydet ve sına</button>${kutu('sft','Sketchfab anahtarı (yazınca kaydedilir)')}<p role="status"></p>`}`;
@@ -896,11 +950,11 @@ async function kaynak(el,dir,n){const u=REPO.t[dir+'/'+slug(n)];if(!u||!REPO.g[s
 {let sure,uzun=false,bx=0,by=0;
  const css=document.createElement('style');css.textContent='#home,#ev,#ev img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;touch-action:manipulation}';document.head.append(css);
  const logoMu=e=>e.target.closest?.('#home,#ev'),birak=()=>clearTimeout(sure);
- const ac=logo=>{uzun=true;document.getElementById('dz')?.remove();const b=document.createElement('button'),a=logo.getBoundingClientRect(),acik=ls('duzen');b.id='dz';b.textContent=acik?'Düzenlemeyi kapat':'Düzenlemeyi aç';
+ const ac=logo=>{uzun=true;kilit(()=>menu(logo))},menu=logo=>{document.getElementById('dz')?.remove();const b=document.createElement('button'),a=logo.getBoundingClientRect(),acik=ls('duzen');b.id='dz';b.textContent=acik?'Düzenlemeyi kapat':'Düzenlemeyi aç';
   b.style.cssText=`position:fixed;z-index:999;left:${Math.max(8,a.left)}px;top:${a.bottom+6}px;padding:12px 18px;border-radius:10px;border:1px solid #4fd1c5;background:#06181a;color:#fff;font:inherit`;
   b.onclick=()=>{b.remove();if(!acik&&!(ls('ghok')&&ls('ght')))return cekmece();set('duzen',acik?'':'1');M.querySelectorAll('.gun').forEach(x=>x.remove());M.querySelectorAll('[data-s]').forEach(x=>delete x.dataset.s);route()};
   const an=document.createElement('button');an.textContent='API anahtarları';an.style.cssText='margin-left:8px;padding:12px 18px';an.onclick=()=>{b.remove();cekmece()};
-  const kap=document.createElement('div');kap.id='dz';b.removeAttribute('id');kap.style.cssText=`position:fixed;z-index:999;left:${Math.max(8,Math.min(a.left,innerWidth-370))}px;top:${a.bottom+6}px;display:flex;flex-wrap:wrap;gap:8px;max-width:calc(100vw - 16px)`;b.style.position='static';an.style.marginLeft='0';b.onclick=(f=>()=>{kap.remove();f()})(b.onclick);an.onclick=()=>{kap.remove();cekmece()};kap.append(b,an);document.body.append(kap)};
+  const kap=document.createElement('div');kap.id='dz';b.removeAttribute('id');kap.style.cssText=`position:fixed;z-index:999;left:${Math.max(8,Math.min(a.left,innerWidth-370))}px;top:${a.bottom+6}px;display:flex;flex-wrap:wrap;gap:8px;max-width:calc(100vw - 16px)`;b.style.position='static';an.style.marginLeft='0';b.onclick=(f=>()=>{kap.remove();f()})(b.onclick);an.onclick=()=>{kap.remove();cekmece()};kap.append(b,an);if(ls('ghok')&&ls('ght')){const sb=document.createElement('button');sb.textContent='Şifre belirle';sb.style.cssText='padding:12px 18px';sb.onclick=()=>{kap.remove();sifreBelirle()};kap.append(sb)}document.body.append(kap)};
  document.addEventListener('pointerdown',e=>{const l=logoMu(e);if(!e.target.closest?.('#dz'))document.getElementById('dz')?.remove();uzun=false;birak();if(l){bx=e.clientX;by=e.clientY;sure=setTimeout(()=>ac(l),700)}});
  document.addEventListener('pointermove',e=>{if(Math.hypot(e.clientX-bx,e.clientY-by)>12)birak()});
  ['pointerup','pointercancel'].forEach(t=>document.addEventListener(t,birak));
@@ -1086,5 +1140,46 @@ async function ac(t){
   goster(0)}catch(e){$('#zm').textContent='Vikipedi’ye ulaşılamadı. Bağlantınızı kontrol edin.'}
 }
 })();
+</script>
+<style id="uyum">
+html{-webkit-tap-highlight-color:transparent}
+a,button,summary,input,select{touch-action:manipulation}
+button,summary,header nav a{transition:transform .12s,background-color .2s,border-color .2s,color .2s,box-shadow .2s}
+button:active,header nav a:active{transform:scale(.96)}
+:focus-visible{outline:2px solid #4fd1c5;outline-offset:2px}
+input[type=range]{accent-color:#1fd6c4}
+input:not([type=range]):not([type=checkbox]):not([type=file]),select,textarea{background:#06181a;color:#eafffb;border:1px solid #2f6f6a;border-radius:10px;padding:9px 12px;font:inherit;max-width:100%}
+input[type=checkbox]{accent-color:#1fd6c4;width:20px;height:20px;vertical-align:middle}
+input[type=file]{max-width:100%;color:inherit;font:inherit}
+input[type=file]::file-selector-button{background:#06181a;color:#eafffb;border:1px solid #4fd1c5;border-radius:20px;padding:8px 14px;margin-right:10px;font:inherit;cursor:pointer}
+dialog::backdrop{background:#000b}
+.bv-l{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));font-size:.85rem;background:#06181aee;border-color:#4fd1c5}
+body{padding-bottom:64px}
+.org li button{box-sizing:border-box}
+.yp svg[viewBox="0 0 280 185"]{max-width:420px;display:block;margin:0 auto}
+@media(min-width:701px){header nav{flex-wrap:wrap;justify-content:center;row-gap:6px;overflow:visible}}
+@media(max-width:700px){header nav{gap:6px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);scroll-behavior:smooth}header nav::-webkit-scrollbar{display:none}header nav>*{flex:none}}
+@media(min-width:700px) and (max-width:1099px){
+ .g4{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important}
+ .g4>*{grid-column:span 3}.g4>:last-child:nth-child(odd){grid-column:1/-1}
+ .yp{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .yp>div:nth-child(2){grid-column:1/-1}
+ .yp:not(:has(.hs))>div:nth-child(2){order:-1}
+ .yp:has(.hs)>div:first-child{grid-column:1/-1}
+ .yp .stg{max-width:720px;width:100%;margin:0 auto}
+}
+.zl>*{animation-duration:.22s!important}.zl>:nth-child(n){animation-delay:0s!important}
+@keyframes gir{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes belir{from{opacity:0}to{opacity:1}}
+#m.gec{animation:gir .22s ease-out}
+dialog[open]{animation:gir .2s ease-out}
+details[open]>:not(summary){animation:belir .2s ease-out}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>
+(()=>{const m=document.getElementById('m');
+const gec=()=>{m.classList.remove('gec');void m.offsetWidth;m.classList.add('gec');setTimeout(()=>{const a=document.querySelector('header nav [aria-current]');if(a){const n=a.parentNode;n.scrollTo({left:a.offsetLeft-n.offsetLeft-(n.clientWidth-a.offsetWidth)/2})}},30)};
+addEventListener('hashchange',gec);gec();
+m.addEventListener('animationend',e=>{if(e.target===m)m.classList.remove('gec')})})();
 </script>
 </body></html>
