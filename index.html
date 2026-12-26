@@ -837,10 +837,12 @@ function topluKur(dlg,ad){
  const kutu=document.createElement('section');dlg.querySelector('h3').after(kutu);
  const toplanan=new Map();let sira=[],n=0,degisti=false,mesgul=false;
  dlg.addEventListener('close',()=>{if(degisti)route()});
+ const depoAd='zb-toplu-'+slug(ad),sakla=()=>{try{localStorage.setItem(depoAd,JSON.stringify([...toplanan]))}catch(e){}};
+ try{for(const[a,h]of JSON.parse(localStorage.getItem(depoAd))||[])if(adlar.includes(a))toplanan.set(a,h)}catch(e){}
  const q=s=>kutu.querySelector(s),say=t=>{const e=q('[data-durum]');if(e)e.textContent=t};
  const ekle=metin=>{for(const m of ayikla(metin,adlar))toplanan.set(m.ad,m.html);const eksik=adlar.filter(a=>!toplanan.has(a));
   say(`${toplanan.size}/${adlar.length} model hazır.${eksik.length?' Eksik: '+eksik.join(', '):''}`);q('[data-t="basla"]').disabled=!toplanan.size;q('[data-t="eksik"]').hidden=!eksik.length||!toplanan.size};
- const bas=()=>{kutu.innerHTML=`<p><b>Alt başlıkların hepsi (${adlar.length}):</b> ${esc(adlar.join(', '))}</p><button data-t="komut">Google’da hepsini oluştur (tek dosya)</button><button data-t="eksik" hidden>Eksikleri iste</button><label>Gelen dosyayı seç (.html veya .txt)<input type="file" data-toplu accept=".html,.htm,.txt,text/html,text/plain" multiple></label><label>ya da kodu buraya yapıştır<textarea rows="3" style="display:block;width:100%"></textarea></label><p data-durum role="status"></p><button data-t="basla" disabled>Yerleştir</button><hr>`;if(toplanan.size)ekle('')};
+ const bas=()=>{kutu.innerHTML=`<p><b>Alt başlıkların hepsi (${adlar.length}):</b> ${esc(adlar.join(', '))}</p><button data-t="komut">Google’da hepsini oluştur (tek dosya)</button><button data-t="oto">Gemini ile tek tek otomatik oluştur</button><button data-t="eksik" hidden>Eksikleri iste</button><label>Gelen dosyayı seç (.html veya .txt)<input type="file" data-toplu accept=".html,.htm,.txt,text/html,text/plain" multiple></label><label>ya da kodu buraya yapıştır<textarea rows="3" style="display:block;width:100%"></textarea></label><p data-durum role="status"></p><button data-t="basla" disabled>Yerleştir</button><hr>`;if(toplanan.size)ekle('')};
  const goster=async()=>{
   if(n>=sira.length){kutu.innerHTML=`<p>Bitti.</p><button data-t="don">Listeye dön</button><hr>`;return}
   const s=sira[n],k=slug(s.ad),eski=REPO.m[k];
@@ -853,13 +855,25 @@ function topluKur(dlg,ad){
  kutu.addEventListener('click',async e=>{
   const b=e.target.closest('[data-t]');if(!b)return;e.stopPropagation();if(mesgul)return;const t=b.dataset.t;
   if(t==='komut'||t==='eksik'){const k=topluKomut(ad,t==='eksik'?adlar.filter(a=>!toplanan.has(a)):adlar);navigator.clipboard?.writeText(k).catch(()=>{});googleAc(k);say('Komut kopyalandı. Google’da boşsa yapıştırın.')}
+  if(t==='oto'){const key=ls('gmn');if(!key)return say('Önce ayarlardan Gemini anahtarını girin.');mesgul=true;let son='';
+   try{let kilit;const uyanik=async()=>{try{kilit=await navigator.wakeLock?.request('screen')}catch(e){}};
+   for(let tur=0;tur<15&&dlg.isConnected;tur++){const kalan=adlar.filter(a=>!toplanan.has(a));if(!kalan.length)break;await uyanik();
+    for(const a of kalan){if(!dlg.isConnected)break;say(`${toplanan.size}/${adlar.length} hazır. Şimdi: ${a}…`);
+     const model=tur%2?'gemini-flash-lite-latest':'gemini-flash-latest';
+     const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:topluKomut(ad,[a])}]}]})}).catch(()=>null);
+     if(!r){son='bağlantı yok';break}if(!r.ok){son='Gemini hatası '+r.status;if(![429,500,503].includes(r.status))throw Error(son);break}
+     const m=((await r.json()).candidates?.[0]?.content?.parts||[]).map(x=>x.text||'').join('');const html=(m.match(/(<!doctype html|<html)[\s\S]*<\/html>/i)||[''])[0];
+     if(html){toplanan.set(a,html);sakla();ekle('')}else son='kod yarım geldi'}
+    if(adlar.every(a=>toplanan.has(a)))break;
+    for(let sn=Math.min(300,30*(tur+1));sn>0&&dlg.isConnected;sn--){say(`${toplanan.size}/${adlar.length} hazır. ${son||'Eksik var'}. ${sn} sn sonra kendiliğinden devam edecek.`);await new Promise(ok=>setTimeout(ok,1000))}}
+   kilit?.release().catch(()=>{});ekle('');const e=adlar.length-toplanan.size;if(e)say(`${toplanan.size}/${adlar.length} hazır, ${e} eksik (${son}). Daha sonra düğmeye tekrar basın.`)}catch(x){say(x.message)}finally{mesgul=false}}
   if(t==='don')bas();
   if(t==='atla'){n++;goster()}
   if(t==='basla'){mesgul=true;say('Mevcut modeller kontrol ediliyor…');await repoReady;mesgul=false;sira=adlar.filter(a=>toplanan.has(a)).map(a=>({ad:a,html:toplanan.get(a)}));n=0;goster()}
   if(t==='koy'){mesgul=true;say('Yayımlanıyor…');try{
     const s=sira[n],k=slug(s.ad),blob=new Blob([s.html],{type:'text/html'}),c='Google yapay zekâ ile oluşturuldu; uzman doğrulaması yok.';
     await yaz('modeller',k+'.html',blob);await sil('modeller',[k+'.glb']);await yaz('modeller',k+'.txt',new Blob([c]));
-    REPO.m[k]=URL.createObjectURL(blob)+'#.html';REPO.t['modeller/'+k]=URL.createObjectURL(new Blob([c],{type:'text/plain;charset=utf-8'}));degisti=true;n++;goster()
+    REPO.m[k]=URL.createObjectURL(blob)+'#.html';REPO.t['modeller/'+k]=URL.createObjectURL(new Blob([c],{type:'text/plain;charset=utf-8'}));degisti=true;toplanan.delete(s.ad);sakla();n++;goster()
    }catch(x){say(x?.message||'Kaydedilemedi, tekrar deneyin.')}finally{mesgul=false}}
  });
  bas();
