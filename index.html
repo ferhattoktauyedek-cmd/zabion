@@ -1386,16 +1386,20 @@ MOTORLARIMIZ: metin (kaynaklı, onaylı bilgi kutusu), gorsel (verdiğin arama a
 ŞİMDİ DOLDURULACAK YER: ${hedef||'en çok neyin eksik olduğunu sen belirle'}
 TASARIMIN HEPSİNE SEN KARAR VER: yerleşim, genişlikler, arka plan renkleri, açılır kapanır alanlar, pencereler, yüklenecek fotoğraflar, her butonun yazısı, yeri, rengi ve boyutu. Telefonda da sığmalı. Renkler #rrggbb.
 ${hedef?'Bu başlığın altındaki bütün alt başlıkları eksiksiz ver.':'BÜTÜN genel başlıkları, her birinin alt başlıklarıyla eksiksiz ver.'} Sitenin yapamayacağı ya da hatalı bir şey isteme.
-Yalnızca JSON ver: {"not":"ne anladığın ve ne beklediğin","bolumler":[{"baslik":"${hedef||'sekme adı'}","neden":"","arkaplan":"#rrggbb","altlar":[{"ad":"","tur":"metin|gorsel|3b","aciklama":"","genislik":"tam|yarim","arkaplan":"#rrggbb","pencere":"yok|acilir|ustpencere","fotolar":["aranacak fotoğraf adı"],"butonlar":[{"yazi":"","is":"guncelle|3b|pencere","yer":"ust-sol|ust-sag|alt","renk":"#rrggbb","boyut":"kucuk|orta|buyuk"}]}]}]}`}
+Karar veremediğin başlık ya da arayüz tercihlerini "sorular" listesinde bize sor.
+Yalnızca JSON ver: {"not":"ne anladığın ve ne beklediğin","sorular":["bize sorun"],"bolumler":[{"baslik":"${hedef||'sekme adı'}","neden":"","arkaplan":"#rrggbb","altlar":[{"ad":"","tur":"metin|gorsel|3b","aciklama":"","genislik":"tam|yarim","arkaplan":"#rrggbb","pencere":"yok|acilir|ustpencere","fotolar":["aranacak fotoğraf adı"],"butonlar":[{"yazi":"","is":"guncelle|3b|pencere","yer":"ust-sol|ust-sag|alt","renk":"#rrggbb","boyut":"kucuk|orta|buyuk"}]}]}]}`}
 async function kaydet(){await yaz('bilgi','plan.json',new Blob([JSON.stringify(plan)]));BC.plan=Promise.resolve(plan)}
 function pencere(hedef){
  if(!yet())return alert('Önce düzenlemeyi açın ve GitHub bağlantısını kurun.');
  document.getElementById('sg')?.remove();const d=document.createElement('dialog');d.id='sg';
  d.innerHTML=`<h3>Sistemi geliştir${hedef?': '+esc(hedef):''}</h3><label>Ne yapıyoruz, niye?<textarea data-a rows="3">${esc(ls('amac')||AMAC)}</textarea></label><p><button data-x="ai">Gemini’ye sor</button> <button data-x="kop">Komutu kopyala</button> <button data-x="kapat">Kapat</button></p><textarea data-c rows="4" placeholder="Başka yapay zekâdan gelen cevabı buraya yapıştır"></textarea><p><button data-x="oku">Cevabı incele</button></p><p role="status"></p><div></div>`;
  document.body.append(d);d.showModal();d.onclose=()=>d.remove();
- const q=s=>d.querySelector(s),say=t=>q('[role]').textContent=t;let oneri=[];
- const goster=t=>{const j=JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1));oneri=[];
+ const q=s=>d.querySelector(s),say=t=>q('[role]').textContent=t;let oneri=[],sonCevap='';
+ const istekler=()=>ls('sg-istek:'+(hedef||''));
+ const goster=t=>{sonCevap=t;const j=JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1));oneri=[];
   q('div').innerHTML=`<p>${esc(j.not||'')}</p>`+(j.bolumler||[]).map(b=>{const ust=hedef||temiz(b.baslik),al=(b.altlar||[]).map(altTemiz).filter(a=>ust&&a.ad),ar=renk(b.arkaplan);return `<h4>${esc(ust)}</h4><p><small>${esc(b.neden||'')}</small></p>`+al.map(a=>{oneri.push([ust,a,{arkaplan:ar}]);return `<p><label><input type="checkbox" value="${oneri.length-1}"> <b>${esc(a.ad)}</b> (${a.tur}) ${esc(a.aciklama)}</label></p>`}).join('')+`<details open><summary>Sistem böyle görünecek</summary>${html({ad:ust,arkaplan:ar,altlar:al},{})}</details>`}).join('')+(oneri.length?'<button data-x="onay">Seçilenleri oluştur</button>':'');
+  const sorular=(Array.isArray(j.sorular)?j.sorular:[]).slice(0,6);
+  q('div').insertAdjacentHTML('beforeend',`<hr><h4>Sorun belirt / isteğini yaz</h4>${sorular.length?'<p>Sana soruyor:</p><ul>'+sorular.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':''}${istekler()?`<p><small>Önceki isteklerin:<br>${esc(istekler()).replace(/\n/g,'<br>')}</small></p>`:''}<textarea data-s rows="4" placeholder="Beğenmediğin, eksik ya da hatalı kısmı; başlıkların ve arayüzün nasıl olmasını istediğini yaz"></textarea><p><button data-x="duzelt">İlet, yeniden tasarlasın</button></p>`);
   say(oneri.length?'Onayladıkların oluşturulacak.':'Öneri bulunamadı.')};
  const izle=()=>{const is=IS[hedef||''];if(!is)return;const f=()=>{if(!d.isConnected)return;say(is.durum+(is.sonuc===undefined?' Pencereyi kapatabilirsin, iş arkada sürer.':''));if(is.sonuc)goster(is.sonuc)};is.dinle=f;f()};
  if(IS[hedef||''])izle();else if(ls('sg-is:'+(hedef||'')))try{goster(ls('sg-is:'+(hedef||'')))}catch(e){}
@@ -1405,9 +1409,13 @@ function pencere(hedef){
   if(x==='kop'){await navigator.clipboard.writeText(k());say('Komut kopyalandı.')}
   if(x==='ai'){if(!ls('gmn'))return say('Gemini anahtarı yok. Komutu kopyala yolunu kullan.');sor(hedef,k());izle()}
   if(x==='oku')goster(q('[data-c]').value);
+  if(x==='duzelt'){const yeni=q('[data-s]').value.trim();if(!yeni)return say('Önce kutuya isteğini yaz.');if(IS[hedef||'']&&IS[hedef||''].sonuc===undefined)return say('Önceki istek sürüyor.');
+   const hepsi=[istekler(),yeni].filter(Boolean).join('\n');set('sg-istek:'+(hedef||''),hepsi);
+   const ek=`${k()}\n\nSENİN SON ÖNERİN:\n${sonCevap}\n\nBİZİM İSTEKLERİMİZ VE BİLDİRDİĞİMİZ SORUNLAR (hepsine uy, sonuncusu en günceli):\n${hepsi}\n\nBaşlıkları ve arayüzü buna göre yeniden tasarla, cevabın TAMAMINI aynı JSON biçiminde ver.`;
+   if(ls('gmn')){sor(hedef,ek);izle()}else{await navigator.clipboard.writeText(ek);say('Gemini anahtarı yok: komut kopyalandı, cevabı yukarıdaki kutuya yapıştır.')}}
   if(x==='onay'){const s=[...d.querySelectorAll('input:checked')].map(i=>oneri[i.value]);if(!s.length)return say('Hiçbiri seçilmedi.');
    const yedek=JSON.stringify(plan);s.forEach(x=>birlestir(...x));say('Yayımlanıyor…');try{await kaydet()}catch(err){plan=JSON.parse(yedek);throw err}
-   set('sg-is:'+(hedef||''),'');delete IS[hedef||''];d.close();go('x:'+slug(s[0][0]))}
+   set('sg-is:'+(hedef||''),'');set('sg-istek:'+(hedef||''),'');delete IS[hedef||''];d.close();go('x:'+slug(s[0][0]))}
  }catch(err){say(err.message||'Cevap okunamadı.')}}}
 async function ciz(){
  const id=decodeURIComponent(location.hash.slice(1)).slice(2),b=plan.bolumler.find(x=>x.id===id),ana=document.querySelector('main');
