@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ksilem Lifleri - 3B Biyoloji Modeli</title>
+    <style>
+        :root {
+            --bg-color: #021014;
+            --accent-color: #4fd1c5;
+            --text-color: #e2e8f0;
+            --panel-bg: rgba(2, 16, 20, 0.85);
+            --border-color: rgba(79, 209, 197, 0.3);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            overflow: hidden;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        #canvas-container {
+            width: 100%;
+            height: 380px;
+            position: relative;
+            background: radial-gradient(circle at center, #0a2530 0%, #021014 100%);
+        }
+        canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+        
+        /* UI Overlay Elements */
+        .ui-layer {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 380px;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 10px;
+        }
+        .interactive { pointer-events: auto; }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        h1 {
+            font-size: 1rem;
+            color: var(--accent-color);
+            text-shadow: 0 0 10px rgba(79,209,197,0.4);
+            background: var(--panel-bg);
+            padding: 4px 10px;
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+        }
+        .badge {
+            font-size: 0.7rem;
+            color: #a0aec0;
+            background: var(--panel-bg);
+            padding: 4px 8px;
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Controls Toolbar */
+        .toolbar {
+            display: flex;
+            gap: 6px;
+            background: var(--panel-bg);
+            padding: 6px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(4px);
+            align-self: center;
+        }
+        button {
+            background: rgba(79, 209, 197, 0.1);
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.75rem;
+            transition: all 0.2s;
+        }
+        button:hover, button.active {
+            background: var(--accent-color);
+            color: var(--bg-color);
+        }
+
+        /* Info Box */
+        #info-box {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            max-height: 95px;
+            background: var(--panel-bg);
+            border: 1px solid var(--accent-color);
+            border-radius: 6px;
+            padding: 8px 12px;
+            display: none;
+            backdrop-filter: blur(6px);
+            z-index: 10;
+            overflow-y: auto;
+        }
+        #info-box h3 { color: var(--accent-color); font-size: 0.85rem; margin-bottom: 2px; }
+        #info-box p { font-size: 0.75rem; line-height: 1.2; color: #cbd5e0; }
+        .close-btn {
+            position: absolute;
+            top: 6px;
+            right: 8px;
+            background: none;
+            border: none;
+            color: var(--accent-color);
+            font-size: 1rem;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        /* Part List Sidebar */
+        #part-list {
+            position: absolute;
+            top: 50px;
+            right: 10px;
+            width: 150px;
+            background: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 8px;
+            display: none;
+            backdrop-filter: blur(6px);
+            z-index: 5;
+        }
+        #part-list h4 { font-size: 0.75rem; color: var(--accent-color); margin-bottom: 5px; border-bottom: 1px solid var(--border-color); padding-bottom: 2px; }
+        .part-item {
+            font-size: 0.7rem;
+            padding: 3px 6px;
+            margin-bottom: 2px;
+            cursor: pointer;
+            border-radius: 3px;
+            transition: background 0.2s;
+        }
+        .part-item:hover { background: rgba(79, 209, 197, 0.2); color: var(--accent-color); }
+
+        /* Animation Steps Panel */
+        #anim-panel {
+            background: var(--panel-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            flex-grow: 1;
+        }
+        .anim-controls {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            align-items: center;
+        }
+        #anim-desc {
+            font-size: 0.8rem;
+            text-align: center;
+            color: var(--accent-color);
+            min-height: 1.2rem;
+        }
+        .disclaimer {
+            text-align: center;
+            font-size: 0.65rem;
+            color: #718096;
+            margin-top: auto;
+            padding-bottom: 4px;
+        }
+    </style>
+    <!-- Three.js r128 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- OrbitControls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+    <div id="canvas-container">
+        <div class="ui-layer">
+            <header>
+                <h1 class="interactive">Ksilem Lifleri</h1>
+                <div class="toolbar interactive">
+                    <button id="btn-parts">Parçalar</button>
+                    <button id="btn-section">Kesit Aç/Kapat</button>
+                    <button id="btn-reset">Sıfırla</button>
+                </div>
+                <div class="badge interactive">3B Model</div>
+            </header>
+            
+            <div id="part-list" class="interactive">
+                <h4>Yapısal Bileşenler</h4>
+                <div class="part-item" data-id="secondary_wall">İkincil Çeper</div>
+                <div class="part-item" data-id="pit">Basık Porlar</div>
+                <div class="part-item" data-id="lumen">Hücre Boşluğu (Lümen)</div>
+                <div class="part-item" data-id="molecule">Su Molekülleri</div>
+            </div>
+
+            <div id="info-box" class="interactive">
+                <button class="close-btn" id="info-close">✕</button>
+                <h3 id="info-title">Başlık</h3>
+                <p id="info-desc">Açıklama</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="anim-panel">
+        <div id="anim-desc">Mekanizma: Ksilem liflerinin mekanik destek ve su iletimine katkısı.</div>
+        <div class="anim-controls">
+            <button id="anim-prev">Geri</button>
+            <button id="anim-play">Oynat</button>
+            <button id="anim-next">İleri</button>
+        </div>
+        <div class="disclaimer">Temsilî model, ölçekli değil</div>
+    </div>
+
+    <script>
+        // --- Sabitler ve Veriler ---
+        const PART_INFO = {
+            secondary_wall: {
+                name: "İkincil Çeper (Ligninli)",
+                desc: "Kalınlaşmış, lignin birikmiş sekonder çeper; bitkiye yüksek çekme ve bükülme direnci (mekanik destek) sağlar."
+            },
+            pit: {
+                name: "Basık Porlar (Kör Pitler)",
+                desc: "Lif hücreleri arasında su ve madde geçişini sınırlayan, komşu tracheid veya elementlerle basınç dengesini sağlayan dar geçitler."
+            },
+            lumen: {
+                name: "Hücre Boşluğu (Lümen)",
+                desc: "Olgunlaşarak canlılığını yitirmiş (ölü) sklerenkimatik lif hücresinin iç boşluğu; kılcallıkla su tutulumuna yardımcı olur."
+            },
+            molecule: {
+                name: "Su ve Mineral Akışı",
+                desc: "Kohezyon-adezyon mekanizmasıyla yukarı taşınan su moleküllerinin lifler arası kılcal hareket simülasyonu."
+            }
+        };
+
+        // --- Sahne Kurulumu ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0x021014, 0.05);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 0, 14);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        container.appendChild(renderer.domElement);
+
+        const controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.05;
+        controls.maxDistance = 25;
+        controls.minDistance = 5;
+
+        // --- Işıklandırma ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 1.2);
+        dirLight1.position.set(10, 20, 15);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x3182ce, 0.8);
+        dirLight2.position.set(-10, -10, -10);
+        scene.add(dirLight2);
+
+        const pointLight = new THREE.PointLight(0xffffff, 1, 50);
+        pointLight.position.set(0, 0, 5);
+        scene.add(pointLight);
+
+        // --- Model Grupları ve Geometri ---
+        const fiberGroup = new THREE.Group();
+        scene.add(fiberGroup);
+
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+
+        // Malzemeler
+        const wallMaterial = new THREE.MeshStandardMaterial({
+            color: 0x8b5a2b, // Ahşap kahverengisi / lignin tonu
+            roughness: 0.4,
+            metalness: 0.2,
+            side: THREE.DoubleSide
+        });
+
+        const innerWallMaterial = new THREE.MeshStandardMaterial({
+            color: 0xa0714f,
+            roughness: 0.6,
+            side: THREE.DoubleSide
+        });
+
+        const sectionMaterial = new THREE.MeshStandardMaterial({
+            color: 0xd4a373,
+            roughness: 0.3,
+            side: THREE.DoubleSide
+        });
+
+        const moleculeMaterial = new THREE.MeshStandardMaterial({
+            color: 0x4fd1c5,
+            roughness: 0.1,
+            metalness: 0.8,
+            transparent: true,
+            opacity: 0.9
+        });
+
+        // Ksilem Lif Hücresi Oluşturma (Gelişmiş Geometri)
+        const fiberMeshes = [];
+        let isSectionOpen = false;
+
+        function createFiberCell(x, z, scaleY, idTag) {
+            const group = new THREE.Group();
+            
+            // Hücre dış gövdesi (İkincil Çeper - Çokgen prizma / fusiform uçlu)
+            const height = 8 * scaleY;
+            const radius = 0.6;
+            
+            // Detaylı tüp şekli için Lathe veya Extrude yerine özelleştirilmiş silindir/prizma
+            const geometry = new THREE.CylinderGeometry(radius, radius, height, 6, 16);
+            // Uçları sivrileştirme simülasyonu (vertex manipülasyonu)
+            const posAttr = geometry.attributes.position;
+            for(let i=0; i<posAttr.count; i++) {
+                let y = posAttr.getY(i);
+                let factor = 1 - Math.pow(Math.abs(y)/(height/2), 4) * 0.4;
+                if(Math.abs(y) > height*0.3) {
+                    posAttr.setX(i, posAttr.getX(i) * Math.max(0.2, (height/2 - Math.abs(y))/(height*0.2)));
+                    posAttr.setZ(i, posAttr.getZ(i) * Math.max(0.2, (height/2 - Math.abs(y))/(height*0.2)));
+                }
+            }
+            geometry.computeVertexNormals();
+
+            const mesh = new THREE.Mesh(geometry, wallMaterial);
+            mesh.userData = { id: 'secondary_wall', parentGroup: group };
+            group.add(mesh);
+            fiberMeshes.push(mesh);
+
+            // Lümen (İç boşluk)
+            const lumenGeo = new THREE.CylinderGeometry(radius * 0.4, radius * 0.4, height * 0.95, 6, 8);
+            const lumenMesh = new THREE.Mesh(lumenGeo, innerWallMaterial);
+            lumenMesh.userData = { id: 'lumen', parentGroup: group };
+            group.add(lumenMesh);
+            fiberMeshes.push(lumenMesh);
+
+            // Basık Porlar (Pitler) - Çeper üzerinde küçük çukurlar
+            const pitGeo = new THREE.SphereGeometry(0.1, 8, 8);
+            for(let i=0; i<6; i++) {
+                const pit = new THREE.Mesh(pitGeo, sectionMaterial);
+                let angle = (i / 6) * Math.PI * 2;
+                pit.position.set(Math.cos(angle)*0.55, (i*1.0) - 2.5, Math.sin(angle)*0.55);
+                pit.userData = { id: 'pit', parentGroup: group };
+                group.add(pit);
+                fiberMeshes.push(pit);
+            }
+
+            group.position.set(x, 0, z);
+            fiberGroup.add(group);
+        }
+
+        // Hücre Kümesi (3x3 doku yapısı)
+        const spacing = 1.1;
+        for(let x=-1; x<=1; x++) {
+            for(let z=-1; z<=1; z++) {
+                let hScale = 1 + (Math.sin(x*z)*0.1);
+                createFiberCell(x * spacing, z * spacing, hScale, 'cell');
+            }
+        }
+
+        // Su Molekülleri (Animasyon için)
+        const moleculeGroup = new THREE.Group();
+        scene.add(moleculeGroup);
+        const molGeo = new THREE.SphereGeometry(0.15, 16, 16);
+        const molecules = [];
+        
+        for(let i=0; i<25; i++) {
+            const m = new THREE.Mesh(molGeo, moleculeMaterial);
+            m.position.set(
+                (Math.random() - 0.5) * 1.5,
+                (Math.random() - 0.5) * 7,
+                (Math.random() - 0.5) * 1.5
+            );
+            m.userData = { id: 'molecule', baseY: m.position.y };
+            moleculeGroup.add(m);
+            molecules.push(m);
+            fiberMeshes.push(m);
+        }
+
+        // --- Etkileşim ve UI Mantığı ---
+        const infoBox = document.getElementById('info-box');
+        const infoTitle = document.getElementById('info-title');
+        const infoDesc = document.getElementById('info-desc');
+        const infoClose = document.getElementById('info-close');
+        const partList = document.getElementById('part-list');
+
+        function showInfo(id) {
+            if (PART_INFO[id]) {
+                infoTitle.textContent = PART_INFO[id].name;
+                infoDesc.textContent = PART_INFO[id].desc;
+                infoBox.style.display = 'block';
+            }
+        }
+
+        infoClose.addEventListener('click', () => {
+            infoBox.style.display = 'none';
+        });
+
+        document.getElementById('btn-parts').addEventListener('click', () => {
+            partList.style.display = partList.style.display === 'block' ? 'none' : 'block';
+        });
+
+        document.querySelectorAll('.part-item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                const id = e.target.getAttribute('data-id');
+                showInfo(id);
+                partList.style.display = 'none';
+            });
+        });
+
+        // Kesit Görünümü Simülasyonu
+        document.getElementById('btn-section').addEventListener('click', () => {
+            isSectionOpen = !isSectionOpen;
+            fiberGroup.rotation.y = isSectionOpen ? Math.PI / 4 : 0;
+            camera.position.set(isSectionOpen ? 4 : 0, isSectionOpen ? 2 : 0, 14);
+            controls.target.set(0, 0, 0);
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            controls.reset();
+            camera.position.set(0, 0, 14);
+            infoBox.style.display = 'none';
+            isSectionOpen = false;
+            fiberGroup.rotation.y = 0;
+        });
+
+        // Raycasting (Dokunma / Tıklama)
+        function onPointerDown(event) {
+            // UI elemanlarına tıklama kontrolü
+            if(event.target.closest('.interactive') && event.target.tagName !== 'CANVAS') return;
+
+            const rect = renderer.domElement.getBoundingClientRect();
+            mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(fiberMeshes);
+
+            if (intersects.length > 0) {
+                const hit = intersects[0].object;
+                if (hit.userData && hit.userData.id) {
+                    showInfo(hit.userData.id);
+                }
+            }
+        }
+        window.addEventListener('pointerdown', onPointerDown);
+
+        // --- Animasyon ve Mekanizma Döngüsü ---
+        let animStep = 0;
+        let isPlaying = false;
+        const animDescs = [
+            "Adım 1: Ksilem lifleri kompakt bir doku oluşturur ve kalın ikincil çeperleriyle bitkiye dik duruş sağlar.",
+            "Adım 2: Lignin birikimi sayesinde hücre duvarları sertleşir ve bükülme gerilmelerine karşı direnç kazanır.",
+            "Adım 3: Basık porlar (pitler), komşu yapılarla basınç dengelemesi ve sınırlı sıvı alışverişi yapar.",
+            "Adım 4: Lümen boşlukları ve lifler arası kılcallık, su ve minerallerin transpirasyon çekimiyle yukarı taşınmasına destek olur."
+        ];
+
+        document.getElementById('anim-play').addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            document.getElementById('anim-play').textContent = isPlaying ? 'Durdur' : 'Oynat';
+        });
+
+        document.getElementById('anim-next').addEventListener('click', () => {
+            animStep = (animStep + 1) % animDescs.length;
+            updateAnimationStep();
+        });
+
+        document.getElementById('anim-prev').addEventListener('click', () => {
+            animStep = (animStep - 1 + animDescs.length) % animDescs.length;
+            updateAnimationStep();
+        });
+
+        function updateAnimationStep() {
+            document.getElementById('anim-desc').textContent = animDescs[animStep];
+        }
+
+        let clock = new THREE.Clock();
+        function animate() {
+            requestAnimationFrame(animate);
+            
+            let delta = clock.getDelta();
+            let time = clock.getElapsedTime();
+
+            // Otomatik animasyon adımları
+            if (isPlaying && Math.floor(time * 0.5) % 5 === 0) {
+                // Zaman bazlı hafif geçişler yapılabilir
+            }
+
+            // Su moleküllerinin yukarı doğru akış simülasyonu
+            molecules.forEach((m, idx) => {
+                m.position.y += delta * 1.5;
+                if (m.position.y > 4) {
+                    m.position.y = -4;
+                }
+                // Hafif salınım
+                m.position.x += Math.sin(time * 3 + idx) * 0.005;
+            });
+
+            // Hafif modelnefes alma / salınım efekti
+            fiberGroup.rotation.y += 0.002;
+
+            controls.update();
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        // Responsive Ayarı
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+    </script>
+</body>
+</html>
