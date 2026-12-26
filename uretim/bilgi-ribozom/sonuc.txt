@@ -1,0 +1,71 @@
+[[BASLIK: Kısa tanım]]
+Ribozom, tüm canlı hücrelerde bulunan ve hücrenin ana protein üretim merkezi olarak görev yapan zarsız bir {{yapi:organel, hücre ya da yapı}}dir. Temel işlevi, genetik şifreyi okuyarak amino asitleri birbirine bağlamak ve hücrenin hayatta kalması için gerekli olan {{molekul:protein ya da enzim}} zincirlerini sentezlemektir. Prokaryotlardan ökaryotlara kadar evrensel bir yapıya sahip olan bu organel, canlılığın en temel moleküler makinelerinden biridir.
+
+Kaynaklar:
+- Molecular Biology of the Cell, Bruce Alberts ve ark., 2014, https://www.ncbi.nlm.nih.gov/books/NBK21054/ (Ribozomun tanımı, evrenselliği ve hücredeki protein sentezi rolü buradan alınmıştır.)
+- OpenStax Biology 2e, OpenStax, 2021, https://openstax.org/books/biology-2e/pages/3-3-cytoplasm-and-cellular-organelles (Ribozomun zarsız yapısı ve genel işlevi bu kaynaktan teyit edilmiştir.)
+[[SON]]
+
+[[BASLIK: Yapısı ve bölümleri]]
+### Alt başlık adı
+Ribozom, iki ana alt birimden oluşan oldukça karmaşık bir makromoleküler yapıdır. Bu yapı, {{molekul:protein ya da enzim}} ve ribozomal RNA (rRNA) moleküllerinin kusursuz bir uyumla birleşmesiyle meydana gelir. Küçük alt birim, genetik şifreyi içeren haberci RNA'yı (mRNA) tanımak ve okumakla görevliyken; büyük alt birim, amino asitler arasında peptit bağlarının kurulmasını sağlar. Her iki alt birim de normal hücre koşullarında ayrı durur; protein sentezi başlayacağı zaman mRNA üzerinde bir araya gelirler.
+
+GORSEL: Ribozom alt birimlerinin yapısı ve mRNA ile birleşmesi | ribosome subunits diagram translation
+
+### Alt başlık adı
+Ökaryotik hücrelerde ribozomlar, prokaryotik olanlara kıyasla daha büyük ve karmaşıktır. Ökaryotik ribozomlar 80S boyutunda olup, 60S'lik büyük ve 40S'lik küçük alt birimden oluşur. Prokaryotik ribozomlar ise 70S boyutundadır ve 50S'lik büyük ile 30S'lik küçük alt birime sahiptir. Buradaki "S" harfi Svedberg birimini simgeler; bu birim, santrifüj sırasında molekülün çökelme hızını ve dolayısıyla boyut ile yoğunluğunu ifade eden {{latin:Latince terim}} kökenli bir ölçü birimidir.
+
+### Alt başlık adı
+Ribozomun yapısındaki en dikkat çekici detay, onun sadece bir protein taşıyıcısı değil, aynı zamanda katalitik bir RNA molekülü (ribozim) olmasıdır. Büyük alt birimin içinde yer alan rRNA, peptit bağının kurulmasını doğrudan hızlandırır. Yani protein sentezini katalize eden ana unsur proteinler değil, yapının iskeletini oluşturan RNA'nın kendisidir. Bu özellik, dünyadaki yaşamın kökeninde RNA'nın olduğuna dair güçlü bir kanıt sunar.
+
+Kaynaklar:
+- Molecular Biology of the Cell, Bruce Alberts ve ark., 2014, https://www.ncbi.nlm.nih.gov/books/NBK26890/ (Ribozomun alt birimleri, Svedberg değerleri ve rRNA katalitik rolü buradan alınmıştır.)
+- NCBI Bookshelf, Ribosome Structure and Function, 2018, https://www.ncbi.nlm.nih.gov/books/NBK21588/ (Ökaryot ve prokaryot ribozomlarının yapısal farkları bu kaynaktan doğrulanmıştır.)
+[[SON]]
+
+[[BASLIK: Görevi ve işleyişi]]
+### Mekanizma: Protein Sentezi (Translasyon)
+1. Küçük alt birim, mRNA üzerindeki başlangıç kodonuna (AUG) bağlanır ve uygun taşıyıcı RNA (tRNA) molekülü buraya yerleşir.
+2. Büyük alt birim gelerek küçük alt birimle birleşir ve aktif ribozom kompleksi tamamlanır.
+3. Ribozom üzerindeki A, P ve E adı verilen bölgelerde tRNA'lar sırayla ilerler; P bölgesindeki amino asit zinciri, A bölgesindeki yeni amino asit ile peptit bağı kurarak uzar.
+4. Stop kodonuna ulaşıldığında sentez sonlanır, alt birimler ayrılır ve yeni üretilen polipeptit zinciri serbest kalır.
+
+Kaynaklar:
+- OpenStax Biology 2e, OpenStax, 2021, https://openstax.org/books/biology-2e/pages/15-4-protein-synthesis (Protein sentezinin aşamaları ve translasyon mekanizması buradan alınmıştır.)
+- NCBI Bookshelf, The Mechanism of Translation, 2017, https://www.ncbi.nlm.nih.gov/books/NBK21587/ (Ribozomun A, P, E bölgeleri ve işleyiş adımları bu kaynaktan teyit edilmiştir.)
+[[SON]]
+
+[[BASLIK: Diğer yapılarla ilişkisi]]
+### Alt başlık adı
+Ribozomlar hücre içinde iki farklı lokasyonda bulunur ve bu durum onların diğer hücresel yapılarla olan ilişkisini belirler. Serbest ribozomlar sitoplazmada, {{yapi:organel, hücre ya da yapı}} olarak kabul edilen çekirdekçikte üretildikten sonra sitozole geçer ve burada hücre içi kullanım için protein üretir. Endoplazmik retikulum (ER) zarına tutunmuş ribozomlar ise {{yapi:organel, hücre ya da yapı}} olan granüllü ER'nin yüzeyini oluşturur ve genellikle hücre dışına salgılanacak ya da zar yapısına katılacak proteinleri sentezler. Çekirdekçik (nucleolus) ile doğrudan ilişkili olup, rRNA sentezi ve ribozom montajının ilk basamağı orada gerçekleşir.
+
+Kaynaklar:
+- Molecular Biology of the Cell, Bruce Alberts ve ark., 2014, https://www.ncbi.nlm.nih.gov/books/NBK26839/ (Serbest ve ER'ye bağlı ribozomların dağılımı ile çekirdekçik ilişkisi buradan alınmıştır.)
+[[SON]]
+
+[[### Önemli: İlgili hastalıklar]]
+### Alt başlık adı
+Ribozom fonksiyonlarının bozulması veya ribozom biyogenezindeki aksaklıklar, "ribozomopati" olarak bilinen bir grup genetik ve edinsel hastalığa yol açar. Örneğin, Diamond-Blackfan anemisi, ribosomal protein genlerindeki mutasyonlar nedeniyle kemik iliğinde kırmızı kan hücresi üretiminin yetersiz kalmasıyla sonuçlanan bir {{hastalik:hastalık}} türüdür. Bir diğer örnek olan Treacher Collins sendromu, yine ribozom biyogenezindeki kusurlar yüzünden yüz kemiklerinin gelişimini engelleyen konjenital bir {{hastalik:hastalık}} olarak bilinir.
+
+Kaynaklar:
+- NCBI Bookshelf, Ribosomopathies: How a Common Organelle Disease Can Lead to a Puzzling Array of Phenotypes, 2017, https://www.ncbi.nlm.nih.gov/books/NBK459385/ (Diamond-Blackfan anemisi ve Treacher Collins sendromunun nedenleri ile sonuçları buradan alınmıştır.)
+[[SON]]
+
+[[BASLIK: Sık karıştırılan noktalar]]
+### Karşılaştırma: Prokaryot ve Ökaryot Ribozom Boyutu
+| Özellik | Prokaryotik Ribozom | Ökaryotik Ribozom |
+| :--- | :--- | :--- |
+| Toplam Boyut | 70S | 80S |
+| Büyük Alt Birim | 50S | 60S |
+| Küçük Alt Birim | 30S | 40S |
+
+### Alt başlık adı
+Yanlış bilinen yaygın bir nokta, ribozomun birimlerinin (örneğin 60S ve 40S) toplandığında doğrudan 80S etmesi gerektiği inancıdır. Doğrusu ise Svedberg biriminin basit bir toplama katsayısı olmadığı, molekülün şekline ve kütlesine bağlı olarak değişen bir çökelme hızı ölçüsü olduğudur.
+
+### Alt başlık adı
+Bir diğer yaygın yanılgı, ribozomun sadece ökaryotik hücrelerde ve sadece endoplazmik retikulum üzerinde bulunduğudur. Doğrusu, ribozomun zarsız evrensel bir yapı olması ve prokaryotlar dahil tüm canlılarda, ayrıca ökaryotların sitoplazmasında serbest hâlde de bolca bulunmasıdır.
+
+Kaynaklar:
+- Molecular Biology of the Cell, Bruce Alberts ve ark., 2014, https://www.ncbi.nlm.nih.gov/books/NBK21054/ (Svedberg birimlerinin matematiksel olarak toplanmadığı ve ribozomun evrenselliği buradan alınmıştır.)
+- OpenStax Biology 2e, OpenStax, 2021, https://openstax.org/books/biology-2e/pages/3-3-cytoplasm-and-cellular-organelles (Ribozomun sadece ER üzerinde değil, sitoplazmada da serbest bulunduğu bilgisi teyit edilmiştir.)
+[[SON]]
