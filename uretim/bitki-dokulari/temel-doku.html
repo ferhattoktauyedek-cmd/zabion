@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temel Doku (Parenkima, Kolenkima, Sklerenkima)</title>
+    <style>
+        :root {
+            --bg: #021014;
+            --panel-bg: rgba(2, 16, 20, 0.85);
+            --accent: #4fd1c5;
+            --accent-hover: #319795;
+            --text: #e2e8f0;
+            --text-dim: #a0aec0;
+            --danger: #e53e3e;
+            --font: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: var(--font);
+            overflow: hidden;
+            width: 100vw;
+            height: 380px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        #canvas-container {
+            width: 100%;
+            height: 380px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+        header {
+            position: absolute;
+            top: 8px;
+            left: 12px;
+            z-index: 10;
+            pointer-events: none;
+        }
+        h1 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+        }
+        .disclaimer {
+            font-size: 0.65rem;
+            color: var(--text-dim);
+            text-shadow: 0 1px 2px rgba(0,0,0,0.8);
+        }
+        .ui-panel {
+            position: absolute;
+            background: var(--panel-bg);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(79, 209, 197, 0.2);
+            border-radius: 8px;
+            z-index: 10;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+        #controls-top {
+            top: 8px;
+            right: 12px;
+            display: flex;
+            gap: 6px;
+            padding: 4px;
+        }
+        button {
+            background: rgba(79, 209, 197, 0.1);
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.75rem;
+            font-weight: 600;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        button:hover {
+            background: var(--accent);
+            color: var(--bg);
+        }
+        #sidebar {
+            top: 48px;
+            right: 12px;
+            width: 180px;
+            max-height: 200px;
+            overflow-y: auto;
+            padding: 8px;
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+        }
+        #sidebar.active { display: flex; }
+        .part-item {
+            padding: 4px 6px;
+            font-size: 0.7rem;
+            background: rgba(255,255,255,0.03);
+            border-radius: 4px;
+            cursor: pointer;
+            border-left: 2px solid transparent;
+            transition: all 0.2s;
+        }
+        .part-item:hover, .part-item.active {
+            background: rgba(79, 209, 197, 0.15);
+            border-left-color: var(--accent);
+            color: var(--accent);
+        }
+        #info-box {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            max-height: 95px;
+            background: linear-gradient(to top, rgba(2, 16, 20, 0.95), rgba(2, 16, 20, 0.85));
+            border-top: 1px solid rgba(79, 209, 197, 0.3);
+            padding: 10px 15px;
+            z-index: 20;
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            backdrop-filter: blur(10px);
+        }
+        #info-box.active { display: flex; }
+        .info-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .info-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+        .close-btn {
+            background: none;
+            border: none;
+            color: var(--text-dim);
+            cursor: pointer;
+            font-size: 1rem;
+            padding: 0 4px;
+        }
+        .close-btn:hover { color: var(--danger); background: none; }
+        .info-desc {
+            font-size: 0.75rem;
+            color: var(--text);
+            line-height: 1.3;
+        }
+        #anim-panel {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 6px;
+            padding: 4px 8px;
+            background: var(--panel-bg);
+            border: 1px solid rgba(79, 209, 197, 0.2);
+            border-radius: 20px;
+            z-index: 10;
+            align-items: center;
+            backdrop-filter: blur(8px);
+        }
+        .anim-step-text {
+            font-size: 0.7rem;
+            color: var(--accent);
+            padding: 0 6px;
+            max-width: 220px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            text-align: center;
+        }
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: rgba(0,0,0,0.1); }
+        ::-webkit-scrollbar-thumb { background: rgba(79, 209, 197, 0.3); border-radius: 2px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Temel Doku (Parenkima, Kolenkima, Sklerenkima)</h1>
+        <div class="disclaimer">Temsilî model, ölçekli değil</div>
+    </header>
+
+    <div id="canvas-container"></div>
+
+    <div id="controls-top" class="ui-panel" style="position:absolute;">
+        <button id="btn-sidebar">Parçalar</button>
+        <button id="btn-section">Kesit Aç/Kapat</button>
+        <button id="btn-labels">Etiketler</button>
+        <button id="btn-reset">Sıfırla</button>
+    </div>
+
+    <div id="sidebar" class="ui-panel">
+        <div class="part-item" data-id="parenchyma">Parenkima Hücresi (Özümleme/Depo)</div>
+        <div class="part-item" data-id="chloroplast">Kloroplast (Fotosentez)</div>
+        <div class="part-item" data-id="collenchyma">Kolenkima Hücresi (Köşesel Kalınlaşma)</div>
+        <div class="part-item" data-id="pectin">Pektin Birikimi (Esnek Destek)</div>
+        <div class="part-item" data-id="sclerenchyma">Sklerenkima Hücresi (Lif/Sereid)</div>
+        <div class="part-item" data-id="lignin">Ligninleşmiş Sekonder Çeper</div>
+    </div>
+
+    <div id="anim-panel">
+        <button id="anim-prev">◀</button>
+        <button id="anim-toggle">Oynat</button>
+        <button id="anim-next">▶</button>
+        <div class="anim-step-text" id="anim-text">Adım 1: Parenkimada Fotosentez</div>
+    </div>
+
+    <div id="info-box">
+        <div class="info-header">
+            <span class="info-title" id="info-title">Başlık</span>
+            <button class="close-btn" id="info-close">✕</button>
+        </div>
+        <div class="info-desc" id="info-desc">Açıklama metni burada yer alacak.</div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // --- DATA & INFO ---
+        const partInfo = {
+            parenchyma: {
+                name: "Parenkima Hücresi",
+                desc: "Bitkinin temel dolgu dokusudur. İnce çeperli, canlı ve bol sitoplazmalıdır; fotosentez, depolama ve salgılama yapar."
+            },
+            chloroplast: {
+                name: "Kloroplast",
+                desc: "Parenkima hücrelerinde (özellikle palizat ve sünger parankiması) bulunur, ışık enerjisini kimyasal enerjiye çevirir."
+            },
+            collenchyma: {
+                name: "Kolenkima Hücresi",
+                desc: "Canlı mekanik dokudur. Köşelerinde selüloz ve pektin birikimi ile kalınlaşmıştır; genç organlara esnek destek sağlar."
+            },
+            pectin: {
+                name: "Pektin ve Selüloz Birikimi",
+                desc: "Kolenkima çeperlerinin köşelerini güçlendirerek hem direnç hem de büyüme esnekliği kazandıran zengin matriks."
+            },
+            sclerenchyma: {
+                name: "Sklerenkima Hücresi",
+                desc: "Olgunlaşınca ölen, kalın ve ligninleşmiş (odunlaşmış) ikincil çeperlere sahip cansız sert destek doku elemanıdır."
+            },
+            lignin: {
+                name: "Ligninleşmiş Sekonder Çeper",
+                desc: "Hücre çeperine sertlik, mukavemet ve su geçirmezlik kazandıran karmaşık polimer yapı."
+            }
+        };
+
+        // --- SCENE SETUP ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0x021014, 0.03);
+
+        const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 1000);
+        camera.position.set(0, 5, 18);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        container.appendChild(renderer.domElement);
+
+        // --- LIGHTING ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 1.2);
+        dirLight1.position.set(10, 20, 15);
+        dirLight1.castShadow = true;
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x3182ce, 0.8);
+        dirLight2.position.set(-10, -10, -10);
+        scene.add(dirLight2);
+
+        const pointLight = new THREE.PointLight(0x63b3ed, 1, 20);
+        pointLight.position.set(0, 0, 5);
+        scene.add(pointLight);
+
+        // --- CONTROLS (ORBIT SIMULATION) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+        let targetRotation = { x: 0.3, y: 0.5 };
+        const groupRoot = new THREE.Group();
+        scene.add(groupRoot);
+
+        window.addEventListener('mousedown', e => {
+            if(e.target.closest('.ui-panel') || e.target.closest('#info-box') || e.target.closest('header')) return;
+            isDragging = true;
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        window.addEventListener('mousemove', e => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+            targetRotation.y += deltaX * 0.008;
+            targetRotation.x += deltaY * 0.008;
+            targetRotation.x = Math.max(-Math.PI/2.2, Math.min(Math.PI/2.2, targetRotation.x));
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        window.addEventListener('mouseup', () => isDragging = false);
+
+        // Touch support
+        window.addEventListener('touchstart', e => {
+            if(e.target.closest('.ui-panel') || e.target.closest('#info-box') || e.target.closest('header')) return;
+            if(e.touches.length === 1) {
+                isDragging = true;
+                previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+            }
+        });
+
+        window.addEventListener('touchmove', e => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const deltaX = e.touches[0].clientX - previousMousePosition.x;
+            const deltaY = e.touches[0].clientY - previousMousePosition.y;
+            targetRotation.y += deltaX * 0.008;
+            targetRotation.x += deltaY * 0.008;
+            targetRotation.x = Math.max(-Math.PI/2.2, Math.min(Math.PI/2.2, targetRotation.x));
+            previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        });
+
+        window.addEventListener('touchend', () => isDragging = false);
+
+        window.addEventListener('wheel', e => {
+            camera.position.z += e.deltaY * 0.01;
+            camera.position.z = Math.max(8, Math.min(30, camera.position.z));
+        });
+
+        // --- MODEL CREATION (ORGANIC TISSUES) ---
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        const interactiveObjects = [];
+
+        // Materials
+        const parenchimaMat = new THREE.MeshStandardMaterial({
+            color: 0x9ae6b4, roughness: 0.6, metalness: 0.1, transparent: true, opacity: 0.85, side: THREE.DoubleSide
+        });
+        const chloroMat = new THREE.MeshStandardMaterial({
+            color: 0x22c55e, roughness: 0.3, metalness: 0.2
+        });
+        const collenchimaMat = new THREE.MeshStandardMaterial({
+            color: 0xf6ad55, roughness: 0.5, metalness: 0.1, transparent: true, opacity: 0.9
+        });
+        const pectinMat = new THREE.MeshStandardMaterial({
+            color: 0xdd6b20, roughness: 0.4, metalness: 0.2
+        });
+        const sclerenchimaMat = new THREE.MeshStandardMaterial({
+            color: 0x718096, roughness: 0.4, metalness: 0.4
+        });
+        const ligninMat = new THREE.MeshStandardMaterial({
+            color: 0x4a5568, roughness: 0.3, metalness: 0.5
+        });
+
+        // Helper to create rounded hexagonal/organic cells
+        function createCellMesh(radius, height, mat, userDataKey) {
+            const shape = new THREE.Shape();
+            const sides = 6;
+            for (let i = 0; i < sides; i++) {
+                const angle = (i / sides) * Math.PI * 2;
+                // Add organic variation
+                const r = radius * (0.9 + Math.sin(i * 3) * 0.1);
+                const x = Math.cos(angle) * r;
+                const y = Math.sin(angle) * r;
+                if (i === 0) shape.moveTo(x, y);
+                else shape.lineTo(x, y);
+            }
+            shape.closePath();
+
+            const extrudeSettings = {
+                steps: 1,
+                depth: height,
+                bevelEnabled: true,
+                bevelThickness: 0.1,
+                bevelSize: 0.1,
+                bevelSegments: 3
+            };
+
+            const geom = new THREE.ExtrudeGeometry(shape, extrudeSettings);
+            geom.center();
+            const mesh = new THREE.Mesh(geom, mat.clone());
+            mesh.castShadow = true;
+            mesh.receiveShadow = true;
+            mesh.userData = { id: userDataKey };
+            interactiveObjects.push(mesh);
+            return mesh;
+        }
+
+        // --- GROUP 1: PARENCHYMA (Left side) ---
+        const parenchymaGroup = new THREE.Group();
+        parenchymaGroup.position.set(-4.5, 0, 0);
+
+        for(let i=0; i<3; i++) {
+            for(let j=0; j<3; j++) {
+                const cell = createCellMesh(1.2, 2.5, parenchimaMat, 'parenchyma');
+                cell.position.set((i-1)*2.2, (j-1)*2.6, 0);
+                // Add chloroplasts inside
+                for(let c=0; c<4; c++) {
+                    const chloro = new THREE.Mesh(new THREE.SphereGeometry(0.2, 8, 8), chloroMat);
+                    chloro.position.set((Math.random()-0.5)*1.2, (Math.random()-0.5)*1.2, (Math.random()-0.5)*1.5);
+                    chloro.userData = { id: 'chloroplast' };
+                    cell.add(chloro);
+                    interactiveObjects.push(chloro);
+                }
+                parenchymaGroup.add(cell);
+            }
+        }
+        groupRoot.add(parenchymaGroup);
+
+        // --- GROUP 2: COLLENCHYMA (Middle) ---
+        const collenchymaGroup = new THREE.Group();
+        collenchymaGroup.position.set(0, 0, 0);
+
+        for(let i=0; i<2; i++) {
+            for(let j=0; j<2; j++) {
+                const cell = createCellMesh(1.3, 2.8, collenchimaMat, 'collenchyma');
+                cell.position.set((i-0.5)*2.6, (j-0.5)*2.8, 0);
+                
+                // Thickened corners (Pectin)
+                for(let k=0; k<6; k++) {
+                    const angle = (k / 6) * Math.PI * 2;
+                    const pectin = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.25, 2.6, 6), pectinMat);
+                    pectin.position.set(Math.cos(angle)*1.0, Math.sin(angle)*1.0, 0);
+                    pectin.userData = { id: 'pectin' };
+                    cell.add(pectin);
+                    interactiveObjects.push(pectin);
+                }
+                collenchymaGroup.add(cell);
+            }
+        }
+        groupRoot.add(collenchymaGroup);
+
+        // --- GROUP 3: SCLERENCHYMA (Right side - Fibers/Sclereids) ---
+        const sclerenchymaGroup = new THREE.Group();
+        sclerenchymaGroup.position.set(4.5, 0, 0);
+
+        for(let i=0; i<3; i++) {
+            for(let j=0; j<3; j++) {
+                const cell = createCellMesh(1.0, 3.0, sclerenchimaMat, 'sclerenchyma');
+                cell.position.set((i-1)*2.0, (j-1)*2.8, 0);
+                
+                // Thick secondary wall (Lignin ring)
+                const ligninRing = new THREE.Mesh(new THREE.CylinderGeometry(0.8, 0.8, 2.9, 6), ligninMat);
+                ligninRing.userData = { id: 'lignin' };
+                cell.add(ligninRing);
+                interactiveObjects.push(ligninRing);
+
+                sclerenchymaGroup.add(cell);
+            }
+        }
+        groupRoot.add(sclerenchymaGroup);
+
+        // --- ANIMATION MOLECULES (PHOTOSYNTHESIS & TRANSPORT FLOW) ---
+        const molCount = 30;
+        const molGeo = new THREE.SphereGeometry(0.08, 8, 8);
+        const co2Mat = new THREE.MeshBasicMaterial({ color: 0x63b3ed });
+        const glucoseMat = new THREE.MeshBasicMaterial({ color: 0xf6e05e });
+        
+        const molecules = [];
+        for(let i=0; i<molCount; i++) {
+            const isGlucose = i % 2 === 0;
+            const mol = new THREE.Mesh(molGeo, isGlucose ? glucoseMat : co2Mat);
+            mol.position.set(
+                (Math.random() - 0.5) * 6 - 4.5,
+                (Math.random() - 0.5) * 4,
+                (Math.random() - 0.5) * 2
+            );
+            mol.userData = { type: isGlucose ? 'glucose' : 'co2', speed: 0.02 + Math.random()*0.02 };
+            scene.add(mol);
+            molecules.push(mol);
+        }
+
+        // --- INTERACTION & UI LOGIC ---
+        let activeId = null;
+        let sectionOpen = false;
+        let labelsVisible = true;
+
+        const infoBox = document.getElementById('info-box');
+        const infoTitle = document.getElementById('info-title');
+        const infoDesc = document.getElementById('info-desc');
+        const infoClose = document.getElementById('info-close');
+        const sidebar = document.getElementById('sidebar');
+
+        function showInfo(id) {
+            const data = partInfo[id];
+            if (!data) return;
+            activeId = id;
+            infoTitle.textContent = data.name;
+            infoDesc.textContent = data.desc;
+            infoBox.classList.add('active');
+
+            // Highlight in sidebar
+            document.querySelectorAll('.part-item').forEach(el => {
+                if(el.getAttribute('data-id') === id) el.classList.add('active');
+                else el.classList.remove('active');
+            });
+        }
+
+        function hideInfo() {
+            activeId = null;
+            infoBox.classList.remove('active');
+            document.querySelectorAll('.part-item').forEach(el => el.classList.remove('active'));
+        }
+
+        infoClose.addEventListener('click', hideInfo);
+
+        // Raycasting click selection
+        const mouseVector = new THREE.Vector2();
+        window.addEventListener('click', e => {
+            if(e.target.closest('.ui-panel') || e.target.closest('#info-box') || e.target.closest('header')) return;
+            
+            mouseVector.x = (e.clientX / window.innerWidth) * 2 - 1;
+            mouseVector.y = -(e.clientY / window.innerHeight) * 2 + 1;
+            
+            raycaster.setFromCamera(mouseVector, camera);
+            const intersects = raycaster.intersectObjects(interactiveObjects);
+            
+            if(intersects.length > 0) {
+                const hitId = intersects[0].object.userData.id;
+                if(hitId) showInfo(hitId);
+            }
+        });
+
+        // Sidebar interactions
+        document.getElementById('btn-sidebar').addEventListener('click', () => {
+            sidebar.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.part-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const id = item.getAttribute('data-id');
+                showInfo(id);
+            });
+        });
+
+        // Section Cut Toggle
+        document.getElementById('btn-section').addEventListener('click', () => {
+            sectionOpen = !sectionOpen;
+            groupRoot.position.x = sectionOpen ? 0.5 : 0;
+            // Simple visual scaling or shifting to show internal chambers
+            parenchymaGroup.scale.x = sectionOpen ? 0.8 : 1.0;
+        });
+
+        // Labels Toggle (Simulated via opacity pulse)
+        document.getElementById('btn-labels').addEventListener('click', () => {
+            labelsVisible = !labelsVisible;
+            interactiveObjects.forEach(obj => {
+                if(obj.material && obj.material.opacity !== undefined) {
+                    obj.material.opacity = labelsVisible ? 0.85 : 0.4;
+                }
+            });
+        });
+
+        // Reset View
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            targetRotation.x = 0.3;
+            targetRotation.y = 0.5;
+            camera.position.set(0, 5, 18);
+            hideInfo();
+        });
+
+        // --- ANIMATION STEPS ---
+        let currentStep = 1;
+        const stepsData = [
+            { title: "Adım 1: Parenkimada Fotosentez", desc: "Parenkima hücreleri ışığı yakalar ve CO₂ kullanarak besin üretir." },
+            { title: "Adım 2: Kolenkima ile Esnek Direnç", desc: "Köşelerdeki pektin birikimi rüzgar ve büyüme stresine karşı bükülme sağlar." },
+            { title: "Adım 3: Sklerenkima ile Sertleşme", desc: "Lignin tabakaları hücreleri sertleştirerek yaşlı organlara kalıcı destek verir." }
+        ];
+
+        const animText = document.getElementById('anim-text');
+        
+        function updateAnimStep(step) {
+            currentStep = step;
+            if(currentStep > 3) currentStep = 1;
+            if(currentStep < 1) currentStep = 3;
+            animText.textContent = stepsData[currentStep-1].title;
+        }
+
+        document.getElementById('anim-next').addEventListener('click', () => updateAnimStep(currentStep + 1));
+        document.getElementById('anim-prev').addEventListener('click', () => updateAnimStep(currentStep - 1));
+        
+        let isPlaying = false;
+        let animInterval = null;
+        const animToggleBtn = document.getElementById('anim-toggle');
+
+        animToggleBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            animToggleBtn.textContent = isPlaying ? "Durdur" : "Oynat";
+            if(isPlaying) {
+                animInterval = setInterval(() => {
+                    updateAnimStep(currentStep + 1);
+                }, 3000);
+            } else {
+                clearInterval(animInterval);
+            }
+        });
+
+        // --- RENDER LOOP ---
+        const clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            const delta = clock.getDelta();
+            const time = clock.getElapsedTime();
+
+            // Smooth rotation interpolation
+            groupRoot.rotation.y += (targetRotation.y - groupRoot.rotation.y) * 0.05;
+            groupRoot.rotation.x += (targetRotation.x - groupRoot.rotation.x) * 0.05;
+
+            // Molecule flow animation based on step
+            molecules.forEach(mol => {
+                mol.position.x += mol.userData.speed;
+                if(mol.position.x > 7) mol.position.x = -7;
+                
+                // Subtle floating motion
+                mol.position.y += Math.sin(time * 3 + mol.position.x) * 0.005;
+            });
+
+            // Gentle pulsing of parenchyma cells to show life
+            parenchymaGroup.children.forEach((cell, idx) => {
+                const scale = 1 + Math.sin(time * 2 + idx) * 0.02;
+                cell.scale.set(scale, scale, 1);
+            });
+
+            renderer.render(scene, camera);
+        }
+
+        animate();
+
+        // Responsive resize
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+    </script>
+</body>
+</html>
