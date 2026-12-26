@@ -1,0 +1,77 @@
+name: Zabion kendini gelistirme
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: zabion-gelistirme
+jobs:
+  gelistir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gemini'ye sor, denetle
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_KEY }}
+        run: |
+          cat > /tmp/g.js <<'BITTI'
+          const fs=require('fs');
+          const oku=(f,v)=>{try{return JSON.parse(fs.readFileSync(f,'utf8'))}catch(e){return v}};
+          const coz=t=>JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1));
+          async function gemini(metin){
+           const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':process.env.GEMINI_API_KEY},body:JSON.stringify({contents:[{parts:[{text:metin}]}],generationConfig:{responseMimeType:'application/json'}})});
+           if(r.status===429||r.status===503){console.log('Kota dolu ya da sunucu yoğun, sonraki turda denenecek.');process.exit(0)}
+           if(!r.ok)throw Error('Gemini hatası '+r.status);
+           return coz((await r.json()).candidates[0].content.parts.map(p=>p.text||'').join(''))}
+          (async()=>{
+           const liste=oku('bilgi/oneriler.json',[]),B=oku('bilgi/yardimci.json',{sayfalar:[],hafiza:[],red:[]});
+           const karar=new Set([...(B.sayfalar||[]).map(p=>p.id),...(B.red||[])]);
+           if(liste.filter(o=>!karar.has(o.id)).length>=10){console.log('10 öneri onay bekliyor, yeni soru sorulmadı.');return}
+           const html=fs.readFileSync('index.html','utf8');
+           const basliklar=[...new Set([...html.matchAll(/<h[1-3][^>]*>([^<$]{3,60})</g)].map(m=>m[1]))].slice(0,40);
+           const yapabildiklerim=['kaynaklı ve onaylı bilgi kutuları','gerçek fotoğraf bulup yükleme','3B model penceresi ve güncelleme','canlı sınıflandırma atlası','PubMed makaleleri','görselden sayfa tasarlayan yardımcı',...(B.sayfalar||[]).map(p=>`${p.ad} (id: ${p.id}): ${p.aciklama||''}`)];
+           const kisalt=(t,n)=>t.replace(/data:[^"'`)\s]{200,}/g,'data:…').replace(/[A-Za-z0-9+\/=]{500,}/g,'…').slice(0,n);
+           const motorKodu=(()=>{try{return fs.readFileSync('.github/workflows/zabion-gelistir.yml','utf8')}catch(e){return ''}})();
+           const ozellikKodu=(B.sayfalar||[]).filter(p=>p.kod).map(p=>`<!-- ${p.id}: ${p.ad} -->\n${p.kod}`).join('\n');
+           const o=await gemini(`Ben Zabion'um, Türkçe bir dijital biyoloji müzesinin motoruyum. ŞU AN ŞUNLARI YAPABİLİYORUM:
+          - ${yapabildiklerim.join('\n- ')}
+          Sayfa başlıklarım: ${basliklar.join(', ')}
+          Daha önce önerdiklerin (tekrarlama): ${liste.map(x=>x.ad).join(', ')||'-'}
+          Kullanıcımın kararları: ${(B.hafiza||[]).slice(-12).map(h=>`[${h.sonuc}] ${h.istek}`).join('; ')||'-'}
+          SİTEMİN KODU (kısaltılmış):
+          ${kisalt(html,180000)}
+          MOTORUMUN KODU:
+          ${kisalt(motorKodu,12000)}
+          ÖĞRENDİĞİM (onaylanmış) İŞLEVLERİN KODU:
+          ${kisalt(ozellikKodu,60000)}
+          SORU: Bu sistemin olmazsa olmazları nelerdir ve nasıl olmalı? En önemli eksikten başla, öğrendiğim işlevleri kullanıp birleştir. TEK bir adım öğret: onaylanmış bir işlevimi geliştir ya da yeni bir işlev kazandır.
+          Kendi başına çalışan tek bir HTML sayfası olsun (satır içi CSS ve JS; dış bağlantı, ağ isteği, depolama yok; telefona uygun; koyu tema). Onaylanmış bir işlevi geliştiriyorsan "yerine" alanına id'sini yaz ve eski yaptıklarını koru.
+          Yalnızca JSON ver: {"yerine":"","ad":"kısa ad","aciklama":"ne işe yarar","kod":"<!doctype html>..."}`);
+           if(!o.ad||!o.kod||o.kod.length>60000){console.log('Eksik cevap, atlandı.');return}
+           try{for(const m of o.kod.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi))new Function(m[1])}catch(e){console.log('Sözdizimi hatası, atlandı: '+e.message);return}
+           const d=await gemini(`Aşağıdaki sayfayı denetle: kod hatası, çalışmayan düğme, yanlış biyoloji bilgisi, dış bağlantı ya da veri gönderme var mı? Emin değilsen onaylama.
+          Yalnızca JSON ver: {"uygun":true|false,"neden":""}\n\n${o.kod}`);
+           if(d.uygun!==true){console.log('Denetimden geçmedi: '+d.neden);return}
+           const id='oz-'+Date.now();
+           fs.mkdirSync('bilgi',{recursive:true});
+           fs.writeFileSync('bilgi/oneriler.json',JSON.stringify([...liste,{id,yerine:String(o.yerine||''),ad:String(o.ad).slice(0,60),aciklama:String(o.aciklama||'').slice(0,300),kod:o.kod,tarih:new Date().toISOString()}].slice(-40)));
+           fs.writeFileSync('/tmp/bildirim.txt',`${o.ad}\n\n${o.aciklama}\n\nSitede Yardımcı Zabion > Gelen özellikler kısmından dene ve onayla.`);
+          })();
+          BITTI
+          node /tmp/g.js
+      - name: Kaydet ve bildir
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NTFY_KONU: ${{ secrets.NTFY_KONU }}
+        run: |
+          [ -f /tmp/bildirim.txt ] || exit 0
+          git config user.name "zabion-motor"
+          git config user.email "actions@users.noreply.github.com"
+          git add bilgi/oneriler.json
+          git commit -m "Yeni ozellik onerisi"
+          git pull --rebase
+          git push
+          gh issue create --title "Yeni özellik: $(head -n1 /tmp/bildirim.txt)" --body-file /tmp/bildirim.txt
+          [ -z "$NTFY_KONU" ] || curl -s -d "Zabion yeni özellik: $(head -n1 /tmp/bildirim.txt)" "https://ntfy.sh/$NTFY_KONU"
