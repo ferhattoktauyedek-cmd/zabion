@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yalancı Çok Katlı Silli Prizmatik Epitel</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+        body {
+            background-color: #021014;
+            color: #e2f8f8;
+            font-family: system-ui, -apple-system, sans-serif;
+            overflow: hidden;
+            width: 100vw;
+            height: 380px;
+            position: relative;
+        }
+        #canvas-container {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        .ui-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 8px;
+            z-index: 10;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            pointer-events: auto;
+            background: rgba(2, 16, 20, 0.85);
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: 1px solid rgba(79, 209, 197, 0.3);
+        }
+        h1 { font-size: 13px; color: #4fd1c5; font-weight: 600; }
+        .btn-group { display: flex; gap: 5px; }
+        button {
+            background: #092c35;
+            color: #4fd1c5;
+            border: 1px solid #4fd1c5;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        button:hover { background: #4fd1c5; color: #021014; }
+        
+        /* Animasyon Kontrolleri */
+        .anim-controls {
+            position: absolute;
+            bottom: 45px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 4px;
+            background: rgba(2, 16, 20, 0.9);
+            padding: 4px 8px;
+            border-radius: 20px;
+            border: 1px solid rgba(79, 209, 197, 0.4);
+            pointer-events: auto;
+            align-items: center;
+        }
+        .anim-step-desc {
+            font-size: 10px;
+            color: #a0aec0;
+            max-width: 180px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-left: 5px;
+        }
+
+        /* Bilgi Kutusu */
+        .info-box {
+            position: absolute;
+            bottom: 4px;
+            left: 8px;
+            right: 8px;
+            max-height: 25vh;
+            background: rgba(2, 16, 20, 0.95);
+            border: 1px solid #4fd1c5;
+            border-radius: 6px;
+            padding: 8px;
+            pointer-events: auto;
+            display: none;
+            z-index: 20;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .info-box h3 { font-size: 12px; color: #4fd1c5; margin-bottom: 3px; display: flex; justify-content: space-between; align-items: center; }
+        .info-box p { font-size: 11px; color: #cbd5e0; line-height: 1.3; }
+        .close-btn { background: none; border: none; color: #4fd1c5; font-size: 14px; cursor: pointer; padding: 0 4px; }
+
+        /* Parça Listesi Çekmecesi */
+        .sidebar {
+            position: absolute;
+            top: 45px;
+            right: 8px;
+            width: 140px;
+            background: rgba(2, 16, 20, 0.95);
+            border: 1px solid rgba(79, 209, 197, 0.4);
+            border-radius: 6px;
+            padding: 6px;
+            pointer-events: auto;
+            display: none;
+            max-height: 220px;
+            overflow-y: auto;
+            z-index: 15;
+        }
+        .sidebar.active { display: block; }
+        .part-item {
+            font-size: 10px;
+            padding: 4px 6px;
+            margin-bottom: 2px;
+            background: rgba(79, 209, 197, 0.1);
+            border-radius: 3px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .part-item:hover { background: rgba(79, 209, 197, 0.3); }
+
+        footer {
+            text-align: center;
+            font-size: 9px;
+            color: #718096;
+            pointer-events: auto;
+            background: rgba(2, 16, 20, 0.7);
+            padding: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+    <div class="ui-overlay">
+        <header>
+            <h1>Yalancı Çok Katlı Silli Prizmatik Epitel</h1>
+            <div class="btn-group">
+                <button id="toggle-list">Parçalar</button>
+                <button id="toggle-labels">Etiketler</button>
+                <button id="reset-view">Sıfırla</button>
+            </div>
+        </header>
+
+        <div class="sidebar" id="part-sidebar">
+            <div class="part-item" data-id="silia">Siller (Kirmsiler)</div>
+            <div class="part-item" data-id="goblet">Goblet (Kadeh) Hücresi</div>
+            <div class="part-item" data-id="prism">Prizmatik Hücreler</div>
+            <div class="part-item" data-id="basal">Bazal Hücreler</div>
+            <div class="part-item" data-id="membrane">Bazal Zarf (Membran)</div>
+            <div class="part-item" data-id="matrix">Bağ Doku (Lamina Propria)</div>
+        </div>
+
+        <div class="anim-controls">
+            <button id="btn-prev">◀</button>
+            <button id="btn-play">Oynat</button>
+            <button id="btn-next">▶</button>
+            <div class="anim-step-desc" id="step-desc">Mekanizma: Mukus salgılanması.</div>
+        </div>
+
+        <div class="info-box" id="info-box">
+            <h3><span id="info-title">Başlık</span><button class="close-btn" id="info-close">✕</button></h3>
+            <p id="info-text">Açıklama metni...</p>
+        </div>
+
+        <footer>Temsilî model, ölçekli değil</footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // --- Sahne, Kamera ve Renderer ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0x021014, 0.05);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 2, 14);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        container.appendChild(renderer.domElement);
+
+        // --- Işıklandırma (Üç Yönlü Yumuşak Işık) ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+        dirLight1.position.set(5, 10, 7);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x63b3ed, 0.5);
+        dirLight2.position.set(-5, -5, -5);
+        scene.add(dirLight2);
+
+        // --- Model Grupları ve Parça Tanımları ---
+        const tissueGroup = new THREE.Group();
+        scene.add(tissueGroup);
+
+        const partsData = {
+            silia: { name: "Siller (Kirmsiler)", desc: "Hücre apical yüzeyinden uzanan, mukus ve yabancı partikülleri tek yönde süpüren mikroskopik hareketli uzantılar." },
+            goblet: { name: "Goblet (Kadeh) Hücresi", desc: "Solunum yollarını nemli tutan ve tozları yakalayan mukus (sümüksü salgı) üreten müsin vesiküllü hücreler." },
+            prism: { name: "Prizmatik Hücreler", desc: "Farklı yüksekliklerde yer alan, çekirdekleri farklı seviyelerde görünen ancak tümü bazal membrana basan uzun hücreler." },
+            basal: { name: "Bazal Hücreler", desc: "Epitelin yenilenmesini (mitotik bölünme) sağlayan küçük, kök hücre karakterli kısa kübik hücreler." },
+            membrane: { name: "Bazal Zarf (Membran)", desc: "Epiteli alttaki bağ dokusundan ayıran, kollajen ve glikoproteinlerden oluşan yapısal destek katmanı." },
+            matrix: { name: "Bağ Doku (Lamina Propria)", desc: "Epitel dokuyu besleyen kan damarlarını ve bağışıklık hücrelerini barındıran gevşek bağ dokusu katmanı." }
+        };
+
+        const materials = {
+            silia: new THREE.MeshStandardMaterial({ color: 0x81e6d9, roughness: 0.3, metalness: 0.1 }),
+            goblet: new THREE.MeshStandardMaterial({ color: 0xf6ad55, roughness: 0.4, transparent: true, opacity: 0.85 }),
+            prism: new THREE.MeshStandardMaterial({ color: 0x319795, roughness: 0.5 }),
+            basal: new THREE.MeshStandardMaterial({ color: 0x2b6cb0, roughness: 0.5 }),
+            membrane: new THREE.MeshStandardMaterial({ color: 0xdd6b20, roughness: 0.2, transparent: true, opacity: 0.7 }),
+            matrix: new THREE.MeshStandardMaterial({ color: 0x1a365d, roughness: 0.8 }),
+            particle: new THREE.MeshStandardMaterial({ color: 0xf56565, roughness: 0.2 })
+        };
+
+        // --- Ayrıntılı Geometri İnşası ---
+        const interactiveObjects = [];
+
+        // 1. Bağ Doku Katmanı ve Bazal Membran
+        const baseGeo = new THREE.BoxGeometry(10, 0.8, 4);
+        const matrixMesh = new THREE.Mesh(baseGeo, materials.matrix);
+        matrixMesh.position.set(0, -1.4, 0);
+        matrixMesh.userData = { id: 'matrix' };
+        tissueGroup.add(matrixMesh);
+        interactiveObjects.push(matrixMesh);
+
+        const membGeo = new THREE.BoxGeometry(10.1, 0.15, 4.1);
+        const membMesh = new THREE.Mesh(membGeo, materials.membrane);
+        membMesh.position.set(0, -0.95, 0);
+        membMesh.userData = { id: 'membrane' };
+        tissueGroup.add(membMesh);
+        interactiveObjects.push(membMesh);
+
+        // 2. Epitel Hücreleri (Yalancı Çok Katlı Düzen)
+        const cellGroup = new THREE.Group();
+        tissueGroup.add(cellGroup);
+
+        // Rastgele ancak bilimsel yerleşimli hücre sütunları
+        const columnCount = 18;
+        const cilsArray = [];
+        
+        for (let i = 0; i < columnCount; i++) {
+            const x = (i - columnCount / 2) * 0.52 + (Math.random() - 0.5) * 0.1;
+            const isGoblet = (i % 4 === 1);
+            const height = 3.2 + Math.random() * 0.8;
+            
+            // Prizmatik/Goblet Hücre gövdesi
+            const geom = new THREE.CylinderGeometry(0.22, 0.18, height, 8);
+            geom.translate(0, height / 2, 0);
+            
+            const mat = isGoblet ? materials.goblet : materials.prism;
+            const mesh = new THREE.Mesh(geom, mat);
+            mesh.position.set(x, -0.9, (Math.random() - 0.5) * 2.5);
+            mesh.userData = { id: isGoblet ? 'goblet' : 'prism' };
+            cellGroup.add(mesh);
+            interactiveObjects.push(mesh);
+
+            // Siller (Sadece uzun hücrelerin tepesinde)
+            if (!isGoblet) {
+                for (let s = 0; s < 6; s++) {
+                    const cilGeom = new THREE.CylinderGeometry(0.015, 0.015, 0.6, 4);
+                    cilGeom.translate(0, 0.3, 0);
+                    const cilMesh = new THREE.Mesh(cilGeom, materials.silia);
+                    cilMesh.position.set(
+                        mesh.position.x + (Math.random() - 0.5) * 0.3,
+                        mesh.position.y + height,
+                        mesh.position.z + (Math.random() - 0.5) * 0.3
+                    );
+                    cilMesh.userData = { id: 'silia', parentCell: mesh };
+                    cellGroup.add(cilMesh);
+                    interactiveObjects.push(cilMesh);
+                    cilsArray.push(cilMesh);
+                }
+            } else {
+                // Goblet salgı vezikülü üst kısım
+                const topGeom = new THREE.SphereGeometry(0.24, 8, 8);
+                const topMesh = new THREE.Mesh(topGeom, materials.goblet);
+                topMesh.position.set(mesh.position.x, mesh.position.y + height, mesh.position.z);
+                topMesh.userData = { id: 'goblet' };
+                cellGroup.add(topMesh);
+                interactiveObjects.push(topMesh);
+            }
+        }
+
+        // Kısa Bazal Hücreler (Altta kalanlar)
+        for (let i = 0; i < 12; i++) {
+            const x = (i - 6) * 0.8 + (Math.random() - 0.5) * 0.3;
+            const basalGeom = new THREE.BoxGeometry(0.4, 0.9, 0.8);
+            const basalMesh = new THREE.Mesh(basalGeom, materials.basal);
+            basalMesh.position.set(x, -0.5, (Math.random() - 0.5) * 2.0);
+            basalMesh.userData = { id: 'basal' };
+            cellGroup.add(basalMesh);
+            interactiveObjects.push(basalMesh);
+        }
+
+        // 3. Mukus Tabakası ve Toz Parçacıkları (Animasyon için)
+        const mucusGeom = new THREE.BoxGeometry(10.2, 0.3, 4.2);
+        const mucusMat = new THREE.MeshStandardMaterial({ color: 0xf6ad55, roughness: 0.1, transparent: true, opacity: 0.4 });
+        const mucusMesh = new THREE.Mesh(mucusGeom, mucusMat);
+        mucusMesh.position.set(0, 2.7, 0);
+        tissueGroup.add(mucusMesh);
+
+        // Yabancı Partiküller (Toz)
+        const particleGroup = new THREE.Group();
+        tissueGroup.add(particleGroup);
+        const particles = [];
+        for (let p = 0; p < 8; p++) {
+            const pGeom = new THREE.DodecahedronGeometry(0.12);
+            const pMesh = new THREE.Mesh(pGeom, materials.particle);
+            pMesh.position.set((Math.random() - 0.5) * 8, 3.0 + Math.random() * 0.5, (Math.random() - 0.5) * 3);
+            particleGroup.add(pMesh);
+            particles.push(pMesh);
+        }
+
+
+        // --- Etiketler (HTML Overlay Sprite benzeri) ---
+        let labelsVisible = true;
+        const labels = {};
+        
+        function createLabel(text, pos) {
+            const div = document.createElement('div');
+            div.style.position = 'absolute';
+            div.style.background = 'rgba(2, 16, 20, 0.8)';
+            div.style.border = '1px solid #4fd1c5';
+            div.style.color = '#4fd1c5';
+            div.style.padding = '2px 5px';
+            div.style.fontSize = '9px';
+            div.style.borderRadius = '3px';
+            div.style.pointerEvents = 'none';
+            div.style.transform = 'translate(-50%, -50%)';
+            div.textContent = text;
+            document.body.appendChild(div);
+            return { element: div, position: pos };
+        }
+
+        const labelData = [
+            { text: "Siller", pos: new THREE.Vector3(0, 3.3, 0) },
+            { text: "Goblet Hücresi", pos: new THREE.Vector3(-1.5, 1.5, 0) },
+            { text: "Prizmatik Hücre", pos: new THREE.Vector3(1.5, 1.0, 0) },
+            { text: "Bazal Hücre", pos: new THREE.Vector3(-3, -0.5, 0) },
+            { text: "Bazal Zarf", pos: new THREE.Vector3(0, -0.9, 0) }
+        ];
+
+        const createdLabels = labelData.map(l => ({ ...l, ...createLabel(l.text, l.pos) }));
+
+        function updateLabels() {
+            if (!labelsVisible) {
+                createdLabels.forEach(l => l.element.style.display = 'none');
+                return;
+            }
+            const widthHalf = container.clientWidth / 2;
+            const heightHalf = container.clientHeight / 2;
+
+            createdLabels.forEach(l => {
+                l.element.style.display = 'block';
+                const v = l.position.clone().project(camera);
+                const x = (v.x * widthHalf) + widthHalf;
+                const y = -(v.y * heightHalf) + heightHalf;
+                l.element.style.left = `${x}px`;
+                l.element.style.top = `${y}px`;
+            });
+        }
+
+
+        // --- Etkileşim ve Raycaster ---
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        let selectedObject = null;
+
+        const infoBox = document.getElementById('info-box');
+        const infoTitle = document.getElementById('info-title');
+        const infoText = document.getElementById('info-text');
+
+        function showInfo(id) {
+            const data = partsData[id];
+            if (!data) return;
+            infoTitle.textContent = data.name;
+            infoText.textContent = data.desc;
+            infoBox.style.display = 'block';
+        }
+
+        function hideInfo() {
+            infoBox.style.display = 'none';
+            if (selectedObject) {
+                selectedObject.material.emissive?.setHex(0x000000);
+                selectedObject = null;
+            }
+        }
+
+        document.getElementById('info-close').addEventListener('click', hideInfo);
+
+        function selectPartById(id) {
+            const obj = interactiveObjects.find(o => o.userData.id === id);
+            if (obj) {
+                if (selectedObject && selectedObject.material.emissive) {
+                    selectedObject.material.emissive.setHex(0x000000);
+                }
+                selectedObject = obj;
+                if (selectedObject.material.emissive) {
+                    selectedObject.material.emissive.setHex(0x336666);
+                }
+                showInfo(id);
+            }
+        }
+
+        // Tıklama Olayı
+        container.addEventListener('pointerdown', (e) => {
+            const rect = container.getBoundingClientRect();
+            mouse.x = ((e.clientX - rect.left) / container.clientWidth) * 2 - 1;
+            mouse.y = -((e.clientY - rect.top) / container.clientHeight) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(interactiveObjects);
+
+            if (intersects.length > 0) {
+                const hit = intersects[0].object;
+                const id = hit.userData.id;
+                if (id) selectPartById(id);
+            }
+        });
+
+
+        // --- Orbit / Döndürme Mekanizması ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+        let targetRotationX = 0;
+        let targetRotationY = 0;
+
+        container.addEventListener('pointerdown', (e) => { isDragging = true; previousMousePosition = { x: e.clientX, y: e.clientY }; });
+        container.addEventListener('pointerup', () => { isDragging = false; });
+        container.addEventListener('pointermove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+
+            tissueGroup.rotation.y += deltaX * 0.008;
+            targetRotationX += deltaY * 0.008;
+            targetRotationX = Math.max(-Math.PI / 4, Math.min(Math.PI / 4, targetRotationX));
+            tissueGroup.rotation.x = targetRotationX;
+
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        // Zoom (Wheel)
+        container.addEventListener('wheel', (e) => {
+            camera.position.z += e.deltaY * 0.005;
+            camera.position.z = Math.max(8, Math.min(20, camera.position.z));
+        });
+
+
+        // --- Animasyon Mekanizması (Adım Adım Çalışma) ---
+        let currentStep = 0;
+        let isPlaying = false;
+        const steps = [
+            { desc: "1. Adım: Goblet hücrelerinde mukus üretimi ve depolanması.", action: (t) => {} },
+            { desc: "2. Adım: Mukusun apical yüzeye salgılanarak koruyucu tabaka oluşturması.", action: (t) => { mucusMesh.scale.set(1 + Math.sin(t*3)*0.05, 1, 1); } },
+            { desc: "3. Adım: Sillerin koordineli (metakronal) ritmik vurş hareketleri.", action: (t) => {
+                cilsArray.forEach((c, idx) => {
+                    c.rotation.z = Math.sin(t * 8 + idx) * 0.3;
+                });
+            }},
+            { desc: "4. Adım: Yabancı toz partiküllerinin mukusla tutulup yukarı taşınması.", action: (t) => {
+                particles.forEach((p, idx) => {
+                    p.position.x += 0.02;
+                    if (p.position.x > 5) p.position.x = -5;
+                });
+            }}
+        ];
+
+        const stepDescEl = document.getElementById('step-desc');
+        const btnPlay = document.getElementById('btn-play');
+
+        function setStep(stepIndex) {
+            currentStep = stepIndex;
+            stepDescEl.textContent = steps[currentStep].desc;
+        }
+
+        document.getElementById('btn-next').addEventListener('click', () => {
+            currentStep = (currentStep + 1) % steps.length;
+            setStep(currentStep);
+        });
+
+        document.getElementById('btn-prev').addEventListener('click', () => {
+            currentStep = (currentStep - 1 + steps.length) % steps.length;
+            setStep(currentStep);
+        });
+
+        btnPlay.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            btnPlay.textContent = isPlaying ? "Durdur" : "Oynat";
+        });
+
+
+        // --- UI Kontrolleri ---
+        const sidebar = document.getElementById('part-sidebar');
+        document.getElementById('toggle-list').addEventListener('click', () => { sidebar.classList.toggle('active'); });
+        
+        document.getElementById('toggle-labels').addEventListener('click', () => {
+            labelsVisible = !labelsVisible;
+            document.getElementById('toggle-labels').style.opacity = labelsVisible ? '1' : '0.5';
+        });
+
+        document.getElementById('reset-view').addEventListener('click', () => {
+            tissueGroup.rotation.set(0, 0, 0);
+            targetRotationX = 0;
+            targetRotationY = 0;
+            camera.position.set(0, 2, 14);
+            hideInfo();
+        });
+
+        document.querySelectorAll('.part-item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                const id = e.target.getAttribute('data-id');
+                selectPartById(id);
+                sidebar.classList.remove('active');
+            });
+        });
+
+
+        // --- Ana Döngü ---
+        const clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+            const elapsedTime = clock.getElapsedTime();
+
+            if (isPlaying) {
+                steps[currentStep].action(elapsedTime);
+                // Otomatik adım ilerletme opsiyonlu
+            } else {
+                // Hafif doğal dalgalanma
+                cilsArray.forEach((c, idx) => {
+                    c.rotation.z = Math.sin(elapsedTime * 4 + idx) * 0.1;
+                });
+            }
+
+            renderer.render(scene, camera);
+            updateLabels();
+        }
+
+        animate();
+
+        // --- Responsive ---
+        window.addEventListener('resize', () => {
+            camera.aspect = container.clientWidth / container.clientHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(container.clientWidth, container.clientHeight);
+        });
+    </script>
+</body>
+</html>
