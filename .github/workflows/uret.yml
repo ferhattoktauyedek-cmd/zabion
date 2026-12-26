@@ -1,0 +1,44 @@
+name: 3B uretim
+on:
+  push:
+    paths: ['uretim/*.istek.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: uretim
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          NTFY_KONU: ${{ secrets.NTFY_KONU }}
+        run: |
+          git config user.name uretim
+          git config user.email uretim@users.noreply.github.com
+          node <<'SON'
+          const fs=require('fs'),{execSync:sh}=require('child_process');
+          const KEY=process.env.GEMINI_KEY,son_=Date.now()+5.5*3600e3,oku=f=>{try{return JSON.parse(fs.readFileSync(f,'utf8'))}catch(e){return null}};
+          const kaydet=()=>{sh('git add uretim');try{sh('git diff --cached --quiet')}catch(e){sh('git commit -qm "3B üretim" && git pull -q --rebase && git push -q')}};
+          const haber=async m=>{if(process.env.NTFY_KONU)await fetch('https://ntfy.sh/'+process.env.NTFY_KONU,{method:'POST',body:m,headers:{Click:'https://'+process.env.GITHUB_REPOSITORY.replace('/','.github.io/')+'/'}}).catch(()=>{})};
+          (async()=>{sh('git pull -q --rebase');
+          for(const f of fs.readdirSync('uretim').filter(f=>f.endsWith('.istek.json'))){
+           const k=f.slice(0,-11),is=oku('uretim/'+f),d0=oku(`uretim/${k}.durum.json`);if(!is||(d0&&d0.is===is.zaman&&d0.bitti))continue;
+           fs.mkdirSync('uretim/'+k,{recursive:true});
+           const biten=new Set(d0&&d0.is===is.zaman?d0.biten:[]);let neden=KEY?'':'GEMINI_KEY tanımlı değil';
+           const yaz=bitti=>{fs.writeFileSync(`uretim/${k}.durum.json`,JSON.stringify({is:is.zaman,toplam:is.isler.length,biten:[...biten],neden,bitti}));kaydet()};
+           for(let tur=0;KEY&&tur<20&&Date.now()<son_&&biten.size<is.isler.length;tur++){
+            for(const x of is.isler.filter(x=>!biten.has(x.ad))){
+             const model=tur%2?'gemini-flash-lite-latest':'gemini-flash-latest';
+             const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':KEY},body:JSON.stringify({contents:[{parts:[{text:x.prompt}]}]}),signal:AbortSignal.timeout(300000)}).catch(()=>null);
+             if(!r||!r.ok){neden=r?'Gemini hatası '+r.status:'bağlantı sorunu';break}
+             const m=((await r.json()).candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join(''),h=x.tur==='metin'?(/\[\[\s*SON\s*\]\]/i.test(m)?[m]:null):m.match(/(<!doctype html|<html)[\s\S]*<\/html>/i);
+             if(h){fs.writeFileSync(`uretim/${k}/${x.dosya}.${x.tur==='metin'?'txt':'html'}`,h[0]);biten.add(x.ad);yaz(false)}else neden='kod yarım geldi'}
+            if(neden.match(/ (400|401|403|404)$/))break;
+            if(biten.size<is.isler.length){yaz(false);await new Promise(ok=>setTimeout(ok,Math.min(900,60*(tur+1))*1000))}}
+           const tam=biten.size===is.isler.length;if(tam)neden='';yaz(true);
+           await haber(`${is.baslik}: ${biten.size}/${is.isler.length} sonuç hazır. ${tam?'Bitti.':'Yarıda kaldı: '+neden}`)}})();
+          SON
