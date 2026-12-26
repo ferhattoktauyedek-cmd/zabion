@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+    <title>Zygomycetes (Zigomisitler) 3B Biyoloji Modeli</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+        body {
+            background-color: #021014;
+            color: #e2e8f0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            overflow: hidden;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        header {
+            padding: 10px 16px;
+            background: rgba(2, 16, 20, 0.9);
+            border-bottom: 1px solid rgba(79, 209, 197, 0.2);
+            z-index: 10;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        h1 {
+            font-size: 1.1rem;
+            color: #4fd1c5;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        .header-btns {
+            display: flex;
+            gap: 8px;
+        }
+        #canvas-container {
+            position: relative;
+            flex: 1;
+            width: 100%;
+            height: 100%;
+            min-height: 380px;
+        }
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            touch-action: none;
+        }
+        .toolbar {
+            display: flex;
+            gap: 8px;
+            padding: 10px 16px;
+            background: rgba(2, 16, 20, 0.95);
+            border-top: 1px solid rgba(79, 209, 197, 0.2);
+            z-index: 10;
+            overflow-x: auto;
+            white-space: nowrap;
+            align-items: center;
+            justify-content: center;
+            min-height: 60px;
+        }
+        button {
+            background: #0a252c;
+            color: #4fd1c5;
+            border: 1px solid #4fd1c5;
+            padding: 8px 14px;
+            font-size: 0.85rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            min-height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 500;
+        }
+        button:hover, button.active {
+            background: #4fd1c5;
+            color: #021014;
+        }
+        .footer-note {
+            text-align: center;
+            font-size: 0.7rem;
+            color: #64748b;
+            padding: 4px;
+            background: #021014;
+        }
+        /* Bilgi Kutusu */
+        .info-card {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 500px;
+            max-height: 25vh;
+            background: rgba(4, 25, 32, 0.95);
+            border: 1px solid #4fd1c5;
+            border-radius: 8px;
+            padding: 12px 16px;
+            z-index: 20;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            display: none;
+            overflow-y: auto;
+            backdrop-filter: blur(5px);
+        }
+        .info-card.visible {
+            display: block;
+        }
+        .info-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+            border-bottom: 1px solid rgba(79, 209, 197, 0.3);
+            padding-bottom: 4px;
+        }
+        .info-title {
+            color: #4fd1c5;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+        .close-btn {
+            background: none;
+            border: none;
+            color: #4fd1c5;
+            font-size: 1.2rem;
+            cursor: pointer;
+            padding: 0 5px;
+            min-height: auto;
+        }
+        .info-body {
+            font-size: 0.85rem;
+            line-height: 1.4;
+            color: #cbd5e1;
+        }
+        /* Parça Listesi Menüsü */
+        .sidebar {
+            position: absolute;
+            top: 60px;
+            right: -280px;
+            width: 260px;
+            height: calc(100% - 120px);
+            background: rgba(2, 16, 20, 0.95);
+            border-left: 1px solid rgba(79, 209, 197, 0.3);
+            z-index: 15;
+            transition: right 0.3s ease;
+            padding: 16px;
+            overflow-y: auto;
+            backdrop-filter: blur(5px);
+        }
+        .sidebar.open {
+            right: 0;
+        }
+        .sidebar h3 {
+            color: #4fd1c5;
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(79, 209, 197, 0.2);
+            padding-bottom: 6px;
+        }
+        .part-item {
+            padding: 8px 10px;
+            margin-bottom: 6px;
+            background: #0a252c;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            border: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        .part-item:hover {
+            border-color: #4fd1c5;
+        }
+        .mechanism-box {
+            position: absolute;
+            top: 60px;
+            left: 16px;
+            background: rgba(2, 16, 20, 0.9);
+            border: 1px solid #4fd1c5;
+            border-radius: 8px;
+            padding: 10px 14px;
+            max-width: 300px;
+            z-index: 15;
+            display: none;
+            backdrop-filter: blur(5px);
+        }
+        .mechanism-box.active {
+            display: block;
+        }
+        .mechanism-title {
+            color: #4fd1c5;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 4px;
+        }
+        .mechanism-text {
+            font-size: 0.8rem;
+            color: #cbd5e1;
+        }
+    </style>
+
+    <!-- Three.js ve OrbitControls r128 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Zygomycetes (Zigomisit) Modeli</h1>
+        <div class="header-btns">
+            <button id="btn-mechanism">Mekanizma</button>
+            <button id="btn-list">Parçalar</button>
+        </div>
+    </header>
+
+    <div id="canvas-container">
+        <!-- Bilgi Kutusu -->
+        <div id="infoCard" class="info-card">
+            <div class="info-header">
+                <span id="infoTitle" class="info-title">Parça Adı</span>
+                <button class="close-btn" id="closeInfo">✕</button>
+            </div>
+            <div id="infoBody" class="info-body">Açıklama buraya gelecek.</div>
+        </div>
+
+        <!-- Mekanizma Adım Kutusu -->
+        <div id="mechanismBox" class="mechanism-box">
+            <div class="mechanism-title" id="mechTitle">Mekanizma Adımı</div>
+            <div class="mechanism-text" id="mechText">Açıklama</div>
+        </div>
+
+        <!-- Parça Listesi Yan Menü -->
+        <div id="sidebar" class="sidebar">
+            <h3>Yapısal Parçalar</h3>
+            <div id="partListContainer"></div>
+        </div>
+    </div>
+
+    <div class="toolbar">
+        <button id="btn-reset">Görünümü Sıfırla</button>
+        <button id="btn-section">Kesit Aç/Kapat</button>
+        <button id="btn-labels">Adları Gizle/Göster</button>
+        <button id="btn-play" style="display:none;">Oynat</button>
+        <button id="btn-prev" style="display:none;">Geri</button>
+        <button id="btn-next" style="display:none;">İleri</button>
+    </div>
+
+    <div class="footer-note">Temsilî model, ölçekli değil</div>
+
+    <script>
+        // --- VERİ TABANI & TANIMLAR ---
+        const fungalParts = {
+            'rhizoids': { name: 'Rizoidler (Kökimsi Hifler)', desc: 'Substansa (besin ortamına) nüfuz ederek mantarı sabitler ve sindirim enzimleriyle besin maddelerini emer.', color: 0x8b5a2b },
+            'stolons': { name: 'Stolonlar (Kollu Hifler)', desc: 'Yüzey boyunca yatay olarak ilerleyen, yeni rizoid ve sporangiyofor kümeleri oluşturan hif kollarıdır.', color: 0xa0714f },
+            'sporangiophore': { name: 'Sporangiyofor (Hava Hifi)', desc: 'Substratın yukarısına doğru dikey olarak uzanan, uçta sporangium taşıyan özel hif sapıdır.', color: 0xdcdcdc },
+            'sporangium': { name: 'Sporangium (Spor Kesesi)', desc: 'İçerisinde mitoz veya mayozla binlerce eşeysiz spor üreten küresel üreme kesesidir. Yarı saydam zarlıdır.', color: 0xff4500 },
+            'columella': { name: 'Kolumella', desc: 'Sporangium içinde sapın yukarı doğru genişlemesiyle oluşan kubbe şeklindeki merkezi yapıdır; spor olgunlaşmasında rol oynar.', color: 0xffa07a },
+            'spores': { name: 'Sporangiosporlar', desc: 'Rüzgarla veya temasla yayılıp uygun ortamda çimlenerek yeni bir miselyum oluşturan eşeysiz üreme hücreleridir.', color: 0xffd700 },
+            'zygospore': { name: 'Zigospor (Eşeyli Yapı)', desc: 'Uygun olmayan koşullarda farklı eşey tiplerindeki (+ ve -) hiflerin birleşmesiyle oluşan kalın kabuklu, dayanıklı eşeyli üreme sporesidir.', color: 0x8b0000 }
+        };
+
+        // --- SAHNE, KAMERA, RENDERER ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0x021014, 0.015);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.2;
+        renderer.outputEncoding = THREE.sRGBEncoding;
+        container.appendChild(renderer.domElement);
+
+        const controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.05;
+        controls.enablePan = false; // Şartname gereği pan kapalı
+        controls.minDistance = 5;
+        controls.maxDistance = 60;
+
+        // --- IŞIKLANDIRMA ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 1.2);
+        dirLight1.position.set(15, 25, 15);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0xffffff, 0.8);
+        dirLight2.position.set(-15, -10, -15);
+        scene.add(dirLight2);
+
+        const pointLight = new THREE.PointLight(0xffffff, 1, 30);
+        pointLight.position.set(0, 10, 0);
+        scene.add(pointLight);
+
+        // --- MODEL GRUBU VE ÜRETİMİ ---
+        const modelGroup = new THREE.Group();
+        scene.add(modelGroup);
+
+        let interactiveMeshes = [];
+        let sectionMode = false;
+        let labelsVisible = true;
+        let selectedMesh = null;
+        const originalMaterials = new Map();
+
+        // Canvas Texture Üreticileri (Gerçekçi Doku Efekti)
+        function createHyphaeTexture() {
+            const canvas = document.createElement('canvas');
+            canvas.width = 128; canvas.height = 128;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#dcdcdc';
+            ctx.fillRect(0, 0, 128, 128);
+            ctx.fillStyle = '#bebebe';
+            for(let i=0; i<20; i++) {
+                ctx.fillRect(0, Math.random()*128, 128, 2);
+            }
+            const texture = new THREE.CanvasTexture(canvas);
+            texture.wrapS = THREE.RepeatWrapping;
+            texture.wrapT = THREE.RepeatWrapping;
+            texture.repeat.set(1, 10);
+            return texture;
+        }
+
+        const hyphaeTexture = createHyphaeTexture();
+
+        // Malzeme Fabrikası
+        function createMaterial(colorHex, transparent = false, opacity = 1.0) {
+            return new THREE.MeshStandardMaterial({
+                color: colorHex,
+                roughness: 0.4,
+                metalness: 0.1,
+                bumpScale: 0.05,
+                map: hyphaeTexture,
+                transparent: transparent,
+                opacity: opacity,
+                side: THREE.DoubleSide
+            });
+        }
+
+        // --- YAPILARI OLUŞTURMA (Organik Geometriler) ---
+        
+        // 1. Zemin (Substrat / Besiyeri)
+        const subGeo = new THREE.CylinderGeometry(14, 14, 1, 32);
+        const subMat = new THREE.MeshStandardMaterial({ color: 0x112211, roughness: 0.9 });
+        const substrate = new THREE.Mesh(subGeo, subMat);
+        substrate.position.y = -2.5;
+        modelGroup.add(substrate);
+
+        // 2. Rizoidler (Kökler)
+        const rhizoidsGroup = new THREE.Group();
+        rhizoidsGroup.userData = { id: 'rhizoids' };
+        for(let i=0; i<8; i++) {
+            const curve = new THREE.CatmullRomCurve3([
+                new THREE.Vector3(0, -2, 0),
+                new THREE.Vector3((Math.random()-0.5)*4, -2.5 - Math.random()*2, (Math.random()-0.5)*4),
+                new THREE.Vector3((Math.random()-0.5)*7, -4 - Math.random()*2, (Math.random()-0.5)*7)
+            ]);
+            const tubeGeo = new THREE.TubeGeometry(curve, 20, 0.2, 8, false);
+            const mesh = new THREE.Mesh(tubeGeo, createMaterial(fungalParts.rhizoids.color));
+            rhizoidsGroup.add(mesh);
+        }
+        modelGroup.add(rhizoidsGroup);
+        interactiveMeshes.push(rhizoidsGroup);
+
+        // 3. Stolonlar (Yatay Kollar)
+        const stolonsGroup = new THREE.Group();
+        stolonsGroup.userData = { id: 'stolons' };
+        for(let i=0; i<4; i++) {
+            const angle = (i / 4) * Math.PI * 2;
+            const curve = new THREE.CatmullRomCurve3([
+                new THREE.Vector3(0, -2, 0),
+                new THREE.Vector3(Math.cos(angle)*3, -1.8, Math.sin(angle)*3),
+                new THREE.Vector3(Math.cos(angle)*6, -2, Math.sin(angle)*6)
+            ]);
+            const tubeGeo = new THREE.TubeGeometry(curve, 30, 0.25, 8, false);
+            const mesh = new THREE.Mesh(tubeGeo, createMaterial(fungalParts.stolons.color));
+            stolonsGroup.add(mesh);
+        }
+        modelGroup.add(stolonsGroup);
+        interactiveMeshes.push(stolonsGroup);
+
+        // 4. Sporangiyofor (Dikey Sap)
+        const sporangiophoreGroup = new THREE.Group();
+        sporangiophoreGroup.userData = { id: 'sporangiophore' };
+        const sphCurve = new THREE.CatmullRomCurve3([
+            new THREE.Vector3(0, -2, 0),
+            new THREE.Vector3(0.2, 2, 0),
+            new THREE.Vector3(-0.1, 5, 0.1),
+            new THREE.Vector3(0, 7.5, 0)
+        ]);
+        const sphGeo = new THREE.TubeGeometry(sphCurve, 40, 0.35, 12, false);
+        const sphMesh = new THREE.Mesh(sphGeo, createMaterial(fungalParts.sporangiophore.color));
+        sporangiophoreGroup.add(sphMesh);
+        modelGroup.add(sporangiophoreGroup);
+        interactiveMeshes.push(sporangiophoreGroup);
+
+        // 5. Sporangium (Üst Kese) ve Kolumella, Sporlar
+        const sporangiumGroup = new THREE.Group();
+        sporangiumGroup.userData = { id: 'sporangium' };
+        
+        // Dış Kese (Yarı Saydam)
+        const sporangeGeo = new THREE.SphereGeometry(1.8, 32, 32);
+        const sporangeMat = new THREE.MeshStandardMaterial({
+            color: fungalParts.sporangium.color,
+            roughness: 0.2,
+            metalness: 0.1,
+            transparent: true,
+            opacity: 0.5,
+            side: THREE.DoubleSide
+        });
+        const sporangeMesh = new THREE.Mesh(sporangeGeo, sporangeMat);
+        sporangeMesh.position.set(0, 9.2, 0);
+        sporangiumGroup.add(sporangeMesh);
+
+        // Kolumella (İç Kubbe)
+        const columellaGroup = new THREE.Group();
+        columellaGroup.userData = { id: 'columella' };
+        const colGeo = new THREE.SphereGeometry(1.0, 16, 16, 0, Math.PI * 2, 0, Math.PI * 0.7);
+        const colMesh = new THREE.Mesh(colGeo, createMaterial(fungalParts.columella.color));
+        colMesh.position.set(0, 8.2, 0);
+        columellaGroup.add(colMesh);
+        sporangiumGroup.add(columellaGroup);
+        interactiveMeshes.push(columellaGroup);
+
+        // Sporlar (Küçük Kürecikler)
+        const sporesGroup = new THREE.Group();
+        sporesGroup.userData = { id: 'spores' };
+        const sporeGeo = new THREE.SphereGeometry(0.12, 8, 8);
+        const sporeMat = new THREE.MeshStandardMaterial({ color: fungalParts.spores.color, roughness: 0.5 });
+        
+        for(let i=0; i<60; i++) {
+            const u = Math.random();
+            const v = Math.random();
+            const theta = u * 2.0 * Math.PI;
+            const phi = Math.acos(2.0 * v - 1.0);
+            const r = 1.1 + Math.random() * 0.5;
+            
+            const spore = new THREE.Mesh(sporeGeo, sporeMat);
+            spore.position.set(
+                r * Math.sin(phi) * Math.cos(theta),
+                8.8 + r * Math.sin(phi) * Math.sin(theta),
+                r * Math.cos(phi)
+            );
+            sporesGroup.add(spore);
+        }
+        sporangiumGroup.add(sporesGroup);
+        modelGroup.add(sporangiumGroup);
+        interactiveMeshes.push(sporangiumGroup);
+        interactiveMeshes.push(sporangeMesh); // Kese ayrı tıklanabilir
+
+        // 6. Zigospor (Yanda Eşeyli Üreme Yapısı)
+        const zygosporeGroup = new THREE.Group();
+        zygosporeGroup.userData = { id: 'zygospore' };
+        const zygGeo = new THREE.DodecahedronGeometry(1.2, 1);
+        const zygMat = new THREE.MeshStandardMaterial({ color: fungalParts.zygospore.color, roughness: 0.3, bumpScale: 0.1 });
+        const zygMesh = new THREE.Mesh(zygGeo, zygMat);
+        zygMesh.position.set(4, -1, 2);
+        zygosporeGroup.add(zygMesh);
+
+        // Bağlantı hifleri
+        const zCurve = new THREE.CatmullRomCurve3([
+            new THREE.Vector3(2, -2, 1),
+            new THREE.Vector3(3, -1.5, 1.5),
+            new THREE.Vector3(4, -1, 2)
+        ]);
+        const zTube = new THREE.TubeGeometry(zCurve, 15, 0.2, 8, false);
+        zygosporeGroup.add(new THREE.Mesh(zTube, createMaterial(0x8b5a2b)));
+        
+        modelGroup.add(zygosporeGroup);
+        interactiveMeshes.push(zygosporeGroup);
+
+        // --- MODELİ ORTALAMA VE BOYUTLANDIRMA ---
+        function centerAndScaleModel() {
+            const box = new THREE.Box3().setFromObject(modelGroup);
+            const center = box.getCenter(new THREE.Vector3());
+            const size = box.getSize(new THREE.Vector3());
+
+            // Modeli merkeze taşı
+            modelGroup.position.x = -center.x;
+            modelGroup.position.y = -center.y;
+            modelGroup.position.z = -center.z;
+
+            // Kamerayı boyuta göre ayarla (Ekranın %70'ini dolduracak şekilde)
+            const maxDim = Math.max(size.x, size.y, size.z);
+            const fov = camera.fov * (Math.PI / 180);
+            let cameraZ = Math.abs(maxDim / 2 / Math.tan(fov / 2)) * 2.2;
+            
+            camera.position.set(0, maxDim * 0.5, cameraZ);
+            controls.target.set(0, 0, 0);
+            controls.update();
+        }
+        centerAndScaleModel();
+
+        // --- ETKİLEŞİM VE RAYCASTER ---
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+
+        function getIntersects(event) {
+            const rect = renderer.domElement.getBoundingClientRect();
+            const clientX = event.clientX || (event.touches && event.touches[0].clientX);
+            const clientY = event.clientY || (event.touches && event.touches[0].clientY);
+            
+            mouse.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            
+            // Tüm etkileşimli nesnelerin alt elemanlarını kontrol et
+            let intersects = [];
+            for(let group of interactiveMeshes) {
+                const hits = raycaster.intersectObjects(group.children, true);
+                if(hits.length > 0) {
+                    intersects.push({ group: group, distance: hits[0].distance });
+                }
+            }
+            intersects.sort((a, b) => a.distance - b.distance);
+            return intersects;
+        }
+
+        let isDragging = false;
+        let pointerDownTime = 0;
+
+        renderer.domElement.addEventListener('pointerdown', (e) => {
+            isDragging = false;
+            pointerDownTime = Date.now();
+        });
+
+        renderer.domElement.addEventListener('pointermove', (e) => {
+            isDragging = true;
+        });
+
+        renderer.domElement.addEventListener('pointerup', (e) => {
+            if (Date.now() - pointerDownTime > 250) return; // Uzun basışları/sürüklemeleri yoksay
+
+            const hits = getIntersects(e);
+            if (hits.length > 0) {
+                const targetGroup = hits[0].group;
+                highlightPart(targetGroup.userData.id);
+            }
+        });
+
+        // --- PARÇA VURGULAMA VE BİLGİ KUTUSU ---
+        function highlightPart(id) {
+            const data = fungalParts[id];
+            if (!data) return;
+
+            // Bilgi kutusunu doldur ve aç
+            document.getElementById('infoTitle').innerText = data.name;
+            document.getElementById('infoBody').innerText = data.desc;
+            document.getElementById('infoCard').classList.add('visible');
+
+            // Görsel Vurgu (Highlight)
+            interactiveMeshes.forEach(group => {
+                group.traverse(child => {
+                    if (child.isMesh) {
+                        if (!originalMaterials.has(child)) {
+                            originalMaterials.set(child, child.material);
+                        }
+                        if (group.userData.id === id) {
+                            child.material = new THREE.MeshStandardMaterial({
+                                color: 0x4fd1c5,
+                                emissive: 0x1a5c54,
+                                roughness: 0.2
+                            });
+                        } else {
+                            child.material = new THREE.MeshStandardMaterial({
+                                color: originalMaterials.get(child).color,
+                                transparent: true,
+                                opacity: 0.2,
+                                roughness: 0.8
+                            });
+                        }
+                    }
+                });
+            });
+            selectedMesh = id;
+        }
+
+        function resetHighlight() {
+            document.getElementById('infoCard').classList.remove('visible');
+            interactiveMeshes.forEach(group => {
+                group.traverse(child => {
+                    if (child.isMesh && originalMaterials.has(child)) {
+                        child.material = originalMaterials.get(child);
+                    }
+                });
+            });
+            selectedMesh = null;
+        }
+
+        // --- ARAYÜZ VE MENÜLER ---
+        // Parça Listesini Oluştur
+        const partListContainer = document.getElementById('partListContainer');
+        for(let key in fungalParts) {
+            const div = document.createElement('div');
+            div.className = 'part-item';
+            div.innerText = fungalParts[key].name;
+            div.onclick = () => {
+                highlightPart(key);
+                document.getElementById('sidebar').classList.remove('open');
+            };
+            partListContainer.appendChild(div);
+        }
+
+        // Düğme İşlevleri
+        document.getElementById('closeInfo').onclick = resetHighlight;
+        
+        document.getElementById('btn-list').onclick = () => {
+            document.getElementById('sidebar').classList.toggle('open');
+        };
+
+        document.getElementById('btn-reset').onclick = () => {
+            resetHighlight();
+            centerAndScaleModel();
+        };
+
+        // Kesit Görünümü (Clipping Plane simülasyonu veya model ölçekleme)
+        let isSectioned = false;
+        document.getElementById('btn-section').onclick = () => {
+            isSectioned = !isSectioned;
+            modelGroup.scale.x = isSectioned ? 0.95 : 1.0;
+            // Basit bir kesit efekti için bazı parçaları yarı saydam yapma veya gizleme
+            sporangeMesh.material.opacity = isSectioned ? 0.2 : 0.5;
+            document.getElementById('btn-section').classList.toggle('active', isSectioned);
+        };
+
+        // Etiketleri Gizle / Göster (Şimdilik model detay yoğunluğunu koruma)
+        document.getElementById('btn-labels').onclick = () => {
+            labelsVisible = !labelsVisible;
+            document.getElementById('btn-labels').classList.toggle('active', !labelsVisible);
+            // Label sistemi aktif değilse bilgi kartları çalışır
+        };
+
+        // --- MEKANİZMA CANLANDIRMASI ---
+        let mechanismActive = false;
+        let mechStep = 0;
+        const mechanismSteps = [
+            { title: "Adım 1: Çimlenme", text: "Rizoidler ve stolonlar besin ortamına tutunarak hif ağını (miselyum) oluşturur." },
+            { title: "Adım 2: Hava Hifi Gelişimi", text: "Substrattan yukarıya doğru dikey sporangiyofor sapı uzanır." },
+            { title: "Adım 3: Sporangium Oluşumu", text: "Sapın ucunda şişerek sporangium (spor kesesi) ve içindeki kolumella belirginleşir." },
+            { title: "Adım 4: Spor Yayılımı", text: "Kesenin yırtılmasıyla binlerce sporangiospor rüzgarla çevreye yayılarak döngüyü tekrarlar." }
+        ];
+
+        document.getElementById('btn-mechanism').onclick = () => {
+            mechanismActive = !mechanismActive;
+            const btn = document.getElementById('btn-mechanism');
+            const mechBox = document.getElementById('mechanismBox');
+            
+            const playBtn = document.getElementById('btn-play');
+            const prevBtn = document.getElementById('btn-prev');
+            const nextBtn = document.getElementById('btn-next');
+
+            if (mechanismActive) {
+                btn.classList.add('active');
+                mechBox.classList.add('active');
+                playBtn.style.display = 'flex';
+                prevBtn.style.display = 'flex';
+                nextBtn.style.display = 'flex';
+                mechStep = 0;
+                updateMechanismStep();
+            } else {
+                btn.classList.remove('active');
+                mechBox.classList.remove('active');
+                playBtn.style.display = 'none';
+                prevBtn.style.display = 'none';
+                nextBtn.style.display = 'none';
+                resetHighlight();
+            }
+        };
+
+        function updateMechanismStep() {
+            const step = mechanismSteps[mechStep];
+            document.getElementById('mechTitle').innerText = step.title;
+            document.getElementById('mechText').innerText = step.text;
+
+            // Adımlara göre odaklanma
+            if(mechStep === 0) highlightPart('rhizoids');
+            else if(mechStep === 1) highlightPart('sporangiophore');
+            else if(mechStep === 2) highlightPart('sporangium');
+            else if(mechStep === 3) highlightPart('spores');
+        }
+
+        document.getElementById('btn-next').onclick = () => {
+            mechStep = (mechStep + 1) % mechanismSteps.length;
+            updateMechanismStep();
+        };
+
+        document.getElementById('btn-prev').onclick = () => {
+            mechStep = (mechStep - 1 + mechanismSteps.length) % mechanismSteps.length;
+            updateMechanismStep();
+        };
+
+        let isPlaying = false;
+        let playInterval = null;
+        document.getElementById('btn-play').onclick = () => {
+            isPlaying = !isPlaying;
+            const playBtn = document.getElementById('btn-play');
+            playBtn.innerText = isPlaying ? "Durdur" : "Oynat";
+            playBtn.classList.toggle('active', isPlaying);
+
+            if (isPlaying) {
+                playInterval = setInterval(() => {
+                    mechStep = (mechStep + 1) % mechanismSteps.length;
+                    updateMechanismStep();
+                }, 3000);
+            } else {
+                clearInterval(playInterval);
+            }
+        };
+
+        // --- PENCERE BOYUTLANDIRMA ---
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+
+        // --- ANİMASYON DÖNGÜSÜ ---
+        const clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            // Hafif organik salınım (Hiflerin rüzgarla hareketi)
+            const elapsedTime = clock.getElapsedTime();
+            sporangiophoreGroup.rotation.z = Math.sin(elapsedTime * 1.5) * 0.02;
+            sporangiumGroup.position.x = Math.sin(elapsedTime * 1.5) * 0.05;
+
+            controls.update();
+            renderer.render(scene, camera);
+        }
+
+        animate();
+
+    </script>
+</body>
+</html>
