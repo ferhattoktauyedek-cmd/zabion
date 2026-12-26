@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trakeit (Ksilem Borusu) 3B Modeli</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        body { background-color: #021014; color: #e2e8f0; overflow-x: hidden; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; min-height: 100vh; }
+        header { width: 100%; padding: 10px; text-align: center; background: rgba(2, 16, 20, 0.9); border-bottom: 1px solid #1e293b; z-index: 10; }
+        h1 { font-size: 1.1rem; color: #4fd1c5; margin-bottom: 2px; }
+        .subtitle { font-size: 0.75rem; color: #94a3b8; }
+        
+        #canvas-container { position: relative; width: 100%; max-width: 800px; height: 380px; background: #021014; overflow: hidden; }
+        canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+        canvas:active { cursor: grabbing; }
+
+        .ui-overlay { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; justify-content: space-between; pointer-events: none; z-index: 5; }
+        .btn-group { display: flex; gap: 6px; pointer-events: auto; flex-wrap: wrap; }
+        button { background: rgba(15, 23, 42, 0.85); border: 1px solid #4fd1c5; color: #4fd1c5; padding: 6px 10px; border-radius: 4px; font-size: 0.75rem; cursor: pointer; transition: all 0.2s; backdrop-filter: blur(4px); }
+        button:hover { background: #4fd1c5; color: #021014; }
+        button.active { background: #4fd1c5; color: #021014; font-weight: bold; }
+
+        .control-panel { position: absolute; bottom: 10px; left: 10px; right: 10px; background: rgba(15, 23, 42, 0.9); border: 1px solid #1e293b; border-radius: 6px; padding: 10px; backdrop-filter: blur(6px); z-index: 5; display: flex; flex-direction: column; gap: 8px; max-height: 120px; overflow-y: auto; }
+        .mechanism-controls { display: flex; align-items: center; justify-content: center; gap: 8px; }
+        #step-info { font-size: 0.8rem; color: #f8fafc; text-align: center; min-height: 24px; }
+
+        .sidebar { position: absolute; top: 50px; right: 10px; width: 200px; background: rgba(15, 23, 42, 0.95); border: 1px solid #1e293b; border-radius: 6px; padding: 8px; z-index: 6; transform: translateX(110%); transition: transform 0.3s ease; backdrop-filter: blur(6px); max-height: 220px; overflow-y: auto; }
+        .sidebar.open { transform: translateX(0); }
+        .sidebar h3 { font-size: 0.85rem; color: #4fd1c5; margin-bottom: 6px; border-bottom: 1px solid #1e293b; padding-bottom: 4px; }
+        .part-item { font-size: 0.75rem; padding: 4px 6px; margin-bottom: 3px; background: rgba(30, 41, 59, 0.5); border-radius: 3px; cursor: pointer; transition: background 0.2s; }
+        .part-item:hover { background: rgba(79, 209, 197, 0.2); color: #4fd1c5; }
+
+        .info-box { position: absolute; bottom: 135px; left: 10px; right: 10px; background: rgba(15, 23, 42, 0.95); border: 1px solid #4fd1c5; border-radius: 6px; padding: 10px; z-index: 10; display: none; backdrop-filter: blur(6px); }
+        .info-box h4 { font-size: 0.9rem; color: #4fd1c5; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center; }
+        .info-box p { font-size: 0.75rem; color: #cbd5e1; line-height: 1.3; }
+        .close-btn { background: none; border: none; color: #94a3b8; font-size: 1rem; cursor: pointer; padding: 0 4px; }
+        .close-btn:hover { color: #f8fafc; background: none; }
+
+        .footer-note { font-size: 0.65rem; color: #64748b; text-align: center; padding: 6px; width: 100%; background: #021014; border-top: 1px solid #0f172a; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Trakeit (Ksilem Borusu)</h1>
+        <div class="subtitle">Bitkisel İletim Doku Sistemi</div>
+    </header>
+
+    <div id="canvas-container">
+        <div class="ui-overlay">
+            <div class="btn-group">
+                <button id="btn-reset">Görünümü Sıfırla</button>
+                <button id="btn-section">Kesit Aç/Kapat</button>
+                <button id="btn-labels">Adları Gizle/Göster</button>
+            </div>
+            <div class="btn-group">
+                <button id="btn-sidebar">Parça Listesi</button>
+            </div>
+        </div>
+
+        <div class="sidebar" id="sidebar">
+            <h3>Yapısal Bileşenler</h3>
+            <div class="part-item" data-id="secondary-wall">İkincil Çeper (Lignin)</div>
+            <div class="part-item" data-id="pit-pairs">Pöröz Alanlar / Geçitler</div>
+            <div class="part-item" data-id="perforation">Uç Ufukları / Perforasyon</div>
+            <div class="part-item" data-id="lumen">İç Boşluk (Lümen)</div>
+            <div class="part-item" data-id="water-molecules">Su ve Mineral Akışı</div>
+        </div>
+
+        <div class="info-box" id="info-box">
+            <h4 id="info-title"><span>Başlık</span><button class="close-btn" id="info-close">&times;</button></h4>
+            <p id="info-desc">Açıklama metni burada yer alacaktır.</p>
+        </div>
+
+        <div class="control-panel">
+            <div id="step-info">Mekanizma Adımı 1: Su ve minerallerin köklerden trakeit içine emilimi ve başlangıç basıncı.</div>
+            <div class="mechanism-controls">
+                <button id="btn-prev">Geri</button>
+                <button id="btn-play">Oynat</button>
+                <button id="btn-next">İleri</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-note">Temsilî model, ölçekli değil</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // --- Sahne, Kamera ve Işık Kurulumu ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color('#021014');
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 0, 18);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        container.appendChild(renderer.domElement);
+
+        // Aydınlatma
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+        dirLight1.position.set(10, 20, 15);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x3b82f6, 0.5);
+        dirLight2.position.set(-10, -20, -15);
+        scene.add(dirLight2);
+
+        const pointLight = new THREE.PointLight(0xffffff, 0.5, 50);
+        pointLight.position.set(0, 0, 10);
+        scene.add(pointLight);
+
+        // --- Model Grupları ve Geometri ---
+        const tracheidGroup = new THREE.Group();
+        scene.add(tracheidGroup);
+
+        const interactiveParts = {};
+
+        // 1. İkincil Çeper (Lignin birikimli kalın çeper)
+        const wallGeometry = new THREE.CylinderGeometry(2, 2, 10, 32, 16, true);
+        const wallMaterial = new THREE.MeshStandardMaterial({
+            color: 0x854d0e,
+            roughness: 0.4,
+            metalness: 0.1,
+            side: THREE.DoubleSide,
+            transparent: true,
+            opacity: 0.85
+        });
+        const secondaryWall = new THREE.Mesh(wallGeometry, wallMaterial);
+        secondaryWall.userData = { 
+            name: "İkincil Çeper (Lignin)", 
+            desc: "Selüloz mikrofibriller üzerine biriken lignin maddesi sayesinde hücre çeperi sertleşir ve su borularının basınca karşı çökmesini engeller." 
+        };
+        tracheidGroup.add(secondaryWall);
+        interactiveParts['secondary-wall'] = secondaryWall;
+
+        // Spiral/Halkasal kalınlaşma detayları (Halkalar)
+        const ringsGroup = new THREE.Group();
+        for (let i = -4.5; i <= 4.5; i += 0.6) {
+            const ringGeo = new THREE.TorusGeometry(2.02, 0.08, 16, 32);
+            const ringMat = new THREE.MeshStandardMaterial({ color: 0xa16207, roughness: 0.3 });
+            const ring = new THREE.Mesh(ringGeo, ringMat);
+            ring.rotation.x = Math.PI / 2;
+            ring.position.y = i;
+            ringsGroup.add(ring);
+        }
+        tracheidGroup.add(ringsGroup);
+
+        // 2. Geçitler (Pits - Madde alışverişi için çepersiz ince alanlar)
+        const pitsGroup = new THREE.Group();
+        const pitMaterial = new THREE.MeshStandardMaterial({ color: 0x451a03, roughness: 0.8 });
+        for (let y = -3.5; y <= 3.5; y += 1.5) {
+            for (let angle = 0; angle < Math.PI * 2; angle += Math.PI / 2) {
+                const pitGeo = new THREE.CylinderGeometry(0.25, 0.25, 0.1, 12);
+                const pit = new THREE.Mesh(pitGeo, pitMaterial);
+                pit.rotation.z = Math.PI / 2;
+                pit.position.set(Math.cos(angle) * 1.95, y, Math.sin(angle) * 1.95);
+                pit.rotation.y = angle;
+                pitsGroup.add(pit);
+            }
+        }
+        pitsGroup.userData = { 
+            name: "Pöröz Alanlar / Geçitler", 
+            desc: "Komşu hücreler arasında su ve mineral geçişine izin veren, ikincil çeperin kalınlaşmadığı çukurluk alanlardır." 
+        };
+        tracheidGroup.add(pitsGroup);
+        interactiveParts['pit-pairs'] = pitsGroup;
+
+        // 3. Uç Ufukları / Perforasyon (Boruların birleştiği eğik uç duvarları)
+        const endsGroup = new THREE.Group();
+        const endMat = new THREE.MeshStandardMaterial({ color: 0x713f12, roughness: 0.5, side: THREE.DoubleSide });
+        
+        // Üst eğik uç
+        const topEndGeo = new THREE.ConeGeometry(2, 2, 32, 1, true);
+        const topEnd = new THREE.Mesh(topEndGeo, endMat);
+        topEnd.position.y = 5.5;
+        topEnd.rotation.x = Math.PI;
+        endsGroup.add(topEnd);
+
+        // Alt eğik uç
+        const botEndGeo = new THREE.ConeGeometry(2, 2, 32, 1, true);
+        const botEnd = new THREE.Mesh(botEndGeo, endMat);
+        botEnd.position.y = -5.5;
+        endsGroup.add(botEnd);
+
+        endsGroup.userData = { 
+            name: "Uç Ufukları / Perforasyon", 
+            desc: "Trakeit hücrelerinin uç uca eklenerek kesintisiz su iletim boruları (ksilem) oluşturmasını sağlayan bölgelerdir." 
+        };
+        tracheidGroup.add(endsGroup);
+        interactiveParts['perforation'] = endsGroup;
+
+        // 4. İç Boşluk (Lümen)
+        const lumenGeo = new THREE.CylinderGeometry(1.9, 1.9, 9.8, 32, 1, true);
+        const lumenMat = new THREE.MeshStandardMaterial({
+            color: 0x0ea5e9,
+            transparent: true,
+            opacity: 0.15,
+            side: THREE.DoubleSide
+        });
+        const lumen = new THREE.Mesh(lumenGeo, lumenMat);
+        lumen.userData = { 
+            name: "İç Boşluk (Lümen)", 
+            desc: "Olgunlaşarak sitoplazmasını ve çekirdeğini kaybeden ölü hücrenin boş kalan iç kısmıdır; suyun dirençsiz akışını sağlar." 
+        };
+        tracheidGroup.add(lumen);
+        interactiveParts['lumen'] = lumen;
+
+        // 5. Su Molekülleri ve Akış Parçacıkları (Animasyon için)
+        const waterParticlesGroup = new THREE.Group();
+        const particleGeo = new THREE.SphereGeometry(0.12, 16, 16);
+        const particleMat = new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: 0.2, emissive: 0x0284c7, emissiveIntensity: 0.5 });
+        
+        const particleCount = 40;
+        const particleData = [];
+
+        for (let i = 0; i < particleCount; i++) {
+            const mesh = new THREE.Mesh(particleGeo, particleMat);
+            const x = (Math.random() - 0.5) * 2.5;
+            const y = (Math.random() - 0.5) * 9;
+            const z = (Math.random() - 0.5) * 2.5;
+            mesh.position.set(x, y, z);
+            waterParticlesGroup.add(mesh);
+            particleData.push({ mesh, speed: 0.04 + Math.random() * 0.03, initialY: y });
+        }
+        waterParticlesGroup.userData = { 
+            name: "Su ve Mineral Akışı", 
+            desc: "Kök basıncı ve yapraklardan terleme-adezyon-kohezyon mekanizmasıyla su ve çözünmüş minerallerin yukarı doğru taşınması." 
+        };
+        tracheidGroup.add(waterParticlesGroup);
+        interactiveParts['water-molecules'] = waterParticlesGroup;
+
+
+        // --- Etkileşim ve Kontrol Mantığı (Raycasting) ---
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        let labelsVisible = true;
+        let isSectionView = false;
+
+        const infoBox = document.getElementById('info-box');
+        const infoTitle = document.getElementById('info-title').querySelector('span');
+        const infoDesc = document.getElementById('info-desc');
+        const infoClose = document.getElementById('info-close');
+
+        function showInfo(name, desc) {
+            infoTitle.textContent = name;
+            infoDesc.textContent = desc;
+            infoBox.style.display = 'block';
+        }
+
+        infoClose.addEventListener('click', () => {
+            infoBox.style.display = 'none';
+        });
+
+        window.addEventListener('click', (event) => {
+            const rect = renderer.domElement.getBoundingClientRect();
+            if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) return;
+
+            mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(tracheidGroup.children, true);
+
+            if (intersects.length > 0) {
+                let obj = intersects[0].object;
+                while (obj && obj.parent !== tracheidGroup && obj.parent !== scene) {
+                    obj = obj.parent;
+                }
+                for (let key in interactiveParts) {
+                    if (interactiveParts[key] === obj) {
+                        showInfo(obj.userData.name, obj.userData.desc);
+                        break;
+                    }
+                }
+            }
+        });
+
+        // Sidebar bağlantıları
+        document.querySelectorAll('.part-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const id = item.getAttribute('data-id');
+                const part = interactiveParts[id];
+                if (part) {
+                    showInfo(part.userData.name, part.userData.desc);
+                }
+            });
+        });
+
+
+        // --- Fare ile Döndürme ve Yakınlaştırma (Orbit benzeri basit kontrol) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+
+        renderer.domElement.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        renderer.domElement.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+
+            tracheidGroup.rotation.y += deltaX * 0.008;
+            tracheidGroup.rotation.x += deltaY * 0.008;
+            tracheidGroup.rotation.x = Math.max(-Math.PI / 3, Math.min(Math.PI / 3, tracheidGroup.rotation.x));
+
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        window.addEventListener('mouseup', () => { isDragging = false; });
+
+        // Dokunmatik desteği
+        renderer.domElement.addEventListener('touchstart', (e) => {
+            if (e.touches.length === 1) {
+                isDragging = true;
+                previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+            }
+        });
+
+        renderer.domElement.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const deltaX = e.touches[0].clientX - previousMousePosition.x;
+            const deltaY = e.touches[0].clientY - previousMousePosition.y;
+
+            tracheidGroup.rotation.y += deltaX * 0.008;
+            tracheidGroup.rotation.x += deltaY * 0.008;
+            tracheidGroup.rotation.x = Math.max(-Math.PI / 3, Math.min(Math.PI / 3, tracheidGroup.rotation.x));
+
+            previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        });
+
+        window.addEventListener('touchend', () => { isDragging = false; });
+
+        renderer.domElement.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            camera.position.z += e.deltaY * 0.005;
+            camera.position.z = Math.max(10, Math.min(28, camera.position.z));
+        }, { passive: false });
+
+
+        // --- UI Düğme İşlevleri ---
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            tracheidGroup.rotation.set(0, 0, 0);
+            camera.position.set(0, 0, 18);
+            infoBox.style.display = 'none';
+        });
+
+        const sectionBtn = document.getElementById('btn-section');
+        sectionBtn.addEventListener('click', () => {
+            isSectionView = !isSectionView;
+            sectionBtn.classList.toggle('active', isSectionView);
+            if (isSectionView) {
+                secondaryWall.geometry.dispose();
+                // Yarım silindir ile kesit görünümü simülasyonu
+                secondaryWall.geometry = new THREE.CylinderGeometry(2, 2, 10, 32, 16, true, 0, Math.PI);
+            } else {
+                secondaryWall.geometry.dispose();
+                secondaryWall.geometry = new THREE.CylinderGeometry(2, 2, 10, 32, 16, true);
+            }
+        });
+
+        const labelsBtn = document.getElementById('btn-labels');
+        labelsBtn.addEventListener('click', () => {
+            labelsVisible = !labelsVisible;
+            labelsBtn.classList.toggle('active', !labelsVisible);
+            waterParticlesGroup.visible = labelsVisible;
+        });
+
+        const sidebar = document.getElementById('sidebar');
+        const sidebarBtn = document.getElementById('btn-sidebar');
+        sidebarBtn.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            sidebarBtn.classList.toggle('active');
+        });
+
+
+        // --- Mekanizma Adımları ---
+        const steps = [
+            { text: "Mekanizma Adım 1: Su ve minerallerin kök emici tüylerinden alınıp ksilem borularının alt uçlarına iletilmesi.", action: 1 },
+            { text: "Mekanizma Adım 2: Kök basıncı ve su moleküllerinin kohezyon (birbirini çekme) kuvveti ile yukarı doğru itilmesi.", action: 2 },
+            { text: "Mekanizma Adım 3: İkincil çeperin mukavemeti sayesinde boruların çökmeden yüksek negatif basınca direnç göstermesi.", action: 3 },
+            { text: "Mekanizma Adım 4: Yapraklardaki stomalar aracılığıyla gerçekleşen terleme (transpirasyon) ile suyun sürekli yukarı çekilmesi.", action: 4 }
+        ];
+        let currentStep = 0;
+
+        const stepInfo = document.getElementById('step-info');
+        const btnPrev = document.getElementById('btn-prev');
+        const btnNext = document.getElementById('btn-next');
+        const btnPlay = document.getElementById('btn-play');
+        let isPlaying = false;
+        let playInterval = null;
+
+        function updateStep(index) {
+            currentStep = (index + steps.length) % steps.length;
+            stepInfo.textContent = steps[currentStep].text;
+        }
+
+        btnPrev.addEventListener('click', () => { updateStep(currentStep - 1); stopAnimation(); });
+        btnNext.addEventListener('click', () => { updateStep(currentStep + 1); stopAnimation(); });
+
+        function stopAnimation() {
+            isPlaying = false;
+            btnPlay.textContent = "Oynat";
+            btnPlay.classList.remove('active');
+            clearInterval(playInterval);
+        }
+
+        btnPlay.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            if (isPlaying) {
+                btnPlay.textContent = "Durdur";
+                btnPlay.classList.add('active');
+                playInterval = setInterval(() => {
+                    updateStep(currentStep + 1);
+                }, 4000);
+            } else {
+                stopAnimation();
+            }
+        });
+
+
+        // --- Animasyon Döngüsü ---
+        const clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            const elapsedTime = clock.getElapsedTime();
+
+            // Su parçacıklarının yukarı doğru akış animasyonu
+            particleData.forEach(p => {
+                p.mesh.position.y += p.speed;
+                if (p.mesh.position.y > 5) {
+                    p.mesh.position.y = -5;
+                }
+            });
+
+            renderer.render(scene, camera);
+        }
+
+        animate();
+
+        // Boyutlandırma uyumu
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+    </script>
+</body>
+</html>
