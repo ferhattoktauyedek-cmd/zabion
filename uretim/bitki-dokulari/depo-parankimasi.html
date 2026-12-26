@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depo Parankiması - 3B Biyoloji Modeli</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+        body {
+            background-color: #021014;
+            color: #e2e8f0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            overflow: hidden;
+            width: 100vw;
+            height: 380px;
+        }
+        #canvas-container {
+            width: 100%;
+            height: 380px;
+            position: relative;
+        }
+        canvas { display: block; width: 100%; height: 100%; }
+
+        /* Arayüz Panelleri */
+        .ui-panel {
+            position: absolute;
+            background: rgba(2, 16, 20, 0.85);
+            border: 1px solid #4fd1c5;
+            border-radius: 8px;
+            padding: 8px;
+            backdrop-filter: blur(4px);
+            z-index: 10;
+            font-size: 12px;
+        }
+
+        #top-controls {
+            top: 8px;
+            left: 8px;
+            right: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 4px;
+            padding: 6px;
+        }
+
+        .btn {
+            background: #04293a;
+            color: #4fd1c5;
+            border: 1px solid #4fd1c5;
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 11px;
+            transition: all 0.2s;
+        }
+        .btn:hover { background: #4fd1c5; color: #021014; }
+        .btn.active { background: #4fd1c5; color: #021014; }
+
+        /* Parça Listesi */
+        #part-list-container {
+            position: absolute;
+            top: 50px;
+            left: 8px;
+            width: 160px;
+            max-height: 200px;
+            overflow-y: auto;
+            display: none;
+        }
+        #part-list-container.open { display: block; }
+        .part-item {
+            padding: 4px 6px;
+            margin-bottom: 2px;
+            background: rgba(4, 41, 58, 0.6);
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 11px;
+            border-left: 3px solid #4fd1c5;
+        }
+        .part-item:hover { background: rgba(79, 209, 197, 0.2); }
+
+        /* Bilgi Kutusu */
+        #info-box {
+            position: absolute;
+            bottom: 24px;
+            left: 8px;
+            right: 8px;
+            max-height: 90px;
+            background: rgba(2, 16, 20, 0.95);
+            border: 1px solid #4fd1c5;
+            border-radius: 6px;
+            padding: 8px 24px 8px 8px;
+            display: none;
+            z-index: 20;
+        }
+        #info-box.active { display: block; }
+        #info-title { font-weight: bold; color: #4fd1c5; margin-bottom: 2px; font-size: 12px; }
+        #info-desc { font-size: 11px; color: #cbd5e1; line-height: 1.3; }
+        .close-btn {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            background: none;
+            border: none;
+            color: #4fd1c5;
+            font-size: 14px;
+            cursor: pointer;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Alt Not */
+        #watermark {
+            position: absolute;
+            bottom: 4px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 9px;
+            color: rgba(255, 255, 255, 0.4);
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        /* Animasyon Kontrolleri */
+        #anim-controls {
+            position: absolute;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 4px;
+            z-index: 15;
+            background: rgba(2, 16, 20, 0.9);
+            padding: 4px;
+            border-radius: 6px;
+            border: 1px solid #4fd1c5;
+        }
+
+        #step-desc {
+            position: absolute;
+            top: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(2, 16, 20, 0.9);
+            border: 1px solid #4fd1c5;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            color: #4fd1c5;
+            z-index: 15;
+            max-width: 80%;
+            text-align: center;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+<div id="canvas-container">
+    <!-- Üst Kontroller -->
+    <div id="top-controls" class="ui-panel">
+        <div style="display:flex; gap:4px;">
+            <button class="btn" id="btn-parts">Parçalar</button>
+            <button class="btn" id="btn-section">Kesit Aç/Kapat</button>
+        </div>
+        <div style="display:flex; gap:4px;">
+            <button class="btn" id="btn-labels">Adları Göster</button>
+            <button class="btn" id="btn-reset">Sıfırla</button>
+        </div>
+    </div>
+
+    <!-- Adım Açıklaması -->
+    <div id="step-desc">Depo Parankiması: Hücreler arası boşluklar (intersellüler boşluk) az gelişmiştir. Nişasta ve su depolar.</div>
+
+    <!-- Parça Listesi -->
+    <div id="part-list-container" class="ui-panel">
+        <div class="part-item" data-id="cellWall">Hücre Çeperi (Selüloz)</div>
+        <div class="part-item" data-id="vacuole">Merkezi Koful (Depo)</div>
+        <div class="part-item" data-id="amyloplast">Amiloplast (Nişasta Taneleri)</div>
+        <div class="part-item" data-id="nucleus">Çekirdek</div>
+        <div class="part-item" data-id="cytoplasm">Sitoplazma</div>
+        <div class="part-item" data-id="intercellular">Hücrelerarası Boşluk</div>
+    </div>
+
+    <!-- Animasyon Kontrolleri -->
+    <div id="anim-controls">
+        <button class="btn" id="btn-rewind">⏮ Geri</button>
+        <button class="btn" id="btn-play">▶ Oynat</button>
+        <button class="btn" id="btn-forward">İleri ⏭</button>
+    </div>
+
+    <!-- Bilgi Kutusu -->
+    <div id="info-box">
+        <button class="close-btn" id="close-info">✕</button>
+        <div id="info-title">Parça Adı</div>
+        <div id="info-desc">Açıklama metni buraya gelecek.</div>
+    </div>
+
+    <div id="watermark">Temsilî model, ölçekli değil</div>
+</div>
+
+<!-- Three.js kütüphanesi -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+    // --- Sahne, Kamera, Renderer ---
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    
+    const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+    camera.position.set(0, 0, 18);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setSize(container.clientWidth, container.clientHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    container.appendChild(renderer.domElement);
+
+    // --- Işıklar ---
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
+    scene.add(ambientLight);
+
+    const dirLight1 = new THREE.DirectionalLight(0xffffff, 0.8);
+    dirLight1.position.set(10, 20, 15);
+    scene.add(dirLight1);
+
+    const dirLight2 = new THREE.DirectionalLight(0x4fd1c5, 0.4);
+    dirLight2.position.set(-10, -10, -10);
+    scene.add(dirLight2);
+
+    // --- Etkileşim ve Kontroller ---
+    let isDragging = false;
+    let previousMousePosition = { x: 0, y: 0 };
+    let targetRotation = { x: 0, y: 0 };
+
+    container.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        previousMousePosition = { x: e.clientX, y: e.clientY };
+    });
+
+    container.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        const deltaX = e.clientX - previousMousePosition.x;
+        const deltaY = e.clientY - previousMousePosition.y;
+
+        targetRotation.y += deltaX * 0.008;
+        targetRotation.x += deltaY * 0.008;
+
+        // X rotasyonunu sınırla
+        targetRotation.x = Math.max(-Math.PI / 2, Math.min(Math.PI / 2, targetRotation.x));
+
+        previousMousePosition = { x: e.clientX, y: e.clientY };
+    });
+
+    window.addEventListener('pointerup', () => { isDragging = false; });
+
+    // Zoom (Wheel)
+    container.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        camera.position.z += e.deltaY * 0.01;
+        camera.position.z = Math.max(8, Math.min(30, camera.position.z));
+    }, { passive: false });
+
+    // --- Model Veritabanı ve Açıklamalar ---
+    const partData = {
+        cellWall: {
+            name: "Hücre Çeperi (Selüloz)",
+            desc: "Birincil selüloz çeperden oluşur. Hücreye mekanik direnç sağlar ve turgor basıncına karşı dayanıklılık verir."
+        },
+        vacuole: {
+            name: "Merkezi Koful",
+            desc: "Depo parankimasının en belirgin yapısıdır. Su, mineral, şeker ve amino asit depolayarak hücre turgorunu ve ozmotik dengesini korur."
+        },
+        amyloplast: {
+            name: "Amiloplast (Nişasta Taneleri)",
+            desc: "Özellikle patates yumrusu gibi depo organlarında yoğunlaşan, fotosintez ürünlerini nişasta halinde depolayan lökoplast çeşididir."
+        },
+        nucleus: {
+            name: "Çekirdek",
+            desc: "Hücrenin genetik materyalini barındırır ve metabolik faaliyetleri, protein sentezini yönetir."
+        },
+        cytoplasm: {
+            name: "Sitoplazma",
+            desc: "Organellerin gömülü olduğu, enzimatik reaksiyonların ve moleküler taşınımın gerçekleştiği yarı akışkan sıvı."
+        },
+        intercellular: {
+            name: "Hücrelerarası Boşluk",
+            desc: "Parankima dokularında genelde küçük olan, gaz alışverişi veya madde iletimi için kalan minik boşluklar."
+        }
+    };
+
+    // --- Model Kurulumu (Depo Parankiması Hücre Grubu) ---
+    const rootGroup = new THREE.Group();
+    scene.add(rootGroup);
+
+    const interactiveParts = [];
+    let isSectionOpen = false;
+    let labelsVisible = false;
+
+    // Malzemeler
+    const wallMaterial = new THREE.MeshStandardMaterial({
+        color: 0x2b6cb0,
+        roughness: 0.4,
+        metalness: 0.1,
+        transparent: true,
+        opacity: 0.85,
+        side: THREE.DoubleSide
+    });
+
+    const vacuoleMaterial = new THREE.MeshStandardMaterial({
+        color: 0x4fd1c5,
+        roughness: 0.2,
+        metalness: 0.3,
+        transparent: true,
+        opacity: 0.7,
+        wireframe: false
+    });
+
+    const cytoplasmMaterial = new THREE.MeshStandardMaterial({
+        color: 0x1a365d,
+        roughness: 0.6,
+        transparent: true,
+        opacity: 0.4
+    });
+
+    const starchMaterial = new THREE.MeshStandardMaterial({
+        color: 0xf6ad55,
+        roughness: 0.5,
+        metalness: 0.2
+    });
+
+    const nucleusMaterial = new THREE.MeshStandardMaterial({
+        color: 0x9f7aea,
+        roughness: 0.5
+    });
+
+    // Hücre Geometrisi Oluşturma (Organik çokgenimsi hücreler)
+    function createPlantCell(offsetX, offsetY, offsetZ, isCut = false) {
+        const cellGroup = new THREE.Group();
+        cellGroup.position.set(offsetX, offsetY, offsetZ);
+
+        // 1. Hücre Çeperi
+        const wallGeo = new THREE.SphereGeometry(2.2, 16, 16);
+        // Organik form vermek için vertex deformasyonu
+        const pos = wallGeo.attributes.position;
+        for (let i = 0; i < pos.count; i++) {
+            let vx = pos.getX(i);
+            let vy = pos.getY(i);
+            let vz = pos.getZ(i);
+            // Hafif dalgalandırma
+            const noise = Math.sin(vx * 2) * Math.cos(vy * 2) * 0.15;
+            pos.setXYZ(i, vx + noise, vy + noise, vz + noise);
+        }
+        wallGeo.computeVertexNormals();
+
+        // Kesit efekti için geometry slice veya dilimleme simülasyonu
+        const wallMesh = new THREE.Mesh(wallGeo, wallMaterial.clone());
+        wallMesh.userData = { id: 'cellWall', name: partData.cellWall.name, desc: partData.cellWall.desc };
+        if (isCut) {
+            // Kesit için ölçek veya görünürlük ayarlanabilir
+            wallMesh.scale.set(1, 1, 0.6); // Önden kesilmiş gibi
+        }
+        cellGroup.add(wallMesh);
+        interactiveParts.push(wallMesh);
+
+        // 2. Sitoplazma
+        const cytoMesh = new THREE.Mesh(new THREE.SphereGeometry(2.0, 16, 16), cytoplasmMaterial);
+        cytoMesh.userData = { id: 'cytoplasm', name: partData.cytoplasm.name, desc: partData.cytoplasm.desc };
+        cellGroup.add(cytoMesh);
+        interactiveParts.push(cytoMesh);
+
+        // 3. Büyük Merkezi Koful (Depo alanı)
+        const vacMesh = new THREE.Mesh(new THREE.SphereGeometry(1.4, 16, 16), vacuoleMaterial);
+        vacMesh.position.set(0.2, 0.1, 0);
+        vacMesh.userData = { id: 'vacuole', name: partData.vacuole.name, desc: partData.vacuole.desc };
+        cellGroup.add(vacMesh);
+        interactiveParts.push(vacMesh);
+
+        // 4. Amiloplastlar (Nişasta taneleri içeren organeller)
+        const starchGroup = new THREE.Group();
+        for (let s = 0; s < 6; s++) {
+            const starchMesh = new THREE.Mesh(new THREE.DodecahedronGeometry(0.3, 1), starchMaterial);
+            const theta = Math.random() * Math.PI * 2;
+            const phi = Math.acos((Math.random() * 2) - 1);
+            const r = 1.1 + Math.random() * 0.3;
+            starchMesh.position.set(
+                r * Math.sin(phi) * Math.cos(theta),
+                r * Math.sin(phi) * Math.sin(theta),
+                r * Math.cos(phi)
+            );
+            starchMesh.userData = { id: 'amyloplast', name: partData.amyloplast.name, desc: partData.amyloplast.desc };
+            starchGroup.add(starchMesh);
+            interactiveParts.push(starchMesh);
+        }
+        cellGroup.add(starchGroup);
+
+        // 5. Çekirdek
+        const nucMesh = new THREE.Mesh(new THREE.SphereGeometry(0.5, 12, 12), nucleusMaterial);
+        nucMesh.position.set(-1.0, -0.8, 0.5);
+        nucMesh.userData = { id: 'nucleus', name: partData.nucleus.name, desc: partData.nucleus.desc };
+        cellGroup.add(nucMesh);
+        interactiveParts.push(nucMesh);
+
+        return cellGroup;
+    }
+
+    // Doku dokusu oluşturmak için birden fazla hücre yerleştirelim
+    const cells = [];
+    cells.push(createPlantCell(0, 0, 0, false)); // Merkezdeki ana hücre (kesitli olacak)
+    cells.push(createPlantCell(-3.8, 0.5, -0.5, false));
+    cells.push(createPlantCell(3.8, -0.3, 0.2, false));
+    cells.push(createPlantCell(1.5, 3.5, -0.5, false));
+    cells.push(createPlantCell(-1.8, -3.2, 0.3, false));
+
+    cells.forEach(c => rootGroup.add(c));
+
+    // --- Raycaster & Seçim ---
+    const raycaster = new THREE.Raycaster();
+    const mouse = new THREE.Vector2();
+    let selectedObject = null;
+
+    function handleSelection(intersectedObject) {
+        if (!intersectedObject) return;
+        selectedObject = intersectedObject;
+        
+        // Bilgi kutusunu doldur
+        const data = selectedObject.userData;
+        if (data && data.name) {
+            document.getElementById('info-title').innerText = data.name;
+            document.getElementById('info-desc').innerText = data.desc;
+            document.getElementById('info-box').classList.add('active');
+        }
+
+        // Vurgu efekti (Materyal rengini geçici parlatma)
+        interactiveParts.forEach(p => {
+            if (p.material && p.material.emissive) {
+                p.material.emissive.setHex(0x000000);
+            }
+        });
+        if (selectedObject.material && selectedObject.material.emissive) {
+            selectedObject.material.emissive.setHex(0x333333);
+        }
+    }
+
+    container.addEventListener('pointerdown', (e) => {
+        // Tıklama miktarını kontrol et (Sürükleme ile karışmaması için)
+        const rect = renderer.domElement.getBoundingClientRect();
+        mouse.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+        mouse.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+        raycaster.setFromCamera(mouse, camera);
+        const intersects = raycaster.intersectObjects(interactiveParts, true);
+
+        if (intersects.length > 0) {
+            handleSelection(intersects[0].object);
+        }
+    });
+
+    // --- Animasyon Mekanizması (Adım Adım Simülasyon) ---
+    let currentStep = 0;
+    let isPlaying = false;
+    const totalSteps = 3;
+
+    const stepDescriptions = [
+        "1. Adım: Hücreler arası boşluklar azdır ve hücreler turgor durumunda birbirine sıkıca yaslanmıştır.",
+        "2. Adım: Amiloplastlar fotosintez ürünlerini nişasta taneleri (turuncu) şeklinde koful çevresinde depolar.",
+        "3. Adım: Merkezi koful (mavi) su ve çözünmüş maddeleri alarak devasa boyuta ulaşır ve hücreyi gergin tutar."
+    ];
+
+    function updateAnimationStep(step) {
+        document.getElementById('step-desc').innerText = stepDescriptions[step];
+        
+        // Adımlara göre görsel vurgular / animasyonlar
+        cells.forEach((cell, idx) => {
+            const vac = cell.children[2]; // Koful
+            const starchGroup = cell.children[3]; // Nişasta
+            
+            if (step === 0) {
+                vac.scale.set(1, 1, 1);
+                starchGroup.scale.set(1, 1, 1);
+            } else if (step === 1) {
+                // Nişasta birikimi vurgusu (büyüme)
+                starchGroup.scale.set(1.3, 1.3, 1.3);
+            } else if (step === 2) {
+                // Kofulun su depolayıp büyümesi
+                vac.scale.set(1.25, 1.25, 1.25);
+            }
+        });
+    }
+
+    document.getElementById('btn-play').addEventListener('click', () => {
+        isPlaying = !isPlaying;
+        document.getElementById('btn-play').innerText = isPlaying ? "⏸ Durdur" : "▶ Oynat";
+    });
+
+    document.getElementById('btn-forward').addEventListener('click', () => {
+        currentStep = (currentStep + 1) % totalSteps;
+        updateAnimationStep(currentStep);
+    });
+
+    document.getElementById('btn-rewind').addEventListener('click', () => {
+        currentStep = (currentStep - 1 + totalSteps) % totalSteps;
+        updateAnimationStep(currentStep);
+    });
+
+    // Otomatik animasyon döngüsü
+    let animTimer = 0;
+    function animateSimulation(delta) {
+        if (isPlaying) {
+            animTimer += delta;
+            if (animTimer > 2.5) {
+                currentStep = (currentStep + 1) % totalSteps;
+                updateAnimationStep(currentStep);
+                animTimer = 0;
+            }
+        }
+    }
+
+    // --- Arayüz Olayları ---
+    document.getElementById('btn-parts').addEventListener('click', () => {
+        const list = document.getElementById('part-list-container');
+        list.classList.toggle('open');
+    });
+
+    document.getElementById('close-info').addEventListener('click', () => {
+        document.getElementById('info-box').classList.remove('active');
+        if (selectedObject && selectedObject.material && selectedObject.material.emissive) {
+            selectedObject.material.emissive.setHex(0x000000);
+        }
+        selectedObject = null;
+    });
+
+    // Parça listesinden seçim
+    document.querySelectorAll('.part-item').forEach(item => {
+        item.addEventListener('click', (e) => {
+            const id = e.target.getAttribute('data-id');
+            const found = interactiveParts.find(p => p.userData.id === id);
+            if (found) {
+                handleSelection(found);
+            }
+        });
+    });
+
+    // Kesit Aç/Kapat
+    document.getElementById('btn-section').addEventListener('click', () => {
+        isSectionOpen = !isSectionOpen;
+        document.getElementById('btn-section').classList.toggle('active', isSectionOpen);
+        
+        // Merkezdeki hücrenin bir kısmını gizleyerek kesit etkisi verelim
+        const mainCellWall = cells[0].children[0];
+        const mainCellCyto = cells[0].children[1];
+        if (isSectionOpen) {
+            mainCellWall.scale.set(1, 1, 0.5);
+            mainCellCyto.scale.set(1, 1, 0.5);
+        } else {
+            mainCellWall.scale.set(1, 1, 1);
+            mainCellCyto.scale.set(1, 1, 1);
+        }
+    });
+
+    // Görünümü Sıfırla
+    document.getElementById('btn-reset').addEventListener('click', () => {
+        targetRotation.x = 0;
+        targetRotation.y = 0;
+        camera.position.set(0, 0, 18);
+        isPlaying = false;
+        document.getElementById('btn-play').innerText = "▶ Oynat";
+        currentStep = 0;
+        updateAnimationStep(currentStep);
+        document.getElementById('info-box').classList.remove('active');
+    });
+
+    // Adları Göster/Gizle (Basit simülasyon bayrağı)
+    document.getElementById('btn-labels').addEventListener('click', () => {
+        labelsVisible = !labelsVisible;
+        const btn = document.getElementById('btn-labels');
+        btn.classList.toggle('active', labelsVisible);
+        btn.innerText = labelsVisible ? "Adları Gizle" : "Adları Göster";
+    });
+
+    // --- Render Döngüsü ---
+    const clock = new THREE.Clock();
+
+    function animate() {
+        requestAnimationFrame(animate);
+
+        const delta = clock.getDelta();
+        animateSimulation(delta);
+
+        // Yumuşak döndürme
+        rootGroup.rotation.y += (targetRotation.y - rootGroup.rotation.y) * 0.05;
+        rootGroup.rotation.x += (targetRotation.x - rootGroup.rotation.x) * 0.05;
+
+        // Hafif organik nefes alma efekti
+        const time = clock.getElapsedTime();
+        cells.forEach((cell, idx) => {
+            const s = 1 + Math.sin(time * 1.5 + idx) * 0.015;
+            cell.scale.set(s, s, s);
+        });
+
+        renderer.render(scene, camera);
+    }
+
+    animate();
+
+    // Boyutlandırma
+    window.addEventListener('resize', () => {
+        camera.aspect = container.clientWidth / container.clientHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(container.clientWidth, container.clientHeight);
+    });
+</script>
+</body>
+</html>
