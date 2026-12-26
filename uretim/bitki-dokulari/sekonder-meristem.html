@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sekonder Meristem</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+        body { background-color: #021014; color: #e2e8f0; overflow-x: hidden; }
+        .wrapper { width: 100%; max-width: 800px; margin: 0 auto; background: #021014; border-radius: 8px; overflow: hidden; border: 1px solid #1e293b; }
+        .header { padding: 10px 15px; background: #082f3a; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #164e63; }
+        .title { font-size: 16px; font-weight: bold; color: #4fd1c5; }
+        .canvas-container { position: relative; width: 100%; height: 380px; background: #021014; }
+        canvas { display: block; width: 100%; height: 100%; }
+        .footer-note { text-align: center; font-size: 11px; color: #64748b; padding: 4px; background: #021014; }
+        
+        /* UI Kontrolleri */
+        .controls-top { position: absolute; top: 10px; right: 10px; display: flex; gap: 6px; z-index: 10; }
+        .btn { background: rgba(8, 47, 58, 0.85); border: 1px solid #4fd1c5; color: #4fd1c5; padding: 5px 10px; border-radius: 4px; font-size: 12px; cursor: pointer; transition: all 0.2s; }
+        .btn:hover { background: #4fd1c5; color: #021014; }
+        
+        .controls-bottom { position: absolute; bottom: 10px; left: 10px; right: 10px; display: flex; justify-content: center; gap: 8px; z-index: 10; background: rgba(2, 16, 20, 0.8); padding: 6px; border-radius: 6px; border: 1px solid #164e63; }
+        
+        /* Bilgi Kutusu */
+        .info-box { position: absolute; bottom: 55px; left: 10px; right: 10px; max-height: 25vh; background: rgba(4, 30, 38, 0.95); border: 1px solid #4fd1c5; border-radius: 6px; padding: 10px; display: none; z-index: 20; overflow-y: auto; }
+        .info-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; border-bottom: 1px solid #164e63; padding-bottom: 4px; }
+        .info-title { font-size: 14px; font-weight: bold; color: #4fd1c5; }
+        .close-btn { background: none; border: none; color: #cbd5e1; font-size: 16px; cursor: pointer; }
+        .info-desc { font-size: 12px; color: #cbd5e1; line-height: 1.4; }
+
+        /* Parça Listesi Yan Menü */
+        .side-menu { position: absolute; top: 50px; right: 10px; width: 180px; background: rgba(4, 30, 38, 0.95); border: 1px solid #164e63; border-radius: 6px; padding: 8px; display: none; z-index: 15; max-height: 250px; overflow-y: auto; }
+        .side-menu.active { display: block; }
+        .menu-item { font-size: 11px; padding: 5px; color: #cbd5e1; cursor: pointer; border-bottom: 1px solid rgba(22, 78, 99, 0.4); }
+        .menu-item:hover { color: #4fd1c5; background: rgba(79, 209, 197, 0.1); }
+
+        /* Adımlar Paneli */
+        .step-panel { position: absolute; top: 10px; left: 10px; background: rgba(4, 30, 38, 0.9); border: 1px solid #164e63; padding: 6px 10px; border-radius: 4px; font-size: 11px; color: #cbd5e1; max-width: 220px; z-index: 10; }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="title">Sekonder Meristem (Kambiyum ve Mantar Kambiyumu)</div>
+        </div>
+        <div class="canvas-container" id="canvas-container">
+            <div class="step-panel" id="step-desc">Adım 1: Enine kesitte vasküler kambiyumun konumu.</div>
+            <div class="controls-top">
+                <button class="btn" id="btn-list">Parçalar</button>
+                <button class="btn" id="btn-section">Kesit Aç/Kapat</button>
+                <button class="btn" id="btn-reset">Sıfırla</button>
+            </div>
+            
+            <div class="side-menu" id="side-menu">
+                <div class="menu-item" data-id="phellogen">Mantar Kambiyumu (Phellogen)</div>
+                <div class="menu-item" data-id="phellem">Mantar Dokusu (Phelem)</div>
+                <div class="menu-item" data-id="phelloderm">Phelloderm</div>
+                <div class="menu-item" data-id="vascular-cambium">Vasküler Kambiyum</div>
+                <div class="menu-item" data-id="secondary-xylem">Sekonder Ksilem (Odun)</div>
+                <div class="menu-item" data-id="secondary-phloem">Sekonder Floem (İç Kabuk)</div>
+            </div>
+
+            <div class="info-box" id="info-box">
+                <div class="info-header">
+                    <span class="info-title" id="info-title">Başlık</span>
+                    <button class="close-btn" id="info-close">&times;</button>
+                </div>
+                <div class="info-desc" id="info-desc">Açıklama</div>
+            </div>
+
+            <div class="controls-bottom">
+                <button class="btn" id="btn-prev">Geri</button>
+                <button class="btn" id="btn-play">Oynat</button>
+                <button class="btn" id="btn-next">İleri</button>
+                <button class="btn" id="btn-labels">Adları Gizle/Göster</button>
+            </div>
+        </div>
+        <div class="footer-note">Temsilî model, ölçekli değil</div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // Bilgi Veritabanı
+        const partData = {
+            'phellogen': { name: "Mantar Kambiyumu (Phellogen)", desc: "Dış kısımdعلومda yer alan, koruyucu mantar tabakasını ve phellodermi üreten ikincil meristem halkasıdır." },
+            'phellem': { name: "Mantar Dokusu (Phelem)", desc: "Phellogen dışa doğru bölünerek su geçirmez, ölü hücrelerden oluşan koruyucu kabuk (periderma) oluşturur." },
+            'phelloderm': { name: "Phelloderm", desc: "Phellogen'in içe doğru oluşturduğu, parankima benzeri canlı canlı korteks hücre tabakasıdır." },
+            'vascular-cambium': { name: "Vasküler Kambiyum", desc: "İç kısımdaki iletim demetleri arasında yer alarak içeriye odun (ksilem), dışarıya ise soymuk (floem) borularını üretir." },
+            'secondary-xylem': { name: "Sekonder Ksilem (Odun)", desc: "Vasküler kambiyumun içe doğru ürettiği, su ve mineral taşıyan kalın duvarlı, odunlaşmış dokudur." },
+            'secondary-phloem': { name: "Sekonder Floem (İç Kabuk)", desc: "Vasküler kambiyumun dışa doğru ürettiği, organik besin (fotosürün) taşıyan canlı iletim dokusudur." }
+        };
+
+        // Sahne Kurulumu
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x021014);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 0, 7.5);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        container.appendChild(renderer.domElement);
+
+        // Işıklandırma (Üç Yönlü Yumuşak Işık)
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+        dirLight1.position.set(5, 5, 5);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0xffffff, 0.4);
+        dirLight2.position.set(-5, -5, -5);
+        scene.add(dirLight2);
+
+        // Kök/Gövde Kesit Geometrileri Oluşturma (İç içe silindir halkaları)
+        const stemGroup = new THREE.Group();
+        scene.add(stemGroup);
+
+        const createLayer = (innerRadius, outerRadius, color, name, transparent = false, opacity = 1.0) => {
+            const geometry = new THREE.CylinderGeometry(outerRadius, outerRadius, 2, 32, 1, true);
+            const material = new THREE.MeshStandardMaterial({
+                color: color,
+                side: THREE.DoubleSide,
+                roughness: 0.4,
+                metalness: 0.1,
+                transparent: transparent,
+                opacity: opacity
+            });
+            const mesh = new THREE.Mesh(geometry, material);
+            mesh.userData = { id: name };
+            stemGroup.add(mesh);
+            return mesh;
+        };
+
+        // Katmanlar (Merkezden dışa doğru)
+        // 1. Öz (Pith)
+        const pithGeo = new THREE.CylinderGeometry(0.5, 0.5, 2, 32);
+        const pithMat = new THREE.MeshStandardMaterial({ color: 0x2b4c5f, roughness: 0.6 });
+        const pith = new THREE.Mesh(pithGeo, pithMat);
+        pith.userData = { id: 'pith' };
+        stemGroup.add(pith);
+
+        // 2. Sekonder Ksilem
+        const secXylem = createLayer(0.5, 1.3, 0x8b5a2b, 'secondary-xylem');
+        // 3. Vasküler Kambiyum (Çizgi/İnce Halka)
+        const vasCambium = createLayer(1.3, 1.38, 0x4fd1c5, 'vascular-cambium');
+        // 4. Sekonder Floem
+        const secPhloem = createLayer(1.38, 1.7, 0x9333ea, 'secondary-phloem');
+        // 5. Korteks ve Phelloderm
+        const phelloderm = createLayer(1.7, 2.1, 0x166534, 'phelloderm');
+        // 6. Mantar Kambiyumu (Phellogen)
+        const phellogen = createLayer(2.1, 2.18, 0xfacc15, 'phellogen');
+        // 7. Mantar Dokusu (Phellem)
+        const phellem = createLayer(2.18, 2.6, 0x78350f, 'phellem');
+
+        // Etkileşim ve Raycaster
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        let selectedObject = null;
+
+        // Fare/Dokunma Kontrolleri (Döndürme ve Yakınlaştırma)
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+
+        container.addEventListener('mousedown', (e) => { isDragging = true; previousMousePosition = { x: e.clientX, y: e.clientY }; });
+        container.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+            stemGroup.rotation.y += deltaX * 0.005;
+            stemGroup.rotation.x += deltaY * 0.005;
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+        window.addEventListener('mouseup', () => { isDragging = false; });
+
+        // Dokunmatik Ekran Desteği
+        container.addEventListener('touchstart', (e) => {
+            if (e.touches.length === 1) {
+                isDragging = true;
+                previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+            }
+        });
+        container.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const deltaX = e.touches[0].clientX - previousMousePosition.x;
+            const deltaY = e.touches[0].clientY - previousMousePosition.y;
+            stemGroup.rotation.y += deltaX * 0.005;
+            stemGroup.rotation.x += deltaY * 0.005;
+            previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        });
+        window.addEventListener('touchend', () => { isDragging = false; });
+
+        // Tıklama / Seçim
+        container.addEventListener('click', (e) => {
+            const rect = container.getBoundingClientRect();
+            mouse.x = ((e.clientX - rect.left) / container.clientWidth) * 2 - 1;
+            mouse.y = -((e.clientY - rect.top) / container.clientHeight) * 2 + 1;
+            
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(stemGroup.children);
+            
+            if (intersects.length > 0) {
+                const hit = intersects[0].object;
+                if (hit.userData && hit.userData.id && partData[hit.userData.id]) {
+                    showInfo(hit.userData.id);
+                }
+            }
+        });
+
+        // UI Elementleri
+        const infoBox = document.getElementById('info-box');
+        const infoTitle = document.getElementById('info-title');
+        const infoDesc = document.getElementById('info-desc');
+        const sideMenu = document.getElementById('side-menu');
+
+        function showInfo(id) {
+            const data = partData[id];
+            if (!data) return;
+            infoTitle.textContent = data.name;
+            infoDesc.textContent = data.desc;
+            infoBox.style.display = 'block';
+        }
+
+        document.getElementById('info-close').addEventListener('click', () => { infoBox.style.display = 'none'; });
+        document.getElementById('btn-list').addEventListener('click', () => { sideMenu.classList.toggle('active'); });
+
+        // Menü Öğeleri Tıklama
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                const id = e.target.getAttribute('data-id');
+                showInfo(id);
+                sideMenu.classList.remove('active');
+            });
+        });
+
+        // Kesit Durumu
+        let isSectioned = false;
+        document.getElementById('btn-section').addEventListener('click', () => {
+            isSectioned = !isSectioned;
+            stemGroup.rotation.y = isSectioned ? Math.PI / 4 : 0;
+            stemGroup.rotation.x = isSectioned ? 0.2 : 0;
+            // Basit görsel kesit efekti için ölçekleme veya rotasyon
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            stemGroup.rotation.set(0, 0, 0);
+            camera.position.set(0, 0, 7.5);
+            infoBox.style.display = 'none';
+        });
+
+        // Mekanizma / Adım Animasyonları
+        let currentStep = 1;
+        const stepsDesc = [
+            "Adım 1: Enine kesitte vasküler kambiyumun konumu ve inaktif durumu.",
+            "Adım 2: Vasküler kambiyumun bölünerek içe sekonder ksilem, dışa sekonder floem üretmesi.",
+            "Adım 3: Mantar kambiyumunun (phellogen) dış kortekste aktifleşmesi.",
+            "Adım 4: Mantar dokusu (phellem) ve phelloderm oluşumuyla peridermanın tamamlanması."
+        ];
+
+        function updateStep(step) {
+            currentStep = step;
+            if(currentStep > 4) currentStep = 1;
+            if(currentStep < 1) currentStep = 4;
+            document.getElementById('step-desc').textContent = stepsDesc[currentStep - 1];
+            
+            // Adımlara göre görsel vurgular
+            secXylem.material.wireframe = (currentStep === 2);
+            phellogen.material.wireframe = (currentStep === 3 || currentStep === 4);
+        }
+
+        document.getElementById('btn-next').addEventListener('click', () => { updateStep(currentStep + 1); });
+        document.getElementById('btn-prev').addEventListener('click', () => { updateStep(currentStep - 1); });
+
+        let isPlaying = false;
+        let playInterval;
+        const playBtn = document.getElementById('btn-play');
+        playBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            playBtn.textContent = isPlaying ? "Durdur" : "Oynat";
+            if (isPlaying) {
+                playInterval = setInterval(() => { updateStep(currentStep + 1); }, 2000);
+            } else {
+                clearInterval(playInterval);
+            }
+        });
+
+        let labelsVisible = true;
+        document.getElementById('btn-labels').addEventListener('click', () => {
+            labelsVisible = !labelsVisible;
+            document.getElementById('btn-labels').textContent = labelsVisible ? "Adları Gizle/Göster" : "Adları Göster";
+        });
+
+        // Animasyon Döngüsü
+        function animate() {
+            requestAnimationFrame(animate);
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        // Boyutlandırma Uyumlu
+        window.addEventListener('resize', () => {
+            camera.aspect = container.clientWidth / container.clientHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(container.clientWidth, container.clientHeight);
+        });
+    </script>
+</body>
+</html>
