@@ -738,8 +738,13 @@ const slug=n=>n.toLocaleLowerCase('tr').replace(/[çğıöşü]/g,c=>({ç:'c',ğ
 const REPO={g:{},m:{},t:{}};
 const repoReady=(async()=>{if(!location.hostname.endsWith('.github.io'))return;
  const base=`https://api.github.com/repos/${location.hostname.split('.')[0]}/${location.pathname.split('/').filter(x=>x&&!x.endsWith('.html'))[0]||location.hostname}/contents/`;
- for(const dir of['gorseller','modeller']){try{const r=await fetch(base+dir);if(!r.ok)continue;for(const f of await r.json()){const m=f.name.match(/^(.*)\.(jpe?g|png|webp|glb|html|txt)$/i);if(!m)continue;const k=slug(m[1]),u=dir+'/'+encodeURIComponent(f.name),e=m[2].toLowerCase();REPO[e==='glb'||e==='html'?'m':e==='txt'?'t':'g'][e==='txt'?dir+'/'+k:k]=u}}catch(e){}}
- let n=0;for(const d of DT){const u=REPO.g[slug(d[1])];if(u){RI[d[1]]=u;n++}}
+ const anahtar=()=>{try{return(localStorage.getItem('ght')||'').replace(/[\s"']/g,'').replace(/^(Token|Bearer)/i,'')}catch(e){return''}},taze={},hazir=fetch('ayar/dosya-listesi.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));for(const dir of['gorseller','modeller']){try{const an='zb-liste-'+dir,k=anahtar(),api=async()=>{const r=await fetch(base+dir,{cache:'no-store',headers:k?{Authorization:'Bearer '+k}:{}});if(!r.ok)throw 0;return(await r.json()).map(f=>({name:f.name}))};let liste_;
+if(k){try{liste_=await api();taze[dir]=liste_}catch(e){}}
+if(!liste_)liste_=(await hazir)[dir];if(!liste_&&!k){try{liste_=await api()}catch(e){}}
+try{if(liste_)localStorage.setItem(an,JSON.stringify(liste_));else liste_=JSON.parse(localStorage.getItem(an)||'[]')}catch(e){liste_=liste_||[]}for(const f of liste_){const m=f.name.match(/^(.*)\.(jpe?g|png|webp|glb|html|txt)$/i);if(!m)continue;const k=slug(m[1]),u=dir+'/'+encodeURIComponent(f.name),e=m[2].toLowerCase();REPO[e==='glb'||e==='html'?'m':e==='txt'?'t':'g'][e==='txt'?dir+'/'+k:k]=u}}catch(e){}}
+ /* anahtarlı cihaz ziyaretçiler için listeyi günceller */
+if(taze.gorseller&&taze.modeller)(async()=>{const m=JSON.stringify(taze);if(m===JSON.stringify(await hazir))return;const u=base+'ayar/dosya-listesi.json',H={Authorization:'Bearer '+anahtar()},e=await fetch(u,{cache:'no-store',headers:H});await fetch(u,{method:'PUT',headers:H,body:JSON.stringify({message:'Dosya listesi',content:btoa(unescape(encodeURIComponent(m))),sha:e.ok?(await e.json()).sha:undefined})})})().catch(()=>{});
+let n=0;for(const d of DT){const u=REPO.g[slug(d[1])];if(u){RI[d[1]]=u;n++}}
  if((n||Object.keys(REPO.m).length)&&location.hash==='#dokular')route();
 })();
 // konuya göre HTML komutu: panoya kopyalar ve Google yapay zekâ modunda açar
