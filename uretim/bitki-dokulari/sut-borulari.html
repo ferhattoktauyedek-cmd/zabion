@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Süt Boruları (Latisiferler) - 3B Biyoloji Modeli</title>
+    <style>
+        :root {
+            --bg-color: #021014;
+            --panel-bg: rgba(2, 16, 20, 0.85);
+            --accent-color: #4fd1c5;
+            --accent-hover: #38b2ac;
+            --text-color: #e2e8f0;
+            --text-dim: #94a3b8;
+            --danger: #f56565;
+            --font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-family);
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 380px;
+        }
+
+        .model-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            height: 380px;
+            background-color: var(--bg-color);
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+
+        #canvas-container {
+            width: 100%;
+            height: 100%;
+            cursor: grab;
+        }
+        #canvas-container:active {
+            cursor: grabbing;
+        }
+
+        /* UI Overlays */
+        .ui-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 10px;
+        }
+
+        .interactive {
+            pointer-events: auto;
+        }
+
+        /* Header / Controls Top */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .title-badge {
+            background: var(--panel-bg);
+            border: 1px solid rgba(79, 209, 197, 0.3);
+            padding: 6px 12px;
+            border-radius: 6px;
+            backdrop-filter: blur(4px);
+        }
+        .title-badge h1 {
+            font-size: 14px;
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+        .title-badge p {
+            font-size: 10px;
+            color: var(--text-dim);
+        }
+
+        .control-group {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            background: var(--panel-bg);
+            border: 1px solid rgba(79, 209, 197, 0.4);
+            color: var(--text-color);
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        button:hover {
+            background: rgba(79, 209, 197, 0.2);
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        button.active {
+            background: var(--accent-color);
+            color: var(--bg-color);
+            font-weight: 600;
+        }
+
+        /* Animation Mechanism Panel */
+        .mechanism-panel {
+            background: var(--panel-bg);
+            border: 1px solid rgba(79, 209, 197, 0.3);
+            padding: 8px 12px;
+            border-radius: 6px;
+            backdrop-filter: blur(4px);
+            margin: 0 auto;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .mechanism-text {
+            font-size: 11px;
+            color: var(--text-color);
+            margin-bottom: 6px;
+            min-height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mechanism-controls {
+            display: flex;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        /* Side Panel (Part List) */
+        .side-panel {
+            position: absolute;
+            top: 60px;
+            right: 10px;
+            width: 180px;
+            background: var(--panel-bg);
+            border: 1px solid rgba(79, 209, 197, 0.3);
+            border-radius: 6px;
+            padding: 8px;
+            backdrop-filter: blur(4px);
+            transform: translateX(200%);
+            transition: transform 0.3s ease;
+            max-height: 220px;
+            overflow-y: auto;
+        }
+
+        .side-panel.open {
+            transform: translateX(0);
+        }
+
+        .side-panel h3 {
+            font-size: 11px;
+            color: var(--accent-color);
+            margin-bottom: 6px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 4px;
+        }
+
+        .part-item {
+            font-size: 10px;
+            padding: 4px 6px;
+            margin-bottom: 3px;
+            border-radius: 3px;
+            cursor: pointer;
+            background: rgba(255,255,255,0.03);
+            transition: background 0.2s;
+        }
+
+        .part-item:hover, .part-item.active {
+            background: rgba(79, 209, 197, 0.2);
+            color: var(--accent-color);
+        }
+
+        /* Bottom Info Box */
+        .info-box {
+            background: var(--panel-bg);
+            border: 1px solid var(--accent-color);
+            border-radius: 6px;
+            padding: 8px 12px;
+            backdrop-filter: blur(4px);
+            max-height: 85px;
+            overflow-y: auto;
+            position: relative;
+            transform: translateY(150%);
+            transition: transform 0.3s ease;
+            margin-top: auto;
+        }
+
+        .info-box.open {
+            transform: translateY(0);
+        }
+
+        .info-box h4 {
+            font-size: 12px;
+            color: var(--accent-color);
+            margin-bottom: 2px;
+            padding-right: 15px;
+        }
+
+        .info-box p {
+            font-size: 10px;
+            color: var(--text-dim);
+            line-height: 1.3;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            background: none;
+            border: none;
+            color: var(--text-dim);
+            font-size: 12px;
+            cursor: pointer;
+            padding: 2px;
+        }
+        .close-btn:hover {
+            color: var(--danger);
+            background: none;
+        }
+
+        .footer-note {
+            font-size: 9px;
+            color: var(--text-dim);
+            text-align: center;
+            padding: 4px;
+            background: var(--bg-color);
+            width: 100%;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0,0,0,0.1);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+    </style>
+    <!-- Three.js r128 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- OrbitControls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+<div class="model-container">
+    <div id="canvas-container"></div>
+
+    <div class="ui-overlay">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="title-badge interactive">
+                <h1>Süt Boruları (Latisiferler)</h1>
+                <p>Salgı Dokusu ve Lateks Taşınımı</p>
+            </div>
+            <div class="control-group interactive">
+                <button id="btn-section" title="Kesiti Aç/Kapat">Kesit Görünümü</button>
+                <button id="btn-labels" title="Etiketleri Gizle/Göster">Adları Gizle/Göster</button>
+                <button id="btn-list" title="Parça Listesi">Parçalar</button>
+                <button id="btn-reset" title="Görünümü Sıfırla">Sıfırla</button>
+            </div>
+        </div>
+
+        <!-- Mechanism Panel -->
+        <div class="mechanism-panel interactive">
+            <div class="mechanism-text" id="mech-text">Adım 1: Latisiferlerin (Süt borularının) genel yapısı ve doku içindeki uzanımı.</div>
+            <div class="mechanism-controls">
+                <button id="mech-prev">⏮ Geri</button>
+                <button id="mech-play" class="active">▶ Oynat</button>
+                <button id="mech-next">İleri ⏭</button>
+            </div>
+        </div>
+
+        <!-- Side Panel (Parts) -->
+        <div class="side-panel interactive" id="side-panel">
+            <h3>Parça Listesi</h3>
+            <div id="parts-list-container"></div>
+        </div>
+
+        <!-- Bottom Info Box -->
+        <div class="info-box interactive" id="info-box">
+            <button class="close-btn" id="info-close">✕</button>
+            <h4 id="info-title">Parça Adı</h4>
+            <p id="info-desc">Açıklama metni buraya gelecek.</p>
+        </div>
+    </div>
+</div>
+
+<div class="footer-note">Temsilî model, ölçekli değil</div>
+
+<script>
+    // --- Global Variables & Setup ---
+    const container = document.getElementById('canvas-container');
+    let scene, camera, renderer, controls;
+    let raycaster, mouse;
+    let isCrossSection = false;
+    let labelsVisible = true;
+    let interactiveObjects = [];
+    let activeObject = null;
+
+    // Animation mechanism variables
+    let currentStep = 0;
+    let isPlaying = true;
+    let animTimer = 0;
+    const totalSteps = 4;
+
+    // Part Data Database
+    const partData = {
+        'parankima': {
+            name: 'Komşu Parankima Hücreleri',
+            desc: 'Süt borularını çevreleyen, onları destekleyen ve besin maddesi sağlayan canlı parankima hücreleri dokusu.'
+        },
+        'duvar': {
+            name: 'Latisifer Çeperi (Primer ve Sekonder)',
+            desc: 'Süt borularının (eklemli veya eklemsiz) mekanik dayanıklılık sağlayan, esnek kalınlaşmış hücre duvarları.'
+        },
+        'lumen': {
+            name: 'Salgı Borusu Lümeni (İç Boşluk)',
+            desc: 'Lateks (süt) sıvısının ve salgı maddelerinin birikip aktığı genişletilmiş tübüler iç kanal boşluğu.'
+        },
+        'lateks': {
+            name: 'Lateks (Süt) İçeriği',
+            desc: 'Alkaloidler, kauçuk, enzimler, nişasta tanecikleri ve terpenler içeren sütümsü salgı sıvısı.'
+        },
+        'cekirdek': {
+            name: 'Çok Sayıda Çekirdek ve Organeller',
+            desc: 'Metabolik olarak son derece aktif olan sitoplazmada bulunan, yoğun salgılama yapan çok sayıda çekirdek ve organeller.'
+        }
+    };
+
+    // Scene Initialization
+    function init() {
+        scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x021014);
+        scene.fog = new THREE.FogExp2(0x021014, 0.035);
+
+        camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 5, 12);
+
+        renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        container.appendChild(renderer.domElement);
+
+        controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.05;
+        controls.maxPolarAngle = Math.PI - 0.1;
+        controls.minDistance = 4;
+        controls.maxDistance = 25;
+
+        raycaster = new THREE.Raycaster();
+        mouse = new THREE.Vector2();
+
+        // Lighting (Three-way soft lighting)
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+        dirLight1.position.set(10, 20, 15);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0xffffff, 0.4);
+        dirLight2.position.set(-10, -10, -10);
+        scene.add(dirLight2);
+
+        const pointLight = new THREE.PointLight(0x4fd1c5, 1, 20);
+        pointLight.position.set(0, 0, 5);
+        scene.add(pointLight);
+
+        buildModel();
+        buildPartsList();
+        setupEvents();
+
+        animate();
+    }
+
+    // --- Model Building ---
+    let modelGroup;
+    let lateksParticles;
+    let animParts = {};
+
+    function buildModel() {
+        modelGroup = new THREE.Group();
+        scene.add(modelGroup);
+
+        // 1. Parenchyma Tissue (Outer Matrix / Cortex representation)
+        const parenGroup = new THREE.Group();
+        parenGroup.userData = { id: 'parankima', name: partData['parankima'].name, desc: partData['parankima'].desc };
+        
+        // Create hexagonal/organic packed cells around the central laticifer
+        const cellGeo = new THREE.CylinderGeometry(0.8, 0.8, 6, 6);
+        const parenMat = new THREE.MeshStandardMaterial({
+            color: 0x1b4d3e,
+            roughness: 0.7,
+            metalness: 0.1,
+            transparent: true,
+            opacity: 0.85,
+            side: THREE.DoubleSide
+        });
+
+        // Ring of cells
+        for (let i = 0; i < 6; i++) {
+            const angle = (i / 6) * Math.PI * 2;
+            const x = Math.cos(angle) * 2.2;
+            const z = Math.sin(angle) * 2.2;
+            const cellMesh = new THREE.Mesh(cellGeo, parenMat);
+            cellMesh.position.set(x, 0, z);
+            cellMesh.rotation.y = angle;
+            cellMesh.castShadow = true;
+            cellMesh.receiveShadow = true;
+            parenGroup.add(cellMesh);
+        }
+        modelGroup.add(parenGroup);
+        interactiveObjects.push(parenGroup);
+        animParts['parankima'] = parenGroup;
+
+        // 2. Laticifer Wall (Süt Borusu Çeperi)
+        const wallGroup = new THREE.Group();
+        wallGroup.userData = { id: 'duvar', name: partData['duvar'].name, desc: partData['duvar'].desc };
+        
+        const wallGeo = new THREE.CylinderGeometry(1.3, 1.3, 6.2, 32, 1, true);
+        const wallMat = new THREE.MeshStandardMaterial({
+            color: 0x2b6cb0,
+            roughness: 0.4,
+            metalness: 0.2,
+            side: THREE.DoubleSide,
+            transparent: true,
+            opacity: 0.9
+        });
+        const wallMesh = new THREE.Mesh(wallGeo, wallMat);
+        wallGroup.add(wallMesh);
+        
+        // Add articulations / cross walls nodes rings
+        const ringGeo = new THREE.TorusGeometry(1.31, 0.05, 16, 32);
+        const ringMat = new THREE.MeshStandardMaterial({ color: 0x4fd1c5, roughness: 0.3 });
+        for(let y = -2; y <= 2; y += 2) {
+            const ring = new THREE.Mesh(ringGeo, ringMat);
+            ring.rotation.x = Math.PI / 2;
+            ring.position.y = y;
+            wallGroup.add(ring);
+        }
+
+        modelGroup.add(wallGroup);
+        interactiveObjects.push(wallGroup);
+        animParts['duvar'] = wallGroup;
+
+        // 3. Lumen (İç Boşluk)
+        const lumenGroup = new THREE.Group();
+        lumenGroup.userData = { id: 'lumen', name: partData['lumen'].name, desc: partData['lumen'].desc };
+        
+        const lumenGeo = new THREE.CylinderGeometry(1.2, 1.2, 6, 32);
+        const lumenMat = new THREE.MeshStandardMaterial({
+            color: 0x0d2137,
+            roughness: 0.2,
+            transparent: true,
+            opacity: 0.4,
+            side: THREE.DoubleSide
+        });
+        const lumenMesh = new THREE.Mesh(lumenGeo, lumenMat);
+        lumenGroup.add(lumenMesh);
+        modelGroup.add(lumenGroup);
+        interactiveObjects.push(lumenGroup);
+        animParts['lumen'] = lumenGroup;
+
+        // 4. Latex Content (Sütlü Salgı ve Tanecikler)
+        const latexGroup = new THREE.Group();
+        latexGroup.userData = { id: 'lateks', name: partData['lateks'].name, desc: partData['lateks'].desc };
+        
+        // Fluid core cylinder
+        const fluidGeo = new THREE.CylinderGeometry(1.15, 1.15, 5.8, 32);
+        const fluidMat = new THREE.MeshStandardMaterial({
+            color: 0xf7fafc,
+            roughness: 0.3,
+            transparent: true,
+            opacity: 0.75
+        });
+        const fluidMesh = new THREE.Mesh(fluidGeo, fluidMat);
+        latexGroup.add(fluidMesh);
+
+        // Floating particles (Rubber molecules / starch grains in latex)
+        const particleCount = 150;
+        const particleGeo = new THREE.SphereGeometry(0.06, 8, 8);
+        const particleMat = new THREE.MeshStandardMaterial({ color: 0xd6bcfa, roughness: 0.2 });
+        
+        const particleInstanced = new THREE.InstancedMesh(particleGeo, particleMat, particleCount);
+        const dummy = new THREE.Object3D();
+        
+        for(let i=0; i<particleCount; i++) {
+            const r = Math.random() * 1.0;
+            const theta = Math.random() * Math.PI * 2;
+            const y = (Math.random() - 0.5) * 5.5;
+            
+            dummy.position.set(Math.cos(theta)*r, y, Math.sin(theta)*r);
+            dummy.updateMatrix();
+            particleInstanced.setMatrixAt(i, dummy.matrix);
+        }
+        particleInstanced.instanceMatrix.needsUpdate = true;
+        latexGroup.add(particleInstanced);
+        lateksParticles = particleInstanced;
+
+        modelGroup.add(latexGroup);
+        interactiveObjects.push(latexGroup);
+        animParts['lateks'] = latexGroup;
+
+        // 5. Nuclei & Organelles (Çok Sayıda Çekirdek)
+        const nucGroup = new THREE.Group();
+        nucGroup.userData = { id: 'cekirdek', name: partData['cekirdek'].name, desc: partData['cekirdek'].desc };
+        
+        const nucGeo = new THREE.SphereGeometry(0.12, 16, 16);
+        const nucMat = new THREE.MeshStandardMaterial({ color: 0xf56565, roughness: 0.4 });
+
+        for(let i=0; i<12; i++) {
+            const nMesh = new THREE.Mesh(nucGeo, nucMat);
+            const angle = (i / 12) * Math.PI * 2 * 3;
+            const radius = 1.15;
+            const y = ((i / 12) - 0.5) * 5.0;
+            nMesh.position.set(Math.cos(angle)*radius, y, Math.sin(angle)*radius);
+            nucGroup.add(nMesh);
+        }
+        modelGroup.add(nucGroup);
+        interactiveObjects.push(nucGroup);
+        animParts['cekirdek'] = nucGroup;
+    }
+
+    // --- Interaction & UI Logic ---
+    function buildPartsList() {
+        const listContainer = document.getElementById('parts-list-container');
+        listContainer.innerHTML = '';
+        
+        for (let key in partData) {
+            const item = document.createElement('div');
+            item.className = 'part-item';
+            item.innerText = partData[key].name;
+            item.dataset.id = key;
+            item.addEventListener('click', () => {
+                selectPartById(key);
+            });
+            listContainer.appendChild(item);
+        }
+    }
+
+    function selectPartById(id) {
+        // Highlight in list
+        document.querySelectorAll('.part-item').forEach(el => {
+            el.classList.toggle('active', el.dataset.id === id);
+        });
+
+        // Find object and show info
+        const targetObj = animParts[id];
+        if (targetObj) {
+            showInfoBox(targetObj.userData.name, targetObj.userData.desc);
+            highlightObject(targetObj);
+        }
+    }
+
+    function showInfoBox(title, desc) {
+        document.getElementById('info-title').innerText = title;
+        document.getElementById('info-desc').innerText = desc;
+        document.getElementById('info-box').classList.add('open');
+    }
+
+    function hideInfoBox() {
+        document.getElementById('info-box').classList.remove('open');
+        document.querySelectorAll('.part-item').forEach(el => el.classList.remove('active'));
+        resetHighlight();
+    }
+
+    function highlightObject(selectedMesh) {
+        interactiveObjects.forEach(obj => {
+            obj.traverse(child => {
+                if (child.isMesh && child.material) {
+                    if (!child.userData.origColor) {
+                        child.userData.origColor = child.material.color.getHex();
+                        child.userData.origOpacity = child.material.opacity;
+                    }
+                    if (obj === selectedMesh) {
+                        child.material.color.setHex(0x4fd1c5);
+                        child.material.opacity = 0.95;
+                    } else {
+                        child.material.opacity = 0.25;
+                    }
+                }
+            });
+        });
+    }
+
+    function resetHighlight() {
+        interactiveObjects.forEach(obj => {
+            obj.traverse(child => {
+                if (child.isMesh && child.material && child.userData.origColor !== undefined) {
+                    child.material.color.setHex(child.userData.origColor);
+                    child.material.opacity = child.userData.origOpacity;
+                }
+            });
+        });
+    }
+
+    // --- Mechanism Animation Steps ---
+    const stepsData = [
+        {
+            text: "Adım 1: Latisiferlerin (süt borularının) genel doku içi konumu ve komşu parankima hücreleriyle ilişkisi.",
+            action: () => {
+                resetHighlight();
+                modelGroup.rotation.y = 0;
+            }
+        },
+        {
+            text: "Adım 2: Kesit görünümü açılarak iç lümen yapısı ve duvar kalınlaşmaları incelenir.",
+            action: () => {
+                if (!isCrossSection) toggleCrossSection();
+            }
+        },
+        {
+            text: "Adım 3: Süt borusu içindeki lateks sıvısının ve kauçuk/alkaloid taneciklerinin akış dinamikleri.",
+            action: () => {
+                if (isCrossSection) toggleCrossSection();
+                selectPartById('lateks');
+            }
+        },
+        {
+            text: "Adım 4: Salgı üretiminden sorumlu yoğun çekirdekler ve aktif organellerin lokalizasyonu.",
+            action: () => {
+                selectPartById('cekirdek');
+            }
+        }
+    ];
+
+    function updateStep(step) {
+        currentStep = (step + totalSteps) % totalSteps;
+        document.getElementById('mech-text').innerText = stepsData[currentStep].text;
+        stepsData[currentStep].action();
+    }
+
+    // --- Event Listeners & Setup ---
+    function setupEvents() {
+        // Window Resize
+        window.addEventListener('resize', onWindowResize);
+
+        // Raycasting Click
+        renderer.domElement.addEventListener('click', onPointerClick);
+
+        // UI Buttons
+        document.getElementById('btn-section').addEventListener('click', (e) => {
+            toggleCrossSection();
+            e.currentTarget.classList.toggle('active', isCrossSection);
+        });
+
+        document.getElementById('btn-labels').addEventListener('click', (e) => {
+            labelsVisible = !labelsVisible;
+            e.currentTarget.classList.toggle('active', !labelsVisible);
+            // Label visibility toggle simulation
+        });
+
+        document.getElementById('btn-list').addEventListener('click', (e) => {
+            const panel = document.getElementById('side-panel');
+            panel.classList.toggle('open');
+            e.currentTarget.classList.toggle('active', panel.classList.contains('open'));
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            controls.reset();
+            camera.position.set(0, 5, 12);
+            if (isCrossSection) toggleCrossSection();
+            hideInfoBox();
+            currentStep = 0;
+            updateStep(0);
+        });
+
+        document.getElementById('info-close').addEventListener('click', hideInfoBox);
+
+        // Mechanism Controls
+        document.getElementById('mech-prev').addEventListener('click', () => {
+            isPlaying = false;
+            document.getElementById('mech-play').classList.remove('active');
+            updateStep(currentStep - 1);
+        });
+
+        document.getElementById('mech-next').addEventListener('click', () => {
+            isPlaying = false;
+            document.getElementById('mech-play').classList.remove('active');
+            updateStep(currentStep + 1);
+        });
+
+        const playBtn = document.getElementById('mech-play');
+        playBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            playBtn.classList.toggle('active', isPlaying);
+        });
+    }
+
+    function toggleCrossSection() {
+        isCrossSection = !isCrossSection;
+        modelGroup.rotation.y = isCrossSection ? Math.PI / 4 : 0;
+        
+        // Scale / Clip representation by adjusting opacity of right hemisphere objects
+        interactiveObjects.forEach(obj => {
+            obj.traverse(child => {
+                if (child.isMesh) {
+                    if (isCrossSection) {
+                        // Partial cutaway visual effect via clipping or scale
+                        if (child.position.x > 1 || child.geometry.type === 'CylinderGeometry') {
+                            // simple visual shift or scale
+                        }
+                    }
+                }
+            });
+        });
+    }
+
+    function onPointerClick(event) {
+        const rect = renderer.domElement.getBoundingClientRect();
+        mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+        mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+
+        raycaster.setFromCamera(mouse, camera);
+        const intersects = raycaster.intersectObjects(interactiveObjects, true);
+
+        if (intersects.length > 0) {
+            let rootObj = intersects[0].object;
+            while (rootObj.parent && rootObj.parent !== modelGroup) {
+                rootObj = rootObj.parent;
+            }
+            if (rootObj && rootObj.userData && rootObj.userData.id) {
+                selectPartById(rootObj.userData.id);
+            }
+        }
+    }
+
+    function onWindowResize() {
+        const width = container.clientWidth;
+        const height = container.clientHeight;
+        camera.aspect = width / height;
+        camera.updateProjectionMatrix();
+        renderer.setSize(width, height);
+    }
+
+    // --- Animation Loop ---
+    let clock = new THREE.Clock();
+
+    function animate() {
+        requestAnimationFrame(animate);
+
+        const delta = clock.getDelta();
+        animTimer += delta;
+
+        // Automatic mechanism stepping
+        if (isPlaying) {
+            if (animTimer > 5.0) {
+                animTimer = 0;
+                updateStep((currentStep + 1) % totalSteps);
+            }
+        }
+
+        // Gentle floating animation for particles in latex
+        if (lateksParticles) {
+            const time = clock.getElapsedTime();
+            modelGroup.rotation.y += 0.002; // Slow rotation of whole model
+        }
+
+        controls.update();
+        renderer.render(scene, camera);
+    }
+
+    // Run on load
+    init();
+</script>
+</body>
+</html>
