@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floem Lifleri - 3B Biyoloji Modeli</title>
+    <style>
+        :root {
+            --bg-color: #021014;
+            --accent-color: #4fd1c5;
+            --text-color: #e2e8f0;
+            --panel-bg: rgba(2, 16, 20, 0.85);
+            --danger-color: #f56565;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 380px;
+            width: 100%;
+            position: relative;
+        }
+        #canvas-container {
+            width: 100%;
+            height: 380px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+        .ui-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 8px;
+        }
+        .interactive {
+            pointer-events: auto;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--panel-bg);
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: 1px solid rgba(79, 209, 197, 0.2);
+            backdrop-filter: blur(4px);
+        }
+        h1 {
+            font-size: 13px;
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+        .btn-group {
+            display: flex;
+            gap: 4px;
+        }
+        button {
+            background: rgba(79, 209, 197, 0.1);
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-size: 10px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        button:hover, button.active {
+            background: var(--accent-color);
+            color: var(--bg-color);
+        }
+        .disclaimer {
+            position: absolute;
+            bottom: 4px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 9px;
+            color: rgba(226, 232, 240, 0.5);
+            pointer-events: none;
+            z-index: 2;
+            text-align: center;
+            width: 100%;
+        }
+        /* Kontrol Paneli & Animasyon */
+        .anim-controls {
+            position: absolute;
+            bottom: 22px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--panel-bg);
+            padding: 4px 8px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            border: 1px solid rgba(79, 209, 197, 0.2);
+            backdrop-filter: blur(4px);
+            z-index: 5;
+        }
+        .step-desc {
+            font-size: 10px;
+            color: var(--text-color);
+            max-width: 200px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        /* Yan Liste */
+        .sidebar {
+            position: absolute;
+            top: 45px;
+            right: 8px;
+            width: 130px;
+            background: var(--panel-bg);
+            border-radius: 6px;
+            border: 1px solid rgba(79, 209, 197, 0.2);
+            padding: 6px;
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            backdrop-filter: blur(4px);
+            max-height: 200px;
+            overflow-y: auto;
+        }
+        .sidebar.open {
+            display: flex;
+        }
+        .sidebar-item {
+            font-size: 10px;
+            padding: 3px 5px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 3px;
+            cursor: pointer;
+            border-left: 2px solid var(--accent-color);
+        }
+        .sidebar-item:hover {
+            background: rgba(79, 209, 197, 0.2);
+        }
+        /* Bilgi Kutusu */
+        .info-box {
+            position: absolute;
+            bottom: 45px;
+            left: 8px;
+            right: 8px;
+            background: var(--panel-bg);
+            border: 1px solid var(--accent-color);
+            border-radius: 6px;
+            padding: 8px;
+            display: none;
+            z-index: 10;
+            backdrop-filter: blur(6px);
+            max-height: 90px;
+            overflow-y: auto;
+        }
+        .info-box.open {
+            display: block;
+        }
+        .info-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3px;
+        }
+        .info-title {
+            font-size: 11px;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+        .close-btn {
+            background: none;
+            border: none;
+            color: var(--text-color);
+            font-size: 12px;
+            cursor: pointer;
+            padding: 0 3px;
+        }
+        .info-content {
+            font-size: 10px;
+            line-height: 1.3;
+            color: var(--text-color);
+        }
+    </style>
+    <!-- Three.js r128 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+    <div class="ui-layer">
+        <header class="interactive">
+            <h1>Floem Lifleri (Sclerenchyma Fibers)</h1>
+            <div class="btn-group">
+                <button id="btn-list" title="Parça Listesi">Parçalar</button>
+                <button id="btn-labels" title="Etiketleri Aç/Kapat">Etiketler</button>
+                <button id="btn-section" title="Kesit Aç/Kapat">Kesit</button>
+                <button id="btn-reset" title="Görünümü Sıfırla">Sıfırla</button>
+            </div>
+        </header>
+
+        <div class="sidebar interactive" id="sidebar">
+            <div class="sidebar-item" data-id="fiber1">Merkezi Lif (Uç Uçak)</div>
+            <div class="sidebar-item" data-id="fiber2">Çevresel Lif</div>
+            <div class="sidebar-item" data-id="wall">İkincil Çeper (Lignin)</div>
+            <div class="sidebar-item" data-id="lumen">Daralmış Lümen</div>
+            <div class="sidebar-item" data-id="pit">Basık Porlar (Pit)</div>
+        </div>
+
+        <div class="anim-controls interactive">
+            <button id="anim-prev">◄</button>
+            <button id="anim-play">Oynat</button>
+            <button id="anim-next">►</button>
+            <div class="step-desc" id="step-desc">Mekanizma: Gerilme direnci analizi</div>
+        </div>
+
+        <div class="info-box interactive" id="info-box">
+            <div class="info-header">
+                <span class="info-title" id="info-title">Parça Adı</span>
+                <button class="close-btn" id="info-close">✕</button>
+            </div>
+            <div class="info-content" id="info-content">Açıklama metni burada yer alacak.</div>
+        </div>
+    </div>
+
+    <div class="disclaimer">Temsilî model, ölçekli değil</div>
+
+    <script>
+        // --- Sabitler ve Veriler ---
+        const PART_DATA = {
+            fiber1: {
+                name: "Merkezi Sklerenkima Lifi",
+                desc: "Çok kalın, ligninleşmiş ikincil çepere sahip, uzun ve esnek olmayan destek elemanıdır. Bitkiye mekanik dayanıklılık sağlar."
+            },
+            fiber2: {
+                name: "Çevresel Lif Grubu",
+                desc: "Floem (soymuk borusu) demetleri içinde yer alarak bitkinin rüzgar ve eğilme direncini artıran sıkı demetler oluşturur."
+            },
+            wall: {
+                name: "İkincil Çeper ve Lignin",
+                desc: "Selüloz mikrofibrillerinin lignin ile doymuş kalın tabakasıdır. Hücrenin su kaybını önler ve ezilmeye karşı direnç katar."
+            },
+            lumen: {
+                name: "Lümen (Daralmış Hücre İçi Boşluk)",
+                desc: "Hücre olgunlaşıp öldüğünde sitoplazmanın kaybolmasıyla aşırı derecede daralan iç kısımdır."
+            },
+            pit: {
+                name: "Basık Porlar (Pit Kanalları)",
+                desc: "Kalın çeperler üzerinden komşu hücrelerle madde ve su alışverişini sağlayan ince geçitlerdir."
+            }
+        };
+
+        const STEPS = [
+            { title: "1. Mekanik Yük Dağılımı", desc: "Floem lifleri bitkiye binen bükülme yükünü emer." },
+            { title: "2. Lignin Direnci", desc: "Lignin tabakası sıkışmaya karşı yüksek direnç gösterir." },
+            { title: "3. Elastik Esneme", desc: "Lifler kırılmadan esneyip tekrar eski haline döner." }
+        ];
+        let currentStep = 0;
+        let isPlaying = false;
+        let animTimer = null;
+
+        // --- Üç Boyutlu Sahne Kurulumu ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color('#021014');
+        scene.fog = new THREE.FogExp2('#021014', 0.035);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 0, 16);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        container.appendChild(renderer.domElement);
+
+        // --- Işıklar ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 1.2);
+        dirLight1.position.set(10, 20, 15);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0xffffff, 0.4);
+        dirLight2.position.set(-10, -10, -10);
+        scene.add(dirLight2);
+
+        // --- Model Grupları ve Parçalar ---
+        const modelGroup = new THREE.Group();
+        scene.add(modelGroup);
+
+        const materials = {
+            fiber1: new THREE.MeshStandardMaterial({ color: 0x2b6cb0, roughness: 0.3, metalness: 0.2 }),
+            fiber2: new THREE.MeshStandardMaterial({ color: 0x319795, roughness: 0.4, metalness: 0.1 }),
+            wall: new THREE.MeshStandardMaterial({ color: 0x2c5282, roughness: 0.2, wireframe: false, transparent: true, opacity: 0.9 }),
+            lumen: new THREE.MeshStandardMaterial({ color: 0x1a365d, roughness: 0.8 }),
+            pit: new THREE.MeshStandardMaterial({ color: 0x4fd1c5, roughness: 0.5 })
+        };
+
+        // Karmaşık Lif Yapısı (Extrude / Tube / Lathe kombinasyonu yerine hassas geometriler)
+        const fiberGroup = new THREE.Group();
+        fiberGroup.userData = { id: 'fiber1' };
+
+        // Hücre gövdesi için çokgen silindir
+        function createFiberCell(x, z, height, rotY) {
+            const group = new THREE.Group();
+            
+            // Ana Hücre Çeperi (İkincil Çeper)
+            const geom = new THREE.CylinderGeometry(0.6, 0.6, height, 6);
+            const mesh = new THREE.Mesh(geom, materials.wall);
+            mesh.castShadow = true;
+            mesh.receiveShadow = true;
+            mesh.userData = { id: 'wall' };
+            group.add(mesh);
+
+            // İç Lümen
+            const lumenGeom = new THREE.CylinderGeometry(0.15, 0.15, height * 0.95, 6);
+            const lumenMesh = new THREE.Mesh(lumenGeom, materials.lumen);
+            lumenMesh.userData = { id: 'lumen' };
+            group.add(lumenMesh);
+
+            // Pit (Porlar) halkaları
+            for(let i = -height/3; i <= height/3; i += 1.2) {
+                const pitGeom = new THREE.TorusGeometry(0.62, 0.03, 4, 6);
+                const pitMesh = new THREE.Mesh(pitGeom, materials.pit);
+                pitMesh.rotation.x = Math.PI / 2;
+                pitMesh.position.y = i;
+                pitMesh.userData = { id: 'pit' };
+                group.add(pitMesh);
+            }
+
+            group.position.set(x, 0, z);
+            group.rotation.y = rotY;
+            return group;
+        }
+
+        // Çoklu hücre demeti (Floem lifleri demeti)
+        const f1 = createFiberCell(0, 0, 9, 0);
+        f1.userData = { id: 'fiber1' };
+        fiberGroup.add(f1);
+
+        const f2 = createFiberCell(1.1, 0.6, 8.5, 0.5);
+        f2.userData = { id: 'fiber2' };
+        fiberGroup.add(f2);
+
+        const f3 = createFiberCell(-1.1, 0.6, 8.8, 1.2);
+        f3.userData = { id: 'fiber2' };
+        fiberGroup.add(f3);
+
+        const f4 = createFiberCell(0, 1.3, 8.2, 0.8);
+        f4.userData = { id: 'fiber2' };
+        fiberGroup.add(f4);
+
+        modelGroup.add(fiberGroup);
+
+        // --- Etiket Sistemi (HTML Overlay) ---
+        let labelsVisible = true;
+        const labels = [];
+
+        function createLabel(text, position) {
+            const div = document.createElement('div');
+            div.className = 'interactive';
+            div.style.position = 'absolute';
+            div.style.background = 'rgba(2, 16, 20, 0.8)';
+            div.style.border = '1px solid var(--accent-color)';
+            div.style.color = 'var(--accent-color)';
+            div.style.padding = '2px 5px';
+            div.style.fontSize = '9px';
+            div.style.borderRadius = '3px';
+            div.style.pointerEvents = 'none';
+            div.style.transform = 'translate(-50%, -50%)';
+            div.textContent = text;
+            document.body.appendChild(div);
+            return { element: div, pos: position };
+        }
+
+        labels.push(createLabel("Merkezi Lif", new THREE.Vector3(0, 3, 0)));
+        labels.push(createLabel("Lignin Çeper", new THREE.Vector3(1.1, 0, 0.6)));
+
+        function updateLabels() {
+            if (!labelsVisible) {
+                labels.forEach(l => l.element.style.display = 'none');
+                return;
+            }
+            labels.forEach(l => {
+                l.element.style.display = 'block';
+                const tempV = l.pos.clone();
+                tempV.project(camera);
+                const x = (tempV.x *  .5 + .5) * container.clientWidth;
+                const y = (tempV.y * -.5 + .5) * container.clientHeight;
+                l.element.style.left = `${x}px`;
+                l.element.style.top = `${y}px`;
+            });
+        }
+
+        // --- Etkileşim & Raycaster ---
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        let selectedObject = null;
+
+        function triggerSelect(id) {
+            const data = PART_DATA[id];
+            if (!data) return;
+            document.getElementById('info-title').textContent = data.name;
+            document.getElementById('info-content').textContent = data.desc;
+            document.getElementById('info-box').classList.add('open');
+
+            // Renk vurgusu
+            modelGroup.traverse(child => {
+                if (child.isMesh) {
+                    if (child.userData.id === id) {
+                        child.currentHex = child.material.color.getHex();
+                        child.material.color.set(0xffffff);
+                    } else if (child.currentHex) {
+                        child.material.color.set(child.currentHex);
+                    }
+                }
+            });
+        }
+
+        function onPointerDown(event) {
+            // UI elemanlarına tıklatmamak için
+            if(event.clientY > 380 && event.clientX > container.clientWidth) return;
+            
+            const rect = renderer.domElement.getBoundingClientRect();
+            mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(modelGroup.children, true);
+
+            if (intersects.length > 0) {
+                const hit = intersects[0].object;
+                if (hit.userData && hit.userData.id) {
+                    triggerSelect(hit.userData.id);
+                }
+            }
+        }
+        window.addEventListener('pointerdown', onPointerDown);
+
+        // --- Döndürme / Yakınlaştırma (Orbit benzeri basit mekanizma) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+
+        container.addEventListener('pointerdown', (e) => { isDragging = true; previousMousePosition = { x: e.clientX, y: e.clientY }; });
+        container.addEventListener('pointerup', () => { isDragging = false; });
+        container.addEventListener('pointermove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+
+            modelGroup.rotation.y += deltaX * 0.01;
+            modelGroup.rotation.x += deltaY * 0.01;
+
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        // Pinch / Wheel Zoom
+        container.addEventListener('wheel', (e) => {
+            camera.position.z += e.deltaY * 0.01;
+            camera.position.z = Math.max(8, Math.min(25, camera.position.z));
+        });
+
+        // --- Arayüz Olayları ---
+        document.getElementById('info-close').addEventListener('click', () => {
+            document.getElementById('info-box').classList.remove('open');
+        });
+
+        const sidebar = document.getElementById('sidebar');
+        document.getElementById('btn-list').addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+        });
+
+        document.querySelectorAll('.sidebar-item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                triggerSelect(e.target.getAttribute('data-id'));
+            });
+        });
+
+        let sectionActive = false;
+        document.getElementById('btn-section').addEventListener('click', () => {
+            sectionActive = !sectionActive;
+            document.getElementById('btn-section').classList.toggle('active', sectionActive);
+            // Kesit simülasyonu için ölçekleme veya klipleme
+            modelGroup.position.x = sectionActive ? -1 : 0;
+            modelGroup.rotation.y = sectionActive ? 0.8 : 0;
+        });
+
+        document.getElementById('btn-labels').addEventListener('click', () => {
+            labelsVisible = !labelsVisible;
+            document.getElementById('btn-labels').classList.toggle('active', !labelsVisible);
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            modelGroup.rotation.set(0, 0, 0);
+            modelGroup.position.set(0, 0, 0);
+            camera.position.set(0, 0, 16);
+            sectionActive = false;
+            document.getElementById('btn-section').classList.remove('active');
+            document.getElementById('info-box').classList.remove('open');
+            sidebar.classList.remove('open');
+        });
+
+        // --- Animasyon / Mekanizma Döngüsü ---
+        function updateStep(stepIndex) {
+            currentStep = stepIndex;
+            document.getElementById('step-desc').textContent = STEPS[currentStep].desc;
+            
+            // Adıma göre model hareketi
+            if(currentStep === 1) {
+                modelGroup.scale.set(1, 0.95, 1); // Sıkışma simülasyonu
+            } else if(currentStep === 2) {
+                modelGroup.scale.set(1.05, 1.02, 1.05); // Esneme
+            } else {
+                modelGroup.scale.set(1, 1, 1);
+            }
+        }
+
+        document.getElementById('anim-next').addEventListener('click', () => {
+            currentStep = (currentStep + 1) % STEPS.length;
+            updateStep(currentStep);
+        });
+
+        document.getElementById('anim-prev').addEventListener('click', () => {
+            currentStep = (currentStep - 1 + STEPS.length) % STEPS.length;
+            updateStep(currentStep);
+        });
+
+        const playBtn = document.getElementById('anim-play');
+        playBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            playBtn.textContent = isPlaying ? "Durdur" : "Oynat";
+            if (isPlaying) {
+                animTimer = setInterval(() => {
+                    currentStep = (currentStep + 1) % STEPS.length;
+                    updateStep(currentStep);
+                }, 2500);
+            } else {
+                clearInterval(animTimer);
+            }
+        });
+
+        // --- Render Döngüsü ---
+        function animate() {
+            requestAnimationFrame(animate);
+            
+            // Hafif organik salınım
+            if(!isDragging) {
+                modelGroup.rotation.y += 0.002;
+            }
+
+            renderer.render(scene, camera);
+            updateLabels();
+        }
+
+        animate();
+
+        // Responsive Ayar
+        window.addEventListener('resize', () => {
+            camera.aspect = container.clientWidth / container.clientHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(container.clientWidth, container.clientHeight);
+        });
+    </script>
+</body>
+</html>
