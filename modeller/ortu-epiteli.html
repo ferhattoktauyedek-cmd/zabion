@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Örtü Epiteli - 3B Biyoloji Modeli</title>
+    <style>
+        :root {
+            --bg-color: #021014;
+            --accent-color: #4fd1c5;
+            --text-color: #e2e8f0;
+            --panel-bg: rgba(2, 16, 20, 0.85);
+            --danger-color: #f56565;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            overflow: hidden;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        #canvas-container {
+            width: 100%;
+            height: 380px;
+            position: relative;
+            background-color: var(--bg-color);
+        }
+        canvas {
+            display: block;
+            width: 100% !important;
+            height: 100% !important;
+        }
+        .ui-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 10px;
+        }
+        .interactive {
+            pointer-events: auto;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--panel-bg);
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid rgba(79, 209, 197, 0.2);
+            backdrop-filter: blur(4px);
+        }
+        h1 {
+            font-size: 1rem;
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+        .btn-group {
+            display: flex;
+            gap: 6px;
+        }
+        button {
+            background: rgba(79, 209, 197, 0.1);
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.75rem;
+            transition: all 0.2s;
+        }
+        button:hover {
+            background: var(--accent-color);
+            color: var(--bg-color);
+        }
+        .control-panel {
+            background: var(--panel-bg);
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid rgba(79, 209, 197, 0.2);
+            backdrop-filter: blur(4px);
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .mechanism-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        #step-description {
+            font-size: 0.75rem;
+            text-align: center;
+            color: var(--text-color);
+            min-height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .sidebar {
+            position: absolute;
+            top: 60px;
+            right: 10px;
+            width: 200px;
+            max-height: 220px;
+            background: var(--panel-bg);
+            border: 1px solid rgba(79, 209, 197, 0.2);
+            border-radius: 8px;
+            padding: 8px;
+            overflow-y: auto;
+            display: none;
+            backdrop-filter: blur(4px);
+            z-index: 10;
+        }
+        .sidebar.active {
+            display: block;
+        }
+        .sidebar h3 {
+            font-size: 0.8rem;
+            color: var(--accent-color);
+            margin-bottom: 6px;
+            border-bottom: 1px solid rgba(79, 209, 197, 0.2);
+            padding-bottom: 4px;
+        }
+        .part-item {
+            font-size: 0.75rem;
+            padding: 4px 6px;
+            margin-bottom: 2px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .part-item:hover {
+            background: rgba(79, 209, 197, 0.2);
+        }
+        .info-box {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            max-height: 25vh;
+            background: var(--panel-bg);
+            border: 1px solid var(--accent-color);
+            border-radius: 8px;
+            padding: 10px;
+            backdrop-filter: blur(6px);
+            display: none;
+            z-index: 20;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .info-box.active {
+            display: block;
+        }
+        .info-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4px;
+        }
+        .info-title {
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+        .close-btn {
+            background: none;
+            border: none;
+            color: var(--danger-color);
+            font-size: 1rem;
+            cursor: pointer;
+            padding: 0 4px;
+        }
+        .info-desc {
+            font-size: 0.75rem;
+            line-height: 1.3;
+        }
+        footer-note {
+            display: block;
+            text-align: center;
+            font-size: 0.65rem;
+            color: rgba(226, 232, 240, 0.6);
+            padding: 4px;
+            background: var(--bg-color);
+        }
+    </style>
+</head>
+<body>
+    <div id="canvas-container">
+        <div class="ui-overlay">
+            <header class="interactive">
+                <h1>Örtü Epiteli (Stratifiye Yassı)</h1>
+                <div class="btn-group">
+                    <button id="btn-list">Parçalar</button>
+                    <button id="btn-labels">Adları Gizle</button>
+                    <button id="btn-reset">Sıfırla</button>
+                </div>
+            </header>
+
+            <div class="control-panel interactive">
+                <div class="mechanism-controls">
+                    <button id="btn-play">Oynat</button>
+                    <button id="btn-pause">Durdur</button>
+                    <button id="btn-prev">Geri</button>
+                    <button id="btn-next">İleri</button>
+                </div>
+                <div id="step-description">Mekanizma: Hücre yenilenmesi (mitoz) ve koruyucu bariyer işlevi.</div>
+            </div>
+
+            <div class="sidebar interactive" id="part-sidebar">
+                <h3>Parça Listesi</h3>
+                <div id="sidebar-items"></div>
+            </div>
+
+            <div class="info-box interactive" id="info-box">
+                <div class="info-header">
+                    <span class="info-title" id="info-title">Başlık</span>
+                    <button class="close-btn" id="info-close">&times;</button>
+                </div>
+                <div class="info-desc" id="info-desc">Açıklama</div>
+            </div>
+        </div>
+    </div>
+    <footer-note>Temsilî model, ölçekli değil</footer-note>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // --- Sabit Veriler ve Parça Tanımları ---
+        const PART_DATA = {
+            basal: { name: "Bazal Lamine / Membran", desc: "Epitel dokuyu alttaki bağ dokuya bağlayan, hücre dışı matristen oluşan ince yapılı destek katman." },
+            stem: { name: "Kök Hücreler (Stratum Basale)", desc: "Aktif mitoz bölünme geçirerek sürekli yeni hücre üreten ve üst katmanları yenileyen kübik/prizmatik hücreler." },
+            spinous: { name: "Stratum Spinozum (Dikenli Katman)", desc: "Hücrelerin birbirine desmozomlarla sıkıca tutunduğu, dikenimsi çıkıntılara sahip çok katlı polyhedral hücreler." },
+            granular: { name: "Stratum Granulosum (Granüllü Katman)", desc: "Keratohiyalin granülleri içeren, hücrelerin yassılaşmaya başladığı ve çekirdeklerini kaybetmeye hazırlandığı katman." },
+            corneum: { name: "Stratum Korneum (Keratinize Katman)", desc: "Ölmüş, çekirdeksiz, içi tamamen keratin proteiniyle dolmuş yassı hücrelerden oluşan en üst koruyucu bariyer." },
+            molecule: { name: "Koruyucu Moleküller / İyonlar", desc: "Dış ortama karşı bariyer oluşturan su ve koruyucu lipid/protein moleküllerinin difüzyon/akış dinamiği." }
+        };
+
+        // --- Sahne, Kamera, Renderer Kurulumu ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0x021014, 0.05);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 2, 12);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        container.appendChild(renderer.domElement);
+
+        // --- Işıklandırma ---
+        const ambientLight = new THREE.AmbientLight(0x0a2530, 1.5);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 2.0);
+        dirLight1.position.set(5, 10, 7);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x3182ce, 1.0);
+        dirLight2.position.set(-5, -5, -5);
+        scene.add(dirLight2);
+
+        const pointLight = new THREE.PointLight(0xffffff, 1, 10);
+        pointLight.position.set(0, 0, 3);
+        scene.add(pointLight);
+
+        // --- Model Grupları ve Parçalar ---
+        const tissueGroup = new THREE.Group();
+        scene.add(tissueGroup);
+
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        let interactiveObjects = [];
+        let labelsVisible = true;
+
+        // Materyaller
+        const matBasal = new THREE.MeshStandardMaterial({ color: 0x2b6cb0, roughness: 0.4, metalness: 0.1, side: THREE.DoubleSide });
+        const matStem = new THREE.MeshStandardMaterial({ color: 0x319795, roughness: 0.5, metalness: 0.1 });
+        const matSpinous = new THREE.MeshStandardMaterial({ color: 0x4fd1c5, roughness: 0.5, metalness: 0.1, transparent: true, opacity: 0.9 });
+        const matGranular = new THREE.MeshStandardMaterial({ color: 0x68d391, roughness: 0.6, metalness: 0.1 });
+        const matCorneum = new THREE.MeshStandardMaterial({ color: 0xa0aec0, roughness: 0.8, metalness: 0.2 });
+        const matMolecule = new THREE.MeshBasicMaterial({ color: 0xf6e05e });
+
+        // 1. Bazal Lamine (Alt tabaka)
+        const basalGeo = new THREE.PlaneGeometry(8, 4, 16, 16);
+        // Dalgalı doku için vertex manipülasyonu
+        const posAttr = basalGeo.attributes.position;
+        for(let i=0; i<posAttr.count; i++) {
+            let x = posAttr.getX(i);
+            let y = posAttr.getY(i);
+            posAttr.setZ(i, Math.sin(x * 1.5) * 0.2 + Math.cos(y * 1.5) * 0.2);
+        }
+        basalGeo.computeVertexNormals();
+        const basalMesh = new THREE.Mesh(basalGeo, matBasal);
+        basalMesh.rotation.x = -Math.PI / 2;
+        basalMesh.position.y = -2;
+        basalMesh.userData = { id: 'basal' };
+        tissueGroup.add(basalMesh);
+        interactiveObjects.push(basalMesh);
+
+        // Katmanları oluşturan hücre grupları
+        const stemGroup = new THREE.Group();
+        stemGroup.userData = { id: 'stem' };
+        const spinousGroup = new THREE.Group();
+        spinousGroup.userData = { id: 'spinous' };
+        const granularGroup = new THREE.Group();
+        granularGroup.userData = { id: 'granular' };
+        const corneumGroup = new THREE.Group();
+        corneumGroup.userData = { id: 'corneum' };
+
+        // Hücre oluşturma yardımcı fonksiyonu
+        function createCell(geometry, material, x, y, z, scaleX=1, scaleY=1, scaleZ=1) {
+            const mesh = new THREE.Mesh(geometry, material);
+            mesh.position.set(x, y, z);
+            mesh.scale.set(scaleX, scaleY, scaleZ);
+            mesh.castShadow = true;
+            mesh.receiveShadow = true;
+            return mesh;
+        }
+
+        const cellGeo = new THREE.SphereGeometry(0.35, 16, 16);
+
+        // Stratum Basale (Tek kat kübik/prizmatik)
+        for(let x = -3.5; x <= 3.5; x += 0.5) {
+            for(let z = -1.5; z <= 1.5; z += 0.5) {
+                let cell = createCell(cellGeo, matStem, x + (Math.random()*0.1), -1.5, z + (Math.random()*0.1), 1.2, 0.8, 1.2);
+                cell.userData = { id: 'stem' };
+                stemGroup.add(cell);
+                interactiveObjects.push(cell);
+            }
+        }
+
+        // Stratum Spinozum (Çok katlı polihedral)
+        for(let y = -1.0; y <= -0.2; y += 0.4) {
+            for(let x = -3.5; x <= 3.5; x += 0.5) {
+                for(let z = -1.5; z <= 1.5; z += 0.5) {
+                    let cell = createCell(cellGeo, matSpinous, x + (Math.random()*0.1), y, z + (Math.random()*0.1), 1.0, 0.9, 1.0);
+                    cell.userData = { id: 'spinous' };
+                    spinousGroup.add(cell);
+                    interactiveObjects.push(cell);
+                }
+            }
+        }
+
+        // Stratum Granulosum (Yassılaşmış granüllü)
+        for(let y = 0.2; y <= 0.6; y += 0.4) {
+            for(let x = -3.5; x <= 3.5; x += 0.5) {
+                for(let z = -1.5; z <= 1.5; z += 0.5) {
+                    let cell = createCell(cellGeo, matGranular, x + (Math.random()*0.1), y, z + (Math.random()*0.1), 1.3, 0.5, 1.3);
+                    cell.userData = { id: 'granular' };
+                    granularGroup.add(cell);
+                    interactiveObjects.push(cell);
+                }
+            }
+        }
+
+        // Stratum Korneum (Ölü, keratoz yassı hücreler)
+        for(let y = 1.0; y <= 1.8; y += 0.4) {
+            for(let x = -3.5; x <= 3.5; x += 0.5) {
+                for(let z = -1.5; z <= 1.5; z += 0.5) {
+                    let cell = createCell(cellGeo, matCorneum, x + (Math.random()*0.1), y, z + (Math.random()*0.1), 1.5, 0.3, 1.5);
+                    cell.userData = { id: 'corneum' };
+                    corneumGroup.add(cell);
+                    interactiveObjects.push(cell);
+                }
+            }
+        }
+
+        tissueGroup.add(stemGroup);
+        tissueGroup.add(spinousGroup);
+        tissueGroup.add(granularGroup);
+        tissueGroup.add(corneumGroup);
+
+        // Hareketli Moleküller (Bariyer etkileşimi simülasyonu)
+        const molGeo = new THREE.SphereGeometry(0.08, 8, 8);
+        const molecules = [];
+        const molGroup = new THREE.Group();
+        molGroup.userData = { id: 'molecule' };
+        for(let i=0; i<30; i++) {
+            let m = new THREE.Mesh(molGeo, matMolecule);
+            m.position.set((Math.random()-0.5)*7, 2.5 + Math.random()*0.5, (Math.random()-0.5)*3);
+            m.userData = { id: 'molecule', speed: 0.02 + Math.random()*0.02, offset: Math.random()*Math.PI };
+            molGroup.add(m);
+            molecules.push(m);
+            interactiveObjects.push(m);
+        }
+        scene.add(molGroup);
+
+
+        // --- Etkileşim ve Kontroller (Orbit benzeri fare döndürme) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+        let targetRotation = { x: 0.2, y: -0.5 };
+
+        tissueGroup.rotation.x = targetRotation.x;
+        tissueGroup.rotation.y = targetRotation.y;
+        molGroup.rotation.x = targetRotation.x;
+        molGroup.rotation.y = targetRotation.y;
+
+        container.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        container.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+
+            targetRotation.y += deltaX * 0.005;
+            targetRotation.x += deltaY * 0.005;
+
+            // X ekseni sınırla
+            targetRotation.x = Math.max(-Math.PI/3, Math.min(Math.PI/3, targetRotation.x));
+
+            tissueGroup.rotation.y = targetRotation.y;
+            tissueGroup.rotation.x = targetRotation.x;
+            molGroup.rotation.y = targetRotation.y;
+            molGroup.rotation.x = targetRotation.x;
+
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        window.addEventListener('mouseup', () => { isDragging = false; });
+
+        // Touch desteği
+        container.addEventListener('touchstart', (e) => {
+            if(e.touches.length === 1) {
+                isDragging = true;
+                previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+            }
+        });
+
+        container.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const deltaX = e.touches[0].clientX - previousMousePosition.x;
+            const deltaY = e.touches[0].clientY - previousMousePosition.y;
+
+            targetRotation.y += deltaX * 0.005;
+            targetRotation.x += deltaY * 0.005;
+            targetRotation.x = Math.max(-Math.PI/3, Math.min(Math.PI/3, targetRotation.x));
+
+            tissueGroup.rotation.y = targetRotation.y;
+            tissueGroup.rotation.x = targetRotation.x;
+            molGroup.rotation.y = targetRotation.y;
+            molGroup.rotation.x = targetRotation.x;
+
+            previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        });
+
+        window.addEventListener('touchend', () => { isDragging = false; });
+
+        // Zoom (Wheel)
+        container.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            camera.position.z += e.deltaY * 0.005;
+            camera.position.z = Math.max(5, Math.min(18, camera.position.z));
+        }, { passive: false });
+
+
+        // --- UI Mantığı ve Bilgi Kutuları ---
+        const infoBox = document.getElementById('info-box');
+        const infoTitle = document.getElementById('info-title');
+        const infoDesc = document.getElementById('info-desc');
+        const infoClose = document.getElementById('info-close');
+        const sidebar = document.getElementById('part-sidebar');
+        const sidebarItems = document.getElementById('sidebar-items');
+
+        // Sidebar listesini doldur
+        for (let key in PART_DATA) {
+            const div = document.createElement('div');
+            div.className = 'part-item';
+            div.textContent = PART_DATA[key].name;
+            div.onclick = () => showInfo(key);
+            sidebarItems.appendChild(div);
+        }
+
+        function showInfo(key) {
+            const data = PART_DATA[key];
+            if(data) {
+                infoTitle.textContent = data.name;
+                infoDesc.textContent = data.desc;
+                infoBox.classList.add('active');
+            }
+        }
+
+        infoClose.onclick = () => { infoBox.classList.remove('active'); };
+
+        // Raycasting ile tıklama tespiti
+        container.addEventListener('click', (e) => {
+            // UI elemanlarına tıklandıysa yoksay
+            if(e.target.closest('.interactive') && !e.target.classList.contains('part-item')) return;
+
+            const rect = container.getBoundingClientRect();
+            mouse.x = ((e.clientX - rect.left) / container.clientWidth) * 2 - 1;
+            mouse.y = -((e.clientY - rect.top) / container.clientHeight) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(interactiveObjects);
+
+            if(intersects.length > 0) {
+                const hitId = intersects[0].object.userData.id;
+                if(hitId) showInfo(hitId);
+            }
+        });
+
+
+        // --- Mekanizma Animasyon Adımları ---
+        let currentStep = 1;
+        let isPlaying = false;
+        const stepsDesc = [
+            "Adım 1: Stratum basale kök hücreleri aktif mitozla çoğalır ve yukarı doğru itilir.",
+            "Adım 2: Hücreler spinöz katmana geçer, desmozomlarla sıkıca kenetlenir.",
+            "Adım 3: Granüllü katmanda hücreler yassılaşır ve keratin biriktirir.",
+            "Adım 4: En üst korneum katmanı ölü hücrelerle dış etkenlere karşı tam bariyer kurar."
+        ];
+
+        document.getElementById('btn-play').onclick = () => { isPlaying = true; };
+        document.getElementById('btn-pause').onclick = () => { isPlaying = false; };
+        document.getElementById('btn-next').onclick = () => { changeStep(1); };
+        document.getElementById('btn-prev').onclick = () => { changeStep(-1); };
+
+        function changeStep(dir) {
+            currentStep += dir;
+            if(currentStep > 4) currentStep = 1;
+            if(currentStep < 1) currentStep = 4;
+            document.getElementById('step-description').textContent = stepsDesc[currentStep-1];
+            
+            // Adıma göre görsel vurgu (örneğin katmanları şeffaflaştırma)
+            stemGroup.visible = (currentStep === 1 || isPlaying);
+            spinousGroup.visible = (currentStep === 2 || isPlaying);
+            granularGroup.visible = (currentStep === 3 || isPlaying);
+            corneumGroup.visible = (currentStep === 4 || isPlaying);
+        }
+
+        // --- UI Düğme İşlevleri ---
+        document.getElementById('btn-list').onclick = () => { sidebar.classList.toggle('active'); };
+        document.getElementById('btn-reset').onclick = () => {
+            targetRotation.x = 0.2;
+            targetRotation.y = -0.5;
+            tissueGroup.rotation.set(targetRotation.x, targetRotation.y, 0);
+            molGroup.rotation.set(targetRotation.x, targetRotation.y, 0);
+            camera.position.set(0, 2, 12);
+            infoBox.classList.remove('active');
+        };
+
+        const btnLabels = document.getElementById('btn-labels');
+        btnLabels.onclick = () => {
+            labelsVisible = !labelsVisible;
+            btnLabels.textContent = labelsVisible ? "Adları Gizle" : "Adları Göster";
+            // Bu modelde doğrudan 3B yazı etiketleri yerine bilgi kutuları kullanıldığı için sidebar ve bilgi akışı yönetilir.
+        };
+
+
+        // --- Ana Animasyon Döngüsü ---
+        let clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            let delta = clock.getDelta();
+            let time = clock.getElapsedTime();
+
+            // Molekül hareketi simülasyonu (Bariyer çarpışması)
+            molecules.forEach(m => {
+                m.position.y -= m.userData.speed;
+                if(m.position.y < 1.0) {
+                    // Korneum bariyerine çarpıp geri sekme / yok olma simülasyonu
+                    m.position.y = 2.8;
+                    m.position.x = (Math.random()-0.5)*7;
+                    m.position.z = (Math.random()-0.5)*3;
+                }
+            });
+
+            // Otomatik mekanizma turu
+            if(isPlaying && Math.floor(time * 0.5) % 4 !== currentStep - 1) {
+                currentStep = (Math.floor(time * 0.5) % 4) + 1;
+                document.getElementById('step-description').textContent = stepsDesc[currentStep-1];
+                stemGroup.visible = true;
+                spinousGroup.visible = true;
+                granularGroup.visible = true;
+                corneumGroup.visible = true;
+            }
+
+            renderer.render(scene, camera);
+        }
+
+        animate();
+
+        // Pencere Boyutu Ayarı
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+    </script>
+</body>
+</html>
