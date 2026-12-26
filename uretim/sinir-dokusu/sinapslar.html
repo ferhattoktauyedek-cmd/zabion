@@ -10,352 +10,368 @@
         #canvas-container { width: 100%; height: 380px; position: relative; }
         canvas { display: block; width: 100%; height: 100%; }
         
-        /* UI Overlay */
-        .ui-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; display: flex; flex-direction: column; justify-content: space-between; padding: 8px; }
-        .interactive { pointer-events: auto; }
-        
-        header { display: flex; justify-content: space-between; align-items: center; width: 100%; }
-        h1 { font-size: 13px; font-weight: 600; color: #4fd1c5; background: rgba(2, 16, 20, 0.85); padding: 4px 8px; border-radius: 4px; border-left: 3px solid #4fd1c5; }
-        
-        .btn-group { display: flex; gap: 4px; }
-        button { background: rgba(2, 16, 20, 0.85); color: #4fd1c5; border: 1px solid #4fd1c5; padding: 4px 8px; border-radius: 4px; font-size: 11px; cursor: pointer; transition: all 0.2s; }
+        .ui-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; }
+        .top-bar { display: flex; justify-content: space-between; align-items: flex-start; width: 100%; pointer-events: auto; }
+        .title-area { background: rgba(2, 16, 20, 0.85); padding: 6px 12px; border-radius: 6px; border-left: 3px solid #4fd1c5; }
+        .title-area h1 { font-size: 14px; font-weight: 600; color: #4fd1c5; }
+        .title-area p { font-size: 10px; color: #a0aec0; margin-top: 2px; }
+
+        .btn-group { display: flex; gap: 6px; }
+        button { background: rgba(2, 16, 20, 0.85); border: 1px solid #4fd1c5; color: #4fd1c5; padding: 5px 10px; border-radius: 4px; font-size: 11px; cursor: pointer; transition: all 0.2s; pointer-events: auto; }
         button:hover { background: #4fd1c5; color: #021014; }
+        button.active { background: #4fd1c5; color: #021014; }
+
+        .controls-bar { display: flex; justify-content: center; gap: 8px; pointer-events: auto; background: rgba(2, 16, 20, 0.85); padding: 6px; border-radius: 6px; align-self: center; border: 1px solid rgba(79, 209, 197, 0.3); }
         
-        /* Animasyon Kontrolleri */
-        .anim-controls { display: flex; align-items: center; justify-content: center; gap: 6px; background: rgba(2, 16, 20, 0.9); padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(79, 209, 197, 0.3); margin: 0 auto; }
-        .step-desc { font-size: 11px; color: #cbd5e1; max-width: 250px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .info-panel { background: rgba(2, 16, 20, 0.95); border-top: 2px solid #4fd1c5; padding: 8px 12px; pointer-events: auto; max-height: 95px; overflow-y: auto; display: none; position: relative; }
+        .info-panel.visible { display: block; }
+        .info-close { position: absolute; top: 6px; right: 8px; background: none; border: none; color: #4fd1c5; font-size: 14px; cursor: pointer; padding: 0; }
+        .info-title { font-size: 12px; font-weight: bold; color: #4fd1c5; margin-bottom: 3px; }
+        .info-desc { font-size: 11px; color: #cbd5e1; line-height: 1.3; }
 
-        /* Bilgi Kutusu */
-        #info-box { position: absolute; bottom: 24px; left: 8px; right: 8px; background: rgba(2, 16, 20, 0.95); border: 1px solid #4fd1c5; border-radius: 6px; padding: 8px 12px; display: none; pointer-events: auto; max-height: 95px; overflow-y: alt; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
-        #info-box h3 { font-size: 12px; color: #4fd1c5; margin-bottom: 2px; display: flex; justify-content: space-between; align-items: center; }
-        #info-box p { font-size: 11px; color: #cbd5e1; line-height: 1.3; }
-        .close-btn { background: none; border: none; color: #4fd1c5; font-size: 14px; cursor: pointer; padding: 0 4px; }
+        .list-panel { position: absolute; top: 50px; right: 10px; background: rgba(2, 16, 20, 0.9); border: 1px solid #4fd1c5; border-radius: 6px; padding: 8px; width: 150px; max-height: 220px; overflow-y: auto; pointer-events: auto; display: none; }
+        .list-panel.visible { display: block; }
+        .list-item { font-size: 10px; padding: 4px 6px; cursor: pointer; border-radius: 3px; margin-bottom: 2px; color: #cbd5e1; transition: background 0.2s; }
+        .list-item:hover { background: rgba(79, 209, 197, 0.2); color: #4fd1c5; }
 
-        /* Parça Listesi Çekmecesi */
-        #sidebar { position: absolute; top: 40px; right: 8px; width: 140px; background: rgba(2, 16, 20, 0.95); border: 1px solid rgba(79, 209, 197, 0.4); border-radius: 6px; padding: 6px; display: none; pointer-events: auto; max-height: 280px; overflow-y: auto; }
-        #sidebar h4 { font-size: 11px; color: #4fd1c5; margin-bottom: 4px; border-bottom: 1px solid rgba(79, 209, 197, 0.2); padding-bottom: 2px; }
-        .part-item { font-size: 10px; padding: 3px 4px; cursor: pointer; border-radius: 3px; margin-bottom: 2px; color: #cbd5e1; transition: background 0.1s; }
-        .part-item:hover { background: rgba(79, 209, 197, 0.2); color: #4fd1c5; }
-
-        footer { text-align: center; font-size: 9px; color: #64748b; width: 100%; padding-bottom: 2px; }
+        .disclaimer { font-size: 9px; color: #64748b; text-align: center; pointer-events: none; padding-bottom: 2px; }
     </style>
 </head>
 <body>
     <div id="canvas-container">
-        <div class="ui-layer">
-            <header>
-                <h1>Sinaps (Kimyasal İletim)</h1>
+        <div class="ui-overlay">
+            <div class="top-bar">
+                <div class="title-area">
+                    <h1>Kimyasal Sinaps</h1>
+                    <p>İmpuls İletim Mekanizması</p>
+                </div>
                 <div class="btn-group">
-                    <button id="btn-sidebar">Parçalar</button>
+                    <button id="btn-list">Parçalar</button>
                     <button id="btn-reset">Sıfırla</button>
                 </div>
-            </header>
+            </div>
 
-            <div class="anim-controls interactive">
-                <button id="btn-prev">◀</button>
+            <div class="controls-bar">
                 <button id="btn-play">Oynat</button>
-                <button id="btn-next">▶</button>
-                <div class="step-desc" id="step-text">Adım 1: Aksiyon potansiyeli akson ucuna varır.</div>
+                <button id="btn-step-back">Geri</button>
+                <button id="btn-step-fwd">İleri</button>
+                <span id="step-indicator" style="font-size: 11px; align-self: center; color: #4fd1c5; margin-left: 5px;">Adım: 1/4</span>
             </div>
 
-            <div id="sidebar" class="interactive">
-                <h4>Yapılar</h4>
-                <div id="part-list"></div>
-            </div>
+            <div>
+                <div id="list-panel" class="list-panel">
+                    <div style="font-size: 11px; font-weight: bold; color: #4fd1c5; margin-bottom: 5px; border-bottom: 1px solid #4fd1c5; padding-bottom: 2px;">Yapısal Unsurlar</div>
+                    <div class="list-item" data-id="presynaptic">Presinaptik Akson Ucu</div>
+                    <div class="list-item" data-id="vesicles">Sinaptik Kesecikler</div>
+                    <div class="list-item" data-id="channels">Kalsiyum Kanalları</div>
+                    <div class="list-item" data-id="cleft">Sinaptik Boşluk</div>
+                    <div class="list-item" data-id="receptors">Postsinaptik Reseptörler</div>
+                </div>
 
-            <div id="info-box">
-                <h3><span id="info-title">Başlık</span><button class="close-btn" id="info-close">✕</button></h3>
-                <p id="info-desc">Açıklama</p>
+                <div id="info-panel" class="info-panel">
+                    <button class="info-close" id="info-close">✕</button>
+                    <div class="info-title" id="info-title">Başlık</div>
+                    <div class="info-desc" id="info-desc">Açıklama</div>
+                </div>
+                
+                <div class="disclaimer">Temsilî model, ölçekli değil</div>
             </div>
-
-            <footer>Temsilî model, ölçekli değil</footer>
         </div>
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script>
-        // --- Biyolojik Veri ve Tanımlar ---
-        const structureData = {
-            presynaptic: { name: "Presinaptik Akson Ucu", desc: "Uyarıyı alan ve nörotransmitter salgılayan aksonun şişkin ucu." },
-            vesicles: { name: "Sinaptik Kesecikler", desc: "İçlerinde binlerce nörotransmitter (asetilkolin vb.) molekülü barındıran membranöz keseler." },
-            ca_channels: { name: "Voltaj Kapılı Kalsiyum Kanalları", desc: "Aksiyon potansiyeliyle açılıp hücre içine Ca²⁺ girişine izin veren proteinler." },
-            cleft: { name: "Sinaptik Aralık", desc: "Presinaptik ve postsinaptik zar arasındaki 20-30 nanometrelik sıvı dolu boşluk." },
-            receptors: { name: "Postsinaptik Reseptörler", desc: "Nörotransmitterlerin bağlandığı ve iyon kanallarını açan özgül membran proteinleri." },
-            postsynaptic: { name: "Postsinaptik Membran", desc: "İletiyi alan dendrit veya hücre gövdesinin zarı." }
-        };
-
         // --- Sahne Kurulumu ---
         const container = document.getElementById('canvas-container');
         const scene = new THREE.Scene();
-        scene.fog = new THREE.FogExp2(0x021014, 0.05);
+        scene.background = new THREE.Color(0x021014);
 
         const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
-        camera.position.set(0, 0, 28);
+        camera.position.set(0, 0, 22);
 
-        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
         renderer.setSize(container.clientWidth, container.clientHeight);
         renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-        renderer.shadowMap.enabled = true;
         container.insertBefore(renderer.domElement, container.firstChild);
 
         // --- Işıklandırma ---
-        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
         scene.add(ambientLight);
 
-        const dirLight = new THREE.DirectionalLight(0x4fd1c5, 1.2);
-        dirLight.position.set(10, 20, 15);
-        scene.add(dirLight);
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 1.2);
+        dirLight1.position.set(10, 20, 15);
+        scene.add(dirLight1);
 
-        const backLight = new THREE.DirectionalLight(0x3182ce, 0.8);
-        backLight.position.set(-10, -10, -10);
-        scene.add(backLight);
+        const dirLight2 = new THREE.DirectionalLight(0x3182ce, 0.8);
+        dirLight2.position.set(-10, -10, -10);
+        scene.add(dirLight2);
 
-        // --- Etkileşim ve Kontrol Değişkenleri ---
-        let isDragging = false;
-        let previousMousePosition = { x: 0, y: 0 };
-        let targetRotation = { x: 0, y: 0 };
+        // --- Nesne Grupları ve Parçalar ---
+        const synapseGroup = new THREE.Group();
+        scene.add(synapseGroup);
+
+        const interactiveObjects = [];
+        const partsData = {
+            presynaptic: { name: "Presinaptik Akson Ucu", desc: "İmpulsun geldiği aksonun şişkin ucu. Sinaptik kesecikler ve voltaj kapılı Ca²⁺ kanalları barındırır." },
+            vesicles: { name: "Sinaptik Kesecikler", desc: "Nörotransmitter (asetilkolin) moleküllerini depolayan ve ekzositozla salgılayan zar yapıdaki kesecikler." },
+            channels: { name: "Kalsiyum Kanalları", desc: "Aksiyon potansiyeli ile açılan ve hücre içine Ca²⁺ iyonu girişini sağlayan voltaj kapılı kanallar." },
+            cleft: { name: "Sinaptik Boşluk", desc: "Presinaptik zar ile postsinaptik zar arasındaki 20-30 nm genişliğindeki sıvı dolu aralık." },
+            receptors: { name: "Postsinaptik Reseptörler", desc: "Nörotransmitterlerin bağlandığı ve ligand kapılı iyon kanallarını açarak yeni impuls başlatan özgül proteinler." }
+        };
+
+        // Materyaller
+        const preMat = new THREE.MeshStandardMaterial({ color: 0x1a365d, roughness: 0.4, metalness: 0.2, transparent: true, opacity: 0.85 });
+        const postMat = new THREE.MeshStandardMaterial({ color: 0x234e52, roughness: 0.4, metalness: 0.2 });
+        const vesicleMat = new THREE.MeshStandardMaterial({ color: 0x4fd1c5, roughness: 0.3, emissive: 0x1d6f65, emissiveIntensity: 0.2 });
+        const ntMat = new THREE.MeshStandardMaterial({ color: 0xf6ad55, roughness: 0.2, emissive: 0xc05621, emissiveIntensity: 0.5 });
+        const channelMat = new THREE.MeshStandardMaterial({ color: 0x63b3ed, metalness: 0.5 });
+        const receptorMat = new THREE.MeshStandardMaterial({ color: 0xfb6f92, roughness: 0.3 });
+
+        // 1. Presinaptik Akson Ucu (Üst Yarı Küre)
+        const preGeo = new THREE.SphereGeometry(6, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.5);
+        const preMesh = new THREE.Mesh(preGeo, preMat);
+        preMesh.rotation.x = Math.PI;
+        preMesh.position.y = 2;
+        preMesh.userData = { id: 'presynaptic' };
+        synapseGroup.add(preMesh);
+        interactiveObjects.push(preMesh);
+
+        // 2. Postsinaptik Zar (Alt Düzey/Kıvrımlı Yapı)
+        const postGeo = new THREE.CylinderGeometry(7, 7, 1, 32);
+        const postMesh = new THREE.Mesh(postGeo, postMat);
+        postMesh.position.y = -3.5;
+        postMesh.userData = { id: 'cleft' }; // Boşluk ve zar bölgesi
+        synapseGroup.add(postMesh);
+        interactiveObjects.push(postMesh);
+
+        // 3. Kalsiyum Kanalları (Üst zarda silindirik yapılar)
+        const channelGroup = new THREE.Group();
+        const channelGeo = new THREE.CylinderGeometry(0.3, 0.3, 1.2, 16);
+        for(let i = 0; i < 6; i++) {
+            const angle = (i / 6) * Math.PI * 2;
+            const chan = new THREE.Mesh(channelGeo, channelMat);
+            chan.position.set(Math.cos(angle) * 3, 1.8, Math.sin(angle) * 3);
+            chan.rotation.z = 0.2;
+            channelGroup.add(chan);
+        }
+        channelGroup.userData = { id: 'channels' };
+        synapseGroup.add(channelGroup);
+        interactiveObjects.push(channelGroup);
+
+        // 4. Sinaptik Kesecikler ve Nörotransmitterler
+        const vesicleGroup = new THREE.Group();
+        const ntGroup = new THREE.Group();
+        const vesicleGeo = new THREE.SphereGeometry(0.4, 16, 16);
+        const ntGeo = new THREE.SphereGeometry(0.12, 8, 8);
+
+        const vesiclePositions = [
+            [0, 1.2, 0], [1.5, 1.0, 1], [-1.5, 1.0, 1], [1.2, 1.2, -1], [-1.2, 1.2, -1], [0, 0.8, 1.5]
+        ];
+
+        vesiclePositions.forEach(pos => {
+            const v = new THREE.Mesh(vesicleGeo, vesicleMat);
+            v.position.set(...pos);
+            vesicleGroup.add(v);
+
+            // İçerideki NT'ler
+            for(let j=0; j<3; j++) {
+                const nt = new THREE.Mesh(ntGeo, ntMat);
+                nt.position.set(pos[0] + (Math.random()-0.5)*0.2, pos[1] + (Math.random()-0.5)*0.2, pos[2] + (Math.random()-0.5)*0.2);
+                ntGroup.add(nt);
+            }
+        });
+        vesicleGroup.userData = { id: 'vesicles' };
+        synapseGroup.add(vesicleGroup);
+        synapseGroup.add(ntGroup);
+        interactiveObjects.push(vesicleGroup);
+
+        // 5. Postsinaptik Reseptörler (Alt zarda proteinler)
+        const receptorGroup = new THREE.Group();
+        const recGeo = new THREE.BoxGeometry(0.4, 0.8, 0.4);
+        for(let i = 0; i < 8; i++) {
+            const angle = (i / 8) * Math.PI * 2 + 0.3;
+            const rec = new THREE.Mesh(recGeo, receptorMat);
+            rec.position.set(Math.cos(angle) * 2.5, -2.8, Math.sin(angle) * 2.5);
+            receptorGroup.add(rec);
+        }
+        receptorGroup.userData = { id: 'receptors' };
+        synapseGroup.add(receptorGroup);
+        interactiveObjects.push(receptorGroup);
+
+
+        // --- Etkileşim ve Raycaster ---
         const raycaster = new THREE.Raycaster();
         const mouse = new THREE.Vector2();
-        let interactiveObjects = [];
         let selectedObject = null;
 
-        // --- Biyolojik Model Geometrileri Oluşturma ---
-        const masterGroup = new THREE.Group();
-        scene.add(masterGroup);
+        const infoPanel = document.getElementById('info-panel');
+        const infoTitle = document.getElementById('info-title');
+        const infoDesc = document.getElementById('info-desc');
 
-        // Malzemeler
-        const matPresyn = new THREE.MeshStandardMaterial({ color: 0x1a365d, roughness: 0.3, metalness: 0.1, transparent: true, opacity: 0.85, side: THREE.DoubleSide });
-        const matPostsyn = new THREE.MeshStandardMaterial({ color: 0x2a4365, roughness: 0.3, metalness: 0.1, transparent: true, opacity: 0.85, side: THREE.DoubleSide });
-        const matVesicle = new THREE.MeshStandardMaterial({ color: 0x319795, roughness: 0.2, metalness: 0.3 });
-        const matChannel = new THREE.MeshStandardMaterial({ color: 0xd69e2e, roughness: 0.4, metalness: 0.5 });
-        const matReceptor = new THREE.MeshStandardMaterial({ color: 0xed8936, roughness: 0.4, metalness: 0.5 });
-        const matNeuro = new THREE.MeshStandardMaterial({ color: 0x4fd1c5, roughness: 0.1, emissive: 0x234e52 });
-
-        // 1. Presinaptik Akson Ucu (Üst Yapı)
-        const presynGeo = new THREE.SphereGeometry(6, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.7);
-        const presynMesh = new THREE.Mesh(presynGeo, matPresyn);
-        presynMesh.position.y = 4.5;
-        presynMesh.rotation.x = Math.PI;
-        presynMesh.userData = { id: 'presynaptic' };
-        masterGroup.add(presynMesh);
-        interactiveObjects.push(presynMesh);
-
-        // 2. Postsinaptik Membran (Alt Yapı)
-        const postsynGeo = new THREE.CylinderGeometry(7, 7, 1, 32);
-        const postsynMesh = new THREE.Mesh(postsynGeo, matPostsyn);
-        postsynMesh.position.y = -5;
-        postsynMesh.userData = { id: 'postsynaptic' };
-        masterGroup.add(postsynMesh);
-        interactiveObjects.push(postsynMesh);
-
-        // 3. Sinaptik Kesecikler (Vesiküller)
-        const vesiclesGroup = new THREE.Group();
-        vesiclesGroup.userData = { id: 'vesicles' };
-        const vesicleGeo = new THREE.SphereGeometry(0.5, 16, 16);
-        const vesiclePositions = [
-            [0, 2, 0], [1.5, 2.5, 1], [-1.5, 2.3, -1], [2, 1.8, -1], [-2, 2.1, 1],
-            [0.5, 1.2, 1.5], [-1, 1.5, -1.5], [1, 1.2, -1.5], [-0.5, 1.8, 1.5]
-        ];
-        vesiclePositions.forEach(pos => {
-            const v = new THREE.Mesh(vesicleGeo, matVesicle);
-            v.position.set(...pos);
-            vesiclesGroup.add(v);
-        });
-        masterGroup.add(vesiclesGroup);
-        interactiveObjects.push(vesiclesGroup);
-
-        // Nörotransmitter Molekülleri (Animasyon için ayrı grup)
-        const neurotransmittersGroup = new THREE.Group();
-        const ntGeo = new THREE.SphereGeometry(0.2, 8, 8);
-        vesiclePositions.forEach(pos => {
-            for(let i=0; i<3; i++) {
-                const nt = new THREE.Mesh(ntGeo, matNeuro);
-                nt.position.set(pos[0] + (Math.random()-0.5)*0.3, pos[1] + (Math.random()-0.5)*0.3, pos[2] + (Math.random()-0.5)*0.3);
-                nt.visible = false;
-                neurotransmittersGroup.add(nt);
-            }
-        });
-        masterGroup.add(neurotransmittersGroup);
-
-        // 4. Kalsiyum Kanalları (Presinaptik Zar Üzerinde)
-        const channelsGroup = new THREE.Group();
-        channelsGroup.userData = { id: 'ca_channels' };
-        const channelGeo = new THREE.CylinderGeometry(0.3, 0.3, 0.8, 12);
-        for(let i=0; i<5; i++) {
-            const ch = new THREE.Mesh(channelGeo, matChannel);
-            const angle = (i / 5) * Math.PI * 2;
-            ch.position.set(Math.cos(angle)*3, 1.2, Math.sin(angle)*3);
-            channelsGroup.add(ch);
-        }
-        masterGroup.add(channelsGroup);
-        interactiveObjects.push(channelsGroup);
-
-        // 5. Postsinaptik Reseptörler
-        const receptorsGroup = new THREE.Group();
-        receptorsGroup.userData = { id: 'receptors' };
-        const receptorGeo = new THREE.BoxGeometry(0.4, 0.8, 0.4);
-        for(let i=0; i<6; i++) {
-            const rc = new THREE.Mesh(receptorGeo, matReceptor);
-            const angle = (i / 6) * Math.PI * 2 + 0.5;
-            rc.position.set(Math.cos(angle)*2.5, -4.3, Math.sin(angle)*2.5);
-            receptorsGroup.add(rc);
-        }
-        masterGroup.add(receptorsGroup);
-        interactiveObjects.push(receptorsGroup);
-
-        // --- Animasyon / Mekanizma Adımları ---
-        const steps = [
-            { text: "Adım 1: Aksiyon potansiyeli akson ucuna varır.", progress: 0 },
-            { text: "Adım 2: Voltaj kapılı Ca²⁺ kanalları açılır ve hücre içine kalsiyum girer.", progress: 1 },
-            { text: "Adım 3: Sinaptik kesecikler zarla kaynaşır ve nörotransmitterler salınır.", progress: 2 },
-            { text: "Adım 4: Nörotransmitterler sinaptik aralıktan geçerek reseptörlere bağlanır.", progress: 3 },
-            { text: "Adım 5: Postsinaptik kanallar açılır, iyon geçişiyle yeni sinyal başlar.", progress: 4 }
-        ];
-        let currentStep = 0;
-
-        function updateAnimationState(step) {
-            currentStep = step;
-            document.getElementById('step-text').textContent = steps[step].text;
-            
-            // Basit görsel durum güncellemeleri
-            const ntChildren = neurotransmittersGroup.children;
-            if (step >= 2) {
-                ntChildren.forEach((nt, idx) => {
-                    nt.visible = true;
-                    // Hedef konumu sinaptik aralığa doğru ayarlama
-                    let targetX = (Math.random() - 0.5) * 4;
-                    let targetZ = (Math.random() - 0.5) * 4;
-                    let targetY = step === 2 ? 0 : -4;
-                    nt.position.lerp(new THREE.Vector3(targetX, targetY, targetZ), 0.5);
-                });
-            } else {
-                ntChildren.forEach(nt => nt.visible = false);
-            }
-        }
-
-        // --- Etkileşim ve Olaylar ---
         function showInfo(id) {
-            const data = structureData[id];
-            if (!data) return;
-            document.getElementById('info-title').textContent = data.name;
-            document.getElementById('info-desc').textContent = data.desc;
-            document.getElementById('info-box').style.display = 'block';
+            const data = partsData[id];
+            if(data) {
+                infoTitle.textContent = data.name;
+                infoDesc.textContent = data.desc;
+                infoPanel.classList.add('visible');
+            }
         }
 
-        function hideInfo() {
-            document.getElementById('info-box').style.display = 'none';
-            selectedObject = null;
-        }
-
-        // Fare / Dokunma Kontrolleri
-        container.addEventListener('pointerdown', (e) => {
-            isDragging = true;
-            previousMousePosition = { x: e.clientX, y: e.clientY };
-        });
-
-        container.addEventListener('pointermove', (e) => {
-            if (!isDragging) return;
-            const deltaMove = { x: e.clientX - previousMousePosition.x, y: e.clientY - previousMousePosition.y };
-            masterGroup.rotation.y += deltaMove.x * 0.005;
-            masterGroup.rotation.x += deltaMove.y * 0.005;
-            previousMousePosition = { x: e.clientX, y: e.clientY };
-        });
-
-        container.addEventListener('pointerup', () => { isDragging = false; });
-        container.addEventListener('pointerleave', () => { isDragging = false; });
-
-        // Tıklama / Seçim (Raycaster)
-        container.addEventListener('click', (e) => {
+        renderer.domElement.addEventListener('click', (event) => {
             const rect = renderer.domElement.getBoundingClientRect();
-            mouse.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
-            mouse.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+            mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((event.clientY - rect.height) / rect.height) * 2 + 1;
 
             raycaster.setFromCamera(mouse, camera);
             const intersects = raycaster.intersectObjects(interactiveObjects, true);
 
-            if (intersects.length > 0) {
+            if(intersects.length > 0) {
                 let obj = intersects[0].object;
-                while (obj && !obj.userData.id && obj.parent) {
+                while(obj.parent && !obj.userData.id && obj.parent !== synapseGroup) {
                     obj = obj.parent;
                 }
-                if (obj && obj.userData.id) {
+                if(obj.userData.id) {
                     showInfo(obj.userData.id);
                 }
             }
         });
 
-        // Arayüz Bağlantıları
-        document.getElementById('info-close').addEventListener('click', hideInfo);
-        
-        const sidebar = document.getElementById('sidebar');
-        document.getElementById('btn-sidebar').addEventListener('click', () => {
-            sidebar.style.display = sidebar.style.display === 'block' ? 'none' : 'block';
+        document.getElementById('info-close').addEventListener('click', () => {
+            infoPanel.classList.remove('visible');
         });
 
-        document.getElementById('btn-reset').addEventListener('click', () => {
-            masterGroup.rotation.set(0, 0, 0);
-            camera.position.set(0, 0, 28);
-            hideInfo();
+        // --- Döndürme ve Yakınlaştırma (Orbit Kontrol Benşerii) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+
+        renderer.domElement.addEventListener('mousedown', (e) => { isDragging = true; previousMousePosition = { x: e.clientX, y: e.clientY }; });
+        renderer.domElement.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+            synapseGroup.rotation.y += deltaX * 0.01;
+            synapseGroup.rotation.x += deltaY * 0.01;
+            previousMarkerUpdate();
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+        window.addEventListener('mouseup', () => { isDragging = false; });
+
+        // Dokunmatik Desteği
+        renderer.domElement.addEventListener('touchstart', (e) => { if(e.touches.length === 1) { isDragging = true; previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY }; } });
+        renderer.domElement.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const deltaX = e.touches[0].clientX - previousMousePosition.x;
+            const deltaY = e.touches[0].clientY - previousMousePosition.y;
+            synapseGroup.rotation.y += deltaX * 0.01;
+            synapseGroup.rotation.x += deltaY * 0.01;
+            previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        });
+        window.addEventListener('touchend', () => { isDragging = false; });
+
+        renderer.domElement.addEventListener('wheel', (e) => {
+            camera.position.z += e.deltaY * 0.01;
+            camera.position.z = Math.max(10, Math.min(35, camera.position.z));
         });
 
-        // Parça Listesini Doldurma
-        const partListEl = document.getElementById('part-list');
-        Object.keys(structureData).forEach(key => {
-            const div = document.createElement('div');
-            div.className = 'part-item';
-            div.textContent = structureData[key].name;
-            div.addEventListener('click', () => {
-                showInfo(key);
-                sidebar.style.display = 'none';
-            });
-            partListEl.appendChild(div);
-        });
+        function previousMarkerUpdate() {}
 
-        // Animasyon Butonları
+        // --- Mekanizma / Animasyon Adımları ---
+        let currentStep = 1;
         let isPlaying = false;
+        const totalSteps = 4;
+        const stepIndicator = document.getElementById('step-indicator');
+
+        const stepDescriptions = [
+            "Adım 1: Aksiyon potansiyeli akson ucuna ulaşır ve voltaj kapılı Ca²⁺ kanalları açılır.",
+            "Adım 2: İçeri giren kalsiyum iyonları, sinaptik keseciklerin zara yaklaşmasını ve kaynaşmasını tetikler.",
+            "Adım 3: Ekzositoz ile nörotransmitterler (asetilkolin) sinaptik boşluğa salınır.",
+            "Adım 4: Nörotransmitterler postsinaptik reseptörlere bağlanarak yeni impulsu başlatır."
+        ];
+
+        function setStep(step) {
+            currentStep = step;
+            stepIndicator.textContent = `Adım: ${currentStep}/${totalSteps}`;
+            showInfoPanelForStep(currentStep);
+
+            // Adımlara göre görsel animasyon durumları
+            if(currentStep === 1) {
+                vesicleGroup.position.set(0,0,0);
+                ntGroup.position.set(0,0,0);
+            } else if(currentStep === 2) {
+                vesicleGroup.position.set(0, -0.5, 0); // Zara yaklaşma
+            } else if(currentStep === 3) {
+                ntGroup.position.set(0, -1.5, 0); // Boşluğa yayılma
+            } else if(currentStep === 4) {
+                ntGroup.position.set(0, -2.5, 0); // Reseptörlere bağlanma
+            }
+        }
+
+        function showInfoPanelForStep(step) {
+            infoTitle.textContent = `Mekanizma - Adım ${step}`;
+            infoDesc.textContent = stepDescriptions[step - 1];
+            infoPanel.classList.add('visible');
+        }
+
+        document.getElementById('btn-step-fwd').addEventListener('click', () => {
+            currentStep = currentStep < totalSteps ? currentStep + 1 : 1;
+            setStep(currentStep);
+        });
+
+        document.getElementById('btn-step-back').addEventListener('click', () => {
+            currentStep = currentStep > 1 ? currentStep - 1 : totalSteps;
+            setStep(currentStep);
+        });
+
         let animInterval;
-        
-        document.getElementById('btn-next').addEventListener('click', () => {
-            currentStep = (currentStep + 1) % steps.length;
-            updateAnimationState(currentStep);
-        });
-
-        document.getElementById('btn-prev').addEventListener('click', () => {
-            currentStep = (currentStep - 1 + steps.length) % steps.length;
-            updateAnimationState(currentStep);
-        });
-
-        const playBtn = document.getElementById('btn-play');
-        playBtn.addEventListener('click', () => {
+        const btnPlay = document.getElementById('btn-play');
+        btnPlay.addEventListener('click', () => {
             isPlaying = !isPlaying;
-            playBtn.textContent = isPlaying ? "Durdur" : "Oynat";
-            if (isPlaying) {
+            if(isPlaying) {
+                btnPlay.textContent = "Durdur";
+                btnPlay.classList.add('active');
                 animInterval = setInterval(() => {
-                    currentStep = (currentStep + 1) % steps.length;
-                    updateAnimationState(currentStep);
+                    currentStep = currentStep < totalSteps ? currentStep + 1 : 1;
+                    setStep(currentStep);
                 }, 2000);
             } else {
+                btnPlay.textContent = "Oynat";
+                btnPlay.classList.remove('active');
                 clearInterval(animInterval);
             }
         });
 
-        // Pencere Boyutu Ayarı
-        window.addEventListener('resize', () => {
-            camera.aspect = container.clientWidth / container.clientHeight;
-            camera.updateProjectionMatrix();
-            renderer.setSize(container.clientWidth, container.clientHeight);
+        // --- Arayüz Butonları ---
+        const listPanel = document.getElementById('list-panel');
+        document.getElementById('btn-list').addEventListener('click', () => {
+            listPanel.classList.toggle('visible');
         });
 
-        // Render Döngüsü
+        document.querySelectorAll('.list-item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                const id = e.target.getAttribute('data-id');
+                showInfo(id);
+                listPanel.classList.remove('visible');
+            });
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            synapseGroup.rotation.set(0, 0, 0);
+            camera.position.set(0, 0, 22);
+            setStep(1);
+            if(isPlaying) btnPlay.click();
+            infoPanel.classList.remove('visible');
+            listPanel.classList.remove('visible');
+        });
+
+        // --- Render Döngüsü ---
         function animate() {
             requestAnimationFrame(animate);
-            // Hafif otomatik salınım (etkin değilse)
-            if(!isDragging) {
-                masterGroup.rotation.y += 0.001;
-            }
             renderer.render(scene, camera);
         }
         animate();
+
+        // İlk açılış bilgisi
+        setStep(1);
     </script>
 </body>
 </html>
