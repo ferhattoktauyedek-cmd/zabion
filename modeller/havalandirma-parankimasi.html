@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Havalandırma Parankiması (Aerenkima)</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+        body { background-color: #021014; color: #e2e8f0; overflow-x: hidden; display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+        
+        #app-container {
+            width: 100%;
+            max-width: 600px;
+            height: 380px;
+            position: relative;
+            background: #021014;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.7);
+        }
+
+        #canvas-container { width: 100%; height: 100%; cursor: grab; }
+        #canvas-container:active { cursor: grabbing; }
+
+        .ui-overlay {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            display: flex;
+            justify-content: space-between;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        .btn-group { display: flex; gap: 6px; pointer-events: auto; flex-wrap: wrap; }
+        
+        button {
+            background: rgba(2, 16, 20, 0.85);
+            border: 1px solid #4fd1c5;
+            color: #4fd1c5;
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            backdrop-filter: blur(4px);
+            transition: all 0.2s ease;
+        }
+        button:hover { background: #4fd1c5; color: #021014; }
+        button.active { background: #4fd1c5; color: #021014; }
+
+        /* Alt Bilgi ve Mekanizma Paneli */
+        #control-panel {
+            width: 100%;
+            max-width: 600px;
+            background: #041c24;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            border-top: 1px solid rgba(79, 209, 197, 0.2);
+        }
+
+        .mech-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            background: rgba(2, 16, 20, 0.6);
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: 1px solid rgba(79, 209, 197, 0.1);
+        }
+
+        .mech-desc {
+            font-size: 13px;
+            color: #a0aec0;
+            flex-grow: 1;
+            line-height: 1.4;
+        }
+        .mech-desc strong { color: #4fd1c5; }
+
+        /* Bilgi Kutusu (Modal / Popup) */
+        #info-box {
+            position: absolute;
+            bottom: 45px;
+            left: 10px;
+            right: 10px;
+            background: rgba(2, 16, 20, 0.92);
+            border: 1px solid #4fd1c5;
+            border-radius: 6px;
+            padding: 10px 14px;
+            backdrop-filter: blur(6px);
+            display: none;
+            z-index: 20;
+            max-height: 25vh;
+            overflow-y: auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        #info-box h3 { color: #4fd1c5; font-size: 14px; margin-bottom: 4px; padding-right: 20px; }
+        #info-box p { font-size: 12px; color: #cbd5e0; line-height: 1.4; }
+        .close-btn {
+            position: absolute;
+            top: 8px;
+            right: 10px;
+            background: none;
+            border: none;
+            color: #a0aec0;
+            font-size: 16px;
+            cursor: pointer;
+            padding: 0;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .close-btn:hover { color: #4fd1c5; background: none; }
+
+        /* Yan Parça Listesi */
+        #sidebar {
+            position: absolute;
+            top: 50px;
+            right: 10px;
+            background: rgba(2, 16, 20, 0.9);
+            border: 1px solid rgba(79, 209, 197, 0.3);
+            border-radius: 6px;
+            padding: 8px;
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            z-index: 15;
+            max-width: 180px;
+            backdrop-filter: blur(4px);
+        }
+        #sidebar.open { display: flex; }
+        .sidebar-item {
+            font-size: 11px;
+            color: #cbd5e0;
+            padding: 4px 8px;
+            border-radius: 3px;
+            cursor: pointer;
+            border-left: 2px solid transparent;
+            transition: all 0.2s;
+        }
+        .sidebar-item:hover, .sidebar-item.selected { background: rgba(79, 209, 197, 0.15); border-left-color: #4fd1c5; color: #4fd1c5; }
+
+        .watermark {
+            text-align: center;
+            font-size: 10px;
+            color: #718096;
+            padding: 4px 0;
+            background: #021014;
+            width: 100%;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="app-container">
+        <div class="ui-overlay">
+            <div class="btn-group">
+                <button id="btn-reset">Görünümü Sıfırla</button>
+                <button id="btn-section">Kesit Aç/Kapat</button>
+            </div>
+            <div class="btn-group">
+                <button id="btn-list">Parçalar</button>
+            </div>
+        </div>
+
+        <div id="canvas-container"></div>
+
+        <div id="sidebar">
+            <div class="sidebar-item" data-id="cell1">Yıldızsı Hücre (Aerenkima)</div>
+            <div class="sidebar-item" data-id="cell2">İnce Hücre Çeperi</div>
+            <div class="sidebar-item" data-id="intercellular">Geniş Hava Boşluğu</div>
+            <div class="sidebar-item" data-id="molecule">Oksijen / Gaz Molekülü</div>
+            <div class="sidebar-item" data-id="chloroplast">Kloroplast</div>
+        </div>
+
+        <div id="info-box">
+            <button class="close-btn" id="info-close">✕</button>
+            <h3 id="info-title">Başlık</h3>
+            <p id="info-desc">Açıklama metni buraya gelecek.</p>
+        </div>
+    </div>
+
+    <div id="control-panel">
+        <div class="mech-bar">
+            <div class="btn-group">
+                <button id="mech-prev">◄ Geri</button>
+                <button id="mech-play">Oynat</button>
+                <button id="mech-next">İleri ►</button>
+            </div>
+            <div class="mech-desc" id="mech-text">Adım 1/4: Sucul bitkilerde hücreler arası büyük boşluklar oluşur.</div>
+        </div>
+    </div>
+
+    <div class="watermark">Temsilî model, ölçekli değil</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // --- Sahne, Kamera ve Renderer Kurulumu ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0x021014, 0.05);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 0, 14);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        container.appendChild(renderer.domElement);
+
+        // --- Işıklandırma (Üç Yönlü Yumuşak Işık) ---
+        const ambientLight = new THREE.AmbientLight(0x0a2530, 1.5);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x76e4c4, 2.0);
+        dirLight1.position.set(10, 20, 15);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x319795, 1.2);
+        dirLight2.position.set(-10, -10, -10);
+        scene.add(dirLight2);
+
+        const pointLight = new THREE.PointLight(0x4fd1c5, 1, 20);
+        pointLight.position.set(0, 0, 5);
+        scene.add(pointLight);
+
+        // --- Model Grupları ve Nesneler ---
+        const tissueGroup = new THREE.Group();
+        scene.add(tissueGroup);
+
+        const moleculesGroup = new THREE.Group();
+        scene.add(moleculesGroup);
+
+        // Materyaller (Bilimsel renk paleti ve yarı saydamlık)
+        const cellMat = new THREE.MeshStandardMaterial({
+            color: 0x2b6cb0,
+            roughness: 0.4,
+            metalness: 0.1,
+            transparent: true,
+            opacity: 0.85,
+            side: THREE.DoubleSide
+        });
+
+        const cellWallMat = new THREE.MeshStandardMaterial({
+            color: 0x4fd1c5,
+            roughness: 0.3,
+            metalness: 0.2,
+            wireframe: false,
+            transparent: true,
+            opacity: 0.3
+        });
+
+        const chloMat = new THREE.MeshStandardMaterial({
+            color: 0x38a169,
+            roughness: 0.5,
+            metalness: 0.1
+        });
+
+        const moleculeMat = new THREE.MeshStandardMaterial({
+            color: 0x63b3ed,
+            roughness: 0.2,
+            emissive: 0x3182ce,
+            emissiveIntensity: 0.4
+        });
+
+        // Yıldızsı Hücre Oluşturma Fonksiyonu (Aerenkima tipik yıldız biçimi)
+        function createStellarCell(x, y, z, scale = 1) {
+            const cellGroup = new THREE.Group();
+            
+            // Merkez gövde
+            const bodyGeo = new THREE.SphereGeometry(0.8 * scale, 16, 16);
+            const body = new THREE.Mesh(bodyGeo, cellMat);
+            body.userData = { id: 'cell1', name: 'Yıldızsı Hücre (Aerenkima)', desc: 'Sucul ve bataklık bitkilerinin kök ve gövdelerinde bulunan, büyük hava boşlukları (lakünler) içeren parankima dokusudur.' };
+            cellGroup.add(body);
+
+            // Çıkıntılar (kolları)
+            const armDirections = [
+                [1.5, 0, 0], [-1.5, 0, 0],
+                [0, 1.5, 0], [0, -1.5, 0],
+                [0, 0, 1.5], [0, 0, -1.5],
+                [1, 1, 1], [-1, 1, -1], [1, -1, 1], [-1, -1, -1]
+            ];
+
+            armDirections.forEach(dir => {
+                const path = new THREE.LineCurve3(
+                    new THREE.Vector3(0, 0, 0),
+                    new THREE.Vector3(...dir).multiplyScalar(scale)
+                );
+                const tubeGeo = new THREE.TubeGeometry(path, 8, 0.35 * scale, 8, false);
+                const arm = new THREE.Mesh(tubeGeo, cellMat);
+                arm.userData = body.userData;
+                cellGroup.add(arm);
+
+                // Kloroplastlar
+                if(Math.random() > 0.4) {
+                    const chloGeo = new THREE.SphereGeometry(0.18, 8, 8);
+                    const chlo = new THREE.Mesh(chloGeo, chloMat);
+                    chlo.position.set(dir[0]*0.7*scale, dir[1]*0.7*scale, dir[2]*0.7*scale);
+                    chlo.userData = { id: 'chloroplast', name: 'Kloroplast', desc: 'Hücre içinde fotosentez yapan, az da olsa ışık alabilen iç kısımlarda bulunan organeldir.' };
+                    cellGroup.add(chlo);
+                }
+            });
+
+            cellGroup.position.set(x, y, z);
+            return cellGroup;
+        }
+
+        // Doku Kafesi İnşası (Hücre ağı)
+        const cellsData = [
+            [-2.5, 2.2, 0], [2.5, 2.2, 0],
+            [-2.5, -2.2, 0], [2.5, -2.2, 0],
+            [0, 3.2, 1.2], [0, -3.2, -1.2],
+            [-3.5, 0, 1], [3.5, 0, -1]
+        ];
+
+        cellsData.forEach(pos => {
+            const cell = createStellarCell(...pos, 0.9);
+            tissueGroup.add(cell);
+        });
+
+        // Büyük Hava Boşluğu (Lakün) Temsili Kafes Hatları (Bağlantı köprüleri)
+        const bridgeMat = new THREE.MeshStandardMaterial({ color: 0x319795, transparent: true, opacity: 0.4, roughness: 0.5 });
+        for(let i=0; i<4; i++) {
+            const angle = (i / 4) * Math.PI * 2;
+            const curve = new THREE.QuadraticBezierCurve3(
+                new THREE.Vector3(Math.cos(angle)*2.2, Math.sin(angle)*2.2, 1),
+                new THREE.Vector3(Math.cos(angle+0.5)*3.5, Math.sin(angle+0.5)*3.5, 0),
+                new THREE.Vector3(Math.cos(angle+1)*2.2, Math.sin(angle+1)*2.2, -1)
+            );
+            const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 20, 0.15, 8, false), bridgeMat);
+            tube.userData = { id: 'intercellular', name: 'Geniş Hava Boşluğu (Lakün)', desc: 'Gazların köklere hızlıca iletilmesini sağlar ve bataklık ortamında bitkinin oksijen ihtiyacını karşılar.' };
+            tissueGroup.add(tube);
+        }
+
+        // Gaz Molekülleri (O2 / CO2)
+        const molecules = [];
+        for(let i=0; i<15; i++) {
+            const molGeo = new THREE.SphereGeometry(0.12, 12, 12);
+            const mol = new THREE.Mesh(molGeo, moleculeMat);
+            mol.position.set(
+                (Math.random() - 0.5) * 4,
+                (Math.random() - 0.5) * 4,
+                (Math.random() - 0.5) * 3
+            );
+            mol.userData = { 
+                id: 'molecule', 
+                name: 'Oksijen / Gaz Molekülü (O₂)', 
+                desc: 'Hava boşlukları boyunca difüzyonla hareket ederek su altında kalan kök dokularına oksijen taşır.',
+                basePos: mol.position.clone(),
+                offset: Math.random() * Math.PI * 2
+            };
+            moleculesGroup.add(mol);
+            molecules.push(mol);
+        }
+
+        // --- Etkileşim ve Kontroller (Orbit / Touch) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+        let targetRotation = { x: 0, y: 0 };
+
+        container.addEventListener('pointerdown', (e) => {
+            isDragging = true;
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        container.addEventListener('pointermove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+
+            tissueGroup.rotation.y += deltaX * 0.008;
+            tissueGroup.rotation.x += deltaY * 0.008;
+            moleculesGroup.rotation.y = tissueGroup.rotation.y;
+            moleculesGroup.rotation.x = tissueGroup.rotation.x;
+
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        window.addEventListener('pointerup', () => { isDragging = false; });
+
+        // Yakınlaştırma (Zoom)
+        container.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            camera.position.z += e.deltaY * 0.005;
+            camera.position.z = Math.max(8, Math.min(22, camera.position.z));
+        }, { passive: false });
+
+        // --- Raycaster & Seçim Sistemi ---
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        let selectedObject = null;
+
+        const infoBox = document.getElementById('info-box');
+        const infoTitle = document.getElementById('info-title');
+        const infoDesc = document.getElementById('info-desc');
+        const infoClose = document.getElementById('info-close');
+
+        function showInfo(name, desc) {
+            infoTitle.innerText = name;
+            infoDesc.innerText = desc;
+            infoBox.style.display = 'block';
+        }
+
+        infoClose.addEventListener('click', () => {
+            infoBox.style.display = 'none';
+            if(selectedObject) selectedObject = null;
+        });
+
+        container.addEventListener('click', (e) => {
+            const rect = container.getBoundingClientRect();
+            mouse.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects([...tissueGroup.children, ...moleculesGroup.children], true);
+
+            if (intersects.length > 0) {
+                let obj = intersects[0].object;
+                if (obj.userData && obj.userData.name) {
+                    showInfo(obj.userData.name, obj.userData.desc);
+                    highlightSidebar(obj.userData.id);
+                }
+            }
+        });
+
+        // --- Arayüz ve Mekanizma Adımları ---
+        const mechSteps = [
+            { text: "<strong>Adım 1:</strong> Sucul bitkilerde hücreler arasında geniş aralıklar (lakünler) oluşmaya başlar. Hücreler yıldızsı bir form alır.", zoom: 14, rotY: 0 },
+            { text: "<strong>Adım 2:</strong> Yıldızsı parankima hücreleri ince çeperleriyle esnek bir yapı oluşturur ve gaz depolama kapasitesi artar.", zoom: 12, rotY: 1.5 },
+            { text: "<strong>Adım 3:</strong> Atmosferden alınan gazlar, havalandırma parankiması boşlukları boyunca hızla köklere doğru iletilir.", zoom: 11, rotY: 3.14 },
+            { text: "<strong>Adım 4:</strong> Oksijen yetersiz bataklık zemininde köklerin solunum yapması sağlanır ve bitki su üstünde dik kalır.", zoom: 13, rotY: 4.71 }
+        ];
+
+        let currentStep = 0;
+        const mechText = document.getElementById('mech-text');
+        const mechPlayBtn = document.getElementById('mech-play');
+        let isPlaying = false;
+        let playInterval = null;
+
+        function updateStep(step) {
+            currentStep = step;
+            mechText.innerHTML = mechSteps[currentStep].text;
+            
+            // Yumuşak kamera ve rotasyon geçişi
+            camera.position.z = mechSteps[currentStep].zoom;
+            tissueGroup.rotation.y = mechSteps[currentStep].rotY;
+            moleculesGroup.rotation.y = mechSteps[currentStep].rotY;
+        }
+
+        document.getElementById('mech-prev').addEventListener('click', () => {
+            currentStep = (currentStep - 1 + mechSteps.length) % mechSteps.length;
+            updateStep(currentStep);
+        });
+
+        document.getElementById('mech-next').addEventListener('click', () => {
+            currentStep = (currentStep + 1) % mechSteps.length;
+            updateStep(currentStep);
+        });
+
+        mechPlayBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            if(isPlaying) {
+                mechPlayBtn.innerText = "Durdur";
+                mechPlayBtn.classList.add('active');
+                playInterval = setInterval(() => {
+                    currentStep = (currentStep + 1) % mechSteps.length;
+                    updateStep(currentStep);
+                }, 3500);
+            } else {
+                mechPlayBtn.innerText = "Oynat";
+                mechPlayBtn.classList.remove('active');
+                clearInterval(playInterval);
+            }
+        });
+
+        // --- Diğer Butonlar ve Sidebar ---
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            tissueGroup.rotation.set(0,0,0);
+            tissueGroup.position.set(0,0,0);
+            moleculesGroup.rotation.set(0,0,0);
+            camera.position.z = 14;
+            currentStep = 0;
+            updateStep(0);
+            if(isPlaying) mechPlayBtn.click();
+        });
+
+        let sectionOpen = false;
+        document.getElementById('btn-section').addEventListener('click', () => {
+            sectionOpen = !sectionOpen;
+            document.getElementById('btn-section').classList.toggle('active', sectionOpen);
+            // Kesit etkisi için dokuyu biraz kaydır ve yarı saydamlığı artır
+            tissueGroup.children.forEach((child, idx) => {
+                if(sectionOpen) {
+                    child.position.x += (idx % 2 === 0 ? 0.3 : -0.3);
+                } else {
+                    child.position.set(0,0,0);
+                }
+            });
+        });
+
+        const sidebar = document.getElementById('sidebar');
+        document.getElementById('btn-list').addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+        });
+
+        function highlightSidebar(id) {
+            document.querySelectorAll('.sidebar-item').forEach(item => {
+                if(item.dataset.id === id) {
+                    item.classList.add('selected');
+                } else {
+                    item.classList.remove('selected');
+                }
+            });
+        }
+
+        document.querySelectorAll('.sidebar-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const id = item.dataset.id;
+                highlightSidebar(id);
+                // İlgili yapıya göre bilgi göster
+                if(id === 'cell1') showInfo('Yıldızsı Hücre (Aerenkima)', 'Sucul ve bataklık bitkilerinin kök ve gövdelerinde bulunan, büyük hava boşlukları (lakünler) içeren parankima dokusudur.');
+                if(id === 'cell2') showInfo('İnce Hücre Çeperi', 'Gaz alışverişini ve difüzyonu hızlandıran ince, esnek selüloz çeperdir.');
+                if(id === 'intercellular') showInfo('Geniş Hava Boşluğu', 'Gazların köklere hızlıca iletilmesini sağlar ve bataklık ortamında bitkinin oksijen ihtiyacını karşılar.');
+                if(id === 'molecule') showInfo('Oksijen / Gaz Molekülü (O₂)', 'Hava boşlukları boyunca difüzyonla hareket ederek su altında kalan kök dokularına oksijen taşır.');
+                if(id === 'chloroplast') showInfo('Kloroplast', 'Hücre içinde fotosentez yapan, az da olsa ışık alabilen iç kısımlarda bulunan organeldir.');
+            });
+        });
+
+        // --- Animasyon Döngüsü ---
+        let clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+            const elapsedTime = clock.getElapsedTime();
+
+            // Moleküllerin havadaki hareket simülasyonu
+            molecules.forEach(mol => {
+                mol.position.y = mol.userData.basePos.y + Math.sin(elapsedTime * 2 + mol.userData.offset) * 0.15;
+                mol.position.x = mol.userData.basePos.x + Math.cos(elapsedTime * 1.5 + mol.userData.offset) * 0.1;
+            });
+
+            // Hafif organik salınım
+            tissueGroup.rotation.z = Math.sin(elapsedTime * 0.5) * 0.02;
+
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        // Responsive Ayar
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+    </script>
+</body>
+</html>
