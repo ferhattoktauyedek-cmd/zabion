@@ -1,826 +1,535 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>Nöron Anatomisi ve Aksiyon Potansiyeli</title>
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; }
-  body {
-    width: 100%; height: 380px; overflow: hidden;
-    background-color: #021014; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: #e2e8f0; position: relative;
-  }
-  #webgl-canvas { width: 100%; height: 380px; display: block; }
-  
-  /* Üst Kontrol Çubuğu */
-  .top-bar {
-    position: absolute; top: 8px; left: 8px; right: 8px;
-    display: flex; justify-content: space-between; align-items: center;
-    pointer-events: none; z-index: 10; gap: 4px;
-  }
-  .btn-group { display: flex; gap: 5px; pointer-events: auto; }
-  .btn {
-    background: rgba(4, 28, 36, 0.85); border: 1px solid #1a4955;
-    color: #4fd1c5; padding: 5px 9px; font-size: 11px; font-weight: 600;
-    border-radius: 6px; cursor: pointer; backdrop-filter: blur(4px);
-    transition: all 0.2s ease; display: inline-flex; align-items: center; justify-content: center;
-  }
-  .btn:hover, .btn:active { background: #4fd1c5; color: #021014; border-color: #4fd1c5; }
-  .btn.active { background: #4fd1c5; color: #021014; }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nöron - 3B Biyoloji Modeli</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        body { background-color: #021014; color: #e2e8f0; overflow-x: hidden; display: flex; flex-direction: column; align-items: center; width: 100%; }
+        .model-container { position: relative; width: 100%; max-width: 800px; height: 380px; background-color: #021014; overflow: hidden; user-select: none; }
+        #canvas-container { width: 100%; height: 100%; cursor: grab; }
+        #canvas-container:active { cursor: grabbing; }
+        
+        /* Arayüz Elemanları */
+        .ui-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; z-index: 10; }
+        .top-controls, .bottom-controls { display: flex; gap: 8px; flex-wrap: wrap; pointer-events: auto; }
+        .top-controls { justify-content: space-between; align-items: flex-start; }
+        
+        button { background: rgba(2, 16, 20, 0.85); border: 1px solid #4fd1c5; color: #4fd1c5; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 12px; font-weight: 600; transition: all 0.2s; backdrop-filter: blur(4px); }
+        button:hover { background: #4fd1c5; color: #021014; }
+        button.active { background: #4fd1c5; color: #021014; }
 
-  /* Adım / Mekanizma Bilgisi */
-  .step-card {
-    position: absolute; top: 44px; left: 8px; right: 8px;
-    background: rgba(2, 16, 20, 0.85); border-left: 3px solid #4fd1c5;
-    padding: 6px 10px; border-radius: 4px; font-size: 11px;
-    display: flex; justify-content: space-between; align-items: center;
-    pointer-events: none; z-index: 5; backdrop-filter: blur(3px);
-  }
-  .step-text { color: #cbd5e1; line-height: 1.3; }
-  .step-text strong { color: #4fd1c5; }
+        /* Parça Listesi Paneli */
+        .sidebar { position: absolute; top: 50px; right: 10px; width: 200px; max-height: 250px; background: rgba(2, 16, 20, 0.9); border: 1px solid #2b6cb0; border-radius: 6px; padding: 8px; overflow-y: auto; display: none; pointer-events: auto; backdrop-filter: blur(6px); z-index: 20; }
+        .sidebar.open { display: block; }
+        .sidebar h3 { font-size: 13px; color: #4fd1c5; margin-bottom: 6px; border-bottom: 1px solid #2b6cb0; padding-bottom: 4px; }
+        .part-item { font-size: 11px; padding: 4px 6px; cursor: pointer; border-radius: 3px; margin-bottom: 2px; transition: background 0.2s; }
+        .part-item:hover { background: rgba(79, 209, 197, 0.2); color: #4fd1c5; }
 
-  /* Parça Listesi Çekmecesi */
-  .drawer {
-    position: absolute; top: 40px; right: 8px; width: 180px; max-height: 230px;
-    background: rgba(4, 25, 33, 0.95); border: 1px solid #164e63;
-    border-radius: 8px; overflow-y: auto; padding: 6px; z-index: 20;
-    display: none; box-shadow: 0 4px 15px rgba(0,0,0,0.6);
-  }
-  .drawer.open { display: block; }
-  .drawer-title { font-size: 11px; font-weight: bold; color: #4fd1c5; margin-bottom: 5px; border-bottom: 1px solid #164e63; padding-bottom: 3px; display: flex; justify-content: space-between; }
-  .drawer-item {
-    font-size: 10px; padding: 4px 6px; margin: 2px 0; border-radius: 4px;
-    background: rgba(15, 23, 42, 0.6); cursor: pointer; color: #94a3b8; transition: all 0.15s;
-  }
-  .drawer-item:hover, .drawer-item.selected { background: rgba(79, 209, 197, 0.2); color: #4fd1c5; }
+        /* Bilgi Kutusu */
+        .info-box { position: absolute; bottom: 35px; left: 10px; right: 10px; max-height: 95px; background: rgba(2, 16, 20, 0.92); border: 1px solid #4fd1c5; border-radius: 6px; padding: 10px 30px 10px 12px; display: none; pointer-events: auto; backdrop-filter: blur(6px); z-index: 30; }
+        .info-box.open { display: block; }
+        .info-box h4 { font-size: 13px; color: #4fd1c5; margin-bottom: 3px; }
+        .info-box p { font-size: 11px; color: #cbd5e0; line-height: 1.3; overflow-y: auto; max-height: 45px; }
+        .close-btn { position: absolute; top: 8px; right: 8px; background: none; border: none; color: #a0aec0; font-size: 14px; cursor: pointer; padding: 0; width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; }
+        .close-btn:hover { color: #4fd1c5; background: none; }
 
-  /* Alt Bilgi Kartı */
-  .info-popup {
-    position: absolute; bottom: 20px; left: 8px; right: 8px;
-    max-height: 90px; background: rgba(2, 22, 29, 0.95);
-    border: 1px solid #4fd1c5; border-radius: 8px; padding: 8px 12px;
-    box-shadow: 0 4px 18px rgba(0,0,0,0.7); z-index: 25;
-    display: none; overflow-y: auto;
-  }
-  .info-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-  .info-title { font-size: 12px; font-weight: bold; color: #4fd1c5; }
-  .close-btn {
-    background: transparent; border: none; color: #94a3b8; font-size: 15px;
-    line-height: 1; cursor: pointer; padding: 0 4px;
-  }
-  .close-btn:hover { color: #f43f5e; }
-  .info-desc { font-size: 11px; line-height: 1.35; color: #cbd5e1; }
-
-  /* Etiketler */
-  .label-3d {
-    position: absolute; transform: translate(-50%, -50%);
-    background: rgba(4, 25, 33, 0.85); border: 1px solid #4fd1c5; color: #4fd1c5;
-    font-size: 9px; padding: 2px 5px; border-radius: 4px; pointer-events: none;
-    white-space: nowrap; transition: opacity 0.2s; z-index: 2; font-weight: 600;
-  }
-
-  /* Alt Sabit İbare */
-  .disclaimer {
-    position: absolute; bottom: 3px; width: 100%; text-align: center;
-    font-size: 9px; color: #475569; pointer-events: none; z-index: 4;
-  }
-</style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+        /* Alt Bilgi */
+        .watermark { font-size: 10px; color: #718096; text-align: center; padding: 4px 0; background: #021014; width: 100%; letter-spacing: 0.5px; }
+        
+        /* Ad Etiketleri (2D) */
+        .label-2d { position: absolute; transform: translate(-50%, -50%); color: #4fd1c5; font-size: 10px; font-weight: bold; background: rgba(2, 16, 20, 0.7); padding: 2px 5px; border-radius: 3px; border: 1px solid rgba(79, 209, 197, 0.4); pointer-events: none; white-space: nowrap; display: none; z-index: 5; }
+        .label-2d.visible { display: block; }
+    </style>
 </head>
 <body>
 
-  <div class="top-bar">
-    <div class="btn-group">
-      <button class="btn" id="playBtn" title="Oynat/Durdur">▶</button>
-      <button class="btn" id="prevBtn" title="Önceki Adım">◀</button>
-      <button class="btn" id="nextBtn" title="Sonraki Adım">▶</button>
-      <button class="btn" id="cutBtn" title="Kesit Görünümü">Kesit</button>
+<div class="model-container">
+    <div id="canvas-container"></div>
+    
+    <!-- 2D Etiketler Katmanı -->
+    <div id="labels-container"></div>
+
+    <div class="ui-overlay">
+        <div class="top-controls">
+            <div style="display:flex; gap:6px;">
+                <button id="btn-list">Parçalar</button>
+                <button id="btn-labels">Adları Göster</button>
+            </div>
+            <div style="display:flex; gap:6px;">
+                <button id="btn-reset">Sıfırla</button>
+            </div>
+        </div>
+
+        <div class="bottom-controls">
+            <button id="btn-play">Oynat</button>
+            <button id="btn-pause">Durdur</button>
+            <button id="btn-prev">Geri</button>
+            <button id="btn-next">İleri</button>
+        </div>
     </div>
-    <div class="btn-group">
-      <button class="btn" id="toggleLabelsBtn" title="Adları Gizle/Aç">Etiket</button>
-      <button class="btn" id="partsBtn" title="Parçalar Listesi">Parçalar</button>
-      <button class="btn" id="resetBtn" title="Görünümü Sıfırla">↺</button>
+
+    <!-- Parça Listesi -->
+    <div class="sidebar" id="sidebar">
+        <h3>Nöron Yapıları</h3>
+        <div id="part-list-content"></div>
     </div>
-  </div>
 
-  <div class="step-card">
-    <span class="step-text" id="stepText"><strong>Adım 1/4:</strong> Dinlenme Potansiyeli (-70mV). Hücre içi negatif, iyon dengesi hazır.</span>
-  </div>
-
-  <div class="drawer" id="partsDrawer">
-    <div class="drawer-title">
-      <span>Nöron Bölümleri</span>
-      <span style="cursor:pointer;" id="closeDrawerBtn">✕</span>
+    <!-- Bilgi Kutusu -->
+    <div class="info-box" id="info-box">
+        <button class="close-btn" id="info-close">✕</button>
+        <h4 id="info-title">Başlık</h4>
+        <p id="info-desc">Açıklama...</p>
     </div>
-    <div id="drawerList"></div>
-  </div>
+</div>
 
-  <div class="info-popup" id="infoPopup">
-    <div class="info-header">
-      <span class="info-title" id="infoTitle">Parça Adı</span>
-      <button class="close-btn" id="closeInfoBtn">✕</button>
-    </div>
-    <div class="info-desc" id="infoDesc">Açıklama metni.</div>
-  </div>
+<div class="watermark">Temsilî model, ölçekli değil</div>
 
-  <div id="labelsContainer"></div>
-  <div class="disclaimer">Temsilî model, ölçekli değil</div>
-  <canvas id="webgl-canvas"></canvas>
-
+<!-- Three.js r128 -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-// --- VERİ TABANI: NÖRON BÖLÜMLERİ VE GÖREVLERİ ---
-const NEURON_PARTS = [
-  {
-    id: "soma",
-    name: "Soma (Hücre Gövdesi)",
-    desc: "Nöronun metabolik merkezidir. Çekirdek, mitokondri ve Nissl cisimciklerini barındırır; gelen sinyalleri toplar ve entegre eder.",
-    color: 0xe07a5f
-  },
-  {
-    id: "nucleus",
-    name: "Çekirdek & Çekirdekçik",
-    desc: "Genetik materyali (DNA) içerir; nöronun protein sentezini ve tüm hayati hücresel fonksiyonlarını yönetir.",
-    color: 0x9d4edd
-  },
-  {
-    id: "nissl",
-    name: "Nissl Cisimcikleri",
-    desc: "Granüllü endoplazmik retikulum ve serbest ribozom kümeleridir. Nörotransmitter ve enzim üretiminde yoğun protein sentezler.",
-    color: 0x2a9d8f
-  },
-  {
-    id: "dendrites",
-    name: "Dendritler",
-    desc: "Diğer nöronlardan gelen elektrokimyasal uyarıları alıp hücre gövdesine doğru ileten dallanmış alıcı uzantılardır.",
-    color: 0xf4a261
-  },
-  {
-    id: "axon_hillock",
-    name: "Akson Tepeciği",
-    desc: "Gövde ile aksonun birleştiği koni biçimli bölgedir. Eşik değer aşılırsa aksiyon potansiyelinin ilk ateşlendiği tetikleme noktasıdır.",
-    color: 0xe76f51
-  },
-  {
-    id: "axon",
-    name: "Akson (Sinir Lifi)",
-    desc: "Elektriksel sinyali (aksiyon potansiyeli) gövdeden alıp hedef hücrelere veya diğer nöronlara hızla ileten uzun silindirik uzantı.",
-    color: 0xe9c46a
-  },
-  {
-    id: "myelin",
-    name: "Miyelin Kılıfı (Schwann/Oligodentrosit)",
-    desc: "Lipit yönünden zengin yalıtkan katman. İyon sızıntısını engelleyerek elektriksel impuls iletim hızını 120 m/s'ye kadar artırır.",
-    color: 0x8ecae6
-  },
-  {
-    id: "nodes",
-    name: "Ranvier Boğumları",
-    desc: "Miyelin kılıfın kesintiye uğradığı, voltaj kapılı sodyum kanallarının yoğun olduğu aralıklardır; sıçramalı iletimi sağlar.",
-    color: 0x219ebc
-  },
-  {
-    id: "terminals",
-    name: "Akson Uçları & Sinaptik Yumrular",
-    desc: "Aksiyon potansiyelini kimyasal sinyale dönüştürür. Sinaptik veziküllerden nörotransmitter salgılayarak sinaps boşluğuna aktarır.",
-    color: 0x06d6a0
-  }
-];
+    // --- VERİTABANI VE TANIMLAR ---
+    const neuronParts = [
+        { id: 'soma', name: 'Soma (Hücre Gövdesi)', color: 0x3182ce, desc: 'Hücrenin metabolik merkezi olup çekirdeği barındırır ve protein sentezini yönetir.' },
+        { id: 'nucleus', name: 'Çekirdek', color: 0x9f7aea, desc: 'Genetik materyali (DNA) saklar ve hücresel faaliyetleri kontrol eder.' },
+        { id: 'dendrites', name: 'Dendritler', color: 0x319795, desc: 'Diğer nöronlardan gelen elektrokimyasal sinyalleri alarak soma yönüne iletir.' },
+        { id: 'axonHillock', name: 'Akson Tepesi', color: 0xd69e2e, desc: 'Aksiyon potansiyelinin (sinir impulsu) başlatıldığı kritik eşik bölgesidir.' },
+        { id: 'axon', name: 'Akson', color: 0xdd6b20, desc: 'Elektrik sinyallerini hücre gövdesinden uzak mesafelerdeki hedef hücrelere taşır.' },
+        { id: 'myelin', name: 'Miyelin Kılıf', color: 0xedf2f7, desc: 'Aksonu saran yalıtkan tabaka olup sinir iletim hızını katlarca artırır.' },
+        { id: 'nodes', name: 'Ranvier Boğumları', color: 0xe53e3e, desc: 'Miyelin kılıf arasındaki boşluklar olup elektriksel sinyalin sıçrayarak (saltatorik) iletilmesini sağlar.' },
+        { id: 'terminals', name: 'Akson Uçları', color: 0x38a169, desc: 'Sinaps yoluyla diğer hücrelere nörotransmitter (kimyasal mesajcı) salgılar.' }
+    ];
 
-const STEPS = [
-  { step: 1, title: "1/4: Dinlenme Durumu (-70 mV)", desc: "Sodyum-Potasyum pompası aktiftir. Akson içi negatif (-), dışı pozitiftir. Hücre uyarılmaya hazır bekler." },
-  { step: 2, title: "2/4: Depolarizasyon ve Tetiklenme", desc: "Dendritlerden gelen sinyaller akson tepeciğinde toplanır. Eşik değer (-55 mV) aşılınca Na⁺ kanalları patlayıcı şekilde açılır." },
-  { step: 3, title: "3/4: Sıçramalı İletim (Saltatorik)", desc: "Miyelin kılıf yalıtım sağlar. İmpuls boğumdan boğuma (Ranvier) 100 kat daha hızlı sıçrayarak akson boyunca hızla ilerler." },
-  { step: 4, title: "4/4: Sinaptik İletim & Nörotransmitter", desc: "İmpuls sinaptik yumruya varır. Ca²⁺ içeri girer; veziküller zarlar birleşip sinaps aralığına asetilkolin/glutamat salgılar." }
-];
+    const animationSteps = [
+        { title: "1. Sinyal Alımı", desc: "Dendritler, çevredeki hücrelerden kimyasal sinyaller alır ve bunları elektriksel potansiyele dönüştürür." },
+        { title: "2. Akson Tepesi ve Eşik", desc: "Toplanan sinyaller Akson Tepesi'nde birikir. Eşik değer aşılırsa Aksiyon Potansiyeli tetiklenir." },
+        { title: "3. Akson Boyunca İletim", desc: "Elektrik impulsu, miyelin kılıflar üzerinden Ranvier boğumlarına sıçrayarak hızla akson boyunca ilerler." },
+        { title: "4. Sinaptik Salınım", desc: "İmpuls akson uçlarına ulaştığında veziküller uyarılır ve nörotransmitterler sinaptik boşluğa salgılanır." }
+    ];
 
-// --- SAHNE VE RENDERER KURULUMU ---
-const canvas = document.getElementById("webgl-canvas");
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false });
-renderer.setSize(canvas.clientWidth, canvas.clientHeight);
-renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-renderer.setClearColor(0x021014, 1);
-renderer.localClippingEnabled = true;
+    // --- SAHNE KURULUMU ---
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x021014);
 
-const scene = new THREE.Scene();
-scene.fog = new THREE.FogExp2(0x021014, 0.035);
+    const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+    camera.position.set(0, 0, 45);
 
-const camera = new THREE.PerspectiveCamera(45, canvas.clientWidth / canvas.clientHeight, 0.1, 100);
-camera.position.set(0, 3.5, 13.5);
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+    renderer.setSize(container.clientWidth, container.clientHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    container.appendChild(renderer.domElement);
 
-// Işıklandırma (Ders kitabı standardı 3 yönlü aydınlatma)
-const ambLight = new THREE.AmbientLight(0xd9f99d, 0.55);
-scene.add(ambLight);
+    // --- IŞIKLANDIRMA ---
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+    scene.add(ambientLight);
 
-const mainLight = new THREE.DirectionalLight(0xffffff, 1.1);
-mainLight.position.set(6, 12, 10);
-scene.add(mainLight);
+    const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+    dirLight1.position.set(20, 30, 20);
+    scene.add(dirLight1);
 
-const rimLight = new THREE.DirectionalLight(0x4fd1c5, 0.85);
-rimLight.position.set(-8, -4, -6);
-scene.add(rimLight);
+    const dirLight2 = new THREE.DirectionalLight(0x3182ce, 0.5);
+    dirLight2.position.set(-20, -20, -10);
+    scene.add(dirLight2);
 
-const fillLight = new THREE.PointLight(0x38bdf8, 0.6, 20);
-fillLight.position.set(0, 2, 4);
-scene.add(fillLight);
+    const pointLight = new THREE.PointLight(0x9f7aea, 1, 50);
+    pointLight.position.set(0, 0, 5);
+    scene.add(pointLight);
 
-// --- ORGANİK NÖRON MODELLEMESİ ---
-const neuronGroup = new THREE.Group();
-scene.add(neuronGroup);
+    // --- MODEL GEOMETRİSİ ÜRETİMİ ---
+    const neuronGroup = new THREE.Group();
+    scene.add(neuronGroup);
 
-// Kesit için kesme düzlemi (Clipping Plane)
-const clipPlane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0.1);
-let cutawayEnabled = false;
+    const materials = {};
+    neuronParts.forEach(p => {
+        materials[p.id] = new THREE.MeshStandardMaterial({
+            color: p.color,
+            roughness: 0.3,
+            metalness: 0.1,
+            transparent: true,
+            opacity: p.id === 'myelin' ? 0.85 : 0.95
+        });
+    });
 
-// 1. SOMA (Hücre Gövdesi) - Organik Deforme Küre
-const somaGeom = new THREE.SphereGeometry(1.3, 32, 28);
-const posAttr = somaGeom.attributes.position;
-// Doğal nöron gövdesi asimetrisi için köşe deformasyonu
-for (let i = 0; i < posAttr.count; i++) {
-  const vx = posAttr.getX(i);
-  const vy = posAttr.getY(i);
-  const vz = posAttr.getZ(i);
-  const noise = Math.sin(vx * 2.5) * Math.cos(vy * 2.5) * 0.18 + Math.sin(vz * 3.0) * 0.08;
-  posAttr.setXYZ(i, vx + vx * noise, vy + vy * noise, vz + vz * noise);
-}
-somaGeom.computeVertexNormals();
-
-const somaMat = new THREE.MeshStandardMaterial({
-  color: 0xdf6a50,
-  roughness: 0.45,
-  metalness: 0.1,
-  clippingPlanes: [],
-  clipShadows: true
-});
-const somaMesh = new THREE.Mesh(somaGeom, somaMat);
-somaMesh.userData = { id: "soma" };
-neuronGroup.add(somaMesh);
-
-// 2. ÇEKİRDEK & ÇEKİRDEKÇİK (Organeller)
-const nucGroup = new THREE.Group();
-const nucGeom = new THREE.SphereGeometry(0.52, 24, 24);
-const nucMat = new THREE.MeshStandardMaterial({
-  color: 0x9333ea,
-  roughness: 0.35,
-  metalness: 0.15,
-  transparent: true,
-  opacity: 0.95
-});
-const nucMesh = new THREE.Mesh(nucGeom, nucMat);
-nucGroup.add(nucMesh);
-
-const nucleolusGeom = new THREE.SphereGeometry(0.2, 16, 16);
-const nucleolusMat = new THREE.MeshStandardMaterial({ color: 0xf43f5e, roughness: 0.2 });
-const nucleolusMesh = new THREE.Mesh(nucleolusGeom, nucleolusMat);
-nucleolusMesh.position.set(0.12, 0.1, 0.1);
-nucGroup.add(nucleolusMesh);
-
-nucGroup.position.set(-0.05, 0.1, 0.0);
-nucMesh.userData = { id: "nucleus" };
-nucleolusMesh.userData = { id: "nucleus" };
-neuronGroup.add(nucGroup);
-
-// 3. NISSL CİSİMCİKLERİ (Granüler kümeler)
-const nisslGroup = new THREE.Group();
-const nisslMat = new THREE.MeshStandardMaterial({ color: 0x14b8a6, roughness: 0.5 });
-const nisslGeom = new THREE.DodecahedronGeometry(0.09, 1);
-for (let i = 0; i < 28; i++) {
-  const nm = new THREE.Mesh(nisslGeom, nisslMat);
-  const u = Math.random();
-  const v = Math.random();
-  const theta = u * 2.0 * Math.PI;
-  const phi = Math.acos(2.0 * v - 1.0);
-  const r = 0.65 + Math.random() * 0.45;
-  nm.position.set(r * Math.sin(phi) * Math.cos(theta), r * Math.sin(phi) * Math.sin(theta), r * Math.cos(phi));
-  nm.scale.set(0.8 + Math.random() * 0.5, 0.8 + Math.random() * 0.5, 0.8 + Math.random() * 0.5);
-  nm.userData = { id: "nissl" };
-  nisslGroup.add(nm);
-}
-nisslGroup.userData = { id: "nissl" };
-neuronGroup.add(nisslGroup);
-
-// 4. DENDRİTLER (Organik Dallanmış Tüpler)
-const dendriteGroup = new THREE.Group();
-dendriteGroup.userData = { id: "dendrites" };
-const dendriteMat = new THREE.MeshStandardMaterial({
-  color: 0xf59e0b,
-  roughness: 0.45,
-  metalness: 0.1
-});
-
-function createBranch(points, radiusStart, radiusEnd) {
-  const curve = new THREE.CatmullRomCurve3(points);
-  const geom = new THREE.TubeGeometry(curve, 20, radiusStart, 8, false);
-  const m = new THREE.Mesh(geom, dendriteMat);
-  m.userData = { id: "dendrites" };
-  return m;
-}
-
-// Ana dendrit gövdeleri ve ikincil uçlar
-const dendriteConfigs = [
-  // Sol üst dal
-  [new THREE.Vector3(-0.9, 0.7, 0.3), new THREE.Vector3(-1.8, 1.4, 0.6), new THREE.Vector3(-2.6, 2.1, 0.9)],
-  [new THREE.Vector3(-1.8, 1.4, 0.6), new THREE.Vector3(-2.3, 1.1, 1.4), new THREE.Vector3(-2.9, 1.2, 1.8)],
-  // Üst orta dal
-  [new THREE.Vector3(-0.1, 1.2, -0.2), new THREE.Vector3(-0.3, 2.2, -0.3), new THREE.Vector3(-0.1, 2.9, -0.2)],
-  [new THREE.Vector3(-0.3, 2.2, -0.3), new THREE.Vector3(-0.9, 2.7, -0.7), new THREE.Vector3(-1.4, 3.2, -1.0)],
-  // Sol alt dal
-  [new THREE.Vector3(-1.0, -0.6, 0.2), new THREE.Vector3(-1.9, -1.1, 0.5), new THREE.Vector3(-2.8, -1.5, 0.7)],
-  [new THREE.Vector3(-1.9, -1.1, 0.5), new THREE.Vector3(-2.3, -1.8, 0.1), new THREE.Vector3(-3.0, -2.3, -0.2)],
-  // Arka dallar
-  [new THREE.Vector3(-0.4, 0.5, -1.0), new THREE.Vector3(-1.2, 1.2, -1.8), new THREE.Vector3(-1.7, 1.8, -2.4)],
-  [new THREE.Vector3(-0.3, -0.8, -0.9), new THREE.Vector3(-0.9, -1.6, -1.7), new THREE.Vector3(-1.4, -2.2, -2.2)]
-];
-
-dendriteConfigs.forEach(pts => {
-  dendriteGroup.add(createBranch(pts, 0.12, 0.05));
-});
-neuronGroup.add(dendriteGroup);
-
-// 5. AKSON TEPECİĞİ & 6. AKSON
-const axonHillockMat = new THREE.MeshStandardMaterial({ color: 0xf97316, roughness: 0.4 });
-const axonHillockGeom = new THREE.CylinderGeometry(0.18, 0.42, 0.8, 18);
-axonHillockGeom.rotateZ(-Math.PI / 2);
-axonHillockGeom.translate(1.4, -0.05, 0);
-const axonHillockMesh = new THREE.Mesh(axonHillockGeom, axonHillockMat);
-axonHillockMesh.userData = { id: "axon_hillock" };
-neuronGroup.add(axonHillockMesh);
-
-// İnce uzun akson ekseni (Gövdeden Uca)
-const axonCurve = new THREE.LineCurve3(new THREE.Vector3(1.7, -0.05, 0), new THREE.Vector3(7.2, -0.05, 0));
-const axonGeom = new THREE.TubeGeometry(axonCurve, 30, 0.12, 14, false);
-const axonMat = new THREE.MeshStandardMaterial({ color: 0xfbbf24, roughness: 0.35, metalness: 0.2 });
-const axonMesh = new THREE.Mesh(axonGeom, axonMat);
-axonMesh.userData = { id: "axon" };
-neuronGroup.add(axonMesh);
-
-// 7. MİYELİN KILIFI SEGMENTLERİ & 8. RANVIER BOĞUMLARI
-const myelinGroup = new THREE.Group();
-const nodeGroup = new THREE.Group();
-
-const myelinMat = new THREE.MeshStandardMaterial({
-  color: 0x38bdf8,
-  roughness: 0.3,
-  metalness: 0.15,
-  transparent: true,
-  opacity: 0.94
-});
-
-const nodeMat = new THREE.MeshStandardMaterial({
-  color: 0x0284c7,
-  roughness: 0.5,
-  metalness: 0.3
-});
-
-// 4 segment miyelin kılıfı
-const numSegments = 4;
-const segLength = 1.05;
-const gap = 0.22;
-const startX = 2.0;
-
-for (let i = 0; i < numSegments; i++) {
-  const centerPos = startX + i * (segLength + gap) + segLength / 2;
-  
-  // Miyelin bombesi
-  const mGeom = new THREE.CylinderGeometry(0.28, 0.28, segLength, 20, 1);
-  mGeom.rotateZ(Math.PI / 2);
-  const mMesh = new THREE.Mesh(mGeom, myelinMat);
-  mMesh.position.set(centerPos, -0.05, 0);
-  mMesh.userData = { id: "myelin" };
-  myelinGroup.add(mMesh);
-
-  // Schwann hücresi çekirdeği bombesi
-  const schwannNuc = new THREE.Mesh(new THREE.SphereGeometry(0.1, 12, 12), new THREE.MeshStandardMaterial({ color: 0x0284c7 }));
-  schwannNuc.position.set(centerPos, 0.22, 0);
-  schwannNuc.scale.set(1.4, 0.6, 0.8);
-  schwannNuc.userData = { id: "myelin" };
-  myelinGroup.add(schwannNuc);
-
-  // Ranvier Boğumu (Miyelinler arası aralık)
-  if (i < numSegments - 1) {
-    const nodeX = centerPos + segLength / 2 + gap / 2;
-    const nGeom = new THREE.CylinderGeometry(0.14, 0.14, gap, 16);
-    nGeom.rotateZ(Math.PI / 2);
-    const nMesh = new THREE.Mesh(nGeom, nodeMat);
-    nMesh.position.set(nodeX, -0.05, 0);
-    nMesh.userData = { id: "nodes" };
-    nodeGroup.add(nMesh);
-  }
-}
-neuronGroup.add(myelinGroup);
-neuronGroup.add(nodeGroup);
-
-// 9. AKSON TERMİNALLERİ (Uç Dallanmalar ve Sinaptik Yumrular)
-const terminalGroup = new THREE.Group();
-terminalGroup.userData = { id: "terminals" };
-
-const terminalMat = new THREE.MeshStandardMaterial({ color: 0x10b981, roughness: 0.4 });
-const boutonMat = new THREE.MeshStandardMaterial({ color: 0x34d399, roughness: 0.25, emissive: 0x064e3b, emissiveIntensity: 0.4 });
-
-const termEndPoints = [
-  [new THREE.Vector3(7.1, -0.05, 0), new THREE.Vector3(7.8, 0.5, 0.4), new THREE.Vector3(8.5, 0.8, 0.6)],
-  [new THREE.Vector3(7.1, -0.05, 0), new THREE.Vector3(7.9, -0.4, 0.3), new THREE.Vector3(8.6, -0.7, 0.4)],
-  [new THREE.Vector3(7.1, -0.05, 0), new THREE.Vector3(7.7, -0.1, -0.6), new THREE.Vector3(8.4, -0.2, -0.9)],
-  [new THREE.Vector3(7.8, 0.5, 0.4), new THREE.Vector3(8.2, 0.9, 0.1), new THREE.Vector3(8.7, 1.2, 0.0)]
-];
-
-termEndPoints.forEach(pts => {
-  const curve = new THREE.CatmullRomCurve3(pts);
-  const geom = new THREE.TubeGeometry(curve, 14, 0.06, 8, false);
-  const mesh = new THREE.Mesh(geom, terminalMat);
-  mesh.userData = { id: "terminals" };
-  terminalGroup.add(mesh);
-
-  // Uç yumru (Synaptic Bouton)
-  const lastPt = pts[pts.length - 1];
-  const boutonGeom = new THREE.SphereGeometry(0.18, 16, 16);
-  boutonGeom.scale(1.2, 1.0, 1.0);
-  const boutonMesh = new THREE.Mesh(boutonGeom, boutonMat);
-  boutonMesh.position.copy(lastPt);
-  boutonMesh.userData = { id: "terminals" };
-  terminalGroup.add(boutonMesh);
-});
-neuronGroup.add(terminalGroup);
-
-// Modelin merkezlenmesi
-neuronGroup.position.set(-2.8, 0.3, 0);
-
-// --- MEKANİZMA ANİMASYON ELEMANLARI (Aksiyon Potansiyeli & Nörotransmitter) ---
-// Elektriksel İmpuls Halkası (Akson boyunca koşan iyon dalgası)
-const impulseGeom = new THREE.TorusGeometry(0.38, 0.08, 12, 24);
-const impulseMat = new THREE.MeshBasicMaterial({ color: 0xfff066, transparent: true, opacity: 0 });
-const impulseMesh = new THREE.Mesh(impulseGeom, impulseMat);
-impulseMesh.rotation.y = Math.PI / 2;
-neuronGroup.add(impulseMesh);
-
-// Ranvier Boğumlarında Sıçrama Parıltıları
-const nodeFlashes = [];
-for (let i = 0; i < 3; i++) {
-  const flash = new THREE.PointLight(0x38bdf8, 0, 2);
-  const nx = startX + (i + 1) * segLength + (i + 0.5) * gap;
-  flash.position.set(nx, -0.05, 0);
-  neuronGroup.add(flash);
-  nodeFlashes.push(flash);
-}
-
-// Sinaps vezikülleri / Nörotransmitter salınım parçacıkları
-const vesicleCount = 28;
-const vesicleGeom = new THREE.SphereGeometry(0.045, 8, 8);
-const vesicleMat = new THREE.MeshBasicMaterial({ color: 0x4ade80, transparent: true, opacity: 0 });
-const vesicles = [];
-for (let i = 0; i < vesicleCount; i++) {
-  const v = new THREE.Mesh(vesicleGeom, vesicleMat.clone());
-  neuronGroup.add(v);
-  vesicles.push({
-    mesh: v,
-    origin: new THREE.Vector3(8.5, 0.3 + (Math.random() - 0.5) * 1.2, (Math.random() - 0.5) * 1.0),
-    vel: new THREE.Vector3(0.02 + Math.random() * 0.03, (Math.random() - 0.5) * 0.02, (Math.random() - 0.5) * 0.02),
-    life: Math.random()
-  });
-}
-
-// --- 3B ETİKETLER (HTML Overlay) ---
-const LABELS_DATA = [
-  { id: "soma", name: "Hücre Gövdesi (Soma)", pos: new THREE.Vector3(-2.8, 1.8, 0) },
-  { id: "nucleus", name: "Çekirdek", pos: new THREE.Vector3(-2.8, -0.7, 0) },
-  { id: "dendrites", name: "Dendritler", pos: new THREE.Vector3(-5.2, 1.5, 0.4) },
-  { id: "axon_hillock", name: "Akson Tepeciği", pos: new THREE.Vector3(-1.4, -0.7, 0) },
-  { id: "myelin", name: "Miyelin Kılıf", pos: new THREE.Vector3(0.8, 0.6, 0) },
-  { id: "nodes", name: "Ranvier Boğumu", pos: new THREE.Vector3(1.7, -0.5, 0) },
-  { id: "terminals", name: "Akson Ucu (Sinaps)", pos: new THREE.Vector3(5.7, 0.9, 0) }
-];
-
-const labelsContainer = document.getElementById("labelsContainer");
-let labelsVisible = true;
-const labelElements = [];
-
-LABELS_DATA.forEach(ld => {
-  const div = document.createElement("div");
-  div.className = "label-3d";
-  div.textContent = ld.name;
-  labelsContainer.appendChild(div);
-  labelElements.push({ el: div, pos: ld.pos });
-});
-
-function updateLabels() {
-  if (!labelsVisible) {
-    labelElements.forEach(l => l.el.style.display = "none");
-    return;
-  }
-  const w = canvas.clientWidth;
-  const h = canvas.clientHeight;
-  const tempV = new THREE.Vector3();
-
-  labelElements.forEach(l => {
-    tempV.copy(l.pos);
-    tempV.project(camera);
-    if (tempV.z > 1 || tempV.x < -1.1 || tempV.x > 1.1 || tempV.y < -1.1 || tempV.y > 1.1) {
-      l.el.style.display = "none";
-    } else {
-      l.el.style.display = "block";
-      const x = (tempV.x * 0.5 + 0.5) * w;
-      const y = (-(tempV.y * 0.5) + 0.5) * h;
-      l.el.style.transform = `translate(-50%, -50%) translate(${x}px,${y}px)`;
+    // 1. Soma (Hücre Gövdesi) - Organik deforme küre
+    const somaGeo = new THREE.SphereGeometry(3.5, 32, 32);
+    const pos = somaGeo.attributes.position;
+    for (let i = 0; i < pos.count; i++) {
+        const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i);
+        const noise = Math.sin(x*2) * Math.cos(y*2) * 0.4;
+        pos.setXYZ(i, x + noise, y + noise, z + noise);
     }
-  });
-}
+    somaGeo.computeVertexNormals();
+    const somaMesh = new THREE.Mesh(somaGeo, materials.soma);
+    somaMesh.userData = { id: 'soma', name: neuronParts[0].name, desc: neuronParts[0].desc };
+    neuronGroup.add(somaMesh);
 
-// --- DOKUNMATİK VE FARE İLE DÖNDÜRME / YAKINLAŞTIRMA (ORBIT) ---
-let isPointerDown = false;
-let prevPointerX = 0;
-let prevPointerY = 0;
-let spherical = { radius: 14.0, theta: 0.12, phi: Math.PI / 2.3 };
-let targetSpherical = { ...spherical };
-let touchPinchDist = 0;
+    // 2. Çekirdek
+    const nucleusGeo = new THREE.SphereGeometry(1.2, 16, 16);
+    const nucleusMesh = new THREE.Mesh(nucleusGeo, materials.nucleus);
+    nucleusMesh.userData = { id: 'nucleus', name: neuronParts[1].name, desc: neuronParts[1].desc };
+    somaMesh.add(nucleusMesh);
 
-function updateCameraPosition() {
-  spherical.radius += (targetSpherical.radius - spherical.radius) * 0.1;
-  spherical.theta += (targetSpherical.theta - spherical.theta) * 0.1;
-  spherical.phi += (targetSpherical.phi - spherical.phi) * 0.1;
-  spherical.phi = Math.max(0.15, Math.min(Math.PI - 0.15, spherical.phi));
-  targetSpherical.radius = Math.max(5.0, Math.min(22.0, targetSpherical.radius));
+    // 3. Dendritler (Ana gövdeden çıkan tüpler)
+    const dendritesGroup = new THREE.Group();
+    dendritesGroup.userData = { id: 'dendrites', name: neuronParts[2].name, desc: neuronParts[2].desc };
+    
+    for (let i = 0; i < 6; i++) {
+        const angle = (i / 6) * Math.PI * 2;
+        const curve = new THREE.CatmullRomCurve3([
+            new THREE.Vector3(Math.cos(angle)*3, Math.sin(angle)*3, 0),
+            new THREE.Vector3(Math.cos(angle)*6 + (Math.random()-0.5), Math.sin(angle)*6 + (Math.random()-0.5), (Math.random()-0.5)*3),
+            new THREE.Vector3(Math.cos(angle)*9 + (Math.random()-0.5)*2, Math.sin(angle)*9 + (Math.random()-0.5)*2, (Math.random()-0.5)*4)
+        ]);
+        const tubeGeo = new THREE.TubeGeometry(curve, 20, 0.4, 8, false);
+        const tubeMesh = new THREE.Mesh(tubeGeo, materials.dendrites);
+        tubeMesh.userData = dendritesGroup.userData;
+        dendritesGroup.add(tubeMesh);
+    }
+    neuronGroup.add(dendritesGroup);
 
-  camera.position.x = spherical.radius * Math.sin(spherical.phi) * Math.sin(spherical.theta);
-  camera.position.y = spherical.radius * Math.cos(spherical.phi);
-  camera.position.z = spherical.radius * Math.sin(spherical.phi) * Math.cos(spherical.theta);
-  camera.lookAt(0, 0, 0);
-}
+    // 4. Akson Tepesi
+    const hillockGeo = new THREE.CylinderGeometry(0.8, 1.2, 2, 16);
+    hillockGeo.rotateZ(-Math.PI / 2);
+    const hillockMesh = new THREE.Mesh(hillockGeo, materials.axonHillock);
+    hillockMesh.position.set(4.2, 0, 0);
+    hillockMesh.userData = { id: 'axonHillock', name: neuronParts[3].name, desc: neuronParts[3].desc };
+    neuronGroup.add(hillockMesh);
 
-canvas.addEventListener("pointerdown", e => {
-  if (e.target !== canvas) return;
-  isPointerDown = true;
-  prevPointerX = e.clientX;
-  prevPointerY = e.clientY;
-});
+    // 5. Akson, Miyelin ve Boğumlar
+    const axonGroup = new THREE.Group();
+    
+    // Ana Akson İpliği
+    const mainAxonCurve = new THREE.LineCurve3(new THREE.Vector3(5, 0, 0), new THREE.Vector3(22, 0, 0));
+    const axonTubeGeo = new THREE.TubeGeometry(mainAxonCurve, 64, 0.5, 16, false);
+    const axonMesh = new THREE.Mesh(axonTubeGeo, materials.axon);
+    axonMesh.userData = { id: 'axon', name: neuronParts[4].name, desc: neuronParts[4].desc };
+    axonGroup.add(axonMesh);
 
-window.addEventListener("pointermove", e => {
-  if (!isPointerDown) return;
-  const dx = e.clientX - prevPointerX;
-  const dy = e.clientY - prevPointerY;
-  targetSpherical.theta -= dx * 0.007;
-  targetSpherical.phi -= dy * 0.007;
-  prevPointerX = e.clientX;
-  prevPointerY = e.clientY;
-});
+    // Miyelin Kılıfları ve Boğumlar
+    const myelinSegmentLength = 3.2;
+    const nodeLength = 0.4;
+    let startX = 6;
 
-window.addEventListener("pointerup", () => isPointerDown = false);
-window.addEventListener("pointercancel", () => isPointerDown = false);
+    for (let i = 0; i < 4; i++) {
+        // Miyelin Kılıf Parçası
+        const myelinGeo = new THREE.CylinderGeometry(0.9, 0.9, myelinSegmentLength, 16);
+        myelinGeo.rotateZ(Math.PI / 2);
+        const myelinMesh = new THREE.Mesh(myelinGeo, materials.myelin);
+        myelinMesh.position.set(startX + myelinSegmentLength/2, 0, 0);
+        myelinMesh.userData = { id: 'myelin', name: neuronParts[5].name, desc: neuronParts[5].desc };
+        axonGroup.add(myelinMesh);
 
-canvas.addEventListener("wheel", e => {
-  e.preventDefault();
-  targetSpherical.radius += e.deltaY * 0.012;
-}, { passive: false });
+        // Ranvier Boğumu
+        const nodeGeo = new THREE.CylinderGeometry(0.52, 0.52, nodeLength, 16);
+        nodeGeo.rotateZ(Math.PI / 2);
+        const nodeMesh = new THREE.Mesh(nodeGeo, materials.nodes);
+        nodeMesh.position.set(startX + myelinSegmentLength + nodeLength/2, 0, 0);
+        nodeMesh.userData = { id: 'nodes', name: neuronParts[6].name, desc: neuronParts[6].desc };
+        axonGroup.add(nodeMesh);
 
-// Dokunmatik Pinch-to-Zoom
-canvas.addEventListener("touchstart", e => {
-  if (e.touches.length === 2) {
-    touchPinchDist = Math.hypot(
-      e.touches[0].clientX - e.touches[1].clientX,
-      e.touches[0].clientY - e.touches[1].clientY
-    );
-  }
-}, { passive: true });
+        startX += myelinSegmentLength + nodeLength;
+    }
 
-canvas.addEventListener("touchmove", e => {
-  if (e.touches.length === 2) {
-    const dist = Math.hypot(
-      e.touches[0].clientX - e.touches[1].clientX,
-      e.touches[0].clientY - e.touches[1].clientY
-    );
-    const diff = touchPinchDist - dist;
-    targetSpherical.radius += diff * 0.02;
-    touchPinchDist = dist;
-  }
-}, { passive: true });
+    // 6. Akson Uçları (Terminaller)
+    const terminalsGroup = new THREE.Group();
+    const terminalBaseX = startX;
+    
+    for (let i = 0; i < 5; i++) {
+        const offsetY = (i - 2) * 1.2;
+        const offsetZ = ((i % 2) - 0.5) * 2;
+        const termCurve = new THREE.CatmullRomCurve3([
+            new THREE.Vector3(terminalBaseX, 0, 0),
+            new THREE.Vector3(terminalBaseX + 2, offsetY * 0.5, offsetZ * 0.5),
+            new THREE.Vector3(terminalBaseX + 4, offsetY, offsetZ)
+        ]);
+        const termGeo = new THREE.TubeGeometry(termCurve, 12, 0.25, 8, false);
+        const termMesh = new THREE.Mesh(termGeo, materials.terminals);
+        
+        // Uçlardaki topuzlar
+        const knobGeo = new THREE.SphereGeometry(0.4, 8, 8);
+        const knobMesh = new THREE.Mesh(knobGeo, materials.terminals);
+        knobMesh.position.set(terminalBaseX + 4, offsetY, offsetZ);
+        
+        const termContainer = new THREE.Group();
+        termContainer.add(termMesh);
+        termContainer.add(knobMesh);
+        termContainer.userData = { id: 'terminals', name: neuronParts[7].name, desc: neuronParts[7].desc };
+        terminalsGroup.add(termContainer);
+    }
+    axonGroup.add(terminalsGroup);
+    neuronGroup.add(axonGroup);
 
-// --- TIKLAMA / PARÇA SEÇİMİ (RAYCASTER) ---
-const raycaster = new THREE.Raycaster();
-const mouse = new THREE.Vector2();
+    // --- MEKANİZMA ANİMASYON PARÇACIKLARI ---
+    const particleCount = 20;
+    const particleGeo = new THREE.SphereGeometry(0.2, 8, 8);
+    const particleMat = new THREE.MeshBasicMaterial({ color: 0x4fd1c5 });
+    const signalParticles = [];
 
-function selectPartById(partId, triggerSource = "click") {
-  const part = NEURON_PARTS.find(p => p.id === partId);
-  if (!part) return;
+    for(let i=0; i<particleCount; i++) {
+        const p = new THREE.Mesh(particleGeo, particleMat);
+        p.visible = false;
+        scene.add(p);
+        signalParticles.push({ mesh: p, progress: i / particleCount });
+    }
 
-  // Bilgi kutusu
-  document.getElementById("infoTitle").textContent = part.name;
-  document.getElementById("infoDesc").textContent = part.desc;
-  document.getElementById("infoPopup").style.display = "block";
+    // --- ETKİLEŞİM VE KONTROL (ORBIT) ---
+    let isDragging = false;
+    let previousMousePosition = { x: 0, y: 0 };
+    let targetRotationX = 0, targetRotationY = 0;
 
-  // Drawer elemanı vurgusu
-  document.querySelectorAll(".drawer-item").forEach(el => {
-    el.classList.toggle("selected", el.dataset.id === partId);
-  });
+    container.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        previousMousePosition = { x: e.clientX, y: e.clientY };
+    });
 
-  // 3D Parça Vurgusu (Flaş efekti)
-  neuronGroup.traverse(child => {
-    if (child.isMesh && child.userData.id) {
-      if (child.userData.id === partId) {
-        if (!child.userData.originalEmissive) {
-          child.userData.originalEmissive = child.material.emissive ? child.material.emissive.getHex() : 0x000000;
-        }
-        if (child.material.emissive) {
-          child.material.emissive.setHex(0x4fd1c5);
-          child.material.emissiveIntensity = 0.55;
-          setTimeout(() => {
-            if (child.material.emissive) {
-              child.material.emissive.setHex(child.userData.originalEmissive || 0x000000);
-              child.material.emissiveIntensity = 0.2;
+    container.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        const deltaX = e.clientX - previousMousePosition.x;
+        const deltaY = e.clientY - previousMousePosition.y;
+
+        neuronGroup.rotation.y += deltaX * 0.008;
+        neuronGroup.rotation.x += deltaY * 0.008;
+
+        previousMousePosition = { x: e.clientX, y: e.clientY };
+    });
+
+    window.addEventListener('pointerup', () => { isDragging = false; });
+
+    container.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        camera.position.z += e.deltaY * 0.02;
+        camera.position.z = Math.max(15, Math.min(70, camera.position.z));
+    }, { passive: false });
+
+    // --- RAYCASTER (TIKLAMA İLE SEÇİM) ---
+    const raycaster = new THREE.Raycaster();
+    const mouse = new THREE.Vector2();
+
+    container.addEventListener('click', (e) => {
+        const rect = container.getBoundingClientRect();
+        mouse.x = ((e.clientX - rect.left) / container.clientWidth) * 2 - 1;
+        mouse.y = -((e.clientY - rect.top) / container.clientHeight) * 2 + 1;
+
+        raycaster.setFromCamera(mouse, camera);
+        const intersects = raycaster.intersectObjects(neuronGroup.children, true);
+
+        if (intersects.length > 0) {
+            let obj = intersects[0].object;
+            while(obj && !obj.userData.id && obj.parent) {
+                obj = obj.parent;
             }
-          }, 800);
+            if(obj && obj.userData.id) {
+                highlightPart(obj.userData.id);
+                showInfo(obj.userData.name, obj.userData.desc);
+            }
         }
-      }
-    }
-  });
-}
-
-function deselectAll() {
-  document.getElementById("infoPopup").style.display = "none";
-  document.querySelectorAll(".drawer-item").forEach(el => el.classList.remove("selected"));
-}
-
-canvas.addEventListener("click", e => {
-  const rect = canvas.getBoundingClientRect();
-  mouse.x = ((e.clientX - rect.left) / canvas.clientWidth) * 2 - 1;
-  mouse.y = -((e.clientY - rect.top) / canvas.clientHeight) * 2 + 1;
-
-  raycaster.setFromCamera(mouse, camera);
-  const intersects = raycaster.intersectObjects(neuronGroup.children, true);
-
-  if (intersects.length > 0) {
-    let hit = intersects[0].object;
-    while (hit && !hit.userData.id && hit.parent !== neuronGroup) {
-      hit = hit.parent;
-    }
-    if (hit && hit.userData.id) {
-      selectPartById(hit.userData.id);
-      return;
-    }
-  }
-  // Boş alana tıklanınca bilgi penceresini kapat
-  deselectAll();
-});
-
-// --- ARAYÜZ VE ETKİLEŞİM DÜĞMELERİ ---
-// 1. Oynat / Durdur & Adımlar
-let isPlaying = true;
-let currentStep = 0;
-let animProgress = 0; // 0..1 döngü
-const playBtn = document.getElementById("playBtn");
-const prevBtn = document.getElementById("prevBtn");
-const nextBtn = document.getElementById("nextBtn");
-const stepText = document.getElementById("stepText");
-
-function setStep(idx) {
-  currentStep = (idx + STEPS.length) % STEPS.length;
-  stepText.innerHTML = `<strong>Adım ${STEPS[currentStep].title}:</strong> ${STEPS[currentStep].desc}`;
-  animProgress = currentStep / STEPS.length;
-}
-
-playBtn.addEventListener("click", () => {
-  isPlaying = !isPlaying;
-  playBtn.textContent = isPlaying ? "⏸" : "▶";
-  playBtn.classList.toggle("active", isPlaying);
-});
-
-prevBtn.addEventListener("click", () => {
-  setStep(currentStep - 1);
-});
-
-nextBtn.addEventListener("click", () => {
-  setStep(currentStep + 1);
-});
-
-// 2. Kesit Görünümü (Clipping)
-const cutBtn = document.getElementById("cutBtn");
-cutBtn.addEventListener("click", () => {
-  cutawayEnabled = !cutawayEnabled;
-  cutBtn.classList.toggle("active", cutawayEnabled);
-  somaMat.clippingPlanes = cutawayEnabled ? [clipPlane] : [];
-  somaMat.needsUpdate = true;
-});
-
-// 3. Etiketleri Gizle / Göster
-const toggleLabelsBtn = document.getElementById("toggleLabelsBtn");
-toggleLabelsBtn.addEventListener("click", () => {
-  labelsVisible = !labelsVisible;
-  toggleLabelsBtn.classList.toggle("active", labelsVisible);
-});
-
-// 4. Parçalar Listesi Çekmecesi
-const partsBtn = document.getElementById("partsBtn");
-const partsDrawer = document.getElementById("partsDrawer");
-const drawerList = document.getElementById("drawerList");
-const closeDrawerBtn = document.getElementById("closeDrawerBtn");
-
-NEURON_PARTS.forEach(p => {
-  const item = document.createElement("div");
-  item.className = "drawer-item";
-  item.dataset.id = p.id;
-  item.textContent = p.name;
-  item.addEventListener("click", () => selectPartById(p.id));
-  drawerList.appendChild(item);
-});
-
-partsBtn.addEventListener("click", () => partsDrawer.classList.toggle("open"));
-closeDrawerBtn.addEventListener("click", () => partsDrawer.classList.remove("open"));
-
-// 5. Görünümü Sıfırla
-const resetBtn = document.getElementById("resetBtn");
-resetBtn.addEventListener("click", () => {
-  targetSpherical = { radius: 14.0, theta: 0.12, phi: Math.PI / 2.3 };
-  cutawayEnabled = false;
-  cutBtn.classList.remove("active");
-  somaMat.clippingPlanes = [];
-  somaMat.needsUpdate = true;
-  deselectAll();
-});
-
-// Bilgi penceresi kapatma
-document.getElementById("closeInfoBtn").addEventListener("click", deselectAll);
-
-// --- ANİMASYON DÖNGÜSÜ ---
-let lastTime = performance.now();
-
-function animate(now) {
-  requestAnimationFrame(animate);
-  const delta = (now - lastTime) / 1000;
-  lastTime = now;
-
-  // Kamera yumuşatması
-  updateCameraPosition();
-  updateLabels();
-
-  // Dinamik Mekanizma Oynatımı
-  if (isPlaying) {
-    animProgress = (animProgress + delta * 0.16) % 1.0;
-    const computedStep = Math.floor(animProgress * 4);
-    if (computedStep !== currentStep) {
-      currentStep = computedStep;
-      stepText.innerHTML = `<strong>Adım ${STEPS[currentStep].title}:</strong> ${STEPS[currentStep].desc}`;
-    }
-  }
-
-  // Aşama bazlı görselleştirmeler:
-  // Akson üzerindeki sinir impulsunun ilerlemesi (X: 1.4 -> 7.8)
-  const impulseX = 1.4 + animProgress * 6.4;
-  impulseMesh.position.set(impulseX, -0.05, 0);
-
-  if (animProgress > 0.15 && animProgress < 0.85) {
-    impulseMat.opacity = Math.sin((animProgress - 0.15) / 0.7 * Math.PI) * 0.9;
-    impulseMesh.scale.setScalar(1.0 + Math.sin(now * 0.015) * 0.12);
-  } else {
-    impulseMat.opacity = 0;
-  }
-
-  // Ranvier boğumlarında sıçrama ışımaları (Adım 3)
-  nodeFlashes.forEach((flash, idx) => {
-    const triggerX = startX + (idx + 1) * segLength + idx * gap;
-    const dist = Math.abs(impulseX - triggerX);
-    if (dist < 0.6) {
-      flash.intensity = (1.0 - dist / 0.6) * 1.8;
-    } else {
-      flash.intensity = 0;
-    }
-  });
-
-  // Nörotransmitter salınımı (Adım 4: animProgress > 0.75)
-  if (animProgress > 0.75) {
-    const fade = Math.min(1.0, (animProgress - 0.75) * 4);
-    vesicles.forEach(v => {
-      v.mesh.material.opacity = fade * (1.0 - v.life);
-      v.mesh.position.set(
-        v.origin.x + v.vel.x * v.life * 28,
-        v.origin.y + v.vel.y * v.life * 28,
-        v.origin.z + v.vel.z * v.life * 28
-      );
-      v.life = (v.life + delta * 0.9) % 1.0;
     });
-  } else {
-    vesicles.forEach(v => {
-      v.mesh.material.opacity = 0;
-      v.life = 0;
+
+    // --- ARAYÜZ VE ETKİLEŞİM MANTIĞI ---
+    const sidebar = document.getElementById('sidebar');
+    const infoBox = document.getElementById('info-box');
+    const infoTitle = document.getElementById('info-title');
+    const infoDesc = document.getElementById('info-desc');
+    const labelsContainer = document.getElementById('labels-container');
+
+    let activePartId = null;
+    let labelsVisible = false;
+
+    // Parça Listesini Doldur
+    const partListContent = document.getElementById('part-list-content');
+    neuronParts.forEach(p => {
+        const div = document.createElement('div');
+        div.className = 'part-item';
+        div.textContent = p.name;
+        div.onclick = () => {
+            highlightPart(p.id);
+            showInfo(p.name, p.desc);
+        };
+        partListContent.appendChild(div);
     });
-  }
 
-  // Hafif canlı hücre salınımı
-  somaMesh.rotation.y = Math.sin(now * 0.0008) * 0.05;
-  dendriteGroup.rotation.z = Math.sin(now * 0.0006) * 0.02;
+    // 2D Etiketleri Oluştur
+    const labelElements = {};
+    neuronParts.forEach(p => {
+        const lbl = document.createElement('div');
+        lbl.className = 'label-2d';
+        lbl.textContent = p.name;
+        labelsContainer.appendChild(lbl);
+        labelElements[p.id] = { el: lbl, pos: getPartApproxPosition(p.id) };
+    });
 
-  renderer.render(scene, camera);
-}
+    function getPartApproxPosition(id) {
+        switch(id) {
+            case 'soma': return new THREE.Vector3(0, 0, 0);
+            case 'nucleus': return new THREE.Vector3(0, 0, 0);
+            case 'dendrites': return new THREE.Vector3(-4, 3, 0);
+            case 'axonHillock': return new THREE.Vector3(4, 0, 0);
+            case 'axon': return new THREE.Vector3(12, 1, 0);
+            case 'myelin': return new THREE.Vector3(10, 1, 0);
+            case 'nodes': return new THREE.Vector3(11.5, 1, 0);
+            case 'terminals': return new THREE.Vector3(23, 0, 0);
+            default: return new THREE.Vector3(0,0,0);
+        }
+    }
 
-// Yeniden Boyutlandırma
-window.addEventListener("resize", () => {
-  const w = canvas.clientWidth;
-  const h = 380;
-  camera.aspect = w / h;
-  camera.updateProjectionMatrix();
-  renderer.setSize(w, h);
-});
+    function highlightPart(id) {
+        activePartId = id;
+        for(let key in materials) {
+            if(key === id) {
+                materials[key].emissive.setHex(0x4fd1c5);
+                materials[key].emissiveIntensity = 0.5;
+            } else {
+                materials[key].emissive.setHex(0x000000);
+            }
+        }
+    }
 
-// Başlangıç adımı
-setStep(0);
-requestAnimationFrame(animate);
+    function showInfo(title, desc) {
+        infoTitle.textContent = title;
+        infoDesc.textContent = desc;
+        infoBox.classList.add('open');
+    }
+
+    document.getElementById('info-close').onclick = () => {
+        infoBox.classList.remove('open');
+        if(activePartId) {
+            materials[activePartId].emissive.setHex(0x000000);
+            activePartId = null;
+        }
+    };
+
+    document.getElementById('btn-list').onclick = () => { sidebar.classList.toggle('open'); };
+    
+    const btnLabels = document.getElementById('btn-labels');
+    btnLabels.onclick = () => {
+        labelsVisible = !labelsVisible;
+        btnLabels.classList.toggle('active', labelsVisible);
+        btnLabels.textContent = labelsVisible ? "Adları Gizle" : "Adları Göster";
+        for(let k in labelElements) {
+            if(labelsVisible) labelElements[k].el.classList.add('visible');
+            else labelElements[k].el.classList.remove('visible');
+        }
+    };
+
+    document.getElementById('btn-reset').onclick = () => {
+        neuronGroup.rotation.set(0, 0, 0);
+        camera.position.set(0, 0, 45);
+        if(activePartId) {
+            materials[activePartId].emissive.setHex(0x000000);
+            activePartId = null;
+        }
+        infoBox.classList.remove('open');
+    };
+
+    // --- ANİMASYON / MEKANİZMA KONTROLÜ ---
+    let isPlaying = false;
+    let currentStep = 0;
+    let animProgress = 0;
+
+    document.getElementById('btn-play').onclick = () => { isPlaying = true; updateStepInfo(); };
+    document.getElementById('btn-pause').onclick = () => { isPlaying = false; hideParticles(); };
+    document.getElementById('btn-next').onclick = () => { currentStep = (currentStep + 1) % animationSteps.length; updateStepInfo(); triggerStepAnimation(currentStep); };
+    document.getElementById('btn-prev').onclick = () => { currentStep = (currentStep - 1 + animationSteps.length) % animationSteps.length; updateStepInfo(); triggerStepAnimation(currentStep); };
+
+    function updateStepInfo() {
+        showInfo(animationSteps[currentStep].title, animationSteps[currentStep].desc);
+    }
+
+    function triggerStepAnimation(step) {
+        isPlaying = true;
+        animProgress = 0;
+        // Adıma göre odaklanma veya vurgu yapılabilir
+    }
+
+    function hideParticles() {
+        signalParticles.forEach(p => p.mesh.visible = false);
+    }
+
+    function updateParticles() {
+        if (!isPlaying) return;
+        
+        animProgress += 0.008;
+        if(animProgress > 1) {
+            animProgress = 0;
+            currentStep = (currentStep + 1) % animationSteps.length;
+            updateStepInfo();
+        }
+
+        signalParticles.forEach((p, idx) => {
+            p.mesh.visible = true;
+            let t = (p.progress + animProgress) % 1;
+            
+            // Adımlara göre parçacık yörüngeleri
+            let pos = new THREE.Vector3();
+            if(currentStep === 0) {
+                // Dendritlerden Somaya
+                let angle = (idx / particleCount) * Math.PI * 2;
+                pos.lerpVectors(new THREE.Vector3(Math.cos(angle)*8, Math.sin(angle)*8, 0), new THREE.Vector3(0,0,0), t);
+            } else if(currentStep === 1) {
+                // Somadan Akson Tepesine
+                pos.lerpVectors(new THREE.Vector3(0,0,0), new THREE.Vector3(4.5,0,0), t);
+            } else if(currentStep === 2) {
+                // Akson Boyunca Sıçrama
+                pos.lerpVectors(new THREE.Vector3(5,0,0), new THREE.Vector3(22,0,0), t);
+            } else {
+                // Uçlara Dağılım
+                let offsetY = ((idx % 5) - 2) * 1.2;
+                pos.lerpVectors(new THREE.Vector3(22,0,0), new THREE.Vector3(26, offsetY, 0), t);
+            }
+            
+            // Model rotasyonunu hesaba katmak için dünyasal koordinat dönüşümü eklenebilir ancak basitlik adına lokal bırakıldı
+            p.mesh.position.copy(pos);
+            p.mesh.position.applyEuler(neuronGroup.rotation);
+        });
+    }
+
+    // 2D Etiketlerin 3D Konumlarını Ekran Koordinatlarına Çevirme
+    function updateLabelsPosition() {
+        if (!labelsVisible) return;
+        const tempV = new THREE.Vector3();
+        const width = container.clientWidth;
+        const height = container.clientHeight;
+
+        for(let k in labelElements) {
+            let item = labelElements[k];
+            tempV.copy(item.pos);
+            tempV.applyEuler(neuronGroup.rotation); // Grubun dönmesini uygula
+            tempV.project(camera);
+
+            const x = (tempV.x *  .5 + .5) * width;
+            const y = (tempV.y * -.5 + .5) * height;
+
+            item.el.style.left = `${x}px`;
+            item.el.style.top = `${y}px`;
+        }
+    }
+
+    // --- RENDER DÖNGÜSÜ ---
+    function animate() {
+        requestAnimationFrame(animate);
+        
+        if(!isDragging && !isPlaying) {
+            neuronGroup.rotation.y += 0.001; // Hafif otomatik dönme
+        }
+
+        updateParticles();
+        updateLabelsPosition();
+
+        renderer.render(scene, camera);
+    }
+    animate();
+
+    // Boyutlandırma (Responsive)
+    window.addEventListener('resize', () => {
+        const width = container.clientWidth;
+        const height = container.clientHeight;
+        camera.aspect = width / height;
+        camera.updateProjectionMatrix();
+        renderer.setSize(width, height);
+    });
 </script>
 </body>
 </html>
