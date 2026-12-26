@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nöroglia Hücreleri - 3B Biyoloji Modeli</title>
+    <style>
+        :root {
+            --bg-color: #021014;
+            --accent-color: #4fd1c5;
+            --text-color: #e2e8f0;
+            --panel-bg: rgba(2, 16, 20, 0.85);
+            --border-color: rgba(79, 209, 197, 0.3);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: system-ui, -apple-system, sans-serif;
+            overflow: hidden;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        #viewport {
+            width: 100%;
+            height: 380px;
+            position: relative;
+            background: radial-gradient(circle at center, #052630 0%, var(--bg-color) 100%);
+        }
+        canvas { display: block; width: 100%; height: 100%; }
+        
+        /* UI Elements */
+        .ui-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 10px;
+        }
+        .interactive { pointer-events: auto; }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--panel-bg);
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(4px);
+        }
+        h1 { font-size: 14px; color: var(--accent-color); font-weight: 600; }
+        
+        .btn-group { display: flex; gap: 6px; }
+        button {
+            background: rgba(79, 209, 197, 0.1);
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 11px;
+            transition: all 0.2s;
+        }
+        button:hover { background: var(--accent-color); color: var(--bg-color); }
+        
+        /* Mechanism Controls */
+        .mech-panel {
+            background: var(--panel-bg);
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            backdrop-filter: blur(4px);
+        }
+        .mech-controls { display: flex; align-items: center; justify-content: center; gap: 8px; }
+        #step-desc { font-size: 12px; text-align: center; min-height: 28px; display: flex; align-items: center; justify-content: center; }
+
+        /* Sidebar / Part List */
+        .sidebar {
+            position: absolute;
+            top: 60px; right: 10px;
+            width: 200px;
+            max-height: 250px;
+            background: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 8px;
+            overflow-y: auto;
+            display: none;
+            backdrop-filter: blur(4px);
+        }
+        .sidebar.active { display: block; }
+        .sidebar h3 { font-size: 12px; color: var(--accent-color); margin-bottom: 6px; border-bottom: 1px solid var(--border-color); padding-bottom: 4px; }
+        .part-item {
+            font-size: 11px;
+            padding: 4px 6px;
+            cursor: pointer;
+            border-radius: 3px;
+            margin-bottom: 2px;
+            transition: background 0.2s;
+        }
+        .part-item:hover { background: rgba(79, 209, 197, 0.2); }
+
+        /* Info Box */
+        .info-box {
+            position: absolute;
+            bottom: 10px; left: 10px; right: 10px;
+            max-height: 25vh;
+            background: var(--panel-bg);
+            border: 1px solid var(--accent-color);
+            border-radius: 8px;
+            padding: 10px;
+            display: none;
+            backdrop-filter: blur(6px);
+            z-index: 10;
+        }
+        .info-box.active { display: block; }
+        .info-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+        .info-title { font-size: 13px; color: var(--accent-color); font-weight: bold; }
+        .close-btn { background: none; border: none; color: var(--accent-color); font-size: 14px; cursor: pointer; padding: 0 4px; }
+        .info-desc { font-size: 11px; line-height: 1.4; }
+
+        footer {
+            text-align: center;
+            font-size: 9px;
+            color: #64748b;
+            padding: 4px;
+            background: var(--bg-color);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="viewport">
+        <div class="ui-overlay">
+            <header class="interactive">
+                <h1>Nöroglia Hücreleri</h1>
+                <div class="btn-group">
+                    <button id="btn-list">Parçalar</button>
+                    <button id="btn-section">Kesit Aç/Kapat</button>
+                    <button id="btn-reset">Sıfırla</button>
+                </div>
+            </header>
+
+            <div class="sidebar interactive" id="sidebar">
+                <h3>Glial Hücre Tipleri</h3>
+                <div class="part-item" data-id="astrocyte">Açlısıt (Astrosit)</div>
+                <div class="part-item" data-id="oligodendrocyte">Oligodendrosit</div>
+                <div class="part-item" data-id="microglia">Mikroglia</div>
+                <div class="part-item" data-id="ependymal">Ependim Hücresi</div>
+                <div class="part-item" data-id="neuron">Nöron (Referans)</div>
+            </div>
+
+            <div class="mech-panel interactive">
+                <div id="step-desc">Mekanizmayı başlatmak için oynat düğmesine basın.</div>
+                <div class="mech-controls">
+                    <button id="btn-prev">◀ Geri</button>
+                    <button id="btn-play">Oynat</button>
+                    <button id="btn-next">İleri ▶</button>
+                </div>
+            </div>
+
+            <div class="info-box interactive" id="info-box">
+                <div class="info-header">
+                    <span class="info-title" id="info-title">Başlık</span>
+                    <button class="close-btn" id="info-close">✕</button>
+                </div>
+                <div class="info-desc" id="info-desc">Açıklama</div>
+            </div>
+        </div>
+    </div>
+    <footer>Temsilî model, ölçekli değil</footer>
+
+    <!-- Three.js r128 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // --- Veri Tabanı ---
+        const partData = {
+            astrocyte: {
+                name: "Astrosit (Yıldızsı Hücre)",
+                desc: "Merkezi sinir sistemindeki en büyük glial hücrelerdir. Kan-beyin bariyerini oluşturur, iyon dengesini sağlar ve nöronlara besin (laktat) taşır."
+            },
+            oligodendrocyte: {
+                name: "Oligodendrosit",
+                desc: "Merkezi sinir sisteminde aksonların etrafına miyelin kılıf örer. Tek bir oligodendrosit birden fazla aksonu miyelinleştirebilir."
+            },
+            microglia: {
+                name: "Mikroglia",
+                desc: "Merkezi sinir sisteminin bağışıklık hücreleridir. Fagositoz yaparak ölü hücre artıkları, patojenler ve iltihap etkenlerini temizler."
+            },
+            ependymal: {
+                name: "Ependim Hücresi",
+                desc: "Beyin ventriküllerini ve omurilik kanalını döşer. Siller yardımıyla omurilik sıvısının (BOS) dolaşımına katkıda bulunur."
+            },
+            neuron: {
+                name: "Nöron (Sinir Hücresi)",
+                desc: "Elektrik ve kimyasal sinyalleri ileten temel sinir sistemi hücresi. Glial hücreler tarafından desteklenir ve korunur."
+            }
+        };
+
+        // --- Sahne Kurulumu ---
+        const container = document.getElementById('viewport');
+        const scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0x021014, 0.03);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 5, 22);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        container.appendChild(renderer.domElement);
+
+        // --- Işıklandırma ---
+        const ambientLight = new THREE.AmbientLight(0x0a2533, 1.5);
+        scene.add(ambientLight);
+
+        const dirLight = new THREE.DirectionalLight(0x4fd1c5, 2);
+        dirLight.position.set(10, 20, 15);
+        dirLight.castShadow = true;
+        scene.add(dirLight);
+
+        const pointLight = new THREE.PointLight(0xff70a6, 1.5, 20);
+        pointLight.position.set(-5, 5, -5);
+        scene.add(pointLight);
+
+        // --- Model Grupları ve Geometri İnşası ---
+        const glialGroup = new THREE.Group();
+        scene.add(glialGroup);
+
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        let intersectedObject = null;
+        let isSectionCut = false;
+
+        // Materyaller
+        const materials = {
+            astrocyte: new THREE.MeshStandardMaterial({ color: 0x4fd1c5, roughness: 0.3, metalness: 0.2 }),
+            oligodendrocyte: new THREE.MeshStandardMaterial({ color: 0xff70a6, roughness: 0.4, metalness: 0.1 }),
+            microglia: new THREE.MeshStandardMaterial({ color: 0xffd166, roughness: 0.2, metalness: 0.4 }),
+            ependymal: new THREE.MeshStandardMaterial({ color: 0x118ab2, roughness: 0.5 }),
+            neuron: new THREE.MeshStandardMaterial({ color: 0x06d6a0, roughness: 0.4, wireframe: false }),
+            myelin: new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.2 })
+        };
+
+        // 1. Astrosit Oluşturma (Yıldızsı yapı)
+        function createAstrocyte(x, y, z) {
+            const group = new THREE.Group();
+            group.userData = { id: 'astrocyte' };
+
+            const bodyGeo = new THREE.SphereGeometry(0.8, 16, 16);
+            const body = new THREE.Mesh(bodyGeo, materials.astrocyte);
+            body.castShadow = true;
+            group.add(body);
+
+            // Ayakçıklar ve kollar
+            for (let i = 0; i < 12; i++) {
+                const curve = new THREE.CatmullRomCurve3([
+                    new THREE.Vector3(0, 0, 0),
+                    new THREE.Vector3((Math.random()-0.5)*3, (Math.random()-0.5)*3, (Math.random()-0.5)*3),
+                    new THREE.Vector3((Math.random()-0.5)*5, (Math.random()-0.5)*5, (Math.random()-0.5)*5)
+                ]);
+                const tubeGeo = new THREE.TubeGeometry(curve, 20, 0.08, 6, false);
+                const arm = new THREE.Mesh(tubeGeo, materials.astrocyte);
+                group.add(arm);
+            }
+            group.position.set(x, y, z);
+            return group;
+        }
+
+        // 2. Oligodendrosit Oluşturma
+        function createOligodendrocyte(x, y, z) {
+            const group = new THREE.Group();
+            group.userData = { id: 'oligodendrocyte' };
+
+            const bodyGeo = new THREE.DodecahedronGeometry(0.7, 1);
+            const body = new THREE.Mesh(bodyGeo, materials.oligodendrocyte);
+            group.add(body);
+
+            // Miyelin kılıf uzantıları
+            for (let i = 0; i < 6; i++) {
+                const angle = (i / 6) * Math.PI * 2;
+                const curve = new THREE.CatmullRomCurve3([
+                    new THREE.Vector3(0, 0, 0),
+                    new THREE.Vector3(Math.cos(angle)*2, Math.sin(angle)*2, 0),
+                    new THREE.Vector3(Math.cos(angle)*4, Math.sin(angle)*4, (Math.random()-0.5))
+                ]);
+                const tubeGeo = new THREE.TubeGeometry(curve, 15, 0.12, 8, false);
+                const myelinSheath = new THREE.Mesh(tubeGeo, materials.myelin);
+                group.add(myelinSheath);
+            }
+            group.position.set(x, y, z);
+            return group;
+        }
+
+        // 3. Mikroglia Oluşturma (Dallı, hareketli yapı)
+        function createMicroglia(x, y, z) {
+            const group = new THREE.Group();
+            group.userData = { id: 'microglia' };
+
+            const bodyGeo = new THREE.OctahedronGeometry(0.5, 2);
+            const body = new THREE.Mesh(bodyGeo, materials.microglia);
+            group.add(body);
+
+            for (let i = 0; i < 8; i++) {
+                const curve = new THREE.CatmullRomCurve3([
+                    new THREE.Vector3(0, 0, 0),
+                    new THREE.Vector3((Math.random()-0.5)*2, (Math.random()-0.5)*2, (Math.random()-0.5)*2),
+                    new THREE.Vector3((Math.random()-0.5)*3.5, (Math.random()-0.5)*3.5, (Math.random()-0.5)*3.5)
+                ]);
+                const tubeGeo = new THREE.TubeGeometry(curve, 10, 0.04, 4, false);
+                const branch = new THREE.Mesh(tubeGeo, materials.microglia);
+                group.add(branch);
+            }
+            group.position.set(x, y, z);
+            return group;
+        }
+
+        // 4. Ependim Hücreleri (Sıra halinde)
+        function createEpendymalLayer() {
+            const group = new THREE.Group();
+            group.userData = { id: 'ependymal' };
+
+            for (let i = -6; i <= 6; i += 1.2) {
+                const cellGeo = new THREE.BoxGeometry(1, 0.8, 1);
+                const cell = new THREE.Mesh(cellGeo, materials.ependymal);
+                cell.position.set(i, -4, 0);
+                group.add(cell);
+
+                // Siller
+                for (let c = 0; c < 3; c++) {
+                    const cilCurve = new THREE.CatmullRomCurve3([
+                        new THREE.Vector3(i + (c-1)*0.3, -3.6, 0),
+                        new THREE.Vector3(i + (c-1)*0.4, -3.0, (Math.random()-0.5)*0.5)
+                    ]);
+                    const cilGeo = new THREE.TubeGeometry(cilCurve, 8, 0.03, 4, false);
+                    const cil = new THREE.Mesh(cilGeo, materials.ependymal);
+                    group.add(cil);
+                }
+            }
+            return group;
+        }
+
+        // 5. Nöron ve Akson Referansı
+        function createNeuronReference() {
+            const group = new THREE.Group();
+            group.userData = { id: 'neuron' };
+
+            // Soma (Gövde)
+            const somaGeo = new THREE.SphereGeometry(1.2, 16, 16);
+            const soma = new THREE.Mesh(somaGeo, materials.neuron);
+            soma.position.set(-6, 2, 0);
+            group.add(soma);
+
+            // Akson
+            const axonCurve = new THREE.CatmullRomCurve3([
+                new THREE.Vector3(-5, 2, 0),
+                new THREE.Vector3(0, 2, 0),
+                new THREE.Vector3(6, 2, 0)
+            ]);
+            const axonGeo = new THREE.TubeGeometry(axonCurve, 50, 0.3, 16, false);
+            const axon = new THREE.Mesh(axonGeo, materials.neuron);
+            group.add(axon);
+
+            return group;
+        }
+
+        // Elemanları Sahneye Ekle
+        const astrocyte1 = createAstrocyte(-3, -1, 2);
+        const oligodendrocyte1 = createOligodendrocyte(3, 3, -1);
+        const microglia1 = createMicroglia(4, -2, 2);
+        const ependymalLayer = createEpendymalLayer();
+        const neuronRef = createNeuronReference();
+
+        glialGroup.add(astrocyte1);
+        glialGroup.add(oligodendrocyte1);
+        glialGroup.add(microglia1);
+        glialGroup.add(ependymalLayer);
+        glialGroup.add(neuronRef);
+
+        // --- Etkileşim ve Kontroller (Orbit mantığı) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+        let targetRotation = { x: 0, y: 0 };
+
+        container.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        container.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+
+            glialGroup.rotation.y += deltaX * 0.005;
+            glialGroup.rotation.x += deltaY * 0.005;
+
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        window.addEventListener('mouseup', () => { isDragging = false; });
+
+        // Dokunmatik Desteği
+        container.addEventListener('touchstart', (e) => {
+            if (e.touches.length === 1) {
+                isDragging = true;
+                previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+            }
+        });
+
+        container.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const deltaX = e.touches[0].clientX - previousMousePosition.x;
+            const deltaY = e.touches[0].clientY - previousMousePosition.y;
+
+            glialGroup.rotation.y += deltaX * 0.005;
+            glialGroup.rotation.x += deltaY * 0.005;
+
+            previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        });
+
+        window.addEventListener('touchend', () => { isDragging = false; });
+
+        // Yakınlaştırma (Scroll)
+        container.addEventListener('wheel', (e) => {
+            camera.position.z += e.deltaY * 0.01;
+            camera.position.z = Math.max(10, Math.min(35, camera.position.z));
+        });
+
+        // --- Raycasting / Parça Seçimi ---
+        function checkIntersection(event) {
+            const rect = container.getBoundingClientRect();
+            mouse.x = ((event.clientX - rect.left) / container.clientWidth) * 2 - 1;
+            mouse.y = -((event.clientY - rect.top) / container.clientHeight) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(glialGroup.children, true);
+
+            if (intersects.length > 0) {
+                let obj = intersects[0].object;
+                while (obj.parent && obj.parent !== glialGroup && !obj.userData.id) {
+                    obj = obj.parent;
+                }
+                const id = obj.userData.id || (obj.parent && obj.parent.userData.id);
+                if (id && partData[id]) {
+                    showInfo(id);
+                }
+            }
+        }
+
+        container.addEventListener('click', checkIntersection);
+
+        // --- Arayüz İşlevleri ---
+        const infoBox = document.getElementById('info-box');
+        const infoTitle = document.getElementById('info-title');
+        const infoDesc = document.getElementById('info-desc');
+        const infoClose = document.getElementById('info-close');
+        const sidebar = document.getElementById('sidebar');
+
+        function showInfo(id) {
+            const data = partData[id];
+            if (data) {
+                infoTitle.innerText = data.name;
+                infoDesc.innerText = data.desc;
+                infoBox.classList.add('active');
+            }
+        }
+
+        infoClose.addEventListener('click', () => { infoBox.classList.remove('active'); });
+
+        document.getElementById('btn-list').addEventListener('click', () => {
+            sidebar.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.part-item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                const id = e.target.getAttribute('data-id');
+                showInfo(id);
+                sidebar.classList.remove('active');
+            });
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            glialGroup.rotation.set(0, 0, 0);
+            camera.position.set(0, 5, 22);
+            infoBox.classList.remove('active');
+        });
+
+        document.getElementById('btn-section').addEventListener('click', () => {
+            isSectionCut = !isSectionCut;
+            glialGroup.children.forEach(child => {
+                // Basit kesit efekti simülasyonu (ölçekleme veya görünürlük)
+                child.visible = isSectionCut ? (child.position.x >= 0) : true;
+            });
+        });
+
+        // --- Mekanizma Simülasyon Adımları ---
+        let currentStep = 0;
+        let isPlaying = false;
+        const steps = [
+            "Adım 1: Nöronlar etrafındaki glial hücrelerin genel dağılımı ve konumlanması.",
+            "Adım 2: Astrositler (mavi) kan damarları ile nöronlar arasında köprü kurarak madde alışverişini sağlar.",
+            "Adım 3: Oligodendrositler (pembe) aksonlar etrafında miyelin kılıf üreterek sinir iletimini hızlandırır.",
+            "Adım 4: Mikroglialar (sarı) dokuda hareket ederek yabancı maddeleri ve artıkları temizler.",
+            "Adım 5: Ependim hücreleri beyin sıvısı akışını silleri sayesinde koordine eder."
+        ];
+
+        const stepDesc = document.getElementById('step-desc');
+        const btnPlay = document.getElementById('btn-play');
+
+        function updateMechanism(step) {
+            stepDesc.innerText = steps[step];
+            // Animasyonel vurgular
+            if (step === 1) astrocyte1.scale.set(1.2, 1.2, 1.2);
+            else astrocyte1.scale.set(1, 1, 1);
+
+            if (step === 2) oligodendrocyte1.scale.set(1.2, 1.2, 1.2);
+            else oligodendrocyte1.scale.set(1, 1, 1);
+
+            if (step === 3) microglia1.scale.set(1.3, 1.3, 1.3);
+            else microglia1.scale.set(1, 1, 1);
+        }
+
+        document.getElementById('btn-next').addEventListener('click', () => {
+            currentStep = (currentStep + 1) % steps.length;
+            updateMechanism(currentStep);
+        });
+
+        document.getElementById('btn-prev').addEventListener('click', () => {
+            currentStep = (currentStep - 1 + steps.length) % steps.length;
+            updateMechanism(currentStep);
+        });
+
+        btnPlay.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            btnPlay.innerText = isPlaying ? "Durdur" : "Oynat";
+        });
+
+        let clock = new THREE.Clock();
+        function animate() {
+            requestAnimationFrame(animate);
+
+            const elapsedTime = clock.getElapsedTime();
+
+            // Mikroglia hafif hareket
+            microglia1.position.y = -2 + Math.sin(elapsedTime * 2) * 0.2;
+
+            if (isPlaying && Math.floor(elapsedTime * 0.5) % 5 !== currentStep) {
+                currentStep = (currentStep + 1) % steps.length;
+                updateMechanism(currentStep);
+            }
+
+            renderer.render(scene, camera);
+        }
+
+        updateMechanism(0);
+        animate();
+
+        // Responsive Boyutlandırma
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+    </script>
+</body>
+</html>
