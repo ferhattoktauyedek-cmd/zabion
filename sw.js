@@ -1,3 +1,7 @@
+/* zb-onbellek */
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!/\/(img|gorseller|modeller|sim)\//.test(u.pathname))return;
+e.respondWith(caches.open('zb-dosya').then(async c=>{const eski=await c.match(e.request,{ignoreSearch:true});if(eski&&u.pathname.includes('/img/'))return eski;
+const yeni=fetch(e.request).then(r=>{if(r.ok)c.put(u.pathname,r.clone());else if(r.status===404)c.delete(u.pathname);return r});if(!eski)return yeni;e.waitUntil(yeni.catch(()=>{}));return eski}))});
 /* Zabion kayıt sistemi: bir kez inen dosya cihazdan açılır */
 const AD='zabion-v2',SINIR=800;
 const DIS=/(^|\.)(wikimedia\.org|wikipedia\.org|wikidata\.org|gbif\.org|inaturalist\.org|inaturalist-open-data\.s3\.amazonaws\.com|ncbi\.nlm\.nih\.gov|githubusercontent\.com|cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com)$/;
