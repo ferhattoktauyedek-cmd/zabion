@@ -1,0 +1,157 @@
+[[BASLIK: Genel Bakış]]
+
+### Zigomisetlerin Tanımı ve Biyolojik Önemi
+{{latin:Zygomycetes}} (zigomisetler), mantarlar aleminin çoğunlukla karasal ortamlara uyum sağlamış, ekolojik ve ekonomik açıdan büyük öneme sahip bir grubudur. Gündelik yaşamda en sık karşılaşılan üyeleri, bayatlamış ekmek ve çürüyen meyvelerin üzerinde hızla yayılan siyah ekmek küfü ({{latin:Rhizopus stolonifer}}) ile hayvan gübrelerinde yaşayan türlerdir. Bu canlılar, bitkisel ve hayvansal organik atıkları hücre dışı sindirim yoluyla parçalayarak karbon ve mineral döngüsünün devamlılığını sağlar.
+
+GORSEL: Ekmek üzerinde gelişen Rhizopus stolonifer küf kolonisi | Rhizopus stolonifer bread mold colony macro
+
+### Eşeysel Yapılanma ve Temel Farklılık
+Grup, adını eşeyli üreme evresinde meydana gelen kalın çeperli ve olumsuz çevre koşullarına son derece dayanıklı {{yapi:zigospor}} (eşeyli dinlenme sporu; İng. zygospore) yapısından alır. Geleneksel sınıflandırmada tek bir şube çatısı altında toplanan bu mantarlar, kamçısız sporlara sahip olmaları ve hücre çeperlerindeki kitosan bileşenleriyle diğer mantar soylarından ayrılır. Hızlı sporlanma yetenekleri sayesinde uygun besin kaynaklarını saatler içinde kolonize edebilirler.
+
+### Önemli: Ekolojik ve Biyoteknolojik Temsilciler
+Zigomisetler yalnızca organik maddeleri çürüten saprotroflar (çürükçüller) değildir. Biyoteknolojik süreçlerde laktik asit, fumarik asit ve çeşitli steroidlerin sentezinde endüstriyel mikroorganizma olarak kullanılırlar. Örneğin {{latin:Mucor}} cinsine bağlı bazı türler geleneksel Asya fermente gıdalarının (örneğin tempeh) üretiminde görev alırken, toprakta yaşayan bazı türler tarımsal açıdan zararlı nematodları avlayan mikoparazitler olarak iş görür.
+
+Kaynaklar:
+OpenStax Biology 2e, Clark, M. A., Douglas, M., & Choi, J., 2018, https://openstax.org/books/biology-2e/pages/24-2-classifications-of-fungi (Zigomisetlerin tanımı, Rhizopus örneği ve zigospor yapısı bu kaynaktan derlenmiştir).
+NCBI Bookshelf: Medical Microbiology (4th ed.), Baron, S., 1996, https://www.ncbi.nlm.nih.gov/books/NBK8125/ (Zygomycetes genel biyolojisi ve ekolojik önemi bu kaynaktan alınmıştır).
+[[SON]]
+
+[[BASLIK: Temel Özellikler]]
+
+### Hücresel ve Fizyolojik Nitelikler
+Zigomisetlerin en belirgin hücresel özelliği, vejetatif büyüme evresinde hiflerinin (ipliksi hücre uzantıları) enine bölmeler taşımamasıdır. {{terim:Sönositik}} (İng. coenocytic; çok çekirdekli ve bölmesiz) yapıdaki bu hifler boyunca sitoplazma ve organeller kesintisiz bir akış halindedir. Bu sitoplazmik akış, besin maddelerinin hif uçlarına olağanüstü bir hızla iletilmesine olanak tanıyarak mantarın hızlı büyümesini destekler.
+
+Hücre duvarları, tipik mantarlardaki kitinin yanı sıra deasetile edilmiş kitin türevi olan {{molekul:kitosan}} (İng. chitosan) ve poliglukuronik asit içerir. Yaşam döngülerinin hiçbir evresinde kamçılı (hareketli) hücre meydana getirmezler. Hem eşeyli hem de eşeysiz sporları rüzgâr, yağmur damlaları veya böcekler vasıtasıyla pasif olarak taşınır.
+
+GORSEL: Sönositik hif yapısı ve çok çekirdekli sitoplazma şeması | coenocytic hyphae multinucleated diagram
+
+### Karşılaştırma: Zigomisetler ve Bölmeli Mantarlar
+| Özellik | Zigomisetler (Zygomycetes) | Ascomycetes (Kese Mantarları) | Basidiomycetes (Kazan Mantarları) |
+| :--- | :--- | :--- | :--- |
+| **Hif Yapısı** | Sönositik (bölmesiz, çok çekirdekli) | Düzenli bölmeli (basit gözenekli septa) | Düzenli bölmeli (dolipor septa) |
+| **Hücre Duvarı** | Kitosana zengin, kitin ve glukuronik asit | Kitin ve beta-glukanlar | Kitin ve beta-glukanlar |
+| **Eşeyli Spor** | Zigospor (zigomiset sporu) | Askospor (kese içinde 8 adet) | Basidiyospor (basidyum üzerinde 4 adet) |
+| **Kamçılı Evre** | Bulunmaz | Bulunmaz | Bulunmaz |
+| **Dikaryotik Evre** | Kısa ömürlü / yok denecek kadar az | Belirgin ve uzun ömürlü | Çok uzun ömürlü (baskın miselyum) |
+
+### Fark: Septa İstisnaları
+Sönositik kabul edilmelerine karşın zigomisetler tamamen bölmesiz değildir. Mantar, hasar görmüş yaşlı hif bölgelerini sağlam kısımlardan yalıtmak istediğinde veya eşeyli ya da eşeysiz üreme organlarını (gametangiyum ve sporangiyum) ana miselyumdan ayırırken tam ve gözeneksiz septalar (bölmeler) inşa eder.
+
+Kaynaklar:
+OpenStax Biology 2e, Clark, M. A., Douglas, M., & Choi, J., 2018, https://openstax.org/books/biology-2e/pages/24-2-classifications-of-fungi (Sönositik hif morfolojisi ve spor özellikleri bu kaynaktan alınmıştır).
+Webster, J., & Weber, R., Introduction to Fungi (3rd ed.), 2007, Cambridge University Press, https://doi.org/10.1017/CBO9780511808647 (Hücre duvarı kimyası, kitosan içeriği ve septa istisnaları bu kaynaktan derlenmiştir).
+[[SON]]
+
+[[BASLIK: Anatomi ve Yapı]]
+
+### Miselyum ve Hif Organizasyonu
+Zigomisetlerin vejetatif gövdesi, mikroskobik tüpsü yapılardan meydana gelen geniş bir ağ sistemidir; bu ağa {{yapi:miselyum}} (İng. mycelium) adı verilir. Bölmesiz hif lümeni içinde yüzlerce haploit çekirdek, mitokondriler, ribozomlar ve endoplazmik retikulum serbestçe dağılmıştır. Hif çeperi mikrofibriler yapıda olup yüksek turgor basıncına dayanıklıdır.
+
+GORSEL: Ekmek küfü hif anatomisi, sporangiyum ve rizoidler | Rhizopus stolonifer anatomy sporangiophore rhizoids
+
+### Özelleşmiş Yapılar: Rizoid, Stolon ve Sporangiyum
+Organik madde üzerinde hızla genişleyen miselyum, farklı görevler üstlenen üç temel hif tipine ayrılır:
+- **Stolon (Sürünücü Hif):** Besin ortamının yüzeyinde yatay olarak uzanan ve koloninin hızla yayılmasını sağlayan hif köprüleridir.
+- **Rizoid (Kök Benzeri Hif):** Stolonların yüzeye temas ettiği düğüm noktalarından aşağı doğru uzanarak mantarı ortama sabitleyen ve yüzey alanını artırarak enzim salgılayan kök benzeri dallanmalardır.
+- **Sporangiyofor (Spor Taşıyıcı Sap):** Düğüm noktalarından yukarıya, yerçekiminin tersine doğru dik olarak uzanan kalın ve özelleşmiş dik hif sütunlarıdır.
+
+Sporangiyoforun tepe noktasında küre biçimli bir kese olan {{yapi:sporangiyum}} (eşeysiz spor kesesi; İng. sporangium) yer alır. Sporangiyumun içinde, sporangiyoforun kubbe şeklinde içeriye doğru yaptığı bir uzantı olan kolumella ({{latin:columella}}) bulunur. Kolumella, besin maddelerinin doğrudan gelişmekte olan sporlara aktarılmasında rol oynar.
+
+### Önemli: Kolumellanın Rolü ve Spor Kesesi Mimarisi
+Kolumella yapısı, sporangiyum iç hacmini verimli bir şekilde bölümlendirir. Sporangiyum çeperi (peridyum), kalsiyum oksalat kristalleriyle kaplı kırılgan bir örtüdür. Olgunlaşma tamamlandığında bu dış çeper çatlar veya çözünür; geriye kalan kolumella yüzeyinden binlerce tek çekirdekli {{terim:sporangiyospor}} çevreye yayılır.
+
+Kaynaklar:
+OpenStax Biology 2e, Clark, M. A., Douglas, M., & Choi, J., 2018, https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi (Hif tipleri, stolon, rizoid ve miselyal organizasyon bu kaynaktan alınmıştır).
+Alexopoulos, C. J., Mims, C. W., & Blackwell, M., Introductory Mycology (4th ed.), 1996, John Wiley & Sons, ISBN: 978-0-471-52229-4 (Kolumella yapısı, kalsiyum oksalat kristalleri ve sporangiyum anatomisi bu kaynaktan derlenmiştir).
+[[SON]]
+
+[[BASLIK: Yaşam ve Davranış]]
+
+### Beslenme Stratejileri ve Emilim
+Zigomisetler, heterotrof (kendi besinini üretemeyen) canlılar olup absorptif beslenme gösterirler. Hif uçlarından çevreye bol miktarda sindirim enzimi salgılarlar. Bu enzimler arasında selüloz, amilaz ve çeşitli proteazlar yer alır; bu enzimler karmaşık polimerleri basit şekerlere ve amino asitlere hidroliz eder. Çözünmüş besin molekülleri daha sonra hücre zarı üzerindeki taşıyıcı proteinler aracılığıyla hücre içine emilir.
+
+GORSEL: Pilobolus sporangiyoforunun ışığa yönelimi ve fırlatma mekanizması | Pilobolus phototropism and spore discharge diagram
+
+### Davranışsal Adaptasyon: Pilobolus ve Fototropizma
+Hayvan gübreleri üzerinde yaşayan koprofil (dışkı seven) bir zigomiset olan {{latin:Pilobolus}}, mantarlar dünyasındaki en gelişmiş yönelim ve fırlatma davranışını sergiler. Sporangiyoforunun hemen altında şişkin, sıvı dolu bir kristal berraklığında kese (subsporangiyal kese) ve bunun tabanında karotenoid pigmentlerden oluşan bir ışık algılayıcı nokta (fotoreseptör) bulunur. Mantar, pozitif {{terim:fototropizma}} (ışığa doğru yönelim) sergileyerek sporangiyoforunu doğrudan ışık kaynağına doğru eğer.
+
+### Mekanizma: Balistik Spor Fırlatma
+*Pilobolus* cinsinin spor fırlatma süreci fiziksel bir hidrolik basınç mekanizmasıyla gerçekleşir:
+1. Subsporangiyal kese içinde osmotik olarak yüksek derişimde şeker ve iyon biriktirilir, bu durum keseye su çekilmesini sağlar.
+2. Su girişiyle birlikte kese içindeki turgor basıncı yaklaşık 7 atmosferin (yaklaşık 700 kPa) üzerine çıkar.
+3. Kesenin tepe noktasındaki çeper gerilime dayanamayarak dairesel bir hat boyunca yırtılır.
+4. Kese içindeki basınçlı sıvı, ucundaki yapışkan sporangiyumu saniyede 20 metreyi aşan bir ilk hızla ve 2 metreye varan mesafeye doğru fırlatır.
+5. Fırlatılan yapışkan spor kesesi çevredeki otlara tutunur; otları yiyen otçul memelilerin sindirim kanalından zarar görmeden geçerek yeni gübre yığınlarında yaşam döngüsünü sürdürür.
+
+### Önemli: Hızlı Kolonizasyon Hızı
+Zigomisetlerin büyüme davranışı "fırsatçı r-stratejisi" ilkelerine dayanır. Şeker ve basit karbonhidrat bakımından zengin yeni bir besin kaynağı keşfedildiğinde, hif uzaması günde birkaç santimetreye ulaşabilir. Bu olağanüstü büyüme hızı, diğer mikroorganizmalar ve bakteriler baskın hale gelmeden önce mevcut besin maddelerinin tüketilmesini sağlar.
+
+Kaynaklar:
+Yafetto, L., et al., 2008, "The fastest flights in nature: high-speed mechanics of fungal spore discharge", PLoS ONE, 3(9): e3237, https://doi.org/10.1371/journal.pone.0003237 (Pilobolus spor fırlatma hızları, balistik ivmelenme ve hidrolik basınç mekanizması bu kaynaktan alınmıştır).
+Webster, J., & Weber, R., Introduction to Fungi (3rd ed.), 2007, Cambridge University Press, https://doi.org/10.1017/CBO9780511808647 (Fototropizma reseptörleri, koprofil yaşam stratejisi ve absorptif sindirim verileri bu kaynaktan derlenmiştir).
+[[SON]]
+
+[[BASLIK: Evrim ve Sınıflandırma]]
+
+### Klasik Taksonomiden Moleküler Filogeniye
+Geleneksel morfolojik sınıflandırma sistemlerinde (örneğin Whittaker'ın beş alem modeli), zigospor üreten tüm bölmesiz mantarlar {{latin:Zygomycota}} şubesi altında tek bir monofiletik (ortak bir atadan gelen) grup olarak kabul edilmekteydi. Ancak 2000'li yıllardan itibaren ribozomal DNA dizilimi ve çok genli filogenetik analizler, bu klasik grubun aslında parafiletik (ortak bir atayı ve onun tüm torunlarını içermeyen yapay bir küme) olduğunu ortaya koymuştur.
+
+GORSEL: Mantarlar alemi filogenetik ağacında Zygomycota soyunun durumu | fungal phylogenetic tree zygomycota paraphyletic
+
+### Karşılaştırma: Mucoromycota ve Zoopagomycota Alt Grupları
+Güncel taksonomik uzlaşmada eski "Zygomycota" grubu, temel olarak iki farklı bağımsız şubeye (veya alt şubelere) ayrılmıştır:
+| Karşılaştırma Kriteri | Mucoromycota | Zoopagomycota |
+| :--- | :--- | :--- |
+| **Baskın Yaşam Şekli** | Genellikle saprotrof veya bitki ilişkili | Zorunlu hayvan paraziti ya da mikoparazit |
+| **Temsilci Cinsler** | *Rhizopus*, *Mucor*, *Phycomyces* | *Zoopage*, *Entomophthora*, *Basidiobolus* |
+| **Morfolojik Özellikler** | Hızlı gelişen, bol hava hifli geniş miselyum | Sıklıkla indirgenmiş, konak içinde amip benzeri veya kısa hifler |
+| **Hedef Canlı Grubu** | Bitkisel organik atıklar, toprak, kökler | Böcekler, nematodlar, amipler, protozoonlar |
+
+### Fark: Glomeromycota'nın Ayrılması
+Eskiden zigomisetler içinde sınıflandırılan arbusküler mikoriza mantarları (bitki kökleriyle zorunlu ortak yaşayan türler), bağımsız bir şube olan {{latin:Glomeromycota}} olarak ayrılmıştır. Glomeromikotlar, bilinen hiçbir eşeyli üreme evresine sahip olmamaları, devasa çok çekirdekli klamidosporlar üretmeleri ve bitkilerle mutualist simbiyoz kurmalarıyla klasik saprotrof zigomisetlerden evrimsel olarak ayrılır.
+
+Kaynaklar:
+Spatafora, J. W., et al., 2016, "A phylum-level phylogenetic classification of zygomycete fungi based on genome-scale data", Mycologia, 108(5): 1028-1046, https://doi.org/10.3852/16-042 (Zygomycota'nın parafiletik yapısı, Mucoromycota ve Zoopagomycota şubelerinin tanımlanması bu kaynaktan derlenmiştir).
+Hibbett, D. S., et al., 2007, "A higher-level phylogenetic classification of the Fungi", Mycological Research, 111(5): 509-547, https://doi.org/10.1016/j.mycres.2007.03.004 (Zygomycetes revizyonu ve Glomeromycota'nın bağımsız ayrılışı bu kaynaktan alınmıştır).
+[[SON]]
+
+[[BASLIK: Ekoloji ve Çevre]]
+
+### Madde Döngülerindeki Ayrıştırıcı Rolü
+Zigomisetler, karasal ekosistemlerde primer saprotrof ayrıştırıcılar olarak kritik bir niş doldurur. Bitkilerin yaprak döküntülerinde, hayvan leşlerinde ve dışkılarda bulunan kolay parçalanabilir organik maddeleri hızla sindirirler. Lignin ve yoğun selüloz gibi sert odunsu polimerleri parçalama yetenekleri sınırlı olsa da, serbest şekerleri ve nişastayı hızla tüketerek mikrobiyal besin zincirinin temelini oluştururlar. Böylece topraktaki azot ve fosforun bitkilerce yeniden kullanılabilir formlara dönüşmesine katkıda bulunurlar.
+
+GORSEL: Toprakta organik atık ayrışması ve mantar miselyum ağı | decomposer fungi soil carbon cycle hyphae
+
+### Patojenik Etkileşimler: Mukormikoz
+Zigomisetlerin ekolojik etkileşimleri yalnızca çürükçüllükle sınırlı değildir. Özellikle *Rhizopus*, *Mucor* ve *Lichtheimia* cinslerine bağlı türler, bağışıklık sistemi baskılanmış insanlarda {{hastalik:mukormikoz}} (İng. mucormycosis; eski adıyla zigomikoz) adı verilen tahrip edici bir enfeksiyona yol açar. Kontrolsüz diyabet, organ nakli veya şiddetli nötropenisi olan bireylerde solunan sporlar burun-sinüs boşluklarına ve akciğerlere yerleşir.
+
+### Önemli: Fırsatçı Enfeksiyon Mekanizması
+Mukormikoza neden olan mantarlar tipik anjiyoinvazif (kan damarlarını istila eden) özellik gösterir:
+Hifler damar duvarlarını delerek kan dolaşımına girer ve damar içi tromboza (pıhtılaşma) yol açar. Kan akışının kesilmesi çevre dokularda hızla ilerleyen nekroza (doku ölümü) neden olur. Mantarın konak kanındaki serbest demiri hücre içine alma yeteneği (yüksek demir afinitesi), özellikle ketoasidoz tablosundaki şeker hastalarında mantarın öldürücü hızda yayılmasını tetikler.
+
+Kaynaklar:
+NCBI Bookshelf: Medical Microbiology (4th ed.), Baron, S., 1996, https://www.ncbi.nlm.nih.gov/books/NBK8125/ (Mukormikoz patogenezi ve fırsatçı mantar enfeksiyonları bu kaynaktan derlenmiştir).
+Spellberg, B., Edwards, J., & Ibrahim, A., 2005, "Novel Perspectives on Mucormycosis: Pathophysiology, Presentation, and Management", Clinical Microbiology Reviews, 18(3): 556-569, https://doi.org/10.1128/CMR.18.3.556-569.2005 (Anjiyoinvazyon, demir metabolizması ve doku nekrozu mekanizmaları bu kaynaktan alınmıştır).
+[[SON]]
+
+[[BASLIK: Üreme ve Gelişim]]
+
+### Eşeysiz Üreme Döngüsü
+Zigomisetler çevre koşulları uygun ve besin bol olduğunda baskın olarak eşeysiz yolla ürerler. Vejetatif hiflerden göğe doğru uzanan dik sporangiyoforların ucundaki sporangiyum içinde, haploit çekirdeklerin etrafı sitoplazma ve hücre çeperiyle sarılır. Kesintisiz çok çekirdekli yapı, içten içe bölünerek binlerce tek çekirdekli {{terim:mitospor}} (sporangiyospor) üretir. Sporangiyum çeperinin patlamasıyla serbest kalan sporlar, nemli ve besinli bir yüzeye ulaştıklarında çimlenme tüpü vererek doğrudan yeni bir sönositik miselyum başlatır.
+
+GORSEL: Zygomycota yaşam döngüsü, eşeyli ve eşeysiz evreler şeması | Zygomycota life cycle diagram sexual asexual
+
+### Mekanizma: Eşeyli Üreme ve Zigospor Gelişimi
+Besin kaynakları tükendiğinde veya olumsuz çevre koşullarında zigomisetler eşeyli üremeye başvurur. Morfolojik olarak dişi ve erkek ayrımı yoktur; bunun yerine genetik olarak uyumlu (+) ve (-) çiftleşme tipleri bulunur. Bu süreç sıralı adımlarla gerçekleşir:
+1. **Feromon Uyarımı:** Karşıt çiftleşme tipine sahip iki miselyum birbirine yaklaştığında, uçucu bir kimyasal sinyal molekülü olan {{molekul:trisporik asit}} (İng. trisporic acid) sentezlenir.
+2. **Progametangiyum Oluşumu:** Feromon etkisiyle hifler birbirine doğru özelleşmiş yan kollar uzatır; bu yapılara progametangiyum denir.
+3. **Gametangiyum Farklılaşması:** Hiflerin temas eden uç kısımlarında enine septalar oluşur; uçtaki çok çekirdekli üreme hücrelerine gametangiyum ({{yapi:gametangium}}), geride kalan destek saplarına ise süspansör (askı) hücresi adı verilir.
+4. **Plazmogami:** Temas noktasındaki hücre çeperleri erir ve sitoplazmalar birbirine karışır (plazmogami).
+5. **Karyogami ve Zigospor Gelişimi:** Karşıt tiplerden gelen haploit çekirdekler çiftler halinde kaynaşarak diploit (2n) çekirdekleri oluşturur (karyogami). Bu birleşme bölgesinde kalın, koyu renkli, siğilli ve su geçirmez bir çeperle sarılı {{yapi:zigosporangiyum}} gelişir.
+6. **Dinlenme ve Mayoz:** Zigospor, dondurucu soğuklar veya kuraklık boyunca aylarca uyku (dormansi) halinde kalabilir. Şartlar düzeldiğinde diploit çekirdekler {{terim:mayoz}} bölünme geçirir.
+7. **Çimlenme:** Zigosporun çatlamasıyla doğrudan bir sporangiyofor yükselir; tepesindeki sporangiyumdan dökülen genetik olarak rekombinant (çeşitlilik kazanmış) haploit sporlar yeni miselyumları oluşturur.
+
+Kaynaklar:
+OpenStax Biology 2e, Clark, M. A., Douglas, M., & Choi, J., 2018, https://openstax.org/books/biology-2e/pages/24-2-classifications-of-fungi (Eşeyli ve eşeysiz yaşam döngüsü, gametangiyum ve zigospor gelişimi bu kaynaktan derlenmiştir).
+Schimek, C., & Wöstemeyer, J., 2009, "Carotene biology: The sexual development of Zygomycetes", in The Mycota, Springer, https://doi.org/10.1007/978-3-540-87407-2_14 (Trisporik asit sinyal yolu ve feromon mekanizması bu kaynaktan alınmıştır).
+[[SON]]
