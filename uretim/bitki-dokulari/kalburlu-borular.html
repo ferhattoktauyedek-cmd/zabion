@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Kalburlu Borular ve Arkadaş Hücresi 3B Modeli</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+    body {
+      background-color: #021014;
+      color: #e6f1f5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    #app-container {
+      position: relative;
+      width: 100%;
+      max-width: 820px;
+      height: 380px;
+      background: radial-gradient(circle at 50% 40%, #06232b 0%, #021014 90%);
+      overflow: hidden;
+      border: 1px solid #133a45;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    }
+    canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: grab;
+    }
+    canvas:active {
+      cursor: grabbing;
+    }
+    /* Üst Araç Çubuğu */
+    .top-toolbar {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      right: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .btn {
+      pointer-events: auto;
+      background: rgba(4, 28, 36, 0.85);
+      border: 1px solid #1e5261;
+      color: #4fd1c5;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 4px;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .btn:hover, .btn:active {
+      background: #4fd1c5;
+      color: #021014;
+      border-color: #4fd1c5;
+    }
+    .btn.active {
+      background: #4fd1c5;
+      color: #021014;
+    }
+    /* Parça Listesi Çekmecesi */
+    #parts-drawer {
+      position: absolute;
+      top: 42px;
+      left: 8px;
+      width: 195px;
+      max-height: 210px;
+      background: rgba(3, 20, 26, 0.94);
+      border: 1px solid #1c4b57;
+      border-radius: 6px;
+      padding: 6px;
+      overflow-y: auto;
+      z-index: 15;
+      display: none;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.7);
+    }
+    #parts-drawer.open {
+      display: block;
+    }
+    .drawer-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #79e2d6;
+      margin-bottom: 4px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid #163e49;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .part-item {
+      padding: 4px 6px;
+      font-size: 11px;
+      color: #c7e2ea;
+      cursor: pointer;
+      border-radius: 3px;
+      margin-bottom: 2px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .part-item:hover {
+      background: rgba(79, 209, 197, 0.15);
+      color: #ffffff;
+    }
+    .part-color-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    /* Alt Mekanizma Kontrol Çubuğu */
+    .mechanism-bar {
+      position: absolute;
+      bottom: 20px;
+      left: 8px;
+      right: 8px;
+      background: rgba(3, 22, 29, 0.88);
+      border: 1px solid #164653;
+      border-radius: 6px;
+      padding: 6px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      z-index: 10;
+      backdrop-filter: blur(5px);
+      pointer-events: auto;
+    }
+    .mechanism-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .step-text {
+      font-size: 11px;
+      color: #e2f5f8;
+      line-height: 1.35;
+      text-align: left;
+      flex: 1;
+      padding-left: 6px;
+    }
+    .step-indicator {
+      color: #4fd1c5;
+      font-weight: 700;
+      margin-right: 4px;
+    }
+    .ctrl-btn-group {
+      display: flex;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    /* Bilgi Kutusu (En çok 25% yükseklik) */
+    #info-card {
+      position: absolute;
+      bottom: 20px;
+      left: 8px;
+      right: 8px;
+      max-height: 25%;
+      background: rgba(2, 22, 28, 0.96);
+      border: 1px solid #4fd1c5;
+      border-radius: 6px;
+      padding: 8px 12px;
+      z-index: 20;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.8);
+      display: none;
+      overflow-y: auto;
+    }
+    #info-card.open {
+      display: block;
+    }
+    .info-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 3px;
+    }
+    .info-title {
+      font-size: 12px;
+      font-weight: bold;
+      color: #4fd1c5;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .close-btn {
+      cursor: pointer;
+      font-size: 14px;
+      color: #8da4ac;
+      padding: 0 4px;
+      line-height: 1;
+    }
+    .close-btn:hover {
+      color: #fff;
+    }
+    .info-body {
+      font-size: 11px;
+      color: #d1e7ed;
+      line-height: 1.35;
+    }
+    /* Alt Uyarı Yazısı */
+    .disclaimer {
+      position: absolute;
+      bottom: 3px;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      font-size: 9px;
+      color: #4f7480;
+      pointer-events: none;
+      z-index: 5;
+    }
+    /* 3B Etiket Elemanları */
+    .annotation-label {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      background: rgba(3, 24, 31, 0.85);
+      border: 1px solid #327585;
+      color: #6ee7b7;
+      font-size: 10px;
+      font-weight: 500;
+      padding: 2px 5px;
+      border-radius: 3px;
+      pointer-events: none;
+      white-space: nowrap;
+      transition: opacity 0.2s ease;
+      z-index: 8;
+    }
+    .annotation-label.hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+
+<div id="app-container">
+  <div class="top-toolbar">
+    <button class="btn" id="btn-cutaway">✂ Kesit: Açık</button>
+    <button class="btn" id="btn-drawer">☰ Parçalar</button>
+    <button class="btn active" id="btn-labels">🏷 İsimler</button>
+    <button class="btn" id="btn-reset">⟲ Sıfırla</button>
+  </div>
+
+  <div id="parts-drawer">
+    <div class="drawer-title">
+      <span>Floem Yapıları</span>
+      <span class="close-btn" id="drawer-close">✕</span>
+    </div>
+    <div id="parts-list-content"></div>
+  </div>
+
+  <div class="mechanism-bar" id="mechanism-bar">
+    <div class="mechanism-controls">
+      <div class="ctrl-btn-group">
+        <button class="btn" id="btn-prev">◀</button>
+        <button class="btn" id="btn-play">❚❚ Durdur</button>
+        <button class="btn" id="btn-next">▶</button>
+      </div>
+      <div class="step-text" id="step-desc">
+        <span class="step-indicator" id="step-num">Adım 1/4:</span>
+        <span id="step-info">Kaynak hücreden arkadaş hücresine ve kalburlu boruya aktif taşıma ile sükroz yüklenir.</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="info-card">
+    <div class="info-header">
+      <div class="info-title" id="info-title">Parça Adı</div>
+      <div class="close-btn" id="info-close">✕</div>
+    </div>
+    <div class="info-body" id="info-desc">Parça açıklaması buraya gelecek.</div>
+  </div>
+
+  <div id="labels-container"></div>
+  <div class="disclaimer">Temsilî model, ölçekli değil</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function() {
+  const container = document.getElementById('app-container');
+  const labelsContainer = document.getElementById('labels-container');
+
+  // Three.js Kurulumu
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x021014);
+
+  const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 100);
+  camera.position.set(0, 1.8, 9.8);
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  container.appendChild(renderer.domElement);
+
+  // Üç Noktalı Yumuşak Işıklandırma
+  const hemiLight = new THREE.HemisphereLight(0xdff4f7, 0x051d24, 0.7);
+  scene.add(hemiLight);
+
+  const mainLight = new THREE.DirectionalLight(0xffffff, 0.95);
+  mainLight.position.set(6, 9, 7);
+  scene.add(mainLight);
+
+  const fillLight = new THREE.DirectionalLight(0x4fd1c5, 0.55);
+  fillLight.position.set(-7, -2, -5);
+  scene.add(fillLight);
+
+  const backLight = new THREE.DirectionalLight(0x38bdf8, 0.4);
+  backLight.position.set(0, 6, -8);
+  scene.add(backLight);
+
+  // Model Ana Grubu
+  const rootGroup = new THREE.Group();
+  scene.add(rootGroup);
+
+  // Parça Bilgi Veritabanı
+  const PARTS_DATA = {
+    sieve_element: {
+      name: "Kalburlu Boru Elemanı",
+      color: "#2ca882",
+      desc: "Çekirdeğini, ribozomlarını ve kofulunu yitirmiş canlı hücrelerdir. Uç uca eklenerek organik besinlerin (sükroz, amino asitler) taşındığı kalburlu boruları oluşturur."
+    },
+    sieve_plate: {
+      name: "Kalbur Plağı (Sieve Plate)",
+      color: "#f59e0b",
+      desc: "İki kalburlu boru elemanının birleştiği enine çeperdir. Üzerindeki delikler (kalbur gözenekleri) sitoplazmik sürekliliği ve özsuyun kitlesel akışını sağlar."
+    },
+    sieve_pores: {
+      name: "Kalbur Gözenekleri (Pores)",
+      color: "#fbbf24",
+      desc: "Kalbur plağındaki açıklıklardır. Kalloz ve P-proteini ile çevrilidir; hasar veya kış uykusu durumunda tıkanarak sızıntıyı önler."
+    },
+    companion_cell: {
+      name: "Arkadaş Hücresi (Companion Cell)",
+      color: "#0284c7",
+      desc: "Bol sitoplazmalı, çekirdekli ve bol mitokondrili canlı hücredir. Kalburlu boruya sükroz yüklenmesi/boşaltılması için gereken ATP'yi üretir ve metabolizmasını yönetir."
+    },
+    companion_nucleus: {
+      name: "Arkadaş Hücresi Çekirdeği",
+      color: "#a855f7",
+      desc: "Büyük ve etkindir. Çekirdeği bulunmayan komşu kalburlu boru hücresinin genetik ve biyokimyasal kontrolünü de dolaylı yoldan üstlenir."
+    },
+    plasmodesmata: {
+      name: "Plazmodezmler (Geçit Kanalları)",
+      color: "#38bdf8",
+      desc: "Arkadaş hücresi ile kalburlu boruyu birbirine bağlayan ince sitoplazmik köprülerdir. Şeker ve sinyal moleküllerinin hızla geçişini sağlar."
+    },
+    p_protein: {
+      name: "P-Proteini İplikleri (Floem Proteini)",
+      color: "#ec4899",
+      desc: "Floeme özgü fibriler proteinlerdir. Boru yaralandığında gözeneklere hücum ederek kalloz ile birlikte gözenekleri tıkar ve besin kaybını engeller."
+    },
+    sucrose_sap: {
+      name: "Floem Özsuyu (Sükroz Molekülleri)",
+      color: "#eab308",
+      desc: "Fotosentez ürünü olan sükroz, su ve minerallerden oluşan yoğun çözelti. Basınç-akış mekanizmasıyla kaynak organdan havuz organa akar."
+    }
+  };
+
+  const clickableMeshes = [];
+  let cutawayActive = true;
+
+  // 1. Kalburlu Boru Gövdesi (Kesitli ve Kapalı versiyonlar)
+  const tubeMat = new THREE.MeshStandardMaterial({
+    color: 0x1b7a63,
+    roughness: 0.35,
+    metalness: 0.1,
+    transparent: true,
+    opacity: 0.88,
+    side: THREE.DoubleSide
+  });
+
+  const tubeWallCutawayGeo = new THREE.CylinderGeometry(1.4, 1.4, 6.2, 48, 1, false, -Math.PI * 0.7, Math.PI * 1.45);
+  const tubeWallFullGeo = new THREE.CylinderGeometry(1.4, 1.4, 6.2, 48, 1, false);
+  const sieveTubeMesh = new THREE.Mesh(tubeWallCutawayGeo, tubeMat);
+  sieveTubeMesh.position.set(-0.7, 0, 0);
+  sieveTubeMesh.userData = { partKey: "sieve_element", labelPos: new THREE.Vector3(-0.7, 1.7, 1.4) };
+  rootGroup.add(sieveTubeMesh);
+  clickableMeshes.push(sieveTubeMesh);
+
+  // Hücre İç İnce Zarı (Plazma zarı astarı)
+  const membraneMat = new THREE.MeshStandardMaterial({
+    color: 0x5eead4,
+    roughness: 0.5,
+    transparent: true,
+    opacity: 0.35,
+    side: THREE.DoubleSide
+  });
+  const membraneCutGeo = new THREE.CylinderGeometry(1.36, 1.36, 6.18, 40, 1, false, -Math.PI * 0.7, Math.PI * 1.45);
+  const membraneMesh = new THREE.Mesh(membraneCutGeo, membraneMat);
+  sieveTubeMesh.add(membraneMesh);
+
+  // 2. Kalbur Plağı (Ortada Delikli Plak - ExtrudeGeometry)
+  function createSievePlate() {
+    const plateShape = new THREE.Shape();
+    plateShape.absarc(0, 0, 1.38, 0, Math.PI * 2, false);
+
+    // Kalbur gözenekleri (Pores) delikleri
+    const poreCoords = [
+      [0, 0, 0.22],
+      [0.6, 0.3, 0.20],
+      [-0.6, 0.3, 0.20],
+      [0.55, -0.45, 0.19],
+      [-0.55, -0.45, 0.19],
+      [0, 0.75, 0.20],
+      [0, -0.75, 0.20]
+    ];
+
+    poreCoords.forEach(c => {
+      const hole = new THREE.Path();
+      hole.absarc(c[0], c[1], c[2], 0, Math.PI * 2, true);
+      plateShape.holes.push(hole);
+    });
+
+    const extrudeSettings = {
+      depth: 0.22,
+      bevelEnabled: true,
+      bevelSegments: 3,
+      steps: 1,
+      bevelSize: 0.04,
+      bevelThickness: 0.04
+    };
+
+    const geo = new THREE.ExtrudeGeometry(plateShape, extrudeSettings);
+    geo.center();
+    return { geo, pores: poreCoords };
+  }
+
+  const { geo: plateGeo, pores: poreData } = createSievePlate();
+  const plateMat = new THREE.MeshStandardMaterial({
+    color: 0xd97706,
+    roughness: 0.35,
+    metalness: 0.2
+  });
+
+  const sievePlateMesh = new THREE.Mesh(plateGeo, plateMat);
+  sievePlateMesh.rotation.x = Math.PI / 2;
+  sievePlateMesh.position.set(-0.7, 0, 0);
+  sievePlateMesh.userData = { partKey: "sieve_plate", labelPos: new THREE.Vector3(-0.7, 0.15, 0.8) };
+  rootGroup.add(sievePlateMesh);
+  clickableMeshes.push(sievePlateMesh);
+
+  // Gözenek Kalloz Halkaları (Pore Collars)
+  const collarMat = new THREE.MeshStandardMaterial({
+    color: 0xfde047,
+    roughness: 0.4
+  });
+  poreData.forEach(p => {
+    const collarGeo = new THREE.TorusGeometry(p[2] + 0.02, 0.04, 8, 20);
+    const collarMesh = new THREE.Mesh(collarGeo, collarMat);
+    collarMesh.position.set(p[0], p[1], 0.11);
+    sievePlateMesh.add(collarMesh);
+
+    // Tıklanabilir gözenek noktası
+    const poreHitGeo = new THREE.CylinderGeometry(p[2], p[2], 0.35, 12);
+    const hitMat = new THREE.MeshBasicMaterial({ visible: false });
+    const poreHit = new THREE.Mesh(poreHitGeo, hitMat);
+    poreHit.rotation.x = Math.PI / 2;
+    poreHit.position.set(p[0], p[1], 0);
+    poreHit.userData = { partKey: "sieve_pores", labelPos: new THREE.Vector3(-0.7 + p[0], 0.1, p[1]) };
+    sievePlateMesh.add(poreHit);
+    clickableMeshes.push(poreHit);
+  });
+
+  // 3. P-Proteini Lifleri (Floküle İplikler)
+  const pProtMat = new THREE.MeshStandardMaterial({
+    color: 0xf43f5e,
+    roughness: 0.4,
+    metalness: 0.1
+  });
+  const pCurves = [
+    new THREE.CatmullRomCurve3([
+      new THREE.Vector3(-0.8, -0.7, 0.1),
+      new THREE.Vector3(-0.6, -0.3, 0.3),
+      new THREE.Vector3(-0.7, 0.1, 0.2),
+      new THREE.Vector3(-0.5, 0.7, 0.1)
+    ]),
+    new THREE.CatmullRomCurve3([
+      new THREE.Vector3(-0.4, -0.6, -0.3),
+      new THREE.Vector3(-0.7, -0.1, -0.1),
+      new THREE.Vector3(-0.9, 0.4, -0.2),
+      new THREE.Vector3(-0.8, 0.8, -0.4)
+    ])
+  ];
+  pCurves.forEach(curve => {
+    const pGeo = new THREE.TubeGeometry(curve, 32, 0.045, 8, false);
+    const pMesh = new THREE.Mesh(pGeo, pProtMat);
+    pMesh.userData = { partKey: "p_protein", labelPos: new THREE.Vector3(-0.7, 0.6, 0.2) };
+    rootGroup.add(pMesh);
+    clickableMeshes.push(pMesh);
+  });
+
+  // 4. Arkadaş Hücresi (Companion Cell)
+  const companionCellMat = new THREE.MeshStandardMaterial({
+    color: 0x0284c7,
+    roughness: 0.4,
+    metalness: 0.1,
+    transparent: true,
+    opacity: 0.82
+  });
+  const compGeo = new THREE.CylinderGeometry(0.75, 0.75, 6.2, 32);
+  const companionMesh = new THREE.Mesh(compGeo, companionCellMat);
+  companionMesh.position.set(1.55, 0, 0);
+  companionMesh.userData = { partKey: "companion_cell", labelPos: new THREE.Vector3(1.55, 1.8, 0.8) };
+  rootGroup.add(companionMesh);
+  clickableMeshes.push(companionMesh);
+
+  // Arkadaş Hücresi Çekirdeği (Nükleus) ve Çekirdekçik
+  const nucleusMat = new THREE.MeshStandardMaterial({
+    color: 0x9333ea,
+    roughness: 0.3,
+    metalness: 0.15
+  });
+  const nucGeo = new THREE.SphereGeometry(0.48, 28, 28);
+  nucGeo.scale(1.0, 1.35, 0.9);
+  const nucleusMesh = new THREE.Mesh(nucGeo, nucleusMat);
+  nucleusMesh.position.set(1.55, 0.4, 0);
+  nucleusMesh.userData = { partKey: "companion_nucleus", labelPos: new THREE.Vector3(1.55, 0.4, 0.6) };
+  rootGroup.add(nucleusMesh);
+  clickableMeshes.push(nucleusMesh);
+
+  // Mitokondriler (Arkadaş hücresi içine serpiştirilmiş)
+  const mitoMat = new THREE.MeshStandardMaterial({ color: 0xef4444, roughness: 0.4 });
+  const mitoGeo = new THREE.CapsuleGeometry ? new THREE.CapsuleGeometry(0.09, 0.22, 6, 12) : new THREE.CylinderGeometry(0.09, 0.09, 0.22, 12);
+  const mitoPositions = [
+    [1.5, 1.5, 0.2, 0.5],
+    [1.6, -1.2, -0.1, -0.4],
+    [1.4, -1.8, 0.2, 0.9],
+    [1.7, 2.1, -0.15, -0.7]
+  ];
+  mitoLocations.forEach(m => {
+    const mito = new THREE.Mesh(mitoGeo, mitoMat);
+    mito.position.set(m[0], m[1], m[2]);
+    mito.rotation.z = m[3];
+    rootGroup.add(mito);
+  });
+
+  // 5. Plazmodezmler (Bağlantı Kanalları)
+  const plasmoMat = new THREE.MeshStandardMaterial({
+    color: 0x38bdf8,
+    roughness: 0.3,
+    metalness: 0.2
+  });
+  const plasmoY = [-1.6, -0.8, 0, 0.9, 1.7];
+  plasmoY.forEach((y, i) => {
+    const pBridgeGeo = new THREE.CylinderGeometry(0.09, 0.09, 0.95, 14);
+    const pBridge = new THREE.Mesh(pBridgeGeo, plasmoMat);
+    pBridge.rotation.z = Math.PI / 2;
+    pBridge.position.set(0.42, y, 0);
+    pBridge.userData = { partKey: "plasmodesmata", labelPos: new THREE.Vector3(0.42, 0.9, 0.2) };
+    rootGroup.add(pBridge);
+    if (i === 3) clickableMeshes.push(pBridge);
+  });
+
+  // 6. Moleküller (Sükroz ve Su parçacıkları)
+  const particlesGroup = new THREE.Group();
+  rootGroup.add(particlesGroup);
+
+  const sucroseGeo = new THREE.SphereGeometry(0.095, 14, 14);
+  const sucroseMat = new THREE.MeshStandardMaterial({
+    color: 0xfacc15,
+    roughness: 0.2,
+    emissive: 0xca8a04,
+    emissiveIntensity: 0.35
+  });
+
+  const waterGeo = new THREE.SphereGeometry(0.055, 12, 12);
+  const waterMat = new THREE.MeshStandardMaterial({
+    color: 0x67e8f9,
+    roughness: 0.1,
+    transparent: true,
+    opacity: 0.85
+  });
+
+  const sucroseParticles = [];
+  const waterParticles = [];
+
+  // 26 adet sükroz molekülü
+  for (let i = 0; i < 26; i++) {
+    const mesh = new THREE.Mesh(sucroseGeo, sucroseMat.clone());
+    mesh.userData = {
+      partKey: "sucrose_sap",
+      progress: Math.random(),
+      speed: 0.003 + Math.random() * 0.003,
+      lane: (Math.random() - 0.5) * 1.5,
+      pathType: i < 8 ? 'loading' : 'flow' // loading: arkadaştan tüpe, flow: tüpte aşağı
+    };
+    particlesGroup.add(mesh);
+    sucroseParticles.push(mesh);
+    clickableMeshes.push(mesh);
+  }
+
+  // 20 adet su molekülü
+  for (let i = 0; i < 20; i++) {
+    const mesh = new THREE.Mesh(waterGeo, waterMat);
+    mesh.userData = {
+      progress: Math.random(),
+      speed: 0.004 + Math.random() * 0.003,
+      angle: Math.random() * Math.PI * 2,
+      radius: 0.2 + Math.random() * 0.9
+    };
+    particlesGroup.add(mesh);
+    waterParticles.push(mesh);
+  }
+
+  // Akış Yolu Vektörleri
+  function updateParticles(step, isPlaying, delta) {
+    const factor = isPlaying ? 1.0 : 0.0;
+
+    sucroseParticles.forEach((sp, idx) => {
+      if (isPlaying) sp.userData.progress = (sp.userData.progress + sp.userData.speed) % 1.0;
+      const t = sp.userData.progress;
+
+      if (step === 1) {
+        // Kaynaktan arkadaş hücresine ve kalburlu boruya yükleme
+        const startX = 2.4;
+        const midX = 1.55;
+        const endX = -0.7 + (idx % 5 - 2) * 0.2;
+        const currentX = THREE.MathUtils.lerp(startX, endX, t);
+        const y = 1.8 - t * 0.8 + Math.sin(t * Math.PI * 3 + idx) * 0.15;
+        const z = (Math.sin(idx + t) * 0.4);
+        sp.position.set(currentX, y, z);
+      } else if (step === 2) {
+        // Kalburlu boruda osmotik basınç artışı (üst bölgede toplanma)
+        const rad = 0.2 + (idx % 6) * 0.15;
+        const theta = t * Math.PI * 2 + idx;
+        sp.position.set(-0.7 + Math.cos(theta) * rad, 1.2 + Math.sin(theta) * 0.6, Math.sin(theta) * rad);
+      } else if (step === 3 || step === 0) {
+        // Kalbur plağından kitlesel akış (aşağı doğru akış)
+        const y = 2.8 - t * 5.6;
+        let x = -0.7 + Math.cos(idx * 1.5) * (y < 0.2 && y > -0.2 ? 0.35 : 0.85);
+        let z = Math.sin(idx * 1.2) * (y < 0.2 && y > -0.2 ? 0.35 : 0.85);
+        sp.position.set(x, y, z);
+      } else if (step === 4) {
+        // Havuz hücreye boşaltma (alttan dışarı çıkış)
+        const startX = -0.7;
+        const targetX = 2.3;
+        const currentX = THREE.MathUtils.lerp(startX, targetX, t);
+        const y = -1.8 - t * 0.7 + Math.sin(t * Math.PI * 2) * 0.12;
+        const z = (Math.cos(idx) * 0.35);
+        sp.position.set(currentX, y, z);
+      }
+    });
+
+    waterParticles.forEach((wp, idx) => {
+      if (isPlaying) wp.userData.progress = (wp.userData.progress + wp.userData.speed) % 1.0;
+      const t = wp.userData.progress;
+      if (step === 2) {
+        // Ksilemden su girişi benzetimi (dıştan içeri akış)
+        const rad = THREE.MathUtils.lerp(1.7, 0.3, t);
+        const angle = wp.userData.angle;
+        wp.position.set(-0.7 + Math.cos(angle) * rad, 1.2 + Math.sin(t * 5 + idx) * 0.5, Math.sin(angle) * rad);
+      } else {
+        // Normal özsu sirkülasyonu
+        const y = 2.6 - t * 5.2;
+        wp.position.set(
+          -0.7 + Math.cos(wp.userData.angle + y) * wp.userData.radius,
+          y,
+          Math.sin(wp.userData.angle + y) * wp.userData.radius
+        );
+      }
+    });
+  }
+
+  // 7. 3B İsim Etiketleri (Overlay DOM)
+  const labelElements = [];
+  const labelPositions = [
+    { key: "sieve_element", text: "Kalburlu Boru", pos: new THREE.Vector3(-1.7, 2.2, 0.4) },
+    { key: "sieve_plate", text: "Kalbur Plağı", pos: new THREE.Vector3(-1.6, 0.05, 0.8) },
+    { key: "companion_cell", text: "Arkadaş Hücresi", pos: new THREE.Vector3(2.2, 2.2, 0.2) },
+    { key: "companion_nucleus", text: "Çekirdek", pos: new THREE.Vector3(2.2, 0.4, 0.4) },
+    { key: "plasmodesmata", text: "Plazmodezm", pos: new THREE.Vector3(0.42, 1.0, 0.3) }
+  ];
+
+  labelPositions.forEach(item => {
+    const el = document.createElement('div');
+    el.className = 'annotation-label';
+    el.innerText = item.text;
+    labelsContainer.appendChild(el);
+    labelElements.push({ element: el, pos: item.pos });
+  });
+
+  let showLabels = true;
+  function updateLabelsProjection() {
+    if (!showLabels) return;
+    const halfWidth = container.clientWidth / 2;
+    const halfHeight = container.clientHeight / 2;
+    const tempV = new THREE.Vector3();
+
+    labelElements.forEach(lbl => {
+      tempV.copy(lbl.pos);
+      tempV.applyMatrix4(rootGroup.matrixWorld);
+      tempV.project(camera);
+
+      // Kameranın arkasındaysa gizle
+      if (tempV.z > 1) {
+        lbl.element.style.display = 'none';
+        return;
+      }
+      lbl.element.style.display = 'block';
+      const x = (tempV.x * halfWidth) + halfWidth;
+      const y = -(tempV.y * halfHeight) + halfHeight;
+      lbl.element.style.left = `${x}px`;
+      lbl.element.style.top = `${y}px`;
+    });
+  }
+
+  // 8. Etkileşim ve Raycasting
+  const raycaster = new THREE.Raycaster();
+  const mouse = new THREE.Vector2();
+
+  let highlightedMesh = null;
+  let originalEmissive = new THREE.Color(0x000000);
+
+  function highlightObject(mesh) {
+    if (highlightedMesh && highlightedMesh.material && highlightedMesh.material.emissive) {
+      highlightedMesh.material.emissive.copy(originalEmissive);
+    }
+    if (mesh && mesh.material && mesh.material.emissive) {
+      highlightedMesh = mesh;
+      originalEmissive.copy(mesh.material.emissive);
+      mesh.material.emissive.setHex(0x4fd1c5);
+    } else {
+      highlightedMesh = null;
+    }
+  }
+
+  function showInfo(partKey) {
+    const data = PARTS_DATA[partKey];
+    if (!data) return;
+    document.getElementById('info-title').innerText = data.name;
+    document.getElementById('info-title').style.color = data.color;
+    document.getElementById('info-desc').innerText = data.desc;
+    document.getElementById('info-card').classList.add('open');
+  }
+
+  function hideInfo() {
+    document.getElementById('info-card').classList.remove('open');
+    highlightObject(null);
+  }
+
+  // Parça Listesi Çekmecesini Doldurma
+  const partsListContent = document.getElementById('parts-list-content');
+  Object.keys(PARTS_DATA).forEach(key => {
+    const item = PARTS_DATA[key];
+    const div = document.createElement('div');
+    div.className = 'part-item';
+    div.innerHTML = `<span class="part-color-dot" style="background:${item.color};"></span><span>${item.name}</span>`;
+    div.addEventListener('click', (e) => {
+      e.stopPropagation();
+      showInfo(key);
+      const targetMesh = clickableMeshes.find(m => m.userData.partKey === key);
+      if (targetMesh) highlightObject(targetMesh);
+    });
+    partsListContent.appendChild(div);
+  });
+
+  // UI Olay Dinleyicileri
+  document.getElementById('info-close').addEventListener('click', (e) => {
+    e.stopPropagation();
+    hideInfo();
+  });
+
+  const drawer = document.getElementById('parts-drawer');
+  document.getElementById('btn-drawer').addEventListener('click', (e) => {
+    e.stopPropagation();
+    drawer.classList.toggle('open');
+  });
+  document.getElementById('drawer-close').addEventListener('click', (e) => {
+    e.stopPropagation();
+    drawer.classList.remove('open');
+  });
+
+  // Kesiti Aç/Kapat Butonu
+  const btnCutaway = document.getElementById('btn-cutaway');
+  btnCutaway.addEventListener('click', () => {
+    cutawayActive = !cutawayActive;
+    if (cutawayActive) {
+      sieveTubeMesh.geometry = tubeWallCutawayGeo;
+      membraneMesh.visible = true;
+      btnCutaway.innerText = "✂ Kesit: Açık";
+      btnCutaway.classList.add('active');
+    } else {
+      sieveTubeMesh.geometry = tubeWallFullGeo;
+      membraneMesh.visible = false;
+      btnCutaway.innerText = "✂ Kesit: Kapalı";
+      btnCutaway.classList.remove('active');
+    }
+  });
+
+  // İsimleri Göster/Gizle
+  const btnLabels = document.getElementById('btn-labels');
+  btnLabels.addEventListener('click', () => {
+    showLabels = !showLabels;
+    btnLabels.classList.toggle('active', showLabels);
+    labelElements.forEach(l => l.element.classList.toggle('hidden', !showLabels));
+  });
+
+  // Görünümü Sıfırla
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    targetRotationX = 0;
+    targetRotationY = 0;
+    targetZoom = 9.8;
+    rootGroup.rotation.set(0, 0, 0);
+    camera.position.set(0, 1.8, 9.8);
+    hideInfo();
+    drawer.classList.remove('open');
+  });
+
+  // Mekanizma Adımları
+  const STEPS_DATA = [
+    {
+      num: "Genel Akış:",
+      text: "Basınç-Akış teorisi: Organik besinler kaynak hücreden yüklenir, turgor basıncı farkıyla kalbur borularından havuza akar."
+    },
+    {
+      num: "Adım 1/4 (Sükroz Yükleme):",
+      text: "Kaynak hücreden arkadaş hücresine ve kalburlu boruya aktif taşıma (ATP harcanarak) ile sükroz yüklenir."
+    },
+    {
+      num: "Adım 2/4 (Ozmotik Su Girişi):",
+      text: "Kalburlu boruda sükroz derişimi artınca su potansiyeli düşer; komşu ksilemden ozmozla kalburlu boruya su girer."
+    },
+    {
+      num: "Adım 3/4 (Kitlesel Basınç Akışı):",
+      text: "Artan hidrostatik turgor basıncı, floem özsuyunu kalbur plağı gözeneklerinden geçirerek yüksek basınçtan düşük basınca doğru iter."
+    },
+    {
+      num: "Adım 4/4 (Havuz Hücreye Boşaltma):",
+      text: "Sükroz havuz hücrelere (kök, meyve vb.) aktif veya pasif taşınır. Su tekrar ksileme döner, turgor basıncı düşer."
+    }
+  ];
+
+  let currentStep = 1;
+  let isMechanismPlaying = true;
+
+  const stepNumEl = document.getElementById('step-num');
+  const stepInfoEl = document.getElementById('step-info');
+  const btnPlay = document.getElementById('btn-play');
+  const btnPrev = document.getElementById('btn-prev');
+  const btnNext = document.getElementById('btn-next');
+
+  function updateStepUI() {
+    stepNumEl.innerText = STEPS_DATA[currentStep].num;
+    stepInfoEl.innerText = STEPS_DATA[currentStep].text;
+  }
+
+  btnPlay.addEventListener('click', () => {
+    isMechanismPlaying = !isMechanismPlaying;
+    btnPlay.innerText = isMechanismPlaying ? "❚❚ Durdur" : "▶ Oynat";
+    btnPlay.classList.toggle('active', !isMechanismPlaying);
+  });
+
+  btnNext.addEventListener('click', () => {
+    currentStep = (currentStep + 1) % STEPS_DATA.length;
+    if (currentStep === 0) currentStep = 1;
+    updateStepUI();
+  });
+
+  btnPrev.addEventListener('click', () => {
+    currentStep = (currentStep - 1 + STEPS_DATA.length) % STEPS_DATA.length;
+    if (currentStep === 0) currentStep = STEPS_DATA.length - 1;
+    updateStepUI();
+  });
+
+  // Dokunmatik / Fare ile Döndürme ve Yakınlaştırma (Orbit Etkileşimi)
+  let isPointerDown = false;
+  let prevPointerX = 0;
+  let prevPointerY = 0;
+  let targetRotationX = 0;
+  let targetRotationY = 0;
+  let targetZoom = 9.8;
+  let pinchStartDist = 0;
+
+  function onPointerDown(e) {
+    if (e.target.closest('#info-card') || e.target.closest('#parts-drawer') || e.target.closest('.top-toolbar') || e.target.closest('.mechanism-bar')) {
+      return;
+    }
+    isPointerDown = true;
+    prevPointerX = e.clientX || (e.touches && e.touches[0].clientX) || 0;
+    prevPointerY = e.clientY || (e.touches && e.touches[0].clientY) || 0;
+  }
+
+  function onPointerMove(e) {
+    const clientX = e.clientX || (e.touches && e.touches[0].clientX) || 0;
+    const clientY = e.clientY || (e.touches && e.touches[0].clientY) || 0;
+
+    // İki parmakla yakınlaştırma kontrolü (Pinch)
+    if (e.touches && e.touches.length === 2) {
+      const dx = e.touches[0].clientX - e.touches[1].clientX;
+      const dy = e.touches[0].clientY - e.touches[1].clientY;
+      const dist = Math.hypot(dx, dy);
+      if (pinchStartDist > 0) {
+        const delta = (pinchStartDist - dist) * 0.015;
+        targetZoom = THREE.MathUtils.clamp(targetZoom + delta, 4.5, 15.0);
+      }
+      pinchStartDist = dist;
+      return;
+    }
+
+    if (!isPointerDown) return;
+    const deltaX = clientX - prevPointerX;
+    const deltaY = clientY - prevPointerY;
+    prevPointerX = clientX;
+    prevPointerY = clientY;
+
+    targetRotationY += deltaX * 0.007;
+    targetRotationX += deltaY * 0.007;
+    targetRotationX = THREE.MathUtils.clamp(targetRotationX, -Math.PI * 0.35, Math.PI * 0.35);
+  }
+
+  function onPointerUp(e) {
+    if (isPointerDown) {
+      // Tıklama kontrolü
+      const clientX = e.clientX || (e.changedTouches && e.changedTouches[0].clientX);
+      const clientY = e.clientY || (e.changedTouches && e.changedTouches[0].clientY);
+      if (clientX !== undefined && clientY !== undefined) {
+        checkIntersection(clientX, clientY);
+      }
+    }
+    isPointerDown = false;
+    pinchStartDist = 0;
+  }
+
+  function checkIntersection(clientX, clientY) {
+    const rect = container.getBoundingClientRect();
+    if (clientX < rect.left || clientX > rect.right || clientY < rect.top || clientY > rect.bottom) return;
+
+    mouse.x = ((clientX - rect.left) / container.clientWidth) * 2 - 1;
+    mouse.y = -((clientY - rect.top) / container.clientHeight) * 2 + 1;
+
+    raycaster.setFromCamera(mouse, camera);
+    const intersects = raycaster.intersectObjects(clickableMeshes, false);
+
+    if (intersects.length > 0) {
+      const hit = intersects[0].object;
+      if (hit.userData && hit.userData.partKey) {
+        highlightObject(hit);
+        showInfo(hit.userData.partKey);
+      }
+    } else {
+      // Boşluğa dokununca bilgi kutusunu kapat
+      hideInfo();
+      drawer.classList.remove('open');
+    }
+  }
+
+  // Fare Tekerleği ile Yakınlaştırma
+  container.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    targetZoom = THREE.MathUtils.clamp(targetZoom + e.deltaY * 0.006, 4.5, 15.0);
+  }, { passive: false });
+
+  // Dinleyicileri Ekle
+  container.addEventListener('mousedown', onPointerDown);
+  window.addEventListener('mousemove', onPointerMove);
+  window.addEventListener('mouseup', onPointerUp);
+
+  container.addEventListener('touchstart', onPointerDown, { passive: true });
+  window.addEventListener('touchmove', onPointerMove, { passive: true });
+  window.addEventListener('touchend', onPointerUp, { passive: true });
+
+  // Boyut Güncelleme
+  window.addEventListener('resize', () => {
+    const w = container.clientWidth;
+    const h = container.clientHeight;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  });
+
+  // 9. Ana Canlandırma Döngüsü
+  const clock = new THREE.Clock();
+
+  function animate() {
+    requestAnimationFrame(animate);
+    const delta = clock.getDelta();
+
+    // Dönüş yumuşatma (Lerp)
+    rootGroup.rotation.y += (targetRotationY - rootGroup.rotation.y) * 0.1;
+    rootGroup.rotation.x += (targetRotationX - rootGroup.rotation.x) * 0.1;
+
+    // Hafif otomatik salınım (Etkileşim yokken modeli canlı tutar)
+    if (!isPointerDown) {
+      targetRotationY += 0.0015;
+    }
+
+    // Kamera mesafe yumuşatma
+    camera.position.z += (targetZoom - camera.position.z) * 0.1;
+
+    // Parçacık mekanizmasını güncelle
+    updateParticles(currentStep, isMechanismPlaying, delta);
+
+    // 3B İsim Etiketlerinin 2B Pozisyonlarını Güncelle
+    updateLabelsProjection();
+
+    renderer.render(scene, camera);
+  }
+
+  animate();
+})();
+</script>
+</body>
+</html>
