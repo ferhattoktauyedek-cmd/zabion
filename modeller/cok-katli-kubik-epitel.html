@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çok Katlı Kübik Epitel - 3B Biyoloji Modeli</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+        body {
+            background-color: #021014;
+            color: #e2e8f0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            overflow: hidden;
+            height: 380px;
+            width: 100%;
+            position: relative;
+        }
+        #canvas-container {
+            width: 100%;
+            height: 380px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+        .ui-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 10px;
+        }
+        .interactive { pointer-events: auto; }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(2, 16, 20, 0.85);
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: 1px solid rgba(79, 209, 197, 0.3);
+            backdrop-filter: blur(4px);
+        }
+        h1 { font-size: 14px; color: #4fd1c5; font-weight: 600; }
+        
+        .btn-group { display: flex; gap: 6px; }
+        button {
+            background: #092630;
+            color: #4fd1c5;
+            border: 1px solid #4fd1c5;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        button:hover { background: #4fd1c5; color: #021014; }
+        button.active { background: #4fd1c5; color: #021014; font-weight: bold; }
+
+        /* Sol Panel - Parça Listesi */
+        #sidebar {
+            position: absolute;
+            top: 55px;
+            left: 10px;
+            width: 160px;
+            background: rgba(2, 16, 20, 0.9);
+            border: 1px solid rgba(79, 209, 197, 0.3);
+            border-radius: 6px;
+            padding: 8px;
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            max-height: 250px;
+            overflow-y: auto;
+            backdrop-filter: blur(4px);
+        }
+        #sidebar.open { display: flex; }
+        .part-item {
+            padding: 5px 8px;
+            font-size: 11px;
+            background: rgba(9, 38, 48, 0.5);
+            border-radius: 4px;
+            cursor: pointer;
+            border-left: 3px solid #4fd1c5;
+            transition: background 0.2s;
+        }
+        .part-item:hover { background: rgba(79, 209, 197, 0.2); }
+
+        /* Alt Bilgi Kutusu ve Mekanizma */
+        .bottom-panel {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            width: 100%;
+        }
+        
+        .control-bar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            background: rgba(2, 16, 20, 0.85);
+            padding: 6px;
+            border-radius: 6px;
+            border: 1px solid rgba(79, 209, 197, 0.3);
+            backdrop-filter: blur(4px);
+        }
+
+        #info-box {
+            background: rgba(2, 16, 20, 0.92);
+            border: 1px solid #4fd1c5;
+            border-radius: 6px;
+            padding: 8px 12px;
+            font-size: 11px;
+            line-height: 1.3;
+            position: relative;
+            display: none;
+            max-height: 95px;
+            overflow-y: auto;
+            backdrop-filter: blur(4px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        #info-box.open { display: block; }
+        #info-title { color: #4fd1c5; font-weight: bold; margin-bottom: 2px; font-size: 12px; }
+        .close-btn {
+            position: absolute;
+            top: 6px;
+            right: 8px;
+            background: none;
+            border: none;
+            color: #4fd1c5;
+            font-size: 14px;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .disclaimer {
+            text-align: center;
+            font-size: 9px;
+            color: #81e6d9;
+            opacity: 0.7;
+            padding-bottom: 2px;
+        }
+        
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: rgba(2,16,20,0.5); }
+        ::-webkit-scrollbar-thumb { background: #4fd1c5; border-radius: 2px; }
+    </style>
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+    <div class="ui-layer">
+        <header class="interactive">
+            <h1>Çok Katlı Kübik Epitel</h1>
+            <div class="btn-group">
+                <button id="btn-sidebar">Parçalar</button>
+                <button id="btn-section">Kesit: Açık</button>
+                <button id="btn-reset">Sıfırla</button>
+            </div>
+        </header>
+
+        <div id="sidebar" class="interactive">
+            <div class="part-item" data-id="apikal">Apikal Hücre Katmanı</div>
+            <div class="part-item" data-id="bazal">Bazal Hücre Katmanı</div>
+            <div class="part-item" data-id="cekirdek">Kübik Çekirdekler</div>
+            <div class="part-item" data-id="membran">Bazal Lamina</div>
+            <div class="part-item" data-id="bagdokudan">Bağ Doku (Lamina Propria)</div>
+            <div class="part-item" data-id="molekul">Salgı/Emilim Molekülleri</div>
+        </div>
+
+        <div class="bottom-panel interactive">
+            <div id="info-box">
+                <button class="close-btn" id="btn-close-info">✕</button>
+                <div id="info-title">Başlık</div>
+                <div id="info-text">Açıklama</div>
+            </div>
+
+            <div class="control-bar">
+                <button id="btn-play">Oynat</button>
+                <button id="btn-prev">Geri</button>
+                <button id="btn-next">İleri</button>
+                <button id="btn-labels">Adları Gizle</button>
+            </div>
+
+            <div class="disclaimer">Temsilî model, ölçekli değil</div>
+        </div>
+    </div>
+
+    <!-- Three.js r128 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // --- UYGULAMA DURUMU VE VERİLER ---
+        const state = {
+            isPlaying: false,
+            currentStep: 0,
+            totalSteps: 4,
+            sectionOpen: true,
+            labelsVisible: true,
+            selectedPart: null
+        };
+
+        const partData = {
+            apikal: {
+                name: "Apikal Hücre Katmanı",
+                desc: "Lümene (boşluğa) bakan üst yüzey hücreleridir. Genellikle salgı ve koruma görevini üstlenir."
+            },
+            bazal: {
+                name: "Bazal Hücre Katmanı",
+                desc: "Alt kısımdaki bağ dokuya yakın yerleşen, çoğalma yeteneği olan kübik hücre katmanıdır."
+            },
+            cekirdek: {
+                name: "Kübik Çekirdekler",
+                desc: "Hücrelerin merkezinde yer alan, yuvarlak ve koyu boyanan nükleus yapılarıdır."
+            },
+            membran: {
+                name: "Bazal Lamina (Zar)",
+                desc: "Epitel dokuyu alttaki bağ dokudan ayıran, hücre dışı matriks proteinlerinden oluşan ince yapı."
+            },
+            bagdokudan: {
+                name: "Bağ Doku (Lamina Propria)",
+                desc: "Epitel hücrelerini besleyen kan damarlarını ve destek lifleri barındıran alt doku katmanı."
+            },
+            molekul: {
+                name: "Salgı/Emilim Molekülleri",
+                desc: "Hücreler arası aktif taşınma ve salgılama süreçlerinde hareket eden iyon ve proteinler."
+            }
+        };
+
+        const stepDescriptions = [
+            "Adım 1: Genel Yapı - Çok katlı kübik epitel dokusunun katmanlı organizasyonu ve bazal membran ilişkisi.",
+            "Adım 2: Bazal Beslenme - Alttaki bağ dokudan gelen kılcal damarlar aracılığıyla bazal katmana besin ve oksijen iletimi.",
+            "Adım 3: Hücresel Aktivite - Kübik hücrelerin içindeki organeller ve çekirdekler vasıtasıyla metabolik sentez ve salgı üretimi.",
+            "Adım 4: Salgı/İyon Akışı - Apikal yüzde moleküllerin aktif taşınma mekanizmasıyla lümene salgılanması."
+        ];
+
+        // --- ÜÇ BOYUTLU SAHNE KURULUMU ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x021014);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 3, 7);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        container.appendChild(renderer.domElement);
+
+        // --- IŞIKLAR ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+        dirLight1.position.set(5, 10, 7);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x3182ce, 0.5);
+        dirLight2.position.set(-5, -5, -5);
+        scene.add(dirLight2);
+
+        // --- MODEL GRUPLARI ---
+        const tissueGroup = new THREE.Group();
+        scene.add(tissueGroup);
+
+        // Parça Referansları
+        const meshes = {};
+
+        // Materyaller
+        const matBazal = new THREE.MeshStandardMaterial({ color: 0x2b6cb0, roughness: 0.3, metalness: 0.1 });
+        const matApikal = new THREE.MeshStandardMaterial({ color: 0x319795, roughness: 0.3, metalness: 0.1 });
+        const matCekirdek = new THREE.MeshStandardMaterial({ color: 0x9b2c2c, roughness: 0.5 });
+        const matMembran = new THREE.MeshStandardMaterial({ color: 0xed8936, roughness: 0.4, transparent: true, opacity: 0.8 });
+        const matBagDoku = new THREE.MeshStandardMaterial({ color: 0x1a365d, roughness: 0.6, wireframe: false });
+        const matMolekul = new THREE.MeshStandardMaterial({ color: 0x68d391, emissive: 0x276749, roughness: 0.2 });
+
+        // Hücre Dokusu İnşası (Bilimsel Yerleşim: 2 sıra kübik hücre)
+        const cellGroup = new THREE.Group();
+        
+        // Kübik hücre blokları oluşturma
+        const boxGeo = new THREE.Geometry ? new THREE.BoxGeometry(0.5, 0.4, 0.5, 2, 2, 2) : new THREE.BoxGeometry(0.5, 0.4, 0.5); // Güvenli
+        
+        const apikalMeshGroup = new THREE.Group();
+        apikalMeshGroup.name = "apikal";
+        const bazalMeshGroup = new THREE.Group();
+        bazalMeshGroup.name = "bazal";
+        const cekirdekMeshGroup = new THREE.Group();
+        cekirdekMeshGroup.name = "cekirdek";
+
+        // Izgara düzeni (-1.5 ile 1.5 arası)
+        for(let x = -1.2; x <= 1.2; x += 0.55) {
+            for(let z = -0.6; z <= 0.6; z += 0.55) {
+                // Bazal Katman Hücresi
+                const bCell = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.4, 0.5), matBazal);
+                bCell.position.set(x, 0.2, z);
+                bCell.userData = { id: 'bazal' };
+                bazalMeshGroup.add(bCell);
+
+                // Bazal Çekirdek
+                const bNuc = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 16), matCekirdek);
+                bNuc.position.set(x, 0.2, z);
+                bNuc.userData = { id: 'cekirdek' };
+                cekirdekMeshGroup.add(bNuc);
+
+                // Apikal Katman Hücresi
+                const aCell = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.4, 0.5), matApikal);
+                aCell.position.set(x, 0.65, z);
+                aCell.userData = { id: 'apikal' };
+                apikalMeshGroup.add(aCell);
+
+                // Apikal Çekirdek
+                const aNuc = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 16), matCekirdek);
+                aNuc.position.set(x, 0.65, z);
+                aNuc.userData = { id: 'cekirdek' };
+                cekirdekMeshGroup.add(aNuc);
+            }
+        }
+
+        cellGroup.add(bazalMeshGroup);
+        cellGroup.add(apikalMeshGroup);
+        cellGroup.add(cekirdekMeshGroup);
+        tissueGroup.add(cellGroup);
+
+        // Bazal Membran
+        const membranGeo = new THREE.PlaneGeometry(3.2, 1.8);
+        const membranMesh = new THREE.Mesh(membranGeo, matMembran);
+        membranMesh.rotation.x = -Math.PI / 2;
+        membranMesh.position.set(0, -0.01, 0);
+        membranMesh.userData = { id: 'membran' };
+        tissueGroup.add(membranMesh);
+
+        // Bağ Doku
+        const bagGeo = new THREE.BoxGeometry(3.2, 0.6, 1.8);
+        const bagMesh = new THREE.Mesh(bagGeo, matBagDoku);
+        bagMesh.position.set(0, -0.31, 0);
+        bagMesh.userData = { id: 'bagdokudan' };
+        tissueGroup.add(bagMesh);
+
+        // Moleküller (Animasyon için)
+        const molekulGroup = new THREE.Group();
+        molekulGroup.name = "molekul";
+        const molParticles = [];
+        for(let i=0; i<15; i++) {
+            const m = new THREE.Mesh(new THREE.SphereGeometry(0.05, 8, 8), matMolekul);
+            m.position.set((Math.random()-0.5)*2.5, -0.3, (Math.random()-0.5)*1.2);
+            m.userData = { id: 'molekul', baseY: -0.3, speed: 1 + Math.random(), offset: Math.random() * Math.PI };
+            molekulGroup.add(m);
+            molParticles.push(m);
+        }
+        tissueGroup.add(molekulGroup);
+
+        // Tüm interaktif objeleri listele
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        const interactables = [];
+        tissueGroup.traverse(child => {
+            if(child.isMesh) interactables.push(child);
+        });
+
+        // --- ETKİLEŞİM (Orbit Kontrolü Benzeri Fare/Dokunma) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+        let targetRotationX = 0;
+        let targetRotationY = 0;
+
+        container.addEventListener('mousedown', e => {
+            isDragging = true;
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        container.addEventListener('mousemove', e => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+
+            tissueGroup.rotation.y += deltaX * 0.005;
+            tissueGroup.rotation.x += deltaY * 0.005;
+            tissueGroup.rotation.x = Math.max(-Math.PI/3, Math.min(Math.PI/3, tissueGroup.rotation.x));
+
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        window.addEventListener('mouseup', () => { isDragging = false; });
+
+        // Dokunmatik Desteği
+        container.addEventListener('touchstart', e => {
+            if(e.touches.length === 1) {
+                isDragging = true;
+                previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+            }
+        });
+
+        container.addEventListener('touchmove', e => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const deltaX = e.touches[0].clientX - previousMousePosition.x;
+            const deltaY = e.touches[0].clientY - previousMousePosition.y;
+
+            tissueGroup.rotation.y += deltaX * 0.005;
+            tissueGroup.rotation.x += deltaY * 0.005;
+            tissueGroup.rotation.x = Math.max(-Math.PI/3, Math.min(Math.PI/3, tissueGroup.rotation.x));
+
+            previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        });
+
+        window.addEventListener('touchend', () => { isDragging = false; });
+
+        // --- TIKLAMA VE SEÇİM ---
+        container.addEventListener('click', e => {
+            const rect = container.getBoundingClientRect();
+            mouse.x = ((e.clientX - rect.left) / container.clientWidth) * 2 - 1;
+            mouse.y = -((e.clientY - rect.top) / container.clientHeight) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(interactables);
+
+            if(intersects.length > 0) {
+                const clickedMesh = intersects[0].object;
+                if(clickedMesh.userData && clickedMesh.userData.id) {
+                    showInfo(clickedMesh.userData.id);
+                }
+            }
+        });
+
+        function showInfo(partId) {
+            const data = partData[partId];
+            if(!data) return;
+            state.selectedPart = partId;
+            
+            document.getElementById('info-title').innerText = data.name;
+            document.getElementById('info-text').innerText = data.desc;
+            document.getElementById('info-box').classList.add('open');
+        }
+
+        // --- ARAYÜZ KONTROLLERİ ---
+        const infoBox = document.getElementById('info-box');
+        document.getElementById('btn-close-info').addEventListener('click', () => {
+            infoBox.classList.remove('open');
+            state.selectedPart = null;
+        });
+
+        const sidebar = document.getElementById('sidebar');
+        document.getElementById('btn-sidebar').addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            document.getElementById('btn-sidebar').classList.toggle('active');
+        });
+
+        document.querySelectorAll('.part-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const id = item.getAttribute('data-id');
+                showInfo(id);
+            });
+        });
+
+        // Kesit Aç/Kapat (Modelin yarısını görsel olarak kesme efekti - ölçekleme ile)
+        const btnSection = document.getElementById('btn-section');
+        btnSection.addEventListener('click', () => {
+            state.sectionOpen = !state.sectionOpen;
+            if(state.sectionOpen) {
+                cellGroup.scale.set(1, 1, 1);
+                btnSection.innerText = "Kesit: Açık";
+                btnSection.classList.remove('active');
+            } else {
+                cellGroup.scale.set(1, 1, 0.5); // Yarı kesit simülasyonu
+                btnSection.innerText = "Kesit: Kapalı";
+                btnSection.classList.add('active');
+            }
+        });
+
+        // Görünümü Sıfırla
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            tissueGroup.rotation.set(0, 0, 0);
+            camera.position.set(0, 3, 7);
+            infoBox.classList.remove('open');
+            state.selectedPart = null;
+        });
+
+        // Adları Gizle/Göster (Bilgi kutusunu ve rehberi yönetir)
+        const btnLabels = document.getElementById('btn-labels');
+        btnLabels.addEventListener('click', () => {
+            state.labelsVisible = !state.labelsVisible;
+            if(state.labelsVisible) {
+                btnLabels.innerText = "Adları Gizle";
+                btnLabels.classList.remove('active');
+            } else {
+                btnLabels.innerText = "Adları Göster";
+                btnLabels.classList.add('active');
+                infoBox.classList.remove('open');
+            }
+        });
+
+        // --- MEKANİZMA CANLANDIRMA (ADIMLAR) ---
+        const btnPlay = document.getElementById('btn-play');
+        const btnNext = document.getElementById('btn-next');
+        const btnPrev = document.getElementById('btn-prev');
+
+        function updateStepDisplay() {
+            if(state.labelsVisible) {
+                document.getElementById('info-title').innerText = "Mekanizma Adımı " + (state.currentStep + 1);
+                document.getElementById('info-text').innerText = stepDescriptions[state.currentStep];
+                infoBox.classList.add('open');
+            }
+        }
+
+        btnPlay.addEventListener('click', () => {
+            state.isPlaying = !state.isPlaying;
+            if(state.isPlaying) {
+                btnPlay.innerText = "Durdur";
+                btnPlay.classList.add('active');
+            } else {
+                btnPlay.innerText = "Oynat";
+                btnPlay.classList.remove('active');
+            }
+        });
+
+        btnNext.addEventListener('click', () => {
+            state.currentStep = (state.currentStep + 1) % state.totalSteps;
+            updateStepDisplay();
+        });
+
+        btnPrev.addEventListener('click', () => {
+            state.currentStep = (state.currentStep - 1 + state.totalSteps) % state.totalSteps;
+            updateStepDisplay();
+        });
+
+        // --- ANIMASYON DÖNGÜSÜ ---
+        const clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            const elapsedTime = clock.getElapsedTime();
+
+            // Molekül animasyonları (Adım mekanizmasına göre)
+            molParticles.forEach((p, idx) => {
+                const speed = p.userData.speed;
+                const offset = p.userData.offset;
+                
+                if(state.currentStep === 1 || state.currentStep === 3 || state.isPlaying) {
+                    // Bağ dokudan hücre içine doğru molekül hareketi
+                    p.position.y = p.userData.baseY + Math.sin(elapsedTime * speed + offset) * 0.4 + 0.3;
+                } else {
+                    p.position.y = p.userData.baseY;
+                }
+            });
+
+            // Otomatik oynatma modu
+            if(state.isPlaying && Math.floor(elapsedTime * 0.5) % 4 !== state.currentStep) {
+                state.currentStep = Math.floor(elapsedTime * 0.5) % state.totalSteps;
+                updateStepDisplay();
+            }
+
+            renderer.render(scene, camera);
+        }
+
+        animate();
+
+        // Pencere Boyutu Uyumluluğu
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+
+    </script>
+</body>
+</html>
