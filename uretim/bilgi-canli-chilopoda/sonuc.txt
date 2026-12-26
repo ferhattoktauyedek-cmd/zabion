@@ -1,0 +1,197 @@
+[[BASLIK: Genel Bakış]]
+
+### Çıyanların Genel Tanımı ve Biyolojik Konumu
+{{latin:Chilopoda}} (çıyanlar), eklem bacaklılar ({{terim:Arthropoda}}) şubesinin çok bacaklılar ({{terim:Myriapoda}}) alt şubesine bağlı, karasal ortamlara uyum sağlamış yırtıcı bir omurgasız sınıfıdır. Vücutları belirgin bir baş ile ardışık dizilmiş çok sayıda gövde segmentinden (halkasından) meydana gelir. Yaygın olarak kırkayaklar ile karıştırılsalar da morfolojik ve fizyolojik açıdan belirgin farklara sahiptirler. Çıyanlar, biyoçeşitlilik açısından kutup bölgeleri hariç tüm kıtalarda, özellikle tropikal ve ılıman kuşak orman altı ekosistemlerinde geniş bir yayılım gösterir.
+
+GORSEL: Çıyan genel vücut planı ve segment yapısı | centipede body plan morphology
+
+### Önemli: Tanımlayıcı Karakter Olarak Zehir Çengelleri
+Çıyanları diğer tüm çok bacaklılardan ayıran en kritik anatomik özellik, başın hemen arkasındaki birinci gövde segmentine ait bacakların evrimsel süreçte avlanma aracına dönüşmüş olmasıdır. Bu yapılar {{yapi:forsipül}} (forcipule / zehir çengeli) olarak adlandırılır. Forsipüller güçlü zehir bezleri barındırır ve avın hareketsiz kılınmasında birincil rolü üstlenir.
+
+### Fark: Çıyanlar ve Kırkayaklar Arasındaki Temel Ayrım
+Halk arasında sıkça karıştırılan çıyanlar (Chilopoda) ve kırkayaklar (Diplopoda), hem yaşam stratejileri hem de bacak organizasyonları bakımından birbirine taban tabana zıttır.
+
+| Özellik | Çıyanlar (Chilopoda) | Kırkayaklar (Diplopoda) |
+| :--- | :--- | :--- |
+| Segment Başına Düşen Bacak | Her segmentte 1 çift bacak | Diplosegmentlerde 2 çift bacak |
+| Beslenme Şekli | Tamamı etçil (yırtıcı) | Çoğunlukla detritivor (çürükçül) |
+| Vücut Kesiti | Sırt-karın ekseninde yassılaşmış | Genellikle silindirik veya kubbeli |
+| Savunma/Saldırı Organı | Zehir çengelleri (forsipül) | Kimyasal salgı bezleri (ozmopad/koku bezleri) |
+
+### Mekanizma: Avın Forsipül ile Yakalanması ve Etkisizleştirilmesi
+1. Çıyan, antenleri ve mekanoreseptörleri ile hedef avın konumunu saptar.
+2. Hızlı bir gövde hareketiyle avın üzerine atılarak gövde bacaklarıyla avı sarar.
+3. Birinci gövde bacaklarından evrilen {{yapi:zehir çengeli}} dokuyu delerek batırılır.
+4. Çengel kanalından boşalan nörotoksik salgı avın sinir sistemini felç eder.
+5. Hareketsiz kalan av, ağız parçaları yardımıyla mekanik olarak parçalanır.
+
+Kaynaklar:
+- Invertebrate Zoology: A Functional Evolutionary Approach; Edward E. Ruppert, Richard S. Fox, Robert D. Barnes; 2004; https://www.cengage.com ; Chilopoda sınıfının genel morfolojik tanımı ve forsipül yapısı bilgisi alındı.
+- Integrated Principles of Zoology; Cleveland P. Hickman, Larry S. Roberts, Susan L. Keen; 2020; https://www.mheducation.com ; Chilopoda ve Diplopoda karşılaştırmalı taksonomi verileri alındı.
+
+[[SON]]
+
+[[BASLIK: Temel Özellikler]]
+
+### Dış Morfoloji ve Kutikula Yapısı
+Çıyanlar, zemin çatlakları ve kabuk altları gibi dar alanlarda hareket etmeyi kolaylaştıran, sırt-karın ekseninde yassılaşmış (dorsoventral flat) bir vücut formuna sahiptir. Vücut kutikulası ({{terim:kutikula}}), böceklerde bulunan kalın mumsu tabakadan (lipit içerikli epikutikula) yoksundur veya bu tabaka son derece incedir. Bu durum, su kaybına karşı yüksek bir hassasiyet yaratır; dolayısıyla çıyanlar nemli mikrohabitatlara bağımlıdır. Vücut segmentleri belirgin tergit (sırt plakası) ve sternit (karın plakası) levhalarından oluşur.
+
+GORSEL: Çıyan kutikula katmanları ve tergit yapısı | centipede tergite and cuticular structure diagram
+
+### Dolaşım ve Gaz Değişimi
+Dolaşım sistemi diğer eklem bacaklılarda olduğu gibi açık tiptedir; sırt boyunca uzanan boru biçimli bir kalp {{yapi:hemosöl}} (hemocele / kan boşluğu) içine hemolemf pompalar. Solunum, vücut yüzeyinde yer alan ve {{yapi:stigma}} (spiracle) adı verilen solunum delikleriyle dışarı açılan dallanmış bir trake sistemi (tracheal system) aracılığıyla doğrudan dokulara oksijen ulaştırılmasıyla gerçekleşir. 
+
+### Önemli: Stigma Kapanma Mekanizmasının Kısıtlılığı
+Pek çok böceğin aksine çıyan türlerinin büyük kısmında stigmaları kapatacak gelişmiş kapakçık mekanizmaları bulunmaz. Bu anatomik eksiklik, trake boruları üzerinden sürekli pasif buharlaşmaya yol açarak dehidrasyon (su kaybı) riskini kritik derecede artırır.
+
+### Boşaltım Sistemi
+Metabolik atıkların vücuttan uzaklaştırılması, orta bağırsak ile son bağırsağın birleşim yerinden çıkan bir çift {{yapi:Malpighi tüpleri}} (Malpighian tubules) tarafından yürütülür. Boşaltım ürünü olarak azotlu atıklar esasen ürik asit formunda atılır; bu mekanizma karasal yaşamda sınırlı miktardaki suyun korunmasına katkı sağlar.
+
+### Fark: Scutigeromorpha Takımında Solunum Farkı
+Diğer tüm çıyan takımlarında stigmalar segmentlerin yan taraflarında (pleura) çiftler halinde bulunurken, {{latin:Scutigeromorpha}} takımında (örneğin ev çıyanı) stigmalar tergitlerin tam orta-arka çizgisinde tekil yarıklar halinde yer alır ve akciğerimsi minik trake demetlerine açılır.
+
+Kaynaklar:
+- The Biology of Centipedes; J. G. E. Lewis; 1981 (Reissue 2007); Cambridge University Press; https://www.cambridge.org/core/books/biology-of-centipedes/ ; Boşaltım sistemi, trake morfolojisi ve su kaybı fizyolojisi bilgisi alındı.
+- Arthropod Structure & Development; Carsten H. G. Müller, Andy Sombke; 2015; https://doi.org/10.1016/j.asd.2015.08.006 ; Chilopoda kutikula histolojisi ve stigma varyasyonları alındı.
+
+[[SON]]
+
+[[BASLIK: Anatomi ve Yapı]]
+
+### Baş Kapsülü ve Duyu Organları
+Çıyanların başı, kaynaşmış segmentlerden oluşan koruyucu bir baş kapsülü (cephalic capsule) ile örtülüdür. Başta bir çift çok segmentli {{yapi:anten}} bulunur; bunlar çevreyi algılamada birincil mekano- ve kemoreseptör görevi görür. Bazı takımlarda (örneğin Lithobiomorpha) başın iki yanında birleşik olmayan basit göz grupları ({{terim:ommatidyum}} benzeri ocelli) yer alırken, Geophilomorpha ve Cryptopidae üyeleri tamamen körelmiş gözlere sahiptir; görme yerine kimyasal ve dokunsal ipuçlarıyla yön bulurlar.
+
+GORSEL: Çıyan baş anatomisi, antenler ve forsipüller | centipede head anatomy and forcipules diagram
+
+### Sindirim Sistemi ve Ağız Parçaları
+Sindirim kanalı ön bağırsak (stomodaeum), orta bağırsak (mesenteron) ve son bağırsaktan (proctodaeum) oluşan doğrusal bir borudur. Ağız parçaları bir çift {{yapi:mandibula}} (mandible / çiğneyici çene) ve iki çift maksilden (maxillae) kuruludur. Birinci maksiller avı tutmaya, ikinci maksiller ise manipüle ederek ağıza doğru itmeye yarar. 
+
+### Önemli: Forsipülün Dahili Mimarisi ve Zehir Bezi
+Forsipül, embriyolojik kökeni itibarıyla bacak olmasına rağmen fonksiyonel olarak başın aksesuar parçası haline gelmiştir. Bu yapının tabanında salgı kanallarıyla uçtaki sivri tırnağa (ungula) bağlanan özelleşmiş bir zehir bezi bulunur. Bezden salınan kokteyl; histamin, serotonin ve çeşitli sitolitik enzimler içerir.
+
+### Lokomosyon ve Segment Organizasyonu
+Çıyanların gövdesi takımlara bağlı olarak 15 çiftten (Lithobiomorpha, Scutigeromorpha) 191 çifte kadar (Geophilomorpha) değişen bacaklı segmentlerden oluşur. Bacak sayısı her zaman tek sayıda çiftten meydana gelir; doğada çift sayıda bacak çiftine (örneğin 16 veya 20 çift bacak) sahip çıyan türü bulunmamaktadır. Her segmentte bacaklar gövdenin yanlarından çıkar, bu da ağırlık merkezini yere yakın tutarak yüksek hızda stabilite sağlar.
+
+### Karşılaştırma: Farklı Takımların Vücut Oranları ve Bacak Dağılımı
+
+| Takım | Bacak Çifti Sayısı | Bacak Boyu Değişimi | Gövde Formu |
+| :--- | :--- | :--- | :--- |
+| Scutigeromorpha | 15 Çift | Önden arkaya doğru aşırı uzar | Kısa, sert tergitli, çok bacaklı görünüm |
+| Lithobiomorpha | 15 Çift | Orta düzeyde arkaya doğru uzar | Kompakt, sert ve ardışık heteronom plakalı |
+| Scolopendromorpha| 21 veya 23 Çift | Görece eşit boyda | Güçlü, kaslı, şeritsel yassı |
+| Geophilomorpha | 27 - 191 Çift | Tüm segmentlerde kısa ve eşit | Çok ince, ipliksi ve esnek |
+
+Kaynaklar:
+- Invertebrate Zoology: A Functional Evolutionary Approach; Edward E. Ruppert, Richard S. Fox, Robert D. Barnes; 2004; https://www.cengage.com ; Baş parçaları, bacak koordinasyonu ve sindirim yolu anatomisi alındı.
+- Zootaxa; Alessandro Minelli, Lucio Bonato; 2011; https://doi.org/10.11646/zootaxa.3148.1.18 ; Bacak çifti sayısının her zaman tek sayıda olması kuralı ve segmentasyon verisi alındı.
+
+[[SON]]
+
+[[BASLIK: Yaşam ve Davranış]]
+
+### Beslenme Ekolojisi ve Avlanma Stratejisi
+Çıyanlar obligat (zorunlu) karnivor canlılardır. Av spektrumları böcekler, örümcekler, solucanlar ve yumuşakçalardan oluşur; dev tropikal türler olan {{latin:Scolopendra gigantea}} gibi formlar kertenkele, kurbağa, yarasalar ve küçük kemirgenler gibi omurgalıları dahi avlayabilir. Genellikle pusu kurucu (sit-and-wait) ya da aktif gece avcılarıdır (nokturnal). Avlarını mekanik titreşimleri izleyerek bulurlar ve son derece agresif hamlelerle etkisiz kılarlar.
+
+GORSEL: Scolopendra türünün omurgasız avı yakalaması | centipede preying on insect macro photography
+
+### Savunma Mekanizmaları
+Kutikula zırhı yırtıcılara karşı sınırlı bir mekanik direnç sunar. Çıyanlar tehlike anında inanılmaz bir hızla çatlaklara kaçarlar. Kıstırıldıklarında, vücutlarının en arkasında yer alan kalınlaşmış bacaklarını (anal bacaklar) havaya kaldırarak akrep benzeri tehdit duruşu sergilerler. Bu arka bacaklar tutucu dikenler içerebilir ve kancalama görevi görür. Bazı Geophilomorpha üyeleri sternal bezlerinden parlak, yapışkan ve toksik sıvılar salgılayarak (biyolüminesans dahil) avcıları caydırır.
+
+### Mekanizma: Geceye Bağlı Fotonegatif Kaçış Davranışı
+1. Güneş ışığı veya parlak ışık, başta yer alan ocelli veya kutikula altı dermal fotoreseptörlerce algılanır.
+2. Nöronal sinyaller protosefalik gangliyonlara iletilerek motor nöronlarda negatif fototaksis (ışıktan kaçma) tepkisini tetikler.
+3. Gövde kasları dalgalı kasılmalarla çıyanı hızla taş altı, toprak yarığı veya yaprak örtüsü gibi karanlık alanlara yönlendirir.
+4. Çıyan, thigmotaksis (temas yönelimi) göstererek vücudunun dar yüzeylerle temas ettiği korunaklı bir alana girince durur.
+
+### Önemli: Kendi Uzvunu Feda Etme (Ototomi)
+Bir avcı tarafından yakalanan çıyan, hayatta kalabilmek için tutulan bacağını eklem boğumundan koparabilir; bu durum {{terim:ototomi}} (autotomy) olarak adlandırılır. Kopan uzuv bir sonraki tüy dökümü evrelerinde aşamalı olarak yeniden oluşturulur ({{terim:rejenerasyon}}).
+
+Kaynaklar:
+- Animal Behaviour; Mark Ridley; 2003; Blackwell Science; https://www.wiley.com ; Nokturnal aktivite ve negatif fototaksis mekanizmaları alındı.
+- Toxicon; Undheim, E. A., & King, G. F.; 2011; https://doi.org/10.1016/j.toxicon.2010.12.002 ; Çıyan zehrinin kimyasal bileşenleri ve omurgalı avlama davranışı alındı.
+
+[[SON]]
+
+[[BASLIK: Evrim ve Sınıflandırma]]
+
+### Evrimsel Köken ve Fosil Kayıtları
+Çıyanlar, karasal hayata en erken uyum sağlamış hayvan gruplarından biridir. En eski fosil kayıtları yaklaşık 420 milyon yıl öncesine, Geç Silüryen dönemine kadar uzanır. İngiltere'de bulunan {{latin:Pneumodesmus newmani}} gibi erken karasal formlarla yakından ilişkilidirler. Fosil kanıtları, çıyan morfolojisinin yüz milyonlarca yıldır çok az değiştiğini, yani yüksek morfolojik korunmuşluk sergileyen "yaşayan fosil" özellikleri taşıdıklarını göstermektedir.
+
+GORSEL: Çıyan filogenetik ağacı ve beş takım | Chilopoda phylogenetic tree cladogram
+
+### Güncel Filogenetik Sınıflandırma
+Chilopoda sınıfı, morfolojik ve moleküler temelli çalışmalarda iki ana alt sınıfa ayrılır: {{terim:Notostigmophora}} (tek sırt stigmalarına sahip olanlar) ve {{terim:Pleurostigmophora}} (yan stigmalarına sahip olanlar). Bu ayrım altında günümüzde yaşayan 5 belirgin takım bulunmaktadır:
+
+1. **Scutigeromorpha**: Notostigmophora'nın yaşayan tek temsilcisidir; uzun bacaklı, bileşik göz benzeri fasetli optik yapılara sahip en bazal çıyanlardır (Örn: *Scutigera coleoptrata*).
+2. **Lithobiomorpha**: Taş çıyanları; 15 bacak çifti barındırır, kısa gövdeli ve zırhlıdır (Örn: *Lithobius forficatus*).
+3. **Craterostigmomorpha**: Yalnızca Tazmanya ve Yeni Zelanda'da yaşayan, 21 bacak çifti olan relikt bir geçiş takımıdır (*Craterostigmus tasmanianus*).
+4. **Scolopendromorpha**: Dev çıyanlar; 21 veya 23 bacak çifti içerir, güçlü yırtıcılardır.
+5. **Geophilomorpha**: Toprak çıyanları; çok sayıda segmenti olan, kör ve burrowing (toprak kazan) formlardır.
+
+### Fark: Anamorfoz ve Epimorfoz Taksonomik Ayrımı
+Evrimsel gelişim modelleri sınıf içinde iki köklü gruba işaret eder:
+
+| Gelişim Tipi | Dahil Olan Takımlar | Karakteristik Özellik |
+| :--- | :--- | :--- |
+| {{terim:Anamorfoz}} | Scutigeromorpha, Lithobiomorpha | Yumurtadan eksik segment ve bacak çiftiyle çıkış; her gömlek değişiminde yeni segment eklenmesi |
+| {{terim:Epimorfoz}} | Scolopendromorpha, Geophilomorpha | Yumurtadan erginle aynı sayıda segment ve bacak çiftine sahip olarak doğrudan minyatür formda çıkış |
+
+Kaynaklar:
+- Nature; Giribet, G., & Edgecombe, G. D.; 2006; https://doi.org/10.1038/nature04961 ; Myriapoda ve Chilopoda alt sınıflarının moleküler filogenisi alındı.
+- Arthropod Systematics & Phylogeny; Edgecombe, G. D.; 2011; https://www.senckenberg.de ; Fosil kayıtları (Silüryen dönemi) ve 5 takımın morfolojik sınıflandırması alındı.
+
+[[SON]]
+
+[[BASLIK: Ekoloji ve Çevre]]
+
+### Habitat Dağılımı ve Mikroçevreler
+Çıyanlar, vücutlarındaki su kaybı mekanizmasının yetersizliği sebebiyle orman tabanındaki döküntü katmanı (litter), çürümüş kütükler, taşların alt kısımları ve toprağın humusça zengin üst zonlarında kümelenir. Nem oranının yüksek olduğu bu alanlar, çıyanların hem solunum yüzeylerinin kurumasını engeller hem de bol miktarda mikroartropod avı sunar. Çöl gibi kurak alanlara adapte olmuş türler ise gündüzleri toprağın derinliklerine dalarak mikroiklimsel nem sığınaklarında bekler.
+
+GORSEL: Orman tabanındaki yaprak döküntüsünde çıyan mikrohabitatı | centipede forest leaf litter microhabitat
+
+### Besin Ağındaki Rolleri ve Trofik Düzey
+Çıyanlar karasal toprak ekosistemlerinde en üst düzey (apeks) omurgasız yırtıcılar arasında yer alır. Karıncalar, kınkanatlılar, örümcekler ve termit popülasyonlarını baskılayarak trofik basamaklarda dengenin korunmasını sağlarlar. Kendileri ise kuşlar, memeliler (kirpiler, fareler), sürüngenler ve kurbağalar tarafından avlanarak üst omurgalı besin zincirine enerji aktarırlar.
+
+### Önemli: Biyoindikatör Değerleri
+Toprak nemi ve kimyasal kirliliğe aşırı hassas yapıları nedeniyle Geophilomorpha ve Lithobiomorpha türleri, toprak kalitesi ve orman ekosistemi bozulmalarının izlenmesinde biyoindikatör (biyolojik gösterge) canlılar olarak kabul edilir.
+
+### İnsanlarla Etkileşim ve Tıbbi Önem
+İnsanların çıyan sokması ({{hastalik:çiyan ısırığı}}) vakaları çoğunlukla zararsız olsa da lokal ağrı, ödem, eritem ve bazen nekroza neden olabilir. Tropikal türlerin zehirleri memelilerin kardiyovasküler sistemine baskı yapabilen güçlü toksinler barındırır. Ancak ev çıyanları (*Scutigera coleoptrata*), ev içindeki hamamböceği, gümüşçün ve tahtakurusu gibi zararlıları avladıkları için biyolojik kontrol ajanı olarak son derece faydalıdır.
+
+Kaynaklar:
+- Soil Biology and Biochemistry; David C. Coleman, D. A. Crossley Jr., Paul F. Hendrix; 2004; Academic Press; https://www.sciencedirect.com/book/9780121797264 ; Toprak döküntü ekolojisi ve trofik basamak verileri alındı.
+- Journal of Medical Entomology; Bush, S. P., et al.; 2001; https://doi.org/10.1603/0022-2585-38.4.605 ; İnsan ısırıkları, semptomlar ve klinik vakaların analizi alındı.
+
+[[SON]]
+
+[[BASLIK: Üreme ve Gelişim]]
+
+### Çiftleşme Davranışı ve Dolaylı Sperm Transferi
+Çıyanlarda iç döllenme gerçekleşir ancak bireyler fiziksel olarak çiftleşme organlarıyla (kopulasyon) doğrudan birleşmezler. Erkek ve dişi arasındaki eşleşme karmaşık bir kur davranışı dizisiyle yürütülür. Erkek çıyan özel bir ağ örer ve bu ağın üzerine {{yapi:spermatofor}} (sperm paketi) bırakır.
+
+GORSEL: Çıyan çiftleşme kur davranışı ve spermatofor | centipede mating courtship spermatophore
+
+### Mekanizma: Kur Yapma ve Döllenme Süreci
+1. Erkek ve dişi bireyler antenlerini birbirine dokundurarak dokunsal ve kimyasal sinyallerle eş kontrolü yapar.
+2. Erkek çıyan, zemin üzerine ipek bezlerinden (gonopod veya koksopleural bezler) salgıladığı liflerle küçük bir ağ örer.
+3. Erkek, spermatoforunu bu ağın merkezine bırakır.
+4. Erkek dişiyi yönlendirerek dişinin spermatoforu genital açıklığına (gonopor) almasını sağlar.
+5. Alınan sperm kesesi dişi içerisinde parçalanır ve spermler yumurtaları döller.
+
+### Önemli: Ebeveyn Bakımı (Kuluçka Davranışı)
+Scolopendromorpha ve Geophilomorpha takımlarında yüksek düzeyde ebeveyn bakımı gözlemlenir. Dişi, toprağa açtığı bir oyuk içine yumurtalarını bıraktıktan sonra vücudunu yumurtaların etrafına sararak halka oluşturur. Kuluçka boyunca yemeden içmeden yumurtaları bekler; onları mantar ve bakteri sporlarından korumak için düzenli olarak özel antibakteriyel bez salgılarıyla yalar ve temizler. Dişi rahatsız edilirse yumurtalarını yiyebilir veya ortamdan uzaklaştırabilir.
+
+### Fark: Post-Embriyonik Büyüme Modelleri
+Yumurtadan çıkan yavruların ergin forma ulaşması tüy dökümleri (molting / ekdisis) ile gerçekleşir.
+
+| Evre | Anamorfik Gelişim (Örn: Lithobius) | Epimorfik Gelişim (Örn: Scolopendra) |
+| :--- | :--- | :--- |
+| Yumurtadan Çıkış | Genellikle 7 çift bacakla başlar | Tam bacak ve segment sayısıyla başlar |
+| Bacak Artışı | Her gömlek değişiminde segment eklenir | Gömlek değişiminde bacak sayısı artmaz |
+| Ebeveyn Bakımı | Genellikle yumurtalar tek tek terk edilir | Anneler yavrular serbest kalana dek korur |
+
+Kaynaklar:
+- Evolutionary Developmental Biology of Invertebrates; Andreas Wanninger; 2015; Springer; https://link.springer.com/book/10.1007/978-3-7091-1865-8 ; Anamorfoz/epimorfoz embriyolojik gelişim basamakları alındı.
+- Invertebrate Reproduction & Development; Minelli, A., & Bortoletto, S.; 1988; https://doi.org/10.1080/01688170.1988.10510360 ; Çıyanlarda spermatofor transferi ve ebeveyn bakım davranışları alındı.
+
+[[SON]]
