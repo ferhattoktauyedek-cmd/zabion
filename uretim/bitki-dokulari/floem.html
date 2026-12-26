@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Floem (Soyulmuk Boruları) 3B Modeli</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    body, html {
+      width: 100%;
+      height: 380px;
+      overflow: hidden;
+      background-color: #021014;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #e2e8f0;
+    }
+    #canvas-container {
+      width: 100%;
+      height: 380px;
+      position: relative;
+      touch-action: none;
+    }
+    canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* UI Overlay */
+    .top-bar {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      right: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .badge {
+      background: rgba(2, 16, 20, 0.85);
+      border: 1px solid #4fd1c5;
+      color: #4fd1c5;
+      padding: 4px 10px;
+      border-radius: 14px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      backdrop-filter: blur(4px);
+    }
+    .btn-group {
+      display: flex;
+      gap: 6px;
+      pointer-events: auto;
+    }
+    .btn {
+      background: rgba(4, 28, 35, 0.88);
+      border: 1px solid rgba(79, 209, 197, 0.5);
+      color: #e2e8f0;
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.2s ease;
+      backdrop-filter: blur(4px);
+    }
+    .btn:hover, .btn:active {
+      background: #4fd1c5;
+      color: #021014;
+      border-color: #4fd1c5;
+    }
+    .btn.active {
+      background: #4fd1c5;
+      color: #021014;
+      font-weight: 700;
+    }
+
+    /* Step / Mechanism Bar */
+    .mechanism-panel {
+      position: absolute;
+      top: 40px;
+      left: 8px;
+      right: 8px;
+      background: rgba(2, 16, 20, 0.9);
+      border: 1px solid rgba(79, 209, 197, 0.35);
+      border-radius: 8px;
+      padding: 6px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      z-index: 10;
+      backdrop-filter: blur(5px);
+    }
+    .mech-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .mech-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: #4fd1c5;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .mech-desc {
+      font-size: 10.5px;
+      color: #cbd5e1;
+      line-height: 1.3;
+    }
+    .step-btns {
+      display: flex;
+      gap: 4px;
+    }
+    .mini-btn {
+      background: rgba(79, 209, 197, 0.15);
+      border: 1px solid rgba(79, 209, 197, 0.4);
+      color: #4fd1c5;
+      border-radius: 4px;
+      padding: 2px 7px;
+      font-size: 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .mini-btn:hover {
+      background: #4fd1c5;
+      color: #021014;
+    }
+
+    /* Parts Drawer */
+    #parts-drawer {
+      position: absolute;
+      top: 86px;
+      right: 8px;
+      max-height: 190px;
+      width: 170px;
+      background: rgba(2, 16, 20, 0.93);
+      border: 1px solid rgba(79, 209, 197, 0.4);
+      border-radius: 8px;
+      padding: 8px;
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      overflow-y: auto;
+      z-index: 20;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+    #parts-drawer.open {
+      display: flex;
+    }
+    .drawer-title {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #4fd1c5;
+      margin-bottom: 3px;
+      font-weight: 700;
+    }
+    .part-item {
+      font-size: 10.5px;
+      padding: 4px 6px;
+      border-radius: 4px;
+      background: rgba(255,255,255,0.04);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s;
+    }
+    .part-item:hover {
+      background: rgba(79, 209, 197, 0.2);
+    }
+    .color-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* Bottom Info Card */
+    #info-card {
+      position: absolute;
+      bottom: 22px;
+      left: 8px;
+      right: 8px;
+      max-height: 25%;
+      height: 84px;
+      background: rgba(2, 16, 20, 0.94);
+      border: 1px solid #4fd1c5;
+      border-radius: 8px;
+      padding: 8px 12px;
+      display: none;
+      flex-direction: column;
+      justify-content: flex-start;
+      z-index: 30;
+      box-shadow: 0 -4px 15px rgba(0,0,0,0.6);
+      backdrop-filter: blur(6px);
+      overflow-y: auto;
+      pointer-events: auto;
+    }
+    #info-card.visible {
+      display: flex;
+    }
+    .info-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 3px;
+    }
+    .info-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #4fd1c5;
+    }
+    .close-btn {
+      background: none;
+      border: none;
+      color: #94a3b8;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      line-height: 1;
+      padding: 0 4px;
+    }
+    .close-btn:hover {
+      color: #fff;
+    }
+    .info-body {
+      font-size: 10.5px;
+      color: #e2e8f0;
+      line-height: 1.35;
+    }
+
+    /* Disclaimer Footer */
+    .disclaimer {
+      position: absolute;
+      bottom: 4px;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      font-size: 9.5px;
+      color: #64748b;
+      letter-spacing: 0.3px;
+      pointer-events: none;
+      z-index: 5;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-container">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="badge">FLOEM (Soyulmuk Dokusu)</div>
+      <div class="btn-group">
+        <button id="btn-labels" class="btn active">Etiketler</button>
+        <button id="btn-cutaway" class="btn">Kesit: Açık</button>
+        <button id="btn-list" class="btn">Parçalar</button>
+        <button id="btn-reset" class="btn">Sıfırla</button>
+      </div>
+    </div>
+
+    <!-- Step Mechanism Panel -->
+    <div class="mechanism-panel">
+      <div class="mech-controls">
+        <div class="mech-title" id="mech-step-title">
+          <span>●</span> <span>Mekanizma: Basınç-Akış Teorisi</span>
+        </div>
+        <div class="step-btns">
+          <button id="btn-prev" class="mini-btn">◀ Geri</button>
+          <button id="btn-play" class="mini-btn">Durdur ⏸</button>
+          <button id="btn-next" class="mini-btn">İleri ▶</button>
+        </div>
+      </div>
+      <div class="mech-desc" id="mech-step-desc">
+        1/4: Yaprakta üretilen organik besinler (sakkaroz), aktif taşıma ile arkadaş hücrelerine ve kalburlu borulara yüklenir.
+      </div>
+    </div>
+
+    <!-- Parts Drawer -->
+    <div id="parts-drawer">
+      <div class="drawer-title">Floem Elemanları</div>
+      <!-- Items generated dynamically -->
+    </div>
+
+    <!-- Bottom Info Card -->
+    <div id="info-card">
+      <div class="info-header">
+        <div class="info-title" id="card-title">Parça Adı</div>
+        <button class="close-btn" id="btn-close-card">✕</button>
+      </div>
+      <div class="info-body" id="card-desc">Görevi ve yapısı burada görünecektir.</div>
+    </div>
+
+    <!-- Bottom Disclaimer -->
+    <div class="disclaimer">Temsilî model, ölçekli değil</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script>
+    // --- Data Definitions ---
+    const PHLOEM_PARTS = [
+      {
+        id: 'sieve_tube',
+        name: 'Kalburlu Boru Elemanı',
+        color: '#2dd4bf',
+        desc: 'Canlı ancak çekirdek, ribozom ve kofulunu yitirmiş silindirik hücrelerdir. Organik besin çözeltisinin (floem özsuyu) boylamasına taşındığı ana iletim yoludur.'
+      },
+      {
+        id: 'sieve_plate',
+        name: 'Kalburlu Plak ve Gözenekler',
+        color: '#f59e0b',
+        desc: 'İki kalburlu hücre arasındaki enine çeperin delinmesiyle oluşur. Gözenekler (porlar), sitoplazmik uzantılar ve besin moleküllerinin kesintisiz geçişini sağlar.'
+      },
+      {
+        id: 'companion_cell',
+        name: 'Arkadaş Hücresi',
+        color: '#38bdf8',
+        desc: 'Yoğun sitoplazmalı, çekirdekli ve bol mitokondrili canlı hücrelerdir. Kalburlu boruların metabolik gereksinimlerini karşılar, şeker yükleme ve boşaltmasını yönetir.'
+      },
+      {
+        id: 'companion_nucleus',
+        name: 'Arkadaş Hücresi Çekirdeği',
+        color: '#ec4899',
+        desc: 'Çekirdeksiz kalburlu boru hücrelerinin genetik ve metabolik yönetimini üstlenen, yüksek protein ve enzim üretimini denetleyen merkezdir.'
+      },
+      {
+        id: 'plasmodesmata',
+        name: 'Plazmodesma Köprüleri',
+        color: '#a78bfa',
+        desc: 'Arkadaş hücresi ile kalburlu boru arasında yoğun geçit kanallarıdır. Sakkaroz moleküllerinin ve sinyal bileşiklerinin hızlı transferini mümkün kılar.'
+      },
+      {
+        id: 'parenchyma',
+        name: 'Floem Parankiması',
+        color: '#4ade80',
+        desc: 'İletim demetini çevreleyen, canlı, ince çeperli destek ve organik madde (nişasta, tanen vb.) depolama hücreleridir.'
+      },
+      {
+        id: 'fibers',
+        name: 'Floem Lifleri (Sklerenkima)',
+        color: '#f43f5e',
+        desc: 'Kalın linyifikasyon geçirmiş çeperlere sahip ölü destek elemanlarıdır. Floem dokusuna yüksek mekanik direnç ve gerilme dayanıklılığı kazandırır.'
+      },
+      {
+        id: 'sucrose',
+        name: 'Sakkaroz / Besin Akışı',
+        color: '#fbbf24',
+        desc: 'Fotosentez ürünü olan ve basınç-akış mekanizmasıyla kaynaktan (yaprak) havuz dokulara (kök, meyve vb.) iletilen karbonhidrat molekülleridir.'
+      }
+    ];
+
+    const MECHANISM_STEPS = [
+      {
+        title: "1. Floeme Besin Yüklenmesi",
+        desc: "Yapraktaki kaynak hücrelerde sentezlenen sakkaroz, aktif taşıma ile plazmodesmalar üzerinden arkadaş hücresine ve ardından kalburlu boruya pompalanır.",
+        flowSpeed: 0.8,
+        direction: 1
+      },
+      {
+        title: "2. Ozmotik Basınç ve Su Girişi",
+        desc: "Kalburlu boruda artan sakkaroz konsantrasyonu yüksek ozmotik basınç yaratır. Yanındaki ksilemden kalburlu boruya hızla su (ozmozla) geçişi olur.",
+        flowSpeed: 1.5,
+        direction: 1
+      },
+      {
+        title: "3. Kütle / Basınç Akışı (Translokasyon)",
+        desc: "Oluşan yüksek turgor basıncı, şekerli sıvıyı kalburlu plaklardaki gözeneklerden basıncın daha düşük olduğu havuz dokuya (aşağı/yukarı) doğru iter.",
+        flowSpeed: 2.8,
+        direction: 1
+      },
+      {
+        title: "4. Havuz Dokuya Boşaltma",
+        desc: "Sakkaroz kök veya meyve hücrelerine boşaltılıp depolanır. Ozmotik basınç düştüğünden fazla su tekrar ksileme döner ve denge sağlanır.",
+        flowSpeed: 0.5,
+        direction: 1
+      }
+    ];
+
+    // --- Scene Setup ---
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x021014);
+    scene.fog = new THREE.FogExp2(0x021014, 0.035);
+
+    const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 100);
+    camera.position.set(11, 4, 15);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+    renderer.setSize(container.clientWidth, container.clientHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.25;
+    container.appendChild(renderer.domElement);
+
+    // --- Lighting ---
+    const ambientLight = new THREE.AmbientLight(0xdcfce7, 0.6);
+    scene.add(ambientLight);
+
+    const dirLight1 = new THREE.DirectionalLight(0xffffff, 1.2);
+    dirLight1.position.set(15, 20, 15);
+    scene.add(dirLight1);
+
+    const dirLight2 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+    dirLight2.position.set(-15, -10, -10);
+    scene.add(dirLight2);
+
+    const pointLight = new THREE.PointLight(0x38bdf8, 1, 20);
+    pointLight.position.set(0, 0, 5);
+    scene.add(pointLight);
+
+    // --- Main Group ---
+    const modelGroup = new THREE.Group();
+    scene.add(modelGroup);
+
+    // Interactive Mesh Register
+    const interactiveMeshes = [];
+    const labelsList = [];
+    let cutawayCoverMesh = null;
+    let cutawayOpen = true;
+    let showLabels = true;
+
+    // --- Helper to register parts ---
+    function registerPart(mesh, partId) {
+      mesh.userData = { partId: partId };
+      interactiveMeshes.push(mesh);
+    }
+
+    // --- 3D Sprite Label Generator ---
+    function createLabelSprite(text) {
+      const canvas = document.createElement('canvas');
+      canvas.width = 256;
+      canvas.height = 64;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = 'rgba(2, 16, 20, 0.85)';
+      ctx.strokeStyle = '#4fd1c5';
+      ctx.lineWidth = 2;
+      roundRect(ctx, 4, 4, 248, 56, 10, true, true);
+
+      ctx.fillStyle = '#4fd1c5';
+      ctx.font = 'bold 22px -apple-system, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(text, 128, 32);
+
+      const texture = new THREE.CanvasTexture(canvas);
+      const mat = new THREE.SpriteMaterial({ map: texture, depthTest: false, transparent: true });
+      const sprite = new THREE.Sprite(mat);
+      sprite.scale.set(2.4, 0.6, 1);
+      return sprite;
+    }
+
+    function roundRect(ctx, x, y, w, h, r, fill, stroke) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+      if (fill) ctx.fill();
+      if (stroke) ctx.stroke();
+    }
+
+    function addLabel(text, position, meshRef) {
+      const sprite = createLabelSprite(text);
+      sprite.position.copy(position);
+      sprite.visible = showLabels;
+      modelGroup.add(sprite);
+      labelsList.push({ sprite, meshRef });
+    }
+
+    // ==========================================
+    // 1. Kalburlu Boru (Sieve Tube) & Cutaway
+    // ==========================================
+    const tubeRadius = 2.2;
+    const tubeHeight = 12.0;
+
+    // Outer Cutaway Tube (270 degrees arc to view inside)
+    const cutawayTubeGeo = new THREE.CylinderGeometry(
+      tubeRadius, tubeRadius, tubeHeight, 36, 1, true, Math.PI * 0.25, Math.PI * 1.5
+    );
+    const sieveTubeMat = new THREE.MeshStandardMaterial({
+      color: 0x2dd4bf,
+      roughness: 0.35,
+      metalness: 0.1,
+      side: THREE.DoubleSide,
+      transparent: true,
+      opacity: 0.85
+    });
+    const sieveTubeMesh = new THREE.Mesh(cutawayTubeGeo, sieveTubeMat);
+    registerPart(sieveTubeMesh, 'sieve_tube');
+    modelGroup.add(sieveTubeMesh);
+
+    // Front cutaway cover (toggleable)
+    const coverGeo = new THREE.CylinderGeometry(
+      tubeRadius + 0.005, tubeRadius + 0.005, tubeHeight, 24, 1, true, -Math.PI * 0.25, Math.PI * 0.5
+    );
+    const coverMat = new THREE.MeshStandardMaterial({
+      color: 0x2dd4bf,
+      roughness: 0.35,
+      metalness: 0.1,
+      side: THREE.DoubleSide,
+      transparent: true,
+      opacity: 0.95
+    });
+    cutawayCoverMesh = new THREE.Mesh(coverGeo, coverMat);
+    cutawayCoverMesh.visible = false; // Starts open
+    registerPart(cutawayCoverMesh, 'sieve_tube');
+    modelGroup.add(cutawayCoverMesh);
+
+    // Primary wall rings for organic segment look
+    for (let y = -4; y <= 4; y += 4) {
+      const ringGeo = new THREE.TorusGeometry(tubeRadius + 0.08, 0.09, 16, 48);
+      ringGeo.rotateX(Math.PI / 2);
+      const ringMat = new THREE.MeshStandardMaterial({ color: 0x14b8a6, roughness: 0.5 });
+      const ring = new THREE.Mesh(ringGeo, ringMat);
+      ring.position.y = y;
+      modelGroup.add(ring);
+    }
+
+    // ==========================================
+    // 2. Kalburlu Plaklar ve Gözenekler (Sieve Plates & Pores)
+    // ==========================================
+    function createSievePlate() {
+      const plateGroup = new THREE.Group();
+      // Plate base plate disc
+      const shape = new THREE.Shape();
+      shape.absarc(0, 0, tubeRadius - 0.04, 0, Math.PI * 2, false);
+
+      // Create perforated pores
+      const poreRadius = 0.22;
+      const porePositions = [
+        [0, 0],
+        [0.75, 0], [-0.75, 0], [0, 0.75], [0, -0.75],
+        [0.55, 0.55], [-0.55, 0.55], [0.55, -0.55], [-0.55, -0.55],
+        [1.3, 0.35], [-1.3, 0.35], [1.3, -0.35], [-1.3, -0.35],
+        [0.35, 1.3], [-0.35, 1.3], [0.35, -1.3], [-0.35, -1.3]
+      ];
+
+      porePositions.forEach(([px, py]) => {
+        const hole = new THREE.Path();
+        hole.absarc(px, py, poreRadius, 0, Math.PI * 2, true);
+        shape.holes.push(hole);
+      });
+
+      const extrudeSettings = { depth: 0.35, bevelEnabled: true, bevelSegments: 3, steps: 1, bevelSize: 0.05, bevelThickness: 0.05 };
+      const plateGeo = new THREE.ExtrudeGeometry(shape, extrudeSettings);
+      plateGeo.rotateX(Math.PI / 2);
+
+      const plateMat = new THREE.MeshStandardMaterial({
+        color: 0xf59e0b,
+        roughness: 0.4,
+        metalness: 0.2,
+        side: THREE.DoubleSide
+      });
+      const plateMesh = new THREE.Mesh(plateGeo, plateMat);
+      registerPart(plateMesh, 'sieve_plate');
+      plateGroup.add(plateMesh);
+
+      // Add pore highlight rings
+      const poreRingGeo = new THREE.TorusGeometry(poreRadius, 0.04, 8, 20);
+      poreRingGeo.rotateX(Math.PI / 2);
+      const ringMat = new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.3 });
+      porePositions.forEach(([px, py]) => {
+        const pRing = new THREE.Mesh(poreRingGeo, ringMat);
+        pRing.position.set(px, 0.18, py);
+        plateGroup.add(pRing);
+      });
+
+      return plateGroup;
+    }
+
+    const midPlate = createSievePlate();
+    midPlate.position.y = 0;
+    modelGroup.add(midPlate);
+
+    const topPlate = createSievePlate();
+    topPlate.position.y = 5.2;
+    modelGroup.add(topPlate);
+
+    const bottomPlate = createSievePlate();
+    bottomPlate.position.y = -5.2;
+    modelGroup.add(bottomPlate);
+
+    // ==========================================
+    // 3. Arkadaş Hücresi (Companion Cell)
+    // ==========================================
+    const compCellGroup = new THREE.Group();
+    compCellGroup.position.set(3.4, 0, 0);
+
+    const compRadius = 1.35;
+    const compHeight = 11.5;
+    const compGeo = new THREE.CylinderGeometry(compRadius, compRadius, compHeight, 32, 1);
+    const compMat = new THREE.MeshStandardMaterial({
+      color: 0x38bdf8,
+      roughness: 0.4,
+      metalness: 0.15,
+      transparent: true,
+      opacity: 0.8
+    });
+    const compMesh = new THREE.Mesh(compGeo, compMat);
+    registerPart(compMesh, 'companion_cell');
+    compCellGroup.add(compMesh);
+
+    // Nucleus inside companion cell
+    const nucGeo = new THREE.SphereGeometry(0.85, 32, 24);
+    nucGeo.scale(1, 1.5, 1);
+    const nucMat = new THREE.MeshStandardMaterial({
+      color: 0xec4899,
+      roughness: 0.25,
+      metalness: 0.2,
+      emissive: 0x831843,
+      emissiveIntensity: 0.3
+    });
+    const nucMesh = new THREE.Mesh(nucGeo, nucMat);
+    nucMesh.position.set(0, 0.4, 0);
+    registerPart(nucMesh, 'companion_nucleus');
+    compCellGroup.add(nucMesh);
+
+    // Mitochondria (energy generators for active transport)
+    const mitoGeo = new THREE.CapsuleGeometry ? new THREE.CapsuleGeometry(0.2, 0.45, 8, 16) : new THREE.CylinderGeometry(0.2, 0.2, 0.45, 16);
+    const mitoMat = new THREE.MeshStandardMaterial({ color: 0xf43f5e, roughness: 0.5 });
+    const mitoOffsets = [
+      [0.4, 2.6, 0.4], [-0.4, 3.2, -0.3], [0.3, -2.5, 0.3],
+      [-0.4, -3.2, 0.2], [0.2, -1.8, -0.4], [-0.3, 1.8, 0.4]
+    ];
+    mitoOffsets.forEach(([mx, my, mz]) => {
+      const mito = new THREE.Mesh(mitoGeo, mitoMat);
+      mito.position.set(mx, my, mz);
+      mito.rotation.set(Math.random(), Math.random(), Math.random());
+      compCellGroup.add(mito);
+    });
+
+    modelGroup.add(compCellGroup);
+
+    // ==========================================
+    // 4. Plazmodesma Köprüleri (Plasmodesmata)
+    // ==========================================
+    const plasmoGroup = new THREE.Group();
+    const plasmoMat = new THREE.MeshStandardMaterial({ color: 0xa78bfa, roughness: 0.35, metalness: 0.2 });
+    const bridgeYOffsets = [-4.0, -2.5, -1.0, 0.5, 2.0, 3.5];
+
+    bridgeYOffsets.forEach(py => {
+      const bridgeGeo = new THREE.CylinderGeometry(0.16, 0.16, 1.4, 16);
+      bridgeGeo.rotateZ(Math.PI / 2);
+      const bridge = new THREE.Mesh(bridgeGeo, plasmoMat);
+      bridge.position.set(2.1, py, 0);
+      registerPart(bridge, 'plasmodesmata');
+      plasmoGroup.add(bridge);
+    });
+    modelGroup.add(plasmoGroup);
+
+    // ==========================================
+    // 5. Floem Parankiması & Floem Lifleri
+    // ==========================================
+    // Parenchyma Cells (behind and adjacent)
+    const parenchMat = new THREE.MeshStandardMaterial({
+      color: 0x4ade80,
+      roughness: 0.5,
+      metalness: 0.1,
+      transparent: true,
+      opacity: 0.75
+    });
+    const parenchCoords = [
+      [-2.8, 0, -2.2, 1.2],
+      [-3.4, 0, 0.5, 1.3],
+      [-2.6, 0, 2.4, 1.15],
+      [2.5, 0, -2.8, 1.25]
+    ];
+    parenchCoords.forEach(([px, py, pz, pr]) => {
+      const pGeo = new THREE.CylinderGeometry(pr, pr, 11.2, 20);
+      const pMesh = new THREE.Mesh(pGeo, parenchMat);
+      pMesh.position.set(px, py, pz);
+      registerPart(pMesh, 'parenchyma');
+      modelGroup.add(pMesh);
+    });
+
+    // Sclerenchyma Fibers (outer reinforcement)
+    const fiberMat = new THREE.MeshStandardMaterial({
+      color: 0xf43f5e,
+      roughness: 0.6,
+      metalness: 0.2
+    });
+    const fiberCoords = [
+      [-4.6, 0, -1.2],
+      [-4.4, 0, 1.8],
+      [4.8, 0, -2.0]
+    ];
+    fiberCoords.forEach(([fx, fy, fz]) => {
+      const fGeo = new THREE.CylinderGeometry(0.7, 0.7, 12.0, 12);
+      const fMesh = new THREE.Mesh(fGeo, fiberMat);
+      fMesh.position.set(fx, fy, fz);
+      registerPart(fMesh, 'fibers');
+      modelGroup.add(fMesh);
+    });
+
+    // ==========================================
+    // 6. Basınç-Akış Molekülleri (Translocation Particles)
+    // ==========================================
+    const particleCount = 130;
+    const particleGeo = new THREE.SphereGeometry(0.12, 12, 12);
+    const particleMat = new THREE.MeshStandardMaterial({
+      color: 0xfbbf24,
+      emissive: 0xb45309,
+      emissiveIntensity: 0.6,
+      roughness: 0.2
+    });
+
+    const sucroseParticles = [];
+    for (let i = 0; i < particleCount; i++) {
+      const pMesh = new THREE.Mesh(particleGeo, particleMat);
+      const angle = Math.random() * Math.PI * 2;
+      const r = Math.sqrt(Math.random()) * (tubeRadius - 0.45);
+      pMesh.position.x = Math.cos(angle) * r;
+      pMesh.position.z = Math.sin(angle) * r;
+      pMesh.position.y = (Math.random() - 0.5) * tubeHeight;
+      pMesh.userData = {
+        speed: 0.035 + Math.random() * 0.03,
+        baseX: pMesh.position.x,
+        baseZ: pMesh.position.z,
+        flowOffset: Math.random() * Math.PI * 2
+      };
+      registerPart(pMesh, 'sucrose');
+      sucroseParticles.push(pMesh);
+      modelGroup.add(pMesh);
+    }
+
+    // Directional Arrow indicators for flow
+    const arrowGroup = new THREE.Group();
+    const arrowMat = new THREE.MeshBasicMaterial({ color: 0x4fd1c5, transparent: true, opacity: 0.75 });
+    for (let ay = -3.5; ay <= 3.5; ay += 3.5) {
+      const coneGeo = new THREE.ConeGeometry(0.28, 0.6, 12);
+      coneGeo.rotateX(Math.PI); // Points downward along pressure gradient
+      const cone = new THREE.Mesh(coneGeo, arrowMat);
+      cone.position.set(0, ay, 0);
+      arrowGroup.add(cone);
+    }
+    modelGroup.add(arrowGroup);
+
+    // --- Add Floating Text Labels ---
+    addLabel('Kalburlu Boru', new THREE.Vector3(-1.8, 3.8, 1.8), sieveTubeMesh);
+    addLabel('Kalburlu Plak', new THREE.Vector3(0, 0.4, 2.2), midPlate);
+    addLabel('Arkadaş Hücresi', new THREE.Vector3(3.8, 3.2, 0.8), compMesh);
+    addLabel('Çekirdek', new THREE.Vector3(4.1, 0.4, 1.2), nucMesh);
+    addLabel('Plazmodesma', new THREE.Vector3(2.1, -1.3, 1.0), plasmoGroup);
+    addLabel('Floem Parankiması', new THREE.Vector3(-3.2, -2.5, 2.0), parenchCoords[0]);
+    addLabel('Floem Lifleri', new THREE.Vector3(-4.6, 3.2, -0.6), fiberCoords[0]);
+
+    // ==========================================
+    // UI Interaction & Step Machine
+    // ==========================================
+    let currentStepIndex = 0;
+    let isPlaying = true;
+    let highlightMesh = null;
+
+    const btnPlay = document.getElementById('btn-play');
+    const btnNext = document.getElementById('btn-next');
+    const btnPrev = document.getElementById('btn-prev');
+    const mechTitle = document.getElementById('mech-step-title');
+    const mechDesc = document.getElementById('mech-step-desc');
+
+    function updateStepUI() {
+      const step = MECHANISM_STEPS[currentStepIndex];
+      mechTitle.innerHTML = `<span>●</span> <span>${step.title}</span>`;
+      mechDesc.innerText = `${currentStepIndex + 1}/4: ${step.desc}`;
+    }
+
+    btnPlay.addEventListener('click', (e) => {
+      e.stopPropagation();
+      isPlaying = !isPlaying;
+      btnPlay.innerText = isPlaying ? 'Durdur ⏸' : 'Oynat ▶';
+    });
+
+    btnNext.addEventListener('click', (e) => {
+      e.stopPropagation();
+      currentStepIndex = (currentStepIndex + 1) % MECHANISM_STEPS.length;
+      updateStepUI();
+    });
+
+    btnPrev.addEventListener('click', (e) => {
+      e.stopPropagation();
+      currentStepIndex = (currentStepIndex - 1 + MECHANISM_STEPS.length) % MECHANISM_STEPS.length;
+      updateStepUI();
+    });
+
+    // Auto-advance mechanism step every 7.5 seconds if playing
+    let stepTimer = 0;
+
+    // Cutaway Toggle
+    const btnCutaway = document.getElementById('btn-cutaway');
+    btnCutaway.addEventListener('click', (e) => {
+      e.stopPropagation();
+      cutawayOpen = !cutawayOpen;
+      cutawayCoverMesh.visible = !cutawayOpen;
+      btnCutaway.innerText = cutawayOpen ? 'Kesit: Açık' : 'Kesit: Kapalı';
+      btnCutaway.classList.toggle('active', cutawayOpen);
+    });
+
+    // Labels Toggle
+    const btnLabels = document.getElementById('btn-labels');
+    btnLabels.addEventListener('click', (e) => {
+      e.stopPropagation();
+      showLabels = !showLabels;
+      labelsList.forEach(l => l.sprite.visible = showLabels);
+      btnLabels.classList.toggle('active', showLabels);
+    });
+
+    // Reset Camera
+    const btnReset = document.getElementById('btn-reset');
+    btnReset.addEventListener('click', (e) => {
+      e.stopPropagation();
+      resetCamera();
+    });
+
+    function resetCamera() {
+      camera.position.set(11, 4, 15);
+      camera.lookAt(0, 0, 0);
+      spherical.setFromVector3(camera.position);
+    }
+
+    // Drawer Setup
+    const btnList = document.getElementById('btn-list');
+    const partsDrawer = document.getElementById('parts-drawer');
+    btnList.addEventListener('click', (e) => {
+      e.stopPropagation();
+      partsDrawer.classList.toggle('open');
+      btnList.classList.toggle('active', partsDrawer.classList.contains('open'));
+    });
+
+    // Populate Drawer
+    PHLOEM_PARTS.forEach(p => {
+      const item = document.createElement('div');
+      item.className = 'part-item';
+      item.innerHTML = `<span class="color-dot" style="background:${p.color};"></span><span>${p.name}</span>`;
+      item.addEventListener('click', (e) => {
+        e.stopPropagation();
+        selectPart(p.id);
+      });
+      partsDrawer.appendChild(item);
+    });
+
+    // Info Card
+    const infoCard = document.getElementById('info-card');
+    const cardTitle = document.getElementById('card-title');
+    const cardDesc = document.getElementById('card-desc');
+    const btnCloseCard = document.getElementById('btn-close-card');
+
+    function showCard(title, desc) {
+      cardTitle.innerText = title;
+      cardDesc.innerText = desc;
+      infoCard.classList.add('visible');
+    }
+
+    function hideCard() {
+      infoCard.classList.remove('visible');
+      clearHighlight();
+    }
+    btnCloseCard.addEventListener('click', (e) => {
+      e.stopPropagation();
+      hideCard();
+    });
+
+    function clearHighlight() {
+      if (highlightMesh && highlightMesh.material) {
+        if (highlightMesh.material.emissive) {
+          highlightMesh.material.emissive.setHex(highlightMesh.userData.origEmissive || 0x000000);
+        }
+      }
+      highlightMesh = null;
+    }
+
+    function selectPart(partId) {
+      const partData = PHLOEM_PARTS.find(p => p.id === partId);
+      if (!partData) return;
+      showCard(partData.name, partData.desc);
+
+      clearHighlight();
+      // Find matching mesh in scene to pulse
+      const mesh = interactiveMeshes.find(m => m.userData.partId === partId);
+      if (mesh && mesh.material && mesh.material.emissive) {
+        if (!mesh.userData.origEmissive) {
+          mesh.userData.origEmissive = mesh.material.emissive.getHex();
+        }
+        mesh.material.emissive.setHex(0x4fd1c5);
+        highlightMesh = mesh;
+      }
+    }
+
+    // ==========================================
+    // Raycasting & Orbit Controls (Touch/Mouse)
+    // ==========================================
+    const raycaster = new THREE.Raycaster();
+    const mouse = new THREE.Vector2();
+
+    const spherical = new THREE.Spherical();
+    spherical.setFromVector3(camera.position);
+
+    let isPointerDown = false;
+    let prevPointerX = 0;
+    let prevPointerY = 0;
+    let pointerMoved = false;
+
+    // Pinch zoom handling for mobile
+    let initialPinchDistance = null;
+
+    container.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('#parts-drawer') || e.target.closest('#info-card') || e.target.closest('.mechanism-panel') || e.target.closest('.top-bar')) {
+        return;
+      }
+      isPointerDown = true;
+      pointerMoved = false;
+      prevPointerX = e.clientX;
+      prevPointerY = e.clientY;
+    });
+
+    window.addEventListener('pointermove', (e) => {
+      if (!isPointerDown) return;
+      const deltaX = e.clientX - prevPointerX;
+      const deltaY = e.clientY - prevPointerY;
+
+      if (Math.abs(deltaX) > 2 || Math.abs(deltaY) > 2) {
+        pointerMoved = true;
+      }
+
+      spherical.theta -= deltaX * 0.007;
+      spherical.phi -= deltaY * 0.007;
+      spherical.phi = Math.max(0.1, Math.min(Math.PI - 0.1, spherical.phi));
+
+      camera.position.setFromSpherical(spherical);
+      camera.lookAt(0, 0, 0);
+
+      prevPointerX = e.clientX;
+      prevPointerY = e.clientY;
+    });
+
+    window.addEventListener('pointerup', (e) => {
+      if (!isPointerDown) return;
+      isPointerDown = false;
+
+      // Close drawer if clicking outside
+      if (!e.target.closest('#btn-list') && !e.target.closest('#parts-drawer')) {
+        partsDrawer.classList.remove('open');
+        btnList.classList.remove('active');
+      }
+
+      // If click/tap without drag
+      if (!pointerMoved && !e.target.closest('#info-card') && !e.target.closest('.mechanism-panel') && !e.target.closest('.top-bar')) {
+        const rect = renderer.domElement.getBoundingClientRect();
+        mouse.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+        mouse.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+        raycaster.setFromCamera(mouse, camera);
+        const intersects = raycaster.intersectObjects(interactiveMeshes, false);
+
+        if (intersects.length > 0) {
+          const hit = intersects[0].object;
+          if (hit.userData && hit.userData.partId) {
+            selectPart(hit.userData.partId);
+          }
+        } else {
+          hideCard();
+        }
+      }
+    });
+
+    // Wheel Zoom
+    container.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      spherical.radius += e.deltaY * 0.015;
+      spherical.radius = Math.max(5.5, Math.min(30.0, spherical.radius));
+      camera.position.setFromSpherical(spherical);
+      camera.lookAt(0, 0, 0);
+    }, { passive: false });
+
+    // Touch Pinch Zoom Support
+    container.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 2) {
+        initialPinchDistance = Math.hypot(
+          e.touches[0].clientX - e.touches[1].clientX,
+          e.touches[0].clientY - e.touches[1].clientY
+        );
+      }
+    }, { passive: true });
+
+    container.addEventListener('touchmove', (e) => {
+      if (e.touches.length === 2 && initialPinchDistance !== null) {
+        const currentDistance = Math.hypot(
+          e.touches[0].clientX - e.touches[1].clientX,
+          e.touches[0].clientY - e.touches[1].clientY
+        );
+        const factor = (initialPinchDistance - currentDistance) * 0.04;
+        spherical.radius += factor;
+        spherical.radius = Math.max(5.5, Math.min(30.0, spherical.radius));
+        camera.position.setFromSpherical(spherical);
+        camera.lookAt(0, 0, 0);
+        initialPinchDistance = currentDistance;
+      }
+    }, { passive: true });
+
+    container.addEventListener('touchend', (e) => {
+      if (e.touches.length < 2) {
+        initialPinchDistance = null;
+      }
+    }, { passive: true });
+
+    // Responsive Resize
+    window.addEventListener('resize', () => {
+      const width = container.clientWidth;
+      const height = container.clientHeight;
+      camera.aspect = width / height;
+      camera.updateProjectionMatrix();
+      renderer.setSize(width, height);
+    });
+
+    // ==========================================
+    // Animation Loop
+    // ==========================================
+    const clock = new THREE.Clock();
+
+    function animate() {
+      requestAnimationFrame(animate);
+      const delta = clock.getDelta();
+
+      // Step Timer for Automatic Demonstration
+      if (isPlaying) {
+        stepTimer += delta;
+        if (stepTimer > 7.0) {
+          stepTimer = 0;
+          currentStepIndex = (currentStepIndex + 1) % MECHANISM_STEPS.length;
+          updateStepUI();
+        }
+      }
+
+      // Current Flow Properties from Mechanism Step
+      const currentSpeed = MECHANISM_STEPS[currentStepIndex].flowSpeed;
+
+      // Animate Sucrose & Flowing Nutrients
+      const flowDelta = delta * 2.8 * currentSpeed;
+      sucroseParticles.forEach((p, idx) => {
+        p.position.y -= flowDelta * p.userData.speed;
+        // Radial gentle pulsation for organic fluid feel
+        p.position.x = p.userData.baseX + Math.sin(clock.elapsedTime * 2 + p.userData.flowOffset) * 0.08;
+        p.position.z = p.userData.baseZ + Math.cos(clock.elapsedTime * 2 + p.userData.flowOffset) * 0.08;
+
+        // Wrap around tube height
+        if (p.position.y < -5.6) {
+          p.position.y = 5.6;
+        }
+      });
+
+      // Pulse flow direction arrows
+      arrowGroup.children.forEach((c, idx) => {
+        c.position.y -= flowDelta * 0.04;
+        if (c.position.y < -5.0) c.position.y = 5.0;
+        c.scale.setScalar(0.9 + Math.sin(clock.elapsedTime * 4 + idx) * 0.15);
+      });
+
+      // Gentle subtle rotation when user is idle
+      if (!isPointerDown) {
+        modelGroup.rotation.y += 0.0018;
+      }
+
+      // Billboard labels always face camera
+      labelsList.forEach(item => {
+        item.sprite.quaternion.copy(camera.quaternion);
+      });
+
+      renderer.render(scene, camera);
+    }
+
+    updateStepUI();
+    animate();
+  </script>
+</body>
+</html>
