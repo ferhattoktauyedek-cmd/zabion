@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epidermis - Etkileşimli 3B Biyoloji Modeli</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        body { background-color: #021014; color: #e2e8f0; overflow-x: hidden; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; min-height: 100vh; }
+        
+        .header { width: 100%; max-width: 800px; padding: 10px 15px; display: flex; justify-content: space-between; align-items: center; background: rgba(2, 16, 20, 0.9); border-bottom: 1px solid #1a365d; }
+        .title { font-size: 1rem; font-weight: 600; color: #4fd1c5; }
+        
+        .container { position: relative; width: 100%; max-width: 800px; height: 380px; background-color: #021014; overflow: hidden; }
+        #canvas-container { width: 100%; height: 100%; cursor: grab; }
+        #canvas-container:active { cursor: grabbing; }
+
+        .controls-overlay { position: absolute; top: 10px; right: 10px; display: flex; flex-direction: column; gap: 6px; z-index: 10; }
+        .btn { background: rgba(2, 16, 20, 0.85); border: 1px solid #4fd1c5; color: #4fd1c5; padding: 6px 10px; border-radius: 4px; cursor: pointer; font-size: 0.75rem; font-weight: 500; transition: all 0.2s; backdrop-filter: blur(4px); }
+        .btn:hover { background: #4fd1c5; color: #021014; }
+
+        .anim-controls { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; z-index: 10; background: rgba(2, 16, 20, 0.85); padding: 5px 10px; border-radius: 20px; border: 1px solid #1a365d; backdrop-filter: blur(4px); }
+        .anim-btn { background: transparent; border: none; color: #4fd1c5; font-size: 0.85rem; cursor: pointer; padding: 4px 8px; border-radius: 4px; }
+        .anim-btn:hover { background: rgba(79, 209, 197, 0.2); }
+
+        .info-panel { position: absolute; bottom: 45px; left: 10px; right: 10px; background: rgba(2, 16, 20, 0.95); border: 1px solid #4fd1c5; border-radius: 6px; padding: 10px 15px; z-index: 20; display: none; max-height: 25vh; overflow-y: auto; backdrop-filter: blur(6px); }
+        .info-panel.active { display: block; }
+        .info-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+        .info-title { font-size: 0.9rem; font-weight: 600; color: #4fd1c5; }
+        .close-btn { background: none; border: none; color: #e2e8f0; font-size: 1rem; cursor: pointer; padding: 0 4px; }
+        .close-btn:hover { color: #4fd1c5; }
+        .info-desc { font-size: 0.75rem; line-height: 1.4; color: #cbd5e0; }
+
+        .sidebar { position: absolute; top: 0; right: -220px; width: 200px; height: 100%; background: rgba(2, 16, 20, 0.95); border-left: 1px solid #1a365d; transition: right 0.3s ease; z-index: 30; padding: 15px 10px; overflow-y: auto; }
+        .sidebar.open { right: 0; }
+        .sidebar-title { font-size: 0.85rem; font-weight: 600; color: #4fd1c5; margin-bottom: 10px; padding-bottom: 5px; border-bottom: 1px solid #1a365d; }
+        .part-item { font-size: 0.75rem; padding: 6px 8px; margin-bottom: 4px; background: rgba(255,255,255,0.03); border-radius: 4px; cursor: pointer; transition: background 0.2s; }
+        .part-item:hover { background: rgba(79, 209, 197, 0.15); color: #4fd1c5; }
+
+        .footer-note { width: 100%; max-width: 800px; padding: 8px; text-align: center; font-size: 0.7rem; color: #718096; background: #021014; border-top: 1px solid #1a365d; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="title">Epidermis Dokusu ve Stoma Mekanizması</div>
+        <button class="btn" id="toggle-sidebar">Parça Listesi</button>
+    </div>
+
+    <div class="container">
+        <div id="canvas-container"></div>
+
+        <div class="controls-overlay">
+            <button class="btn" id="btn-reset">Görünümü Sıfırla</button>
+            <button class="btn" id="btn-section">Kesit Aç/Kapat</button>
+            <button class="btn" id="btn-labels">Adları Gizle/Göster</button>
+        </div>
+
+        <div class="anim-controls">
+            <button class="anim-btn" id="anim-prev" title="Önceki Adım">⏮</button>
+            <button class="anim-btn" id="anim-play" title="Oynat/Durdur">▶</button>
+            <button class="anim-btn" id="anim-next" title="Sonraki Adım">⏭</button>
+        </div>
+
+        <div class="info-panel" id="info-panel">
+            <div class="info-header">
+                <div class="info-title" id="info-title">Parça Adı</div>
+                <button class="close-btn" id="info-close">✕</button>
+            </div>
+            <div class="info-desc" id="info-desc">Açıklama metni buraya gelecek.</div>
+        </div>
+
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-title">Doku Bileşenleri</div>
+            <div id="part-list"></div>
+        </div>
+    </div>
+
+    <div class="footer-note">Temsilî model, ölçekli değil</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // --- Biyolojik Veri ve Tanımlar ---
+        const partData = {
+            'cuticle': { name: 'Kutikula', desc: 'Epidermis hücrelerinin salgıladığı mumsu tabaka. Su kaybını önler ve mekanik koruma sağlar.' },
+            'epidermis': { name: 'Üst Epidermis Hücresi', desc: 'Kloroplast içermeyen, şeffaf, tek katlı koruyucu hücre tabakası. Işığın mezofile geçişini sağlar.' },
+            'guard': { name: 'Bekçi (Kilit) Hücreleri', desc: 'Kloroplast içeren, fasulye şekilli hücreler. Turgor basıncına göre stomanın açılıp kapanmasını denetler.' },
+            'stoma': { name: 'Stoma (Gözenek)', desc: 'Bekçi hücreleri arasındaki açıklık. Gaz alışverişini (O2, CO2) ve terlemeyi (transpirasyon) sağlar.' },
+            'substomal': { name: 'Stoma Altı Boşluğu', desc: 'Stomanın hemen altında yer alan ve gazların yayıldığı intercellular (hücreler arası) hava boşluğu.' }
+        };
+
+        const animSteps = [
+            { title: "Başlangıç Durumu (Stoma Kapalı)", desc: "Gece veya kurak koşullarda bekçi hücreleri su kaybeder (turgor basıncı düşer). Hücre duvarları birbirine yaklaşır ve stoma kapanır." },
+            { title: "Potasyum (K+) Girişi ve Osmotik Basınç", desc: "Gündüz ışıkla birlikte bekçi hücrelerine aktif taşıma ile K+ iyonları dolar. Hücrenin ozmotik basıncı artar." },
+            { title: "Su Girişi ve Turgor Artışı", desc: "Osmotik basınç nedeniyle çevre hücrelerden bekçi hücrelerine ozmozla su geçer. Turgor basıncı yükselir." },
+            { title: "Stomanın Açılması", desc: "İnce olan dış çeper esnerken, kalın iç çeper (stoma açıklığına bakan) dışa doğru kıvrılır. Stoma aralığı açılır ve gaz alışverişi başlar." }
+        ];
+
+        let currentStep = 0;
+        let isPlaying = false;
+        let animTimer = null;
+
+        // --- Three.js Kurulumu ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x021014);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, -3.5, 3.5);
+        camera.up.set(0, 0, 1);
+        camera.lookAt(0, 0, 0);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        container.appendChild(renderer.domElement);
+
+        // --- Işıklandırma (Yumuşak Üç Yönlü) ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+        dirLight1.position.set(5, 5, 5);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x63b3ed, 0.5);
+        dirLight2.position.set(-5, -5, 3);
+        scene.add(dirLight2);
+
+        // --- Model Grupları ve Materyaller ---
+        const rootGroup = new THREE.Group();
+        scene.add(rootGroup);
+
+        const materials = {
+            cuticle: new THREE.MeshStandardMaterial({ color: 0x9ae6b4, roughness: 0.3, metalness: 0.1, transparent: true, opacity: 0.7 }),
+            epidermis: new THREE.MeshStandardMaterial({ color: 0x319795, roughness: 0.5, metalness: 0.1 }),
+            guard: new THREE.MeshStandardMaterial({ color: 0x38a169, roughness: 0.4, metalness: 0.1 }),
+            stomaVoid: new THREE.MeshBasicMaterial({ color: 0x021014 }),
+            substomal: new THREE.MeshStandardMaterial({ color: 0x1a202c, roughness: 0.8 })
+        };
+
+        // Geometriler ve Mesh'ler Oluşturuluyor
+        const interactiveObjects = {};
+
+        // 1. Kutikula Katmanı
+        const cuticleGeo = new THREE.BoxGeometry(4, 2, 0.2);
+        const cuticleMesh = new THREE.Mesh(cuticleGeo, materials.cuticle);
+        cuticleMesh.position.set(0, 0, 1.1);
+        cuticleMesh.userData = { id: 'cuticle' };
+        rootGroup.add(cuticleMesh);
+        interactiveObjects['cuticle'] = cuticleMesh;
+
+        // 2. Üst Epidermis Hücreleri (Bloklar halinde)
+        const epidermisGroup = new THREE.Group();
+        const epGeo = new THREE.BoxGeometry(1.2, 1.8, 0.8);
+        
+        // Sol Epidermis
+        const epLeft = new THREE.Mesh(epGeo, materials.epidermis);
+        epLeft.position.set(-1.5, 0, 0.5);
+        epLeft.userData = { id: 'epidermis' };
+        epidermisGroup.add(epLeft);
+
+        // Sağ Epidermis
+        const epRight = new THREE.Mesh(epGeo, materials.epidermis);
+        epRight.position.set(1.5, 0, 0.5);
+        epRight.userData = { id: 'epidermis' };
+        epidermisGroup.add(epRight);
+        
+        rootGroup.add(epidermisGroup);
+        interactiveObjects['epidermis'] = [epLeft, epRight];
+
+        // 3. Bekçi Hücreleri (Stoma)
+        const guardGroup = new THREE.Group();
+        
+        // Sol Bekçi Hücresi
+        const guardShapeLeft = new THREE.Shape();
+        guardShapeLeft.moveTo(0, -0.9);
+        guardShapeLeft.bezierCurveTo(-0.6, -0.9, -0.6, 0.9, 0, 0.9);
+        guardShapeLeft.bezierCurveTo(-0.3, 0.9, -0.3, -0.9, 0, -0.9);
+        
+        const extrudeSettings = { depth: 0.6, bevelEnabled: true, bevelSegments: 2, steps: 1, bevelSize: 0.05, bevelThickness: 0.05 };
+        const guardGeoLeft = new THREE.ExtrudeGeometry(guardShapeLeft, extrudeSettings);
+        const guardLeft = new THREE.Mesh(guardGeoLeft, materials.guard);
+        guardLeft.position.set(-0.15, 0, 0.2);
+        guardLeft.userData = { id: 'guard' };
+        guardGroup.add(guardLeft);
+
+        // Sağ Bekçi Hücresi
+        const guardShapeRight = new THREE.Shape();
+        guardShapeRight.moveTo(0, -0.9);
+        guardShapeRight.bezierCurveTo(0.6, -0.9, 0.6, 0.9, 0, 0.9);
+        guardShapeRight.bezierCurveTo(0.3, 0.9, 0.3, -0.9, 0, -0.9);
+        
+        const guardGeoRight = new THREE.ExtrudeGeometry(guardShapeRight, extrudeSettings);
+        const guardRight = new THREE.Mesh(guardGeoRight, materials.guard);
+        guardRight.position.set(0.15, 0, 0.2);
+        guardRight.userData = { id: 'guard' };
+        guardGroup.add(guardRight);
+
+        rootGroup.add(guardGroup);
+        interactiveObjects['guard'] = [guardLeft, guardRight];
+
+        // 4. Stoma Açıklığı ve Alt Boşluk
+        const substomalGeo = new THREE.CylinderGeometry(0.8, 1.2, 1.0, 16);
+        const substomalMesh = new THREE.Mesh(substomalGeo, materials.substomal);
+        substomalMesh.rotation.x = Math.PI / 2;
+        substomalMesh.position.set(0, 0, -0.6);
+        substomalMesh.userData = { id: 'substomal' };
+        rootGroup.add(substomalMesh);
+        interactiveObjects['substomal'] = substomalMesh;
+
+        // --- Etkileşim ve Raycaster ---
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        let selectedObject = null;
+
+        function showInfo(id) {
+            const data = partData[id];
+            if (!data) return;
+            document.getElementById('info-title').innerText = data.name;
+            document.getElementById('info-desc').innerText = data.desc;
+            document.getElementById('info-panel').classList.add('active');
+        }
+
+        function hideInfo() {
+            document.getElementById('info-panel').classList.remove('active');
+            selectedObject = null;
+        }
+
+        document.getElementById('info-close').addEventListener('click', hideInfo);
+
+        // --- Fare / Dokunma Kontrolleri (Orbit benzeri basit yapı) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+
+        container.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        container.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+
+            rootGroup.rotation.z += deltaX * 0.005;
+            rootGroup.rotation.x += deltaY * 0.005;
+
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+
+        window.addEventListener('mouseup', () => { isDragging = false; });
+
+        // Touch support
+        container.addEventListener('touchstart', (e) => {
+            if (e.touches.length === 1) {
+                isDragging = true;
+                previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+            }
+        });
+
+        container.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const deltaX = e.touches[0].clientX - previousMousePosition.x;
+            const deltaY = e.touches[0].clientY - previousMousePosition.y;
+
+            rootGroup.rotation.z += deltaX * 0.005;
+            rootGroup.rotation.x += deltaY * 0.005;
+
+            previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        });
+
+        window.addEventListener('touchend', () => { isDragging = false; });
+
+        // Zoom (Wheel)
+        container.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            camera.position.z += e.deltaY * 0.002;
+            camera.position.z = Math.max(1.5, Math.min(6.0, camera.position.z));
+        }, { passive: false });
+
+        // Raycast Click
+        container.addEventListener('click', (e) => {
+            const rect = container.getBoundingClientRect();
+            mouse.x = ((e.clientX - rect.left) / container.clientWidth) * 2 - 1;
+            mouse.y = -((e.clientY - rect.top) / container.clientHeight) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(rootGroup.children, true);
+
+            if (intersects.length > 0) {
+                let obj = intersects[0].object;
+                if (obj.userData && obj.userData.id) {
+                    showInfo(obj.userData.id);
+                }
+            }
+        });
+
+        // --- Arayüz ve UI Kontrolleri ---
+        const sidebar = document.getElementById('sidebar');
+        document.getElementById('toggle-sidebar').addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+        });
+
+        // Parça Listesini doldur
+        const partListEl = document.getElementById('part-list');
+        for (let key in partData) {
+            const div = document.createElement('div');
+            div.className = 'part-item';
+            div.innerText = partData[key].name;
+            div.addEventListener('click', () => {
+                showInfo(key);
+                sidebar.classList.remove('open');
+            });
+            partListEl.appendChild(div);
+        }
+
+        // Görünümü Sıfırla
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            rootGroup.rotation.set(0, 0, 0);
+            camera.position.set(0, -3.5, 3.5);
+            camera.lookAt(0, 0, 0);
+            hideInfo();
+        });
+
+        // Kesit Aç/Kapat (Modeli ölçekleme ile simule et)
+        let isSectioned = false;
+        document.getElementById('btn-section').addEventListener('click', () => {
+            isSectioned = !isSectioned;
+            rootGroup.scale.y = isSectioned ? 0.6 : 1.0;
+        });
+
+        // Adları Gizle/Göster (Bilgi panelini toggle et)
+        let labelsVisible = true;
+        document.getElementById('btn-labels').addEventListener('click', () => {
+            labelsVisible = !labelsVisible;
+            if (!labelsVisible) hideInfo();
+        });
+
+        // --- Animasyon Mekanizması (Stoma Açılıp Kapanması) ---
+        function updateAnimationStep(step) {
+            currentStep = step;
+            const progress = currentStep / 3; // 0 ile 1 arası
+            
+            // Bekçi hücrelerinin X ekseninde birbirinden uzaklaşması/yaklaşması
+            guardGroup.children[0].position.x = -0.15 - (progress * 0.15);
+            guardGroup.children[1].position.x = 0.15 + (progress * 0.15);
+
+            // Bilgi panelinde adım açıklamasını göster
+            if (labelsVisible) {
+                document.getElementById('info-title').innerText = `Aşama ${currentStep + 1}: ${animSteps[currentStep].title}`;
+                document.getElementById('info-desc').innerText = animSteps[currentStep].desc;
+                document.getElementById('info-panel').classList.add('active');
+            }
+        }
+
+        document.getElementById('anim-next').addEventListener('click', () => {
+            currentStep = (currentStep + 1) % animSteps.length;
+            updateAnimationStep(currentStep);
+        });
+
+        document.getElementById('anim-prev').addEventListener('click', () => {
+            currentStep = (currentStep - 1 + animSteps.length) % animSteps.length;
+            updateAnimationStep(currentStep);
+        });
+
+        const playBtn = document.getElementById('anim-play');
+        playBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            playBtn.innerText = isPlaying ? '⏸' : '▶';
+            if (isPlaying) {
+                animTimer = setInterval(() => {
+                    currentStep = (currentStep + 1) % animSteps.length;
+                    updateAnimationStep(currentStep);
+                }, 2500);
+            } else {
+                clearInterval(animTimer);
+            }
+        });
+
+        // --- Render Döngüsü ---
+        function animate() {
+            requestAnimationFrame(animate);
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        // Responsive Boyutlandırma
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+    </script>
+</body>
+</html>
