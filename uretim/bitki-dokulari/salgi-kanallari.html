@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salgı Kanalları - 3B Biyoloji Modeli</title>
+    <style>
+        :root {
+            --bg-color: #021014;
+            --accent-color: #4fd1c5;
+            --panel-bg: rgba(2, 16, 20, 0.85);
+            --text-color: #e2e8f0;
+            --font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-family);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            height: 380px;
+            width: 100%;
+            position: relative;
+        }
+
+        #canvas-container {
+            width: 100%;
+            height: 380px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .ui-layer {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 10px;
+        }
+
+        pointer-events-auto {
+            pointer-events: auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            pointer-events: auto;
+        }
+
+        h1 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 5px;
+        }
+
+        button {
+            background: var(--panel-bg);
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            pointer-events: auto;
+        }
+
+        button:hover {
+            background: var(--accent-color);
+            color: var(--bg-color);
+        }
+
+        /* Animasyon Kontrolleri */
+        .anim-controls {
+            position: absolute;
+            bottom: 45px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 6px;
+            background: var(--panel-bg);
+            padding: 4px 8px;
+            border-radius: 20px;
+            border: 1px solid rgba(79, 209, 197, 0.3);
+            pointer-events: auto;
+            align-items: center;
+        }
+
+        .anim-controls button {
+            border: none;
+            background: transparent;
+            color: var(--text-color);
+            font-size: 0.8rem;
+            padding: 2px 6px;
+        }
+
+        .anim-controls button:hover {
+            color: var(--accent-color);
+            background: rgba(79, 209, 197, 0.1);
+        }
+
+        #step-desc {
+            font-size: 0.7rem;
+            max-width: 180px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* Bilgi Kutusu */
+        #info-box {
+            position: absolute;
+            bottom: 5px;
+            left: 10px;
+            right: 10px;
+            max-height: 90px;
+            background: var(--panel-bg);
+            border: 1px solid var(--accent-color);
+            border-radius: 6px;
+            padding: 8px;
+            display: none;
+            pointer-events: auto;
+            backdrop-filter: blur(4px);
+            z-index: 20;
+        }
+
+        #info-box h3 {
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            margin-bottom: 2px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #info-box p {
+            font-size: 0.7rem;
+            line-height: 1.2;
+            color: var(--text-color);
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            color: var(--text-color);
+            font-size: 0.9rem;
+            cursor: pointer;
+            padding: 0 4px;
+        }
+        .close-btn:hover { color: var(--accent-color); background: none; }
+
+        /* Yan Menü (Parça Listesi) */
+        #sidebar {
+            position: absolute;
+            top: 45px;
+            right: 10px;
+            width: 140px;
+            background: var(--panel-bg);
+            border: 1px solid rgba(79, 209, 197, 0.3);
+            border-radius: 6px;
+            padding: 6px;
+            display: none;
+            pointer-events: auto;
+            max-height: 200px;
+            overflow-y: auto;
+            z-index: 15;
+        }
+
+        #sidebar h4 {
+            font-size: 0.75rem;
+            color: var(--accent-color);
+            margin-bottom: 4px;
+            border-bottom: 1px solid rgba(79, 209, 197, 0.2);
+            padding-bottom: 2px;
+        }
+
+        .part-item {
+            font-size: 0.65rem;
+            padding: 3px 4px;
+            cursor: pointer;
+            border-radius: 3px;
+            margin-bottom: 2px;
+            transition: background 0.2s;
+        }
+
+        .part-item:hover {
+            background: rgba(79, 209, 197, 0.2);
+            color: var(--accent-color);
+        }
+
+        footer {
+            position: absolute;
+            bottom: 2px;
+            width: 100%;
+            text-align: center;
+            font-size: 0.55rem;
+            color: rgba(226, 232, 240, 0.5);
+            pointer-events: none;
+        }
+    </style>
+    <!-- Three.js r128 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- OrbitControls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+    <div class="ui-layer">
+        <header>
+            <h1>Salgı Kanalları</h1>
+            <div class="btn-group">
+                <button id="btn-sidebar">Parçalar</button>
+                <button id="btn-section">Kesit Aç/Kapat</button>
+                <button id="btn-reset">Sıfırla</button>
+            </div>
+        </header>
+
+        <!-- Sidebar Parça Listesi -->
+        <div id="sidebar">
+            <h4>Yapısal Bileşenler</h4>
+            <div class="part-item" data-id="epithel">Epitel Hücreler</div>
+            <div class="part-item" data-id="lumen">Kanal Lümeni</div>
+            <div class="part-item" data-id="resin">Reçine/Salgı Damlaları</div>
+            <div class="part-item" data-id="parenchyma">Çevre Parankiması</div>
+            <div class="part-item" data-id="schlerenchyma">Sklerenkima Kını</div>
+        </div>
+
+        <!-- Animasyon Kontrolleri -->
+        <div class="anim-controls">
+            <button id="btn-prev" title="Geri">⏮</button>
+            <button id="btn-play" title="Oynat/Durdur">▶</button>
+            <button id="btn-next" title="İleri">⏭</button>
+            <div id="step-desc">1. Sentez Başlangıcı</div>
+        </div>
+
+        <!-- Bilgi Kutusu -->
+        <div id="info-box">
+            <h3>
+                <span id="info-title">Başlık</span>
+                <button class="close-btn" id="info-close">✕</button>
+            </h3>
+            <p id="info-desc">Açıklama metni burada yer alacak.</p>
+        </div>
+    </div>
+
+    <footer>Temsilî model, ölçekli değil</footer>
+
+    <script>
+        // --- Veri Tabanı ve Metinler ---
+        const partData = {
+            epithel: {
+                name: "Epitel Hücreler",
+                desc: "Kanalı çevreleyen, yoğun organelli ve aktif salgı yapan canlı sekretor hücre tabakasıdır."
+            },
+            lumen: {
+                name: "Kanal Lümeni",
+                desc: "Salgıların (reçine, müsilaj, uçucu yağ) hücrelerden dışarı verilerek biriktiği merkezi boşluk."
+            },
+            resin: {
+                name: "Reçine/Salgı Damlaları",
+                desc: "Bitkiyi zararlılardan koruyan, antimikrobiyal ve yara iyileştirici viskoz organik moleküller."
+            },
+            parenchyma: {
+                name: "Çevre Parankiması",
+                desc: "Epitel hücrelerini besleyen, metabolik hammadde ve enerji (glikoz) sağlayan destek doku."
+            },
+            schlerenchyma: {
+                name: "Sklerenkima Kını",
+                desc: "Kanal yapısına mekanik direnç ve koruma sağlayan kalın duvarlı, ölü destek hücreleri kılıfı."
+            }
+        };
+
+        const animationSteps = [
+            { text: "1. Sentez: Parankimadan gelen hammaddeler epitelde işlenir.", focus: "epithel" },
+            { text: "2. Salgılama: Aktif taşımayla salgılar lümene aktarılır.", focus: "resin" },
+            { text: "3. Birikim: Salgılar lümen içinde toplanıp basınç oluşturur.", focus: "lumen" },
+            { text: "4. Koruma: Sklerenkima kını yapıyı dış etkenlerden korur.", focus: "schlerenchyma" }
+        ];
+
+        let currentStep = 0;
+        let isPlaying = false;
+        let animTimer = null;
+        let labelsVisible = true;
+        let isSectionOpen = false;
+
+        // --- Three.js Kurulumu ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x021014);
+
+        const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 1000);
+        camera.position.set(0, 0, 18);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        container.appendChild(renderer.domElement);
+
+        const controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.05;
+        controls.maxDistance = 30;
+        controls.minDistance = 5;
+
+        // --- Işıklandırma ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+        dirLight1.position.set(10, 20, 15);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x3182ce, 0.5);
+        dirLight2.position.set(-10, -10, -10);
+        scene.add(dirLight2);
+
+        const pointLight = new THREE.PointLight(0xffffff, 0.5, 50);
+        pointLight.position.set(0, 0, 5);
+        scene.add(pointLight);
+
+        // --- Model Grupları ve Materyaller ---
+        const mainGroup = new THREE.Group();
+        scene.add(mainGroup);
+
+        const materials = {
+            schlerenchyma: new THREE.MeshStandardMaterial({ color: 0x2d3748, roughness: 0.7, metalness: 0.2 }),
+            parenchyma: new THREE.MeshStandardMaterial({ color: 0x234e52, roughness: 0.6, transparent: true, opacity: 0.85 }),
+            epithel: new THREE.MeshStandardMaterial({ color: 0x319795, roughness: 0.4 }),
+            lumen: new THREE.MeshStandardMaterial({ color: 0x091e20, roughness: 0.2, side: THREE.DoubleSide }),
+            resin: new THREE.MeshStandardMaterial({ color: 0xd69e2e, roughness: 0.3, emissive: 0x744210, emissiveIntensity: 0.3 })
+        };
+
+        // Kesit görünümü için clipping plane
+        const clippingPlane = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0);
+        Object.values(materials).forEach(mat => {
+            mat.clippingPlanes = [clippingPlane];
+            mat.clipShadows = true;
+        });
+        renderer.localClippingEnabled = true;
+
+        // --- Geometri İnşa Etme (Organik ve Bilimsel Tutarlı Yapı) ---
+        
+        // 1. Sklerenkima Kını (En dış katman)
+        const schlerGeom = new THREE.CylinderGeometry(4.2, 4.2, 8, 32, 1, true);
+        const schlerMesh = new THREE.Mesh(schlerGeom, materials.schlerenchyma);
+        schlerMesh.userData = { id: 'schlerenchyma' };
+        mainGroup.add(schlerMesh);
+
+        // 2. Çevre Parankiması
+        const parenGeom = new THREE.CylinderGeometry(3.5, 3.5, 8, 32, 1, true);
+        const parenMesh = new THREE.Mesh(parenGeom, materials.parenchyma);
+        parenMesh.userData = { id: 'parenchyma' };
+        mainGroup.add(parenMesh);
+
+        // 3. Epitel Hücre Tabakası
+        const epithelGeom = new THREE.CylinderGeometry(2.2, 2.2, 8, 24, 1, true);
+        const epithelMesh = new THREE.Mesh(epithelGeom, materials.epithel);
+        epithelMesh.userData = { id: 'epithel' };
+        mainGroup.add(epithelMesh);
+
+        // 4. Kanal Lümeni (İç boşluk)
+        const lumenGeom = new THREE.CylinderGeometry(2.0, 2.0, 8, 24, 1, true);
+        const lumenMesh = new THREE.Mesh(lumenGeom, materials.lumen);
+        lumenMesh.userData = { id: 'lumen' };
+        mainGroup.add(lumenMesh);
+
+        // 5. Reçine / Salgı Damlaları (Lümen içinde hareket eden parçacıklar)
+        const resinGroup = new THREE.Group();
+        resinGroup.userData = { id: 'resin' };
+        const resinCount = 25;
+        const resinParticles = [];
+
+        for (let i = 0; i < resinCount; i++) {
+            const radius = Math.random() * 1.2;
+            const theta = Math.random() * Math.PI * 2;
+            const y = (Math.random() - 0.5) * 7.5;
+
+            const sphereGeom = new THREE.SphereGeometry(0.25 + Math.random() * 0.15, 16, 16);
+            const resinMesh = new THREE.Mesh(sphereGeom, materials.resin);
+            resinMesh.position.set(Math.cos(theta) * radius, y, Math.sin(theta) * radius);
+            
+            resinGroup.add(resinMesh);
+            resinParticles.push({
+                mesh: resinMesh,
+                baseY: y,
+                speed: 0.01 + Math.random() * 0.02,
+                angle: theta,
+                radius: radius
+            });
+        }
+        mainGroup.add(resinGroup);
+
+        // Modelin genel duruşu (yatay kanal görünümü için rotasyon)
+        mainGroup.rotation.z = Math.PI / 2;
+
+        // --- Raycaster ve Etkileşim ---
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+
+        function showInfo(id) {
+            const data = partData[id];
+            if (!data) return;
+            document.getElementById('info-title').innerText = data.name;
+            document.getElementById('info-desc').innerText = data.desc;
+            document.getElementById('info-box').style.display = 'block';
+        }
+
+        function hideInfo() {
+            document.getElementById('info-box').style.display = 'none';
+        }
+
+        window.addEventListener('click', (e) => {
+            // UI elemanlarına tıkladıysa 3B objeleri seçme
+            if (e.target.closest('#sidebar') || e.target.closest('header') || e.target.closest('.anim-controls') || e.target.closest('#info-box')) {
+                return;
+            }
+
+            mouse.x = (e.clientX / window.innerWidth) * 2 - 1;
+            mouse.y = -(e.clientY / window.innerHeight) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(mainGroup.children, true);
+
+            if (intersects.length > 0) {
+                let obj = intersects[0].object;
+                // Eğer parça resin grubunun içindeyse
+                if (obj.parent === resinGroup) {
+                    showInfo('resin');
+                    highlightPart('resin');
+                    return;
+                }
+                if (obj.userData && obj.userData.id) {
+                    showInfo(obj.userData.id);
+                    highlightPart(obj.userData.id);
+                }
+            }
+        });
+
+        function highlightPart(id) {
+            // Görsel geri bildirim efekti
+            mainGroup.children.forEach(child => {
+                if (child === resinGroup && id === 'resin') {
+                    child.children.forEach(m => {
+                        m.material.emissive.setHex(0xffffff);
+                        setTimeout(() => m.material.emissive.setHex(0x744210), 500);
+                    });
+                } else if (child.userData.id === id) {
+                    const origColor = child.material.emissive.getHex();
+                    child.material.emissive.setHex(0x4fd1c5);
+                    setTimeout(() => child.material.emissive.setHex(origColor), 500);
+                }
+            });
+        }
+
+        // --- Arayüz Olayları ---
+        document.getElementById('info-close').addEventListener('click', hideInfo);
+
+        const sidebar = document.getElementById('sidebar');
+        document.getElementById('btn-sidebar').addEventListener('click', () => {
+            sidebar.style.display = sidebar.style.display === 'block' ? 'none' : 'block';
+        });
+
+        document.querySelectorAll('.part-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const id = item.getAttribute('data-id');
+                showInfo(id);
+                highlightPart(id);
+            });
+        });
+
+        const btnSection = document.getElementById('btn-section');
+        btnSection.addEventListener('click', () => {
+            isSectionOpen = !isSectionOpen;
+            clippingPlane.constant = isSectionOpen ? 0 : -20;
+            btnSection.style.background = isSectionOpen ? 'var(--accent-color)' : 'var(--panel-bg)';
+            btnSection.style.color = isSectionOpen ? 'var(--bg-color)' : 'var(--accent-color)';
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            controls.reset();
+            camera.position.set(0, 0, 18);
+            mainGroup.rotation.set(0, 0, Math.PI / 2);
+            hideInfo();
+        });
+
+        // --- Animasyon Kontrol Mantığı ---
+        const btnPlay = document.getElementById('btn-play');
+        const stepDesc = document.getElementById('step-desc');
+
+        function updateStep(stepIndex) {
+            currentStep = stepIndex;
+            stepDesc.innerText = animationSteps[currentStep].text;
+            highlightPart(animationSteps[currentStep].focus);
+        }
+
+        document.getElementById('btn-next').addEventListener('click', () => {
+            currentStep = (currentStep + 1) % animationSteps.length;
+            updateStep(currentStep);
+        });
+
+        document.getElementById('btn-prev').addEventListener('click', () => {
+            currentStep = (currentStep - 1 + animationSteps.length) % animationSteps.length;
+            updateStep(currentStep);
+        });
+
+        btnPlay.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            btnPlay.innerText = isPlaying ? '⏸' : '▶';
+            if (isPlaying) {
+                animTimer = setInterval(() => {
+                    currentStep = (currentStep + 1) % animationSteps.length;
+                    updateStep(currentStep);
+                }, 2500);
+            } else {
+                clearInterval(animTimer);
+            }
+        });
+
+        // --- Pencere Boyutlandırma ---
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+
+        // --- Render Döngüsü ---
+        const clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            const delta = clock.getDelta();
+
+            // Reçine damlacıklarının lümen içinde hafif akış hareketi
+            resinParticles.forEach(p => {
+                p.baseY += p.speed;
+                if (p.baseY > 3.8) p.baseY = -3.8;
+                p.mesh.position.y = p.baseY;
+            });
+
+            controls.update();
+            renderer.render(scene, camera);
+        }
+
+        animate();
+    </script>
+</body>
+</html>
