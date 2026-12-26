@@ -1,0 +1,85 @@
+[[BASLIK: Kısa tanım]]
+### Kısa tanım
+Düz Endoplazmik Retikulum (İngilizce: *Smooth Endoplasmic Reticulum*), hücre içindeki {{yapi:sitoplazma}}da yer alan ve zarla çevrili kanalcık ile borucuk sisteminden oluşan temel bir {{yapi:organel}}dir. Üzerinde protein sentezinden sorumlu ribozom bulundurmadığı için mikroskop altında "düz" bir görünüm sergiler. Başlıca görevleri arasında lipit sentezi, karbonhidrat metabolizması ve hücre için toksik olan maddelerin detoksifikasyonu yer alır.
+
+Kaynaklar:
+- Molecular Biology of the Cell, Bruce Alberts vd., 2017, https://www.ncbi.nlm.nih.gov/books/NBK21054/ (Düz ER'nin genel tanımı ve yapısal özellikleri bu kaynaktan alınmıştır.)
+[[SON]]
+
+[[BASLIK: Yapısı ve bölümleri]]
+### Yapısı ve bölümleri
+Düz Endoplazmik Retikulum, hücre içi madde iletimini sağlayan ve birbirine bağlı tübüler (borucuk şeklindeki) membrandan oluşan karmaşık bir ağdır. Üzerinde ribozom taşımadığı için görünümü pürüzsüzdür ve bu özellik ona adını vermiştir. Yapısal olarak tek bir zar katmanından meydana gelir ancak bu zar, hücrenin ihtiyaçlarına göre sürekli olarak şekil değiştirebilir. Zarfın yapısında yer alan fosfolipitler, organelin akışkanlığını ve dinamik yapısını korumasını sağlar.
+
+### Karşılaştırma: Düz ER ile Kıvrımlı Granüllü ER Yapısal Farkları
+| Özellik | Düz Endoplazmik Retikulum | Granüllü Endoplazmik Retikulum |
+| :--- | :--- | :--- |
+| Yüzey Durumu | Düz, ribozomsuz | Ribozomlu, granüllü |
+| Morfoloji | Tübüler (borucuk) ağ | Yassı kesecikler (sarnıç) |
+| Temel Bölge | Hücre merkezine yakın veya dağınık | Çekirdek zarına bağlı |
+
+GORSEL: Düz ve granüllü endoplazmik retikulumun yapısı | smooth and rough endoplasmic reticulum structure
+
+Organelin en belirgin bölümü, dallanan ve kesişen tübüllerden oluşan borucuk ağıdır. Bu tübüller, hücrenin metabolik ihtiyacına göre aniden genişleyebilir veya daralabilir. Yapısındaki özel {{molekul:protein}}ler, bu borucukların şeklini ve bütünlüğünü ayakta tutar. Ayrıca bu zar sistemi, hücre iskeleti elemanlarıyla doğrudan temas kurarak organelin hücre içindeki konumunu sabitlemesine yardımcı olur.
+
+Yapısının en kritik kısımlarından biri de sitoplazma ile sürekli temas halinde olan zar yüzeyidir. Bu zar, hücre içi diğer organellerle doğrudan birleşmese de zar akışkanlığı sayesinde maddelerin transferine izin verir. İçerdiği enzim zenginliği, yapısının bölgesel olarak farklılaşmasına yol açar; örneğin karaciğer hücrelerindeki düz ER ile kas hücrelerindeki (sarkoplazmik retikulum olarak bilinir) düz ER arasında küçük yapısal özelleşme farkları bulunur.
+
+Kaynaklar:
+- OpenStax Biology 2e, OpenStax, 2018, https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells (Düz ER'nin tübüler yapısı ve zar özellikleri bu kaynaktan alınmıştır.)
+[[SON]]
+
+[[BASLIK: Görevi ve işleyişi]]
+### Görevi ve işleyişi
+Düz Endoplazmik Retikulum, hücrenin metabolik çeşitliliğini artıran pek çok hayati görevi yerine getirir. Lipit metabolizmasında merkezi bir rol oynayarak fosfolipitler ve kolesterol gibi temel hücre zarı bileşenlerini üretir. Aynı zamanda steroid hormonları sentezleyen hücrelerde (örneğin eşey bezleri ve böbrek üstü bezleri) yoğun olarak bulunur. Karaciğerde ise glikojen depolarının glikoza dönüşümünde kritik bir rol oynamaktadır.
+
+### Mekanizma: İlaç ve Toksinlerin Detoksifikasyon Süreci
+1. Hücre içine giren zararlı kimyasallar veya ilaçlar sitoplazmadan düz ER zarına ulaşır.
+2. Düz ER zarında yer alan {{molekul:sitokrom P450}} enzim ailesi bu molekülleri hedef alır.
+3. Enzimler, hidrofobik (suyu sevmeyen) zehirli maddelere hidroksil grupları ekleyerek onları daha suda çözünür hale getirir.
+4. Kimyasal olarak değiştirilen ve etkisi azaltılan toksinler hücre dışına atılmak üzere sitoplazmaya ve oradan dışarıya salınır.
+
+GORSEL: Sitokrom P450 detoksifikasyon mekanizması | cytochrome p450 detoxification mechanism
+
+Düz ER'nin bir diğer hayati işlevi de kalsiyum iyonlarının ($Ca^{2+}$) depolanmasıdır. Özellikle çizgili kas hücrelerinde {{yapi:sarkoplazmik retikulum}} adını alan bu özelleşmiş düz ER, kasılma için gereken kalsiyum iyonlarını depolar ve uyarı geldiğinde sitoplazmaya salar. Bu mekanizma olmasa kaslar gevşeyemez veya kasılamaz.
+
+Kaynaklar:
+- NCBI Bookshelf, Cooper GM., 2000, https://www.ncbi.nlm.nih.gov/books/NBK9849/ (Düz ER fonksiyonları, lipit sentezi ve kalsiyum depolama mekanizmaları bu kaynaktan alınmıştır.)
+[[SON]]
+
+[[BASLIK: Diğer yapılarla ilişkisi]]
+### Diğer yapılarla ilişkisi
+Düz Endoplazmik Retikulum, hücre içindeki diğer zar sistemleriyle dinamik bir iletişim halindedir. Granüllü ER ile fiziksel olarak süreklilik gösterir; yani granüllü ER'nin kanalları kesintiye uğramadan düz ER tübüllerine dönüşebilir. Sentezlenen lipitler, zar temas bölgeleri aracılığıyla doğrudan Golgi aygıtına veya mitokondriye aktarılabilir.
+
+Mitokondri ve peroksizom gibi organellerle kurduğu özel temas noktaları, maddelerin zar zarı transferini hızlandırır. Hücre zarı ile doğrudan birleşmez ancak vezikül (kesecik) oluşumu yoluyla zar bileşenlerinin hücre zarına taşınmasında rol oynayan öncül maddeleri hazırlar.
+
+Kaynaklar:
+- Molecular Biology of the Cell, Alberts vd., 2017, https://www.ncbi.nlm.nih.gov/books/NBK26841/ (Organeller arası zar teması ve ER etkileşimleri bu kaynaktan alınmıştır.)
+[[SON]]
+
+[[BASLIK: İlgili hastalıklar]]
+### İlgili hastalıklar
+Düz Endoplazmik Retikulum fonksiyonlarının bozulması, hücre içi stres ve metabolik dengesizlikler nedeniyle çeşitli hastalıklara yol açabilir. Bu durum genellikle ER stresi veya enzim yetmezlikleri ile ilişkilidir.
+
+### Önemli: Karaciğer Yağlanması (Non-Alkolik Yağ Karaciğeri Hastalığı)
+- Neden: Düz ER'de lipit metabolizmasını düzenleyen enzimlerin dengesinin bozulması veya aşırı kalori alımı nedeniyle trigliseritlerin düzgün işlenememesi.
+- Sonuç: Karaciğer hücrelerinde aşırı yağ birikimi meydana gelir; bu durum hücre hasarına, iltihaba ve ilerleyen aşamalarda siroza yol açabilir.
+
+### Önemli: Kalıtsal Kalsiyum Depolama Bozuklukları (Brody Hastalığı vb.)
+- Neden: Kas hücrelerinde bulunan sarkoplazmik retikulumdaki kalsiyum P-tipi ATPaz pompalarının (SERCA) genetik mutasyonlar nedeniyle çalışamaması.
+- Sonuç: Kas kasılması sonrası kalsiyumun düz ER içine geri pompalanamaması, kaslarda sertleşme, kramp ve gevşeme sorunlarına neden olur.
+
+Kaynaklar:
+- Nature Reviews Molecular Cell Biology, Ron D. & Walter P., 2007, https://www.nature.com/articles/nrm2207 (ER stresi ve metabolik hastalıklar ilişkisi bu kaynaktan alınmıştır.)
+[[SON]]
+
+[[BASLIK: Sık karıştırılan noktalar]]
+### Sık karıştırılan noktalar
+- Yanlış bilinen: Düz ER üzerinde protein sentezlenir.
+  Doğrusu: Düz ER üzerinde ribozom bulunmaz; bu nedenle protein sentezi granüllü ER'nin görevidir. Düz ER lipit ve steroid sentezler.
+- Yanlış bilinen: Düz ER, çekirdek zarı ile hiçbir bağı olmayan bağımsız bir keseciktir.
+  Doğrusu: Düz ER, granüllü ER ile fiziksel olarak kesintisiz bir devamlılık gösterir ve granüllü ER de doğrudan çekirdek zarına bağlıdır.
+- Yanlış bilinen: Kalsiyum depolamak yalnızca mitokondrinin görevidir.
+  Doğrusu: Hücre içi kalsiyumun çok büyük bir kısmı düz ER (özellikle kaslardaki sarkoplazmik retikulum) tarafından depolanır ve salınır.
+
+Kaynaklar:
+- Alberts vd., Molecular Biology of the Cell, 2017, https://www.ncbi.nlm.nih.gov/books/NBK21054/ (ER yapısal özellikleri ve kalsiyum depolama işlevi bu kaynaktan alınmıştır.)
+[[SON]]
