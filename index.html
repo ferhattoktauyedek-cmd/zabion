@@ -94,6 +94,8 @@ main{overflow-x:clip}.yp>div{position:relative;z-index:1}.yp>div:nth-child(2){z-
 .olc .fig img,.olc [data-c] img{max-height:none;min-width:0}.olc .dot{display:none}
 .ad{margin-left:8px;border:0;padding:3px 0}.ad ul{border-left:1px solid var(--l);margin-left:6px;padding-left:6px}.ad summary.on{color:var(--e)}
 #bv{max-width:760px;margin:auto;padding:12px}#bv select,#bv button{background:var(--p);color:var(--t);border:1px solid var(--l);border-radius:8px;padding:8px 10px}#bv [aria-pressed=true]{border-color:var(--e);color:var(--e)}.bv-b{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.bv-3{height:420px;background:#08131f}.bv-m{overflow:auto;max-height:60vh}.bv-w{color:var(--w)}#bv label{display:block;margin:8px 0}#bv input{width:100%}.bv-l{position:fixed;right:12px;bottom:12px;z-index:50;background:#0d1c2b;color:#4fd8e8;border:1px solid #24445c;border-radius:20px;padding:8px 14px}
+.sgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:8px;border-radius:10px}.sgs>section{grid-column:1/-1}.sgy{display:flex;flex-wrap:wrap;gap:8px}.sgy.ust-sag{justify-content:flex-end}.sgd{border:1px solid var(--l);border-radius:8px;background:var(--p);color:var(--t);padding:8px 14px;font:inherit}.sgd.kucuk{padding:4px 10px;font-size:.85em}.sgd.buyuk{padding:13px 22px;font-size:1.15em}.sgp{width:min(94vw,640px);max-height:88vh;overflow:auto;background:var(--bg);color:var(--t)}@media(min-width:700px){.sgs>section.yarim{grid-column:auto}}
+#sg{width:min(94vw,560px);max-height:88vh;overflow:auto}#sg textarea{width:100%;box-sizing:border-box}
 </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap"><style>body.doku{background:#04121f;padding:0;margin:0}body.doku header{display:none}body.doku main:not(#ana){max-width:none;padding:0;margin:0}
 .ax{display:grid;grid-template-columns:260px minmax(0,1fr);color:#e8f4ff;background:#04121f;min-height:100vh;font-size:14px}.ax.dar{grid-template-columns:60px minmax(0,1fr)}.ax.dar .ic,.ax.dar .marka{display:none}
 .ax button{background:none;border:0;color:inherit;border-radius:8px;padding:8px 10px;font:inherit;cursor:pointer}.ax aside{background:#061a2c;border-right:1px solid #12344d;padding:10px;position:sticky;top:0;height:100vh;overflow:auto;box-sizing:border-box}.ax .marka{font-size:17px;color:#22d3e6}#daralt{float:right}.ax input,.ax select{width:100%;box-sizing:border-box;background:#0a2236;color:inherit;border:1px solid #1b4a66;border-radius:10px;padding:10px;margin:8px 0}
@@ -1332,6 +1334,87 @@ const BOL_AD=['Genel Bakış','Temel Özellikler','Anatomi ve Yapı','Yaşam ve 
 #dr h2,#dr h3{color:#50D9D1}#dr input{background:#0B2925;color:#D5E4DF;border:1px solid #13CBB066;border-radius:8px;padding:8px;max-width:100%}
 #dr article{background:#0B2925;border-radius:10px;padding:12px;margin:10px 0;line-height:1.6;overflow-wrap:anywhere}#dr a{color:#50D9D1}#dr small{color:#9DB8AF}`;document.head.append(c)}
 new MutationObserver(bilgiSusle).observe(document.body,{childList:true,subtree:true});setTimeout(bilgiSusle);
+/* SİSTEMİ GELİŞTİR: siteyi yapay zekâya anlatır, öneriyi onayla sekme ve başlığa çevirir */
+(()=>{
+const yet=()=>!!(ls('duzen')&&ls('ghok')&&ls('ght'));
+let plan={bolumler:[]};
+const AMAC='Zabion, Türkçe bir dijital biyoloji müzesi: molekülden ekosisteme her ölçeği kaynaklı bilgi, gerçek görsel ve 3B modellerle anlatmak istiyoruz.';
+const temiz=v=>String(v||'').trim().slice(0,80);
+const renk=v=>/^#[0-9a-f]{6}$/i.test(v)?v:'',sec=(v,l)=>l.includes(v)?v:l[0],liste6=v=>(Array.isArray(v)?v:[]).slice(0,6);
+const altTemiz=a=>({ad:temiz(a.ad),tur:sec(a.tur,['metin','gorsel','3b']),aciklama:String(a.aciklama||'').slice(0,240),genislik:sec(a.genislik,['tam','yarim']),pencere:sec(a.pencere,['yok','acilir','ustpencere']),arkaplan:renk(a.arkaplan),
+ fotolar:liste6(a.fotolar).map(f=>temiz(f).replace(/[|#]/g,' ')).filter(Boolean),butonlar:liste6(a.butonlar).map(x=>({yazi:temiz(x.yazi),is:sec(x.is,['guncelle','3b','pencere']),yer:sec(x.yer,['ust-sag','ust-sol','alt']),renk:renk(x.renk),boyut:sec(x.boyut,['orta','kucuk','buyuk'])})).filter(x=>x.yazi)});
+const birlestir=(ust,b,t)=>{let s=plan.bolumler.find(x=>x.id===slug(ust));if(!s)plan.bolumler.push(s={id:slug(ust),ad:ust,altlar:[]});Object.assign(s,t);const i=s.altlar.findIndex(a=>slug(a.ad)===slug(b.ad)&&a.tur===b.tur);i<0?s.altlar.push(b):s.altlar[i]=b};
+const yazi=c=>{const n=parseInt(c.slice(1),16);return(n>>16)*.3+(n>>8&255)*.59+(n&255)*.11>140?'#050d16':'#ffffff'};
+const dugme=(x,i)=>`<button data-bi="${i}" class="sgd ${x.boyut}"${x.renk?` style="background:${x.renk};color:${yazi(x.renk)}"`:''}>${esc(x.yazi)}</button>`;
+/* aynı çizici hem önizlemede hem sayfada kullanılır */
+function html(b,v){return `<div class="sgs" style="${b.arkaplan?`background:${b.arkaplan};color:${yazi(b.arkaplan)}`:''}">`+b.altlar.map(a=>{
+ const bt=[...(a.butonlar||[])];
+ if(a.tur==='metin'&&!bt.some(x=>x.is==='guncelle'))bt.push({yazi:'Güncelle',is:'guncelle',yer:'ust-sag',boyut:'kucuk'});
+ if(a.tur==='3b'&&!bt.some(x=>x.is==='3b'))bt.push({yazi:'3B alanını aç',is:'3b',yer:'alt',boyut:'orta'});
+ if(a.pencere==='ustpencere'&&!bt.some(x=>x.is==='pencere'))bt.push({yazi:'Aç',is:'pencere',yer:'alt',boyut:'orta'});
+ const yer=y=>`<div class="sgy ${y}">${bt.map((x,i)=>x.yer===y?dugme(x,i):'').join('')}</div>`;
+ const ic=(v[a.ad]?pencereler(v[a.ad]):a.tur==='metin'?'<p>Henüz içerik yok.</p>':'')+(a.fotolar||[]).concat(a.tur==='gorsel'&&!a.fotolar?.length?[a.ad+' '+b.ad]:[]).map(f=>pencereler('GORSEL: '+f)).join('');
+ const govde=a.pencere==='acilir'?`<details><summary>${esc(a.ad)}: göster</summary>${ic}</details>`:a.pencere==='ustpencere'?`<dialog class="sgp"><button data-kapa>✕</button>${ic}</dialog>`:ic;
+ return `<section class="p ${a.genislik||'tam'}" data-alt="${esc(a.ad)}"${a.arkaplan?` style="background:${a.arkaplan};color:${yazi(a.arkaplan)}"`:''}>${yer('ust-sol')}${yer('ust-sag')}<h2>${esc(a.ad)}</h2><p><small>${esc(a.aciklama)}</small></p>${govde}${yer('alt')}</section>`}).join('')+'</div>'}
+const yakinda=()=>[...document.querySelectorAll('.soon,.m:has(small)')].map(e=>({e,ad:temiz((e.querySelector('strong,span')||e.firstChild)?.textContent)})).filter(x=>x.ad);
+function gorunum(){const s=getComputedStyle(document.documentElement),r=n=>s.getPropertyValue(n).trim();return `zemin ${r('--bg')} (koyu lacivert, ince ızgara ve ışıma), panel ${r('--p')}, çerçeve çizgisi ${r('--l')}, yazı ${r('--t')}, soluk yazı ${r('--m')}, vurgu ${r('--e')}, ikinci vurgu ${r('--w')}. Çerçeveler: 10px yuvarlak köşeli, 1px çizgili, yarı saydam paneller; görseller kendi çerçevesinde, kaynak bilgisiyle. Yazı tipi Source Sans 3.`}
+function komut(hedef,amac){
+ const menu=[...document.querySelectorAll('.zc span,.zd strong')].map(e=>e.textContent),bas=[...document.querySelectorAll('main h1,main h2')].map(e=>e.textContent.trim()).slice(0,25),mevcut=plan.bolumler.find(s=>s.id===slug(hedef||''));
+ return `Bir web sitesini birlikte geliştiriyoruz. Sistem kendini sana anlatıyor.
+AMACIMIZ: ${amac}
+ŞU ANKİ GÖRÜNÜM (bilgi için; bunları kullanmak zorunda değilsin): ${gorunum()}
+MENÜ: ${[...new Set(menu)].join(', ')||'-'}
+BOŞ (yakında): ${[...new Set(yakinda().map(x=>x.ad))].join(', ')||'-'}
+AÇIK SAYFADAKİ BAŞLIKLAR: ${bas.join(', ')||'-'}
+EKLENEN BÖLÜMLER: ${plan.bolumler.map(s=>s.ad).join(', ')||'-'}${mevcut?'\nBU BÖLÜMÜN ŞU ANKİ TASARIMI: '+JSON.stringify(mevcut):''}
+MOTORLARIMIZ: metin (kaynaklı, onaylı bilgi kutusu), gorsel (verdiğin arama adlarıyla fotoğrafları kendisi yükler), 3b (kendi 3B model penceremiz, güncelleme özelliğiyle).
+ŞİMDİ DOLDURULACAK YER: ${hedef||'en çok neyin eksik olduğunu sen belirle'}
+TASARIMIN HEPSİNE SEN KARAR VER: yerleşim, genişlikler, arka plan renkleri, açılır kapanır alanlar, pencereler, yüklenecek fotoğraflar, her butonun yazısı, yeri, rengi ve boyutu. Telefonda da sığmalı. Renkler #rrggbb.
+Yalnızca JSON ver: {"not":"ne anladığın ve ne beklediğin","bolumler":[{"baslik":"${hedef||'sekme adı'}","neden":"","arkaplan":"#rrggbb","altlar":[{"ad":"","tur":"metin|gorsel|3b","aciklama":"","genislik":"tam|yarim","arkaplan":"#rrggbb","pencere":"yok|acilir|ustpencere","fotolar":["aranacak fotoğraf adı"],"butonlar":[{"yazi":"","is":"guncelle|3b|pencere","yer":"ust-sol|ust-sag|alt","renk":"#rrggbb","boyut":"kucuk|orta|buyuk"}]}]}]}`}
+async function kaydet(){await yaz('bilgi','plan.json',new Blob([JSON.stringify(plan)]));BC.plan=Promise.resolve(plan)}
+function pencere(hedef){
+ if(!yet())return alert('Önce düzenlemeyi açın ve GitHub bağlantısını kurun.');
+ document.getElementById('sg')?.remove();const d=document.createElement('dialog');d.id='sg';
+ d.innerHTML=`<h3>Sistemi geliştir${hedef?': '+esc(hedef):''}</h3><label>Ne yapıyoruz, niye?<textarea data-a rows="3">${esc(ls('amac')||AMAC)}</textarea></label><p><button data-x="ai">Gemini’ye sor</button> <button data-x="kop">Komutu kopyala</button> <button data-x="kapat">Kapat</button></p><textarea data-c rows="4" placeholder="Başka yapay zekâdan gelen cevabı buraya yapıştır"></textarea><p><button data-x="oku">Cevabı incele</button></p><p role="status"></p><div></div>`;
+ document.body.append(d);d.showModal();d.onclose=()=>d.remove();
+ const q=s=>d.querySelector(s),say=t=>q('[role]').textContent=t;let oneri=[];
+ const goster=t=>{const j=JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1));oneri=[];
+  q('div').innerHTML=`<p>${esc(j.not||'')}</p>`+(j.bolumler||[]).map(b=>{const ust=hedef||temiz(b.baslik),al=(b.altlar||[]).map(altTemiz).filter(a=>ust&&a.ad),ar=renk(b.arkaplan);return `<h4>${esc(ust)}</h4><p><small>${esc(b.neden||'')}</small></p>`+al.map(a=>{oneri.push([ust,a,{arkaplan:ar}]);return `<p><label><input type="checkbox" value="${oneri.length-1}"> <b>${esc(a.ad)}</b> (${a.tur}) ${esc(a.aciklama)}</label></p>`}).join('')+`<details><summary>Tasarım önizlemesi</summary>${html({ad:ust,arkaplan:ar,altlar:al},{})}</details>`}).join('')+(oneri.length?'<button data-x="onay">Seçilenleri oluştur</button>':'');
+  say(oneri.length?'Onayladıkların oluşturulacak.':'Öneri bulunamadı.')};
+ d.onclick=async e=>{const x=e.target.dataset?.x;if(!x)return;try{
+  if(x==='kapat')return d.close();
+  set('amac',q('[data-a]').value);const k=()=>komut(hedef,q('[data-a]').value);
+  if(x==='kop'){await navigator.clipboard.writeText(k());say('Komut kopyalandı.')}
+  if(x==='ai'){if(!ls('gmn'))return say('Gemini anahtarı yok. Komutu kopyala yolunu kullan.');say('Soruluyor…');goster(await gemini([{text:k()}],say))}
+  if(x==='oku')goster(q('[data-c]').value);
+  if(x==='onay'){const s=[...d.querySelectorAll('input:checked')].map(i=>oneri[i.value]);if(!s.length)return say('Hiçbiri seçilmedi.');
+   const yedek=JSON.stringify(plan);s.forEach(x=>birlestir(...x));say('Yayımlanıyor…');try{await kaydet()}catch(err){plan=JSON.parse(yedek);throw err}
+   d.close();go('x:'+slug(s[0][0]))}
+ }catch(err){say(err.message||'Cevap okunamadı.')}}}
+async function ciz(){
+ const id=decodeURIComponent(location.hash.slice(1)).slice(2),b=plan.bolumler.find(x=>x.id===id),ana=document.querySelector('main');
+ if(!b){ana.innerHTML='<p>Bu bölüm bulunamadı.</p>';return}
+ const k='x-'+b.id,met=b.altlar.filter(a=>a.tur==='metin').map(a=>a.ad),v=await bilgiAl(k);
+ if(decodeURIComponent(location.hash.slice(1))!=='x:'+id)return;
+ ana.innerHTML=`<h1>${esc(b.ad)}</h1>`+html(b,v);
+ ana.querySelectorAll('[data-alt]').forEach(s=>{const a=b.altlar.find(x=>x.ad===s.dataset.alt),p=s.querySelector('.sgp');
+  const bt=[...(a.butonlar||[])];if(a.tur==='metin'&&!bt.some(x=>x.is==='guncelle'))bt.push({is:'guncelle'});if(a.tur==='3b'&&!bt.some(x=>x.is==='3b'))bt.push({is:'3b'});if(a.pencere==='ustpencere'&&!bt.some(x=>x.is==='pencere'))bt.push({is:'pencere'});
+  s.querySelectorAll('[data-bi]').forEach(d=>{const is=bt[d.dataset.bi].is;if(is==='guncelle'&&!yet())return d.remove();
+   d.onclick=()=>is==='guncelle'?bilgiPenceresi(k,a.ad+' ('+b.ad+')',[a.ad]):is==='3b'?simAc(k+'-'+slug(a.ad),a.ad):p?p.showModal():s.querySelector('details')?.toggleAttribute('open')});
+  s.querySelector('[data-kapa]')?.addEventListener('click',()=>p.close())});
+ if(yet()){const x=document.createElement('button');x.className='bgd';x.textContent='Eksikleri ve tasarımı yeniden sor';x.onclick=()=>pencere(b.ad);ana.append(x)}}
+const benim=()=>decodeURIComponent(location.hash.slice(1)).startsWith('x:');
+addEventListener('hashchange',e=>{if(!benim())return;e.stopImmediatePropagation();run++;STUDYO.stop();d3stop?.();d3stop=null;document.body.classList.remove('home','doku');scrollTo(0,0);ciz()},true);
+document.addEventListener('close',e=>{if(e.target.id==='bp'&&benim())ciz()},true);
+function susle(){
+ const kat=document.querySelector('.zc');
+ if(kat)for(const b of plan.bolumler)if(!kat.querySelector(`[data-x2="${b.id}"]`)){const x=document.createElement('button');x.className='zk';x.dataset.x2=b.id;x.innerHTML=`<span>${esc(b.ad)}</span>`;x.onclick=()=>go('x:'+b.id);const s=[...kat.querySelectorAll('.soon')].find(e=>slug(e.textContent.trim())===b.id);s?s.replaceWith(x):kat.append(x)}
+ for(const {e,ad} of yakinda()){const v=e.querySelector(':scope>.sgb');if(!yet()){v?.remove();continue}if(v)continue;const x=document.createElement('button');x.className='bgd sgb';x.textContent='Güncelle';x.onclick=ev=>{ev.preventDefault();ev.stopPropagation();pencere(ad)};e.append(x)}
+ const h=document.querySelector('[data-duzen]');if(h&&!h.parentNode.querySelector('.sgh')){const x=document.createElement('button');x.className='sgh';x.textContent='Sistemi geliştir';x.onclick=()=>{h.closest('dialog').close();pencere('')};h.before(x)}}
+new MutationObserver(susle).observe(document.body,{childList:true,subtree:true});
+bilgiAl('plan').then(p=>{if(p?.bolumler)plan=p;susle();if(benim()){run++;ciz()}});
+})();
+
 // OBSIDIAN CONTROL: yönetici merkezi
 const SW=`/* zb-onbellek */
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!/\\/(img|gorseller|modeller|sim)\\//.test(u.pathname))return;
