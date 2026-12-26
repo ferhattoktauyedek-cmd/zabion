@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miyelinli ve Miyelinsiz Sinir Lifleri</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: #021014;
+            color: #e2f8f8;
+            font-family: system-ui, -apple-system, sans-serif;
+            overflow: hidden;
+            width: 100%;
+            height: 380px;
+            position: relative;
+        }
+        #canvas-container {
+            width: 100%;
+            height: 380px;
+            display: block;
+        }
+        .ui-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 8px;
+        }
+        .interactive { pointer-events: auto; }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(2, 16, 20, 0.85);
+            padding: 4px 8px;
+            border-radius: 4px;
+            border: 1px solid #4fd1c5;
+        }
+        h1 { font-size: 13px; color: #4fd1c5; }
+        .btn-group { display: flex; gap: 4px; }
+        button {
+            background: #042530;
+            color: #4fd1c5;
+            border: 1px solid #4fd1c5;
+            padding: 3px 6px;
+            font-size: 11px;
+            border-radius: 3px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        button:hover { background: #4fd1c5; color: #021014; }
+        
+        /* Animasyon Kontrolleri */
+        .anim-controls {
+            position: absolute;
+            bottom: 45px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(2, 16, 20, 0.9);
+            padding: 4px 8px;
+            border-radius: 20px;
+            border: 1px solid #4fd1c5;
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            z-index: 10;
+        }
+        #step-desc {
+            font-size: 11px;
+            color: #a0aec0;
+            max-width: 250px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* Bilgi Kutusu */
+        #info-box {
+            position: absolute;
+            bottom: 25px;
+            left: 8px;
+            right: 8px;
+            max-height: 90px;
+            background: rgba(2, 16, 20, 0.95);
+            border: 1px solid #4fd1c5;
+            border-radius: 4px;
+            padding: 6px 24px 6px 8px;
+            display: none;
+            z-index: 20;
+        }
+        #info-box h3 { font-size: 12px; color: #4fd1c5; margin-bottom: 2px; }
+        #info-box p { font-size: 10px; color: #cbd5e0; line-height: 1.2; }
+        .close-btn {
+            position: absolute;
+            top: 4px; right: 4px;
+            background: none; border: none;
+            color: #4fd1c5; font-size: 12px; cursor: pointer;
+            padding: 2px;
+        }
+
+        /* Parça Listesi Çekmecesi */
+        #part-list {
+            position: absolute;
+            top: 45px; right: 8px;
+            width: 140px;
+            max-height: 200px;
+            background: rgba(2, 16, 20, 0.95);
+            border: 1px solid #4fd1c5;
+            border-radius: 4px;
+            padding: 4px;
+            overflow-y: auto;
+            display: none;
+            z-index: 20;
+        }
+        #part-list ul { list-style: none; }
+        #part-list li {
+            font-size: 10px;
+            padding: 3px 4px;
+            cursor: pointer;
+            border-bottom: 1px solid rgba(79, 209, 197, 0.2);
+        }
+        #part-list li:hover { background: rgba(79, 209, 197, 0.2); color: #4fd1c5; }
+
+        footer {
+            text-align: center;
+            font-size: 9px;
+            color: #718096;
+            background: rgba(2, 16, 20, 0.8);
+            padding: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    
+    <div class="ui-overlay">
+        <header class="interactive">
+            <h1>Miyelinli ve Miyelinsiz Lifler</h1>
+            <div class="btn-group">
+                <button id="btn-list">Parçalar</button>
+                <button id="btn-section">Kesit</button>
+                <button id="btn-reset">Sıfırla</button>
+            </div>
+        </header>
+
+        <div class="anim-controls interactive">
+            <button id="btn-prev">◀</button>
+            <button id="btn-play">Oynat</button>
+            <button id="btn-next">▶</button>
+            <div id="step-desc">İletim Karşılaştırması</div>
+        </div>
+
+        <div id="part-list" class="interactive">
+            <ul id="list-content"></ul>
+        </div>
+
+        <div id="info-box" class="interactive">
+            <button class="close-btn" id="close-info">✕</button>
+            <h3 id="info-title">Parça Adı</h3>
+            <p id="info-desc">Görev açıklaması burada yer alacaktır.</p>
+        </div>
+
+        <footer>Temsilî model, ölçekli değil</footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // --- Sahne Kurulumu ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x021014);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 0, 15);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        container.appendChild(renderer.domElement);
+
+        // --- Işıklandırma ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 0.8);
+        dirLight1.position.set(5, 5, 5);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x3182ce, 0.5);
+        dirLight2.position.set(-5, -5, -5);
+        scene.add(dirLight2);
+
+        // --- Model Grupları ve Tanımları ---
+        const masterGroup = new THREE.Group();
+        scene.add(masterGroup);
+
+        const partsData = {};
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+
+        function registerPart(mesh, name, desc) {
+            mesh.userData = { name: name, desc: desc, originalColor: mesh.material.color.getHex() };
+            partsData[name] = { mesh: mesh, desc: desc };
+        }
+
+        // 1. Miyelinli Sinir Lifi (Üst Kısım)
+        const myelinatedGroup = new THREE.Group();
+        myelinatedGroup.position.set(0, 2.2, 0);
+        masterGroup.add(myelinatedGroup);
+
+        // Akson (Miyelinli)
+        const axonGeo = new THREE.CylinderGeometry(0.3, 0.3, 10, 32);
+        axonGeo.rotateZ(Math.PI / 2);
+        const axonMat = new THREE.MeshStandardMaterial({ color: 0xff6b6b, roughness: 0.3 });
+        const myelinatedAxon = new THREE.Mesh(axonGeo, axonMat);
+        myelinatedGroup.add(myelinatedAxon);
+        registerPart(myelinatedAxon, "Akson (Miyelinli)", "Sinir impulsunu (aksiyon potansiyeli) hücre gövdesinden uzaklaştıran merkezi silindirik gövde.");
+
+        // Miyelin Kılıfları (Schwann hücrelerinin sardığı boğumlar)
+        const myelinMat = new THREE.MeshStandardMaterial({ color: 0xf6e05e, roughness: 0.2, transparent: true, opacity: 0.9 });
+        const nodes = [-3.5, -1.2, 1.1, 3.4];
+        
+        nodes.forEach((xPos, idx) => {
+            const myelinGeo = new THREE.CylinderGeometry(0.6, 0.6, 1.8, 32);
+            myelinGeo.rotateZ(Math.PI / 2);
+            const myelin = new THREE.Mesh(myelinGeo, myelinMat);
+            myelin.position.x = xPos;
+            myelinatedGroup.add(myelin);
+            if(idx === 0) registerPart(myelin, "Miyelin Kılıfı", "Schwann hücre zarının akson etrafında katlanmasıyla oluşan elektrik yalıtkan yağlı tabaka.");
+        });
+
+        // Ranvier Boğumları (Aralıklar)
+        const nodeMat = new THREE.MeshStandardMaterial({ color: 0xed8936 });
+        [-2.3, 0.0, 2.3].forEach((xPos, idx) => {
+            const nodeGeo = new THREE.CylinderGeometry(0.32, 0.32, 0.3, 16);
+            nodeGeo.rotateZ(Math.PI / 2);
+            const node = new THREE.Mesh(nodeGeo, nodeMat);
+            node.position.x = xPos;
+            myelinatedGroup.add(node);
+            if(idx === 0) registerPart(node, "Ranvier Boğumu", "Miyelin kılıfın kesintiye uğradığı, voltaj kapılı Na+ kanallarının yoğunlaştığı ve saltatorik iletimin gerçekleştiği nokta.");
+        });
+
+
+        // 2. Miyelinsiz Sinir Lifi (Alt Kısım)
+        const unmyelinatedGroup = new THREE.Group();
+        unmyelinatedGroup.position.set(0, -2.2, 0);
+        masterGroup.add(unmyelinatedGroup);
+
+        // Schwann Hücre Kütlesi ve Aksonlar
+        const schwannMat = new THREE.MeshStandardMaterial({ color: 0x4fd1c5, roughness: 0.4, transparent: true, opacity: 0.7 });
+        const schwannGeo = new THREE.CylinderGeometry(0.8, 0.8, 10, 32);
+        schwannGeo.rotateZ(Math.PI / 2);
+        const schwannMass = new THREE.Mesh(schwannGeo, schwannMat);
+        unmyelinatedGroup.add(schwannMass);
+        registerPart(schwannMass, "Schwann Hücresi (Miyelinsiz)", "Miyelinsiz liflerde birden fazla küçük aksonu saran, ancak yalıtkan katman oluşturmayan destek hücresi.");
+
+        // Gömülü Küçük Aksonlar
+        for(let i=0; i<3; i++) {
+            const smallAxonGeo = new THREE.CylinderGeometry(0.15, 0.15, 10, 16);
+            smallAxonGeo.rotateZ(Math.PI / 2);
+            const smallAxonMat = new THREE.MeshStandardMaterial({ color: 0xf56565 });
+            const smallAxon = new THREE.Mesh(smallAxonGeo, smallAxonMat);
+            
+            const angle = (i / 3) * Math.PI * 2;
+            smallAxon.position.y = Math.sin(angle) * 0.3;
+            smallAxon.position.z = Math.cos(angle) * 0.3;
+            
+            unmyelinatedGroup.add(smallAxon);
+            if(i === 0) registerPart(smallAxon, "Miyelinsiz Akson", "Yalıtımsız, Schwann hücresinin sitoplazmasında basitçe gömülü olarak ilerleyen ince sinir lifi.");
+        }
+
+
+        // --- Etkileşim ve Raycasting ---
+        let selectedMesh = null;
+
+        function highlightMesh(mesh) {
+            if (selectedMesh && selectedMesh !== mesh) {
+                selectedMesh.material.emissive.setHex(0x000000);
+            }
+            selectedMesh = mesh;
+            if (selectedMesh) {
+                selectedMesh.material.emissive.setHex(0x333333);
+                showInfo(selectedMesh.userData.name, selectedMesh.userData.desc);
+            }
+        }
+
+        function showInfo(title, desc) {
+            document.getElementById('info-title').innerText = title;
+            document.getElementById('info-desc').innerText = desc;
+            document.getElementById('info-box').style.display = 'block';
+        }
+
+        renderer.domElement.addEventListener('click', (e) => {
+            const rect = renderer.domElement.getBoundingClientRect();
+            mouse.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(masterGroup.children, true);
+
+            if (intersects.length > 0) {
+                let hit = intersects[0].object;
+                if (hit.userData && hit.userData.name) {
+                    highlightMesh(hit);
+                }
+            }
+        });
+
+        // --- UI İşlevselliği ---
+        document.getElementById('close-info').addEventListener('click', () => {
+            document.getElementById('info-box').style.display = 'none';
+            if (selectedMesh) selectedMesh.material.emissive.setHex(0x000000);
+            selectedMesh = null;
+        });
+
+        const partListEl = document.getElementById('part-list');
+        const listContentEl = document.getElementById('list-content');
+        
+        Object.keys(partsData).forEach(name => {
+            const li = document.createElement('li');
+            li.innerText = name;
+            li.onclick = () => {
+                highlightMesh(partsData[name].mesh);
+                partListEl.style.display = 'none';
+            };
+            listContentEl.appendChild(li);
+        });
+
+        document.getElementById('btn-list').onclick = () => {
+            partListEl.style.display = partListEl.style.display === 'block' ? 'none' : 'block';
+        };
+
+        let isSliced = false;
+        document.getElementById('btn-section').onclick = () => {
+            isSliced = !isSliced;
+            masterGroup.position.x = isSliced ? -0.5 : 0;
+            camera.position.x = isSliced ? 1 : 0;
+        };
+
+        document.getElementById('btn-reset').onclick = () => {
+            masterGroup.rotation.set(0, 0, 0);
+            masterGroup.position.set(0, 0, 0);
+            camera.position.set(0, 0, 15);
+            isSliced = false;
+            if (selectedMesh) selectedMesh.material.emissive.setHex(0x000000);
+            selectedMesh = null;
+            document.getElementById('info-box').style.display = 'none';
+            partListEl.style.display = 'none';
+        };
+
+        // --- Döndürme / Yakınlaştırma (Touch & Mouse) ---
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+
+        renderer.domElement.addEventListener('mousedown', (e) => { isDragging = true; previousMousePosition = { x: e.clientX, y: e.clientY }; });
+        renderer.domElement.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const deltaX = e.clientX - previousMousePosition.x;
+            const deltaY = e.clientY - previousMousePosition.y;
+            masterGroup.rotation.y += deltaX * 0.005;
+            masterGroup.rotation.x += deltaY * 0.005;
+            previousMousePosition = { x: e.clientX, y: e.clientY };
+        });
+        window.addEventListener('mouseup', () => { isDragging = false; });
+
+        renderer.domElement.addEventListener('touchstart', (e) => {
+            if(e.touches.length === 1) {
+                isDragging = true;
+                previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+            }
+        });
+        renderer.domElement.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const deltaX = e.touches[0].clientX - previousMousePosition.x;
+            const deltaY = e.touches[0].clientY - previousMousePosition.y;
+            masterGroup.rotation.y += deltaX * 0.005;
+            masterGroup.rotation.x += deltaY * 0.005;
+            previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        });
+        window.addEventListener('touchend', () => { isDragging = false; });
+
+        renderer.domElement.addEventListener('wheel', (e) => {
+            camera.position.z += e.deltaY * 0.005;
+            camera.position.z = Math.max(5, Math.min(25, camera.position.z));
+        });
+
+        // --- Mekanizma / Adım Adım Animasyon ---
+        const steps = [
+            { title: "İletim Karşılaştırması", desc: "Miyelinli lifte atlamalı (saltatorik), miyelinsiz lifte sürekli iletim." },
+            { title: "Miyelinli İletim (Hızlı)", desc: "Aksiyon potansiyeli Ranvier boğumlarından boğumlarına sıçrayarak çok yüksek hızda ilerler." },
+            { title: "Miyelinsiz İletim (Yavaş)", desc: "Aksiyon potansiyeli akson boyunca kesintisiz, dalga benzeri ve daha yavaş bir şekilde yayılır." }
+        ];
+        let currentStep = 0;
+        let isPlaying = false;
+
+        function updateStep(stepIndex) {
+            currentStep = (stepIndex + steps.length) % steps.length;
+            document.getElementById('step-desc').innerText = steps[currentStep].title + ": " + steps[currentStep].desc;
+        }
+
+        document.getElementById('btn-prev').onclick = () => updateStep(currentStep - 1);
+        document.getElementById('btn-next').onclick = () => updateStep(currentStep + 1);
+        
+        const playBtn = document.getElementById('btn-play');
+        playBtn.onclick = () => {
+            isPlaying = !isPlaying;
+            playBtn.innerText = isPlaying ? "Durdur" : "Oynat";
+        };
+
+        // Işık/parçacık simülasyonu için sayaç
+        let clock = 0;
+
+        // --- Döngü ---
+        function animate() {
+            requestAnimationFrame(animate);
+            
+            if (isPlaying) {
+                clock += 0.02;
+                if (clock > 3) {
+                    clock = 0;
+                    updateStep(currentStep + 1);
+                }
+            }
+
+            // Hafif otomatik salınım (oynatılmıyorken)
+            if (!isDragging) {
+                masterGroup.rotation.y += 0.002;
+            }
+
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        // Pencere Boyutu Ayarı
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+    </script>
+</body>
+</html>
