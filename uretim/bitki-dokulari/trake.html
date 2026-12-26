@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trake (Ksilem Borusu) 3B Modeli</title>
+    <style>
+        :root {
+            --bg-color: #021014;
+            --accent-color: #4fd1c5;
+            --text-color: #e2e8f0;
+            --panel-bg: rgba(2, 16, 20, 0.85);
+            --border-color: #234e52;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: system-ui, -apple-system, sans-serif;
+            overflow: hidden;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        #model-container {
+            width: 100%;
+            height: 380px;
+            position: relative;
+            background: radial-gradient(circle at center, #092c35 0%, #021014 100%);
+        }
+        canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+        
+        /* UI Elements */
+        .ui-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 10px;
+        }
+        .interactive { pointer-events: auto; }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--panel-bg);
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(4px);
+        }
+        h1 { font-size: 14px; color: var(--accent-color); font-weight: 600; }
+        
+        .btn-group { display: flex; gap: 6px; }
+        button {
+            background: #0d3b44;
+            color: var(--text-color);
+            border: 1px solid var(--accent-color);
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 11px;
+            transition: all 0.2s;
+        }
+        button:hover { background: var(--accent-color); color: var(--bg-color); }
+        
+        /* Mechanism Controls */
+        .mechanism-panel {
+            background: var(--panel-bg);
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            margin: 0 auto;
+            max-width: 360px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            backdrop-filter: blur(4px);
+        }
+        .mech-controls { display: flex; justify-content: center; gap: 5px; }
+        #mech-desc { font-size: 11px; text-align: center; min-height: 28px; display: flex; align-items: center; justify-content: center; color: #93c5fd; }
+
+        /* Info Box (Bottom) */
+        .info-box {
+            background: var(--panel-bg);
+            border: 1px solid var(--accent-color);
+            padding: 10px;
+            border-radius: 8px;
+            max-height: 25vh;
+            overflow-y: auto;
+            position: relative;
+            display: none;
+            backdrop-filter: blur(6px);
+            animation: slideUp 0.3s ease;
+        }
+        @keyframes slideUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        .info-title { font-size: 13px; font-weight: bold; color: var(--accent-color); margin-bottom: 3px; padding-right: 20px; }
+        .info-desc { font-size: 11px; line-height: 1.3; }
+        .close-btn {
+            position: absolute;
+            top: 8px; right: 8px;
+            background: none; border: none;
+            color: var(--text-color);
+            font-size: 14px; cursor: pointer;
+            width: 20px; height: 20px;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .close-btn:hover { color: var(--accent-color); background: rgba(255,255,255,0.05); border-radius: 50%; }
+
+        /* Part List Sidebar */
+        .sidebar {
+            position: absolute;
+            right: 10px; top: 55px;
+            background: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 8px;
+            width: 150px;
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            backdrop-filter: blur(4px);
+        }
+        .sidebar.active { display: flex; }
+        .sidebar-item {
+            font-size: 11px;
+            padding: 4px 6px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 3px;
+            cursor: pointer;
+            border-left: 3px solid var(--accent-color);
+        }
+        .sidebar-item:hover { background: rgba(79, 209, 197, 0.2); }
+
+        footer {
+            text-align: center;
+            font-size: 9px;
+            color: #64748b;
+            padding: 6px;
+            background: #01080a;
+            border-top: 1px solid #0a1f26;
+        }
+    </style>
+    <!-- Three.js r128 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+    <div id="model-container">
+        <div class="ui-overlay">
+            <header class="interactive">
+                <h1>Trake (Ksilem Borusu)</h1>
+                <div class="btn-group">
+                    <button id="btn-list">Parçalar</button>
+                    <button id="btn-section">Kesit Aç/Kapat</button>
+                    <button id="btn-reset">Sıfırla</button>
+                </div>
+            </header>
+
+            <div class="sidebar interactive" id="part-sidebar">
+                <div class="sidebar-item" data-id="secondary-wall">İkincil Çeper</div>
+                <div class="sidebar-item" data-id="perforation-plate">Delikli Plaka</div>
+                <div class="sidebar-item" data-id="pit-pairs">Geçit Çiftleri</div>
+                <div class="sidebar-item" data-id="lumen">Ölü Lümensel Boşluk</div>
+            </div>
+
+            <div class="mechanism-panel interactive">
+                <div id="mech-desc">Su ve mineral iletim mekanizmasını başlatmak için oynat tuşuna basın.</div>
+                <div class="mech-controls">
+                    <button id="mech-rev">Geri</button>
+                    <button id="mech-play">Oynat</button>
+                    <button id="mech-pause">Durdur</button>
+                    <button id="mech-fwd">İleri</button>
+                </div>
+            </div>
+
+            <div class="info-box interactive" id="info-box">
+                <button class="close-btn" id="info-close">✕</button>
+                <div class="info-title" id="info-title">Parça Adı</div>
+                <div class="info-desc" id="info-desc">Açıklama metni buraya gelecek.</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>Temsilî model, ölçekli değil</footer>
+
+    <script>
+        // --- Sabitler ve Veri Tabanı ---
+        const PART_DATA = {
+            'secondary-wall': {
+                name: 'İkincil Çeper (Ligninleşmiş)',
+                desc: 'Halkasal, sarmal ve merdivensi kalınlaşmalar gösteren, selüloz ve lignin birikimiyle sertleşmiş kalın hücre duvarıdır. Borunun su basıncı altında çökmesini engeller.'
+            },
+            'perforation-plate': {
+                name: 'Delikli Plaka (Perforasyon)',
+                desc: 'Üst üste dizilmiş trake hücreleri arasındaki uç duvarların erimesiyle oluşan açıklıklardır. Su akış direncini minimuma indirir.'
+            },
+            'pit-pairs': {
+                name: 'Geçit (Pit) Çiftleri',
+                desc: 'İkincil çeperin kalınlaşmadığı, suyun yan komşu hücrelere yatay geçiş yapmasını sağlayan ince çeperli çukurluk alanlardır.'
+            },
+            'lumen': {
+                name: 'Ölü Lümensel Boşluk',
+                desc: 'Hücre içi içeriklerin (sitoplazma ve çekirdek) ölümüyle boşalan, suyun kesintisiz bir kolon halinde yukarı taşındığı ana kanaldır.'
+            }
+        };
+
+        // --- Sahne Kurulumu ---
+        const container = document.getElementById('model-container');
+        const scene = new THREE.Scene();
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.set(0, 0, 14);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        container.appendChild(renderer.domElement);
+
+        const controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.05;
+        controls.maxPolarAngle = Math.PI - 0.1;
+        controls.minPolarAngle = 0.1;
+
+        // --- Işıklandırma ---
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 1.2);
+        dirLight1.position.set(10, 20, 15);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x3182ce, 0.8);
+        dirLight2.position.set(-10, -20, -15);
+        scene.add(dirLight2);
+
+        // --- Trake Modeli İnşası ---
+        const vesselGroup = new THREE.Group();
+        scene.add(vesselGroup);
+
+        let isSectionView = false;
+        const interactiveMeshes = [];
+
+        // 1. İkincil Çeper (Ana Boru)
+        const wallGeometry = new THREE.CylinderGeometry(1.5, 1.5, 8, 32, 16, true);
+        const wallMaterial = new THREE.MeshStandardMaterial({
+            color: 0xc27803,
+            roughness: 0.4,
+            metalness: 0.2,
+            side: THREE.DoubleSide
+        });
+        const wallMesh = new THREE.Mesh(wallGeometry, wallMaterial);
+        wallMesh.userData = { id: 'secondary-wall' };
+        interactiveMeshes.push(wallMesh);
+        vesselGroup.add(wallMesh);
+
+        // Lignin Halkaları (Sarmal kalınlaşmalar)
+        const ringsGroup = new THREE.Group();
+        const ringMat = new THREE.MeshStandardMaterial({ color: 0x8a5202, roughness: 0.3 });
+        for (let i = -3.5; i <= 3.5; i += 0.5) {
+            const torusGeo = new THREE.TorusGeometry(1.51, 0.08, 8, 32);
+            const torus = new THREE.Mesh(torusGeo, ringMat);
+            torus.rotation.x = Math.PI / 2;
+            torus.position.y = i;
+            torus.userData = { id: 'secondary-wall' };
+            ringsGroup.add(torus);
+            interactiveMeshes.push(torus);
+        }
+        vesselGroup.add(ringsGroup);
+
+        // 2. Delikli Plaka (Üst ve Alt Uçlar)
+        const plateGeo = new THREE.CylinderGeometry(1.48, 1.48, 0.1, 32);
+        const plateMat = new THREE.MeshStandardMaterial({ color: 0xd69e2e, roughness: 0.5, transparent: true, opacity: 0.9 });
+        
+        const topPlate = new THREE.Mesh(plateGeo, plateMat);
+        topPlate.position.y = 4;
+        topPlate.userData = { id: 'perforation-plate' };
+        
+        const bottomPlate = new THREE.Mesh(plateGeo, plateMat);
+        bottomPlate.position.y = -4;
+        bottomPlate.userData = { id: 'perforation-plate' };
+        
+        vesselGroup.add(topPlate, bottomPlate);
+        interactiveMeshes.push(topPlate, bottomPlate);
+
+        // Delikli plaka delikleri (Görsel detay)
+        for (let angle = 0; angle < Math.PI * 2; angle += Math.PI / 3) {
+            const holeGeo = new THREE.CylinderGeometry(0.2, 0.2, 0.15, 16);
+            const holeMat = new THREE.MeshBasicMaterial({ color: 0x021014 });
+            
+            const topHole = new THREE.Mesh(holeGeo, holeMat);
+            topHole.position.set(Math.cos(angle)*0.8, 4, Math.sin(angle)*0.8);
+            vesselGroup.add(topHole);
+
+            const botHole = new THREE.Mesh(holeGeo, holeMat);
+            botHole.position.set(Math.cos(angle)*0.8, -4, Math.sin(angle)*0.8);
+            vesselGroup.add(botHole);
+        }
+
+        // 3. Geçit Çiftleri (Yan duvarlarda çukurluklar)
+        const pitMat = new THREE.MeshStandardMaterial({ color: 0x5a3802, roughness: 0.8 });
+        const pitsGroup = new THREE.Group();
+        for (let y = -2.5; y <= 2.5; y += 1.5) {
+            for (let a = 0; a < Math.PI * 2; a += Math.PI / 2) {
+                const pitGeo = new THREE.BoxGeometry(0.1, 0.4, 0.4);
+                const pit = new THREE.Mesh(pitGeo, pitMat);
+                pit.position.set(Math.sin(a) * 1.48, y, Math.cos(a) * 1.48);
+                pit.rotation.y = -a;
+                pit.userData = { id: 'pit-pairs' };
+                pitsGroup.add(pit);
+                interactiveMeshes.push(pit);
+            }
+        }
+        vesselGroup.add(pitsGroup);
+
+        // 4. Lümensel Boşluk ve Su Molekülleri (Animasyon için)
+        const waterParticles = new THREE.Group();
+        const waterGeo = new THREE.SphereGeometry(0.12, 16, 16);
+        const waterMat = new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: 0.1, transparent: true, opacity: 0.8 });
+        
+        const particleCount = 40;
+        const particleData = [];
+        for (let i = 0; i < particleCount; i++) {
+            const mesh = new THREE.Mesh(waterGeo, waterMat);
+            mesh.userData = { id: 'lumen' };
+            const x = (Math.random() - 0.5) * 2;
+            const z = (Math.random() - 0.5) * 2;
+            const y = (Math.random() - 0.5) * 7.5;
+            mesh.position.set(x, y, z);
+            waterParticles.add(mesh);
+            interactiveMeshes.push(mesh);
+            particleData.push({ mesh, speed: 0.03 + Math.random() * 0.02 });
+        }
+        vesselGroup.add(waterParticles);
+
+        // --- Etkileşim ve Raycaster ---
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        let selectedObject = null;
+
+        const infoBox = document.getElementById('info-box');
+        const infoTitle = document.getElementById('info-title');
+        const infoDesc = document.getElementById('info-desc');
+
+        function showInfo(id) {
+            const data = PART_DATA[id];
+            if (data) {
+                infoTitle.textContent = data.name;
+                infoDesc.textContent = data.desc;
+                infoBox.style.display = 'block';
+            }
+        }
+
+        function hideInfo() {
+            infoBox.style.display = 'none';
+            selectedObject = null;
+        }
+
+        document.getElementById('info-close').addEventListener('click', hideInfo);
+
+        renderer.domElement.addEventListener('pointerdown', (event) => {
+            const rect = renderer.domElement.getBoundingClientRect();
+            mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(interactiveMeshes, true);
+
+            if (intersects.length > 0) {
+                let obj = intersects[0].object;
+                if (obj.userData && obj.userData.id) {
+                    showInfo(obj.userData.id);
+                }
+            }
+        });
+
+        // --- Arayüz Kontrolleri ---
+        const sidebar = document.getElementById('part-sidebar');
+        document.getElementById('btn-list').addEventListener('click', () => {
+            sidebar.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.sidebar-item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                const id = e.target.getAttribute('data-id');
+                showInfo(id);
+                sidebar.classList.remove('active');
+            });
+        });
+
+        // Kesit Görünümü (Yarım silindir)
+        document.getElementById('btn-section').addEventListener('click', () => {
+            isSectionView = !isSectionView;
+            if (isSectionView) {
+                wallGeometry.dispose();
+                // Yarım silindir kesiti oluştur
+                wallMesh.geometry = new THREE.CylinderGeometry(1.5, 1.5, 8, 32, 16, true, 0, Math.PI);
+            } else {
+                wallMesh.geometry = new THREE.CylinderGeometry(1.5, 1.5, 8, 32, 16, true);
+            }
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            controls.reset();
+            camera.position.set(0, 0, 14);
+            hideInfo();
+        });
+
+        // --- Mekanizmaları Animasyon Döngüsü ---
+        let mechanismState = 0; // 0: Durdu, 1: Çalışıyor
+        let animStep = 1;
+        const mechDesc = document.getElementById('mech-desc');
+
+        const stepsText = {
+            1: "1. Kök basıncı ve terleme-adezyon kuvveti ile su molekülleri trake içine çekilir.",
+            2: "2. Su molekülleri, ölü ve lümenli boşluk boyunca kesintisiz bir sütun halinde yükselir.",
+            3: "3. Ligninleşmiş ikincil çeper borunun çökmesini önler, geçitler yandaki hücrelere su aktarır.",
+            4: "4. Delikli plakalar üzerinden üstteki trake hücresine su geçişi sağlanır."
+        };
+
+        document.getElementById('mech-play').addEventListener('click', () => { mechanismState = 1; });
+        document.getElementById('mech-pause').addEventListener('click', () => { mechanismState = 0; });
+        document.getElementById('mech-fwd').addEventListener('click', () => {
+            animStep = animStep >= 4 ? 1 : animStep + 1;
+            mechDesc.textContent = stepsText[animStep];
+        });
+        document.getElementById('mech-rev').addEventListener('click', () => {
+            animStep = animStep <= 1 ? 4 : animStep - 1;
+            mechDesc.textContent = stepsText[animStep];
+        });
+
+        mechDesc.textContent = stepsText[1];
+
+        // --- Render Döngüsü ---
+        const clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            const delta = clock.getDelta();
+
+            // Su akış animasyonu
+            if (mechanismState === 1) {
+                particleData.forEach(p => {
+                    p.mesh.position.y += p.speed;
+                    if (p.mesh.position.y > 4) {
+                        p.mesh.position.y = -4;
+                    }
+                });
+                
+                // Otomatik adım değiştirme hissi
+                if (Math.random() < 0.01) {
+                    animStep = (animStep % 4) + 1;
+                    mechDesc.textContent = stepsText[animStep];
+                }
+            }
+
+            controls.update();
+            renderer.render(scene, camera);
+        }
+
+        animate();
+
+        // --- Ekran Boyutu Uyumlandırma ---
+        window.addEventListener('resize', () => {
+            camera.aspect = container.clientWidth / container.clientHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(container.clientWidth, container.clientHeight);
+        });
+    </script>
+</body>
+</html>
