@@ -2636,7 +2636,7 @@ async function duzenle(L){
 }
 const durum=t=>{serit.textContent=(t||oku('zb-kafa',[]).length+' doğrulanmış bilgi')+sunucu};
 async function tur(){
- if(!al('gmn')||calisiyor||mesgul)return;calisiyor=true;
+ if(!al('gmn')||calisiyor||mesgul||Date.now()-Number(localStorage.getItem('zb-tur-son'))<3600000)return;localStorage.setItem('zb-tur-son',Date.now());calisiyor=true;
  try{
   let K=oku('zb-konular',[]);
   if(!K.length){const eski=oku('zb-bitti',[]);K=(await gemini(`Yapay zeka ajanı nasıl öğrenir ve nasıl gelişir konusunda 100 farklı alt konu ver. İngilizce Vikipedi'de aranacak kısa başlıklar olsun. Şunları verme: ${eski.slice(-300).join(', ')}. Yalnızca JSON: {"konular":[""]}`)).konular.slice(0,100);koy('zb-konular',JSON.stringify(K))}
@@ -2907,8 +2907,9 @@ async function tur(){
  await depo('readwrite',o=>{L.forEach(x=>o.put({k:String(x.k),o:String(x.o).slice(0,300)}))});
  return L.length}
 async function bak(){
- if(!al('zb-topla')||calisiyor||Date.now()<sonraki||document.hidden)return;
- calisiyor=true;sonraki=Date.now()+60000;
+ if(!al('zb-topla')||calisiyor||Date.now()<sonraki||document.hidden||Date.now()-Number(localStorage.getItem('zb-topla-son'))<3600000)return;
+  localStorage.setItem('zb-topla-son',Date.now());
+ calisiyor=true;sonraki=Date.now()+3600000;
  try{const n=await tur();durum='Son tur: '+n+' konu. Toplam: '+await depo('readonly',o=>o.count())}
  catch(e){sonraki=Date.now()+600000;durum=e.message+'. 10 dakika bekliyorum.'}
  calisiyor=false;ciz()}
