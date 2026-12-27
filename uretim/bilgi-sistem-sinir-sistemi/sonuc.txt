@@ -1,0 +1,117 @@
+[[BASLIK: Genel Bakış]]
+
+### Sinir Sistemine Giriş
+Sinir sistemi, vücudumuzun iç ve dış ortamdan gelen uyarıları algılamasını, bu uyarıları işlemesini ve uygun bir yanıt oluşturmasını sağlayan en karmaşık kontrol ağlarından biridir. Canlıların çevreye uyum sağlayabilmesi ve homeostazi olarak bilinen iç dengeyi koruyabilmesi bu sistemin kusursuz çalışmasına bağlıdır. Örneğin sıcak bir sobaya dokunduğumuzda oluşan acı hissi ve elimizi hızla çekmemiz, sinir sisteminin anlık veri işleme ve tepki verme yeteneğinin en somut göstergesidir. Bu sistem, temel olarak milyarlarca özelleşmiş hücreden meydana gelir ve vücudun tüm organlarıyla iletişim kurar.
+
+### Yapısal ve İşlevsel Temeller
+Sinir sisteminin yapısal ve işlevsel temel birimi, uyarıları iletme yeteneğine sahip olan {{yapi:nöron, sinir hücresi}} adı verilen hücrelerdir. Nöronlar, aldıkları elektriksel ve kimyasal sinyalleri vücudun diğer bölgelerine taşıma görevi üstlenir. Nöronların yanı sıra sistemde, onlara destek olan, besleyen ve yalıtan {{yati:glia hücresi, nöroglia}} adı verilen yardımcı hücreler de yoğun olarak bulunur. Örneğin beyindeki glial hücreler, nöronların etrafındaki mikro çevreyi düzenleyerek sinirsel iletinin verimli ve kesintisiz gerçekleşmesini sağlar.
+GORSEL: Nöronun temel kısımları ve glial hücreler | neuron anatomy and glial cells diagram
+
+### Önemli: Anatomik ve İşlevsel Bölünme
+Sinir sistemi, incelenmesini kolaylaştırmak amacıyla anatomik olarak Merkezî Sinir Sistemi (MSS) ve Çevresel Sinir Sistemi (ÇSS) şeklinde iki ana gruba ayrılır. Merkezî sinir sistemi beyin ve omurilikten oluşurken, çevresel sinir sistemi vücudun geri kalanındaki sinir ağlarını kapsar. Fonksiyonel olarak ise somatik sinir sistemi (istemli hareketler) ve otonom sinir sistemi (istem dışı organ kontrolü) olarak alt dallara ayrılır.
+
+### Karşılaştırma: MSS ve ÇSS
+| Özellik | Merkezî Sinir Sistemi (MSS) | Çevresel Sinir Sistemi (ÇSS) |
+| :--- | :--- | :--- |
+| **Temel Organlar** | Beyin ve omurilik | Sinirler ve ganglionlar |
+| **Görevi** | Bilgiyi işlemek ve kararlar almak | Bilgiyi MSS'ye ve organlara taşımak |
+| **Koruma** | Kemik (kafatası ve omurga) ve meninges | Doğrudan kemik koruması yoktur |
+
+### Fark: Hücresel Yenilenme Yeteneği
+Vücuttaki çoğu doku düzenli olarak hücre bölünmesiyle kendini yenileyebilirken, yetişkin insan beynindeki olgun nöronların büyük kısmı bölünme yeteneğini (mitotik durdurma) kaybetmiştir. Bu durum, sinir sisteminde meydana gelen kalıcı hasarların onarılmasını oldukça güç veya imkansız hale getirir.
+
+Kaynaklar:
+- OpenStax Anatomy and Physiology, OpenStax / Rice University, 2023, https://openstax.org/details/books/anatomy-and-physiology-2e (Sinir sisteminin genel organizasyonu, MSS ve ÇSS ayrımları buradan alınmıştır).
+- Molecular Biology of the Cell, Bruce Alberts et al., 6th Edition, Garland Science, 2014, https://www.ncbi.nlm.nih.gov/books/NBK21054/ (Nöron yapısı ve hücresel temeller bu kaynaktan doğrulandı).
+
+[[SON]]
+
+[[BASLIK: Anatomi]]
+
+### Merkezî Sinir Sisteminin Yapısı
+Merkezî Sinir Sistemi (MSS), vücudun yönetim merkezi olup {{yapi:beyin, encephalon}} ve omurilikten (medulla spinalis) meydana gelir. Beyin, düşünme, öğrenme, hafıza ve duyusal bilgilerin işlenmesi gibi üst düzey zihinsel faaliyetleri yönetir. Omurilik ise beyin ile çevresel sinir sistemi arasındaki ana iletim yolunu oluşturur ve refleks yaylarının merkezi olarak görev yapar. Örneğin diz kapağına vurulduğunda bacağın ani olarak öne fırlaması omurilik düzeyinde gerçekleşen istemsiz bir yanıttır.
+
+### Çevresel Sinir Sisteminin Yapısı
+Çevresel Sinir Sistemi (ÇSS), merkezî sinir sistemini vücudun kaslarına, bezlerine ve duyu organlarına bağlayan karmaşık bir sinir ağıdır. Bu sistem, beyinden çıkan 12 çift kraniyal sinir (kranial sinirler) ve omurilikten çıkan 31 çift spinal sinir (omurilik sinirleri) olmak üzere iki ana bileşenden oluşur. Örneğin koklama duyusunu taşıyan kranial sinirler doğrudan beyne bağlanırken, koldaki kasları hareket ettiren sinirler spinal sinirler aracılığıyla taşınır.
+GORSEL: İnsan sinir sistemi anatomik şeması | human nervous system anatomy diagram
+
+### Önemli: Koruyucu Zar Sistemleri (Meninges)
+Merkezî sinir sistemi, dış etkenlerden korunmak için kafatası ve omurga kemikleriyle çevrilidir. Bu kemiklerin hemen altında {{yapi:meninges, beyin ve omurilik zar sistemi}} adı verilen üç katmanlı zar sistemi bulunur. Bu zarlar dıştan içe doğru sert zar (dura mater), örümceksi zar (araknoidea mater) ve incedir zar (pia mater) olarak adlandırılır. Bu katmanlar arasında dolaşan {{yapi:BOS, beyin-omurilik sıvısı (cerebrospinal fluid)}} beyini mekanik darbelere karşı yastıklayarak korur.
+
+### Karşılaştırma: Beyin ve Omurilikte Madde Dağılımı
+| Özellik | Beyin (Serebrum bölgesi) | Omurilik |
+| :--- | :--- | :--- |
+| **Ak Madde Konumu** | İç kısımda yer alır | Dış kısımda yer alır |
+| **Boz Madde Konumu** | Dış kısımda (korteks) yer alır | İç kısımda "kelebek" şeklinde yer alır |
+| **Temel İşlevi** | Algı, bilinç, öğrenme ve komuta | Refleks yönetimi ve iletim köprüsü |
+
+### Fark: Otonom Sistemin İkili Yapısı
+Otonom sinir sistemi, diğer sinir sistemlerinden farklı olarak iç organları zıt çalışan iki sistemle kontrol eder: {{yapi:sempatik sinir sistemi, fight-or-flight sistemi}} ve {{yapi:parasempatik sinir sistemi, rest-and-digest sistemi}}. Sempatik sistem korku veya heyecan durumunda kalp atışını hızlandırırken, parasempatik sistem sakinlik anında sindirimi hızlandırıp kalp atışını yavaşlatarak dengeyi sağlar.
+
+Kaynaklar:
+- Neuroscience, Dale Purves et al., 6th Edition, Sinauer Associates / Oxford University Press, 2018, https://www.ncbi.nlm.nih.gov/books/NBK10799/ (Meninges zarları, BOS ve omurilik anatomisi buradan incelenmiştir).
+- Gray's Anatomy for Students, Richard L. Drake et al., 4th Edition, Elsevier, 2019 (Kraniyal ve spinal sinirlerin anatomik dağılımı doğrulandı).
+
+[[SON]]
+
+[[BASLIK: Fizyoloji]]
+
+### Membran Potansiyeli ve İyon Kanalları
+Sinir hücreleri, uyarılabilirlik özelliğine sahip hücrelerdir ve dinlenme durumundayken zarın iç yüzeyi negatif, dış yüzeyi pozitif bir elektriksel yüke sahiptir. Bu duruma {{yapi:dinirim potansiyeli, resting membrane potential}} denir ve genellikle -70 milivolt civarındadır. Hücre zarındaki {{molekul:sodyum-potasyum pompası, Na+/K+-ATPaz enzimi}} aktif taşıma yaparak bu elektriksel dengenin korunmasını sağlar. Örneğin hücre dışındaki sodyum ($Na^+$) iyonları yoğun tutulurken, hücre içine potasyum ($K^+$) iyonları pompalanarak potansiyel fark sürekli hazırda tutulur.
+
+### Sinaptik İleti ve Nörotransmitterler
+Nöronlar birbirleriyle doğrudan temas etmezler; aralarında {{yapi:sinaps, iki nöron arasındaki boşluk}} adı verilen küçük boşluklar bulunur. Bir nörondan diğerine geçiş, {{molekul:nörotransmitter, sinirsel iletici kimyasal molekül}} adı verilen kimyasal maddeler aracılığıyla gerçekleşir. Örneğin {{molekul:asetilkolin, ilk keşfedilen nörotransmitter}}, kas hücrelerinin uyarılmasında kritik bir rol oynar. Bu kimyasallar sinaptik boşluğa salgılanarak karşı hücrenin reseptörlerine bağlanır ve elektriksel sinyali devam ettirir.
+GORSEL: Kimyasal sinaps ve nörotransmitter salınımı | chemical synapse neurotransmitter release diagram
+
+### Önemli: Aksiyon Potansiyeli Oluşumu
+Uyarı alan bir nöronun zar potansiyelinin aniden tersine dönmesine ve elektrik sinyali üretmesine {{yapi:aksiyon potansiyeli, sinirsel impuls}} denir. Bu süreç, eşik değerin üzerindeki uyarılarla tetiklenir ve sodyum kanallarının açılmasıyla başlar.
+
+### Mekanizma: Aksiyon Potansiyeli Aşamaları
+1. **Depolarizasyon:** Voltaj kapılı sodyum kanalları hızla açılır, $Na^+$ iyonları hücre içine akın eder ve zarın içi pozitif yüklenir.
+2. **Repolarizasyon:** Sodyum kanalları kapanır, potasyum ($K^+$) kanalları açılır ve $K^+$ dışarı çıkarak hücreyi tekrar negatif yüke kavuşturur.
+3. **Hiperpolarizasyon:** Potasyum kanalları yavaş kapandığı için zar bir süre dinlenme potansiyelinin de altına düşer.
+4. **Yeniden Dengeleme:** Sodyum-potasyum pompası çalışarak iyonları eski yerlerine taşır ve hücreyi yeni bir uyarıya hazır hale getirir.
+
+### Karşılaştırma: Miyelinli ve Miyelinsiz İleti
+| Özellik | Miyelinli Akson | Miyelinsiz Akson |
+| :--- | :--- | :--- |
+| **İleti Türü** | Atlamalı (saltatör) ileti | Kesintisiz (çizgisel) iletim |
+| **İletim Hızı** | Çok hızlı (saniyede 120 metreye kadar) | Oldukça yavaş (saniyede 0.5-2 metre) |
+| **Enerji Tüketimi** | Daha az enerji harcar (iyon değişimi az) | Daha çok enerji harcar |
+
+### Fark: Elektriksel ve Kimyasal Sinapslar
+Çoğu sinaps kimyasal yolla çalışırken, bazı özel dokularda {{yapi:elektriksel sinaps, gap junction köprüsü}} bulunur. Bu tür sinapslarda hücreler birbirine çok yakın (koneksin proteinleriyle) bağlıdır ve sinyaller kimyasal aracıya gerek kalmadan doğrudan, ışıktan hızlı bir şekilde iki hücre arasında akar.
+
+Kaynaklar:
+- Principles of Neural Science, Eric R. Kandel et al., 5th Edition, McGraw-Hill, 2013 (Aksiyon potansiyeli aşamaları ve membran fizyolojisi buradan alınmıştır).
+- NCBI Bookshelf - Neurotransmission, Purves et al., 2018, https://www.ncbi.nlm.nih.gov/books/NBK11124/ (Sinaptik ileti ve nörotransmitter mekanizmaları doğrulandı).
+
+[[SON]]
+
+[[BASLIK: Bağlantılar]]
+
+### Endokrin ve Sinir Sistemi Etkileşimi
+Sinir sistemi, vücudun iç dengesini sağlamak için endokrin (hormonal) sistemle sürekli ve sıkı bir iş birliği içinde çalışır. Bu iş birliğinin merkezi, beyinde bulunan ve hem sinirsel sinyalleri alan hem de hormon üreten {{yapi:hipotalamus, beyin altı yönetim merkezi}} bölgesidir. Örneğin stres anında sempatik sinir sistemi anlık tepki verirken, hipotalamus böbrek üstü bezlerini uyararak kana kortizol ve adrenalin salgılatır; böylece vücut uzun süreli bir direnç durumuna geçer.
+
+### Kas Hareketi ve Motor Kontrol
+Sinir sistemi ile kas sistemi arasındaki bağlantı, iskelet kaslarının bilinçli ya da istemsiz olarak hareket etmesini sağlar. Omurilikten ya da beyin korteksinden yola çıkan motor nöronlar, kas lifleriyle özel bir kavşak olan {{yapi:nöromusküler kavşak, motor uç plak}} bölgesinde birleşir. Örneğin elinizle bir kalem tutarken beyin motor korteksi kaslara milimetrik sinyaller gönderir ve bu sayede parmak kaslarınız eş zamanlı olarak kasılıp gevşer.
+GORSEL: Nöromusküler kavşak ve kas kasılması bağlantısı | neuromuscular junction diagram
+
+### Önemli: Nörodejeneratif Bozukluklar
+Sinir sistemindeki hücreler arasındaki iletişim veya hücresel yapılar bozulduğunda ciddi sağlık sorunları ortaya çıkabilir. Örneğin {{hastalik:Alzheimer hastalığı, beyin dokusunda protein birikimiyle giden demans}}, nöronlar arasında biriken anormal proteinler nedeniyle bellek kaybına yol açar. Benzer şekilde, {{hastalik:Parkinson hastalığı, dopamin üreten nöronların kaybı}}, beyinde dopamin üreten hücrelerin ölmesi sonucu kas titremelerine ve hareket bozukluklarına neden olur.
+
+### Karşılaştırma: Sinirsel ve Hormonal İletim
+| Özellik | Sinirsel İleti | Hormonal İleti |
+| :--- | :--- | :--- |
+| **Taşıyıcı Araç** | Nöronlar ve elektriksel impulslar | Kan dolaşımı (hormonlar) |
+| **Hız** | Çok hızlı (milisaniyeler içinde) | Yavaş (saniyeler veya dakikalar sürebilir) |
+| **Etki Süresi** | Kısa süreli ve anlık | Uzun süreli ve kalıcı |
+
+### Fark: Refleks Yayları ve Bilinçli Tepkiler
+Normal durumlarda uyarılar beyne gider, işlenir ve bilinçli bir yanıt oluşturulur. Ancak {{yapi:refleks yayı, omurilik yönetimli otomatik devre}}, beyne bile gitmeden omurilik düzeyinde ani yanıt oluşturarak vücudu korur. Örneğin elinizi yakan bir cisme dokunduğunuzda, acı sinyali beyne varıp "canım yandı" demeden çok önce omurilik kasları uyararak elinizi çektirir; beyin bu olayı ancak elinizi çektikten sonra algılar.
+
+Kaynaklar:
+- Guyton and Hall Textbook of Medical Physiology, John E. Hall, 14th Edition, Elsevier, 2020 (Endokrin-sinir sistemi etkileşimi ve nöromusküler kavşak fizyolojisi buradan alınmıştır).
+- World Health Organization (WHO) - Neurological Disorders Fact Sheet, 2022, https://www.who.int/news-room/fact-sheets/detail/neurological-disorders (Alzheimer ve Parkinson gibi nörodejeneratif hastalıklar doğrulandı).
+
+[[SON]]
