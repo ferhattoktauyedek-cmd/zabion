@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>HIV-1 3B Biyolojik Modeli ve Mekanizması</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+        body, html {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #021014;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #e2e8f0;
+        }
+        #app {
+            display: flex;
+            flex-direction: column;
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+        }
+        header {
+            height: 50px;
+            background: #021014;
+            border-bottom: 1px solid #1e293b;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 16px;
+            z-index: 10;
+        }
+        h1 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #4fd1c5;
+            letter-spacing: 0.5px;
+        }
+        .header-btns {
+            display: flex;
+            gap: 8px;
+        }
+        .btn {
+            background: #0f172a;
+            border: 1px solid #334155;
+            color: #e2e8f0;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 40px;
+        }
+        .btn:hover, .btn.active {
+            background: #1e293b;
+            border-color: #4fd1c5;
+            color: #4fd1c5;
+        }
+        #canvas-container {
+            flex: 1;
+            width: 100%;
+            position: relative;
+            touch-action: none;
+            min-height: 380px;
+        }
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+        .disclaimer {
+            position: absolute;
+            bottom: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 11px;
+            color: #64748b;
+            pointer-events: none;
+            background: rgba(2, 16, 20, 0.7);
+            padding: 2px 8px;
+            border-radius: 4px;
+            z-index: 5;
+            white-space: nowrap;
+        }
+        /* Panels & Menus */
+        #sidebar {
+            position: absolute;
+            top: 50px;
+            right: 0;
+            width: 280px;
+            height: calc(100% - 50px - 60px);
+            background: rgba(2, 16, 20, 0.95);
+            border-left: 1px solid #1e293b;
+            transition: transform 0.3s ease;
+            transform: translateX(100%);
+            z-index: 20;
+            display: flex;
+            flex-direction: column;
+        }
+        #sidebar.open {
+            transform: translateX(0);
+        }
+        .sidebar-header {
+            padding: 12px 16px;
+            border-bottom: 1px solid #1e293b;
+            font-size: 14px;
+            font-weight: 600;
+            color: #4fd1c5;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .part-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 8px;
+        }
+        .part-item {
+            padding: 10px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 13px;
+            margin-bottom: 4px;
+            transition: background 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .part-item:hover, .part-item.selected {
+            background: #1e293b;
+            color: #4fd1c5;
+        }
+        /* Bottom Toolbar & Mechanism */
+        #toolbar {
+            height: 60px;
+            background: #021014;
+            border-top: 1px solid #1e293b;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 16px;
+            z-index: 10;
+            gap: 8px;
+        }
+        .mech-controls {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        /* Info Box */
+        #info-box {
+            position: absolute;
+            bottom: 70px;
+            left: 16px;
+            right: 16px;
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(15, 23, 42, 0.95);
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 12px 16px;
+            z-index: 25;
+            display: none;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            max-height: 25vh;
+            overflow-y: auto;
+        }
+        #info-box.active {
+            display: block;
+            animation: fadeIn 0.2s ease;
+        }
+        .info-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #4fd1c5;
+            margin-bottom: 4px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .info-desc {
+            font-size: 12px;
+            color: #cbd5e1;
+            line-height: 1.4;
+        }
+        .close-btn {
+            background: none;
+            border: none;
+            color: #94a3b8;
+            font-size: 16px;
+            cursor: pointer;
+            padding: 4px;
+        }
+        .close-btn:hover {
+            color: #fff;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 14px; }
+            .btn { padding: 6px 10px; font-size: 12px; }
+            #sidebar { width: 100%; }
+        }
+    </style>
+    <!-- Three.js ve OrbitControls -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>HIV-1 Biyolojik Modeli</h1>
+            <div class="header-btns">
+                <button class="btn" id="btn-labels" title="Etiketleri Gizle/Göster">Etiketler</button>
+                <button class="btn" id="btn-section" title="Kesit Aç/Kapat">Kesit</button>
+                <button class="btn" id="btn-reset" title="Görünümü Sıfırla">Sıfırla</button>
+                <button class="btn" id="btn-menu" title="Parça Listesi">Menü</button>
+            </div>
+        </header>
+
+        <div id="canvas-container">
+            <div class="disclaimer">Temsilî model, ölçekli değil</div>
+        </div>
+
+        <div id="info-box">
+            <div class="info-title">
+                <span id="info-name">Parça Adı</span>
+                <button class="close-btn" id="info-close">✕</button>
+            </div>
+            <div class="info-desc" id="info-desc">Açıklama metni buraya gelecek.</div>
+        </div>
+
+        <div id="sidebar">
+            <div class="sidebar-header">
+                <span>HIV-1 Yapısal Parçaları</span>
+                <button class="close-btn" id="sidebar-close">✕</button>
+            </div>
+            <div class="part-list" id="part-list">
+                <!-- JavaScript ile doldurulacak -->
+            </div>
+        </div>
+
+        <div id="toolbar">
+            <div class="mech-controls">
+                <button class="btn" id="mech-play">Oynat</button>
+                <button class="btn" id="mech-prev">Geri</button>
+                <button class="btn" id="mech-next">İleri</button>
+            </div>
+            <div id="mech-step-desc" style="font-size: 12px; color: #94a3b8; text-align: right; flex: 1; padding-left: 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                Mekanizma: Hücreye Tutunma
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- Sabitler ve Veriler ---
+        const PARTS_DATA = [
+            { id: 'gp120', name: 'gp120 (Yüzey Glikoproteini)', desc: 'Konak hücre üzerindeki CD4 reseptörlerine ve koreseptörlere bağlanarak enfeksiyon sürecini başlatır.', color: 0x38bdf8 },
+            { id: 'gp41', name: 'gp41 (Transmembran Proteini)', desc: 'Viral zar ile konak hücre zarlarının füzyonunu (kaynaşmasını) sağlar.', color: 0x0ea5e9 },
+            { id: 'matrix', name: 'Matriks (p17)', desc: 'Viral zarın hemen altında yer alır, virüs yapısına dayanıklılık kazandırır.', color: 0x64748b },
+            { id: 'capsid', name: 'Kapsid (p24)', desc: 'Konik yapılı protein kabuk; viral genetik materyali ve enzimleri korur.', color: 0xf43f5e },
+            { id: 'rna', name: 'Viral RNA', desc: 'Virüsün iki iplikçikli genetik bilgisini ve ters transkriptaz enzimlerini taşır.', color: 0xa855f7 },
+            { id: 'enzyme', name: 'Enzimler (Reverz Transkriptaz / İntegraz)', desc: 'Viral RNA’nın DNA’ya çevrilmesini ve konak genomuna entegre edilmesini sağlar.', color: 0xeab308 }
+        ];
+
+        const MECHANISM_STEPS = [
+            { title: "1. Hücreye Tutunma (Bağlanma)", desc: "gp120 spike proteinleri, konak T lenfosit hücresinin yüzeyindeki CD4 reseptörüne ve CCR4/CXCR4 koreseptörlerine özel olarak bağlanır." },
+            { title: "2. Zar Kaynaşması (Füzyon)", desc: "gp41 proteini konçformasyonel değişim geçirerek viral zar ile hücre zarını birbirine yaklaştırır ve kaynaklaştırır." },
+            { title: "3. Soyulma ve İçeri Giriş", desc: "Kapsid (p24) yapısı sitoplazmaya girer ve açılırmış gibi parçalanarak viral RNA ve enzimleri serbest bırakır." },
+            { title: "4. Ters Transkripsiyon", desc: "Reverz transkriptaz enzimi, tek iplikçikli viral RNA'yı çift iplikçikli DNA'ya dönüştürür." },
+            { title: "5. Entegrasyon ve Çoğalma", desc: "Viral DNA, integraz yardımıyla çekirdeğe girer ve konak DNA'sına entegre olarak yeni virüsler üretir." }
+        ];
+
+        // --- Three.js Kurulumu ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x021014);
+
+        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: "high-performance" });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.outputEncoding = THREE.sRGBEncoding;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.2;
+        container.appendChild(renderer.domElement);
+
+        const controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.05;
+        controls.enablePan = false;
+        controls.minDistance = 5;
+        controls.maxDistance = 35;
+
+        // Işıklandırma
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 1.2);
+        dirLight1.position.set(10, 20, 15);
+        scene.add(dirLight1);
+
+        const dirLight2 = new THREE.DirectionalLight(0x38bdf8, 0.8);
+        dirLight2.position.set(-10, -10, -15);
+        scene.add(dirLight2);
+
+        const pointLight = new THREE.PointLight(0xffffff, 1, 50);
+        pointLight.position.set(0, 0, 0);
+        scene.add(pointLight);
+
+        // --- Model Grupları ve Parçaları ---
+        const hivGroup = new THREE.Group();
+        scene.add(hivGroup);
+
+        const partMeshes = {};
+        let isSectionCut = false;
+        let labelsVisible = true;
+        let selectedPartId = null;
+
+        // Malzeme Oluşturucu (Kesit efekti için clipIntersection destekli veya standart)
+        function createMaterial(color, opacity = 1.0, wireframe = false) {
+            return new THREE.MeshStandardMaterial({
+                color: color,
+                roughness: 0.3,
+                metalness: 0.2,
+                transparent: opacity < 1.0,
+                opacity: opacity,
+                wireframe: wireframe,
+                side: THREE.DoubleSide,
+                clippingPlanes: []
+            });
+        }
+
+        const clippingPlane = new THREE.Plane(new THREE.Vector3(1, 0, 0), 0);
+        renderer.localClippingEnabled = true;
+
+        // 1. Viral Zar (Lipid Çift Katmanı) - SphereGeometry
+        const membraneGeo = new THREE.SphereGeometry(3.5, 64, 64);
+        const membraneMat = createMaterial(0x0ea5e9, 0.25);
+        const membraneMesh = new THREE.Mesh(membraneGeo, membraneMat);
+        membraneMesh.userData = { id: 'membrane', name: 'Viral Zar', desc: 'Konak hücre zarından türetilmiş lipid çift katmanlı yapı.' };
+        hivGroup.add(membraneMesh);
+
+        // 2. Spike Proteinleri (gp120 & gp41) - Çeşitli tüplerle gerçekçi form
+        const spikeGroup = new THREE.Group();
+        const spikeGeo = new THREE.CylinderGeometry(0.08, 0.04, 1.2, 8);
+        const headGeo = new THREE.SphereGeometry(0.18, 12, 12);
+        
+        // Rastgele ancak homojen spike dağılımı
+        const spikeCount = 72;
+        const radius = 3.5;
+        for (let i = 0; i < spikeCount; i++) {
+            const phi = Math.acos(-1 + (2 * i) / spikeCount);
+            const theta = Math.sqrt(spikeCount * Math.PI) * phi;
+
+            const x = radius * Math.cos(theta) * Math.sin(phi);
+            const y = radius * Math.sin(theta) * Math.sin(phi);
+            const z = radius * Math.cos(phi);
+
+            const spikeSubGroup = new THREE.Group();
+            
+            // gp41 gövde
+            const stem = new THREE.Mesh(spikeGeo, createMaterial(PARTS_DATA[1].color));
+            stem.position.set(0, 0.6, 0);
+            spikeSubGroup.add(stem);
+
+            // gp120 başlık
+            const head = new THREE.Mesh(headGeo, createMaterial(PARTS_DATA[0].color));
+            head.position.set(0, 1.2, 0);
+            spikeSubGroup.add(head);
+
+            spikeSubGroup.position.set(x, y, z);
+            spikeSubGroup.lookAt(0, 0, 0);
+            spikeSubGroup.rotateX(Math.PI / 2);
+
+            spikeSubGroup.userData = { id: 'gp120', name: PARTS_DATA[0].name, desc: PARTS_DATA[0].desc };
+            spikeGroup.add(spikeSubGroup);
+        }
+        hivGroup.add(spikeGroup);
+        partMeshes['gp120'] = spikeGroup;
+
+        // 3. Matriks (p17) - Zarın hemen altı
+        const matrixGeo = new THREE.SphereGeometry(3.2, 32, 32);
+        const matrixMat = createMaterial(PARTS_DATA[2].color, 0.5);
+        const matrixMesh = new THREE.Mesh(matrixGeo, matrixMat);
+        matrixMesh.userData = { id: 'matrix', name: PARTS_DATA[2].name, desc: PARTS_DATA[2].desc };
+        hivGroup.add(matrixMesh);
+        partMeshes['matrix'] = matrixMesh;
+
+        // 4. Kapsid (p24) - Konik Yapı (LatheGeometry kullanılarak)
+        const points = [];
+        for (let i = 0; i <= 20; i++) {
+            const t = i / 20;
+            const y = (t - 0.5) * 3.0;
+            const r = (1.1 - t * 0.7) * (1 + Math.sin(t * Math.PI * 2) * 0.05);
+            points.push(new THREE.Vector2(Math.max(0.1, r), y));
+        }
+        const capsidGeo = new THREE.LatheGeometry(points, 32);
+        const capsidMat = createMaterial(PARTS_DATA[3].color, 0.9);
+        const capsidMesh = new THREE.Mesh(capsidGeo, capsidMat);
+        capsidMesh.rotation.z = Math.PI / 6;
+        capsidMesh.userData = { id: 'capsid', name: PARTS_DATA[3].name, desc: PARTS_DATA[3].desc };
+        hivGroup.add(capsidMesh);
+        partMeshes['capsid'] = capsidMesh;
+
+        // 5. Viral RNA - TubeGeometry ile kıvrık sarmal yapı
+        class CustomSinCurve extends THREE.Curve {
+            constructor(scale = 1) {
+                super();
+                this.scale = scale;
+            }
+            getPoint(t, optionalTarget = new THREE.Vector3()) {
+                const tx = Math.sin(t * Math.PI * 4) * 0.6;
+                const ty = (t - 0.5) * 1.8;
+                const tz = Math.cos(t * Math.PI * 4) * 0.6;
+                return optionalTarget.set(tx, ty, tz).multiplyScalar(this.scale);
+            }
+        }
+        const rnaPath = new CustomSinCurve(0.8);
+        const rnaGeo = new THREE.TubeGeometry(rnaPath, 64, 0.08, 8, false);
+        
+        const rnaGroup = new THREE.Group();
+        const rna1 = new THREE.Mesh(rnaGeo, createMaterial(PARTS_DATA[4].color));
+        const rna2 = new THREE.Mesh(rnaGeo, createMaterial(PARTS_DATA[4].color));
+        rna2.rotation.y = Math.PI;
+        rnaGroup.add(rna1);
+        rnaGroup.add(rna2);
+        
+        // 6. Enzimler - Küçük kürecikler
+        const enzymeGeo = new THREE.SphereGeometry(0.12, 16, 16);
+        const enzymeMat = createMaterial(PARTS_DATA[5].color);
+        for(let i=0; i<4; i++) {
+            const enzyme = new THREE.Mesh(enzymeGeo, enzymeMat);
+            enzyme.position.set((Math.random()-0.5)*0.8, (Math.random()-0.5)*1.2, (Math.random()-0.5)*0.8);
+            rnaGroup.add(enzyme);
+        }
+
+        rnaGroup.userData = { id: 'rna', name: PARTS_DATA[4].name, desc: PARTS_DATA[4].desc };
+        hivGroup.add(rnaGroup);
+        partMeshes['rna'] = rnaGroup;
+        partMeshes['enzyme'] = rnaGroup;
+
+        // --- Model Konumlandırma ve Otomatik Ölçekleme ---
+        function fitCameraToModel() {
+            const box = new THREE.Box3().setFromObject(hivGroup);
+            const center = box.getCenter(new THREE.Vector3());
+            const size = box.getSize(new THREE.Vector3());
+
+            // Modeli merkeze taşı
+            hivGroup.position.sub(center);
+
+            const maxDim = Math.max(size.x, size.y, size.z);
+            const fov = camera.fov * (Math.PI / 180);
+            let cameraZ = Math.abs(maxDim / 2 / Math.tan(fov / 2)) * 2.2;
+
+            camera.position.set(0, 0, cameraZ);
+            controls.target.set(0, 0, 0);
+            controls.maxDistance = cameraZ * 3;
+            controls.minDistance = cameraZ * 0.4;
+            controls.update();
+        }
+
+        fitCameraToModel();
+        window.addEventListener('resize', () => {
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height);
+        });
+
+        // --- UI & Etkileşim ---
+        const infoBox = document.getElementById('info-box');
+        const infoName = document.getElementById('info-name');
+        const infoDesc = document.getElementById('info-desc');
+        const infoClose = document.getElementById('info-close');
+        const sidebar = document.getElementById('sidebar');
+        const partListContainer = document.getElementById('part-list');
+
+        // Parça Listesini Doldur
+        PARTS_DATA.forEach(part => {
+            const item = document.createElement('div');
+            item.className = 'part-item';
+            item.innerHTML = `<span>${part.name}</span>`;
+            item.addEventListener('click', () => selectPart(part.id));
+            partListContainer.appendChild(item);
+        });
+
+        function showInfo(name, desc) {
+            infoName.textContent = name;
+            infoDesc.textContent = desc;
+            infoBox.classList.add('active');
+        }
+
+        function hideInfo() {
+            infoBox.classList.remove('active');
+            selectedPartId = null;
+            resetHighlight();
+        }
+
+        function selectPart(id) {
+            selectedPartId = id;
+            const partData = PARTS_DATA.find(p => p.id === id) || { name: 'Bilinmeyen', desc: '' };
+            showInfo(partData.name, partData.desc);
+            
+            // Vurgulama efekti
+            highlightPart(id);
+        }
+
+        function highlightPart(id) {
+            hivGroup.traverse((child) => {
+                if (child.isMesh && child.material) {
+                    if (!child.userData.originalColor) {
+                        child.userData.originalColor = child.material.color.getHex();
+                        child.userData.originalOpacity = child.material.opacity;
+                    }
+                    if (child.userData.id === id || (id === 'rna' && (child.parent === rnaGroup))) {
+                        child.material.emissive = new THREE.Color(0x4fd1c5);
+                        child.material.emissiveIntensity = 0.5;
+                    } else {
+                        child.material.emissive = new THREE.Color(0x000000);
+                        child.material.opacity = 0.2;
+                    }
+                }
+            });
+        }
+
+        function resetHighlight() {
+            hivGroup.traverse((child) => {
+                if (child.isMesh && child.material && child.userData.originalColor !== undefined) {
+                    child.material.color.setHex(child.userData.originalColor);
+                    child.material.opacity = child.userData.originalOpacity;
+                    child.material.emissive = new THREE.Color(0x000000);
+                }
+            });
+        }
+
+        // Raycaster (Tıklama ile Parça Seçimi)
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+
+        renderer.domElement.addEventListener('pointerdown', (event) => {
+            const rect = renderer.domElement.getBoundingClientRect();
+            mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(hivGroup.children, true);
+
+            if (intersects.length > 0) {
+                let obj = intersects[0].object;
+                while (obj && !obj.userData.id && obj.parent) {
+                    obj = obj.parent;
+                }
+                if (obj && obj.userData.id) {
+                    selectPart(obj.userData.id);
+                }
+            }
+        });
+
+        // --- Düğme İşlevleri ---
+        infoClose.addEventListener('click', hideInfo);
+        
+        document.getElementById('btn-menu').addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+        });
+        document.getElementById('sidebar-close').addEventListener('click', () => {
+            sidebar.classList.remove('open');
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            fitCameraToModel();
+            hideInfo();
+            if (isSectionCut) toggleSection();
+        });
+
+        document.getElementById('btn-labels').addEventListener('click', (e) => {
+            labelsVisible = !labelsVisible;
+            e.target.classList.toggle('active', !labelsVisible);
+            spikeGroup.visible = labelsVisible; // Temsilî etiket yerine spike toggle
+        });
+
+        function toggleSection() {
+            isSectionCut = !isSectionCut;
+            document.getElementById('btn-section').classList.toggle('active', isSectionCut);
+            if (isSectionCut) {
+                clippingPlane.constant = 0;
+                renderer.localClippingEnabled = true;
+                hivGroup.traverse(child => {
+                    if (child.isMesh && child.material) {
+                        child.material.clippingPlanes = [clippingPlane];
+                    }
+                });
+            } else {
+                hivGroup.traverse(child => {
+                    if (child.isMesh && child.material) {
+                        child.material.clippingPlanes = [];
+                    }
+                });
+            }
+        }
+        document.getElementById('btn-section').addEventListener('click', toggleSection);
+
+        // --- Mekanizma Animasyon Döngüsü ---
+        let currentStep = 0;
+        let isPlaying = false;
+        let animTimer = 0;
+        const stepDescEl = document.getElementById('mech-step-desc');
+
+        function updateMechanismStep(stepIndex) {
+            currentStep = stepIndex;
+            if (currentStep >= MECHANISM_STEPS.length) currentStep = 0;
+            if (currentStep < 0) currentStep = MECHANISM_STEPS.length - 1;
+
+            const step = MECHANISM_STEPS[currentStep];
+            stepDescEl.textContent = step.title + ": " + step.desc;
+
+            // Adıma göre görsel animasyon (Örn: Kapsid hareketi veya zar açılması)
+            if (currentStep === 0) {
+                capsidMesh.position.set(0, 0, 0);
+                hivGroup.rotation.set(0, 0, 0);
+            } else if (currentStep === 1) {
+                hivGroup.rotation.y = Math.PI / 4;
+            } else if (currentStep === 2) {
+                capsidMesh.position.x = 0.5; // Soyulma simülasyonu
+            } else if (currentStep === 3) {
+                rnaGroup.rotation.z = Math.PI / 4;
+            } else if (currentStep === 4) {
+                rnaGroup.scale.set(1.2, 1.2, 1.2);
+            }
+        }
+
+        document.getElementById('mech-next').addEventListener('click', () => updateMechanismStep(currentStep + 1));
+        document.getElementById('mech-prev').addEventListener('click', () => updateMechanismStep(currentStep - 1));
+        
+        const playBtn = document.getElementById('mech-play');
+        playBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            playBtn.textContent = isPlaying ? "Durdur" : "Oynat";
+            playBtn.classList.toggle('active', isPlaying);
+        });
+
+        // --- Ana Render Döngüsü ---
+        const clock = new THREE.Clock();
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            const delta = clock.getDelta();
+            
+            // Otomatik hafif döndürme (oynatılmıyorken veya mekanizma boşken)
+            if (!isPlaying) {
+                hivGroup.rotation.y += delta * 0.1;
+            } else {
+                animTimer += delta;
+                if (animTimer > 3) {
+                    animTimer = 0;
+                    updateMechanismStep(currentStep + 1);
+                }
+            }
+
+            controls.update();
+            renderer.render(scene, camera);
+        }
+
+        updateMechanismStep(0);
+        animate();
+    </script>
+</body>
+</html>
