@@ -3257,4 +3257,58 @@ window.zbSirketEk=k=>{
 };
 })();
 </script>
+<script>
+(()=>{
+const al=k=>{try{return localStorage.getItem(k)||''}catch(e){return''}},koy=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},oku=(k,d)=>{try{return JSON.parse(al(k))||d}catch(e){return d}};
+const el=(t,o={},p)=>{const e=Object.assign(document.createElement(t),o);p?.append(e);return e};
+const getir=async u=>{const r=await fetch(u,{signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('Bağlantı hatası '+r.status);return r.json()};
+const dugme=(t,p,f)=>el('button',{type:'button',textContent:t,onclick:f},p);
+function kalp(a){
+ el('p',{textContent:'Yetişkin kadın kalbi. Parmağınla döndür, iki parmakla yaklaş.'},a);
+ const durum=el('p',{textContent:'Model yükleniyor…'},a);
+ if(!document.getElementById('zmv'))el('script',{id:'zmv',type:'module',src:'https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js',onerror:()=>durum.textContent='Görüntüleyici yüklenemedi.'},document.head);
+ const m=el('model-viewer',{},a);for(const[k,v]of[['camera-controls',''],['touch-action','none'],['alt','3B kalp modeli'],['src','https://ccf-ontology.hubmapconsortium.org/objects/v1.2/VH_F_Heart.glb']])m.setAttribute(k,v);m.style.cssText='width:100%;height:55vh';
+ m.addEventListener('load',()=>durum.textContent='Hazır.');m.addEventListener('error',()=>durum.textContent='Model indirilemedi. Aşağıdan GLB dosyası seçebilirsin.');
+ el('input',{type:'file',accept:'.glb',onchange:e=>{const f=e.target.files[0];if(f)m.src=URL.createObjectURL(f)}},a);
+ el('p',{textContent:'Model: HuBMAP Human Reference Atlas (Visible Human verisi), K. Browne ve ark., CC BY 4.0.'},a)}
+function canli(a){
+ const q=el('input',{placeholder:'Bilimsel ad: Amanita muscaria'},a),s=el('div');
+ dugme('Ara',a,async()=>{s.textContent='Aranıyor…';try{
+  const m=await getir('https://api.gbif.org/v1/species/match?name='+encodeURIComponent(q.value.trim()));if(!m.usageKey||m.matchType==='NONE')return s.textContent='Bulunamadı. Bilimsel adı dene.';
+  s.textContent='';el('h3',{textContent:m.scientificName},s);
+  el('p',{textContent:['kingdom','phylum','class','order','family','genus','species'].map(k=>m[k]).filter(Boolean).join(' › ')},s);
+  const h=el('div',{style:'position:relative;max-width:360px'},s);el('img',{src:'https://tile.gbif.org/3857/omt/0/0/0@1x.png?style=gbif-dark',alt:'Dünya haritası',style:'width:100%;display:block'},h);
+  el('img',{src:'https://api.gbif.org/v2/map/occurrence/density/0/0/0@1x.png?style=classic.point&taxonKey='+m.usageKey,alt:'Gözlem noktaları',style:'position:absolute;inset:0;width:100%'},h);
+  const o=await getir('https://api.gbif.org/v1/occurrence/search?mediaType=StillImage&limit=8&taxonKey='+m.usageKey);
+  for(const r of o.results){const x=r.media?.find(y=>y.identifier?.startsWith('https://'));if(!x||!x.license)continue;const f=el('figure',{},s);el('img',{src:x.identifier,alt:m.scientificName,loading:'lazy',style:'max-width:100%'},f);el('figcaption',{textContent:(x.rightsHolder||x.creator||'Sahibi belirtilmemiş')+' · '+x.license},f)}
+  el('a',{textContent:'Kaynak: GBIF',href:'https://www.gbif.org/species/'+m.usageKey,target:'_blank',rel:'noopener',style:'color:#4ff0b4'},s)
+ }catch(e){s.textContent=e.message}});a.append(s)}
+const konular=()=>new Promise(ok=>{const r=indexedDB.open('zabion-buyume',1);r.onupgradeneeded=()=>r.result.createObjectStore('d',{keyPath:'ad'});r.onerror=()=>ok([]);r.onsuccess=()=>{const q=r.result.transaction('d').objectStore('d').getAll();q.onsuccess=()=>{ok(q.result);r.result.close()};q.onerror=()=>ok([])}});
+async function tekrar(a){
+ const S=(await konular()).filter(x=>x.durum==='hazır').flatMap(x=>(x.sorular||[]).map(q=>({...q,konu:x.ad,kaynak:x.kaynak}))),D=oku('zb-tekrar',{}),bugun=Math.floor(Date.now()/864e5);
+ const L=S.filter(x=>{const d=D[x.s];return!d||(!d.sil&&d.g<=bugun)}).slice(0,20);
+ const sor=()=>{a.textContent='';const x=L.shift();if(!x)return el('p',{textContent:S.length?'Bugünkü tekrar bitti.':'Soru yok. Önce 🌿 Büyüme’de konu hazırlanmalı.'},a);
+  el('p',{textContent:x.konu+' · kalan '+L.length},a);el('h3',{textContent:x.s},a);
+  const g=dugme('Cevabı göster',a,()=>{g.remove();el('p',{textContent:x.c},a);el('a',{textContent:'Kaynaktan kontrol et',href:x.kaynak,target:'_blank',rel:'noopener',style:'color:#4ff0b4;display:block'},a);
+   const yaz=v=>{D[x.s]=v;koy('zb-tekrar',JSON.stringify(D));sor()},k=D[x.s]?.k||0;
+   dugme('Bildim',a,()=>{const n=Math.min(k+1,5);yaz({k:n,g:bugun+[1,3,7,16,35][n-1]})});dugme('Bilemedim',a,()=>{L.push(x);yaz({k:0,g:bugun})});dugme('Soru hatalı, kaldır',a,()=>yaz({sil:1}))})};
+ sor()}
+function cevrimdisi(a){
+ el('p',{textContent:'Siteyi bir kez açtıktan sonra internet yokken de açılmasını sağlar. İnternet varken her zaman güncel sürüm gelir.'},a);const d=el('p');
+ dugme('Çevrimdışını kur',a,async()=>{try{d.textContent='Kuruluyor…';
+  const kok=location.pathname.replace(/[^/]*$/,'');let v=await fetch(kok+'sw.js',{cache:'no-store'});
+  if(!v.ok){const t=al('ght').replace(/"/g,'').trim();if(!t)throw Error('GitHub anahtarı kayıtlı değil.');
+   const sw="self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;e.respondWith(fetch(r).then(c=>{if(c.ok){const k=c.clone();e.waitUntil(caches.open('zabion-1').then(o=>o.put(r,k)))}return c}).catch(()=>caches.match(r).then(c=>c||Response.error())))});";
+   const depo=location.pathname.split('/').filter(p=>p&&!p.endsWith('.html'))[0]||location.hostname;
+   const w=await fetch('https://api.github.com/repos/'+location.hostname.split('.')[0]+'/'+depo+'/contents/sw.js',{method:'PUT',headers:{Authorization:'Bearer '+t},body:JSON.stringify({message:'Cevrimdisi destek',content:btoa(sw)})});
+   if(!w.ok)throw Error('GitHub '+w.status);return d.textContent='Dosya yüklendi. 2 dakika sonra bu düğmeye bir daha bas.'}
+  await navigator.serviceWorker.register(kok+'sw.js');d.textContent='Kuruldu. Sayfayı bir kez yenile.'}catch(e){d.textContent=e.message}});a.append(d)}
+function ac(){
+ document.getElementById('zkf')?.remove();const d=el('dialog',{id:'zkf'},document.body);d.style.cssText='width:94vw;max-width:700px;max-height:90vh;overflow:auto;background:#06181a;color:#dff;border:1px solid #4ff0b4;border-radius:14px';
+ const n=el('div',{},d),a=el('div',{},d);
+ for(const[t,f]of[['❤️ 3B Kalp',kalp],['🍄 Canlılar',canli],['🔁 Tekrar',tekrar],['📴 Çevrimdışı',cevrimdisi]])dugme(t,n,()=>{const k=el('div');a.replaceChildren(k);f(k)});
+ dugme('Kapat',n,()=>d.close());d.onclose=()=>d.remove();d.showModal();n.firstChild.click()}
+const n=document.querySelector('header nav');if(n)el('a',{href:'#',textContent:'✨ Keşfet',onclick:e=>{e.preventDefault();e.stopPropagation();ac()}},n);
+})();
+</script>
 </body></html>
