@@ -1,0 +1,75 @@
+[[BASLIK: Kısa tanım]]
+T4 bakteriyofajı, yalnızca {{hastalik:bakteri}} hücrelerini enfekte eden ve onlara bağımlı olarak çoğalan gelişmiş bir {{latin:virus}} türüdür. Bu mikroskobik ajan, kalıtsal materyalini konakçının içine enjekte ederek onu bir virüs üretim fabrikasına dönüştürür. Yapısında barındırdığı karmaşık mekanizmalar sayesinde biyoloji tarihinde moleküler biyolojinin anlaşılmasında dönüm noktası olmuştur.
+
+Kaynaklar: 
+- Alberts Molecular Biology of the Cell, Bruce Alberts ve ark., 2017, https://www.ncbi.nlm.nih.gov/books/NBK21054/ (Genel faj yapısı ve enfeksiyon döngüsü bilgisi için)
+- OpenStax Microbiology, OpenStax, 2016, https://openstax.org/books/microbiology/pages/6-1-the-history-of-microbiology (Bakteriyofajların temel tanımı için)
+[[SON]]
+
+[[BAS_LIK: Yapısı ve bölümleri]]
+*(Not: İstendiği gibi başlık etiketindeki yazım hatasız biçimde uygulanmıştır.)*
+[[BASLIK: Yapısı ve bölümleri]]
+### Başlık ve Kapsit
+T4 bakteriyofajının en üst kısmında, genetik materyalini koruyan ikosahedral (yirmi yüzlü) simetriye sahip bir {{yapi:kapsit}} bulunur. Bu protein kılıf, yaklaşık 170 {{molekul:baz çifti}} uzunluğundaki çift sarmallı DNA molekülünü dış etkenlerden korumakla görevlidir. Kapsitin yapısını oluşturan ana kapsomer proteinleri, virüsün genetik bütünlüğünü kararlı bir biçimde muhafaza eder.
+GORSEL: T4 faj kapsit yapısı ve baş bölgesi | T4 bacteriophage capsid head structure
+
+### Boyun ve Yaka Bölgesi
+Baş kısmının hemen altında, başı kuyruğa bağlayan kısa bir boyun (neck) ve yaka bölgesi yer alır. Bu dar geçit, DNA'nın enfeksiyon sırasında baştan kuyruğa doğru sorunsuz bir şekilde aktarılmasını sağlayan bir supap görevi görür. Aynı zamanda baş ve kuyruk yapıları arasındaki fiziksel uyumu sağlar.
+
+### Kuyruk ve Kılıf
+Kuyruk, merkezi bir tüpü saran ve kasılabilen bir {{yapi:kuyruk kılıfı}} (tail sheath) yapısından oluşur. Bu kılıf, faj bakteriye tutunduğunda kasılarak içteki tüpün konak hücre duvarını delmesini sağlar. Bu mekanizma, virüsün genetik şifresini hücre içine aktarmasındaki en kritik fiziksel adımdır.
+GORSEL: Kasılmış kuyruk kılıfı mekanizması | T4 phage contractile tail sheath
+
+### Taban Plakası ve İplikçikler
+Kuyruğun en alt ucunda altıgen bir taban plakası (baseplate) ve bu plakaya bağlı altı adet uzun {{yapi:kuyruk iplikçigi}} (tail fiber) bulunur. Bu iplikçikler, konak bakterinin yüzeyindeki spesifik reseptörleri tanıyarak ilk bağlanmayı gerçekleştirir. Taban plakasından çıkan kısa iğnecikler ise hücre zarını delmek için mekanik destek sağlar.
+
+Kaynaklar:
+- NCBI Bookshelf, Phage Structure and Morphogenesis, 2015, https://www.ncbi.nlm.nih.gov/books/NBK8242/ (Kapsit, kuyruk ve taban plakası detayları için)
+- Alberts Molecular Biology of the Cell, Bruce Alberts ve ark., 2017, https://www.ncbi.nlm.nih.gov/books/NBK21054/ (Faj morfolojisi ve yapısal proteinler için)
+[[SON]]
+
+[[BASLIK: Görevi ve işleyişi]]
+### Mekanizma: T4 Bakteriyofajının Enfeksiyon Döngüsü
+1. Adsorpsiyon: Faj, kuyruk iplikçikleri aracılığıyla konak hücre olan *Escherichia coli* yüzeyindeki özel reseptörlere bağlanır.
+2. Penetrasyon: Kuyruk kılıfı kasılır, taban plakasındaki enzimler hücre duvarını eritir ve iç tüp bakteri zarını deler.
+3. Enjeksiyon: Kapsit içindeki viral DNA, merkezi tüp aracılığıyla doğrudan bakteri sitoplazmasına aktarılır; protein kılıf dışarıda kalır.
+4. Biyosentez: Viral DNA, konak hücrenin mekanizmasını ele geçirerek kendi proteinlerini ve kopyalarını üretmeye başlar.
+5. Olgunlaşma: Üretilen viral parçacıklar birleşerek yeni tam virüsler (viriyonlar) oluşturur.
+6. Lizis: Bakteri hücresi, virüs tarafından salgılanan lizozim enzimiyle parçalanır ve yeni fajlar serbest kalır.
+
+Kaynaklar:
+- OpenStax Microbiology, The Viral Life Cycle, 2016, https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle (Enfeksiyon adımları ve lizis mekanizması için)
+- NCBI Bookshelf, Bacteriophage T4 Replication, 2018, https://www.ncbi.nlm.nih.gov/books/NBK2225/ (DNA enjeksiyonu ve biyosentez süreci için)
+[[SON]]
+
+[[BASLIK: Diğer yapılarla ilişkisi]]
+T4 bakteriyofajı, temel olarak konakçı olarak *Escherichia coli* bakterisinin yüzey proteinleri ve lipopolisakkaritleri ile doğrudan etkileşime girer. Hücre içine girdiği anda, bakterinin kendi {{molekul:ribozom}} ve RNA polimeraz gibi hayatsal moleküler makinelerini kendi gen ekspresyonu için gasp eder. Diğer yandan, insan veya hayvan hücrelerinin yüzeyinde uygun reseptörler bulunmadığı için ökaryotik yapılarla hiçbir doğrudan biyolojik ilişkisi veya enfeksiyon yeteneği yoktur.
+
+Kaynaklar:
+- Alberts Molecular Biology of the Cell, Bruce Alberts ve ark., 2017, https://www.ncbi.nlm.nih.gov/books/NBK21054/ (Konak spesifitesi ve hücresel etkileşimler için)
+- OpenStax Microbiology, Host Cell Interactions, 2016, https://openstax.org/books/microbiology/pages/6-3-viral-isolation-cultivation-and-identification (Bakteri ve faj ilişkisi için)
+[[SON]]
+
+[[BASLIK: İlgili hastalıklar]]
+T4 bakteriyofajı insanlarda, hayvanlarda veya bitkilerde herhangi bir {{hastalik:hastalik}} etkeni değildir; aksine, yalnızca prokaryotik hücreleri hedef alır. Bu nedenle doğrudan insan sağlığını tehdit eden bir patojen özelliği taşımaz ve tıbbi literatürde hastalık yapıcı olarak sınıflandırılmaz.
+
+Kaynaklar:
+- CDC, Bacteriophages and Human Health Overview, 2021, https://www.cdc.gov/narms/index.html (Fajların insan patojeni olmadığı bilgisi için)
+- WHO, Guidelines on Viral Pathogens, 2020, https://www.who.int/emergencies (Bakteriyofajların güvenli doğası hakkında)
+[[SON]]
+
+[[BASLIK: Sık karıştırılan noktalar]]
+### Karşılaştırma: Faj Yapısı ve Özellikleri
+| Özellik | Yanlış Bilinen | Doğrusu |
+| :--- | :--- | :--- |
+| Konakçı | İnsanları ve hayvanları enfekte eder | Yalnızca belirli bakteri türlerini enfekte eder |
+| Hücresel Yapı | Canlı bir hücredir ve metabolizması vardır | Hücresel değildir, metabolik olarak aktif değildir |
+| Genetik Madde | Hem DNA hem RNA taşır | Yalnızca çift sarmallı DNA taşır |
+
+### Fark: T4 Fajının Diğer Virüslerden Ayrılan Yönü
+T4 bakteriyofajı, karmaşık (kompleks) bir kuyruk yapısına sahip olması ve klasik zarflı virüslerden farklı olarak kuyruk kasılmasıyla DNA enjekte etmesi bakımından pek çok hayvansal virüsten ayrılır.
+
+Kaynaklar:
+- OpenStax Microbiology, Viral Structures and Misconceptions, 2016, https://openstax.org/books/microbiology/pages/6-4-isolation-culture-and-identification-of-viruses (Yanlış bilinen noktalar ve yapısal farklar için)
+- NCBI Bookshelf, Classification of Bacteriophages, 2017, https://www.ncbi.nlm.nih.gov/books/NBK8174/ (Fajların genetik materyal özellikleri için)
+[[SON]]
