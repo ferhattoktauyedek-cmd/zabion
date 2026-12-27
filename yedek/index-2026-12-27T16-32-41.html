@@ -477,14 +477,17 @@ function model3(box,n){
  d3stop=()=>{on=false;r.dispose();r.forceContextLoss()};
  return {'+':()=>d=Math.max(4,d-1),'−':()=>d=Math.min(16,d+1),'⟲':()=>{rx=.45;ry=-.55;d=8},'⛶':()=>box.requestFullscreen?.()};
 }
+const DT_0=DT,DX_0=DX,DG_0=DG;
 function dokular(){
+ const Z=location.hash==='#sistem'?window.ZS:null,DT=Z?Z.DT:DT_0,DX=Z?Z.DX:DX_0,DG=Z?Z.DG:DG_0;
  const ls=(k,v)=>{try{if(v)localStorage.setItem(k,JSON.stringify(v));return v||JSON.parse(localStorage.getItem(k))||[]}catch(e){return v||[]}};
- let fav=ls('zbf'),son=ls('zbs'),tab=0,say=0,A=DT.findIndex(d=>d[1]===(son[0]||'Örtü epiteli'));if(A<0)A=2;let cmp=[],fotos=[];
+ const fk=Z?'zbf-sis':'zbf',sk=Z?'zbs-sis':'zbs';
+ let fav=ls(fk),son=ls(sk),tab=0,say=0,A=DT.findIndex(d=>d[1]===(son[0]||'Örtü epiteli'));if(A<0)A=Z?0:2;let cmp=[],fotos=[];
  const idx=n=>DT.findIndex(d=>d[1]===n),up=i=>{const a=[i];for(let j=i-1,l=+DT[i][0];j>=0;j--)if(+DT[j][0]<l){a.unshift(j);l=+DT[j][0]}return a},grp=i=>up(i).map(j=>DT[j][1]).find(n=>DG[n]),kids=i=>DT.map((x,j)=>j).filter(j=>up(j).at(-2)===i);
- const open=new Set([0,idx('Bitki dokuları'),...up(A)]);
+ const open=new Set(Z?[]:[0,idx('Bitki dokuları'),...up(A)]);
  const node=i=>{const k=kids(i);return `<li><button data-i="${i}" class="${i===A?'sec':up(A).includes(i)?'yol':''}">${DT[i][1]}${k.length?`<span>${open.has(i)?'⌄':'›'}</span>`:''}</button>${k.length&&open.has(i)?`<ul>${k.map(node).join('')}</ul>`:''}</li>`};
- const art=i=>RI[DT[i][1]]?`<img src="${RI[DT[i][1]]}" alt="${DT[i][1]} temsilî çizimi">`:dsv(DT[i][1]);
- M.innerHTML=`<div class="ax"><aside><button data-n="" class="marka" id="ev"><img alt="F Zabion ana sayfa" style="width:100%;max-width:220px;height:auto;display:block;border-radius:8px"></button><button id="daralt" aria-label="Menüyü daralt">☰</button><div class="ic"><input id="da" type="search" placeholder="Doku ara" aria-label="Doku ara"><nav id="agac"></nav><details><summary>☆ Favoriler</summary><div id="fv"></div></details><details><summary>◷ Son incelenenler</summary><div id="sn"></div></details><button data-n="hucreler">Hücreler →</button><button data-n="yapilar">Organeller →</button></div></aside><main id="ana"></main></div><dialog id="dlg"></dialog>`;
+ const art=i=>Z?`<img src="${Z.img[up(i)[0]===i?DT[i][1]:DT[up(i)[0]][1]]}" alt="${DT[i][1]}">`:RI[DT[i][1]]?`<img src="${RI[DT[i][1]]}" alt="${DT[i][1]} temsilî çizimi">`:dsv(DT[i][1]);
+ M.innerHTML=`<div class="ax"><aside><button data-n="" class="marka" id="ev"><img alt="F Zabion ana sayfa" style="width:100%;max-width:220px;height:auto;display:block;border-radius:8px"></button><button id="daralt" aria-label="Menüyü daralt">☰</button><div class="ic"><input id="da" type="search" placeholder="Doku ara" aria-label="Doku ara"><nav id="agac"></nav><details><summary>☆ Favoriler</summary><div id="fv"></div></details><details><summary>◷ Son incelenenler</summary><div id="sn"></div></details><button data-n="hucreler">Hücreler →</button><button data-n="yapilar">Organeller →</button><button data-n="sistemler">Sistemler →</button></div></aside><main id="ana"></main></div><dialog id="dlg"></dialog>`;
  M.querySelector('#ev img').src=document.getElementById('home').src;
  const q=s=>M.querySelector(s),chip=n=>n.map(x=>idx(x)<0?'':`<button data-i="${idx(x)}">${x}</button>`).join('')||'<small>Henüz yok</small>';
  const cizgi=()=>{const nav=q('#agac');nav.querySelectorAll('.hat').forEach(e=>e.remove());const b=nav.getBoundingClientRect(),P=up(A).map(i=>nav.querySelector(`[data-i="${i}"]`));if(P.some(x=>!x))return;const R=P.map(x=>{const r=x.getBoundingClientRect();return[r.left-b.left-8,r.top-b.top+r.height/2+nav.scrollTop]});
@@ -497,8 +500,9 @@ function dokular(){
  const buyut=n=>{const D=q('#dlg'),v=fotos[n];let z=1,c=0;D.innerHTML=`<div class="arac"><button data-z="-1">−</button><button data-z="1">+</button><button data-g="-1">‹ Önceki</button><button data-g="1">Sonraki ›</button><button data-kapat>Kapat</button></div><div class="alan"><div class="tuval"><img src="${v.thumburl}" alt="Büyütülmüş görüntü"></div></div><small>İşaret koymak için görüntüye dokunun. ${meta(v,'ImageDescription')}</small>`;D.open||D.showModal();
   D.onclick=e=>{const t=e.target,d=t.dataset;if(d.z){z=Math.max(1,Math.min(4,z+d.z*.5));D.querySelector('.tuval').style.width=z*100+'%'}else if(d.g)buyut((n+ +d.g+fotos.length)%fotos.length);else if('kapat'in d)D.close();else if(t.closest('.tuval')){const T=D.querySelector('.tuval'),r=T.getBoundingClientRect(),m=document.createElement('b');m.textContent=++c;m.style.left=(e.clientX-r.left)/r.width*100+'%';m.style.top=(e.clientY-r.top)/r.height*100+'%';T.append(m)}}};
  const tablo=()=>{const R=[['Hücre şekli',i=>(DT[i][1].match(/yassı|kübik|prizmatik/)||['Belirtilmedi'])[0]],['Katman sayısı',i=>/Tek katlı|Yalancı/.test(DT[i][1])?'Tek':/Çok katlı|Değişici/.test(DT[i][1])?'Çok':'Belirtilmedi'],['Yapısal ve ayırt edici özellik',i=>DT[i][3]],['Görev',i=>DT[i][4]],['Bulunduğu yer',i=>DT[i][5]]];
-  return `<div class="kay"><select id="ekle"><option value="">+ Doku ekle</option>${DT.map((d,i)=>cmp.includes(i)?'':`<option value="${i}">${d[1]}</option>`).join('')}</select><table><tr><th></th>${cmp.map(i=>`<th>${art(i)}${DT[i][1]}<button data-cik="${i}" aria-label="Çıkar">×</button></th>`).join('')}</tr>${R.map(([t,f])=>{const v=cmp.map(f),fark=new Set(v).size>1;return `<tr><th>${t}</th>${v.map(x=>`<td class="${fark?'fark':''}">${x}</td>`).join('')}</tr>`}).join('')}</table></div>`};
+  return `<div class="kay"><select id="ekle"><option value="">+ Doku ekle</option>${DT.map((d,i)=>cmp.includes(i)?'':`<option value="${i}">${d[1]}</option>`).join('')}</select><table><tr><th></th>${cmp.map(i=>`<th>${art(i)}${DT[i][1]}<button data-cik="${i}" aria-label="Çıkar">×</button></th>`).join('')}</tr>${R.slice(Z?2:0).map(([t,f])=>{const v=cmp.map(f),fark=new Set(v).size>1;return `<tr><th>${t}</th>${v.map(x=>`<td class="${fark?'fark':''}">${x}</td>`).join('')}</tr>`}).join('')}</table></div>`};
  const sahne=()=>{const S=q('#sahne'),id=say;S.dataset.konu=DT[A][1];S.dataset.tab=tab;d3stop?.();d3stop=null;M.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-selected',+b.dataset.t===tab));
+  if(Z&&tab===0&&!REPO.m[slug(DT[A][1])]){Z.sahne(S,DT[up(A)[0]][1],DT[A][1]);return}
   const gm=REPO.m[slug(DT[A][1])];if(gm&&tab===0){repoModel(S,gm,REPO.t['modeller/'+slug(DT[A][1])],()=>id===say&&tab===0&&S.isConnected);return}
   const bv=BVE.data.find(x=>x.ad.toLocaleLowerCase('tr')===DT[A][1].toLocaleLowerCase('tr'));
   if(bv&&(tab===0||(tab===2&&!REPO.g[slug(DT[A][1])]))){
@@ -520,15 +524,16 @@ function dokular(){
   <h3>${k.length?d[1]+' alt türleri':'Aynı gruptaki dokular'}</h3><div class="alt">${sib.map(j=>`<button data-i="${j}" class="${j===A?'sec':''}">${art(j)}<b>${DT[j][1]}</b><small>${DT[j][3]}</small></button>`).join('')}</div></div>
   <div><section class="kay"><h3>Doku hakkında</h3><p>${G?G[0]:d[3]}</p>${G?ak('Hücre tipleri',G[1])+ak('Yapısal özellikler',d[3])+ak('Görev ve fizyoloji',d[4]+'. '+G[2])+ak('Bulunduğu organlar',d[5])+ak('Mikroskobik özellikler',G[3])+ak('Klinik ve biyolojik önem',G[4]):''}${C?C[3].map(x=>{const[a,b]=x.split('|');return `<button data-n="${a}">${b} →</button>`}).join(''):''}</section><section class="kay"><h3>Mikroskop altında</h3><div class="mk mini">Görüntü aranıyor…</div></section></div></div>
   <details class="kay kaynak"><summary>📖 Kaynaklar</summary><h4>Kitap</h4><ul><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK21054/" target="_blank" rel="noopener">Molecular Biology of the Cell, 4. baskı</a><small>Alberts B, Johnson A, Lewis J ve ark. · 2002 · Garland Science · Ders kitabı (genel başvuru)</small></li><li><a href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank" rel="noopener">Anatomy and Physiology 2e</a><small>OpenStax · Açık ders kitabı (genel başvuru)</small></li><li><a href="https://openstax.org/details/books/biology-2e" target="_blank" rel="noopener">Biology 2e</a><small>OpenStax · Açık ders kitabı (genel başvuru)</small></li></ul><h4>Makaleler (PubMed)</h4><ul id="pm"><li><small>Aranıyor…</small></li></ul><h4>Veri tabanları</h4><ul><li><a href="https://www.ncbi.nlm.nih.gov/books/?term=${encodeURIComponent(d[6])}" target="_blank" rel="noopener">NCBI Bookshelf araması</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/search/?term=${encodeURIComponent(d[6])}" target="_blank" rel="noopener">PubMed Central araması</a></li><li><a href="https://europepmc.org/search?query=${encodeURIComponent(d[6])}" target="_blank" rel="noopener">Europe PMC araması</a></li><li><a href="https://scholar.google.com/scholar?q=${encodeURIComponent(d[6])}" target="_blank" rel="noopener">Google Akademik araması</a></li><li><a href="https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(d[6])}" target="_blank" rel="noopener">Wikipedia araması</a></li><li><a href="https://histology.medicine.umich.edu/" target="_blank" rel="noopener">Michigan Histology</a><small>University of Michigan · Sanal mikroskop lamları</small></li></ul><h4>Görsel kaynakları</h4><ul><li><small>Her mikroskop görüntüsünün altında belirtilir.</small></li></ul><small>Metinler bu kaynaklarla tek tek karşılaştırılmadı (taslak).</small></details>`;
-  agac();sahne();foto(A,id);pm(A,id)};
+  if(Z){const h=q('#ana');h.querySelectorAll('.kay h3')[0].textContent='Sistem hakkında';h.querySelectorAll('.kay h3')[1].textContent='Gerçek görüntüsü';h.querySelector('.kay').innerHTML=`<h3>Sistem hakkında</h3><p>${G?G[0]:d[3]}</p>`;const k3=h.querySelector('.orta h3');k3.textContent=k.length?d[1]+' alt başlıkları':'Aynı sistemdeki yapılar';h.querySelectorAll('.kut b')[2].textContent='Bağlı olduğu sistem';h.querySelectorAll('.kut p')[2].textContent=DT[up(A)[0]][1];q('#da').placeholder='Sistem ara'}
+  agac();sahne();foto(A,id);if(!Z)pm(A,id)};
  M.querySelector('.ax').onclick=e=>{const b=e.target.closest('button,[data-buyut],[data-sec]');if(!b)return;const D=b.dataset;
-  if(D.i){const i=+D.i;if(b.closest('#agac')&&i===A&&kids(i).length){open.has(i)?open.delete(i):open.add(i);agac();return}A=i;open.clear();up(i).forEach(j=>open.add(j));son=ls('zbs',[DT[i][1],...son.filter(x=>x!==DT[i][1])].slice(0,5));q('#da').value='';sayfa()}
+  if(D.i){const i=+D.i;if(b.closest('#agac')&&i===A&&kids(i).length){open.has(i)?open.delete(i):open.add(i);agac();return}A=i;open.clear();up(i).forEach(j=>open.add(j));son=ls(sk,[DT[i][1],...son.filter(x=>x!==DT[i][1])].slice(0,5));q('#da').value='';sayfa()}
   else if(D.t){tab=+D.t;sahne()}else if(D.sec)goster(+D.sec);else if(D.buyut)buyut(+D.buyut);else if(D.cik){cmp=cmp.filter(x=>x!==+D.cik);if(+D.cik===A)tab=0;sahne()}
-  else if(b.id==='kar'){tab=3;sahne();q('.gor').scrollIntoView()}else if(b.id==='fb'){const n=DT[A][1];fav=ls('zbf',fav.includes(n)?fav.filter(x=>x!==n):[...fav,n]);b.textContent=fav.includes(n)?'★ Favorilerde':'☆ Favorilere ekle';agac()}
+  else if(b.id==='kar'){tab=3;sahne();q('.gor').scrollIntoView()}else if(b.id==='fb'){const n=DT[A][1];fav=ls(fk,fav.includes(n)?fav.filter(x=>x!==n):[...fav,n]);b.textContent=fav.includes(n)?'★ Favorilerde':'☆ Favorilere ekle';agac()}
   else if(b.id==='z3b'){window.simAc?.('canli-doku-'+slug(DT[A][1]),DT[A][1])}else if(b.id==='daralt'){q('.ax').classList.toggle('dar')}else if(b.id==='ev'||('n'in D&&!D.n))location.hash=''};
  q('#da').oninput=agac;if(innerWidth<900)q('.ax').classList.add('dar');sayfa();
 }
-const sekme=i=>`<div class="chips" style="margin-bottom:12px">${[['yapilar','Organeller'],['hucreler','Hücreler ve virüsler'],['dokular','Dokular']].map((x,j)=>`<button data-n="${x[0]}" ${i===j?'style="border-color:var(--e);background:#12425e"':''}>${x[1]}</button>`).join('')}</div>`;
+const sekme=i=>`<div class="chips" style="margin-bottom:12px">${[['yapilar','Organeller'],['hucreler','Hücreler ve virüsler'],['dokular','Dokular'],['sistemler','Sistemler']].map((x,j)=>`<button data-n="${x[0]}" ${i===j?'style="border-color:var(--e);background:#12425e"':''}>${x[1]}</button>`).join('')}</div>`;
 /* ===== BioVisual Engine: data | diagram | three | micro | ui ===== */
 const BVE=(()=>{
 const NCBI=['NCBI Bookshelf','https://www.ncbi.nlm.nih.gov/books/?term='];
@@ -1314,8 +1319,8 @@ button,.gun,.bv-l,summary,h1,h2,h3{max-width:100%;overflow-wrap:anywhere;box-siz
 .kaynak-kutu a,details.kaynak a{display:block;padding:6px 0}`;document.head.append(c)}
 function bilgiSusle(){
  {const b=document.querySelector('#zo [data-sim]');if(b)b.onclick=()=>{const ad=b.closest('dialog').querySelector('h2').textContent;simAc('canli-'+slug(ad),ad)}}
- M.querySelectorAll('section.p>h2,section.kay>h3').forEach(h=>{const t=h.textContent;if(t==='İlişkili mekanizmalar')h.parentNode.hidden=true;else if(/^(Genel bilgi|Doku hakkında)/.test(t))h.parentNode.classList.add('yalin')});
- M.querySelectorAll('section.p>h2,section.kay>h3').forEach(h=>{const t=h.textContent;if(!/^(Genel bilgi|Doku hakkında)/.test(t))return;const s=h.parentNode,h1=M.querySelector('h1')?.textContent||'',ad=(t.split(': ')[1]||M.querySelector('.hcol b')?.textContent||h1.split('·').pop()).trim(),k=slug(ad);
+ M.querySelectorAll('section.p>h2,section.kay>h3').forEach(h=>{const t=h.textContent;if(t==='İlişkili mekanizmalar')h.parentNode.hidden=true;else if(/^(Genel bilgi|Doku hakkında|Sistem hakkında)/.test(t))h.parentNode.classList.add('yalin')});
+ M.querySelectorAll('section.p>h2,section.kay>h3').forEach(h=>{const t=h.textContent;if(!/^(Genel bilgi|Doku hakkında|Sistem hakkında)/.test(t))return;const s=h.parentNode,h1=M.querySelector('h1')?.textContent||'',ad=(t.split(': ')[1]||M.querySelector('.hcol b')?.textContent||h1.split('·').pop()).trim(),k=slug(ad);
   bilgiDugme(s,k,ad,SABLON);derinDugme(s,k,ad);if(s.dataset.bk)return;s.dataset.bk=1;bilgiAl(k).then(j=>{const x=document.createElement('div');x.className='kb';x.innerHTML=SABLON.map(b=>[b,j[b]||'Henüz metin eklenmedi.']).map(([b,m])=>`<details class="ana" data-k="${k}" data-b="${esc(b)}"><summary>${esc(b)}</summary>${pencereler(m)}</details>`).join('');h.after(x)})});
  const sec=document.querySelector('#zo #zbilgi');if(!sec)return;const ad=sec.closest('dialog').querySelector('h2').textContent,k='canli-'+slug(ad);
  bilgiDugme(sec,k,ad,BOL_AD);derinDugme(sec,k,ad);if(sec.dataset.bk)return;sec.dataset.bk=1;bilgiAl(k).then(j=>{const x=document.createElement('div');x.className='kb';x.innerHTML=BOL_AD.map(b=>`<details class="ana" data-k="${k}" data-b="${esc(b)}"><summary>${esc(b)}</summary>${pencereler(j[b]||'Henüz metin eklenmedi.')}</details>`).join('');sec.querySelector(':scope>h2').after(x)})}
@@ -1881,7 +1886,7 @@ new MutationObserver(susle).observe(M,{childList:true,subtree:true});
 M.addEventListener('click',e=>{const b=e.target.closest('[data-gun]');if(!b)return;e.stopPropagation();e.preventDefault();cekmece(b.dataset.gun,b.dataset.ad)},true);
 document.addEventListener('click',e=>{if(e.target.id==='anahtar'){e.preventDefault();cekmece()}});
 // Sistemler bölümü ayrı bir <script> içinde; kullandığı işlevleri dışarı aç
-Object.assign(window,{ls,yaz,BC,bilgiAl,bilgiDugme,pencereler,simAc});
+Object.assign(window,{gorselAra,ls,yaz,BC,bilgiAl,bilgiDugme,pencereler,simAc});
 })();
 /* Canlılar Atlası */
 const CTR={KINGDOM:'Âlem',PHYLUM:'Şube',CLASS:'Sınıf',ORDER:'Takım',FAMILY:'Familya',GENUS:'Cins',SPECIES:'Tür'};
@@ -1937,8 +1942,8 @@ async function canAtlas(term){
 function route(){STUDYO.stop();if(location.hash==='#studyo'){run++;d3stop?.();d3stop=null;document.body.classList.remove('doku','home');scrollTo(0,0);STUDYO.open();return}let t='';try{t=decodeURIComponent(location.hash.slice(1))}catch(e){}
  document.body.classList.toggle('doku',t==='dokular');d3stop?.();d3stop=null;document.body.classList.toggle('home',!t);
  if(t==='motor'){run++;scrollTo(0,0);BVE.open();return}
- const og=OR.find(o=>'org-'+o.id===t),y=t==='yapi-mitokondri'||t==='yapilar'||t==='hucreler'||t==='dokular'||!!og;$('#ny').toggleAttribute('aria-current',y);$('#na').toggleAttribute('aria-current',!t);
- if(y){run++;$('#q').value='';scrollTo(0,0);t==='dokular'?dokular():t==='hucreler'?hucreler():t==='yapilar'?atlas():sayfa(og||{...OR.find(o=>o.id==='mitokondri'),en:'mitochondrion'});return}
+ const og=OR.find(o=>'org-'+o.id===t),y=t==='yapi-mitokondri'||t==='yapilar'||t==='hucreler'||t==='dokular'||t==='sistem'||!!og;$('#ny').toggleAttribute('aria-current',y);$('#na').toggleAttribute('aria-current',!t);
+ if(y){run++;$('#q').value='';scrollTo(0,0);t==='dokular'||t==='sistem'?dokular():t==='hucreler'?hucreler():t==='yapilar'?atlas():sayfa(og||{...OR.find(o=>o.id==='mitokondri'),en:'mitochondrion'});return}
  if(t.startsWith('tur:')){show(t.slice(4))}else if(t){scrollTo(0,0);canAtlas(t.startsWith('canlilar')?t.slice(9):t)}else{run++;home()}}
 const KI=["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAAgACIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4Ox6UqqWOACadGpbv0/SvYfhB8OrbXdSGuajcwHRLaKQamstm8pj3DEcacbXkkz8hU5BGSABmuunBzdkcdatGlHmZgeHvgx418R2tzc2elztBHaLcQzxJ5kVw7qjRxK4OAzBx1PBBBwa5bxJ4V1nwtq7aXrllJZ3qRrLJbS8SRBum8fwkjBwexHrX1P4m1rSbcw6Vb6ZHb2liCjWVuMQ6ehZWEceOC+fmeQ8k556Y86+NeoW174U8OQXGq3D6vDpMLXNn5I24Z5Gjd5OGL+U0fykcAg9666mGjGN+p5tDHzqVOVrQ8AwfSilJweNv40Vwnr3O6+Fujwaz45sLGW8ubVrm5itYpIbMXI3SNsIcMQoXBOc5PTGa+htW8SZ0dIdBkls7TT2FvYosZ22cAyofgANK+CSxGRnA7V8reG9dm0DXrfUrby/PgcSQvIu8QyD7soXOGZDyAeMgZBr1o/GXRllOrr4X0661I38k0n2lpRDLEGjKu0AbZ5r5kz/CP7tduHqxgtTy8bh51JK2x1VzPoej2kOoeJbu2iWbzfsVjcvKftzIo2vOF+aKDd0PVySBxlh4T4t8Za74v1X7frl813cc4kZVBAJyVBAB2g/dB6DgVJ4u8Y6l4l1S4mvL6e9RrqeeKe6UeeVkYcOw6jCr8uSBzjArls5Ynmsq1ZzOjC4VU1d7jSOev60UuKK5ztP/2Q==","data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAAgACIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4MAJIABJPYVM9pdQwRzy28qRS58t2QhXx1wTwa6v4bXXhmw+JFhd+LLeKbS0Em8SxGWNZDGwjZ0GdyhyhI5+h6V6B8VPifa+IfCI8K6fPLqdt58U4uniMMMPlqwVLeMjIB3EE4XgYx3rtjSTi5NnBUxEo1FBR07nG+A/hP4q8fWFxqGmiys9PgYxteahKYo3cDJRMAliBycDAyMkZFZnjXwH4i8B6pFZ6/aoi3CGS2uYJBLDcKDglHHXB6jgjjIFfU96sWjeAfDnhvwt5k+mpYpINgXbcB4w7uD/EWZiTXjPxv8SRXHhfQPDFxMsupWk011LGOTao6qqxnk4Y7SxHbCnvXTUoRhTvfU4cPjatWvy2908XyPWimZ9jRXBc9c9A+Dmm6PqnxQgi1y3ivIYLea5jspQSt1IiEqh56dWweDtx3r6Xl8RaL4v8LXWgeJ4refTrpRbwwwQqGgCj/WRqBhHHUEH69wfi+yu7nT9RhvbOd4LiBxLFIhwUYHII/GvY7T4waHPaJqesaPfSa0vMtvbOiWdyeASc8xggcqAcnuBwO7D1IqLjI8rHYapOanBmVf3HxH8JeL7v4XeHfEepzw/aPstrbwPgyLJhl2dTHuVgWCkAZPPWtLxh8M/B2g/CW6v/AO1b6bxBYmPzrsyKbW4md8GBEK7shdxD5OdhOACMVvBXxH0W38V+JNc8UBrTUdUAMF/a2wm+yjJ3xIpYFQy7VDA5AXHQk1yPj7xgPFOqxw2P2iLR7MFLSGYjecn5pHxxvb9AAM8ZqHyKLe5pCNR1EkrJbvucaAMd6KdtGO/50VyWPSuf/9k=","data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAAgACIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4NHWtLUdA1TSpIEv7VojcRLPEc5V0PcEccdD6Hg80mhNZQa1Hc6hbfaYI1ZvJwMOwU7N2eq7sZHcZFeyeDPDU+k28fj3xnYxbziTRtMmgCefIeRMY/wCGFCSwBHznHUZrtpU+fQ4a9f2Suctpfwc1KWwiuPEOvab4eeZQ8VrdpLLOVIyGdI0Plgjn5iGxziuW8W+DdW8HapFa6gbeeGdDLbXtq++G4QHBKkgEEHgqQCO4r6u+HV7oM51C78RSW8uryTNNcNqQBPk4+Zl3YAYlmPXPFeM/Fia1n8Bx+SWNsNZl+wrIDlY/K+cc89PIz+FdVXDwjC6PPw+OqTrcktjxSinY+tFcB7B6f8GtHs7rXtU8QXtrHdLoloLqGCRA6NO8qxRllPDKpYvg8EqAeDXtd34A1TU9Al8QalrEzajcQm7KTozBhjcN7564B7YFfOPgLxe3hHXpZpYnuNPvITa3tujBWeIsGBUngOrKrAnjIweCa9mufipoVx4UTSj49mXTl+XyhpsguzH2jY/dxj/bNehh5QUNTxMdTquonHYzLC7t72T+z7W3LSyhnmvNQnzHbLgmSQYGFUABsknp05FeZfEPxdB4k1yK00tn/sfTkMFmXXa0uTl53HZnbnHYbR2qz4t8a2d7azaN4XgubTTJSDPLcsDPc45CtjhUB5CDvyScDHBkYOSc1hXq391bHXhMNy+/LcXB9RRTaK5j0D//2Q==","data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAAgACIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4OwSa9K8BfA/xp49so9TtYrfTNKlbbHfagWVZjnkRIoLv9QMZ4zWN8LNJ0TW/ixpFh4h8trBneRoHbaLh0RmSHPbewVfxwOa+sL/XdUvxb6XAml21wrJHBG13BCyFchVWPeNoA4244wPSvTw1BVNZPQ8jHYudFqNNas8I1z9m3xPZ2Lz+Htc0rXpYxlrOHdBM2OuwP8rdDxuBPYZ4rxu5tLmxvJbS9t5be4hcxyQyoUdGHVSp5BHvX1tb2etaJeCRJdN82aLKquoW5LruwcDfzyDzXn/7QFrZ32i6Z4lvYIbTWnn+yYXG66gEedxwTu2EBd3o4H8IxpiMNGK5omWExtSc1Cp16ngeBRRmiuA9YM4NetfAvxLeL8XdIs7y3tL+3Czyf6Tbo8keyCRgVkI3Lggd8V5Ix9a6/wCGniPT/Dfi6afU5Wt4Luzls/taIWNuXwQ+ByR8u045wx4PQ6Upcs0Y4iHNTaS1Pavjh4jWT4eaVc2OiQ2N1FqElo1zKsc7KnlB9gLA7fmyeOeOtfN91d3N5P5t1cSTSYxukbcQPT2HtXpHxA8XaReeCk8P6fqqatNJfJdtNEjhIVRJFC5cAkt5n4ba8vFa4mpzTdnoc+ApOFJKS1FPJzRR+NFcx3H/2Q==","data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAAgACIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4UAz0pQMjH8u9d58IfDfhfxb45m0PxQ16sUllLJbfZJ1iYyptbBJRsjYHOMdq7jxp8EdJ0vRr2+8MavqE95ZxG7k0rUURnltxndJDKmA+0clSo4B5yMV6EaUpR5lseZUxVOnNU5OzZ5z4J+Gvirx9qE0GgWKGG3ANze3Mght7cHpuc9zg4UZJwcA4rZ+JXwivPhpomlXmo+ILHUbjUJZYzDaRSBY9ioxO5wC2d4H3RXsXw41nTtB+Gfh+C8vNOsLCG2e/uGuLqOLfPJI2Gdc7mGwJwASQoA4yK8l+MvxBtvHniq2TTJJH0vTYmhgkkG1p3Zt0ku3sCcAA84UZ54rWdKMYXvqcVLFV6mJcLWgjzAMcfeIooI5PymiuY9Ys6Pqt9oeuWur6ZMYbu1kEsUnow9R3B6EdwSK9stPjjoN3Ham/0vUrG6SVXxblJ4VJ4faGIYIykgrzwepxXge7BqaEI0yh32KSMvjO0Z64qqdWUNEYV8NTq6zWqPo/wr4U0W08bX+sa1o8OpvDdPY6bDcwGWGC3tz5KN5WMSyNs4DfKoUseSMV/j18QbK48K23gTTxaC4a5S6vYrWKNEt1RSI4jsUDeSxYgdNq+px5l8QPFl9c/ELVDpHiK6k05iqxG1uWEbLtBPTAOWLE8ckmuF681rOquXlSOeng26iqzltsh2R/kmikwSfvH86K57nef//Z","data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAAgACIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4aVC7hFUsxOAAMk/Sum8S+A9e8JxRf2wkKXJjSW4tYiXezD52LMcbVdsH5MluDkCtP4PQW0nxs8Om9UeX9pLRbx8rTKjGMeh+fZ+lei+KY9e+KerX3h7wH4MmmjtrnN/qdyyq8kqDacs5CR/d6feIHYZFerTpKUHJ7nkVcRKNRRS06nhFpaSXVyIkBUdXcqSI1HVmwCQB1JxWz4s8Ga/4M1G3tNdtFRbqEXNpdQyCSC6hPSSNxww/UdwK9D0T4afFHwO1h40h8GNfqiSPNaSL5pSMZRxLGjbtrLkgjsM1sfE3xH4f8Vfs6aHeadp404WmoC2tLLf5gt/lfzURjyUOEP8A3yKFS9133E8T78VHVM8E2n1/SingMBjaPxorCx2HW+EZj/Zs0OoLZjTo51ljmku/s1xbz4HMDKrMSQBkbWBwvQgGvoWHxDqh8EWwe5me4jnLXbvCYZJGYApJIpReSBjcRyV/CvlnR9Wl0e6lvLRdt55Rjt588wMSMuv+1t3AHtnI5ArrL7xxd6NeW0fhG8ht7Y2sRmdIg8lxIUBkE7OCXO8txyBgYrpoVlBHm4vDOq0ke/6H4g1ZtZja1vJgxcPI5f5UQYJJ5HA71wnj6/hv/EctxpVhaXN3A0kml6bcZto4Q7ZaWK3MYE8hILZ3tkgfKcYrzX/haHi8KYzd2ogPEtutpEI5x6SLt+YcdKZ4l8RWjGWwsTFLp93aw3P2WF2MdjdlQW8ndyoByCo4w2OwrSeIUo2MqWClCdzkGG9y7gMzHJLDkn3ophbJyWyTyc//AK6K4ro9Y//Z"],CI=["img/b0a18a405da070bf.jpeg","img/6457e01bd6810740.jpeg","img/caced0df2e7d9705.jpeg","img/b314c4dc716eb4e1.jpeg","img/d6d8f56c52d6a27f.jpeg","img/fbcfdd3d868c86cf.jpeg"];
 const recent=()=>{try{return JSON.parse(localStorage.getItem('zb'))||[]}catch(e){return[]}};
@@ -1946,7 +1951,7 @@ const btn=(n,t)=>`<button data-n="${esc(n)}">${t}</button>`;
 function home(){
  const last=recent(),HI='img/76ef4454eebc7029.webp',SC=['img/c575f2e585d7ad68.webp','img/b40fda2294d41de9.webp','img/76f631b496f8b91d.webp','img/efe1697f83b875b3.webp','img/1361001774e6f1e9.webp'],CD=['img/9159c42ff78f602c.webp','img/5e49f4d9c8b88c12.webp','img/a96c60bda143525e.webp','img/4fe08df32dd36b35.webp','img/0b98e1073ed89226.webp','img/1cb0f3d52a3b1b6a.webp'],IC=['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3c0 9 12 9 12 18M18 3c0 9-12 9-12 18M8 6h8M8 18h8"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="6" transform="rotate(-30 12 12)"/><path d="M6 15l3-4 2 3 3-5 2 2"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="6" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="12" cy="21" r="2"/><path d="M6 7l4 3M18 7l-4 3M12 15v4"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20C3 9 11 3 21 4c1 10-6 17-15 14M4 20L15 9"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M12 5C8 1 3 6 6 9c-4 1-3 8 1 7 0 5 5 5 5 2M12 5c4-4 9 1 6 4 4 1 3 8-1 7 0 5-5 5-5 2"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 3 5 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-2-1-6-2-9 1zv14"/></svg>'];
  const el=(n,cl,h)=>n?`<button class="${cl}" data-n="${n}">${h}</button>`:`<div class="${cl} soon" title="Yakında">${h}</div>`;
- const cat=[['hucreler','Hücreler'],['yapilar','Organeller'],['','Moleküller'],['Animalia','Canlılar'],['','Sistemler'],['','Kavramlar']];
+ const cat=[['','Moleküller'],['Animalia','Canlılar'],['','Kavramlar']];
  const olc=['10 nm|Molekül','10 µm|Hücre','100 µm|Doku','1 cm|Organ','1 m|Sistem'];
  const card=[['Animalia','Canlılar Atlası','Tüm canlı âlemleri bir arada'],['yapilar','Biyolojik Yapılar','Hücreden organa yaşamın mimarisi'],['','Mekanizmalar','Yaşamın işleyiş mekanizmaları'],['','Evrim ve Ekoloji','Yaşamın değişimi ve dengesi'],['','Biyolojik İlişki Ağı','Canlılar arası etkileşimler'],['motor','Veri Motoru','Bilgiyi keşfet, öğren, araştır']];
  M.innerHTML=`<div class="zh"><img class="za" src="${HI}" alt="Hücre ve DNA çizimi"><p class="ze">Biyolojinin dünyasına hoş geldiniz</p><h1>Molekülden<em>Ekosisteme</em></h1><p class="zs">Yaşamın tüm ölçeklerini keşfet,<br>biyolojinin büyüleyici dünyasında yolculuğa çık.</p><form id="hf"><input aria-label="Konu ara" placeholder="Aradığınız konuyu yazın…"><button>Ara</button></form></div>
@@ -3065,7 +3070,7 @@ dialog#yz .ust>div{width:100%;justify-content:space-between!important}
 dialog#yz #zajan:not(.hepsi) button.zek{display:none!important}</style>
 <script>
 (()=>{const n=document.querySelector('header nav'),y=n?[...n.querySelectorAll(':scope>span[title="Yakında"]')]:[];
-if(y.length){const d=document.createElement('details'),o=document.createElement('summary'),k=document.createElement('div');o.textContent='Yakında';k.append(...y);d.append(o,k);n.append(d)}
+if(false){const d=document.createElement('details'),o=document.createElement('summary'),k=document.createElement('div');o.textContent='Yakında';k.append(...y);d.append(o,k);n.append(d)}
 const duzen=()=>{const a=document.querySelector('#zajan');if(!a)return;let m=a.querySelector('#zdiger');
  if(!m){m=document.createElement('button');m.id='zdiger';m.type='button';m.textContent='⋯ Diğer';m.onclick=e=>{e.stopPropagation();a.classList.toggle('hepsi')};a.append(m)}
  for(const b of a.querySelectorAll('button'))if(b!==m&&b.id!=='zgor'&&!/Düzelt|Ajan modu|Konuş/.test(b.textContent)&&!b.classList.contains('zek'))b.classList.add('zek')};
@@ -3436,38 +3441,101 @@ el('style',{textContent:`#zsis .zust{display:flex!important;flex-direction:row!i
 #zsis main>nav{display:grid!important;grid-template-columns:repeat(4,1fr);gap:6px}#zsis main>nav button{padding:10px 0!important;font-size:12px!important;min-width:0;text-align:center}
 #zsis .zuc{display:grid!important;grid-template-columns:1fr!important;gap:8px}#zsis .zuc p{text-align:left;margin:0;padding:12px 16px;border:1px solid #1f6b5c;border-radius:14px}#zsis .zuc b{display:block;color:#4ff0b4}`},document.head);
 addEventListener('click',e=>{const d=e.target.closest?.('#zsis');if(d&&e.target.closest('[data-m3]')){const a=d.querySelector('aside [aria-pressed=true] span').firstChild.textContent,x=S.find(s=>s[0]===a);d.close();uc(x[2])}});
-function ac(){
- document.getElementById('zsis')?.remove();const d=el('dialog',{id:'zsis'},document.body);
- d.innerHTML=`<header><b>Sistemler</b><input placeholder="Sistem veya organ ara" aria-label="Ara"><button data-x="kapat">Kapat</button></header><div class="g"><aside></aside><figure><img src="${BODY}" alt="İnsan vücudu ve organ sistemleri"><span class="k1">İnsan Vücudu<small>Merkezi Sistemler</small></span><span class="k2">Sistem Sayısı<small>11</small></span><span class="k3">Hayati İşlev<small>Devam Ediyor</small></span></figure><main></main></div>`;
- const A=d.querySelector('aside'),M=d.querySelector('main');let i=0,sek=0;
- const ciz=()=>{const[ad,sl,uad,org,tan,gor,bil]=S[i];
-  [...A.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
-  M.innerHTML=`<section class="zust"><img src="${i?TH[i]:HEART}" alt=""><div><h2>${ad}</h2><em>${sl}</em><p>${tan}</p></div></section><nav>${['Genel Bakış','Anatomi','Fizyoloji','Bağlantılar'].map((t,j)=>`<button data-s="${j}" aria-pressed="${j===sek}">${t}</button>`).join('')}</nav><div class="ic"></div>`;
-  const ic=M.querySelector('.ic'),B=(t,f)=>el('button',{type:'button',textContent:t,onclick:f},ic);
-  if(sek===0){ic.innerHTML=`<div class="zuc">${gor.split(';').map(x=>{const[a,b]=x.split(':');return`<p><b>${a}</b>${b}</p>`}).join('')}</div><section class="zone"><h3>Sistemle ilgili öne çıkanlar</h3>${i?'':`<img src="${TUBE}" alt="">`}<ul>${bil.split(';').map(x=>`<li>${x}</li>`).join('')}</ul></section>`;B('Daha fazla detay ›',()=>{sek=1;ciz()})}
-  if(sek===1){ic.innerHTML=`<p class="c">${org.split(',').map(x=>`<span>${x}</span>`).join('')}</p>`;B('3B modeli aç',()=>uc(uad))}
-  if(sek===2){ic.innerHTML=`<ul>${gor.split(';').map(x=>`<li>${x.replace(':',': ')}</li>`).join('')}</ul><div class="ders"></div>`;const k=ic.querySelector('.ders'),n=i;
-   const goster=x=>{if(n===i&&k.isConnected)k.innerHTML=x?.durum==='hazır'?`<p style="white-space:pre-wrap">${esc(x.metin)}</p><small>Yapay zekâ yazdı. Denetim: ${esc(x.denetim)}</small>`:x?'<p>Ders sırada. Büyüme Merkezi’nde hazırlanacak.</p>':''};
-   ders(ad).then(goster);B('Ayrıntılı ders iste',()=>ders(ad,1).then(goster))}
-  {const k='sistem-'+slug(ad),b=['Genel Bakış','Anatomi','Fizyoloji','Bağlantılar'],bas=b[sek],w=el('div',{className:'kb'});ic.prepend(w);
-   bilgiAl(k).then(j=>{if(!w.isConnected)return;if(j[bas])w.innerHTML=`<details class="ana" open data-k="${k}" data-b="${bas}"><summary>${bas}</summary>${pencereler(j[bas])}</details>`;bilgiDugme(w,k,ad,b)})}
-  {const y=el('section',{className:'zone'},M);el('h3',{textContent:'3B yapılar'},y);
-   for(const x of[ad,...org.split(',')]){const r=el('p',{},y);r.style.cssText='display:flex;align-items:center;gap:8px';el('span',{textContent:x},r).style.flex='1';
-    const acSayfa=async g=>{await simAc('canli-sistem-'+slug(x),x);if(g)document.querySelector('#sm [data-s="guncel"]')?.click()};
-    el('button',{type:'button',className:'bgd',textContent:'Aç',onclick:()=>acSayfa()},r);
-    if(yetkili())el('button',{type:'button',className:'bgd',textContent:'Güncelle',onclick:()=>acSayfa(true)},r)}}
-  const h=M.querySelector('.zust');gorsel(h.querySelector('img'),ad,h);
-  const t=ic.querySelector('.zone img');if(t)gorsel(t,'damar',t.parentNode);
-  if(sek===3){B('3B Laboratuvar',()=>{d.close();location.hash='studyo'});B('Biyolojik Yapılar',()=>{d.close();location.hash='yapilar'});B('Canlılar Atlası',()=>{d.close();location.hash='canlilar'});B('Büyüme Merkezi',()=>[...document.querySelectorAll('header nav a')].find(a=>a.textContent.trim()==='Büyüme')?.click())}};
- S.forEach((s,j)=>{const b=el('button',{type:'button',onclick:()=>{i=j;sek=0;ciz()}},A);b.innerHTML=`<img src="${TH[j]}" alt=""><span>${s[0]}<small>${s[1]}</small></span>`});
- d.querySelector('input').oninput=e=>{const q=e.target.value.toLocaleLowerCase('tr');[...A.children].forEach((b,j)=>b.hidden=!(S[j][0]+S[j][3]).toLocaleLowerCase('tr').includes(q))};
- d.onclick=e=>{const b=e.target.closest('[data-s],[data-x]');if(!b)return;if(b.dataset.x)return d.close();sek=+b.dataset.s;ciz()};
- d.onclose=()=>d.remove();ciz();d.showModal();
- const F=d.querySelector('figure');
- bilgiAl('sistem-gorsel').then(j=>{kayit={...j};gorsel(F.querySelector('img'),'vücut',F);[...A.children].forEach((b,j2)=>{const v=yerel[S[j2][0]]||kayit[S[j2][0]];if(v)b.querySelector('img').src=v});ciz()});
- if(yetkili())el('button',{type:'button',textContent:'3B model güncelle',onclick:()=>uc(S[i][2])},F)}
-const n=document.querySelector('header nav');if(n)el('a',{href:'#',textContent:'Sistemler',onclick:e=>{e.preventDefault();e.stopPropagation();ac()}},n.querySelector('a')?.parentNode===n?n:n);
-const a=n?.querySelector('a');if(a&&n.lastChild)a.after(n.lastChild);
+function ac(tur='sistem'){
+ if(tur==='sistem'){document.getElementById('zcek')?.remove();document.getElementById('zsx')?.remove();if(location.hash==='#sistem')route();else location.hash='sistem';return}
+ const V={organel:['Organel',[["Çekirdek", "5–10 µm", "", "Çekirdek zarfı,Por kompleksi,Kromatin,Çekirdekçik", "Genetik kontrol ve transkripsiyon", "Görev:Genetik kontrol ve transkripsiyon", "Çift zardan oluşan çekirdek zarfıyla çevrilidir.;Zarftaki por kompleksleri çekirdek ile sitoplazma arasındaki madde geçişini denetler.;Ökaryot DNA’sının büyük bölümü burada kromatin hâlinde bulunur.;DNA replikasyonu ve transkripsiyon burada gerçekleşir.;Çekirdekçik, rRNA üretimi ve ribozom alt birimlerinin birleştirilme yeridir.", "cell nucleus", "Hücre", "img/f12674652014a911.webp"], ["Mitokondri", "0,5–3 µm", "", "Dış zar,İç zar,Krista,Matriks", "ATP üretimi ve hücresel solunum", "Görev:ATP üretimi ve hücresel solunum", "ATP üretimi ve hücresel solunum", "Mitokondri", "Hücre", "img/8f6016596778ed0e.webp"], ["Kloroplast", "yaklaşık 5–10 µm", "", "Dış ve iç zar,Tilakoit,Granum,Stroma", "Fotosentez ve karbon bağlama", "Görev:Fotosentez ve karbon bağlama", "Bitkilerde ve alglerde bulunur.;İki zarlı bir zarfın içinde stroma ve tilakoit zar sistemi vardır.;Işığa bağlı tepkimeler tilakoit zarlarında gerçekleşir.;Calvin döngüsüyle CO₂ stromada bağlanır.;Kendi DNA’sı vardır; siyanobakteri kökenli olduğu kabul edilir.", "chloroplast", "Hücre", "img/41a76136f09b65ff.webp"], ["Granüllü ER", "", "", "Yapısı,Görevi", "Protein sentezi ve katlanma", "Görev:Protein sentezi ve katlanma", "Yüzeyi ribozomlarla kaplı zar sistemidir.;Salgılanacak ve zara yerleşecek proteinlerin birçoğu burada sentezlenir.;Proteinler lümende katlanır ve kalite kontrolünden geçer.;N-bağlı glikozilasyon burada başlar.", "endoplasmic reticulum", "Hücre", "img/f1451c38a609e18e.webp"], ["Düz ER", "", "", "Yapısı,Görevi", "Lipit sentezi ve detoksifikasyon", "Görev:Lipit sentezi ve detoksifikasyon", "Yüzeyinde ribozom bulunmaz.;Fosfolipit ve steroid sentezinde görev alır.;Karaciğer hücrelerinde birçok ilaç ve toksinin dönüştürülmesine katılır.;Kas hücrelerinde özelleşmiş biçimi kalsiyum depolar.", "endoplasmic reticulum", "Hücre", "img/c5ccb8fc86027566.webp"], ["Golgi aygıtı", "", "", "Cis yüz,Sisternalar,Trans yüz,Vezikül", "Değiştirme ve paketleme", "Görev:Değiştirme ve paketleme", "Yassı zar keselerinden (sisterna) oluşur.;ER’den gelen proteinler cis yüzden girer, trans yüzden ayrılır.;Proteinlerin ve lipitlerin şeker zincirlerini değiştirir.;Ürünleri zara, lizozoma veya salgıya yönlendirir.", "Golgi apparatus", "Hücre", "img/e6144e71e0416e15.webp"], ["Lizozom", "", "", "Zar,Sindirim enzimleri", "Hücre içi sindirim ve otofaji", "Görev:Hücre içi sindirim ve otofaji", "Sindirim enzimleri taşıyan tek zarlı bir organeldir.;İçi asidiktir (pH yaklaşık 5); enzimleri bu ortamda etkindir.;Proteinleri, nükleik asitleri, lipitleri ve karbonhidratları parçalar.;Otofajide yaşlı organellerin yıkımına katılır.", "lysosome", "Hücre", "img/f580dac129c9109f.webp"], ["Peroksizom ve koful", "", "", "Yapısı,Görevi", "Oksidasyon ve depolama", "Görev:Oksidasyon ve depolama", "Peroksizomlar oksidasyon tepkimeleri yürüten tek zarlı organellerdir.;Oluşan hidrojen peroksit katalaz ile parçalanır.;Çok uzun zincirli yağ asitlerinin yıkımına katılırlar.;Koful ayrı bir organeldir; bitkilerde büyük merkezî koful su ve madde depolar, turgor basıncına katkı sağlar.", "peroxisome", "Hücre", "img/d066ffc8222b2dba.webp"], ["Ribozom", "25–30 nm", "", "Büyük alt birim,Küçük alt birim", "mRNA’dan protein sentezi", "Görev:mRNA’dan protein sentezi", "Zarsız bir RNA–protein kompleksidir.;Ökaryot sitoplazmasında 80S tiptedir (60S ve 40S alt birimleri).;Prokaryotlarda 70S tiptedir.;mRNA’daki kodonları okuyarak amino asitleri peptit bağıyla birleştirir.", "ribosome", "Hücre", "img/59c8d3994612db6b.webp"], ["Sentrozom ve sentriyoller", "", "", "Sentriyoller,Perisentriyolar madde", "Mikrotübül düzenlenmesi ve iğ iplikleri", "Görev:Mikrotübül düzenlenmesi ve iğ iplikleri", "Hayvan hücrelerinde başlıca mikrotübül düzenleme merkezidir.;Birbirine dik iki sentriyol ve çevresindeki maddeden oluşur.;Sentriyoller dokuz üçlü mikrotübülden yapılıdır.;Hücre bölünmesinden önce eşlenir; yüksek bitkilerde sentriyol bulunmaz.", "centrosome", "Hücre", "img/971b6519b9cf6235.webp"], ["Hücre iskeleti", "", "", "Yapısı,Görevi", "Mekanik destek ve taşıma", "Görev:Mekanik destek ve taşıma", "Aktin filamentleri, ara filamentler ve mikrotübüllerden oluşur.;Hücrenin şeklini ve dayanıklılığını sağlar.;Motor proteinler vezikül ve organelleri bu raylar üzerinde taşır.;Hücre hareketi ve bölünmesinde görev alır.", "cytoskeleton", "Hücre", "img/e695b845ae28e5a1.webp"], ["Siller ve kamçılar", "", "", "Yapısı,Görevi", "Hareket ve duyusal algı", "Görev:Hareket ve duyusal algı", "Hücre zarıyla çevrili, mikrotübül temelli uzantılardır.;Hareketli ökaryot sil ve kamçılarında genellikle 9+2 mikrotübül düzeni vardır.;Hareket, dynein motor proteinleriyle sağlanır.;Birincil siller çoğunlukla hareketsizdir ve sinyal algılar.", "cilia", "Hücre", "img/39747bba9d834415.webp"]]],hucre:['Hücre',[["Hayvan hücresi", "Ökaryot", "", "Hücre zarı,Sitoplazma,Çekirdek,Mitokondri", "Çeperi olmayan ökaryot hücredir.", "Görev:Çeperi olmayan ökaryot hücredir.", "Sentrozom bulunur;Kloroplast bulunmaz", "animal cell", "Hayvanlar", ""], ["Bitki hücresi", "Ökaryot", "", "Hücre çeperi,Kloroplast,Merkezi vakuol,Çekirdek", "Selüloz çeperli, fotosentez yapabilen ökaryot hücredir.", "Görev:Selüloz çeperli, fotosentez yapabilen ökaryot hücredir.", "Çeper selülozdur;Büyük bir vakuol bulunur", "plant cell", "Bitkiler", ""], ["Bakteri", "Prokaryot", "", "Hücre çeperi,Hücre zarı,Nükleoit,Ribozom,Kamçı", "Zarla çevrili çekirdeği olmayan tek hücreli canlıdır.", "Görev:Zarla çevrili çekirdeği olmayan tek hücreli canlıdır.", "İkiye bölünerek çoğalır;70S ribozom taşır", "bacterium cell", "Hemen her ortam", ""], ["Mantar hücresi", "Ökaryot", "", "Hücre çeperi,Çekirdek,Vakuol,Mitokondri", "Kitin çeperli, besinini dışarıdan alan hücredir.", "Görev:Kitin çeperli, besinini dışarıdan alan hücredir.", "Çeper kitin içerir;Fotosentez yapmaz", "fungal cell", "Mantarlar", ""], ["Virüs", "Aselüler", "", "Kapsit,Genetik materyal,Zarf,Yüzey proteinleri", "Yalnızca konak hücre içinde çoğalabilen aselüler yapıdır.", "Görev:Yalnızca konak hücre içinde çoğalabilen aselüler yapıdır.", "DNA veya RNA taşır;Ribozomu yoktur", "virus structure", "Konak hücreler", ""], ["Bakteriyofaj", "Aselüler", "", "Baş,Kuyruk,Kuyruk lifleri,DNA", "Bakterileri enfekte eden virüstür.", "Görev:Bakterileri enfekte eden virüstür.", "Konağa tutunup genetik maddesini aktarır", "bacteriophage", "Bakteriler", ""]]],organ:['Organ',[["Kalp", "Pompa", "Dolaşım", "Sağ kulakçık,Sol kulakçık,Sağ karıncık,Sol karıncık,Kapakçıklar", "Kanı tüm vücuda pompalar.", "Görev:Kanı tüm vücuda pompalar.", "Dört odacıklıdır;Kendi uyarı sistemi vardır", "heart", "Göğüs boşluğu", ""], ["Akciğer", "Gaz değişimi", "Solunum", "Loblar,Bronşlar,Bronşçuklar,Alveoller", "Kan ile hava arasında gaz alışverişini sağlar.", "Görev:Kan ile hava arasında gaz alışverişini sağlar.", "Sağda üç, solda iki lob vardır", "lung", "Göğüs boşluğu", ""], ["Beyin", "Yönetim merkezi", "Sinir ve duyu", "Ön beyin,Orta beyin,Beyincik,Omurilik soğanı", "Vücudu yönetir; düşünme ve belleği sağlar.", "Görev:Vücudu yönetir; düşünme ve belleği sağlar.", "Nöron ve glia hücrelerinden oluşur", "brain", "Kafatası", ""], ["Karaciğer", "Metabolizma", "Sindirim", "Sağ lob,Sol lob,Lobül,Safra kanalları", "Metabolizma, depolama ve safra üretimini yürütür.", "Görev:Metabolizma, depolama ve safra üretimini yürütür.", "Glikojen depolar", "liver", "Karın sağ üst bölgesi", ""], ["Böbrek", "Süzme", "Boşaltım", "Korteks,Medulla,Nefron,Pelvis", "Kanı süzer ve idrar oluşturur.", "Görev:Kanı süzer ve idrar oluşturur.", "Temel işlev birimi nefrondur", "kidney", "Bel bölgesi", ""], ["Mide", "Sindirim", "Sindirim", "Fundus,Gövde,Pilor,Mukoza", "Besinleri parçalar; protein sindirimini başlatır.", "Görev:Besinleri parçalar; protein sindirimini başlatır.", "Asit ve pepsin salgılar", "stomach", "Karın sol üst bölgesi", ""], ["İnce bağırsak", "Emilim", "Sindirim", "Onikiparmak bağırsağı,Jejunum,İleum,Villus", "Sindirimi tamamlar ve besinleri emer.", "Görev:Sindirimi tamamlar ve besinleri emer.", "Villuslar emilim yüzeyini artırır", "small intestine", "Karın boşluğu", ""], ["Deri", "Koruma", "", "Epidermis,Dermis,Hipodermis", "Vücudu dış etkenlerden korur.", "Görev:Vücudu dış etkenlerden korur.", "Isı dengesine yardım eder", "skin", "Vücut yüzeyi", ""]]]}[tur];
+ const AD=V?V[0]:'Sistem',D=V?V[1]:S,IMG=V?D.map(x=>x[9]):TH;
+ document.getElementById('zcek')?.remove();
+ document.getElementById('zsx')?.remove();
+ const K=el('div',{id:'zsx'},document.body),TB=['3B Görünüm','Mikroskop Görüntüsü','Şematik Çizim','Karşılaştırma'];
+ let i=0,tab=0,acik=false,say=0;
+ const oku=()=>{try{return JSON.parse(localStorage.getItem('zb-sisfav'))||[]}catch(e){return[]}};
+ K.innerHTML=`<div class="ax"><aside><button class="marka" data-a="kapat"><img alt="F Zabion" src="${document.getElementById('home')?.src||''}" style="width:100%;max-width:220px"></button><div class="ic"><input type="search" placeholder="${AD} ara" aria-label="Ara"><div class="liste"></div></div></aside><main id="ana"></main></div>`;
+ const q=x=>K.querySelector(x);
+ const simKapat=()=>{const d=document.getElementById('sm');if(d){d.close();d.remove()}};
+ const kapat=()=>{say++;simKapat();K.remove()};
+ const sim=async(u,ad)=>{simKapat();const eski=HTMLDialogElement.prototype.showModal;
+  HTMLDialogElement.prototype.showModal=function(){if(this.id!=='sm')return eski.call(this);HTMLDialogElement.prototype.showModal=eski;u.append(this);this.show()};
+  simAc('insan','İnsan');let n=0;const z=setInterval(()=>{const c=u.querySelector('[data-sis]');if(c?.options.length){clearInterval(z);if([...c.options].some(o=>o.value===ad)){c.value=ad;c.onchange?.()}else{simKapat();u.innerHTML=`<img src="${IMG[i]}" alt="" onerror="this.remove()" style="width:220px;max-width:60%;border-radius:14px"><p>Bu sistemin 3B modeli henüz eklenmemiş.</p>`}}else if(++n>60||!u.isConnected)clearInterval(z)},300)};
+ const foto=async(kutu,sorgu)=>{const id=say;kutu.textContent='Görüntü aranıyor…';let l=[];try{l=await gorselAra(sorgu)}catch(e){}
+  if(id!==say||!kutu.isConnected)return;const f=l[0];if(!f){kutu.textContent='Görüntü bulunamadı.';return}
+  kutu.innerHTML='';el('img',{src:f.k,alt:sorgu},kutu).style.width='100%';el('small',{textContent:f.c},kutu)};
+ const EN=['circulatory','respiratory','digestive','nervous','muscular','skeletal','endocrine','urinary','immune','lymphatic','reproductive','integumentary'];
+ const en=s=>s[7]||(EN.find((x,j)=>['Dola','Solu','Sind','Sini','Kas','İske','Endo','Üri|Boşa','Bağı','Lenf','Ürem','Örtü|Deri'][j].split('|').some(p=>s[0].startsWith(p)))||s[0])+' system';
+ const sahne=()=>{const s=D[i],H=q('#sahne');say++;simKapat();K.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-selected',+b.dataset.t===tab));H.innerHTML='';
+  if(tab===0){const ps=s[3].split(',');
+  H.innerHTML=`<div class="dbar"><button data-b="kay">Sayfayı kaydır</button><button data-b="ad">Adları gizle/göster</button><button data-b="buyut">Büyüt/küçült</button></div><div class="dbas"><b>${s[0]} (${ps.length} yapı)</b><small>İncelemek için bir yapıya dokunun</small></div><div class="dcip"><button class="sec">Tümü</button>${ps.map(x=>`<button>${x}</button>`).join('')}<button data-b="sifir">Sıfırla</button></div><div class="sim"></div><div class="dbilgi"><b></b><p></p></div><small class="not">Temsilî model, ölçekli değil</small>`;
+  const U=H.querySelector('.sim'),yaz=(a,b)=>{H.querySelector('.dbilgi b').textContent=a;H.querySelector('.dbilgi p').textContent=b};yaz(s[0]+' Genel Görünüm',s[4]);
+  H.querySelectorAll('.dbar button,.dcip button').forEach(b=>b.onclick=()=>{const k=b.dataset.b;
+   if(k==='kay'){const c=U.querySelector('canvas');if(c){const kilit=c.style.touchAction==='pan-y';c.style.touchAction=kilit?'none':'pan-y';b.classList.toggle('sec',!kilit)}return}
+   if(k==='buyut')return U.classList.toggle('buyuk'),dispatchEvent(new Event('resize'));
+   if(k==='ad'||k==='sifir')U.querySelector(`[data-s="${k}"]`)?.click();
+   if(k==='ad')return;
+   H.querySelectorAll('.dcip button').forEach(x=>x.classList.remove('sec'));
+   if(k==='sifir'){H.querySelector('.dcip button').classList.add('sec');return yaz(s[0]+' Genel Görünüm',s[4])}
+   b.classList.add('sec');b.textContent==='Tümü'?yaz(s[0]+' Genel Görünüm',s[4]):yaz(b.textContent,s[0]+' yapısının bir bölümü. Görüntüsü için soldaki listeden bu adı seçin.')});
+  sim(U,s[2]||s[0]);if(yetkili())el('button',{type:'button',className:'mekle',textContent:'3B model ekle / güncelle',onclick:()=>{const u=s[2]||s[0];kapat();uc(u)}},H)}
+  else if(tab===1)foto(el('div',{className:'mk'},H),en(s)+' histology');
+  else if(tab===2)H.innerHTML=`<div class="sema">${IMG[i]?`<img src="${IMG[i]}" alt="${s[0]}">`:''}<small class="not">Temsilî çizim</small></div>`;
+  else H.innerHTML=`<div style="overflow-x:auto"><table><tr><th>${AD}</th><th>Alt yapılar</th><th>Tanım</th></tr>${D.map(x=>`<tr><td>${x[0]}</td><td>${x[3]}</td><td>${x[4]}</td></tr>`).join('')}</table></div>`};
+ const sol=()=>{const a=q('.liste'),f=q('input').value.toLocaleLowerCase('tr');a.innerHTML=D.map((s,j)=>(s[0]+s[3]).toLocaleLowerCase('tr').includes(f)?`<button data-sx="${j}" class="${j===i?'sec':''}">${IMG[j]?`<img src="${IMG[j]}" alt="">`:''}<span>${s[0]}</span><em>${j===i&&acik?'⌄':'›'}</em></button>${j===i&&acik?`<div class="altk">${s[3].split(',').map(o=>`<button data-o="${o}">${o}</button>`).join('')}</div>`:''}`:'').join('')};
+ const sayfa=()=>{const[ad,sl,,org,tan,gor,bil]=D[i],o=org.split(','),ak=(t,v)=>`<details class="ak"><summary>${t}</summary><p>${v}</p></details>`,liste=(x)=>x.split(';').map(y=>y.replace(':',': ')).join('<br>');
+  q('#ana').innerHTML=`<div class="ust"><div class="ekmek"><button data-a="kapat">Biyoloji Atlası</button>› <button>${ad}</button></div><button data-t="3">⇄ Karşılaştırma</button><button data-a="fav">${oku().includes(ad)?'★ Favorilerde':'☆ Favorilere ekle'}</button><button data-a="pencere">3B penceresi</button></div>
+  <section class="giris"><div><h1>${ad}</h1><i>${sl}</i><p>${tan}</p></div>${[['Yapı',org],['Temel görev',gor.split(';').map(y=>y.split(':')[0])],['Alt yapı sayısı',o.length+' ana yapı'],['Bulunduğu yerler',D[i][8]||'İnsan vücudu']].map(x=>`<div class="kut"><b>${x[0]}</b><p>${x[1]}</p></div>`).join('')}</section>
+  <div class="orta"><div><section class="gor"><div class="tabs">${TB.map((t,j)=>`<button data-t="${j}">${t}</button>`).join('')}</div><div id="sahne"></div></section><h3>${ad} alt başlıkları</h3><div class="alt">${o.map(x=>`<button data-o="${x}"><b>${x}</b></button>`).join('')}</div></div>
+  <div><section class="kay"><h3>${AD} hakkında</h3><p>${tan}</p>${ak('Yapısı ve bölümleri',org)+ak('Görevi ve işleyişi',liste(gor))+ak('Genel bilgiler',liste(bil))}<a class="ara" target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(en(D[i]))}">Derinlemesine Araştır</a></section><section class="kay"><h3>Gerçek görüntüsü</h3><div class="mk mini" id="gercek"></div></section></div></div>`;
+  sahne();foto(q('#gercek'),en(D[i])+' anatomy')};
+ K.onclick=e=>{const b=e.target.closest('[data-sx],[data-t],[data-a],[data-o]');if(!b||b.closest('#sm'))return;const d=b.dataset;
+  if(d.a==='kapat')return kapat();
+  if(d.a==='pencere'){const u=D[i][2];if(!u)return;kapat();return uc(u)}
+  if(d.a==='fav'){const ad=D[i][0],f=oku(),n=f.includes(ad)?f.filter(x=>x!==ad):[...f,ad];try{localStorage.setItem('zb-sisfav',JSON.stringify(n))}catch(e){}b.textContent=n.includes(ad)?'★ Favorilerde':'☆ Favorilere ekle';return}
+  if(d.t){tab=+d.t;return sahne()}
+  if(d.o){tab=1;sahne();say++;return foto(q('#sahne .mk'),d.o+' '+en(D[i])),foto(q('#gercek'),d.o+' anatomi')}
+  const j=+d.sx;acik=j===i?!acik:true;if(j!==i){i=j;tab=0;sol();sayfa()}else sol()};
+ q('input').oninput=sol;addEventListener('hashchange',kapat,{once:true});sol();sayfa()}
+
+function cekmeceler(){
+ document.getElementById('zcek')?.remove();document.getElementById('zsx')?.remove();
+ const C=el('div',{id:'zcek'},document.body);
+ C.innerHTML=`<button data-c="x">‹ Ana Sayfa</button><h1>Biyolojik Yapılar</h1><div>${[['organel','Organeller'],['hucre','Hücreler'],['doku','Dokular'],['organ','Organlar'],['sistem','Sistemler']].map(x=>`<button data-c="${x[0]}">${x[1]} ›</button>`).join('')}</div>`;
+ C.onclick=e=>{const t=e.target.closest('[data-c]')?.dataset.c;if(!t)return;C.remove();if(t==='x')location.hash='';else if(t==='doku')location.hash='dokular';else ac(t)}}
+addEventListener('click',e=>{const t=e.target.closest?.('a[href="#yapilar"],[data-n="yapilar"],[data-n="hucreler"]');if(!t||t.closest('#zcek'))return;e.preventDefault();e.stopImmediatePropagation();
+ if(t.matches('a')||/Biyolojik Yapılar/.test(t.textContent))cekmeceler();else ac(t.dataset.n==='yapilar'?'organel':'hucre')},true);
+addEventListener('hashchange',()=>{document.getElementById('zcek')?.remove();if(location.hash==='#yapilar')cekmeceler()});
+if(location.hash==='#yapilar')setTimeout(cekmeceler);
+el('style',{textContent:`#zcek{position:fixed;inset:0;z-index:900;overflow:auto;background:#021014;color:#e8f4ff;padding:16px}#zcek button{background:#06232a;color:inherit;border:1px solid #1d6663;border-radius:14px;padding:14px;font:inherit}#zcek>div{display:grid;gap:10px;max-width:640px}#zcek>div button{text-align:left;font-size:18px}
+@media(max-width:700px){.zc{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:6px!important}.zc>*{padding:8px 4px!important;min-height:0!important;font-size:12px}.zc svg{width:24px;height:24px}.zh h1{font-size:28px!important}.zo{display:grid!important;grid-template-columns:repeat(5,1fr)!important;gap:4px!important}.zo figure{margin:0;font-size:10px}.zo img{max-width:100%!important}}`},document.head);
+{
+const DTs=[],DXs={},DGs={},img={};
+S.forEach((x,i)=>{const[ad,sl,u,org,tan,gor,bil]=x,q=u+' anatomy',g=gor.split(';').map(y=>y.split(':')[0]).join(', ');
+ const EN=['circulatory','respiratory','digestive','nervous','muscular','skeletal','endocrine','urinary','immune','lymphatic','reproductive','integumentary'][i]||u;
+ img[ad]=TH[i];DGs[ad]=[ad,'',''];DGs[ad]=['','','',[]];DXs[ad]=[tan,org.split(',').join(', '),gor.replace(/:/g,': ').split(';').join('<br>'),bil.split(';').join('<br>')];
+ DTs.push(['0',ad,sl,org.split(',').join(', '),g,'İnsan vücudu',EN+' system anatomy']);
+ org.split(',').forEach(o=>DTs.push(['1',o,ad,ad+' yapısı',g,'İnsan vücudu',o+' anatomy']))});
+const sahne=(H,sis,ad)=>{const x=S.find(y=>y[0]===sis),ps=x[3].split(',');document.getElementById('sm')?.remove();
+ H.innerHTML=`<div class="dbar"><button data-b="ad">Adları gizle/göster</button><button data-b="buyut">Büyüt/küçült</button></div><div class="dbas"><b>${sis} (${ps.length} yapı)</b></div><div class="dcip">${ps.map(p=>`<button class="${p===ad?'sec':''}" data-p="${p}">${p}</button>`).join('')}<button data-b="sifir">Sıfırla</button></div><div class="sim"></div><div class="dbilgi"><b>${ad} genel görünüm</b><p>${x[4]}</p></div><small class="not">Temsilî model, ölçekli değil</small>`;
+ const U=H.querySelector('.sim'),eski=HTMLDialogElement.prototype.showModal;
+ U.onclick=e=>e.stopPropagation();
+ H.querySelectorAll('.dbar button,.dcip button').forEach(b=>b.onclick=e=>{e.stopPropagation();const k=b.dataset.b;if(k==='buyut'){U.classList.toggle('buyuk');dispatchEvent(new Event('resize'))}else if(k)U.querySelector(`[data-s="${k}"]`)?.click();else{H.querySelectorAll('.dcip button').forEach(y=>y.classList.toggle('sec',y===b));H.querySelector('.dbilgi b').textContent=b.dataset.p}});
+ HTMLDialogElement.prototype.showModal=function(){if(this.id!=='sm')return eski.call(this);HTMLDialogElement.prototype.showModal=eski;U.append(this);this.show()};
+ simAc('insan','İnsan');let n=0;const z=setInterval(()=>{const c=U.querySelector('[data-sis]');if(c?.options.length){clearInterval(z);if([...c.options].some(o=>o.value===x[2]&&o.textContent.includes('●'))){c.value=x[2];c.onchange?.()}else{document.getElementById('sm')?.remove();U.innerHTML=`<img src="${img[sis]}" alt="" style="max-width:60%"><p>Bu sistemin 3B modeli henüz eklenmemiş.</p>`;U.classList.add('bos');H.querySelector('.dbar').hidden=true}}else if(++n>60||!U.isConnected)clearInterval(z)},300)};
+window.ZS={DT:DTs,DX:DXs,DG:DGs,img,sahne};
+addEventListener('hashchange',()=>{if(location.hash!=='#sistem')document.querySelector('#sahne #sm')?.remove()});
+if(location.hash==='#sistem')setTimeout(route);
+}
+el('style',{textContent:`#sahne .dbar[hidden]{display:none}.ax #sahne>.gun.ust{position:static!important;display:block;width:fit-content;margin:8px auto;border:1px solid #4ff0b4;border-radius:12px;padding:10px 24px}#sahne .sim.bos{height:auto!important;padding:12px}@media(max-width:800px){.ax .tabs{display:grid!important;grid-template-columns:1fr 1fr;gap:6px;overflow:visible;padding:6px}.ax .tabs button{white-space:normal!important;min-width:0;padding:10px 4px!important;font-size:13px}}#sahne .sim,#sahne .sim #sm{position:relative;width:100%;height:520px;text-align:center}#sahne .sim #sm{margin:0;padding:0;max-width:none;max-height:none;border:0;display:flex;flex-direction:column}#sahne .sim .sahne{flex:1;min-height:0}#sahne .sim [data-s=kapat],#sahne .sim .ust{display:none!important}#sahne .sim .arac{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}#sahne .sim.buyuk,#sahne .sim.buyuk #sm{height:80vh}#sahne .dbar,#sahne .dcip{display:flex;flex-wrap:wrap;gap:8px;padding:8px}.ax #sahne .dbar button,.ax #sahne .dcip button{border:1px solid #1d6663;padding:8px 12px}.ax #sahne .dcip button.sec{border-color:#4ff0b4}#sahne .dbas,#sahne .dbilgi{border:1px solid #2a5d8f;border-radius:12px;padding:8px 14px;margin:8px auto;max-width:560px}#sahne>.not{display:block;text-align:center}.ax .kay .ara,.ax #sahne .mekle{display:block;text-align:center;margin:8px auto;border:1px solid #1d6663;border-radius:12px;padding:12px}@media(max-width:800px){#sahne .sim,#sahne .sim #sm{height:400px}}`},document.head);
+el('style',{textContent:`#zsx{position:fixed;inset:0;z-index:900;overflow:auto;background:#021014;color:#e8f4ff}#zsx .sim,#zsx .sim #sm{position:relative;width:100%;height:520px}#zsx .sim #sm{margin:0;padding:0;max-width:none;max-height:none;border:0;display:flex;flex-direction:column}#zsx .sim .sahne{flex:1;min-height:0}#zsx .sim [data-s=kapat],#zsx .sim .ust{display:none!important}#zsx .sim{text-align:center}#zsx .kay .ak{border:1px solid #1d6663!important;border-radius:16px;padding:14px;margin:8px 0;background:#06232a}#zsx .kay .ak summary{color:#56cfe1;font-weight:700;cursor:pointer}#zsx .mekle{display:block;margin:8px auto;border:1px solid #4ff0b4;border-radius:12px;padding:10px 16px}#zsx .dbar,#zsx .dcip{display:flex;flex-wrap:wrap;gap:8px;padding:8px}#zsx .dbar button,#zsx .dcip button{border:1px solid #1d6663;border-radius:10px;padding:8px 14px}#zsx .dcip button{font-size:12px;padding:5px 10px}#zsx button.sec{border-color:#4ff0b4}#zsx .dbas,#zsx .dbilgi{border:1px solid #2a5d8f;border-radius:12px;padding:8px 14px;margin:6px 8px;width:fit-content}#zsx .dbas small{display:block}#zsx .dbilgi{margin:8px auto;max-width:560px}#zsx .dbilgi p{margin:4px 0 0}#zsx #sahne>.not{display:block;text-align:center}#zsx .sim.buyuk,#zsx .sim.buyuk #sm{height:80vh!important}#zsx .ara{display:block;text-align:center;border:1px solid #1d6663;border-radius:12px;padding:12px;text-decoration:none}#zsx .liste{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+#zsx .liste>button{display:flex!important;flex-direction:row!important;align-items:center!important;gap:10px;width:100%!important;height:auto!important;min-height:52px!important;aspect-ratio:auto!important;border-radius:12px!important;clip-path:none!important;padding:6px 10px!important;margin:0!important;border:1px solid #1d6663!important;background:#06232a!important;text-align:left}
+#zsx .liste>button.sec{border:2px solid #4ff0b4!important}
+#zsx .liste img{width:34px!important;height:34px!important;flex:none;object-fit:cover;border-radius:8px!important}
+#zsx .liste span{flex:1;font-size:14px}#zsx .liste em{font-style:normal}
+#zsx .altk{display:grid;gap:4px;padding-left:28px}
+@media(max-width:800px){#zsx .ax{display:block!important}#zsx .ax aside{position:static!important;height:auto!important;max-height:38vh!important;overflow:auto;padding:8px}#zsx .ax .marka img{max-width:130px!important}#zsx #ana{padding:8px!important;min-width:0}
+#zsx .ust{display:flex;flex-wrap:wrap;gap:6px}#zsx .giris{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px}#zsx .giris>div:first-child{grid-column:1/-1}#zsx .orta{display:block!important}#zsx .orta>div{min-width:0;margin-bottom:12px}
+#zsx .tabs{display:grid!important;grid-template-columns:1fr 1fr;gap:4px;overflow:visible}#zsx .alt{grid-template-columns:1fr 1fr!important}#zsx .sim,#zsx .sim #sm{height:420px!important;width:100%!important}#zsx .sim .arac{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}#zsx .sim label{width:46%}#zsx .sim input[type=range]{width:100%}}
+`},document.head);
+const n=document.querySelector('header nav');0;
+addEventListener('click',e=>{if(e.target.closest?.('[data-n="sistemler"]')){e.preventDefault();e.stopImmediatePropagation();ac()}},true);
 addEventListener('click',e=>{const k=e.target.closest?.('.zd,.soon');if(k&&/Sistemler/.test(k.textContent)){e.preventDefault();e.stopImmediatePropagation();ac()}},true);
 })();
 </script>
@@ -3768,5 +3836,262 @@ addEventListener('submit',e=>{if(!['hf','f'].includes(e.target.id))return;const 
 const o=typeof OR!=='undefined'&&OR.find(o=>k(o.ad)===v||o.id===v);
 const y=o?'org-'+o.id:{'organeller':'yapilar','hücreler':'hucreler','dokular':'dokular','canlılar':'canlilar'}[v];
 if(y){e.preventDefault();e.stopImmediatePropagation();location.hash=y}},true);
+</script>
+<script id="zabion-organel-3b">
+(()=>{
+// Organel sayfaları: temsilî 3B model ve yapı şeması
+const PI=Math.PI,dz=(n,f)=>Array.from({length:n},(_,i)=>f(i,n));
+const nok=(n,r,b=.09)=>dz(n,i=>{const y=1-2*(i+.5)/n,a=i*2.4,q=Math.sqrt(1-y*y);return['s',b,[r*q*Math.cos(a),r*y,r*q*Math.sin(a)]]});
+const kabuk=(r,o=[1,1,1])=>[['k',r,[0,0,0],o]];
+const D={
+cekirdek:[['Çekirdek zarı','#8a6bd1','Çift zardır.',kabuk(1.7)],['Por kompleksleri','#e6c36a','Moleküllerin giriş çıkışını sağlar.',nok(24,1.72)],['Kromatin','#4fd8e8','DNA ve proteinlerden oluşur.',dz(5,i=>['t',.55+i*.08,.07,[(i-2)*.25,(i%2)*.4-.3,0],[i,i*.7,0]])],['Çekirdekçik','#ff8a8a','Ribozom alt birimlerinin yapımı başlar.',[['s',.5,[.45,.2,.2]]]]],
+mitokondri:[['Dış zar','#d9829f','Organeli çevreler.',kabuk(1.2,[1.7,1,1])],['Krista','#ffc56b','İç zarın kıvrımlarıdır; ATP üretimi burada olur.',dz(7,i=>['c',.85-Math.abs(i-3)*.09,.09,[(i-3)*.45,i%2?.18:-.18,0],[0,0,PI/2]])],['mtDNA','#4fd8e8','Mitokondrinin kendi halkasal DNA’sıdır.',[['t',.2,.04,[.2,.1,.7],[0,0,0]]]]],
+kloroplast:[['Çift zar','#6fbf73','Organeli çevreler.',kabuk(1.2,[1.8,.9,1])],['Granum (tilakoit yığınları)','#2e9e57','Işığa bağlı tepkimeler burada olur.',[-1.1,0,1.1].flatMap((x,j)=>dz(5,i=>['c',.38,.1,[x,(i-2)*.15+(j===1?.1:-.1),0],[0,0,0]]))],['Stroma lamelleri','#a5e07a','Granumları birbirine bağlar.',[['c',.05,2.2,[0,0,0],[0,0,PI/2]]]]],
+ger:[['Sisternalar','#4f9fe8','Yassı zar keseleridir.',dz(4,i=>['s',1.4-i*.12,[0,(i-1.5)*.5,0],[1.3,.1,.8]])],['Ribozomlar','#e6c36a','Zara bağlı protein sentezi yapar.',dz(4,i=>nok(16,1.4-i*.12,.07).map(m=>['s',.07,[m[2][0]*1.3,(i-1.5)*.5+(m[2][1]>0?.14:-.14),m[2][2]*.8]])).flat()]],
+der:[['Zar tüpleri','#38d5e8','Lipit sentezi ve detoksifikasyonda görevlidir.',dz(9,i=>['t',.55,.13,[((i%3)-1)*.85,(Math.floor(i/3)-1)*.65,((i%2)-.5)*.5],[i*.6,i*.9,0]])]],
+golgi:[['Sisternalar','#ffc56b','Proteinleri işler ve ayırır.',dz(5,i=>['t',1.5-Math.abs(i-2)*.2,.14,[0,(i-2)*.38,0],[PI/2,0,0],PI*1.1])],['Veziküller','#ff8a8a','Maddeleri taşır.',dz(9,i=>['s',.16,[Math.cos(i*.8)*1.9,(i%5-2)*.4,Math.sin(i*.8)*.9]])]],
+lizozom:[['Zar','#c77dd6','Sindirim enzimlerini içeride tutar.',kabuk(1.5)],['Enzimler','#ffc56b','Asidik ortamda sindirim yapar.',nok(30,.9,.13)]],
+peroksizom:[['Peroksizom zarı','#6fd1a5','Tek zarlıdır.',kabuk(1.3)],['Kristal çekirdek','#e6c36a','Bazı hücrelerde yoğun enzim kristali bulunur.',[['c',.45,.7,[0,0,0],[.5,0,.5]]]],['Enzimler','#4fd8e8','Hidrojen peroksidi parçalayan katalaz bunlardandır.',nok(18,.85,.1)]],
+ribozom:[['Büyük alt birim','#4f9fe8','Peptit bağını kurar.',[['s',1.2,[0,.45,0],[1,.85,1]]]],['Küçük alt birim','#ffc56b','mRNA’yı okur.',[['s',.95,[0,-.8,0],[1.15,.55,1]]]],['mRNA','#ff8a8a','Amino asit sırasını taşır.',[['c',.07,4,[0,-.4,.75],[0,0,PI/2]]]]],
+sentrozom:[...[['Ana sentriyol','#4fd8e8',[-.6,0,0],0],['Yavru sentriyol','#ffc56b',[1,0,0],1]].map(([a,r,p,y])=>[a,r,'Dokuz üçlü mikrotübülden oluşur.',dz(9,i=>dz(3,j=>{const q=i*2*PI/9+j*.18,R=.55+j*.07,u=Math.cos(q)*R,v=Math.sin(q)*R;return y?['c',.055,1.6,[p[0],u,v],[0,0,PI/2]]:['c',.055,1.6,[p[0]+u,p[1],v],[0,0,0]]})).flat()])],
+iskelet:[['Mikrotübüller','#4fd8e8','En kalın iplikçiklerdir; taşınma yollarıdır.',dz(6,i=>['c',.09,3.4,[0,0,0],[i*PI/6,0,i*1.3]])],['Ara filamentler','#e6c36a','Mekanik dayanıklılık sağlar.',dz(5,i=>['t',.8+i*.15,.045,[0,0,0],[i*1.1,i*.5,0]])],['Aktin filamentleri','#ff8a8a','Hücre şekli ve hareketinde görevlidir.',dz(24,i=>['c',.025,.9,[Math.cos(i*2.4)*1.6,(i%8-4)*.35,Math.sin(i*2.4)*1.6],[i,0,i*.5]])]],
+sil:[['Periferik ikili mikrotübüller','#4fd8e8','Dokuz çift halinde dizilir (hareketli sil).',dz(9,i=>[0,1].map(j=>{const q=i*2*PI/9+j*.14;return['c',.085,3,[Math.cos(q),0,Math.sin(q)],[0,0,0]]})).flat()],['Merkezî mikrotübüller','#ffc56b','Ortadaki iki tekli tüptür.',[-.13,.13].map(x=>['c',.09,3,[x,0,0],[0,0,0]])],['Plazma zarı','#8a6bd1','Sili dıştan sarar.',[['z',1.35,3]]]]
+};
+const css=document.createElement('style');css.textContent='#z-o3 .alan{height:320px;border-radius:var(--z-r);background:var(--z-bg);overflow:hidden;touch-action:none;position:relative}#z-o3 .alan canvas{display:block}#z-o3 .sema{list-style:none;padding:0;margin:var(--z-b3) 0 0}#z-o3 .sema button{display:block;width:100%;text-align:left;margin:var(--z-b2) 0;padding:var(--z-b3);background:var(--z-bg2);color:var(--z-metin);border:1px solid var(--z-cizgi);border-left:8px solid var(--r);font:inherit}#z-o3 .sema small{display:block}';document.head.append(css);
+function ciz(alan,d){const T=THREE,R=new T.WebGLRenderer({antialias:true,alpha:true}),S=new T.Scene(),C=new T.PerspectiveCamera(40,1,.1,50),g=new T.Group();
+R.setPixelRatio(Math.min(devicePixelRatio,2));alan.textContent='';alan.append(R.domElement);const l=new T.DirectionalLight(0xffffff,.7);l.position.set(3,4,5);S.add(g,l,new T.HemisphereLight(0xffffff,0x223344,.8));
+const P=d.map(x=>x[3].map(m=>{const[t,a]=m,kab=t==='k'||t==='z';const geo=t==='s'?new T.SphereGeometry(a,20,14):t==='k'?new T.SphereGeometry(a,40,28):t==='t'?new T.TorusGeometry(a,m[2],10,48,m[5]||PI*2):new T.CylinderGeometry(t==='z'?a:a,a,t==='z'?m[2]:m[2],t==='z'?32:12,1,t==='z');
+const mat=new T.MeshStandardMaterial({color:x[1],roughness:.55,transparent:true,opacity:kab?.25:1,depthWrite:!kab,side:T.DoubleSide}),o=new T.Mesh(geo,mat);o.userData.op=mat.opacity;
+const p=t==='t'?m[3]:t==='c'?m[3]:t==='z'?null:m[2];if(p)o.position.set(...p);if((t==='s'||t==='k')&&m[3])o.scale.set(...m[3]);if(t==='t'||t==='c')o.rotation.set(...m[4]);g.add(o);return o}));
+let z=7,x=.35,y=-.4,s,don=true,id;g.rotation.set(x,y,0);
+const el=R.domElement;el.onpointerdown=e=>{s=[e.clientX,e.clientY];don=false;el.setPointerCapture(e.pointerId)};el.onpointerup=el.onpointercancel=()=>s=null;el.onpointermove=e=>{if(!s)return;y+=(e.clientX-s[0])*.01;x+=(e.clientY-s[1])*.01;s=[e.clientX,e.clientY]};
+let w=0;const dongu=()=>{if(!el.isConnected){R.dispose();R.forceContextLoss();return}const a=alan.clientWidth,h=alan.clientHeight;if(a+h!==w){w=a+h;R.setSize(a,h,false);el.style.width=el.style.height='100%';C.aspect=a/h;C.updateProjectionMatrix()}if(don)y+=.004;g.rotation.set(x,y,0);C.position.z=z*Math.max(1,1.1/C.aspect);R.render(S,C);id=requestAnimationFrame(dongu)};dongu();
+return{sec:n=>P.forEach((L,i)=>L.forEach(o=>o.material.opacity=n<0||i===n?o.userData.op:.07)),yak:k=>z=Math.min(14,Math.max(4,z+k)),sifir:()=>{x=.35;y=-.4;z=7;don=true}}}
+let bekle;
+const kur=()=>{bekle=0;const m=document.getElementById('m'),yer=m?.querySelector('.stg');if(!yer||m.querySelector('#z-o3'))return;const ad=m.querySelector('h1.yh')?.textContent.split('· ')[1];const o=typeof OR!=='undefined'&&OR.find(o=>o.ad===ad);const d=o&&D[o.id];if(!d)return;
+const b=document.createElement('section');b.className='p';b.id='z-o3';b.innerHTML='<h2>3B model</h2><div class="alan"><p class="m">Model yükleniyor…</p></div><div class="sr"></div><small>Temsilî modeldir, ölçekli değildir; uzman doğrulamasından geçmedi.</small><h2>Yapı şeması</h2><ul class="sema"></ul>';
+let api,secili=-1;d.forEach((x,i)=>{const li=document.createElement('li'),t=document.createElement('button'),k=document.createElement('small');t.type='button';t.style.setProperty('--r',x[1]);t.textContent=x[0];k.textContent=x[2];t.append(k);t.setAttribute('aria-pressed','false');t.onclick=()=>{secili=secili===i?-1:i;api?.sec(secili);b.querySelectorAll('.sema button').forEach((e,j)=>e.setAttribute('aria-pressed',j===secili))};li.append(t);b.querySelector('.sema').append(li)});
+for(const[t,f]of[['Yaklaş',()=>api?.yak(-1)],['Uzaklaş',()=>api?.yak(1)],['Sıfırla',()=>api?.sifir()]]){const e=document.createElement('button');e.type='button';e.className='bgd';e.textContent=t;e.onclick=f;b.querySelector('.sr').append(e)}
+(m.querySelector('.ld')||yer).after(b);const alan=b.querySelector('.alan');
+load3().then(()=>{if(alan.isConnected)api=ciz(alan,d)}).catch(e=>{console.warn('o3',e.stack||e);alan.innerHTML='<p class="m">3B kitaplığı yüklenemedi. Bağlantınızı kontrol edip sayfayı yenileyin.</p>'})};
+new MutationObserver(()=>{bekle||=requestAnimationFrame(kur)}).observe(document.body,{childList:true,subtree:true});kur();
+})();
+</script>
+<script>(()=>{
+if(typeof MK==='undefined')return;
+MK.kaynaklar.forEach(k=>k.url=k.url.replace('/articles/4250044','/articles/PMC4250044/'));
+const AD={yapi:'Yapısı',gorev:'Görevleri',genetik:'Genetik',gelisim:'Gelişim',koken:'Evrimsel köken',saglik:'Hastalıklar'};
+const K={mitokondri:MK.ad,'okaryot-hucre':'Ökaryot hücre','hucresel-solunum':'Hücresel solunum','oksidatif-fosforilasyon':'Oksidatif fosforilasyon','atp-sentezi':'ATP sentezi'};
+const R=[['mitokondri','parçasıdır','okaryot-hucre'],['mitokondri','görev yapar','hucresel-solunum'],['mitokondri','görev yapar','atp-sentezi'],['oksidatif-fosforilasyon','parçasıdır','hucresel-solunum']];
+const AGAC={
+'canlilar-atlasi':['Canlılar Atlası','canli','Canlılık ve sınıflandırma;Bakteriler;Arkeler;Ökaryotlar;Protistler;Mantarlar;Bitkiler;Hayvanlar;Virüsler;Taksonomik keşif;Filogenetik ağaç;Taksonomik ağ;Canlı karşılaştırma'],
+'biyolojik-yapilar':['Biyolojik Yapılar','yapi','Prokaryot hücre;Ökaryot hücre;Bitki hücresi;Hayvan hücresi;Diğer hücre tipleri;Çekirdek;Mitokondri;Ribozom;Endoplazmik retikulum;Golgi aygıtı;Lizozom;Peroksizom;Kloroplast;Diğer organeller;Epitel doku;Bağ doku;Kas doku;Sinir doku;Bitki dokuları;Kalp;Akciğer;Beyin;Karaciğer;Böbrek;Diğer organlar;Dolaşım sistemi;Solunum sistemi;Sindirim sistemi;Sinir sistemi;Kas sistemi;İskelet sistemi;Endokrin sistem;Üriner sistem;Bağışıklık sistemi;Lenfatik sistem;Üreme sistemi;Örtü sistemi;Tek katlı yassı epitel;Tek katlı kübik epitel;Tek katlı prizmatik epitel;Nöron;Bitki iletim demeti'],
+mekanizmalar:['Mekanizmalar','mekanizma','Hücresel mekanizmalar;Moleküler mekanizmalar;Genetik mekanizmalar;Fizyolojik mekanizmalar;Gelişimsel mekanizmalar;Hücre bölünmesi;Hücre içi taşıma;Hücre sinyalleşmesi;Hücre ölümü;DNA replikasyonu;Transkripsiyon;Translasyon;Protein sentezi;Enzimatik reaksiyonlar;DNA onarımı;Mutasyon;Rekombinasyon;Sinir iletimi;Kas kasılması;Homeostazi;Embriyonik gelişim;Hücresel solunum;Fotosentez'],
+evrim:['Evrim ve Filogeni','konu','Evrimsel temeller;Doğal seçilim;Genetik sürüklenme;Evrimde mutasyon;Gen akışı;Adaptasyon;Türleşme;Evrimsel tarih;Yaşamın kökeni;Jeolojik zaman çizelgesi;Filogeni;Kladistik;Ortak atalar;Moleküler filogeni;Evrimsel karşılaştırmalar'],
+ekoloji:['Ekoloji','konu','Ekolojik organizasyon;Birey;Popülasyon;Komünite;Ekosistem;Biyom;Biyosfer;Ekolojik ilişkiler;Av-avcı ilişkisi;Rekabet;Mutualizm;Kommensalizm;Parazitizm;Besin zincirleri;Besin ağları;Enerji akışı;Madde döngüleri;Biyoçeşitlilik;Habitat kaybı;Koruma biyolojisi;İklim değişikliği'],
+ogrenme:['Öğrenme Merkezi','konu','Öğrenme yolları;Konu anlatımları;Kavram haritaları;İnteraktif şemalar;3B modeller;Animasyonlar;Testler;Bilgi kartları;Eşleştirme;Sınav simülasyonları;Biyoloji sözlüğü;Latince terimler;Bilimsel kaynakça'],
+laboratuvar:['Araştırma Laboratuvarı','konu','Görüntüleme laboratuvarı;Mikroskopi;Görsel inceleme;3B laboratuvarı;Model görüntüleyici;Model yükleme;Yapı inceleme;Karşılaştırma laboratuvarı;Bilimsel veri laboratuvarı;Grafikler;Deneysel veriler;Araştırma ve kaynak merkezi']};
+const SEKME={canli:'Sınıflandırma;Genel özellikler;Morfoloji;Anatomi;Fizyoloji;Yaşam döngüsü;Beslenme;Üreme;Ekoloji;Evrimsel ilişkiler',yapi:'Yapısı;Görevleri;Mekanizmalar;Moleküler yapı;Hastalıklar;Evrimsel köken',mekanizma:'Amacı;Başlangıç koşulları;Aşamalar;Moleküller;Enzimler ve proteinler;Enerji ve reaksiyonlar;Düzenleme',konu:'Ayrıntılar;Örnekler'};
+const L=Object.entries(AGAC).flatMap(([b,[bad,tur,s]])=>s.split(';').map(ad=>({ad,b,bad,tur,id:slug(ad)})));
+const yetki=()=>['duzen','ghok','ght'].every(k=>{try{return localStorage.getItem(k)}catch(e){return 0}});
+// Sitenin kendi motor penceresini, kendi Güncelle düğmesiyle aynı yoldan açar
+const motor=(tur,ad)=>{const b=document.createElement('button');b.dataset.gun=tur;b.dataset.ad=ad;b.hidden=true;M.append(b);b.click();b.remove()};
+const gun=(tur,ad)=>yetki()?`<button data-motor="${tur}" data-ad="${esc(ad)}">Güncelle (${tur==='m'?'3B model':'görsel'})</button>`:'<p><small>Güncelle düğmesi düzenleme açıkken görünür.</small></p>';
+const P=[['dis','Dış zar',0x4fd8e8],['ara','Zarlar arası boşluk',0x6f8cff],['ic','İç zar',0xe6c36a],['krista','Kristalar',0xf09a4a],['matriks','Matriks',0x7a3f55],['dna','Mitokondriyal DNA',0x72e08a],['ribozom','Ribozomlar',0xeef1f2]];
+const st=document.createElement('style');
+st.textContent='#zk{position:fixed;inset:0;z-index:90;overflow:auto;background:#021014;color:#e8f4ff}#zk[hidden]{display:none}#zk .ax{min-height:100%}#zk .ax aside .marka{display:block}#zk .marka img{max-width:180px;height:auto}#zk #ana{padding:12px;margin:0;max-width:100%}#zk .ust{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}#zk .zagac,#zk .zagac ul,#zk .zagac li,#zk .zagac details{background:transparent!important;border:0!important;margin:0}#zk .zagac ul{list-style:none;margin:0;padding:0 0 0 10px}#zk .zagac a,#zk .zagac summary{display:block;padding:7px 8px;border-radius:8px;text-decoration:none;color:inherit;cursor:pointer}#zk .zagac a.sec{border:1px solid #2fd08c;background:#0b3a30}#zk .gor .tabs{display:flex;flex-wrap:wrap}#zk #zv{height:min(56vh,480px);overflow:auto;padding:8px}#zk #zv img{display:block;width:100%;height:80%;object-fit:contain}#zk #zv canvas,#zk #zv iframe,#zk #zv model-viewer,#zk #zv .uc{width:100%;height:min(44vh,380px)!important}#zk #zv .sema svg{width:100%;max-height:80%}#zk #zv .bos{display:grid;place-items:center;height:70%}#zk .kay{padding:10px}#zk .kay details{border:1px solid #154363;border-radius:10px;padding:10px;margin:8px 0}#zk .kay summary{cursor:pointer}#zk .zliste{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}#zk .zliste a{text-decoration:none}';
+document.head.append(st);
+let el=document.createElement('section');el.id='zk';const kok=el;el.hidden=true;document.body.append(el);
+let stop=null;
+const btn=(a,t,on)=>`<button data-${a} aria-pressed="${!!on}">${t}</button>`;
+function body(tab){
+ const q=s=>el.querySelector(s);stop?.();stop=null;
+ el.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===tab));
+ const c=q('#zi');
+ c.onclick=c.onchange=null;
+ if(tab==='iliski')c.innerHTML=iliskiler(L.find(x=>x.id==='mitokondri'));
+ else if(tab==='genel')c.innerHTML=`<p>${esc(MK.ozet)}</p>`;
+ else if(tab==='iliski')c.innerHTML='<ul>'+R.map(([a,t,b])=>`<li>${K[a]} → ${t} → ${K[b]}</li>`).join('')+'</ul><small>Mitokondri dışındaki konuların kayıtları henüz hazır değil.</small>';
+ else if(tab==='sema')sema(c,MK.ad);
+ else if(tab==='kaynak')c.innerHTML='<ul>'+MK.kaynaklar.map(k=>`<li><a href="${esc(k.url)}" target="_blank" rel="noopener">${esc(k.baslik)}</a></li>`).join('')+'</ul>';
+ else if(tab==='3b'){const z=el.querySelector('#zi');z.innerHTML=gun('m',MK.ad)+'<div></div>';const k=z.lastChild,u=REPO.m[slug(MK.ad)];u?repoModel(k,u,REPO.t['modeller/'+slug(MK.ad)],()=>k.isConnected):view(k)}
+ else c.innerHTML=MK.iddialar.filter(i=>i.bolum===tab).map(i=>`<p>${esc(i.metin)}<br><small>Kaynak: ${esc(MK.kaynaklar.find(k=>k.id===i.kaynak)?.baslik||i.kaynak)}${i.durum==='onay_bekliyor'?' (onay bekliyor)':''}</small></p>`).join('');
+}
+async function view(c){
+ c.innerHTML='<p>3B model yükleniyor…</p>';
+ let r;
+ try{await load3();if(!c.isConnected)return;r=new THREE.WebGLRenderer({antialias:true,alpha:true})}
+ catch(e){c.innerHTML='<p>3B görüntü açılamadı. Modeldeki yapılar: '+P.map(p=>p[1]).join(', ')+'.</p>';return}
+ c.innerHTML='<small>Şematik, temsili model: ölçekli değildir, bilimsel onaydan geçmemiştir. Döndürmek için sürükleyin.</small>';
+ const cv=r.domElement;c.append(cv);
+ c.insertAdjacentHTML('beforeend','<label>Yakınlık <input type="range" id="zz" min="4" max="14" step=".2" value="8" style="direction:rtl"></label><div>'+btn('kes','Kesit',1)+btn('pat','Patlatılmış')+btn('don','Otomatik döndür')+btn('sif','Sıfırla')+btn('tam','Tam ekran')+'</div><div>'+P.map(p=>btn(`p="${p[0]}"`,p[1])+`<input type="checkbox" checked data-g="${p[0]}" aria-label="${p[1]} katmanını göster">`).join(' ')+'</div><p id="za">Bir yapı seçin.</p>');
+ const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,100),root=new THREE.Group(),G={},cut=new THREE.Plane();let kesik=true;
+ r.localClippingEnabled=true;r.setPixelRatio(Math.min(devicePixelRatio,2));
+ S.add(root,new THREE.HemisphereLight(0xffffff,0x223344,1.1));
+ P.forEach(([id])=>root.add(G[id]=new THREE.Group()));
+ const add=(id,geo,o={})=>{const col=P.find(p=>p[0]===id)[2];const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:col,side:2,transparent:!!o.a,opacity:o.a||1,depthWrite:!o.a,clippingPlanes:o.k?[cut]:[]}));G[id].add(m);return m};
+ const ball=(id,x,y,z,o)=>add(id,new THREE.SphereGeometry(1,48,32),o).scale.set(x,y,z);
+ ball('dis',3,1.6,1.6,{a:.55,k:1});ball('ara',2.85,1.48,1.48,{a:.18,k:1});ball('ic',2.7,1.36,1.36,{a:.6,k:1});ball('matriks',2.6,1.28,1.28,{a:.22,k:1});
+ for(let i=0;i<7;i++){const x=-1.95+i*.65,h=1.25*Math.sqrt(1-(x/2.75)**2),m=add('krista',new THREE.BoxGeometry(.12,h*1.3,h*1.2));m.position.set(x,(i%2?1:-1)*h*.35,-h*.6)}
+ [-1.6,.35,1.6].forEach(x=>add('dna',new THREE.TorusGeometry(.2,.035,8,32)).position.set(x,x>0?.45:-.4,.05));
+ for(let i=0;i<24;i++)add('ribozom',new THREE.SphereGeometry(.06,8,8)).position.set(Math.sin(i*7.3)*1.9,Math.cos(i*4.1)*.7,-.1-(i%5)*.12);
+ const AC={dis:'Organeli saran dış zar.',ara:'Dış ve iç zar arasındaki bölme.',ic:'Elektron taşıma zinciri komplekslerini taşıyan zar.',krista:'İç zarın matrikse uzanan kıvrımları.',matriks:'İç zarın çevrelediği sıvı bölme.',dna:'Organelin kendi halkasal DNA’sı.',ribozom:'Mitokondri içinde protein sentezleyen yapılar.'};
+ let drag=null,spin=false,boom=false,raf;
+ const home=()=>{root.rotation.set(.15,-.35,0);el.querySelector('#zz').value=8};home();
+ cv.onpointerdown=e=>{drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};
+ cv.onpointerup=cv.onpointercancel=()=>drag=null;
+ cv.onpointermove=e=>{if(!drag)return;root.rotation.y+=(e.clientX-drag[0])*.01;root.rotation.x+=(e.clientY-drag[1])*.01;drag=[e.clientX,e.clientY]};
+ c.onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  const flip=()=>{const v=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',v);return v};
+  if('p'in d){const on=flip();c.querySelectorAll('[data-p]').forEach(x=>x!==b&&x.setAttribute('aria-pressed',false));P.forEach(([id])=>G[id].children.forEach(m=>m.material.emissive.setHex(on&&id===d.p?0x666666:0)));el.querySelector('#za').textContent=on?AC[d.p]:'Bir yapı seçin.'}
+  if('kes'in d){kesik=flip()}
+  if('pat'in d)boom=flip();
+  if('don'in d)spin=flip();
+  if('sif'in d)home();
+  if('tam'in d)cv.requestFullscreen?.()};
+ c.onchange=e=>{if(e.target.dataset.g)G[e.target.dataset.g].visible=e.target.checked};
+ const off={dis:[0,2.1],ara:[0,1],ic:[0,0],krista:[0,-1.2],matriks:[0,-2.1],dna:[2.2,-1.2],ribozom:[-2.2,-1.2]};
+ (function draw(){raf=requestAnimationFrame(draw);const w=cv.clientWidth,h=cv.clientHeight;if(cv.width!==Math.floor(w*r.getPixelRatio())){r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+  P.forEach(([id])=>{const [x,y]=boom?off[id]:[0,0];G[id].position.set(x,y,0)});
+  if(spin)root.rotation.y+=.006;
+  cam.position.z=el.querySelector('#zz').value*Math.max(1,1.1/cam.aspect)*(boom?1.7:1);
+  root.updateMatrixWorld();cut.set(new THREE.Vector3(0,0,-1),kesik?.05:9).applyMatrix4(root.matrixWorld);r.render(S,cam)})();
+ stop=()=>{cancelAnimationFrame(raf);root.traverse(o=>{o.geometry?.dispose();o.material?.dispose()});r.dispose();r.forceContextLoss();c.onclick=c.onchange=null};
+}
+const bul=ad=>BVE.data.find(x=>x.ad.toLocaleLowerCase('tr')===ad.toLocaleLowerCase('tr'));
+const UYARI='<p><small>Temsilî, ölçekli değil, uzman doğrulaması yok.</small></p>';
+function sema(z,ad){
+ const v=bul(ad),u=REPO.g[slug('Şema '+ad)]||(v&&REPO.g[slug(ad)]);
+ z.innerHTML=gun('g','Şema '+ad)+'<div></div><p></p>';const d=z.children[z.children.length-2],not=z.lastChild;
+ if(u)d.innerHTML=`<img src="${esc(u)}" alt="${esc(ad)} şeması" style="max-width:100%">`;
+ else if(v){d.className='sema';d.innerHTML=BVE.diagram(v,6);not.textContent='Açıklama için yapıya dokunun.';d.insertAdjacentHTML('afterend',UYARI);d.onclick=e=>{const p=v.structures.find(x=>x.id===e.target.dataset.p);if(p)not.textContent=p.ad+': '+p.aciklama}}
+ else d.innerHTML='<p class="bos">Bu başlık için henüz şema yok.</p>';
+}
+function hazir3b(d,v){
+ d.innerHTML='<div class="uc zuc" style="height:55vh"></div><p>Açıklama için yapıya dokunun.</p>'+UYARI;
+ const u=d.firstChild,not=u.nextSibling;
+ load3().then(()=>{if(!u.isConnected)return;d3stop?.();u.innerHTML='';BVE.three(u,v,p=>{const x=v.structures.find(y=>y.id===p);if(x)not.textContent=x.ad+': '+x.aciklama})}).catch(()=>u.textContent='3B görüntü açılamadı.');
+}
+const YUVA={canli:['ana:Ana görsel','3b:3B model','sema:Anatomi şeması','dongu:Yaşam döngüsü'],yapi:['ana:Ana görsel','3b:3B model','sema:Kesit şeması','mikro:Mikroskop görüntüsü'],sistem:['ana:Ana görsel','3b:3B model','sema:Sistem şeması'],mekanizma:['sema:Aşama şeması','3b:3B model / animasyon'],konu:['ana:Ana görsel','sema:Şema']};
+const ON={ana:'',mikro:'Mikroskop ',dongu:'Yaşam döngüsü ',sema:'Şema '};
+function dolu(k,t){const s=slug(k.ad);
+ if(t==='3b')return!!(REPO.m[s]||bul(k.ad)||k.id==='mitokondri');
+ if(t==='sema')return!!(REPO.g[slug('Şema '+k.ad)]||bul(k.ad));
+ return!!REPO.g[slug(ON[t]+k.ad)]}
+function goster(k,t){
+ stop?.();stop=null;d3stop?.();d3stop=null;
+ const z=el.querySelector('#zv'),s=slug(k.ad);z.onclick=z.onchange=null;z.className='';
+ el.querySelectorAll('[data-yuva]').forEach(b=>b.setAttribute('aria-selected',b.dataset.yuva===t));
+ if(t==='sema'){sema(z,k.ad);return otomatik(k,t,z)}
+ if(t==='3b'){z.innerHTML=gun('m',k.ad)+'<div></div>';const d=z.lastChild,u=REPO.m[s];
+  if(u)repoModel(d,u,REPO.t['modeller/'+s],()=>d.isConnected);else if(k.id==='mitokondri')view(d);else if(bul(k.ad))hazir3b(d,bul(k.ad));else d.innerHTML='<p class="bos">Bu başlık için henüz 3B model yok.</p>';return}
+ const ad=ON[t]+k.ad,u=REPO.g[slug(ad)];
+ z.innerHTML=gun('g',ad)+(u?`<img src="${esc(u)}" alt="${esc(ad)}" style="max-width:100%">`:'<p class="bos">Bu görsel henüz eklenmedi.</p>');
+ if(!u)otomatik(k,t,z);
+}
+// Merkezi ilişkiler: [kaynak, tür, hedef]
+const IL=`mitokondri>parçasıdır>okaryot-hucre;mitokondri>görev yapar>hucresel-solunum;cekirdek>parçasıdır>okaryot-hucre;ribozom>mekanizmasında rol alır>translasyon;ribozom>mekanizmasında rol alır>protein-sentezi;endoplazmik-retikulum>birlikte çalışır>golgi-aygiti;golgi-aygiti>mekanizmasında rol alır>hucre-ici-tasima;lizozom>parçasıdır>hayvan-hucresi;peroksizom>parçasıdır>okaryot-hucre;kloroplast>parçasıdır>bitki-hucresi;kloroplast>görev yapar>fotosentez;kalp>parçasıdır>dolasim-sistemi;akciger>parçasıdır>solunum-sistemi;dolasim-sistemi>birlikte çalışır>solunum-sistemi;beyin>parçasıdır>sinir-sistemi;noron>parçasıdır>sinir-doku;noron>görev yapar>sinir-iletimi;karaciger>parçasıdır>sindirim-sistemi;bobrek>parçasıdır>uriner-sistem;kas-doku>görev yapar>kas-kasilmasi;sinir-sistemi>düzenler>kas-sistemi;endokrin-sistem>düzenler>homeostazi;kas-sistemi>birlikte çalışır>iskelet-sistemi;lenfatik-sistem>birlikte çalışır>bagisiklik-sistemi;dna-replikasyonu>parçasıdır>hucre-bolunmesi;transkripsiyon>etkiler>translasyon;translasyon>parçasıdır>protein-sentezi;dna-onarimi>etkiler>mutasyon;mutasyon>etkiler>evrimde-mutasyon;dogal-secilim>etkiler>adaptasyon;gen-akisi>etkiler>turlesme;filogeni>benzerlik gösterir>kladistik;bitki-iletim-demeti>parçasıdır>bitki-dokulari;fotosentez>etkiler>enerji-akisi;besin-zincirleri>parçasıdır>besin-aglari`.split(';').map(x=>x.split('>'));
+function iliskiler(k){
+ const y=[],ekle=(t,id)=>{const h=L.find(x=>x.id===id);if(h&&h!==k)y.push(`<li>${t}: ${bag(h)}</li>`)};
+ IL.forEach(([a,t,b])=>{if(a===k.id)ekle(t,b);if(b===k.id)ekle(t==='parçasıdır'?'içerir':'bağlantılı ('+t+')',a)});
+ Object.entries(GRUP[k.b]||{}).forEach(([u,v])=>{const alt=v.split(';');if(alt.includes(k.ad))ekle('üst başlık',slug(u));if(u===k.ad)alt.forEach(a=>ekle('alt başlık',slug(a)))});
+ return y.length?'<ul>'+y.join('')+'</ul>':'<p>Bu başlığa henüz ilişki tanımlanmadı.</p>';
+}
+// Vikipedi: özet ve İngilizce ad (bu cihazda saklanır)
+const oku=(a,d)=>{try{return JSON.parse(localStorage.getItem(a))??d}catch(e){return d}},yazdir=(a,v)=>{try{localStorage.setItem(a,JSON.stringify(v))}catch(e){}};
+async function viki(ad){
+ let v=oku('zb-viki:'+slug(ad));if(v)return v;
+ const d=await(await fetch('https://tr.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&prop=extracts%7Clanglinks&exintro=1&explaintext=1&lllang=en&titles='+encodeURIComponent(ad))).json(),p=Object.values(d.query.pages)[0];
+ v={ozet:p.extract||'',en:p.langlinks?.[0]?.['*']||'',url:'https://tr.wikipedia.org/wiki/'+encodeURIComponent(p.title)};yazdir('zb-viki:'+slug(ad),v);return v;
+}
+const EKI={ana:'',sema:' diagram',mikro:' micrograph',dongu:' life cycle'};
+async function otomatik(k,t,z){
+ const a='zb-yuva:'+t+':'+k.id,kutu=z.querySelector('.bos');if(!kutu)return;
+ let v=oku(a);
+ if(!v){kutu.textContent='Görsel aranıyor…';
+  try{const{en}=await viki(k.ad);const y=en&&(await gorselAra(en+EKI[t])).find(x=>x.k);if(y){v={k:y.k,c:y.c};yazdir(a,v)}}catch(e){}}
+ if(!kutu.isConnected)return;
+ if(!v){kutu.textContent='Uygun görsel bulunamadı.';return}
+ const i=Object.assign(new Image(),{src:v.k,alt:k.ad}),n=document.createElement('small');n.textContent='Otomatik çekildi, doğrulanmadı. '+(v.c||'');kutu.replaceWith(i,n);
+}
+const marka=()=>document.querySelector('#home')?.innerHTML||'ZABION';
+function kabuk(b,secili,ic){
+ const G=GRUP[b]||{},x=L.filter(k=>k.b===b),alt=Object.values(G).flatMap(v=>v.split(';'));
+ const li=k=>`<li><a href="#kayit/${k.id}" class="${k===secili?'sec':''}">${esc(k.ad)}</a></li>`;
+ const dal=(ad,v)=>{const c=v.split(';').map(a=>x.find(k=>k.ad===a)).filter(Boolean),u=x.find(k=>k.ad===ad);return`<li><details ${secili&&(c.includes(secili)||u===secili)?'open':''}><summary>${ad}</summary><ul>${u?li(u):''}${c.map(li).join('')}</ul></details></li>`};
+ el.innerHTML=`<div class="ax"><aside><a class="marka" href="#">${marka()}</a><button data-daralt aria-label="Menüyü daralt">☰</button><div class="ic"><select aria-label="Bölüm">${Object.entries(AGAC).map(([i,a])=>`<option value="${i}" ${i===b?'selected':''}>${a[0]}</option>`).join('')}</select><input type="search" placeholder="Başlık ara" aria-label="Başlık ara"><nav class="zagac"><ul>${x.filter(k=>!alt.includes(k.ad)).map(k=>G[k.ad]?dal(k.ad,G[k.ad]):li(k)).join('')}${Object.entries(G).filter(([ad])=>!x.some(k=>k.ad===ad)).map(([ad,v])=>dal(ad,v)).join('')}</ul></nav></div></aside><main id="ana">${ic}</main></div>`;
+ el.querySelector('select').onchange=e=>location.hash='#bolum/'+e.target.value;
+ el.querySelector('[data-daralt]').onclick=()=>el.querySelector('.ax').classList.toggle('dar');
+ const ara=el.querySelector('input[type=search]'),nav=el.querySelector('.zagac'),ilk=nav.innerHTML;
+ ara.oninput=()=>{const q=kucuk(ara.value.trim());nav.innerHTML=q?'<ul>'+L.filter(k=>kucuk(k.ad).includes(q)).map(li).join('')+'</ul>':ilk};
+}
+function metin(k,t,z){
+ const v=bul(k.ad);
+ if(k.id==='mitokondri'&&AD[t])return z.innerHTML=MK.iddialar.filter(i=>i.bolum===t).map(i=>`<p>${esc(i.metin)}<br><small>${esc(MK.kaynaklar.find(s=>s.id===i.kaynak)?.baslik||'')}${i.durum==='onay_bekliyor'?' (onay bekliyor)':''}</small></p>`).join('');
+ if(t==='İlişkili konular')return z.innerHTML=iliskiler(k);
+ if(t==='Yapısı'&&v)return z.innerHTML='<ul>'+v.structures.map(p=>`<li><b>${esc(p.ad)}</b>: ${esc(p.aciklama)}</li>`).join('')+'</ul>';
+ if(t==='Kaynaklar'&&k.id==='mitokondri')return z.innerHTML=MK.kaynaklar.map(s=>`<p><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.baslik)}</a></p>`).join('');
+ z.textContent='Bu bölümün kaynaklı içeriği henüz hazırlanmadı.';
+}
+function detay(k){
+ const tur=/sistem/i.test(k.ad)&&k.tur==='yapi'?'sistem':k.tur,sira=['3b','mikro','sema','dongu','ana'];
+ const ADI={'3b':'3B Görünüm',mikro:'Mikroskop Görüntüsü',sema:'Şematik Çizim',dongu:'Yaşam Döngüsü',ana:'Ana Görsel'};
+ const y=sira.filter(t=>YUVA[tur].some(x=>x.startsWith(t+':')));
+ const basliklar=k.id==='mitokondri'?[...Object.entries(AD),['İlişkili konular','İlişkili konular'],['Kaynaklar','Kaynaklar']]:[...SEKME[k.tur].split(';'),'İlişkili konular','Kaynaklar'].map(t=>[t,t]);
+ const grup=Object.entries(GRUP[k.b]||{}).find(([u,v])=>v.split(';').includes(k.ad))?.[0];
+ kabuk(k.b,k,`<div class="ust"><div class="ekmek"><a href="#">Biyoloji Atlası</a> › <a href="#bolum/${k.b}">${k.bad}</a>${grup?' › <span>'+grup+'</span>':''} › <span>${esc(k.ad)}</span></div></div>
+ <section class="giris"><div><h1>${esc(k.ad)}</h1><p data-ozet></p></div>${[['Bölüm',k.bad],['Grup',grup||k.bad],['Görsel durumu',y.filter(t=>dolu(k,t)).length+' / '+y.length+' hazır'],['İçerik',k.id==='mitokondri'?'Kaynaklı taslak':'Hazırlanıyor']].map(([a,b])=>`<div class="kut"><b>${a}</b><p>${esc(b)}</p></div>`).join('')}</section>
+ <div class="orta"><div><section class="gor"><div class="tabs">${y.map(t=>`<button data-yuva="${t}">${ADI[t]}</button>`).join('')}</div><div id="zv"></div></section></div>
+ <div><section class="kay"><h3>Konu hakkında</h3>${basliklar.map(([i,a])=>`<details data-bas="${i}"><summary>${a}</summary><div></div></details>`).join('')}</section></div></div>`);
+ el.querySelectorAll('[data-bas]').forEach(d=>d.ontoggle=()=>d.open&&metin(k,d.dataset.bas,d.lastChild));
+ el.querySelectorAll('[data-yuva]').forEach(b=>b.onclick=()=>{yuva=b.dataset.yuva;goster(k,yuva)});
+ const o=el.querySelector('[data-ozet]');
+ if(k.id==='mitokondri')o.textContent=MK.ozet;else viki(k.ad).then(w=>{if(o.isConnected&&w.ozet){o.textContent=w.ozet.length>220?w.ozet.slice(0,220)+'…':w.ozet;o.insertAdjacentHTML('beforeend',` <a href="${esc(w.url)}" target="_blank" rel="noopener">Vikipedi, doğrulanmadı</a>`)}}).catch(()=>{});
+ goster(k,y.includes(yuva)?yuva:y[0]);
+}
+const bag=k=>`<a class="b" href="#kayit/${k.id}">${esc(k.ad)}</a>`;
+const GRUP={'canlilar-atlasi':{'Ökaryotlar':'Protistler;Mantarlar;Bitkiler;Hayvanlar','Taksonomik keşif':'Filogenetik ağaç;Taksonomik ağ;Canlı karşılaştırma'},
+'biyolojik-yapilar':{'Hücreler':'Prokaryot hücre;Ökaryot hücre;Bitki hücresi;Hayvan hücresi;Diğer hücre tipleri;Nöron','Organeller':'Çekirdek;Mitokondri;Ribozom;Endoplazmik retikulum;Golgi aygıtı;Lizozom;Peroksizom;Kloroplast;Diğer organeller','Dokular':'Epitel doku;Tek katlı yassı epitel;Tek katlı kübik epitel;Tek katlı prizmatik epitel;Bağ doku;Kas doku;Sinir doku;Bitki dokuları;Bitki iletim demeti','Organlar':'Kalp;Akciğer;Beyin;Karaciğer;Böbrek;Diğer organlar','Sistemler':'Dolaşım sistemi;Solunum sistemi;Sindirim sistemi;Sinir sistemi;Kas sistemi;İskelet sistemi;Endokrin sistem;Üriner sistem;Bağışıklık sistemi;Lenfatik sistem;Üreme sistemi;Örtü sistemi'},
+mekanizmalar:{'Hücresel mekanizmalar':'Hücre bölünmesi;Hücre içi taşıma;Hücre sinyalleşmesi;Hücre ölümü','Moleküler mekanizmalar':'DNA replikasyonu;Transkripsiyon;Translasyon;Protein sentezi;Enzimatik reaksiyonlar','Genetik mekanizmalar':'DNA onarımı;Mutasyon;Rekombinasyon','Fizyolojik mekanizmalar':'Sinir iletimi;Kas kasılması;Homeostazi;Hücresel solunum;Fotosentez','Gelişimsel mekanizmalar':'Embriyonik gelişim'},
+ekoloji:{'Ekolojik organizasyon':'Birey;Popülasyon;Komünite;Ekosistem;Biyom;Biyosfer','Ekolojik ilişkiler':'Av-avcı ilişkisi;Rekabet;Mutualizm;Kommensalizm;Parazitizm'},
+laboratuvar:{'Görüntüleme laboratuvarı':'Mikroskopi;Görsel inceleme','3B laboratuvarı':'Model görüntüleyici;Model yükleme;Yapı inceleme','Bilimsel veri laboratuvarı':'Grafikler;Deneysel veriler'}};
+function liste(b){
+ const eksik=b==='eksik',bb=AGAC[b]?b:'biyolojik-yapilar';
+ const x=L.filter(k=>eksik?!REPO.m[k.id]&&!bul(k.ad)&&k.id!=='mitokondri':!AGAC[b]||k.b===b);
+ kabuk(bb,null,`<div class="ust"><div class="ekmek"><a href="#">Biyoloji Atlası</a> › <span>${eksik?'Eksik 3B modeller':AGAC[b]?.[0]||'Tüm başlıklar'}</span></div><a href="#bolum/eksik">Eksik 3B modeller</a></div><section class="giris"><div><h1>${eksik?'Eksik 3B modeller':AGAC[b]?.[0]||'Tüm başlıklar'}</h1><p>${x.length} başlık</p></div></section><div class="zliste">${x.map(k=>`<a class="kut" href="#kayit/${k.id}">${esc(k.ad)}</a>`).join('')}</div>`);
+}
+let sekme='',yuva='',son='';
+function show(){
+ let ham='';try{ham=decodeURIComponent(location.hash.slice(1)).trim().toLocaleLowerCase('tr')}catch(e){}
+ const es=L.find(x=>x.ad.toLocaleLowerCase('tr')===ham);if(es)return location.replace('#kayit/'+es.id);
+ const [tip,id]=location.hash.slice(1).split('/');
+ stop?.();stop=null;d3stop?.();d3stop=null;
+ const k=tip==='kayit'&&L.find(x=>x.id===id);
+ el.hidden=!(k||tip==='bolum');if(el.hidden)return;
+ if(son!==location.hash){sekme='';yuva='';son=location.hash;el.scrollTop=0}
+ if(k){const n=oku('zb-bakis',{});n[k.id]=(n[k.id]||0)+1;yazdir('zb-bakis',n);yazdir('zb-son',[k.id,...oku('zb-son',[]).filter(x=>x!==k.id)].slice(0,5))}
+ k?detay(k):liste(id);
+}
+addEventListener('hashchange',show,true);
+function tikla(e){const t=e.target.closest('[data-tab]'),m=e.target.closest('[data-motor]');if(t)sekme=t.dataset.tab;if(m)motor(m.dataset.motor,m.dataset.ad)}
+el.addEventListener('click',tikla,true);
+document.addEventListener('close',e=>{if(e.target.id==='cek')show()},true);
+const nav=document.querySelector('nav[aria-label="Bölümler"]');
+if(nav){const ad={'Mekanizmalar':'mekanizmalar','Evrim & Filogeni':'evrim','Ekoloji':'ekoloji','Öğrenme Merkezi':'ogrenme','Araştırma Laboratuvarı':'laboratuvar'};
+ const yeni=(h,t)=>Object.assign(document.createElement('a'),{href:h,textContent:t});
+ nav.querySelectorAll('span[title="Yakında"]').forEach(s=>{const h=ad[s.textContent];if(h)s.replaceWith(yeni('#bolum/'+h,s.textContent))});
+ }
+const kucuk=t=>t.toLocaleLowerCase('tr'),q=document.querySelector('#q');
+document.addEventListener('submit',e=>{if(e.target.id!=='f')return;const k=L.find(x=>kucuk(x.ad)===kucuk(q.value.trim()));if(k){e.preventDefault();e.stopImmediatePropagation();location.hash='#kayit/'+k.id}},true);
+function susleZb(){
+ if(location.hash||M.querySelector('#zana')||!M.firstElementChild)return;
+ const sec=ids=>ids.map(i=>L.find(x=>x.id===i)).filter(Boolean).map(k=>`<a href="#kayit/${k.id}" style="display:inline-block;margin:4px 10px 4px 0">${esc(k.ad)}</a>`).join(''),n=oku('zb-bakis',{});
+ const blok=(b,h)=>h?`<h2>${b}</h2><p>${h}</p>`:'';
+ M.insertAdjacentHTML('beforeend','<section id="zana" style="clear:both;margin-top:40px">'+blok('Öne çıkan konular',sec(['mitokondri','noron','dna-replikasyonu','kalp','fotosentez']))+blok('Yeni eklenen model ve görseller',sec(L.filter(k=>REPO.m[k.id]||REPO.g[k.id]).slice(-6).map(k=>k.id)))+blok('Sık baktıklarınız',sec(Object.keys(n).sort((a,b)=>n[b]-n[a]).slice(0,5)))+blok('Son baktıklarınız',sec(oku('zb-son',[])))+'</section>');
+}
+new MutationObserver(susleZb).observe(M,{childList:true,subtree:true});susleZb();
+repoReady.then(()=>{if(!el.hidden)show()});
+show();
+})();
 </script>
 </body></html>
