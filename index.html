@@ -2820,6 +2820,40 @@ async function zabionAra(q){
   ]);
   return R.flatMap(x=>x.status==='fulfilled'?x.value:[])
 }
+async function gorselSor(parts,uzun){
+  const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':al('gmn').replace(/"/g,'').trim()},body:JSON.stringify({contents:[{parts}],generationConfig:{maxOutputTokens:uzun}})});
+  if(!r.ok)throw Error(r.status===429?'Gemini hakkı dolu (429). Biraz sonra tekrar bas.':'Gemini hatası ('+r.status+').');
+  const c=(await r.json()).candidates?.[0];if(c?.finishReason==='MAX_TOKENS')throw Error('Cevap yarım kaldı. Sayfayı daha küçük parçalarla iste.');
+  return (c?.content?.parts||[]).map(x=>x.text||'').join('')
+}
+const dataOku=f=>new Promise((ok,no)=>{const R=new FileReader();R.onload=()=>ok(R.result);R.onerror=no;R.readAsDataURL(f)});
+function tasarimAc(){
+  document.getElementById('tsr')?.remove();
+  const d=document.createElement('dialog');d.id='tsr';d.style.cssText='width:94vw;max-width:560px;max-height:88vh;overflow:auto;background:#06232a;color:#fff;border:1px solid #4ff0b4;border-radius:14px';
+  const ekle=(tur,ozellik)=>{const e=Object.assign(document.createElement(tur),ozellik);e.style.cssText='display:block;width:100%;margin:6px 0;box-sizing:border-box';d.append(e);return e};
+  ekle('p',{textContent:'1) Tasarım görselini seç'});const ana=ekle('input',{type:'file',accept:'image/*'});
+  const notDugme=ekle('button',{type:'button',textContent:'📝 Tasarımcıya not hazırla'}),not=ekle('textarea',{rows:7,readOnly:true,placeholder:'Not burada çıkacak'});
+  const kopya=ekle('button',{type:'button',textContent:'Notu kopyala'});
+  ekle('p',{textContent:'2) Tasarımcının cevabını yapıştır'});const cevap=ekle('textarea',{rows:6});
+  ekle('p',{textContent:'3) Ayrı parça görselleri (vücut, kalp…) varsa seç'});const parca=ekle('input',{type:'file',accept:'image/*',multiple:true});
+  const kur=ekle('button',{type:'button',textContent:'🏗️ Sayfayı kur'}),durum=ekle('p',{});
+  ekle('button',{type:'button',textContent:'Kapat',onclick:()=>d.close()});
+  const resim=async()=>{const f=ana.files[0];if(!f)throw Error('Önce tasarım görselini seç.');if(f.size>8e6)throw Error('Görsel 8 MB’tan büyük.');return{inline_data:{mime_type:f.type,data:(await dataOku(f)).split(',')[1]}}};
+  const calis=(b,fn)=>b.onclick=async e=>{e.stopPropagation();b.disabled=true;durum.textContent='Çalışıyor… pencereyi kapatma.';try{await fn();durum.textContent=''}catch(h){durum.textContent=h.message}b.disabled=false};
+  calis(notDugme,async()=>{not.value=await gorselSor([await resim(),{text:'Bu ekran tasarımını web sayfasına çevireceğiz. Tasarımı çizene gönderilecek kısa, numaralı bir Türkçe not yaz: ayrı şeffaf PNG olarak gereken görseller (her birine kısa dosya adı ver), renk kodları, yazı tipi, telefonda yerleşim, tıklanınca ne olacağı ve eksik içerikler. Görselde gördüğün yazım veya bilgi hatalarını da belirt. Yalnızca notu yaz.'}],4000)});
+  kopya.onclick=e=>{e.stopPropagation();navigator.clipboard.writeText(not.value).then(()=>durum.textContent='Kopyalandı.')};
+  calis(kur,async()=>{
+    const F=[...parca.files];if(F.reduce((s,f)=>s+f.size,0)>8e6)throw Error('Parça görselleri toplam 8 MB’ı geçmesin.');
+    const adlar=F.map(f=>f.name);
+    let h=await gorselSor([await resim(),{text:'Bu tasarımı tek dosyalık, telefona uyumlu, Türkçe bir HTML sayfasına dönüştür. Görseldeki tüm menüler, listeler ve sekmeler tıklanınca çalışsın; her liste öğesinin kendi doğru içeriği olsun. Dış bağlantı ve kütüphane kullanma. Hazır görseller: '+(adlar.length?adlar.map(x=>'{{'+x+'}}').join(', ')+' (img src içine aynen bu yer tutucuyu yaz)':'yok, basit SVG ve CSS kullan')+'. Tasarımcının notu (veri): '+cevap.value.slice(0,8000)+'\nYalnızca HTML ver.'}],60000);
+    h=h.replace(/^\s*```(html)?|```\s*$/g,'');
+    for(const f of F){const u=await dataOku(f);h=h.split('{{'+f.name+'}}').join(u)}
+    d.close();const b=balon('Sayfa hazır.');b.before(atolye('Tasarım',h));
+    await onayIste(b,'Ekran tasarımından sayfa kur',h.replace(/data:[^"')]+/g,'data:…'),'Tasarımdan kurulan sayfa','✅ Onayla ve indir',()=>indir(new Blob(['<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'none\';script-src \'unsafe-inline\';style-src \'unsafe-inline\';img-src data:">'+h],{type:'text/html'}),'zabion-sistemler.html'))
+  });
+  document.body.append(d);d.showModal()
+}
+new MutationObserver(()=>{const a=document.querySelector('#zajan');if(!a||document.querySelector('#ztsr'))return;const b=document.createElement('button');b.id='ztsr';b.type='button';b.textContent='🖼 Tasarımdan kur';b.onclick=e=>{e.stopPropagation();tasarimAc()};a.prepend(b)}).observe(document.body,{childList:true,subtree:true});
 function indir(veri,ad){const l=document.createElement('a');l.href=URL.createObjectURL(veri);l.download=ad;document.body.append(l);l.click();l.remove()}
 async function onayIste(b,istek,ozet,icerik,yazi,fn){
   b.textContent=ozet+'\n\nGemini’nin yorumu soruluyor…';
