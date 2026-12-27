@@ -2828,20 +2828,32 @@ async function gorselSor(parts,uzun){
 }
 async function groqluGorsel(parts,uzun){
  try{return await geminiGorsel(parts,uzun)}catch(hata){
-  const key=(localStorage.getItem('zb-groq')||'').trim();if(!key)throw hata;
-  balon('Gemini yanıt vermedi, Groq deneniyor…');
-  const content=[];
-  for(const p of parts){if(!p.inline_data){content.push({type:'text',text:p.text});continue}
-   const im=await createImageBitmap(new Blob([Uint8Array.from(atob(p.inline_data.data),x=>x.charCodeAt(0))],{type:p.inline_data.mime_type})),o=Math.min(1,1280/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*o;c.height=im.height*o;c.getContext('2d').drawImage(im,0,0,c.width,c.height);
-   content.push({type:'image_url',image_url:{url:c.toDataURL('image/jpeg',.85)}})}
-  const r=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+key},body:JSON.stringify({model:'qwen/qwen3.8-27b',messages:[{role:'user',content}],max_completion_tokens:Math.min(uzun,16000)})});
-  if(!r.ok)throw Error('Gemini de Groq da yanıt vermedi (Groq '+r.status+').');
-  const k=(await r.json()).choices?.[0];if(k?.finish_reason==='length')throw Error('Groq cevabı yarım kaldı.');
-  return String(k?.message?.content||'').replace(/<think>[\s\S]*?<\/think>/g,'')}
+  const key=(localStorage.getItem('zb-groq')||'').replace(/"/g,'').trim();if(!key)throw hata;
+  balon(hata.message+' Groq deneniyor…');
+  let kod=0;
+  // 413: istek Groq sınırına sığmadı, küçült. 429: istenen süre kadar bekle.
+  for(const[boy,sinir]of[[1280,8000],[768,4000],[512,2500]]){
+   const content=[];
+   for(const p of parts){if(!p.inline_data){content.push({type:'text',text:p.text});continue}
+    const im=await createImageBitmap(new Blob([Uint8Array.from(atob(p.inline_data.data),x=>x.charCodeAt(0))],{type:p.inline_data.mime_type})),o=Math.min(1,boy/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*o;c.height=im.height*o;c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+    content.push({type:'image_url',image_url:{url:c.toDataURL('image/jpeg',.8)}})}
+   const sor=()=>fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+key},body:JSON.stringify({model:'qwen/qwen3.8-27b',messages:[{role:'user',content}],max_completion_tokens:Math.min(uzun,sinir)})});
+   let r=await sor();
+   if(r.status===429){const sn=Math.ceil(+r.headers.get('retry-after')||30);if(sn<=90){balon('Groq sınırı doldu, '+sn+' saniye bekliyorum…');await new Promise(z=>setTimeout(z,sn*1000));r=await sor()}}
+   kod=r.status;
+   if(r.status===413)continue;
+   if(!r.ok)break;
+   const k=(await r.json()).choices?.[0];if(k?.finish_reason==='length')throw Error('Groq cevabı yarım kaldı. Daha küçük bir bölüm iste.');
+   return String(k?.message?.content||'').replace(/<think>[\s\S]*?<\/think>/g,'')}
+  throw Error(hata.message+' Groq: '+(kod===429?'hız sınırı dolu (429).':kod===413?'istek çok büyük (413).':'hata '+kod+'.'))}
 }
 async function geminiGorsel(parts,uzun){
-  const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':al('gmn').replace(/"/g,'').trim()},body:JSON.stringify({contents:[{parts}],generationConfig:{maxOutputTokens:uzun}})});
-  if(!r.ok)throw Error(r.status===429?'Gemini hakkı dolu (429). Biraz sonra tekrar bas.':'Gemini hatası ('+r.status+').');
+  let r;
+  for(const m of['gemini-flash-latest','gemini-flash-lite-latest']){
+   r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+m+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':al('gmn').replace(/"/g,'').trim()},body:JSON.stringify({contents:[{parts}],generationConfig:{maxOutputTokens:uzun}})}).catch(()=>null);
+   if(r&&(r.ok||![429,500,503,404].includes(r.status)))break}
+  if(!r)throw Error('Gemini’ye bağlanılamadı.');
+  if(!r.ok)throw Error(r.status===429?'Gemini hakkı dolu (429).':'Gemini hatası ('+r.status+').');
   const c=(await r.json()).candidates?.[0];if(c?.finishReason==='MAX_TOKENS')throw Error('Cevap yarım kaldı. Sayfayı daha küçük parçalarla iste.');
   return (c?.content?.parts||[]).map(x=>x.text||'').join('')
 }
@@ -3060,7 +3072,7 @@ async function sor(id,v,metin,gorsel){
  if(id!=='sunucu'&&!model)throw Error('model adı boş');
  const r=await fetch(url+(id==='sunucu'?'/sor':'/chat/completions'),{method:'POST',signal:AbortSignal.timeout(120000),headers:{'Content-Type':'application/json',...(id==='sunucu'?{'x-sifre':v.key}:{Authorization:'Bearer '+v.key})},
   body:JSON.stringify(id==='sunucu'?{is:'uzun',metin,gorsel}:{model,messages:[{role:'user',content:gorsel?[{type:'text',text:metin},{type:'image_url',image_url:{url:gorsel}}]:metin}]})});
- if(!r.ok)throw Error('HTTP '+r.status);
+ if(!r.ok)throw Error('HTTP '+r.status+' ('+model+'): '+(await r.text()).slice(0,300));
  const j=await r.json();if(j.choices?.[0]?.finish_reason==='length')throw Error('yarım cevap');
  const c=id==='sunucu'?j.cevap:j.choices?.[0]?.message?.content;if(!c)throw Error('boş cevap');return c.replace(/<think>[\s\S]*?<\/think>/g,'')}
 window.zbYedek=async(metin,gorsel)=>{const A=oku();for(const[id]of L){const v=A[id];if(!v?.key)continue;try{return await sor(id,v,metin,gorsel)}catch(e){console.warn(id,e.message)}}return''};
