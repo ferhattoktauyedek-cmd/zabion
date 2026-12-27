@@ -56,7 +56,7 @@ jobs:
           ${kisalt(motorKodu,12000)}
           ÖĞRENDİĞİM (onaylanmış) İŞLEVLERİN KODU:
           ${kisalt(ozellikKodu,60000)}
-          SORU: Bu sistemin olmazsa olmazları nelerdir ve nasıl olmalı? En önemli eksikten başla, öğrendiğim işlevleri kullanıp birleştir. TEK bir adım öğret: onaylanmış bir işlevimi geliştir ya da yeni bir işlev kazandır.
+          AMAÇ SİTEYİ SÜSLEMEK YA DA SAYFA TASARLAMAK DEĞİL, KENDİ KAPASİTEMİ ARTIRMAK. Önce her yeteneğim için ne girdi aldığımı, ne yaptığımı, ne çıktı verdiğimi ve nerede yetersiz kaldığımı düşün. SORU: ${['Aldığım girdilerden (metin, görsel, soru, dosya) hangisini henüz işleyemiyorum ya da kötü işliyorum?','Bana soru sorulduğunda konuyu tanıyıp doğru uzmanlıkla cevap vermek için hangi yeteneğe ihtiyacım var?','Kendi ürettiğim sonuçların hatasını nasıl bulup düzeltebilirim?','Onaylanan ve reddedilenlerden nasıl öğrenip daha hızlı gelişebilirim?'][Number(process.env.GITHUB_RUN_NUMBER||0)%4]} En hızlı büyümeyi sağlayacak TEK yeteneği ver: sonraki yetenekleri de mümkün kılan, girdi alıp işleyip sonuç veren, tekrar kullanılabilen bir araç. Mevcutları tekrarlama; mümkünse birini güçlendir ya da birleştir. Bilgi kartı, tema ve ana sayfa tasarımı önerme.
           Kendi başına çalışan tek bir HTML sayfası olsun (satır içi CSS ve JS; dış bağlantı, ağ isteği, depolama yok; telefona uygun; koyu tema). Onaylanmış bir işlevi geliştiriyorsan "yerine" alanına id'sini yaz ve eski yaptıklarını koru.
           Yalnızca JSON ver: {"yerine":"","ad":"kısa ad","aciklama":"ne işe yarar","kod":"<!doctype html>..."}`);
            if(!o.ad||!o.kod||o.kod.length>60000){bitir('Gemini eksik cevap verdi, öneri atlandı.');return}
