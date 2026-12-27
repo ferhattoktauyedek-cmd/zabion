@@ -12,6 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/zabion-hafiza
+          token: ${{ secrets.GIZLI_TOKEN }}
+          path: hafiza
       - name: Gemini'ye sor, denetle
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_KEY }}
@@ -20,7 +25,7 @@ jobs:
           const fs=require('fs');
           const oku=(f,v)=>{try{return JSON.parse(fs.readFileSync(f,'utf8'))}catch(e){return v}};
           const coz=t=>JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1));
-          const bitir=m=>{console.log(m);fs.writeFileSync('/tmp/durum.txt',m)};
+          const bitir=m=>{fs.writeFileSync('/tmp/durum.txt',m)};
           async function gemini(metin){
            let son='';
            for(let t=0;t<6;t++){
@@ -36,37 +41,35 @@ jobs:
            }
            bitir('Gemini cevap vermedi ('+son+'). Sonra tekrar denenecek.');process.exit(0)}
           (async()=>{
-           const liste=oku('bilgi/oneriler.json',[]),B=oku('bilgi/yardimci.json',{sayfalar:[],hafiza:[],red:[]});
+           const liste=oku('hafiza/bilgi/oneriler.json',[]),B=oku('hafiza/bilgi/yardimci.json',{sayfalar:[],hafiza:[],red:[]});
            const karar=new Set([...(B.sayfalar||[]).map(p=>p.id),...(B.red||[])]);
            if(liste.filter(o=>!karar.has(o.id)).length>=10){bitir('10 öneri onay bekliyor. Ekle ya da sil.');return}
            const html=fs.readFileSync('index.html','utf8');
            const basliklar=[...new Set([...html.matchAll(/<h[1-3][^>]*>([^<$]{3,60})</g)].map(m=>m[1]))].slice(0,40);
-           const yapabildiklerim=['kaynaklı ve onaylı bilgi kutuları','gerçek fotoğraf bulup yükleme','3B model penceresi ve güncelleme','canlı sınıflandırma atlası','PubMed makaleleri','görselden sayfa tasarlayan yardımcı',...(B.sayfalar||[]).map(p=>`${p.ad} (id: ${p.id}): ${p.aciklama||''}`)];
+           const yapabildiklerim=['seninle yazışıp soruları uzman rolüyle cevaplamak',...(B.sayfalar||[]).map(p=>`${p.ad} (id: ${p.id}): ${p.aciklama||''}`)];
            const kisalt=(t,n)=>t.replace(/data:[^"'`)\s]{200,}/g,'data:…').replace(/[A-Za-z0-9+\/=]{500,}/g,'…').slice(0,n);
            const motorKodu=(()=>{try{return fs.readFileSync('.github/workflows/zabion-gelistir.yml','utf8')}catch(e){return ''}})();
            const ozellikKodu=(B.sayfalar||[]).filter(p=>p.kod).map(p=>`<!-- ${p.id}: ${p.ad} -->\n${p.kod}`).join('\n');
-           const o=await gemini(`Ben Zabion'um, Türkçe bir dijital biyoloji müzesinin motoruyum. ŞU AN ŞUNLARI YAPABİLİYORUM:
+           const o=await gemini(`Ben Zabion'um, kendini geliştiren Türkçe bir yapay zekâ yardımcısıyım. Konum biyolojiyle sınırlı değil. ŞU AN ŞUNLARI YAPABİLİYORUM:
           - ${yapabildiklerim.join('\n- ')}
-          Sayfa başlıklarım: ${basliklar.join(', ')}
+          Kullanıcımın isteyip YAPAMADIKLARIM (ÖNCE BUNLARI ÖĞREN): ${(B.istekler||[]).slice(-10).join('; ')||'-'}
           Daha önce önerdiklerin (tekrarlama): ${liste.map(x=>x.ad).join(', ')||'-'}
           Kullanıcımın kararları: ${(B.hafiza||[]).slice(-12).map(h=>`[${h.sonuc}] ${h.istek}`).join('; ')||'-'}
-          SİTEMİN KODU (kısaltılmış):
-          ${kisalt(html,180000)}
           MOTORUMUN KODU:
           ${kisalt(motorKodu,12000)}
           ÖĞRENDİĞİM (onaylanmış) İŞLEVLERİN KODU:
           ${kisalt(ozellikKodu,60000)}
           AMAÇ SİTEYİ SÜSLEMEK YA DA SAYFA TASARLAMAK DEĞİL, KENDİ KAPASİTEMİ ARTIRMAK. Önce her yeteneğim için ne girdi aldığımı, ne yaptığımı, ne çıktı verdiğimi ve nerede yetersiz kaldığımı düşün. SORU: ${['Aldığım girdilerden (metin, görsel, soru, dosya) hangisini henüz işleyemiyorum ya da kötü işliyorum?','Bana soru sorulduğunda konuyu tanıyıp doğru uzmanlıkla cevap vermek için hangi yeteneğe ihtiyacım var?','Kendi ürettiğim sonuçların hatasını nasıl bulup düzeltebilirim?','Onaylanan ve reddedilenlerden nasıl öğrenip daha hızlı gelişebilirim?'][Number(process.env.GITHUB_RUN_NUMBER||0)%4]} En hızlı büyümeyi sağlayacak TEK yeteneği ver: sonraki yetenekleri de mümkün kılan, girdi alıp işleyip sonuç veren, tekrar kullanılabilen bir araç. Mevcutları tekrarlama; mümkünse birini güçlendir ya da birleştir. Bilgi kartı, tema ve ana sayfa tasarımı önerme.
-          Kendi başına çalışan tek bir HTML sayfası olsun (satır içi CSS ve JS; dış bağlantı, ağ isteği, depolama yok; telefona uygun; koyu tema). Onaylanmış bir işlevi geliştiriyorsan "yerine" alanına id'sini yaz ve eski yaptıklarını koru.
+          Kendi başına çalışan tek bir HTML sayfası olsun (satır içi CSS ve JS; dış script yok; gerekirse yalnızca anahtarsız, herkese açık, CORS izinli HTTPS API'lerine fetch; veri saklamak için localStorage DEĞİL, hazır async depo.koy(ad,deger) ve depo.al(ad); kişisel veri gönderme; telefona uygun; koyu tema; başka araçlarla birleşebilmek için sonucunu await depo.ver(metin) ile paylaş, açılışta await depo.son() doluysa girdi alanına koy). Onaylanmış bir işlevi geliştiriyorsan "yerine" alanına id'sini yaz ve eski yaptıklarını koru.
           Yalnızca JSON ver: {"yerine":"","ad":"kısa ad","aciklama":"ne işe yarar","kod":"<!doctype html>..."}`);
            if(!o.ad||!o.kod||o.kod.length>60000){bitir('Gemini eksik cevap verdi, öneri atlandı.');return}
            try{for(const m of o.kod.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi))new Function(m[1])}catch(e){bitir('Üretilen kodda sözdizimi hatası vardı: '+e.message);return}
-           const d=await gemini(`Aşağıdaki sayfayı denetle: kod hatası, çalışmayan düğme, yanlış biyoloji bilgisi, dış bağlantı ya da veri gönderme var mı? Emin değilsen onaylama.
+           const d=await gemini(`Aşağıdaki sayfayı denetle: kod hatası, çalışmayan düğme, yanlış biyoloji bilgisi, dış script, anahtar isteme ya da kişisel veri gönderme var mı? Herkese açık API’den veri okumak ve depo.al/depo.koy kullanmak serbest. Emin değilsen onaylama.
           Yalnızca JSON ver: {"uygun":true|false,"neden":""}\n\n${o.kod}`);
            if(d.uygun!==true){bitir('Öneri denetimden geçmedi: '+d.neden);return}
            const id='oz-'+Date.now();
-           fs.mkdirSync('bilgi',{recursive:true});
-           fs.writeFileSync('bilgi/oneriler.json',JSON.stringify([...liste,{id,yerine:String(o.yerine||''),ad:String(o.ad).slice(0,60),aciklama:String(o.aciklama||'').slice(0,300),kod:o.kod,tarih:new Date().toISOString()}].slice(-40)));
+           fs.mkdirSync('hafiza/bilgi',{recursive:true});
+           fs.writeFileSync('hafiza/bilgi/oneriler.json',JSON.stringify([...liste,{id,yerine:String(o.yerine||''),ad:String(o.ad).slice(0,60),aciklama:String(o.aciklama||'').slice(0,300),kod:o.kod,tarih:new Date().toISOString()}].slice(-40)));
            fs.writeFileSync('/tmp/bildirim.txt',`${o.ad}\n\n${o.aciklama}\n\nSitede Yardımcı Zabion > Gelen özellikler kısmından dene ve onayla.`);
            bitir('Yeni öneri hazır: '+o.ad);
           })();
@@ -75,10 +78,11 @@ jobs:
       - name: Kaydet ve bildir
         if: always()
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.GIZLI_TOKEN }}
           NTFY_KONU: ${{ secrets.NTFY_KONU }}
         run: |
           [ -f /tmp/durum.txt ] || echo "Motor hata verdi, Actions kaydına bak." > /tmp/durum.txt
+          cd hafiza
           git config user.name "zabion-motor"
           git config user.email "actions@users.noreply.github.com"
           mkdir -p bilgi
@@ -90,5 +94,5 @@ jobs:
           git pull --rebase
           git push
           [ -f /tmp/bildirim.txt ] || exit 0
-          gh issue create --title "Yeni özellik: $(head -n1 /tmp/bildirim.txt)" --body-file /tmp/bildirim.txt
+          gh issue create -R ${{ github.repository_owner }}/zabion-hafiza --title "Yeni özellik: $(head -n1 /tmp/bildirim.txt)" --body-file /tmp/bildirim.txt
           [ -z "$NTFY_KONU" ] || curl -s -d "Zabion yeni özellik: $(head -n1 /tmp/bildirim.txt)" "https://ntfy.sh/$NTFY_KONU"
