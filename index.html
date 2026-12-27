@@ -1383,6 +1383,7 @@ async function esitle(){
 async function sakla(){set('yz',JSON.stringify(B));if(ls('ghok')&&ls('ght')){if(gizli())await gyaz('bilgi/yardimci.json',JSON.stringify(B));else await yaz('bilgi','yardimci.json',new Blob([JSON.stringify(B)]));await esitle();return true}return false}
 const ogren=(istek,sonuc)=>{B.hafiza.push({istek:istek.slice(0,300),sonuc});B.hafiza=B.hafiza.slice(-60)};
 const kucult=async f=>{const i=await createImageBitmap(f),o=Math.min(1,1280/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*o;c.height=i.height*o;c.getContext('2d').drawImage(i,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.85).split(',')[1]};
+window.zac=ac;
 function ac(){
  document.getElementById('yz')?.remove();const d=document.createElement('dialog');d.id='yz';
  d.innerHTML=`<h3>Yardımcı Zabion</h3><p><label>Örnek görsel<br><input type="file" accept="image/*"></label></p><textarea data-i rows="4" placeholder="Nasıl olmasını istiyorsun?"></textarea><p><button data-x="sor">Zabion’a sor</button> <button data-x="baska">Başka AI’ye sor</button> <button data-x="kapat">Kapat</button></p><textarea data-c rows="3" placeholder="Başka AI’nin cevabını buraya yapıştır"></textarea><p><button data-x="oku">Cevabı göster</button></p><p role="status"></p><div data-o></div><div data-a hidden><button data-x="onay">Onayla, aç</button> <button data-x="ret">Beğenmedim</button></div><h4>Kendi kendine gelişim</h4><p><button data-x="kur">Motoru kur / güncelle</button> <button data-x="calistir">Otomatik kur ve çalıştır</button></p><p><button data-x="gsor">Başka AI’ye sor (komutu kopyala)</button> <button data-x="gindir">Komutu .txt indir</button></p><textarea data-gc rows="4" placeholder="Başka yapay zekânın cevabını buraya yapıştır"></textarea><p><label>ya da dosya yükle<br><input data-gf type="file" accept=".txt,.md,.json,.html,text/*"></label></p><p><button data-x="gekle">Cevabı değerlendir</button></p><h4>Gelen özellikler</h4><div data-z></div><h4>Kayıtlı cevaplar (${B.hafiza.length} ders)</h4><div data-g></div>`;
@@ -2352,10 +2353,19 @@ def al(u,veri=None,bas={}):
     r=U.Request(u,data=veri,headers={'User-Agent':'Zabion/1.0',**bas})
     return U.urlopen(r,timeout=90).read().decode()
 def sor(m):
-    u='https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent'
     g={'contents':[{'parts':[{'text':m}]}],'generationConfig':{'responseMimeType':'application/json'}}
-    j=json.loads(al(u,json.dumps(g).encode(),{'Content-Type':'application/json','x-goog-api-key':os.environ['GEMINI_KEY']}))
-    return json.loads(j['candidates'][0]['content']['parts'][0]['text'])
+    son=None
+    for bekle in (0,20,60):
+        time.sleep(bekle)
+        for model in ('gemini-flash-lite-latest','gemini-flash-latest'):
+            try:
+                u='https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent'
+                j=json.loads(al(u,json.dumps(g).encode(),{'Content-Type':'application/json','x-goog-api-key':os.environ['GEMINI_KEY']}))
+                return json.loads(j['candidates'][0]['content']['parts'][0]['text'])
+            except U.HTTPError as e:
+                if e.code not in (429,500,502,503,504): raise
+                son=e
+    raise son
 def kaynaklar(tur,q,n):
     if tur=='arxiv':
         x=ET.fromstring(al('https://export.arxiv.org/api/query?'+P.urlencode({'search_query':' AND '.join('all:'+w for w in q.split()[:3]),'start':n,'max_results':3})))
@@ -2546,7 +2556,7 @@ addEventListener('DOMContentLoaded',()=>{
  b.onpointerdown=e=>{bas=[e.clientX,e.clientY,x,y];kaydi=false;b.setPointerCapture(e.pointerId)};
  b.onpointermove=e=>{if(!bas)return;const dx=e.clientX-bas[0],dy=e.clientY-bas[1];if(Math.hypot(dx,dy)>6)kaydi=true;if(kaydi){x=bas[2]+dx;y=bas[3]+dy;koy()}};
  b.onpointerup=b.onpointercancel=()=>{bas=null;try{localStorage.setItem('zb-kure',JSON.stringify([x,y]))}catch(e){}};
- b.onclick=e=>{e.stopPropagation();if(!kaydi)ac();kaydi=false};
+ b.onclick=e=>{e.stopPropagation();if(!kaydi)window.zac?.();kaydi=false};
 });
 </script>
 <script>
@@ -2562,7 +2572,7 @@ addEventListener('load',()=>{
   d.querySelectorAll('textarea:not([readonly])').forEach(t=>{const v=oku(anahtar(t));if(v&&!t.value)t.value=v})};
  const ac0=oku('zb-acik');
  new MutationObserver(bak).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
- if(ac0)setTimeout(()=>{if(!document.querySelector('#yz[open]'))ac()},600);
+ if(ac0)setTimeout(()=>{if(!document.querySelector('#yz[open]'))window.zac?.()},600);
 });
 </script>
 </body></html>
