@@ -2883,7 +2883,10 @@ async function gorseldenYap(dosya){
  const disariSor=(neden,prompt)=>new Promise(coz=>{const d=balon(neden+'\nPromptu kopyala, başka yapay zekâya GÖRSELLE birlikte yapıştır, cevabını aşağıya koy.'),p=document.createElement('textarea'),c=document.createElement('textarea');
   p.value=prompt;p.readOnly=true;c.placeholder='Cevabı buraya yapıştır';for(const x of[p,c]){x.rows=4;x.style.cssText='display:block;width:100%;box-sizing:border-box;margin:6px 0';d.append(x)}
   for(const[ad,is]of[['📋 Kopyala',()=>{p.select();navigator.clipboard.writeText(prompt).catch(()=>{})}],['✅ Devam',()=>{if(!c.value.trim())return c.focus();bit(c.value)}],['Atla',()=>bit('')]]){const x=document.createElement('button');x.type='button';x.textContent=ad;x.onclick=e=>{e.stopPropagation();is()};d.append(x)}
-  const bit=v=>{d.textContent=v?'Cevap alındı.':'Atlandı.';coz(v)};d.scrollIntoView({block:'nearest'})});
+  const l=document.createElement('label'),y=document.createElement('input');l.className='zcevap';l.textContent='Ya da cevap dosyasını seç';y.type='file';l.append(y);c.after(l);
+   y.onchange=async()=>{try{c.value=await zbMetin(y.files[0]);l.firstChild.textContent='Dosya alındı: '+y.files[0].name}catch(e){l.firstChild.textContent=e.message}};
+   d.dataset.bekliyor='1';
+   const bit=v=>{delete d.dataset.bekliyor;d.textContent=v?'Cevap alındı.':'Atlandı.';coz(v)};d.scrollIntoView({block:'nearest'})});
  try{
   const resim={inline_data:{mime_type:sonGorsel.type,data:(await dataOku(sonGorsel)).split(',')[1]}},P={};
   try{const t=await gorselSor([resim,{text:'Bu ekran tasarımında HTML/CSS ile çizilemeyecek resimleri bul (gövde, organ, damar, küçük resimler, logo). YALNIZCA JSON dizisi: [{"ad":"kalp","kutu":[ymin,xmin,ymax,xmax]}], koordinatlar 0-1000, en fazla 20.'}],8000);
@@ -3327,4 +3330,37 @@ header nav>*{flex:none}header nav details div{position:fixed!important;left:16px
 .zmotor>summary{padding:14px 0;cursor:pointer;color:#4ff0b4;font-weight:600}
 .zmotor>div{padding-bottom:14px}.zmotor input,.zmotor button{margin:4px 6px 4px 0;min-height:40px;max-width:100%;border-radius:10px;border:1px solid #1d6663;background:#06181a;color:#dff;padding:6px 12px}
 </style>
+<style>
+dialog#yz#yz .ust{flex:none;height:auto!important}
+dialog#yz#yz .ust nav{height:auto!important;min-height:0!important;align-items:center!important;gap:8px!important;padding:8px 0 12px!important}
+dialog#yz#yz .ust nav button{flex:1 0 auto!important;height:40px!important;min-height:40px!important;padding:0 14px!important;font-size:14px}
+dialog#yz#yz [data-akis]{padding:16px 2px!important}
+dialog#yz#yz [data-akis] .msj{margin-bottom:12px;line-height:1.55}
+dialog#yz#yz [data-akis] textarea{margin:10px 0!important;border-radius:14px;padding:12px}
+dialog#yz#yz [data-akis] button{min-height:40px;margin:4px 8px 4px 0;padding:0 16px;border-radius:99px}
+.zcevap{display:block;margin:4px 0 14px;padding:12px;border:1px dashed #2fbf9a;border-radius:14px;color:#4ff0b4;text-align:center;overflow-wrap:anywhere}
+.zcevap input{display:none}
+</style>
+<script>
+(()=>{
+window.zbMetin=async f=>{if(!f)throw Error('Dosya seçilmedi.');if(f.size>2e6)throw Error('Dosya 2 MB’tan küçük olmalı.');const t=await f.text();if(t.startsWith('%PDF')||t.startsWith('PK')||t.includes('\u0000'))throw Error('Bu dosya düz metin değil. .txt, .md, .json ya da .html seç.');return t};
+// Cevap beklenirken + ile eklenen dosya ya da yazılan metin, bekleyen soruya gider
+addEventListener('click',async e=>{
+ if(!e.target.closest?.('#yz [data-gonder]'))return;
+ const d=document.querySelector('#yz [data-bekliyor]'),ek=document.querySelector('#yz [data-ek]'),k=document.querySelector('#yz [data-yaz]'),f=ek?.files[0];
+ if(!d||(f&&f.type.startsWith('image/')))return;
+ const c=d.querySelector('textarea:not([readonly])');if(!f&&!c.value.trim()&&!k.value.trim())return;
+ e.preventDefault();e.stopImmediatePropagation();
+ try{if(f)c.value=await zbMetin(f);else if(!c.value.trim())c.value=k.value;
+  k.value='';if(ek){ek.value='';ek.parentElement.classList.remove('dolu')}
+  [...d.querySelectorAll('button')].find(b=>b.textContent.includes('Devam')).click()}
+ catch(x){d.querySelector('.zcevap').firstChild.textContent=x.message}},true);
+const E=/[\p{Extended_Pictographic}\uFE0F\u200D]+\s*/gu;
+const temizle=()=>{const y=document.getElementById('yz');if(!y)return;
+ for(const b of y.querySelectorAll('button,summary,h3,h4')){
+  if(b.textContent.includes('\u{1F3A4}')&&!b.textContent.replace(E,'').trim()){b.textContent='Sesli';continue}
+  const w=document.createTreeWalker(b,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const t=n.data.replace(E,'');if(t!==n.data&&t.trim())n.data=t}}};
+new MutationObserver(temizle).observe(document.body,{childList:true,subtree:true,characterData:true});temizle();
+})();
+</script>
 </body></html>
