@@ -2549,4 +2549,20 @@ addEventListener('DOMContentLoaded',()=>{
  b.onclick=e=>{e.stopPropagation();if(!kaydi)ac();kaydi=false};
 });
 </script>
+<script>
+addEventListener('load',()=>{
+ const oku=k=>{try{return localStorage.getItem(k)}catch(e){return null}},yaz=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+ const anahtar=t=>'zb-taslak-'+[...t.attributes].map(a=>a.name).filter(a=>a.startsWith('data-')).join('-');
+ const kaydet=t=>{if(t.matches?.('#yz textarea:not([readonly])'))yaz(anahtar(t),t.value)};
+ addEventListener('input',e=>kaydet(e.target),true);
+ addEventListener('click',e=>{const s=e.target.closest?.('#yz nav button');if(s)yaz('zb-sekme',s.textContent.trim());setTimeout(()=>document.querySelectorAll('#yz textarea').forEach(kaydet),300)},true);
+ let son=null;
+ const bak=()=>{const d=document.querySelector('#yz');yaz('zb-acik',d?.open?'1':'');if(!d?.open||d===son)return;son=d;
+  const s=oku('zb-sekme');[...d.querySelectorAll('nav button')].find(b=>b.textContent.trim()===s)?.click();
+  d.querySelectorAll('textarea:not([readonly])').forEach(t=>{const v=oku(anahtar(t));if(v&&!t.value)t.value=v})};
+ const ac0=oku('zb-acik');
+ new MutationObserver(bak).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
+ if(ac0)setTimeout(()=>{if(!document.querySelector('#yz[open]'))ac()},600);
+});
+</script>
 </body></html>
