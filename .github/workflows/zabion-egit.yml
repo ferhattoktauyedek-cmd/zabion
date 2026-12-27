@@ -1,0 +1,25 @@
+name: Zabion egitim
+on:
+  schedule:
+    - cron: '41 3 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: zabion-egit
+jobs:
+  egit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -q "transformers<5" peft accelerate huggingface_hub gguf sentencepiece
+      - run: python3 .github/egit.py
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      - run: |
+          git config user.name zabion
+          git config user.email zabion@users.noreply.github.com
+          git add bilgi/or*.json bilgi/ogrenci.json 2>/dev/null || git add bilgi
+          git diff --cached --quiet || (git commit -m "Zabion egitildi" && git pull --rebase && git push)
