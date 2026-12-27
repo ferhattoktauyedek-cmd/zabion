@@ -2532,4 +2532,21 @@ jobs:
           git add bilgi
           git diff --cached --quiet || (git commit -m "Zabion ogrendi" && git pull --rebase && git push)
 </script>
+<style>
+#zkure{position:fixed;z-index:999;width:66px;height:66px;min-height:0;margin:0;padding:0;border-radius:50%;border:2px solid var(--e,#4ff0b4);background:radial-gradient(circle at 35% 30%,#d9fff1,var(--e,#4ff0b4) 22%,#06232a 70%);color:#f1faf8;font:700 24px system-ui;text-shadow:0 0 8px #000;cursor:grab;touch-action:none;user-select:none;animation:zk 2.4s ease-in-out infinite}
+@keyframes zk{0%,100%{box-shadow:0 0 8px var(--e,#4ff0b4),0 0 18px var(--e,#4ff0b4)}50%{box-shadow:0 0 14px var(--e,#4ff0b4),0 0 36px var(--e,#4ff0b4)}}
+</style>
+<script>
+addEventListener('DOMContentLoaded',()=>{
+ const b=document.createElement('button');b.id='zkure';b.type='button';b.textContent='Z';b.setAttribute('aria-label','Zabion AI');document.body.append(b);
+ let x=innerWidth-84,y=innerHeight-160,bas=null,kaydi=false;
+ try{const k=JSON.parse(localStorage.getItem('zb-kure'));if(k)[x,y]=k}catch(e){}
+ const koy=()=>{x=Math.max(8,Math.min(x,innerWidth-74));y=Math.max(8,Math.min(y,innerHeight-74));b.style.left=x+'px';b.style.top=y+'px'};
+ koy();addEventListener('resize',koy);
+ b.onpointerdown=e=>{bas=[e.clientX,e.clientY,x,y];kaydi=false;b.setPointerCapture(e.pointerId)};
+ b.onpointermove=e=>{if(!bas)return;const dx=e.clientX-bas[0],dy=e.clientY-bas[1];if(Math.hypot(dx,dy)>6)kaydi=true;if(kaydi){x=bas[2]+dx;y=bas[3]+dy;koy()}};
+ b.onpointerup=b.onpointercancel=()=>{bas=null;try{localStorage.setItem('zb-kure',JSON.stringify([x,y]))}catch(e){}};
+ b.onclick=e=>{e.stopPropagation();if(!kaydi)ac();kaydi=false};
+});
+</script>
 </body></html>
