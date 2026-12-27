@@ -1881,7 +1881,7 @@ function obsidian(){
 function cekmece(tur,ad){kilit(()=>cekmeceAc(tur,ad))}
 function cekmeceAc(tur,ad){
  d?.remove();d=document.createElement('dialog');d.id='cek';const m=tur==='m';
- const kutu=(k,et)=>`<label>${et}<input type="password" data-k="${k}" value="${esc(ls(k))}" autocomplete="off"></label>`;
+ const kutu=(k,et)=>`<label>${et}<input type="password" data-k="${k}" value="${esc(ls(k))}" autocomplete="off"></label><a class="gun" target="_blank" rel="noopener" href="${{ght:'https://github.com/settings/tokens',sft:'https://sketchfab.com/settings/password',gmn:'https://aistudio.google.com/apikey'}[k]}">Anahtar sayfası ↗</a>`;
  d.innerHTML=`<button data-x="kapat">Kapat</button>${tur?`<h3>${esc(ad)}: ${m?'3B model':'görsel'}</h3><input data-q aria-label="Arama" value="${esc(ad.replace(/^(Mikroskop|Canlı) /,''))}"><button data-x="ara">Ara</button>${m?'<button data-x="html">Google’da HTML modeli oluştur</button><button data-x="arka">Gemini ile arka planda oluştur</button>':''}${m?'':'<button data-x="google">Google Görseller’de aç</button><button data-x="yapistir">Kopyalanan görseli yapıştır</button>'}<label>veya dosya yükle${m?' (GLB ya da HTML)':''}<input type="file" data-f accept="${m?'.glb,.html,.htm,model/gltf-binary,text/html':'image/*'}"></label>${m?'':'<button data-x="komut">Yapay zekâ komutunu kopyala</button>'}<div class="iz"></div><p role="status"></p><div class="on"></div><button data-x="sil">Varsayılana dön</button>`:`<h3>Düzenleme anahtarı</h3><p>Yalnızca bu cihazda saklanır.</p>${kutu('ght','GitHub anahtarı')}<button data-x="sina">Kaydet ve sına</button>${kutu('sft','Sketchfab anahtarı (yazınca kaydedilir)')}${kutu('gmn','Gemini anahtarı (yazınca kaydedilir)')}<p role="status"></p>`}`;
  document.body.append(d);d.showModal();
  if(tur==='m')topluKur(d,ad);
@@ -2864,7 +2864,7 @@ async function groqSor(icerik){
 let sonGonderim=0;
 for(const olay of ['click','keydown'])addEventListener(olay,e=>{if(e.target.closest?.(olay==='click'?'[data-gonder]':'[data-yaz]')&&(olay==='click'||e.key==='Enter'))sonGonderim=Date.now()},true);
 new MutationObserver(()=>{const a=document.querySelector('#zajan');if(!a||document.querySelector('#zgroq'))return;
- const b=document.createElement('button');b.id='zgroq';b.type='button';b.textContent='🔑 Groq anahtarı';
+ const b=document.createElement('button');b.id='zgroq';setTimeout(()=>b.after(Object.assign(document.createElement('a'),{href:'https://console.groq.com/keys',target:'_blank',rel:'noopener',className:'gun',textContent:'Anahtar sayfası ↗'})));b.type='button';b.textContent='🔑 Groq anahtarı';
  b.onclick=e=>{e.stopPropagation();const k=prompt('Groq anahtarını yapıştır (silmek için boş bırak):');if(k===null)return;k.trim()?localStorage.setItem('zb-groq',k.trim()):localStorage.removeItem('zb-groq');balon(k.trim()?'Groq yedek olarak kaydedildi.':'Groq anahtarı silindi.')};
  a.append(b)}).observe(document.body,{childList:true,subtree:true});
 async function gemini(icerik){
