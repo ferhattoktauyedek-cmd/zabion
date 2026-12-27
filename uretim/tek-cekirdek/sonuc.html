@@ -22,9 +22,9 @@
         #app {
             display: flex;
             flex-direction: column;
-            width: 100%;
-            height: 100%;
-            position: relative;
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
         }
         header {
             height: 48px;
@@ -53,27 +53,28 @@
             width: 36px;
             height: 36px;
             border-radius: 6px;
+            cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
-            cursor: pointer;
             font-size: 16px;
             transition: all 0.2s;
         }
         .icon-btn:hover, .icon-btn.active {
             background: rgba(79, 209, 197, 0.3);
+            color: #fff;
         }
-        #canvas-container {
+        #viewport {
             flex: 1;
-            width: 100%;
             position: relative;
-            touch-action: none;
-            min-height: 380px;
+            width: 100%;
+            min-height: 250px;
         }
         canvas {
             display: block;
-            width: 100%;
-            height: 100%;
+            width: 100% !important;
+            height: 100% !important;
+            touch-action: none;
         }
         /* Toolbar */
         .toolbar {
@@ -83,55 +84,51 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
+            gap: 12px;
             padding: 0 12px;
             z-index: 10;
+            flex-wrap: nowrap;
             overflow-x: auto;
         }
         .tool-btn {
-            background: #0f2933;
-            border: 1px solid #234e52;
-            color: #e2e8f0;
+            background: #092c35;
+            border: 1px solid #4fd1c5;
+            color: #4fd1c5;
             height: 40px;
             padding: 0 14px;
             border-radius: 8px;
             font-size: 13px;
             font-weight: 500;
+            cursor: pointer;
             display: flex;
             align-items: center;
             gap: 6px;
-            cursor: pointer;
             white-space: nowrap;
-            transition: all 0.2s;
+            transition: background 0.2s;
         }
-        .tool-btn:hover {
-            border-color: #4fd1c5;
-            color: #4fd1c5;
-        }
-        .tool-btn.active {
-            background: #234e52;
-            color: #4fd1c5;
-            border-color: #4fd1c5;
+        .tool-btn:active, .tool-btn.active {
+            background: #4fd1c5;
+            color: #021014;
         }
         /* Panels */
         .panel {
             position: absolute;
             top: 56px;
-            right: 12px;
-            width: 260px;
-            max-height: calc(100% - 130px);
-            background: rgba(3, 20, 26, 0.92);
+            left: 12px;
+            width: 280px;
+            max-height: calc(100% - 70px);
+            background: rgba(2, 16, 20, 0.9);
             border: 1px solid rgba(79, 209, 197, 0.3);
             border-radius: 10px;
             backdrop-filter: blur(8px);
-            z-index: 5;
+            z-index: 8;
             display: flex;
             flex-direction: column;
-            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s;
+            transition: transform 0.3s ease, opacity 0.3s ease;
             box-shadow: 0 10px 25px rgba(0,0,0,0.5);
         }
         .panel.hidden {
-            transform: translateX(110%);
+            transform: translateX(-320px);
             opacity: 0;
             pointer-events: none;
         }
@@ -139,157 +136,133 @@
             padding: 12px 16px;
             border-bottom: 1px solid rgba(79, 209, 197, 0.2);
             display: flex;
-            align-items: center;
             justify-content: space-between;
+            align-items: center;
             font-weight: 600;
-            font-size: 14px;
             color: #4fd1c5;
+            font-size: 14px;
         }
         .panel-body {
             padding: 8px;
             overflow-y: auto;
-            max-height: 300px;
+            max-height: 350px;
         }
-        .list-item {
+        .part-item {
             padding: 10px 12px;
             border-radius: 6px;
             cursor: pointer;
             font-size: 13px;
-            transition: background 0.2s;
+            margin-bottom: 4px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            margin-bottom: 4px;
+            transition: background 0.15s;
+            border-left: 3px solid transparent;
         }
-        .list-item:hover {
+        .part-item:hover {
             background: rgba(79, 209, 197, 0.1);
         }
-        .list-item.active {
+        .part-item.active {
             background: rgba(79, 209, 197, 0.2);
-            color: #4fd1c5;
-            font-weight: 600;
+            border-left-color: #4fd1c5;
+            color: #fff;
+            font-weight: 500;
         }
-        .dot {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            display: inline-block;
-        }
-
-        /* Info Box (Bottom) */
-        #info-box {
+        /* Info Card (Bottom Sheet) */
+        .info-card {
             position: absolute;
-            bottom: 64px;
+            bottom: 12px;
             left: 50%;
             transform: translateX(-50%) translateY(120%);
             width: 92%;
-            max-width: 600px;
+            max-width: 500px;
             max-height: 25vh;
-            background: rgba(3, 20, 26, 0.95);
+            background: rgba(3, 22, 28, 0.95);
             border: 1px solid #4fd1c5;
             border-radius: 12px;
-            padding: 16px;
-            z-index: 8;
-            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+            padding: 14px 16px;
+            z-index: 9;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+            transition: transform 0.3s cubic-bezier(0.1, 0.9, 0.2, 1);
             backdrop-filter: blur(10px);
             display: flex;
             flex-direction: column;
         }
-        #info-box.visible {
+        .info-card.visible {
             transform: translateX(-50%) translateY(0);
+        }
+        .info-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
         }
         .info-title {
             font-size: 15px;
             font-weight: 600;
             color: #4fd1c5;
-            margin-bottom: 6px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-        .info-desc {
-            font-size: 13px;
-            line-height: 1.5;
-            color: #cbd5e1;
-            overflow-y: auto;
         }
         .close-info {
             background: none;
             border: none;
-            color: #94a3b8;
-            cursor: pointer;
+            color: #a0aec0;
             font-size: 18px;
-            padding: 0 4px;
+            cursor: pointer;
+            padding: 4px;
+            line-height: 1;
         }
         .close-info:hover {
-            color: #4fd1c5;
+            color: #fff;
         }
-
-        /* Mechanism Controls Bar */
-        #mech-bar {
+        .info-desc {
+            font-size: 13px;
+            color: #cbd5e0;
+            line-height: 1.4;
+            overflow-y: auto;
+        }
+        /* Mechanism step box */
+        .mech-box {
             position: absolute;
-            bottom: 64px;
-            left: 50%;
-            transform: translateX(-50%) translateY(150%);
-            background: rgba(3, 20, 26, 0.95);
+            top: 12px;
+            right: 12px;
+            background: rgba(2, 16, 20, 0.9);
             border: 1px solid #4fd1c5;
-            border-radius: 30px;
-            padding: 8px 16px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
+            border-radius: 8px;
+            padding: 10px 14px;
+            max-width: 260px;
             z-index: 8;
-            transition: transform 0.3s;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
-        }
-        #mech-bar.visible {
-            transform: translateX(-50%) translateY(0);
-        }
-        .mech-btn {
-            background: #0f2933;
-            border: 1px solid #4fd1c5;
-            color: #4fd1c5;
-            width: 36px;
-            height: 36px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            font-size: 14px;
-        }
-        .mech-btn:hover {
-            background: #4fd1c5;
-            color: #021014;
-        }
-        #mech-step-text {
             font-size: 12px;
             color: #e2e8f0;
-            max-width: 220px;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
+            pointer-events: none;
+            backdrop-filter: blur(5px);
+            display: none;
         }
-
-        .watermark {
+        .mech-box.active {
+            display: block;
+        }
+        .mech-title {
+            color: #4fd1c5;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .footer-note {
             position: absolute;
             bottom: 4px;
-            right: 12px;
+            width: 100%;
+            text-align: center;
             font-size: 10px;
             color: rgba(255,255,255,0.3);
             pointer-events: none;
-            z-index: 2;
+            z-index: 5;
         }
-
-        /* Responsive adjustments */
-        @media(max-width: 600px) {
-            .panel { width: calc(100% - 24px); right: 12px; left: 12px; }
-            .tool-btn span { display: none; }
-            .tool-btn { padding: 0 10px; }
+        @media (max-height: 450px) {
+            header { height: 38px; }
+            .toolbar { height: 46px; }
+            .tool-btn { height: 34px; font-size: 12px; }
+            .panel { top: 46px; max-height: calc(100% - 55px); }
         }
     </style>
-    <!-- Three.js ve OrbitControls -->
+    <!-- Three.js ve OrbitControls r128 -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 </head>
@@ -298,532 +271,635 @@
         <header>
             <h1>Hücre Çekirdeği (Nucleus)</h1>
             <div class="header-btns">
-                <button class="icon-btn" id="btn-labels" title="Etiketleri Gizle/Göster">T</button>
-                <button class="icon-btn" id="btn-list" title="Parça Listesi">☰</button>
+                <button class="icon-btn" id="btn-toggle-list" title="Parça Listesi">☰</button>
+                <button class="icon-btn" id="btn-reset" title="Görünümü Sıfırla">⟳</button>
             </div>
         </header>
 
-        <div id="canvas-container"></div>
-
-        <!-- Parça Listesi Paneli -->
-        <div id="list-panel" class="panel hidden">
-            <div class="panel-header">
-                <span>Çekirdek Yapıları</span>
-                <button class="close-info" id="close-panel">✕</button>
+        <div id="viewport">
+            <!-- Parça Listesi Paneli -->
+            <div id="part-panel" class="panel hidden">
+                <div class="panel-header">
+                    <span>Çekirdek Yapıları</span>
+                    <button class="close-info" id="close-panel">✕</button>
+                </div>
+                <div class="panel-body" id="part-list-container">
+                    <!-- Dinamik dolacak -->
+                </div>
             </div>
-            <div class="panel-body" id="part-list-container">
-                <!-- Dinamik dolacak -->
+
+            <!-- Mekanizma Adım Kutusu -->
+            <div id="mech-box" class="mech-box">
+                <div class="mech-title" id="mech-step-title">Mekanizma</div>
+                <div id="mech-step-desc">Açıklama...</div>
+            </div>
+
+            <div class="footer-note">Temsilî model, ölçekli değil</div>
+
+            <!-- Bilgi Kartı -->
+            <div id="info-card" class="info-card">
+                <div class="info-header">
+                    <div class="info-title" id="info-name">Parça Adı</div>
+                    <button class="close-info" id="btn-close-info">✕</button>
+                </div>
+                <div class="info-desc" id="info-desc">Görev açıklaması...</div>
             </div>
         </div>
 
-        <!-- Bilgi Kutusu -->
-        <div id="info-box">
-            <div class="info-title">
-                <span id="info-name">Parça Adı</span>
-                <button class="close-info" onclick="closeInfoBox()">✕</button>
-            </div>
-            <div class="info-desc" id="info-desc">Açıklama metni buraya gelecek.</div>
-        </div>
-
-        <!-- Mekanizma Animasyon Kontrol Çubuğu -->
-        <div id="mech-bar">
-            <button class="mech-btn" id="mech-prev" title="Önceki Adım">⏮</button>
-            <button class="mech-btn" id="mech-play" title="Oynat/Durdur">▶</button>
-            <button class="mech-btn" id="mech-next" title="Sonraki Adım">⏭</button>
-            <div id="mech-step-text">Adım 1: mRNA Sentezi</div>
-        </div>
-
+        <!-- Alt Araç Çubuğu -->
         <div class="toolbar">
-            <button class="tool-btn" id="btn-section">
-                <span>✂ Kesit Aç/Kapat</span>
-            </button>
-            <button class="tool-btn" id="btn-mech">
-                <span>⚙ İşlev Animasyonu</span>
-            </button>
-            <button class="tool-btn" id="btn-reset">
-                <span>🔄 Görünümü Sıfırla</span>
-            </button>
+            <button class="tool-btn" id="btn-section">✂️ Kesit: <span id="section-status">Açık</span></button>
+            <button class="tool-btn" id="btn-labels">🏷️ <span id="label-status">Etiketler: Gizli</span></button>
+            <button class="tool-btn" id="btn-mech">⚙️ mRNA Akışı</button>
         </div>
-
-        <div class="watermark">Temsilî model, ölçekli değil</div>
     </div>
 
     <script>
-        // --- Veri Tabanı ve Parça Tanımları ---
-        const PART_DATA = {
-            'outerMembrane': {
-                name: "Dış Çekirdek Zarı",
-                desc: "Çift katmanlı nükleer zarın dış bileşenidir. Üzerinde ribozomlar bulunur ve doğrudan Endoplazmik Retikulum (ER) zarı ile devam eder.",
-                color: 0x2b6cb0
-            },
-            'innerMembrane': {
-                name: "İç Çekirdek Zarı",
-                desc: "Çekirdeğin içini çevreler. Nükleer lamina ile etkileşerek kromatin organizasyonuna ve hücre iskeletine destek olur.",
-                color: 0x3182ce
-            },
-            'pore': {
-                name: "Nükleer Por (Gözenek)",
-                desc: "Zar üzerindeki dev protein kompleksleridir. Çekirdek ile sitoplazma arasında makromolekül (mRNA, protein) geçişini seçici olarak kontrol eder.",
-                color: 0x4fd1c5
-            },
-            'nucleoplasm': {
-                name: "Nükleoplazma (Karyoplazma)",
-                desc: "Çekirdeği dolduran, enzimler, iyonlar ve nükleotitler açısından zengin jel benzeri sıvı (nükleer matris sıvısı).",
-                color: 0x1a365d
-            },
-            'chromatin': {
-                name: "Kromatin İplikler",
-                desc: "DNA ve histon proteinlerinin oluşturduğu kompleks yapı. Genetik bilgiyi depolar ve hücre bölünmesinden önce kromozomlara yoğunlaşır.",
-                color: 0xed8936
-            },
-            'nucleolus': {
-                name: "Çekirdekçik (Nükleolus)",
-                desc: "Zarsız yoğun bölgedir. rRNA sentezlenmesi ve ribozom alt birimlerinin üretimi/montajı burada gerçekleşir.",
-                color: 0xe53e3e
-            }
-        };
+        // --- BİYOLOJİK VERİ TABANI ---
+        const nucleusData = [
+            { id: 'outerMembrane', name: 'Dış Çekirdek Zarı', desc: 'Endoplazmik retikulum (ER) zarı ile devamlılık gösterir, üzerinde ribozomlar bulunabilir.', color: 0x2b6cb0 },
+            { id: 'innerMembrane', name: 'İç Çekirdek Zarı', desc: 'Nükleer lamina ile kaplıdır, kromatin ipliklerinin ve zar proteinlerinin bağlanmasını sağlar.', color: 0x3182ce },
+            { id: 'poreComplex', name: 'Çekirdek Zarı Gözenekleri (Por)', desc: 'Makromoleküllerin (mRNA, protein) çekirdek ile sitoplazma arasında seçici geçişini düzenleyen karmaşık yapılardır.', color: 0x4fd1c5 },
+            { id: 'chromatin', name: 'Kromatin (Ökromatin / Heterokromatin)', desc: 'DNA ve histon proteinlerinden oluşan karmaşık yapı; genetik bilgiyi depolar ve transkripsiyonu yönetir.', color: 0x9f7aea },
+            { id: 'nucleolus', name: 'Çekirdekçik (Nükleolus)', desc: 'Zarsız yoğun bölge; ribozomal RNA (rRNA) sentezi ve ribozom alt birimlerinin montajı gerçekleşir.', color: 0xf56565 },
+            { id: 'nucleoplasm', name: 'Nükleoplazma', desc: 'Çekirdeği dolduran, enzimler, nükleotidler ve çözünmüş iyonlar içeren jel benzeri sıvı (karyoplazma).', color: 0x1a365d },
+            { id: 'lamina', name: 'Nükleofilaman / Nükleer Lamina', desc: 'İç zarın altında yer alan, çekirdeğe mekanik destek sağlayan ve kromatin organizasyonunda rol oynayan protein ağ.', color: 0xed8936 }
+        ];
 
-        // --- Üç Boyutlu Sahne Kurulumu ---
-        const container = document.getElementById('canvas-container');
-        const scene = new THREE.Scene();
-        scene.background = new THREE.Color(0x021014);
-        scene.fog = new THREE.FogExp2(0x021014, 0.025);
-
-        const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
-        
-        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
-        renderer.setSize(container.clientWidth, container.clientHeight);
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-        renderer.toneMapping = THREE.ACESFilmicToneMapping;
-        renderer.outputEncoding = THREE.sRGBEncoding;
-        container.appendChild(renderer.domElement);
-
-        const controls = new THREE.OrbitControls(camera, renderer.domElement);
-        controls.enableDamping = true;
-        controls.dampingFactor = 0.05;
-        controls.enablePan = false;
-        controls.minDistance = 5;
-        controls.maxDistance = 40;
-
-        // --- Işıklandırma ---
-        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
-        scene.add(ambientLight);
-
-        const dirLight1 = new THREE.DirectionalLight(0x4fd1c5, 1.2);
-        dirLight1.position.set(20, 20, 20);
-        scene.add(dirLight1);
-
-        const dirLight2 = new THREE.DirectionalLight(0x63b3ed, 0.8);
-        dirLight2.position.set(-20, -10, -20);
-        scene.add(dirLight2);
-
-        const pointLight = new THREE.PointLight(0xffffff, 1, 50);
-        pointLight.position.set(0, 5, 0);
-        scene.add(pointLight);
-
-        // --- Model Grupları ve Nesneler ---
-        const nucleusGroup = new THREE.Group();
-        scene.add(nucleusGroup);
-
-        const raycaster = new THREE.Raycaster();
-        const mouse = new THREE.Vector2();
-
+        // --- GLOBAL DEĞİŞKENLER ---
+        let scene, camera, renderer, controls;
+        let nucleusGroup;
+        let raycaster = new THREE.Raycaster();
+        let mouse = new THREE.Vector2();
         let intersectedObject = null;
-        let selectedKey = null;
-        let isSectioned = false;
-        let labelsVisible = true;
+        let selectedPartId = null;
+        let isSectionOpen = true;
+        let areLabelsVisible = false;
+        let isMechActive = false;
+        let mechStep = 0;
+        let mechAnimId = null;
+        let particleSystem = null;
+        const partsMap = new Map();
+        const labelSprites = [];
 
-        // Biyolojik şekil üretimi için yardımcı geometriler
-        // Oval çekirdek gövdesi için deforme küre
-        const coreRadius = 4.5;
-        
-        // 1. Dış Zar (Yarı saydam)
-        const outerGeo = new THREE.SphereGeometry(coreRadius, 48, 48);
-        // Organik dokunuş için vertex deformasyonu
-        const posAttr = outerGeo.attributes.position;
-        const vertex = new THREE.Vector3();
-        for (let i = 0; i < posAttr.count; i++) {
-            vertex.fromBufferAttribute(posAttr, i);
-            const noise = Math.sin(vertex.x * 1.5) * Math.cos(vertex.y * 1.5) * Math.sin(vertex.z * 1.5) * 0.25;
-            vertex.multiplyScalar(1 + noise);
-            posAttr.setXYZ(i, vertex.x, vertex.y * 0.9, vertex.z); // Biraz basık oval
+        // --- BAŞLANGIÇ ---
+        init();
+        animate();
+
+        function init() {
+            const container = document.getElementById('viewport');
+
+            // Sahne
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0x021014);
+
+            // Kamera
+            camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+
+            // Renderer
+            renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            renderer.toneMapping = THREE.ACESFilmicToneMapping;
+            renderer.toneMappingExposure = 1.2;
+            renderer.outputEncoding = THREE.sRGBEncoding;
+            container.appendChild(renderer.domElement);
+
+            // Kontroller
+            controls = new THREE.OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+            controls.dampingFactor = 0.05;
+            controls.enablePan = false;
+            controls.minDistance = 5;
+            controls.maxDistance = 40;
+
+            // Işıklandırma (Üç Yönlü Yumuşak Işık)
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+            scene.add(ambientLight);
+
+            const dirLight1 = new THREE.DirectionalLight(0xffffff, 0.8);
+            dirLight1.position.set(10, 20, 15);
+            scene.add(dirLight1);
+
+            const dirLight2 = new THREE.DirectionalLight(0x4fd1c5, 0.4);
+            dirLight2.position.set(-15, -10, -10);
+            scene.add(dirLight2);
+
+            const pointLight = new THREE.PointLight(0x68d391, 1, 20);
+            pointLight.position.set(0, 0, 0);
+            scene.add(pointLight);
+
+            // Çekirdek Modeli
+            createNucleusModel();
+
+            // Arayüz Kurulumu
+            setupUI();
+
+            // Etkinlik Dinleyicileri
+            window.addEventListener('resize', onWindowResize);
+            renderer.domElement.addEventListener('pointerdown', onPointerDown);
+
+            // Başlangıç Kamera Konumlandırma
+            fitCameraToModel();
         }
-        outerGeo.computeVertexNormals();
 
-        const outerMat = new THREE.MeshStandardMaterial({
-            color: PART_DATA.outerMembrane.color,
-            roughness: 0.3,
-            metalness: 0.1,
-            transparent: true,
-            opacity: 0.35,
-            side: THREE.DoubleSide,
-            depthWrite: false
-        });
-        const outerMesh = new THREE.Mesh(outerGeo, outerMat);
-        outerMesh.userData = { key: 'outerMembrane' };
-        nucleusGroup.add(outerMesh);
-
-        // 2. İç Zar
-        const innerGeo = outerGeo.clone();
-        // Ölçeğini biraz küçültelim
-        const innerMat = new THREE.MeshStandardMaterial({
-            color: PART_DATA.innerMembrane.color,
-            roughness: 0.4,
-            metalness: 0.2,
-            transparent: true,
-            opacity: 0.6,
-            side: THREE.DoubleSide
-        });
-        const innerMesh = new THREE.Mesh(innerGeo, innerMat);
-        innerMesh.scale.set(0.92, 0.92, 0.92);
-        innerMesh.userData = { key: 'innerMembrane' };
-        nucleusGroup.add(innerMesh);
-
-        // 3. Nükleoplazma (İç dolgu)
-        const nucleoplasmGeo = outerGeo.clone();
-        const nucleoplasmMat = new THREE.MeshStandardMaterial({
-            color: PART_DATA.nucleoplasm.color,
-            roughness: 0.8,
-            transparent: true,
-            opacity: 0.25
-        });
-        const nucleoplasmMesh = new THREE.Mesh(nucleoplasmGeo, nucleoplasmMat);
-        nucleoplasmMesh.scale.set(0.9, 0.9, 0.9);
-        nucleoplasmMesh.userData = { key: 'nucleoplasm' };
-        nucleusGroup.add(nucleoplasmMesh);
-
-        // 4. Çekirdekçik (Nucleolus)
-        const nucleolusGeo = new THREE.SphereGeometry(1.3, 32, 32);
-        const nucleolusMat = new THREE.MeshStandardMaterial({
-            color: PART_DATA.nucleolus.color,
-            roughness: 0.5,
-            metalness: 0.1
-        });
-        const nucleolusMesh = new THREE.Mesh(nucleolusGeo, nucleolusMat);
-        nucleolusMesh.position.set(1.2, 0.8, -0.5);
-        nucleolusMesh.userData = { key: 'nucleolus' };
-        nucleusGroup.add(nucleolusMesh);
-
-        // 5. Kromatin İplikler (TubeGeometry ile organik kıvrımlar)
-        const chromatinGroup = new THREE.Group();
-        chromatinGroup.userData = { key: 'chromatin' };
-
-        class CustomSinCurve extends THREE.Curve {
-            constructor(scale = 1) {
-                super();
-                this.scale = scale;
+        // --- PROCEDURAL DOKU ÜRETİMİ (CanvasTexture) ---
+        function createNoiseTexture() {
+            const canvas = document.createElement('canvas');
+            canvas.width = 256;
+            canvas.height = 256;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#1a365d';
+            ctx.fillRect(0,0,256,256);
+            for(let i=0; i<5000; i++) {
+                let x = Math.random()*256, y = Math.random()*256, r = Math.random()*2;
+                ctx.fillStyle = Math.random() > 0.5 ? 'rgba(79, 209, 197, 0.15)' : 'rgba(255, 255, 255, 0.08)';
+                ctx.beginPath(); ctx.arc(x,y,r,0,Math.PI*2); ctx.fill();
             }
-            getPoint(t, optionalTarget = new THREE.Vector3()) {
-                const tx = Math.sin(2 * Math.PI * t) * 2.2;
-                const ty = Math.cos(3 * Math.PI * t) * 1.5 + Math.sin(t*Math.PI)*0.5;
-                const tz = Math.sin(4 * Math.PI * t) * 1.8;
-                return optionalTarget.set(tx, ty, tz).multiplyScalar(this.scale);
+            const texture = new THREE.CanvasTexture(canvas);
+            texture.wrapS = THREE.RepeatWrapping;
+            texture.wrapT = THREE.RepeatWrapping;
+            texture.repeat.set(4, 2);
+            return texture;
+        }
+
+        // --- 3B MODEL OLUŞTURMA ---
+        function createNucleusModel() {
+            nucleusGroup = new THREE.Group();
+            const noiseTex = createNoiseTexture();
+
+            // 1. Nükleoplazma (İç Dolgu)
+            const nucleoplasmGeo = new THREE.SphereGeometry(3.6, 32, 32);
+            const nucleoplasmMat = new THREE.MeshStandardMaterial({
+                color: 0x1a365d,
+                roughness: 0.9,
+                metalness: 0.1,
+                transparent: true,
+                opacity: 0.35
+            });
+            const nucleoplasmMesh = new THREE.Mesh(nucleoplasmGeo, nucleoplasmMat);
+            nucleoplasmMesh.userData = { id: 'nucleoplasm' };
+            nucleusGroup.add(nucleoplasmMesh);
+            partsMap.set('nucleoplasm', nucleoplasmMesh);
+
+            // 2. Çekirdekçik (Nükleolus - İçeride yoğun küme)
+            const nucleolusGroup = new THREE.Group();
+            const nMat = new THREE.MeshStandardMaterial({ color: 0xf56565, roughness: 0.5, bumpMap: noiseTex, bumpScale: 0.05 });
+            for(let i=0; i<7; i++) {
+                let r = 0.8 + Math.random()*0.4;
+                let g = new THREE.Mesh(new THREE.SphereGeometry(r, 16, 16), nMat);
+                g.position.set((Math.random()-0.5)*1.2, (Math.random()-0.5)*1.2, (Math.random()-0.5)*1.2);
+                nucleolusGroup.add(g);
+            }
+            nucleolusGroup.position.set(0.8, -0.6, 0.5);
+            nucleolusGroup.userData = { id: 'nucleolus' };
+            nucleusGroup.add(nucleolusGroup);
+            partsMap.set('nucleolus', nucleolusGroup);
+
+            // 3. Kromatin İplikleri (Kıvrımlı Tüpler)
+            const chromatinGroup = new THREE.Group();
+            const cMat = new THREE.MeshStandardMaterial({ color: 0x9f7aea, roughness: 0.4, metalness: 0.2 });
+            for(let c=0; c<6; c++) {
+                const pts = [];
+                let angle = c * Math.PI / 3;
+                for(let i=0; i<15; i++) {
+                    let r = 2.0 + Math.sin(i*0.5 + c)*0.8;
+                    let th = angle + i * 0.3;
+                    let ph = (i - 7) * 0.2;
+                    pts.push(new THREE.Vector3(r * Math.cos(th) * Math.cos(ph), r * Math.sin(ph) * 1.2, r * Math.sin(th) * Math.cos(ph)));
+                }
+                const curve = new THREE.CatmullRomCurve3(pts);
+                const tubeGeo = new THREE.TubeGeometry(curve, 64, 0.12, 8, false);
+                const tubeMesh = new THREE.Mesh(tubeGeo, cMat);
+                chromatinGroup.add(tubeMesh);
+            }
+            chromatinGroup.userData = { id: 'chromatin' };
+            nucleusGroup.add(chromatinGroup);
+            partsMap.set('chromatin', chromatinGroup);
+
+            // 4. Nükleer Lamina (İç Zarın Hemen Altı)
+            const laminaGeo = new THREE.SphereGeometry(3.85, 32, 32, 0, Math.PI * 1.5);
+            const laminaMat = new THREE.MeshStandardMaterial({ color: 0xed8936, roughness: 0.3, wireframe: true, transparent: true, opacity: 0.4 });
+            const laminaMesh = new THREE.Mesh(laminaGeo, laminaMat);
+            laminaMesh.userData = { id: 'lamina' };
+            nucleusGroup.add(laminaMesh);
+            partsMap.set('lamina', laminaMesh);
+
+            // 5. İç ve Dış Çekirdek Zarları (Kesitli / Sektörlü Sphere)
+            // thetaLength = Math.PI * 1.5 (90 derecelik dilim açık)
+            const outerZarGeo = new THREE.SphereGeometry(4.2, 48, 48, 0, Math.PI * 1.5, 0, Math.PI);
+            const outerZarMat = new THREE.MeshStandardMaterial({
+                color: 0x2b6cb0,
+                roughness: 0.2,
+                metalness: 0.1,
+                transparent: true,
+                opacity: 0.5,
+                side: THREE.DoubleSide
+            });
+            const outerMesh = new THREE.Mesh(outerZarGeo, outerZarMat);
+            outerMesh.userData = { id: 'outerMembrane' };
+            nucleusGroup.add(outerMesh);
+            partsMap.set('outerMembrane', outerMesh);
+
+            const innerZarGeo = new THREE.SphereGeometry(4.0, 48, 48, 0, Math.PI * 1.5, 0, Math.PI);
+            const innerZarMat = new THREE.MeshStandardMaterial({
+                color: 0x3182ce,
+                roughness: 0.3,
+                metalness: 0.2,
+                transparent: true,
+                opacity: 0.6,
+                side: THREE.DoubleSide
+            });
+            const innerMesh = new THREE.Mesh(innerZarGeo, innerZarMat);
+            innerMesh.userData = { id: 'innerMembrane' };
+            nucleusGroup.add(innerMesh);
+            partsMap.set('innerMembrane', innerMesh);
+
+            // 6. Çekirdek Gözenekleri (Porlar - Zar kesiti kenarlarına silindirler)
+            const poreGroup = new THREE.Group();
+            const poreMat = new THREE.MeshStandardMaterial({ color: 0x4fd1c5, roughness: 0.3 });
+            // Kesit hatları üzerine porlar yerleştirelim (phi = 0 ve phi = 1.5 * PI civarı)
+            for(let i=0; i<12; i++) {
+                let phi = (i / 12) * Math.PI * 1.5;
+                let theta = (Math.random() - 0.5) * 2.0;
+                let x = 4.1 * Math.cos(phi);
+                let z = 4.1 * Math.sin(phi);
+                let y = theta * 2.5;
+
+                const poreGeo = new THREE.CylinderGeometry(0.18, 0.18, 0.4, 12);
+                poreGeo.rotateY(phi);
+                const poreMesh = new THREE.Mesh(poreGeo, poreMat);
+                poreMesh.position.set(x, y, z);
+                poreGroup.add(poreMesh);
+            }
+            poreGroup.userData = { id: 'poreComplex' };
+            nucleusGroup.add(poreGroup);
+            partsMap.set('poreComplex', poreGroup);
+
+            // Modeli Sahneye Ekle
+            scene.add(nucleusGroup);
+
+            // Etiketleri Oluştur
+            createLabels();
+        }
+
+        // --- ETİKETLER (SPRITE) ---
+        function createLabels() {
+            nucleusData.forEach(item => {
+                const canvas = document.createElement('canvas');
+                canvas.width = 256;
+                canvas.height = 64;
+                const ctx = canvas.getContext('2d');
+                ctx.fillStyle = 'rgba(2, 16, 20, 0.85)';
+                ctx.roundRect(4, 4, 248, 56, 8);
+                ctx.fill();
+                ctx.strokeStyle = '#4fd1c5';
+                ctx.lineWidth = 2;
+                ctx.stroke();
+
+                ctx.fillStyle = '#ffffff';
+                ctx.font = 'bold 16px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText(item.name.split(' ')[0] + '...', 128, 32);
+
+                const texture = new THREE.CanvasTexture(canvas);
+                const spriteMat = new THREE.SpriteMaterial({ map: texture, transparent: true, depthTest: false });
+                const sprite = new THREE.Sprite(spriteMat);
+                sprite.scale.set(2.5, 0.625, 1);
+                sprite.visible = false;
+
+                // Konum ata
+                let pos = new THREE.Vector3(0,0,0);
+                if(item.id === 'outerMembrane') pos.set(3, 2, 3);
+                if(item.id === 'poreComplex') pos.set(3, 0, -2);
+                if(item.id === 'nucleolus') pos.set(0.8, -0.6, 0.5);
+                if(item.id === 'chromatin') pos.set(-1.5, 1.5, 1.5);
+                if(item.id === 'nucleoplasm') pos.set(0, -2, 0);
+                if(item.id === 'lamina') pos.set(-2, -1, -2);
+                if(item.id === 'innerMembrane') pos.set(2, -2, 2);
+
+                sprite.position.copy(pos);
+                scene.add(sprite);
+                labelSprites.push(sprite);
+            });
+        }
+
+        // Canvas roundRect polyfill
+        if (!CanvasRenderingContext2D.prototype.roundRect) {
+            CanvasRenderingContext2D.prototype.roundRect = function (x, y, w, h, r) {
+                if (w < 2 * r) r = w / 2;
+                if (h < 2 * r) r = h / 2;
+                this.beginPath();
+                this.moveTo(x + r, y);
+                this.arcTo(x + w, y, x + w, y + h, r);
+                this.arcTo(x + w, y + h, x, y + h, r);
+                this.arcTo(x, y + h, x, y, r);
+                this.arcTo(x, y, x + w, y, r);
+                this.closePath();
+                return this;
+            };
+        }
+
+        // --- ARAYÜZ VE ETKİLEŞİM ---
+        function setupUI() {
+            const listContainer = document.getElementById('part-list-container');
+            
+            // Listeyi doldur
+            nucleusData.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'part-item';
+                div.innerHTML = `<span>${item.name}</span>`;
+                div.dataset.id = item.id;
+                div.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    selectPart(item.id);
+                });
+                listContainer.appendChild(div);
+            });
+
+            // Buton İşlevleri
+            document.getElementById('btn-toggle-list').addEventListener('click', () => {
+                document.getElementById('part-panel').classList.toggle('hidden');
+            });
+            document.getElementById('close-panel').addEventListener('click', () => {
+                document.getElementById('part-panel').classList.add('hidden');
+            });
+            document.getElementById('btn-reset').addEventListener('click', () => {
+                resetView();
+            });
+            document.getElementById('btn-close-info').addEventListener('click', () => {
+                closeInfoCard();
+            });
+
+            // Kesit Aç/Kapat
+            document.getElementById('btn-section').addEventListener('click', () => {
+                isSectionOpen = !isSectionOpen;
+                document.getElementById('section-status').innerText = isSectionOpen ? 'Açık' : 'Kapalı';
+                const outer = partsMap.get('outerMembrane');
+                const inner = partsMap.get('innerMembrane');
+                const lamina = partsMap.get('lamina');
+                
+                if(outer && inner && lamina) {
+                    if(isSectionOpen) {
+                        outer.geometry.dispose();
+                        outer.geometry = new THREE.SphereGeometry(4.2, 48, 48, 0, Math.PI * 1.5, 0, Math.PI);
+                        inner.geometry.dispose();
+                        inner.geometry = new THREE.SphereGeometry(4.0, 48, 48, 0, Math.PI * 1.5, 0, Math.PI);
+                        lamina.geometry.dispose();
+                        lamina.geometry = new THREE.SphereGeometry(3.85, 32, 32, 0, Math.PI * 1.5);
+                    } else {
+                        outer.geometry.dispose();
+                        outer.geometry = new THREE.SphereGeometry(4.2, 48, 48);
+                        inner.geometry.dispose();
+                        inner.geometry = new THREE.SphereGeometry(4.0, 48, 48);
+                        lamina.geometry.dispose();
+                        lamina.geometry = new THREE.SphereGeometry(3.85, 32, 32);
+                    }
+                }
+            });
+
+            // Etiketleri Göster/Gizle
+            document.getElementById('btn-labels').addEventListener('click', () => {
+                areLabelsVisible = !areLabelsVisible;
+                document.getElementById('label-status').innerText = areLabelsVisible ? 'Etiketler: Açık' : 'Etiketler: Gizli';
+                labelSprites.forEach(s => s.visible = areLabelsVisible);
+            });
+
+            // Mekanizma Düğmesi
+            document.getElementById('btn-mech').addEventListener('click', () => {
+                toggleMechanism();
+            });
+
+            // Boşluğa tıklama
+            window.addEventListener('click', (e) => {
+                if(e.target.closest('#viewport') && !e.target.closest('.panel') && !e.target.closest('.info-card') && !e.target.closest('.toolbar') && !e.target.closest('header')) {
+                    // Eğer doğrudan canvas üzerinde boşluğa tıklandıysa
+                    // Raycaster ile nesneye çarpıp çarpmadığına bakılır, çarpmadıysa seçim kaldırılır.
+                }
+            });
+        }
+
+        // --- RAYCASTING (PARÇA SEÇİMİ) ---
+        function onPointerDown(event) {
+            // Sadece sol tık veya tek parmak dokunması
+            if (event.button !== undefined && event.button !== 0) return;
+
+            const rect = renderer.domElement.getBoundingClientRect();
+            mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+            mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(nucleusGroup.children, true);
+
+            if (intersects.length > 0) {
+                let obj = intersects[0].object;
+                let targetId = null;
+
+                // Üst gruplara veya mesh'lere göre ID bulma
+                while(obj && obj !== scene) {
+                    if (obj.userData && obj.userData.id) {
+                        targetId = obj.userData.id;
+                        break;
+                    }
+                    obj = obj.parent;
+                }
+
+                if (targetId) {
+                    selectPart(targetId);
+                }
             }
         }
 
-        // Birkaç farklı kromatin ipliği oluşturalım
-        const chromatinMat = new THREE.MeshStandardMaterial({
-            color: PART_DATA.chromatin.color,
-            roughness: 0.4,
-            metalness: 0.3
-        });
+        function selectPart(id) {
+            selectedPartId = id;
+            const data = nucleusData.find(d => d.id === id);
+            if(!data) return;
 
-        for(let i=0; i<6; i++) {
-            const path = new CustomSinCurve(0.8 + i*0.08);
-            const tubeGeo = new THREE.TubeGeometry(path, 64, 0.12, 8, false);
-            const tubeMesh = new THREE.Mesh(tubeGeo, chromatinMat);
-            tubeMesh.rotation.set(i * 0.5, i * 0.8, i * 0.3);
-            tubeMesh.userData = { key: 'chromatin' };
-            chromatinGroup.add(tubeMesh);
+            // Bilgi kartını doldur ve aç
+            document.getElementById('info-name').innerText = data.name;
+            document.getElementById('info-desc').innerText = data.desc;
+            document.getElementById('info-card').classList.add('visible');
+
+            // Liste öğelerini güncelle
+            document.querySelectorAll('.part-item').forEach(item => {
+                if(item.dataset.id === id) {
+                    item.classList.add('active');
+                } else {
+                    item.classList.remove('active');
+                }
+            });
+
+            // Görsel Vurgu (Highlight)
+            partsMap.forEach((mesh, key) => {
+                if(mesh.material) {
+                    if(key === id) {
+                        mesh.material.opacity = 0.9;
+                        if(mesh.material.emissive) mesh.material.emissive.setHex(0x224444);
+                    } else {
+                        mesh.material.opacity = 0.2;
+                        if(mesh.material.emissive) mesh.material.emissive.setHex(0x000000);
+                    }
+                } else if(mesh.children) {
+                    mesh.children.forEach(child => {
+                        if(child.material) {
+                            child.material.opacity = (key === id) ? 1.0 : 0.2;
+                        }
+                    });
+                }
+            });
         }
-        nucleusGroup.add(chromatinGroup);
 
-        // 6. Nükleer Porlar (Zar üzerine yerleştirilmiş silindirik kompleksler)
-        const poreGroup = new THREE.Group();
-        poreGroup.userData = { key: 'pore' };
-        const poreMat = new THREE.MeshStandardMaterial({ color: PART_DATA.pore.color, roughness: 0.2, metalness: 0.8 });
-        const poreGeo = new THREE.CylinderGeometry(0.2, 0.2, 0.3, 12);
-
-        // Zarın yüzeyine rastgele ama düzgün dağılmış porlar
-        const poreCount = 35;
-        for (let i = 0; i < poreCount; i++) {
-            const phi = Math.acos(-1 + (2 * i) / poreCount);
-            const theta = Math.sqrt(poreCount * Math.PI) * phi;
+        function closeInfoCard() {
+            document.getElementById('info-card').classList.remove('visible');
+            selectedPartId = null;
+            document.querySelectorAll('.part-item').forEach(item => item.classList.remove('active'));
             
-            const p = new THREE.Vector3();
-            p.setFromSphericalCoords(coreRadius * 0.96, phi, theta);
+            // Opaklıkları normale döndür
+            partsMap.forEach((mesh) => {
+                if(mesh.material) {
+                    mesh.material.opacity = (mesh.userData.id === 'outerMembrane' || mesh.userData.id === 'innerMembrane') ? 0.5 : 0.35;
+                    if(mesh.material.emissive) mesh.material.emissive.setHex(0x000000);
+                } else if(mesh.children) {
+                    mesh.children.forEach(child => {
+                        if(child.material) child.material.opacity = 1.0;
+                    });
+                }
+            });
+        }
+
+        // --- MEKANİZMA CANLANDIRMASI (mRNA Sentezi ve Göçü) ---
+        function toggleMechanism() {
+            isMechActive = !isMechActive;
+            const btn = document.getElementById('btn-mech');
+            const box = document.getElementById('mech-box');
+
+            if(isMechActive) {
+                btn.classList.add('active');
+                box.classList.add('active');
+                mechStep = 1;
+                startMechanismAnimation();
+            } else {
+                btn.classList.remove('active');
+                box.classList.remove('active');
+                stopMechanismAnimation();
+            }
+        }
+
+        function startMechanismAnimation() {
+            // mRNA moleküllerini temsil eden küçük küreler üret
+            if(!particleSystem) {
+                const geom = new THREE.BufferGeometry();
+                const count = 40;
+                const positions = new Float32Array(count * 3);
+                for(let i=0; i<count*3; i+=3) {
+                    positions[i] = (Math.random()-0.5) * 1.0;
+                    positions[i+1] = (Math.random()-0.5) * 1.0;
+                    positions[i+2] = (Math.random()-0.5) * 1.0;
+                }
+                geom.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+                const mat = new THREE.PointsMaterial({ color: 0x4fd1c5, size: 0.25, transparent: true, opacity: 0.8 });
+                particleSystem = new THREE.Points(geom, mat);
+                scene.add(particleSystem);
+            }
+            particleSystem.visible = true;
+            updateMechStepText();
+        }
+
+        function stopMechanismAnimation() {
+            if(particleSystem) particleSystem.visible = false;
+        }
+
+        function updateMechStepText() {
+            const titleElem = document.getElementById('mech-step-title');
+            const descElem = document.getElementById('mech-step-desc');
             
-            const poreMesh = new THREE.Mesh(poreGeo, poreMat);
-            poreMesh.position.copy(p);
-            poreMesh.lookAt(0,0,0);
-            poreMesh.rotateX(Math.PI / 2);
-            poreMesh.userData = { key: 'pore' };
-            poreGroup.add(poreMesh);
-        }
-        nucleusGroup.add(poreGroup);
-
-        // --- UI ve Liste Oluşturma ---
-        const partListContainer = document.getElementById('part-list-container');
-        for (const [key, data]px of Object.entries(PART_DATA)) {
-            const item = document.createElement('div');
-            item.className = 'list-item';
-            item.innerHTML = `
-                <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="dot" style="background:#${data.color.toString(16).padStart(6, '0')}"></span>
-                    <span>${data.name}</span>
-                </div>
-            `;
-            item.onclick = () => selectPart(key);
-            partListContainer.appendChild(item);
+            if(mechStep === 1) {
+                titleElem.innerText = "1. Adım: Transkripsiyon";
+                descElem.innerText = "DNA'dan (Kromatin) bilgi alarak mRNA molekülleri sentezlenir.";
+            } else if(mechStep === 2) {
+                titleElem.innerText = "2. Adım: Olgunlaşma & Göç";
+                descElem.innerText = "mRNA'lar nükleoplazma içinde çekirdek porlarına doğru hareket eder.";
+            } else if(mechStep === 3) {
+                titleElem.innerText = "3. Adım: Sitoplazmaya Geçiş";
+                descElem.innerText = "mRNA por komplekslerinden geçerek protein sentezi için ribozomlara ulaşır.";
+            }
         }
 
-        // --- Model Merkezleme ve Kamera Ayarı ---
+        // --- KAMERA VE ORAN YÖNETİMİ ---
         function fitCameraToModel() {
             const box = new THREE.Box3().setFromObject(nucleusGroup);
             const center = box.getCenter(new THREE.Vector3());
             const size = box.getSize(new THREE.Vector3());
 
-            // Modeli merkeze al
-            nucleusGroup.position.sub(center);
-
             const maxDim = Math.max(size.x, size.y, size.z);
-            let fov = camera.fov * (Math.PI / 180);
-            let cameraZ = Math.abs(maxDim / 2 / Math.tan(fov / 2)) * 2.2; // %70 doldurma oranı için katsayı
+            const fov = camera.fov * (Math.PI / 180);
+            let cameraZ = Math.abs(maxDim / 2 / Math.tan(fov / 2));
+            cameraZ *= 2.2; // Ekranın %70'ini dolduracak güvenli oran
 
-            camera.position.set(0, 0, cameraZ);
-            controls.target.set(0, 0, 0);
-            controls.maxDistance = cameraZ * 3;
-            controls.minDistance = cameraZ * 0.4;
+            camera.position.set(center.x, center.y + 2, center.z + cameraZ);
+            controls.target.copy(center);
             controls.update();
         }
-        fitCameraToModel();
 
-        window.addEventListener('resize', () => {
+        function resetView() {
+            fitCameraToModel();
+            closeInfoCard();
+            if(isMechActive) toggleMechanism();
+        }
+
+        function onWindowResize() {
+            const container = document.getElementById('viewport');
             camera.aspect = container.clientWidth / container.clientHeight;
             camera.updateProjectionMatrix();
             renderer.setSize(container.clientWidth, container.clientHeight);
-        });
-
-        // --- Etkileşim ve Raycasting ---
-        function selectPart(key) {
-            selectedKey = key;
-            const data = PART_DATA[key];
-
-            // Bilgi kutusunu aç
-            document.getElementById('info-name').innerText = data.name;
-            document.getElementById('info-desc').innerText = data.desc;
-            document.getElementById('info-box').classList.add('visible');
-            document.getElementById('mech-bar').classList.remove('visible'); // Mekanizma çubuğunu kapat
-
-            // Görsel Vurgulama
-            nucleusGroup.traverse((child) => {
-                if (child.isMesh && child.material) {
-                    if (!child.userData.origMaterial) {
-                        child.userData.origMaterial = child.material;
-                        // Her parça için özel materyal klonu oluşturalım
-                        child.material = child.material.clone();
-                    }
-                    
-                    if (child.userData.key === key) {
-                        child.material.emissive.setHex(0x4fd1c5);
-                        child.material.emissiveIntensity = 0.4;
-                        if(child.material.opacity) child.material.opacity = 0.9;
-                    } else {
-                        child.material.emissive.setHex(0x000000);
-                        if(child.material.opacity && child.userData.key !== 'outerMembrane') {
-                            child.material.opacity = 0.2;
-                        }
-                    }
-                }
-            });
-
-            // Listede aktif yap
-            document.querySelectorAll('.list-item').forEach(el => el.classList.remove('active'));
-            // Basit eşleştirme
-            let idx = Object.keys(PART_DATA).indexOf(key);
-            if(idx !== -1) {
-                document.querySelectorAll('.list-item')[idx].classList.add('active');
-            }
         }
 
-        function resetSelection() {
-            selectedKey = null;
-            document.getElementById('info-box').classList.remove('visible');
-            document.querySelectorAll('.list-item').forEach(el => el.classList.remove('active'));
-
-            nucleusGroup.traverse((child) => {
-                if (child.isMesh && child.userData.origMaterial) {
-                    child.material.dispose();
-                    child.material = child.userData.origMaterial;
-                    child.userData.origMaterial = null;
-                }
-            });
-        }
-
-        window.closeInfoBox = function() {
-            resetSelection();
-        };
-
-        // Tıklama olayları (Raycaster)
-        const rayMouse = new THREE.Vector2();
-        let touchStartTime = 0;
-
-        container.addEventListener('pointerdown', (e) => {
-            touchStartTime = Date.now();
-            rayMouse.x = (e.clientX / container.clientWidth) * 2 - 1;
-            rayMouse.y = -(e.clientY / container.clientHeight) * 2 + 1;
-        });
-
-        container.addEventListener('pointerup', (e) => {
-            // Kısa dokunma ise tıklama kabul et
-            if (Date.now() - touchStartTime > 250) return;
-
-            const x = (e.clientX / container.clientWidth) * 2 - 1;
-            const y = -(e.clientY / container.clientHeight) * 2 + 1;
-
-            if (Math.abs(x - rayMouse.x) > 0.05 || Math.abs(y - rayMouse.y) > 0.05) return;
-
-            raycaster.setFromCamera(new THREE.Vector2(x, y), camera);
-            const intersects = raycaster.intersectObjects(nucleusGroup.children, true);
-
-            if (intersects.length > 0) {
-                let obj = intersects[0].object;
-                if (obj.userData && obj.userData.key) {
-                    selectPart(obj.userData.key);
-                }
-            } else {
-                resetSelection();
-            }
-        });
-
-        // --- Araç Çubuğu İşlevleri ---
-        // 1. Kesit Aç / Kapat (Clipping Planes kullanarak profesyonel kesit)
-        const localClippingPlane = new THREE.Plane(new THREE.Vector3(1, 0, 0), 0);
-        renderer.localClippingEnabled = true;
-
-        document.getElementById('btn-section').onclick = () => {
-            isSectioned = !isSectioned;
-            document.getElementById('btn-section').classList.toggle('active', isSectioned);
-
-            nucleusGroup.traverse((child) => {
-                if (child.isMesh && child.material) {
-                    child.material.clippingPlanes = isSectioned ? [localClippingPlane] : [];
-                    child.material.side = isSectioned ? THREE.DoubleSide : (child.userData.key === 'outerMembrane' ? THREE.DoubleSide : THREE.FrontSide);
-                }
-            });
-        };
-
-        // 2. Görünümü Sıfırla
-        document.getElementById('btn-reset').onclick = () => {
-            resetSelection();
-            isSectioned = false;
-            document.getElementById('btn-section').classList.remove('active');
-            nucleusGroup.traverse((child) => {
-                if (child.isMesh && child.material) {
-                    child.material.clippingPlanes = [];
-                }
-            });
-            stopMechanism();
-            fitCameraToModel();
-        };
-
-        // 3. Etiketleri Göster/Gizle (Simüle edilmiş 3B etiket mantığı veya model gizleme)
-        document.getElementById('btn-labels').onclick = () => {
-            labelsVisible = !labelsVisible;
-            document.getElementById('btn-labels').classList.toggle('active', !labelsVisible);
-            poreGroup.visible = labelsVisible;
-        };
-
-        // 4. Parça Listesi Paneli Aç/Kapat
-        const listPanel = document.getElementById('list-panel');
-        document.getElementById('btn-list').onclick = () => {
-            listPanel.classList.toggle('hidden');
-        };
-        document.getElementById('close-panel').onclick = () => {
-            listPanel.classList.add('hidden');
-        };
-
-        // --- Mekanizma / İşlev Animasyonu Sistemi ---
-        let mechActive = false;
-        let mechStep = 0;
-        let mechTimer = null;
-        const mechSteps = [
-            { text: "Adım 1: Kromatin açılır ve gen bölgesi RNA polimeraz için erişilebilir hale gelir.", focus: 'chromatin' },
-            { text: "Adım 2: Çekirdekçikte (Nükleolus) rRNA sentezi ve ribozom alt birimi üretimi hızlanır.", focus: 'nucleolus' },
-            { text: "Adım 3: Sentezlenen mRNA molekülleri nükleoplazma içinde nükleer porlara doğru hareket eder.", focus: 'nucleoplasm' },
-            { text: "Adım 4: mRNA molekülleri nükleer porlar aracılığıyla sitoplazmaya geçer ve protein sentezi başlar.", focus: 'pore' }
-        ];
-
-        document.getElementById('btn-mech').onclick = () => {
-            mechActive = !mechActive;
-            document.getElementById('btn-mech').classList.toggle('active', mechActive);
-            const mechBar = document.getElementById('mech-bar');
-            
-            if (mechActive) {
-                mechBar.classList.add('visible');
-                document.getElementById('info-box').classList.remove('visible');
-                setMechStep(0);
-                startMechanismPlay();
-            } else {
-                stopMechanism();
-            }
-        };
-
-        function setMechStep(step) {
-            mechStep = (step + mechSteps.length) % mechSteps.length;
-            document.getElementById('mech-step-text').innerText = mechSteps[mechStep].text;
-            selectPart(mechSteps[mechStep].focus);
-        }
-
-        function startMechanismPlay() {
-            document.getElementById('mech-play').innerText = "⏸";
-            clearInterval(mechTimer);
-            mechTimer = setInterval(() => {
-                setMechStep(mechStep + 1);
-            }, 4000);
-        }
-
-        function stopMechanism() {
-            mechActive = false;
-            document.getElementById('btn-mech').classList.remove('active');
-            document.getElementById('mech-bar').classList.remove('visible');
-            clearInterval(mechTimer);
-            resetSelection();
-        }
-
-        document.getElementById('mech-next').onclick = () => setMechStep(mechStep + 1);
-        document.getElementById('mech-prev').onclick = () => setMechStep(mechStep - 1);
-        document.getElementById('mech-play').onclick = () => {
-            if (mechTimer) {
-                clearInterval(mechTimer);
-                mechTimer = null;
-                document.getElementById('mech-play').innerText = "▶";
-            } else {
-                startMechanismPlay();
-            }
-        };
-
-
-        // --- Animasyon Döngüsü ---
-        const clock = new THREE.Clock();
-
+        // --- ANİMATRİK DÖNGÜ ---
+        let clock = new THREE.Clock();
         function animate() {
             requestAnimationFrame(animate);
-
-            const elapsedTime = clock.getElapsedTime();
-
-            // Çekirdek içinde hafif organik nefes alma / dalgalanma efekti
-            const pulse = Math.sin(elapsedTime * 1.5) * 0.015;
-            nucleolusMesh.scale.set(1 + pulse, 1 + pulse, 1 + pulse);
-
-            // Kromatin ipliklerinde yavaş rotasyon
-            chromatinGroup.rotation.y = elapsedTime * 0.05;
+            const delta = clock.getDelta();
 
             controls.update();
+
+            // Mekanizma animasyonu aktifse parçacıkları hareket ettir
+            if(isMechActive && particleSystem && particleSystem.visible) {
+                const pos = particleSystem.geometry.attributes.position;
+                for(let i=0; i<pos.count; i++) {
+                    let x = pos.getX(i);
+                    let y = pos.getY(i);
+                    let z = pos.getZ(i);
+                    
+                    // Merkezden dışa porlara doğru hareket
+                    x += (Math.sin(clock.getElapsedTime() + i) * 0.02);
+                    y += 0.015;
+                    z += (Math.cos(clock.getElapsedTime() + i) * 0.02);
+
+                    if(y > 4.0) {
+                        y = 0; x = (Math.random()-0.5)*1.0; z = (Math.random()-0.5)*1.0;
+                    }
+                    pos.setXYZ(i, x, y, z);
+                }
+                pos.needsUpdate = true;
+
+                // Adım değiştirme simülasyonu
+                let timeMod = Math.floor(clock.getElapsedTime() * 0.3) % 3;
+                if(mechStep !== timeMod + 1) {
+                    mechStep = timeMod + 1;
+                    updateMechStepText();
+                }
+            }
+
+            // Etiketleri kameraya döndür
+            if(areLabelsVisible) {
+                labelSprites.forEach(sprite => {
+                    sprite.quaternion.copy(camera.quaternion);
+                });
+            }
+
             renderer.render(scene, camera);
         }
-
-        animate();
     </script>
 </body>
 </html>
