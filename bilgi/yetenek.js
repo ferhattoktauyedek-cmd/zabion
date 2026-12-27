@@ -1,10 +1,20 @@
 async function coz(sorular, sor) {
-  const prompt = "Verilen notlar bağlamında her soruyu dikkatlice analiz et. Bir sonuç veya değer soruluyorsa adım adım akıl yürüt ve yalnızca nihai sonucu yaz; yaratıcı bir yazı, açıklama veya makale isteniyorsa akıcı, edebi ve son derece doğal bir Türkçe kullan. İstekleri eksiksiz karşıla. Yalnızca geçerli bir JSON formatında yanıt ver, başka hiçbir metin ekleme: {\"cevaplar\":[\"...\"]}\n" + JSON.stringify(sorular);
-  const yanit = await sor(prompt);
+  const metin = `Verilen notlar bağlamında her soruyu ve yazı isteğini dikkatlice analiz et.
+Kurallar:
+1. Bilgi soruları için adım adım akıl yürüt ve net sonuç ver.
+2. Yazı (hikaye, makale, şiir vb.) istekleri için son derece akıcı, edebi ve doğal bir Türkçe kullan.
+3. Yanıtını MUTLAKA şu JSON formatında ver, başka hiçbir metin veya açıklama ekleme:
+{"cevaplar":["1. cevap", "2. cevap", ...]}
+
+Notlar:
+` + JSON.stringify(sorular);
+  
+  const yanit = await sor(metin);
   try {
-    const parsed = JSON.parse(yanit);
+    const temizYanit = yanit.trim().replace(/^```json\s*|^```\s*|\s*```$/g, '');
+    const parsed = JSON.parse(temizYanit);
     return parsed.cevaplar || [];
   } catch (e) {
-    return [];
+    return sorular.map(() => "Geçerli bir yanıt üretilemedi.");
   }
 }
