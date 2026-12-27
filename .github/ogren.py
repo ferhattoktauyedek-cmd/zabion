@@ -16,10 +16,19 @@ def al(u,veri=None,bas={}):
     r=U.Request(u,data=veri,headers={'User-Agent':'Zabion/1.0',**bas})
     return U.urlopen(r,timeout=90).read().decode()
 def sor(m):
-    u='https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent'
     g={'contents':[{'parts':[{'text':m}]}],'generationConfig':{'responseMimeType':'application/json'}}
-    j=json.loads(al(u,json.dumps(g).encode(),{'Content-Type':'application/json','x-goog-api-key':os.environ['GEMINI_KEY']}))
-    return json.loads(j['candidates'][0]['content']['parts'][0]['text'])
+    son=None
+    for bekle in (0,20,60):
+        time.sleep(bekle)
+        for model in ('gemini-flash-lite-latest','gemini-flash-latest'):
+            try:
+                u='https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent'
+                j=json.loads(al(u,json.dumps(g).encode(),{'Content-Type':'application/json','x-goog-api-key':os.environ['GEMINI_KEY']}))
+                return json.loads(j['candidates'][0]['content']['parts'][0]['text'])
+            except U.HTTPError as e:
+                if e.code not in (429,500,502,503,504): raise
+                son=e
+    raise son
 def kaynaklar(tur,q,n):
     if tur=='arxiv':
         x=ET.fromstring(al('https://export.arxiv.org/api/query?'+P.urlencode({'search_query':' AND '.join('all:'+w for w in q.split()[:3]),'start':n,'max_results':3})))
