@@ -1,0 +1,16 @@
+name: Zabion saglik
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          KONU: ${{ secrets.NTFY_KONU }}
+          SITE: "https://ferhattoktauyedek-cmd.github.io/zabion/"
+        run: |
+          curl -fsS --max-time 60 "$SITE" | grep -qi zabion && exit 0
+          [ -n "$KONU" ] && curl -d "Zabion sitesi acilmiyor" "https://ntfy.sh/$KONU"
+          exit 1
