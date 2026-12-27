@@ -1,99 +1,84 @@
 [[BASLIK: Genel Bakış]]
 ### İskelet Sisteminin Temel Tanımı
-İnsan vücudu, dış etkenlere karşı koruma sağlayan, hareket etmemize olanak tanıyan ve iç organlarımızı barındıran kusursuz bir mimariye sahiptir. Bu mimarinin temelini {{yapi:kemik, kıkırdak}} ve bağ dokularından oluşan iskelet sistemi oluşturur. İskelet sistemi, yalnızca pasif bir destek çatkısı değil, aynı zamanda canlı ve sürekli kendini yenileyen dinamik bir organ sistemidir.
+İnsan vücudu, dış etkenlere karşı koruma sağlayan, hareket etmemize imkan veren ve iç organlarımızı yerinde tutan kusursuz bir mimariye sahiptir. Bu mimarinin temelini oluşturan {{yapi:iskelet sistemi, human skeletal system}} canlı vücudunun çatısını meydana getirir. Yetişkin bir insan vücudunda ortalama 206 kemik bulunur; ancak bu sayı bebeklik döneminde yaklaşık 270 civarındadır ve büyüme sürecinde bazı kemiklerin birleşmesiyle azalır. İskelet, sadece sert bir yapıdan ibaret olmayıp, içinde canlı hücreler barındıran dinamik bir organ sistemidir. Örneğin, kafatası beynimizi dış darbelere karşı zırh gibi korurken, göğüs kafesi kalp ve akciğerler gibi hayati organları sararak güvenli bir alan yaratır.
 
-### Embriyonik Gelişim ve Yapısal Evrim
-Anne karnındaki gelişim sürecinde embriyonik bağ dokusu olan mezenşim, yerini önce hyalin kıkırdağa, ardından ise kemik dokuya bırakır. Bu süreç, {{latin:ossificatio}} yani kemikleşme olarak adlandırılır. Doğumda yaklaşık 270 civarında olan kemik sayısı, büyüme ve gelişme sürecinde bazı kemiklerin birleşmesiyle yetişkinlerde ortalama 206'ya düşer.
+### Destek ve Koruma Görevleri
+İskeletin en temel işlevi vücuda dik bir duruş kazandırmak ve yerçekimine karşı koymaktır. Omurga (columna vertebralis) adı verilen yapı, vücudun ana taşıyıcı kolonudur ve dik durmamızı sağlar. Bu destek olmasa, kaslarımız ve iç organlarımız yerçekiminin etkisiyle çökerdi. Koruma işlevine verilebilecek en net örnek omuriliktir; omurga kemikleri bu hassas sinir ağını çepeçevre sararak zarar görmesini engeller. Benzer şekilde, pelvis yani {{yapi:kalça kemiği, os coxae}} karın boşluğundaki sindirim ve üreme organlarını destekler.
 
-### İskelet Sisteminin Temel Görevleri
-İskeletin en bilinen görevi vücuda şekil vermek ve dik durmayı sağlamaktır. Bunun yanı sıra kafatası beyni, göğüs kafesi ise kalp ve akciğerleri dış darbelere karşı korur. Kasların tutunma yüzeylerini oluşturarak hareketin gerçekleşmesini sağlar.
+### Mineral Depolama ve Kan Üretimi
+Kemikler dışarıdan sert görünse de içeride hayati süreçlerin gerçekleştiği birer depo ve üretim merkezidir. Vücudumuzdaki kalsiyum ve fosfor gibi minerallerin yüzde 99'u kemik dokusunda saklanır. Kanımızdaki kalsiyum seviyesi düştüğünde, kemikler bu mineralleri kana salgılayarak dengeyi korur. Ayrıca, uzun kemiklerin gövdesinde bulunan {{yapi:kırmızı kemik iliği, red bone marrow}} sürekli olarak alyuvar, akyuvar ve trombosit üretir. Bu durum iskeletin sadece mekanik değil, aynı zamanda yaşamsal sıvıların üretiminde de başrol oynadığını gösterir.
+GORSEL: Uzun kemik ve ilik kesiti | long bone anatomy diagram
 
-### Önemli: Kalsiyum Depolama ve İç Denge
-### Önemli: İskelet sistemi, vücuttaki {{molekul:kalsiyum}} ve fosfor gibi minerallerin yüzde 99'unu depolar. Kan mineralleri düştüğünde kemikler bu maddeleri kana salarak homeostaziyi korur.
-
-### Kan Üretimi ve İlik Dokusu
-Kemiklerin iç kısmında yer alan boşluklarda kırmızı kemik iliği bulunur. Bu bölge, yaşam boyu yeni kan hücrelerinin üretildiği merkezdir.
-
-### Karşılaştırma: Eksenel ve Appendiküler İskelet
-| Özellik | Eksenel İskelet (Axial skeleton) | Appendiküler İskelet (Appendicular skeleton) |
-| :--- | :--- | :--- |
-| Konum | Vücudun merkezi ekseni | Üye ve kușaklar |
-| İçerik | Kafatası, omurga, göğüs kafesi | Kollar, bacaklar, omuz ve kalça |
-| Temel Görev | Koruma ve ana destek | Hareket ve yer değiştirme |
-
-GORSEL: İnsan iskelet sistemi önden görünüşü | human skeleton anatomical diagram
+### Önemli: Homeostazi ve Mineral Dengesi
+### Önemli: İskelet sistemi, sadece hareket ve koruma sağlamakla kalmaz; aynı zamanda vücudun mineral homostazisini ve hematopoez (kan hücrelerinin üretimi) süreçlerini yöneterek iç dengenin korunmasında kritik bir rol oynar.
 
 Kaynaklar:
-- OpenStax Anatomy and Physiology, OpenStax / Rice University, 2023, https://openstax.org/details/books/anatomy-and-physiology - Bu kaynaktan iskeletin genel görevleri, kemik sayısı ve eksenel-appendiküler iskelet ayrımı bilgileri alınmıştır.
-- Molecular Biology of the Cell, Bruce Alberts et al., 5th Edition, 2008, https://www.ncbi.nlm.nih.gov/books/NBK21054/ - Bu kaynaktan hücreler arası bağ doku ve kalsiyum homeostazisi bilgileri temin edilmiştir.
+- OpenStax Anatomy and Physiology, OpenStax / Rice University, 2013, https://openstax.org/books/anatomy-and-physiology/pages/6-1-the-functions-of-the-skeletal-system (İskelet sisteminin genel fonksiyonları, mineral depolama ve kan üretimi bilgileri buradan alınmıştır).
+- Molecular Biology of the Cell, Bruce Alberts et al., 2014, https://www.ncbi.nlm.nih.gov/books/NBK21054/ (Kemik dokusunun hücresel yapısı ve homeostazi ilişkisi bu kaynaktan teyit edilmiştir).
 [[SON]]
 
 [[BASLIK: Anatomi]]
-### Makroskobik Kemik Yapısı
-İnsan vücudundaki kemikler dış görünüşlerine ve yapılarına göre sınıflandırılır. Uzun kemikler, kısa kemikler, yassı kemikler ve düzensiz kemikler olarak dörde ayrılır. Uzun bir kemiğin ortasındaki gövde kısmına diafiz, uç kısımlarına ise epifiz adı verilir. Epifiz ve diafiz arasında büyüme sağlayan epifiz plakları bulunur.
+### Aksiyel İskelet
+İskelet sistemi anatomik olarak iki ana bölüme ayrılır; bunlardan ilki vücudun merkezi eksenini oluşturan {{yapi:aksiyel iskelet, axial skeleton}} yapısıdır. Bu bölüm kafatası (cranium), omurga kolonu, göğüs kemiği (sternum) ve kaburgalardan oluşur. Kafatası, yüz ve beyin kutusu kemikleri olmak üzere çok sayıda yassı kemiğin birbirine sıkıca kilitlenmesiyle meydana gelir. Omurga ise boyun, sırt, bel, sağrı (sacrum) ve kuyruk sokumu bölgelerinden oluşan 33 omurun üst üste dizilmesiyle kurulmuştur. Bu yapı, hem esneklik hem de mukavemet sağlar.
 
-### Kompakt ve Süngerimsi Kemik Dokusu
-Kemiklerin dış yüzeyinde yoğun ve sert olan kompakt kemik dokusu yer alır. Bu doku, Havers kanalları adı verilen mikroskobik kanallarla beslenir. İç kısımlarda ise gözenekli bir yapıya sahip olan süngerimsi kemik dokusu bulunur. Bu süngerimsi alanlar kemiğe hafiflik kazandırırken aynı zamanda kemik iliğine ev sahipliği yapar.
+### Apendiküler İskelet
+Vücudun hareket kabiliyetini artıran ikinci ana bölüm ise {{yapi:apendiküler iskelet, appendicular skeleton}} olarak adlandırılır. Bu kısım kolları, bacakları, omuz kuşağını ve kalça kuşağını kapsar. Omuz kuşağı, köprücük kemiği (clavicula) ve kürek kemiğinden (scapula) oluşarak kolların gövdeye esnek bir şekilde bağlanmasını sağlar. Kalça kuşağı ise pelvisi oluşturarak alt ekstremiteleri gövdeye sabitler ve bacakların yükünü taşır.
+GORSEL: İnsan iskelet sistemi önden görünüşü | human skeletal system anterior view
 
-### Periost ve Kıkırdak Örtüsü
-Kemiklerin dış yüzeyini saran ve {{yapi:periost}} adı verilen bağ dokusu zarı, kemiğin enine büyümesini, beslenmesini ve onarılmasını sağlar. Eklem yüzeylerinde ise aşınmayı önleyen eklem kıkırdağı yer alır.
+### Kemik Çeşitleri ve Yapısal Sınıflandırma
+Vücudumuzdaki kemikler şekillerine göre dörde ayrılır. Uzun kemikler (örneğin kol ve bacaklardaki uyluk kemiği veya {{yapi:femur}}) boyu eninden uzun olan yapılardır. Kısa kemikler (el ve ayak bilekleri) küp şeklindedir ve dar alanda hareket kabiliyeti sağlar. Yassı kemikler (kafatası, kaburgalar) genellikle iç organları korur. Düzensiz kemikler ise (omurlar) belirli bir sınıfa uymayan karmaşık yapılardır.
+### Karşılaştırma: Uzun Kemik ile Yassı Kemik Yapısı
+| Özellik | Uzun Kemik (Femur) | Yassı Kemik (Kafatası) |
+| :--- | :--- | :--- |
+| **Temel İşlev** | Kaldıraç ve hareket | Koruma ve yüzey sağlama |
+| **İç Kısım** | Sarı kemik iliği ve süngerimsi doku | Diploe adı verilen süngerimsi tabaka |
+| **Büyüme Bölgesi** | Epifiz plağı (büyüme kıkırdağı) içerir | Genellikle bu plaklar bulunmaz |
 
-### Önemli: Osteon Yapısı
-### Önemli: Kompakt kemiğin temel yapı birimi {{yapi:osteon}} (Havers sistemi) olarak bilinir. Osteonlar, merkezi bir kanal etrafında halkalar şeklinde dizilmiş kemik lamellerinden oluşur.
-
-### Fark: Kısa ve Yassı Kemiklerde Medüller Kanal Yokluğu
-Uzun kemiklerin merkezinde sarı kemik iliğini barındıran bir medüller kanal bulunur. Ancak kısa ve yassı kemiklerde bu kanal yer almaz; bu kemiklerin içi tamamen süngerimsi doku ve kırmızı ilikle doludur.
-
-GORSEL: Uzun kemik kesiti ve yapısal bölgeleri | long bone anatomy cross section
+### Fark: Süngerimsi ve Sıkı Kemik Dokusu
+### Fark: Kemik dokusu mikroskobik düzeyde ikiye ayrılır. Kompakt (sıkı) doku kemiğin dış yüzeyini kaplayarak sertlik sağlarken, süngerimsi (spongiyöz) doku iç kısımlarda yer alır ve gözenekli yapısıyla kemiğe hafiflik kazandırır.
 
 Kaynaklar:
-- OpenStax Anatomy and Physiology, OpenStax / Rice University, 2023, https://openstax.org/details/books/anatomy-and-physiology - Bu kaynaktan kompakt kemik, süngerimsi doku, periost ve osteon yapısı bilgileri alınmıştır.
-- NCBI Bookshelf, StatPearls Publishing, 2023, https://www.ncbi.nlm.nih.gov/books/NBK539826/ - Bu kaynaktan kemik histolojisi ve makroskobik anatomi detayları teyit edilmiştir.
+- Anatomy and Physiology, OpenStax, 2013, https://openstax.org/books/anatomy-and-physiology/pages/6-2-bone-classification (Kemiklerin sınıflandırılması ve aksiyel-apendiküler iskelet ayrımı bu kaynaktan alınmıştır).
+- NCBI Bookshelf, StatPearls Publishing, 2023, https://www.ncbi.nlm.nih.gov/books/NBK539720/ (Kemik histolojisi ve kompakt-süngerimsi doku farkları buradan incelenmiştir).
 [[SON]]
 
 [[BASLIK: Fizyoloji]]
-### Kemik Hücrelerinin Dinamik Rolü
-Kemik dokusu cansız bir yapı gibi görünse de sürekli yapım ve yıkım halindedir. Bu süreci yöneten üç temel hücre tipi vardır. Bunlar osteoblastlar, osteositler ve osteoklastlardır. Hücrelerin uyumlu çalışması kemik sağlığının temelidir.
+### Kemik Oluşumu ve Gelişimi
+İskelet sistemi sabit ve cansız bir yapı değildir; aksine yaşam boyu sürekli kendini yenileyen aktif bir dokudur. Kemik gelişimi embönik dönemde kıkırdak modelin kireçlenmesiyle veya zar içi kemikleşme yoluyla başlar. Çocukluk döneminde uzun kemiklerin uçlarında bulunan {{yapi:epifiz plağı, epiphyseal plate}} boyuna uzamayı sağlar. Bu bölgedeki kıkırdak hücreleri çoğaldıkça kemik uzar ve ergenlik sonrasında bu plaklar kemikleşerek kapanır, böylece boy uzaması durur.
 
-### Osteoblast ve Osteoklast Dengesi
-Osteoblastlar yeni kemik matrisi üretirken, osteoklastlar ise yaşlı kemik dokusunu eriterek yeniden şekillenmeyi sağlar. Bu denge bozulursa {{hastalik:osteoporoz}} (kemik erimesi) gibi rahatsızlıklar ortaya çıkabilir.
+### Kemik Yenilenmesi (Remodeling)
+Yetişkinlerde bile kemikler sürekli olarak yıkılır ve yeniden inşa edilir. Bu sürece {{yapi:kemik yeniden şekillenmesi, bone remodeling}} denir ve iki temel hücre grubu tarafından yürütülür: kemik dokusunu yıkan {{yapi:osteoklast, osteoclast}} hücreleri ile yeni kemik matrisi üreten {{yapi:osteoblast, osteoclast yerine osteoblast}} hücreleri. Osteoklastlar asit ve enzim salgılayarak yaşlı kemik dokusunu çözerken, osteoblastlar boşalan yere kalsiyum ve {{molekul:kolajen, collagen}} lifleri ekleyerek yeni doku örer. Bu döngü iskeletin sağlam kalmasını sağlar.
 
-### Mekanizma: Kemik Yenilenmesi (Remodeling) Süreci
-1. {{yapi:osteoklast}} hücreleri hedef bölgeye gelerek asit salgılar ve mineral matrisi çözer.
-2. Organik matris enzimler aracılığıyla parçalanır ve bölgede küçük bir çukur oluşur.
-3. {{yapi:osteoblast}} hücreleri bu çukura gelerek yeni {{molekul:kolajen}} lifleri üretir.
-4. Üretilen organik matrisin üzerine kalsiyum ve fosfat mineralleri çökelerek yeni sert kemik dokusu oluşur.
+### Mekanik Stres ve Adaptasyon
+Kemikler üzerlerine binen yüke göre şekil değiştirme yeteneğine sahiptir. Sporcularda veya ağır fiziksel işlerde çalışanlarda kemikler üzerine binen baskı nedeniyle daha kalın ve güçlü hale gelir. Hareketsiz kalan veya yerçekimsiz ortamda bulunan astronotlarda ise kemik yoğunluğu hızla azalır. Bu durum, mekanik stresin kemik yapısını doğrudan tetiklediğini gösteren fizyolojik bir kuraldır.
+GORSEL: Kemik hücreleri osteoblast ve osteoklast | osteoblasts and osteoclasts diagram
 
-### Fark: Hormonal Kontrol Farklılıkları
-Kalsiyum seviyesini düzenleyen kalsitonin hormonu kemiklerdeki kalsiyum depolanmasını artırırken, parathormon ise kemiklerden kana kalsiyum geçişini uyarır.
-
-GORSEL: Kemik hücrelerinin işleyiş şeması | bone remodeling cells diagram
+### Mekanizma: Kemik İyileşme Süreci
+1. **Hematom Evresi:** Kırılan kemik bölgesindeki kan damarlarının yırtılmasıyla pıhtı oluşur.
+2. **Kıkırdak Nasır Oluşumu:** Fibroblastlar ve kondroblastlar bölgeye gelerek yumuşak bir bağ dokusu köprüsü kurar.
+3. **Kemik Nasır Oluşumu:** Osteoblastlar kıkırdak dokuyu sert, süngerimsi bir kemik köprüye dönüştürür.
+4. **Yeniden Şekillenme:** Fazla dokular temizlenir ve kemik eski orijinal haline döner.
 
 Kaynaklar:
-- Alberts et al., Molecular Biology of the Cell, 2008, https://www.ncbi.nlm.nih.gov/books/NBK21054/ - Bu kaynaktan kemik hücrelerinin işlevleri ve moleküler süreçler alınmıştır.
-- OpenStax Anatomy and Physiology, OpenStax / Rice University, 2023, https://openstax.org/details/books/anatomy-and-physiology - Bu kaynaktan remodeling aşamaları ve hormonal kontrol mekanizmaları temin edilmiştir.
+- OpenStax Anatomy and Physiology, OpenStax, 2013, https://openstax.org/books/anatomy-and-physiology/pages/6-4-bone-formation-and-development (Kemik gelişimi, epifiz plakları ve remodeling süreçleri buradan alınmıştır).
+- Cellular and Molecular Biology of Bone, NCBI Bookshelf, 2020, https://www.ncbi.nlm.nih.gov/books/NBK459316/ (Osteoblast ve osteoklast faaliyetleri bu kaynaktan doğrulanmıştır).
 [[SON]]
 
 [[BASLIK: Bağlantılar]]
-### İskelet ve Kas Sistemi Birlikteliği
-İskelet sistemi asla tek başına çalışamaz; hareket edebilmek için kas sistemi ile sıkı bir iş birliği içinde olmalıdır. Kaslar kemiklere tendonlar aracılığıyla bağlanır. Kaslar kasıldığında kemikler birer kaldıraç gibi hareket ederek yer değiştirmeyi sağlar.
+### Eklem Çeşitleri ve Hareket Kabiliyeti
+İskeletin en önemli özelliklerinden biri kemiklerin birbirine eklemler (articulationes) aracılığıyla bağlanmasıdır. Eklemler hareket yeteneklerine göre üçe ayrılır: oynamaz eklemler (kafatası kemikleri arası), yarı oynar eklemler (omurlar arası) ve tam oynar (sinovyal) eklemler. {{yapi:sinovyal eklem, synovial joint}} yapısında kemik uçları arasında sürtünmeyi önleyen bir {{yapi:eklem kıkırdağı, articular cartilage}} ve hareketi kolaylaştıran {{yapi:sinovyal sıvı, synovial fluid}} bulunur. Diz ve dirsek gibi yapılar bu gruba girer.
 
-### Sinir ve Dolaşım Sistemleriyle Etkileşim
-Kemiklerin içi yoğun bir kan damarı ağıyla sarılıdır. Bu damarlar kemik hücrelerine oksijen ve besin taşırken atık maddeleri uzaklaştırır. Ayrıca sinirler periost tabakasından geçerek kemiklerin ağrı duyusunu algılamasını sağlar.
+### Kas-İskelet Sistemi Etkileşimi
+İskelet sistemi tek başına bir anlam ifade etmez; hareket edebilmek için kas sistemiyle kusursuz bir uyum içinde çalışması gerekir. Kaslar kemiklere {{yapi:tendon, tendon}} adı verilen sağlam bağ dokuları tutunur. Kaslar kasılıp gevşerken kemikleri birer kaldıraç gibi hareket ettirir. Örneğin, kolu bükmek istediğimizde pazı kası (biceps) kısılırken iskelet kol kemiklerini bu harekete göre yönlendirir. Bu entegrasyon olmadan yürümemiz, koşmamız veya nesneleri tutmamız imkansızdır.
 
-### Önemli: Kan Üretimi ve İmmün Sistem Bağlantısı
-### Önemli: Kırmızı kemik iliğinde üretilen kan hücreleri arasında akyuvarlar (lökositler) da yer alır. Bu durum iskelet sistemini doğrudan {{hastalik:bağışıklık}} ve savunma mekanizmalarının merkezine yerleştirir.
+### Diğer Sistemlerle Olan Bağıntılar
+İskelet sistemi sinir sistemi, dolaşım sistemi ve endokrin sistemle doğrudan iletişim halindedir. Sinir sistemi kasları uyararak iskeletin hareketini komuta eder. Dolaşım sistemi ise kemiklerin içindeki kan damarları aracılığıyla dokuyu besler ve hücreler için gerekli oksijeni taşır. Endokrin sistemden salgılanan kalsitonin ve parathormon gibi moleküller, kan ve kemik arasındaki kalsiyum alışverişini hassas bir şekilde dengeler.
+GORSEL: Sinovyal eklem anatomisi | synovial joint anatomy
 
-### Karşılaştırma: Eklem Çeşitleri ve Hareket Yeteneği
-| Eklem Türü | Hareket Derecesi | Örnek Bölge |
-| :--- | :--- | :--- |
-| Oynar Eklem | Çok hareketli | Diz, omuz, dirsek |
-| Yarı Oynar Eklem | Sınırlı hareket | Omurga diskleri |
-| Oynamaz Eklem | Hareketsiz | Kafatası kemikleri |
-
-GORSEL: Kas tendon ve iskelet bağlantısı anatomisi | tendon bone attachment anatomy
+### Önemli: Eklemlerde Yaşa Bağlı Değişimler
+### Önemli: Yaş ilerledikçe sinovyal eklemlerdeki eklem kıkırdağı aşınır ve incelir; bu durum kemiklerin birbirine sürtünmesine yol açarak yaygın bir {{hastalik:osteoartrit, osteoarthritis}} rahatsızlığına neden olur.
 
 Kaynaklar:
-- OpenStax Anatomy and Physiology, OpenStax / Rice University, 2023, https://openstax.org/details/books/anatomy-and-physiology - Bu kaynaktan iskelet-kas sistemi bağlantısı ve eklem çeşitleri bilgileri alınmıştır.
-- NCBI Bookshelf, StatPearls, 2023, https://www.ncbi.nlm.nih.gov/books/NBK538158/ - Bu kaynaktan iskelet sisteminin dolaşım ve sinir sistemiyle olan anatomik ilişkileri teyit edilmiştir.
+- OpenStax Anatomy and Physiology, OpenStax, 2013, https://openstax.org/books/anatomy-and-physiology/pages/9-1-classification-of-joints (Eklem çeşitleri, sinovyal sıvılar ve kas-iskelet bağlantıları bu kaynaktan alınmıştır).
+- Musculoskeletal System Overview, NCBI Bookshelf, 2022, https://www.ncbi.nlm.nih.gov/books/NBK526035/ (Eklem hastalıkları ve diğer sistemlerle etkileşim bilgileri buradan teyit edilmiştir).
 [[SON]]
