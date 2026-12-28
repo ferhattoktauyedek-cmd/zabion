@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 01:18:18 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 29.12.2026 01:17:12 · güncellendi: index.html · 29.12.2026: Uygulamaya ses düğmesi ve öneri bildirimi eklendi (APK yeniden kurulacak, derlenmedi).
 - 29.12.2026 01:16:53 · güncellendi: planlayici/yz.js · Planlama koçu eklendi.
 - 29.12.2026 01:16:46 · güncellendi: planlayici/panel.html · Sesle ya da yazıyla istek, yapay zekâ koçu ve onaylı öneriler eklendi.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 21:36:31 · güncellendi: planlayici/motor.js
 - 28.12.2026 21:28:21 · güncellendi: planlayici/panel.html
 - 28.12.2026 21:24:22 · güncellendi: planlayici/panel.html
-- 28.12.2026 21:23:55 · güncellendi: planlayici/yz.js
