@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- zb-yol: planlayici/panel.html -->
 <!-- zb-ne: Planlayıcı ekranı -->
-<!-- zb-degisiklik: Belge okumada ders kodu gösteriliyor, onay kutuları satır başında, PFE dersleri işaretsiz geliyor. -->
+<!-- zb-degisiklik: İşaretlileri ekle düğmesi durumunu gösteriyor, yapay zekâyı en çok 15 saniye bekliyor. -->
 <html lang="tr" translate="no"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ZABİON</title>
 <style>:root{color-scheme:light dark;--c:#8883;--v:#2b8fa8}body{font:16px/1.4 system-ui;max-width:640px;margin:auto;padding:12px 12px 80px}h1{font-size:1.4rem;margin:4px 0}h2{font-size:1.05rem;margin:18px 0 6px}
@@ -231,15 +231,19 @@ async function belgeOku(){
    const l=el('label','',o),k=document.createElement('input');k.type='checkbox';k.checked=!/^PFE/i.test(x.kod||'');l.append(k,' '+satirM);l.style.display='block';secili.push([k,{ders,ad,gun:x.gun,tarih:x.tarih,bas:x.bas,son}])}
   if(!secili.length){el('p','Eklenecek ders ya da sınav bulunamadı. Dosyayı ya da sınıf notunu kontrol et.',o);return}
   el('button','İşaretlileri plana ekle',o).onclick=async ev=>{
-   ev.target.disabled=true;const sureler=await Promise.all(secili.map(([k,x])=>k.checked&&!x.ders?yzSure(x.ad,V.belgeNotu):0));
-   secili.forEach(([k,x],i)=>{if(k.checked&&!x.ders)sureler[i]??=sureSor(x.ad+' sınavı')});
+   const dugme=ev.target;dugme.disabled=true;dugme.textContent='Ekleniyor… (en çok 15 sn)';
+   try{const bekle=new Promise(ok=>setTimeout(ok,15000,null));
+   const sureler=await Promise.all(secili.map(([k,x])=>k.checked&&!x.ders?Promise.race([yzSure(x.ad,V.belgeNotu),bekle]):0));
+   let varsayilan=0;secili.forEach(([k,x],i)=>{if(k.checked&&!x.ders&&!sureler[i]){sureler[i]=360;varsayilan++}});
    const eski=JSON.stringify([V.gorevler,V.etkinlik||[],V.istisna||{},V.rutin.sabit]);V.etkinlik??=[];let n=0;
    secili.forEach(([k,x],i)=>{if(!k.checked)return;const id=Date.now()+i*2;
     if(x.ders){if(V.rutin.sabit.some(s=>s.ad===x.ad&&s.bas===x.bas&&s.son===x.son&&s.gunler?.includes(x.gun)))return;V.rutin.sabit.push({ad:x.ad,bas:x.bas,son:x.son,gunler:[x.gun],hazirlik:30})}
     else{if(V.etkinlik.some(e=>e.ad===x.ad+' sınavı'&&e.tarih===x.tarih))return;V.etkinlik.push({id,ad:x.ad+' sınavı',tarih:x.tarih,bas:x.bas,son:x.son,hazirlik:30});V.gorevler.push({id:id+1,ad:x.ad+' çalışması',sure:sureler[i],tip:'tek',son:x.tarih+'T'+x.bas,oncelik:3,hazirlik:0})}
     n++});
    o.textContent=n?n+' kayıt eklendi. Sınavlara çalışma süresi de koydum (Görevlerim’de görünür).':'Yeni kayıt yok.';
-   if(n){onceki=eski;oncekiEsnek=null;$('geri').hidden=false;degisti('belgeden ekleme')}};
+   if(n&&varsayilan)o.textContent+=' '+varsayilan+' sınavda yapay zekâ yanıt vermedi, 6 saat yazdım (Görevlerim’den değiştirebilirsin).';
+   if(n){onceki=eski;oncekiEsnek=null;$('geri').hidden=false;degisti('belgeden ekleme')}
+   }catch(e){dugme.disabled=false;dugme.textContent='İşaretlileri plana ekle';de('Eklenemedi: '+e.message);alert('Eklenemedi: '+e.message)}};
  }catch(e){o.textContent='Okunamadı: '+e.message}
  finally{$('belge').disabled=$('anla').disabled=false;$('belge').value=''}
 }
