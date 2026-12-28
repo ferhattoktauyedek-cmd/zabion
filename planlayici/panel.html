@@ -102,7 +102,7 @@ function ciz(){
  const satir=(b,l,bugunMu)=>{const li=el('li',`${b.bas}–${b.son} ${b.ad}${b.hazirlik?` (${b.hazirlik} dk hazırlık)`:''} `,l),g=V.gorevler.find(g=>g.id===b.id);li.className=b.tur;
   if(bugunMu&&g){el('br','',li);el('button','Yaptım',li).onclick=()=>isaretle(g,'yapildi',b);el('button','Ertele',li).onclick=()=>isaretle(g,'ertelendi',b)}};
  p.gunler.forEach((d,i)=>{const yuk=d.bloklar.filter(b=>b.tur==='gorev').reduce((a,b)=>a+dk(b.son)-dk(b.bas),0),k=el('details','',$('hafta'));
-  el('summary',`${i?tarihli(d.tarih+'T12:00'):'Bugün'} · ${+(yuk/60).toFixed(1)} sa çalışma`,k);const c=el('meter','',k);c.max=240;c.value=yuk;const l=el('ul','',k);
+  const oz=el('summary',`${i?tarihli(d.tarih+'T12:00'):'Bugün'} · ${+(yuk/60).toFixed(1)} sa çalışma`,k);const c=el('meter','',oz);c.max=240;c.value=yuk;const l=el('ul','',k);
   d.bloklar.forEach(b=>{satir(b,l);if(!i)satir(b,$('bugun'),true)})});
  if(!$('bugun').children.length)el('li','Bugün için başka iş yok.',$('bugun'));
  V.gorevler.filter(g=>!g.bitti).forEach(g=>{const li=el('li',`${g.ad} (${g.sure} dk) `,$('liste'));el('button','Sil',li).onclick=()=>{if(confirm(g.ad+' silinsin mi?')){V.gorevler=V.gorevler.filter(x=>x!==g);degisti(g.ad+' silindi')}}});
