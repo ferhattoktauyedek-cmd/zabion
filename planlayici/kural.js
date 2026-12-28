@@ -12,10 +12,11 @@ function oku(cumle, simdi = new Date(), kalk = '07:00') {
   const al = re => { const x = s.match(re); if (x) s = s.replace(x[0], ' '); return x };
   const gunEkle = n => { const d = new Date(simdi); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + n); return d };
 
-  const sik = al(/ haftada (\d) ?(gün|kez|kere|defa)? /), herGun = al(/ her ?gün /);
-  const zaman = al(/ saat (\d{1,2})(?:[.:](\d\d))?(?: ?(?:de|da|te|ta|e|a|ye|ya))?(?= )/) || al(/ (\d{1,2})[.:](\d\d)(?: ?(?:de|da|te|ta))?(?= )/);
-  const sureS = al(/ (\d+(?:[.,]5)?) saat(?:lik)? /), sureD = al(/ (\d+) ?(?:dk|dakika)(?:lık)? /);
   const aksam = / (akşam|gece) /.test(s);
+  const sik = al(/ haftada (\d) ?(gün|kez|kere|defa)? /), herGun = al(/ her ?gün /);
+  const zaman = al(/ saat (\d{1,2})(?:[.:](\d\d))?(?: ?(?:de|da|te|ta|e|a|ye|ya))?(?= )/) || al(/ (\d{1,2})[.:](\d\d)(?: ?(?:de|da|te|ta))?(?= )/)
+    || al(/ (?:akşam|gece) (\d{1,2})()(?: (?:de|da|te|ta|e|a|ye|ya))?(?= )(?! (?:saat|dk|dakika))/);
+  const sureS = al(/ (\d+(?:[.,]5)?) saat(?:lik)? /), sureD = al(/ (\d+) ?(?:dk|dakika)(?:lık)? /);
   if (zaman) {
     let h = +zaman[1]; if (aksam && h < 12) h += 12;
     if (h < 24) dakika = h * 60 + (+zaman[2] || 0);
