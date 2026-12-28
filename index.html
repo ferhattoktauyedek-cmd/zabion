@@ -4653,8 +4653,8 @@ window.zbDosyaYeri=(isim,icerik,modeller,bilgiler)=>{
  const k=slug(isim.replace(/\.[a-z0-9]+$/i,'').replace(/(\s*\(\d+\)|__\d+_)$/,''));
  if(/ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{50}|AIza[0-9A-Za-z_-]{35}/.test(icerik))return{hata:'Dosyanın içinde bir anahtar var. Yüklemedim.'};
  // Dosyanın başındaki "zb-yol: planlayici/ad.uzanti" etiketi adı ve yeri belirler (yalnız planlayici/ içine)
- const etiket=icerik.slice(0,300).match(/zb-yol:\s*((?:planlayici|veri)\/[a-z0-9_-]+\.(?:js|html|json))(?![\w.])/);
- if(etiket)return{yol:etiket[1],tur:etiket[1].startsWith('veri/')?'Veri dosyası':'Planlayıcı dosyası'};
+ const etiket=icerik.slice(0,300).match(/zb-yol:\s*((?:planlayici|veri|core|sirket|motor)\/[a-z0-9_-]+\.(?:js|html|json))(?![\w.])/);
+ if(etiket)return{yol:etiket[1],tur:{veri:'Veri dosyası',core:'Core dosyası',sirket:'Şirket dosyası',motor:'Motor dosyası',planlayici:'Planlayıcı dosyası'}[etiket[1].split('/')[0]],ne:(icerik.slice(0,600).match(/zb-ne:[ \t]*([^\r\n]*?)[ \t]*(?:-->|\*\/|\r|\n|$)/)||[])[1]};
  const sade=isim.replace(/(\s*\(\d+\)|__\d+_)(?=\.[a-z0-9]+$)/i,'');
  if(sade==='motor.js'&&icerik.includes('function planla('))return{yol:'planlayici/motor.js',tur:'Planlayıcı motoru'};
  if(sade==='test.html'&&icerik.includes('src="motor.js"'))return{yol:'planlayici/test.html',tur:'Planlayıcı deneme sayfası'};
@@ -4679,7 +4679,7 @@ window.zbDosya=d=>{
    const y=zbDosyaYeri(x.name,await x.text(),await ad('modeller'),await ad('bilgi'));
    if(y.hata){bilgi.textContent=y.hata;return}
    const eski=await bul(y.yol);is={...y,dosya:x,sha:eski?.sha};
-   bilgi.textContent=`Tür: ${y.tur}\nYeri ve adı: ${y.yol}\n${eski?'Eskisinin yerine geçecek, önce yedeği alınacak.':'Yeni dosya olarak eklenecek. Adı doğru mu bak.'}`;onay.hidden=false}
+   bilgi.textContent=`İşlem: ${eski?'MEVCUT dosya güncellenecek (önce yedeği alınır)':'YENİ dosya açılacak'}\nTür: ${y.tur}\nYeri ve adı: ${y.yol}${y.ne?'\nNe için: '+y.ne:''}`;onay.hidden=false}
   catch(e){bilgi.textContent='Durdu: '+e.message}};
  onay.onclick=async()=>{if(!is)return;onay.disabled=true;geri.hidden=true;
   try{let eski=null;
@@ -4861,6 +4861,15 @@ repoReady.then(core);core();
 })();
 </script>
 <script type="text/plain" id="zb-hakkinda">
+DOSYA YÜKLEME KURALI (bu dosyayı okuyan her yapay zekâ için)
+- Kullanıcı bütün dosyaları Core > Şirket > Dosya yöneticisinden yükler. Başka yükleme yolu önerme.
+- Verdiğin her .js veya yeni .html dosyasının en başına iki satır etiket yaz (.html için <!-- --> içinde):
+  zb-yol: klasor/ad.uzanti   (klasor: veri, core, sirket, motor, planlayici; ad küçük harf, rakam, - veya _)
+  zb-ne: dosyanın ne işe yaradığını anlatan tek cümle
+- Aynı yol depoda varsa dosya eskisinin yerine geçer, yoksa yeni dosya açılır. Değiştirirken aynı yolu kullan ve dosyanın tamamını ver.
+- Ana dosya index.html adresine gider ve id="zb-hakkinda" bloğunu korur.
+- Yeni bir dosya, index.html içinde çağrılmadıkça sitede çalışmaz. Gerekliyse önce yeni dosyayı, sonra index.html'i yükletin.
+
 ZABION ŞİRKET SİSTEMİ: HAKKINDA
 (İleride bu dosya gönderilip "Hakkında kısmındakileri tamamlayalım" denirse buradan devam edilir.)
 
