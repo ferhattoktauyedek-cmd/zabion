@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 00:15:53 · güncellendi: planlayici/panel.html · Belge okumada ders kodu gösteriliyor, onay kutuları satır başında, PFE dersleri işaretsiz geliyor.
 - 28.12.2026 23:52:10 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 28.12.2026 23:46:22 · güncellendi: planlayici/panel.html · ZABİON adı ve yeni koyu turkuaz arayüz, Şimdi kartı eklendi.
 - 28.12.2026 23:45:30 · güncellendi: index.html · 28.12.2026: Bildirimde iki kez titreşim ve üstteki fazla başlığın kaldırılması eklendi (APK dosyaları yeniden kurulacak). Yeni arayüz taslağı onay bekliyor.
