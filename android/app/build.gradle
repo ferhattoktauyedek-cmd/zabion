@@ -9,6 +9,7 @@ android {
         versionCode((findProperty('surumNo') ?: '1') as int)
         versionName '1.' + (findProperty('surumNo') ?: '1')
         buildConfigField 'String', 'SAHIP', '"' + (findProperty('sahip') ?: 'yerel').toLowerCase() + '"'
+        buildConfigField 'String', 'DEPO', '"' + (findProperty('depo') ?: 'yerel') + '"'
     }
     buildFeatures { buildConfig true }
 }
