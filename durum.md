@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 01:55:07 · güncellendi: index.html · 29.12.2026: Bilim Editörü kanıtı İngilizce adla arıyor, sormadan düzeltiyor; düzeltmeler düzenlenebiliyor. Gerçek anahtarla denenmedi.
 - 29.12.2026 01:42:47 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 29.12.2026 01:39:56 · güncellendi: index.html · 29.12.2026: Sabah 05:00 incelemesi yapay zekâya bağlandı, öneriler onayla uygulanıyor (panel.html, yz.js ve APK; derlenmedi, denenmedi).
 - 29.12.2026 01:39:44 · güncellendi: planlayici/panel.html · 05:00 yapay zekâ incelemesi; öneriler tek tek seçilerek uygulanıyor.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 21:51:12 · güncellendi: planlayici/kural.js
 - 28.12.2026 21:50:50 · güncellendi: planlayici/motor.js
 - 28.12.2026 21:50:17 · güncellendi: planlayici/panel.html
-- 28.12.2026 21:37:38 · güncellendi: planlayici/panel.html
