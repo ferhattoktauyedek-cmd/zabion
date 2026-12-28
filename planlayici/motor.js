@@ -71,6 +71,8 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
   gunler.forEach(d => {
     const koy = g => {
       const gunluk = g.tip === 'gunluk';
+      const gun = d.t.toLocaleDateString('sv');
+      if (g.yapildi === gun || g.ertelendi === gun) return false;
       let kalan = gunluk ? (g.gunKalan ??= g.sure) : g.kalan;
       if (kalan <= 0) return false;
       let parca = g.tip === 'haftalik' ? Math.min(g.sure, kalan)
