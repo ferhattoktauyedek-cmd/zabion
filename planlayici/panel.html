@@ -66,6 +66,8 @@ function kaydet(){
   sha=(await r.json()).content.sha;koy('pl-sha',sha);localStorage.removeItem('pl-bekliyor');de('Kaydedildi.')
  }catch(e){de('Bağlantı yok. Telefonda saklandı, sonra gönderilecek.')}});
 }
+// Yapay zekâ yanıt vermezse süreyi kullanıcıya sorar. Boş bırakılırsa 6 saat.
+function sureSor(ad){const c=prompt(ad+': yapay zekâ yanıt vermedi. Kaç saat çalışman gerekiyor?','6'),s=parseFloat(String(c||'').replace(',','.'));return s>0&&s<=40?Math.round(s*60):360}
 const kucuk=s=>(s||'').toLocaleLowerCase('tr');
 // Aynı adlı işin son 5 gerçek süresinin ortalaması (en az 2 kayıt)
 function ogrenilen(g){if(g.harcanan||g.kismi)return null;const l=V.kayit.filter(k=>k.tam&&kucuk(k.ad)===kucuk(g.ad)).slice(-5);return l.length<2?null:Math.round(l.reduce((a,k)=>a+k.gercek,0)/l.length)}
@@ -133,7 +135,7 @@ $('anla').onclick=async()=>{
  for(const[c,r] of okunan){const id=Date.now()+n++;
   if(r.tur==='uyanma'){V.istisna[r.tarih]=r.saat;rapor.push(`✓ ${tarihli(r.tarih+'T12:00')} kalkış ${r.saat}`)}
   else if(r.tur==='etkinlik'){const{tur,sinav,...e}=r;V.etkinlik.push({id,...e});rapor.push(`✓ ${e.ad}: ${tarihli(e.tarih+'T12:00')} ${e.bas}`);
-   if(sinav){V.gorevler.push({id:id+0.5,ad:e.ad+' çalışması',sure:360,tip:'tek',son:e.tarih+'T'+e.bas,oncelik:3,hazirlik:0});rapor.push('  + 6 saatlik sınav çalışması')}}
+   if(sinav){const dk=await yzSure(e.ad,V.belgeNotu)??sureSor(e.ad);V.gorevler.push({id:id+0.5,ad:e.ad+' çalışması',sure:dk,tip:'tek',son:e.tarih+'T'+e.bas,oncelik:3,hazirlik:0});rapor.push(`  + ${+(dk/60).toFixed(1)} saatlik sınav çalışması`)}}
   else{const{tur,...g}=r;V.gorevler.push({id,hazirlik:0,...g});rapor.push(`✓ ${g.ad}: ${g.sure} dk${g.son?', son '+tarihli(g.son)+' '+g.son.slice(11):''}`)}}
  $('anlasilan').textContent=rapor.join('\n');$('cumle').value=kalan.join('\n');
  if(kalan.length<satir.length){onceki=eski;$('geri').hidden=false;degisti('cümleyle ekleme')}
@@ -153,13 +155,15 @@ async function belgeOku(){
    if(!ad||!(ders||sinav)||!S.test(x.bas)||!S.test(son)||son<=x.bas){el('p','✗ Eklenmeyecek (eksik ya da geçmiş) '+satirM,o);continue}
    const l=el('label','',o),k=document.createElement('input');k.type='checkbox';k.checked=true;l.append(k,' '+satirM);l.style.display='block';secili.push([k,{ders,ad,gun:x.gun,tarih:x.tarih,bas:x.bas,son}])}
   if(!secili.length){el('p','Eklenecek ders ya da sınav bulunamadı. Dosyayı ya da sınıf notunu kontrol et.',o);return}
-  el('button','İşaretlileri plana ekle',o).onclick=()=>{
+  el('button','İşaretlileri plana ekle',o).onclick=async ev=>{
+   ev.target.disabled=true;const sureler=await Promise.all(secili.map(([k,x])=>k.checked&&!x.ders?yzSure(x.ad,V.belgeNotu):0));
+   secili.forEach(([k,x],i)=>{if(k.checked&&!x.ders)sureler[i]??=sureSor(x.ad+' sınavı')});
    const eski=JSON.stringify([V.gorevler,V.etkinlik||[],V.istisna||{},V.rutin.sabit]);V.etkinlik??=[];let n=0;
    secili.forEach(([k,x],i)=>{if(!k.checked)return;const id=Date.now()+i*2;
     if(x.ders){if(V.rutin.sabit.some(s=>s.ad===x.ad&&s.bas===x.bas&&s.son===x.son&&s.gunler?.includes(x.gun)))return;V.rutin.sabit.push({ad:x.ad,bas:x.bas,son:x.son,gunler:[x.gun],hazirlik:30})}
-    else{if(V.etkinlik.some(e=>e.ad===x.ad+' sınavı'&&e.tarih===x.tarih))return;V.etkinlik.push({id,ad:x.ad+' sınavı',tarih:x.tarih,bas:x.bas,son:x.son,hazirlik:30});V.gorevler.push({id:id+1,ad:x.ad+' çalışması',sure:360,tip:'tek',son:x.tarih+'T'+x.bas,oncelik:3,hazirlik:0})}
+    else{if(V.etkinlik.some(e=>e.ad===x.ad+' sınavı'&&e.tarih===x.tarih))return;V.etkinlik.push({id,ad:x.ad+' sınavı',tarih:x.tarih,bas:x.bas,son:x.son,hazirlik:30});V.gorevler.push({id:id+1,ad:x.ad+' çalışması',sure:sureler[i],tip:'tek',son:x.tarih+'T'+x.bas,oncelik:3,hazirlik:0})}
     n++});
-   o.textContent=n?n+' kayıt eklendi. Her sınava 6 saatlik çalışma da koydum.':'Yeni kayıt yok.';
+   o.textContent=n?n+' kayıt eklendi. Sınavlara çalışma süresi de koydum (Görevlerim’de görünür).':'Yeni kayıt yok.';
    if(n){onceki=eski;$('geri').hidden=false;degisti('belgeden ekleme')}};
  }catch(e){o.textContent='Okunamadı: '+e.message}
  finally{$('belge').disabled=$('anla').disabled=false;$('belge').value=''}
