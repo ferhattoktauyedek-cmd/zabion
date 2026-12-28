@@ -4600,7 +4600,9 @@ window.zbDosya=d=>{
     const t=new Date().toISOString().slice(0,19).replace(/:/g,'-'),p=is.yol.split('/').pop(),n=p.lastIndexOf('.');
     await koy(`yedek/${p.slice(0,n)}-${t}${p.slice(n)}`,eski)}
    const r=await(await koy(is.yol,await zb64(is.dosya),is.sha)).json();
-   son={yol:is.yol,eski,sha:r.content.sha};geri.hidden=!eski;onay.hidden=true;
+   son={yol:is.yol,eski,sha:r.content.sha};
+   // Model değiştiyse eski sınama sonucunu sil, yeniden sınansın
+   if(is.yol.startsWith('modeller/')){const k=JSON.parse(al_('zb-kalite3b')||'{}');for(const n in k)if(k[n].u===is.yol)delete k[n];localStorage.setItem('zb-kalite3b',JSON.stringify(k));document.dispatchEvent(new Event('zb-is'))}geri.hidden=!eski;onay.hidden=true;
    bilgi.textContent='Yüklendi: '+is.yol+'\nSitede görünmesi birkaç dakika sürebilir.'}
   catch(e){bilgi.textContent='Yüklenemedi: '+e.message+'. Dosyayı yeniden seç.';onay.hidden=true}
   onay.disabled=false};
