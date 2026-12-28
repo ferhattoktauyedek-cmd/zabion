@@ -4653,8 +4653,8 @@ window.zbDosyaYeri=(isim,icerik,modeller,bilgiler)=>{
  const k=slug(isim.replace(/\.[a-z0-9]+$/i,'').replace(/(\s*\(\d+\)|__\d+_)$/,''));
  if(/ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{50}|AIza[0-9A-Za-z_-]{35}/.test(icerik))return{hata:'Dosyanın içinde bir anahtar var. Yüklemedim.'};
  // Dosyanın başındaki "zb-yol: planlayici/ad.uzanti" etiketi adı ve yeri belirler (yalnız planlayici/ içine)
- const etiket=icerik.slice(0,300).match(/zb-yol:\s*(planlayici\/[a-z0-9_-]+\.(?:js|html|json))(?![\w.])/);
- if(etiket)return{yol:etiket[1],tur:'Planlayıcı dosyası'};
+ const etiket=icerik.slice(0,300).match(/zb-yol:\s*((?:planlayici|veri)\/[a-z0-9_-]+\.(?:js|html|json))(?![\w.])/);
+ if(etiket)return{yol:etiket[1],tur:etiket[1].startsWith('veri/')?'Veri dosyası':'Planlayıcı dosyası'};
  const sade=isim.replace(/(\s*\(\d+\)|__\d+_)(?=\.[a-z0-9]+$)/i,'');
  if(sade==='motor.js'&&icerik.includes('function planla('))return{yol:'planlayici/motor.js',tur:'Planlayıcı motoru'};
  if(sade==='test.html'&&icerik.includes('src="motor.js"'))return{yol:'planlayici/test.html',tur:'Planlayıcı deneme sayfası'};
