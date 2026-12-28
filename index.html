@@ -3367,11 +3367,11 @@ const YENI=['Görev panosu','Öncelik sıralaması','Onay kutusu','Günlük rapo
 const BAGLI={};
 for(const[h,l] of [['model',['GLB/GLTF','Sketchfab','NIH 3D','Fotoğraftan model','Toplu model']],['gorsel',['Commons','Openverse','Görsel yapıştırma','Kırpma ve arka plan silme']],['sema',['Şema yönetimi']],['guncelle',['Yayımlama','Yedek','Geri alma']],['anahtar',['Gemini','OpenRouter','Mistral','DeepSeek','Cloudflare sunucusu']],['@dosya',['Dosyalar']],['@gorev',['GitHub görevleri']]])for(const x of l)BAGLI[x]=h;
 function zbKatlar(eski){
- const k=document.createElement('div');
+ const k=document.createElement('div');k.className='zbk';
  const yap=(t,o,p)=>{const e=Object.assign(document.createElement(t),o);p.append(e);return e};
  const kutu='border:1px solid #30414C;border-radius:8px;padding:10px 12px;margin:0 0 8px';
  for(const[kat,kisiler] of KATLAR){yap('h2',{textContent:kat},k).style.margin='16px 0 8px';
-  for(const[ad,parca] of kisiler){const d=yap('details',{},k);d.style.cssText=kutu;const o=yap('summary',{textContent:ad},d);o.style.cssText='cursor:pointer;display:flex;justify-content:space-between;align-items:center';
+  for(const[ad,parca] of kisiler){const d=yap('details',{},k);d.name='zb-sorumlu';d.style.cssText=kutu;const o=yap('summary',{textContent:ad},d);o.style.cssText='cursor:pointer;display:flex;justify-content:space-between;align-items:center';
    yap('span',{textContent:'İncele'},o).style.cssText='border:1px solid #30414C;border-radius:8px;padding:6px 12px;background:#263640';
    const[ust,bag,isleyis]=BAG[ad];for(const[a,v] of [['Bağlı olduğu',ust],['Birlikte çalıştığı',bag],['İşleyiş',isleyis],['Sistemleri','']]){const r=yap('div',{},d);r.style.padding='8px 0 0';yap('b',{textContent:a+(v?': ':'')},r);r.append(v)}
    if(ad==='Görsel'||ad==='3B Model'||ad==='Bilim Editörü'||ad==='Kalite Kontrol'){
@@ -4277,7 +4277,7 @@ const zcekmece=[['Genel',['genel','denetim']],['İçerik',['@gorsel','@sema','@m
 const zad={gorsel:'Görseller',sema:'Şemalar',model:'3B modeller',guncelle:'Güncelle ve yedekle',sirket:'Şirket'};
 const zdugme=i=>i==='!duzen'?`<button data-duzenle aria-pressed="${!!al_('duzen')}">Düzenleme: ${al_('duzen')?'açık':'kapalı'}</button>`:i[0]==='@'?`<button data-arac="${i.slice(1)}">${zad[i.slice(1)]}</button>`:`<button data-z="${i}" aria-pressed="${zsek===i}">${zmenu.find(m=>m[0]===i)[1]}</button>`;
 let zacik_=new Set(['Genel']);
-const zmenuHtml=()=>zcekmece.map(([a,l])=>`<details data-c="${a}" ${zacik_.has(a)||l.includes(zsek)?'open':''}><summary>${a}</summary>${l.map(zdugme).join('')}</details>`).join('');
+const zmenuHtml=()=>zcekmece.map(([a,l])=>`<details name="zb-menu" data-c="${a}" ${zacik_.has(a)||l.includes(zsek)?'open':''}><summary>${a}</summary>${l.map(zdugme).join('')}</details>`).join('');
 // Kalite Kontrol: görsel uygunluk (yalnızca okur, hiçbir şeyi değiştirmez)
 // Gemini yardımcısı: Gemini sınıra takılır ya da sunucu hatası verirse aynı işi Groq yapar
 window.zbYZ=async kur=>{
@@ -4686,11 +4686,22 @@ window.zbBolum=k=>{zsek=k;window.zbCore();core()};
 window.zbCore=()=>{zac=true;if(location.hash==='#core')core();else location.hash='core'};
 const zvar=(k,t)=>(YUVA[k.tur]||[]).some(x=>x.startsWith(t+':'));
 window.zbEksikGorsel=(d,yap)=>{
- const l=zsay('ana').eksik,kap=yap('div','',d);let n=0;
+ if(d.querySelector('[data-sira]'))return;
+ const l=zsay('ana').eksik,kap=yap('div','',d);kap.dataset.sira='';let n=0;
  yap('p',l.length+' konunun görseli eksik.',kap);
- const b=yap('button','5 öneri hazırla',kap),yer=yap('div','',kap);
- b.onclick=async()=>{b.disabled=true;for(const k of l.slice(n,n+=5)){const c=yap('div','',yer);c.style.cssText='border-top:1px solid #30414C;padding:8px 0';yap('b',k.ad,c);window.zbGorselEkle(c,k.ad,yap);const o=[...c.querySelectorAll('button')].find(x=>x.textContent==='Görsel öner');if(o&&!o.parentElement.hidden&&!o.hidden)await o.onclick()}
-  b.textContent='Sonraki 5';b.disabled=n>=l.length};
+ const b=yap('button','Başla',kap),yer=yap('div','',kap);
+ const goster=async()=>{const k=l[n];yer.replaceChildren();if(!k){yap('p','Liste bitti.',yer);b.hidden=true;return}
+  b.disabled=true;b.textContent='Sonraki konu';yap('b',(n+1)+' / '+l.length+' · '+k.ad,yer);const c=yap('div','',yer);n++;
+  window.zbGorselEkle(c,k.ad,yap);const bul=c.querySelector('button');if(!bul.hidden)await bul.onclick();
+  const durum=c.querySelector('p');
+  if(/429|sınır/.test(durum.textContent)){n--;durum.textContent='Yapay zekâ sınırı doldu. Bir süre sonra yeniden dene.';b.textContent='Yeniden dene'}
+  if(!bul.hidden)bul.hidden=true;
+  const x=[...c.querySelectorAll('button')];
+  const gec=x.find(e=>e.textContent==='Geç'),ok=x.find(e=>e.textContent==='Onayla ve yayımla');
+  if(gec){const f=gec.onclick;gec.onclick=()=>{f();goster()}}
+  if(ok){const f=ok.onclick;ok.onclick=async()=>{await f();if(/^Yayımlandı/.test(durum.textContent))goster()}}
+  b.disabled=false};
+ b.onclick=goster;
 };
 const zsay=t=>{const h=L.filter(k=>zvar(k,t));return{h,eksik:h.filter(k=>!dolu(k,t))}};
 const zkart=(a,x)=>`<div class="k">${a}<b>${x.h.length-x.eksik.length} / ${x.h.length}</b><progress max="${x.h.length}" value="${x.h.length-x.eksik.length}"></progress></div>`;
@@ -4806,6 +4817,7 @@ zc.addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.arac
  catch(x){const p=zc.querySelector('#zarac');if(p)p.textContent='Açılamadı: '+x.message}});
 zc.addEventListener('toggle',e=>{const d=e.target.dataset?.c;if(d)zacik_[e.target.open?'add':'delete'](d)},true);
 zs.textContent+=`#zcore#zcore #oc#oc[open]{position:static;width:100%;height:auto;max-width:none;max-height:none;margin:0;border:0;padding:0}#zcore#zcore #oc#oc [data-kapat]{display:none}`;
+zs.textContent+=`.zbk.zbk details>div:has(>button){display:flex;justify-content:space-between;align-items:center;gap:8px}#oc#oc .zbk details>div>button{width:auto!important;flex:none;min-height:36px!important;height:auto;margin:0!important;padding:4px 12px!important}`;
 zs.textContent+=`${Z} .n{display:block}${Z} .n summary{padding:12px 4px;cursor:pointer;font-weight:600}${Z} .n details button{margin:0 0 6px!important}
 #oc.tek nav,#oc.tek [data-duzen]{display:none}#oc#oc.tek[open]{grid-template:auto 1fr auto/minmax(0,1fr)}#oc#oc.tek header{grid-row:1}#oc#oc.tek main{grid-row:2}#oc#oc.tek output{grid-column:1;grid-row:3}`;
 zc.addEventListener('click',e=>{if(!e.target.closest('[data-duzenle]')||!zyetki())return;localStorage.setItem('duzen',al_('duzen')?'':'1');core()});
