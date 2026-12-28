@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 01:39:44 · güncellendi: planlayici/panel.html · 05:00 yapay zekâ incelemesi; öneriler tek tek seçilerek uygulanıyor.
 - 29.12.2026 01:39:37 · güncellendi: planlayici/yz.js · Sabah incelemesi için koç sorusu dışarı açıldı.
 - 29.12.2026 01:18:18 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 29.12.2026 01:17:12 · güncellendi: index.html · 29.12.2026: Uygulamaya ses düğmesi ve öneri bildirimi eklendi (APK yeniden kurulacak, derlenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 21:37:38 · güncellendi: planlayici/panel.html
 - 28.12.2026 21:36:44 · güncellendi: planlayici/yz.js
 - 28.12.2026 21:36:31 · güncellendi: planlayici/motor.js
-- 28.12.2026 21:28:21 · güncellendi: planlayici/panel.html
