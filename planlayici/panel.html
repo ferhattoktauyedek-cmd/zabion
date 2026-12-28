@@ -5,9 +5,11 @@
 <style>:root{color-scheme:light dark}body{font:16px/1.4 system-ui;max-width:640px;margin:auto;padding:16px}input,select,textarea,button{font:inherit;padding:8px;margin:3px 0;max-width:100%}input,textarea{box-sizing:border-box;width:100%}input[type=checkbox]{width:auto}textarea{height:90px}button{margin-right:6px}li{margin:8px 0}summary{font-weight:600;padding:10px 0}</style>
 <h1>Planlayıcı</h1>
 <p id="durum" role="status">Yükleniyor…</p>
-<textarea id="cumle" placeholder="Yaz: ayın 5 inde saat 12 de ödev teslim. Her satıra bir iş."></textarea>
+<div style="border:1px solid #888;border-radius:8px;padding:6px">
+<textarea id="cumle" style="border:0;background:none;resize:vertical" placeholder="İş yaz (her satıra bir iş). Dosya eklersen buraya detay yaz: 2. sınıfım, B şubesi."></textarea>
+<input id="belge" type="file" aria-label="Ders programı ya da sınav takvimi ekle" accept="image/*,.pdf,.docx,.xlsx,.xls,.csv,.txt">
+</div>
 <button id="anla">Ekle</button><button id="geri" hidden>Son eklemeyi geri al</button>
-<p><label>Ders programı ya da sınav takvimi yükle (fotoğraf, PDF, Word, Excel veya metin). Sınıfını üstteki kutuya yaz, sonra Ekle’ye bas.<input id="belge" type="file" accept="image/*,.pdf,.docx,.xlsx,.xls,.csv,.txt"></label></p>
 <div id="onizleme" style="white-space:pre-line"></div>
 <p id="anlasilan" style="white-space:pre-line"></p>
 <div id="uyari"></div>
@@ -137,7 +139,7 @@ $('anla').onclick=async()=>{
  if(kalan.length<satir.length){onceki=eski;$('geri').hidden=false;degisti('cümleyle ekleme')}
 };
 $('geri').onclick=()=>{const g=JSON.parse(onceki);[V.gorevler,V.etkinlik,V.istisna]=g;if(g[3])V.rutin.sabit=g[3];$('geri').hidden=true;$('anlasilan').textContent='Geri alındı.';degisti('geri alındı')};
-$('belge').onchange=()=>{$('onizleme').textContent=$('belge').files[0]?'Dosya seçildi. Sınıfını kutuya yaz (ör. 2. sınıfım), sonra Ekle’ye bas.':''};
+$('belge').onchange=()=>{$('onizleme').textContent=$('belge').files[0]?'Dosya seçildi. Kutuya detayını yaz, sonra Ekle’ye bas.':''};
 async function belgeOku(){
  const f=$('belge').files[0],o=$('onizleme');if(!f)return;o.textContent='';
  if(!hazir){$('belge').value='';return de('Veri yüklenmeden eklenmez.')}
