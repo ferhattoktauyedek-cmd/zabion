@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 28.12.2026 22:52:26 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 28.12.2026 22:46:15 · güncellendi: planlayici/panel.html · Planlayıcı ekranı
 - 28.12.2026 22:45:34 · güncellendi: index.html · 28.12.2026: Planlayıcı Android uygulaması başladı (Dosya Sorumlusu > "APK dosyalarını kur / güncelle", panel.html güncellendi). Derleme ve telefonda deneme yapılmadı.
 - 28.12.2026 22:36:39 · güncellendi: index.html · 28.12.2026: Devam kuralı, zb-degisiklik satırı ve planlayıcı paketinin günlüğe yazılması eklendi. Tarayıcıda henüz denenmedi.
