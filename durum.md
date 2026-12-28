@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 02:17:37 · güncellendi: index.html · 29.12.2026: Bilim Editörü uyuşmayan Vikipedi maddesini kullanmıyor, eski itirazları yeniden tarıyor; metin kayıtlarında yalnız “Metni koru” var (denenmedi).
 - 29.12.2026 02:03:29 · güncellendi: planlayici/panel.html · Koç önerisi kaydediliyor; bildirimden açınca görünüyor.
 - 29.12.2026 01:59:42 · güncellendi: index.html · 29.12.2026: Genel Müdür ve Gelen işler kutularındaki yan yana dizilme hatası düzeltildi (telefonda denenmedi).
 - 29.12.2026 01:55:07 · güncellendi: index.html · 29.12.2026: Bilim Editörü kanıtı İngilizce adla arıyor, sormadan düzeltiyor; düzeltmeler düzenlenebiliyor. Gerçek anahtarla denenmedi.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 22:17:04 · güncellendi: planlayici/panel.html
 - 28.12.2026 21:57:47 · güncellendi: planlayici/panel.html
 - 28.12.2026 21:51:47 · güncellendi: planlayici/yz.js
-- 28.12.2026 21:51:12 · güncellendi: planlayici/kural.js
