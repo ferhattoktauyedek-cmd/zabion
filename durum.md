@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 00:19:50 · güncellendi: index.html · 29.12.2026: Dosya Sorumlusu artık birden fazla dosyayı birlikte yüklüyor. GitHub’da ve telefonda denenmedi.
 - 29.12.2026 00:16:07 · güncellendi: planlayici/yz.js · Sınıf, ders kodundan kodla süzülüyor; görsel daha az küçültülüyor.
 - 29.12.2026 00:15:53 · güncellendi: planlayici/panel.html · Belge okumada ders kodu gösteriliyor, onay kutuları satır başında, PFE dersleri işaretsiz geliyor.
 - 28.12.2026 23:52:10 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
