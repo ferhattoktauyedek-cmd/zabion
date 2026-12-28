@@ -1,4 +1,4 @@
-<!doctype html><html lang="tr"><head><script>if(location.search==='?denetim'){window.__h=[];addEventListener('error',e=>__h.push(e.message||('Yüklenemedi: '+(e.target.src||e.target.href||'').slice(-60))),true);addEventListener('unhandledrejection',e=>__h.push(String(e.reason)))}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><!-- YAPAY ZEKÂ: önce dosyadaki "zb-hakkinda" ve "zb-gunluk" bloklarını oku, son yapılanları söyle ve devam edelim mi diye sor. --><html lang="tr"><head><script>if(location.search==='?denetim'){window.__h=[];addEventListener('error',e=>__h.push(e.message||('Yüklenemedi: '+(e.target.src||e.target.href||'').slice(-60))),true);addEventListener('unhandledrejection',e=>__h.push(String(e.reason)))}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zabion: dijital biyoloji müzesi</title><link rel="icon" href="img/6843d187b22dd53f.png">
 <style>
 :root{--bg:#050d16;--p:#0d1c2bd9;--l:#24445c;--t:#eef1f2;--m:#9fb3c2;--e:#4fd8e8;--w:#e6c36a}
@@ -4654,7 +4654,7 @@ window.zbDosyaYeri=(isim,icerik,modeller,bilgiler)=>{
  if(/ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{50}|AIza[0-9A-Za-z_-]{35}/.test(icerik))return{hata:'Dosyanın içinde bir anahtar var. Yüklemedim.'};
  // Dosyanın başındaki "zb-yol: planlayici/ad.uzanti" etiketi adı ve yeri belirler (yalnız planlayici/ içine)
  const etiket=icerik.slice(0,300).match(/zb-yol:\s*((?:planlayici|veri|core|sirket|motor)\/[a-z0-9_-]+\.(?:js|html|json))(?![\w.])/);
- if(etiket)return{yol:etiket[1],tur:{veri:'Veri dosyası',core:'Core dosyası',sirket:'Şirket dosyası',motor:'Motor dosyası',planlayici:'Planlayıcı dosyası'}[etiket[1].split('/')[0]],ne:(icerik.slice(0,600).match(/zb-ne:[ \t]*([^\r\n]*?)[ \t]*(?:-->|\*\/|\r|\n|$)/)||[])[1]};
+ if(etiket)return{yol:etiket[1],tur:{veri:'Veri dosyası',core:'Core dosyası',sirket:'Şirket dosyası',motor:'Motor dosyası',planlayici:'Planlayıcı dosyası'}[etiket[1].split('/')[0]],ne:(icerik.slice(0,600).match(/zb-ne:[ \t]*([^\r\n]*?)[ \t]*(?:-->|\*\/|\r|\n|$)/)||[])[1],degisiklik:(icerik.slice(0,600).match(/zb-degisiklik:[ \t]*([^\r\n]*?)[ \t]*(?:-->|\*\/|\r|\n|$)/)||[])[1]};
  const sade=isim.replace(/(\s*\(\d+\)|__\d+_)(?=\.[a-z0-9]+$)/i,'');
  if(sade==='motor.js'&&icerik.includes('function planla('))return{yol:'planlayici/motor.js',tur:'Planlayıcı motoru'};
  if(sade==='test.html'&&icerik.includes('src="motor.js"'))return{yol:'planlayici/test.html',tur:'Planlayıcı deneme sayfası'};
@@ -4702,7 +4702,7 @@ window.zbDosya=d=>{
    // Model değiştiyse eski sınama sonucunu sil, yeniden sınansın
    if(is.yol.startsWith('modeller/')){const k=JSON.parse(al_('zb-kalite3b')||'{}');for(const n in k)if(k[n].u===is.yol)delete k[n];localStorage.setItem('zb-kalite3b',JSON.stringify(k));document.dispatchEvent(new Event('zb-is'))}geri.hidden=!eski;onay.hidden=true;
    bilgi.textContent='Yüklendi: '+is.yol+'\nSitede görünmesi birkaç dakika sürebilir.';
-   try{const not=is.ne||(is.yol==='index.html'?((await is.dosya.text()).match(/\nSON DURUM[^\n]*\n- ([^\n]+)/)||[])[1]:'');await gunlukYaz((eski?'güncellendi: ':'eklendi: ')+is.yol+(not?' · '+not:''))}
+   try{const not=is.degisiklik||is.ne||(is.yol==='index.html'?((await is.dosya.text()).match(/\nSON DURUM[^\n]*\n- ([^\n]+)/)||[])[1]:'');await gunlukYaz((eski?'güncellendi: ':'eklendi: ')+is.yol+(not?' · '+not:''))}
    catch(e){bilgi.textContent+='\nGünlük yazılamadı: '+e.message}}
   catch(e){bilgi.textContent='Yüklenemedi: '+e.message+'. Dosyayı yeniden seç.';onay.hidden=true}
   onay.disabled=false};
@@ -4714,7 +4714,8 @@ window.zbDosya=d=>{
   const kb=yap('button',{type:'button',textContent:'Planlayıcıyı kur / güncelle'}),ks=yap('div',{role:'status'});ks.style.whiteSpace='pre-wrap';
   kb.onclick=async()=>{kb.disabled=true;ks.textContent='';
    try{for(const[yol,icerik] of Object.entries(PAKET)){const eski=await bul(yol);await koy(yol,icerik,eski?.sha);ks.textContent+='✓ '+yol+'\n'}
-    ks.textContent+='Kurulum tamam. Birkaç dakika sonra planlayici/panel.html açılır.'}
+    ks.textContent+='Kurulum tamam. Birkaç dakika sonra planlayici/panel.html açılır.';
+    try{await gunlukYaz('planlayıcı paketi yazıldı: '+Object.keys(PAKET).join(', '))}catch(e){ks.textContent+='\nGünlük yazılamadı: '+e.message}}
    catch(e){ks.textContent+='Durdu: '+e.message+'. Düğmeye yeniden bas.'}kb.disabled=false};
   const pb=pk.querySelector('button'),pd=pk.querySelector('p');
   pb.onclick=async()=>{pb.disabled=true;pd.textContent='Bakılıyor…';
@@ -4882,11 +4883,17 @@ repoReady.then(core);core();
 })();
 </script>
 <script type="text/plain" id="zb-hakkinda">
+DEVAM KURALI (bu dosya gönderildiğinde, mesaj olmasa bile)
+- Önce dosyanın sonundaki "zb-gunluk" bloğunu ve aşağıdaki SON DURUM bölümünü oku.
+- İlk cevabına son yapılanların kısa özetiyle başla ve "Devam edelim mi?" diye sor.
+- Günlükte yazmayan bir değişikliği tahmin etme; gerekirse ilgili dosyayı iste.
+
 DOSYA YÜKLEME KURALI (bu dosyayı okuyan her yapay zekâ için)
 - Kullanıcı bütün dosyaları Core > Şirket > Dosya yöneticisinden yükler. Başka yükleme yolu önerme.
 - Verdiğin her .js veya yeni .html dosyasının en başına iki satır etiket yaz (.html için <!-- --> içinde):
   zb-yol: klasor/ad.uzanti   (klasor: veri, core, sirket, motor, planlayici; ad küçük harf, rakam, - veya _)
   zb-ne: dosyanın ne işe yaradığını anlatan tek cümle
+  zb-degisiklik: bu sürümde ne değiştiğini anlatan tek cümle (her teslimde yenilenir)
 - Aynı yol depoda varsa dosya eskisinin yerine geçer, yoksa yeni dosya açılır. Değiştirirken aynı yolu kullan ve dosyanın tamamını ver.
 - Ana dosya index.html adresine gider ve id="zb-hakkinda" bloğunu korur.
 - Yeni bir dosya, index.html içinde çağrılmadıkça sitede çalışmaz. Gerekliyse önce yeni dosyayı, sonra index.html'i yükletin.
@@ -4921,6 +4928,7 @@ YAPILANLAR
 Görsel uygunluk, 3B model sınama, Veri çekme takibi, Bilgi doğrulama (Vikipedi ile), Sorunlu işler ve ilgili sorumlulara Gelen işler, Genel Müdür (görev panosu, onay kutusu, öncelik, günlük rapor, çakışma sırası), Otomatik işlem ve Acil durdurma, işlem günlüğü, geri alma, 3 deneme kuralı, Tasarımcı denetimi (hizalama henüz yok), konu türüne göre eksik alt başlık taraması, otomatik denetim turu. Gerçek anahtarlarla henüz denenmedi.
 
 SON DURUM (bu bölümü, dosyayı değiştiren yapay zekâ her teslimde günceller; kullanıcıdan not istenmez; en yeni satır en üstte)
+- 28.12.2026: Devam kuralı, zb-degisiklik satırı ve planlayıcı paketinin günlüğe yazılması eklendi. Tarayıcıda henüz denenmedi.
 - 28.12.2026: Dosya Sorumlusu yüklemeleri durum.md dosyasına otomatik yazıyor; "Güncel index'i indir" günlüğü index'e ekliyor. Gerçek anahtarla denenmedi.
 - 28.12.2026: Core > Şirket > Dosya Sorumlusu'na "Site planını indir" düğmesi eklendi. Tarayıcıda henüz denenmedi.
 - Sıradaki öneri (onay bekliyor): büyük index.html'i küçük dosyalara bölmek.
@@ -4967,5 +4975,27 @@ window.zbPlan=d=>{
  }}).style.margin='6px 8px 6px 0';
  d.append(durum);
 };
+</script>
+<script type="text/plain" id="zb-gunluk">
+ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 28.12.2026 22:25:55 · güncellendi: planlayici/kural.js
+- 28.12.2026 22:25:12 · güncellendi: planlayici/motor.js
+- 28.12.2026 22:24:50 · güncellendi: planlayici/yz.js
+- 28.12.2026 22:24:31 · güncellendi: planlayici/panel.html
+- 28.12.2026 22:18:04 · güncellendi: planlayici/yz.js
+- 28.12.2026 22:17:40 · güncellendi: planlayici/kural.js
+- 28.12.2026 22:17:23 · güncellendi: planlayici/motor.js
+- 28.12.2026 22:17:04 · güncellendi: planlayici/panel.html
+- 28.12.2026 21:57:47 · güncellendi: planlayici/panel.html
+- 28.12.2026 21:51:47 · güncellendi: planlayici/yz.js
+- 28.12.2026 21:51:12 · güncellendi: planlayici/kural.js
+- 28.12.2026 21:50:50 · güncellendi: planlayici/motor.js
+- 28.12.2026 21:50:17 · güncellendi: planlayici/panel.html
+- 28.12.2026 21:37:38 · güncellendi: planlayici/panel.html
+- 28.12.2026 21:36:44 · güncellendi: planlayici/yz.js
+- 28.12.2026 21:36:31 · güncellendi: planlayici/motor.js
+- 28.12.2026 21:28:21 · güncellendi: planlayici/panel.html
+- 28.12.2026 21:24:22 · güncellendi: planlayici/panel.html
+- 28.12.2026 21:23:55 · güncellendi: planlayici/yz.js
 </script>
 </body></html>
