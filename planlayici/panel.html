@@ -1,15 +1,23 @@
 <!doctype html>
 <!-- zb-yol: planlayici/panel.html -->
 <!-- zb-ne: Planlayıcı ekranı -->
-<!-- zb-degisiklik: Android uygulaması için bildirim listesi ve anahtar girişi eklendi, kayıt çakışmasında artık soruyor. -->
+<!-- zb-degisiklik: ZABİON adı ve yeni koyu turkuaz arayüz, Şimdi kartı eklendi. -->
 <html lang="tr" translate="no"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Planlayıcı</title>
+<title>ZABİON</title>
 <style>:root{color-scheme:light dark;--c:#8883;--v:#2b8fa8}body{font:16px/1.4 system-ui;max-width:640px;margin:auto;padding:12px 12px 80px}h1{font-size:1.4rem;margin:4px 0}h2{font-size:1.05rem;margin:18px 0 6px}
 input,select,textarea,button{font:inherit;padding:10px;margin:3px 0;max-width:100%;border-radius:10px;border:1px solid #8886}input,textarea{box-sizing:border-box;width:100%}textarea{height:90px}button{margin-right:6px;cursor:pointer}#anla{background:var(--v);color:#fff}
 ul{list-style:none;padding:0}li,#yaklasan p,#uyari p,details{background:var(--c);border-radius:12px;padding:10px 12px;margin:8px 0}li{border-left:4px solid #888}li.gorev{border-color:var(--v)}li.sabit{border-color:#c98a2b}li.rutin{border-color:#5a9e6f}li.arge{border-color:#8a6fd1}#ay{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}#ay button{margin:0;padding:8px 0}#ay button.dolu{background:var(--v);color:#fff}li button{padding:5px 12px}#uyari p{border-left:4px solid #d9534f}summary{font-weight:600}meter{width:100%}#durum,small{opacity:.7;font-size:.85rem}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:Canvas;border-top:1px solid #8886;padding:6px}nav button{flex:1;margin:0 3px;border:0;background:none}nav button[aria-current]{background:var(--v);color:#fff}[hidden]{display:none}</style>
-<h1>Planlayıcı</h1><p id="durum" role="status">Yükleniyor…</p>
-<section id="s-bugun"><div id="uyari"></div><div id="oneri"></div><button id="yenile">Planı yenile</button><h2>Bugün</h2><ul id="bugun"></ul><h2>Yaklaşanlar</h2><div id="yaklasan"></div></section>
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:Canvas;border-top:1px solid #8886;padding:6px}nav button{flex:1;margin:0 3px;border:0;background:none}nav button[aria-current]{background:var(--v);color:#fff}[hidden]{display:none}
+:root{color-scheme:dark;--c:#0D2427;--v:#62EBD3;--y:#1B3B3D;--s:#8FB3B0}body{background:#06161A;color:#EAF7F5;font-family:Manrope,system-ui,sans-serif;padding:20px 18px 110px}
+h1{font-size:1.8rem;font-weight:800;margin:0}#tarih{color:var(--s);font-size:.85rem;margin:0}h2{font-size:1rem;margin:22px 0 8px}
+input,select,textarea,button{background:var(--c);color:#EAF7F5;border:1px solid var(--y);border-radius:14px}button{font-weight:600;min-height:44px}#anla,#yenile,#rutinKaydet,#ekle,#anahtarKaydet{background:var(--v);color:#04181B;border:0}
+li,#yaklasan p,#uyari p,#oneri p,details{background:var(--c);border:1px solid var(--y);border-radius:16px;padding:12px 16px}li{border-left:4px solid var(--s)}li.gorev,li.arge{border-left-color:var(--v)}
+#simdi{margin:16px 0;padding:22px;border-radius:28px;background:linear-gradient(145deg,#007F76,#062A2E);border:1px solid #1E6E68;box-shadow:0 18px 40px #0007}#simdi small{opacity:1;font-weight:800;letter-spacing:2px;color:#A9F5E6}#simdi b{display:block;font-size:1.6rem;margin:6px 0}#simdi div{display:flex;gap:10px;margin-top:12px}#simdi button{flex:1;margin:0;background:transparent;border-color:var(--v)}#simdi button:first-child{flex:2;background:var(--v);color:#04181B}
+#ay button.dolu{background:var(--v);color:#04181B}meter{height:10px}
+nav{left:10px;right:10px;bottom:10px;background:var(--c);border:1px solid var(--y);border-radius:22px}nav button{border-radius:16px;color:var(--s)}nav button[aria-current]{background:var(--v);color:#04181B}
+</style>
+<p id="tarih"></p><h1>ZABİON</h1><p id="durum" role="status">Yükleniyor…</p>
+<section id="s-bugun"><div id="simdi" hidden></div><div id="uyari"></div><div id="oneri"></div><button id="yenile">Planı yenile</button><h2>Günün akışı</h2><ul id="bugun"></ul><h2>Yaklaşanlar</h2><div id="yaklasan"></div></section>
 <section id="s-ekle" hidden><div style="border:1px solid #888;border-radius:8px;padding:6px">
 <textarea id="cumle" style="border:0;background:none;resize:vertical" placeholder="İş yaz (her satıra bir iş). Dosya eklersen buraya detay yaz: 2. sınıfım, B şubesi."></textarea>
 <input id="belge" type="file" aria-label="Ders programı ya da sınav takvimi ekle" accept="image/*,.pdf,.docx,.xlsx,.xls,.csv,.txt">
@@ -103,9 +111,16 @@ function isaretle(g,sonuc,blok){
 function bildir(p){if(!window.ZB||!hazir)return;
  const L=p.gunler.flatMap(d=>d.bloklar.map(b=>({t:new Date(d.tarih+'T'+b.bas).getTime()+(b.bas<V.rutin.kalk?864e5:0)-b.hazirlik*60000,b:b.ad,m:`${b.bas}–${b.son}${b.hazirlik?' · hazırlık '+b.hazirlik+' dk':''}`}))).filter(x=>x.t>Date.now()).sort((a,b)=>a.t-b.t).slice(0,200);
  ZB.kur(JSON.stringify(L))}
+// Bugün ekranındaki büyük kart: süren ya da sıradaki iş
+let sonPlan=null;
+function simdiCiz(){const a=$('simdi');if(!sonPlan)return;a.textContent='';const dk=t=>+t.slice(0,2)*60+ +t.slice(3),n=new Date(),s=n.getHours()*60+n.getMinutes(),bit=b=>dk(b.son)+(b.son<b.bas?1440:0);
+ const b=sonPlan.gunler[0].bloklar.find(b=>bit(b)>s);a.hidden=!b;if(!b)return;const suruyor=dk(b.bas)<=s;
+ el('small',suruyor?'ŞİMDİ':'SIRADAKİ',a);el('b',b.ad,a);el('span',`${b.bas} – ${b.son}`+(suruyor?` · ${bit(b)-s} dk kaldı`:''),a);
+ const g=V.gorevler.find(g=>g.id===b.id);if(g){const d=el('div','',a);el('button','Yaptım',d).onclick=()=>isaretle(g,'yapildi',b);el('button','Ertele',d).onclick=()=>isaretle(g,'ertelendi',b)}}
+setInterval(simdiCiz,60000);
 function ciz(){
  const p=plan();['uyari','bugun','hafta','liste'].forEach(i=>$(i).textContent='');
- bildir(p);
+ bildir(p);sonPlan=p;simdiCiz();$('tarih').textContent=tarihli(new Date());
  p.uyarilar.forEach(u=>el('p','⚠ '+u,$('uyari')));
  const dk=t=>+t.slice(0,2)*60+ +t.slice(3),E=(V.etkinlik||[]).filter(e=>e.tarih>=gunu());
  E.forEach((x,i)=>E.slice(i+1).forEach(y=>{if(x.tarih===y.tarih&&x.bas<y.son&&y.bas<x.son)el('p',`⚠ Çakışma: ${x.ad} ve ${y.ad} (${tarihli(x.tarih+'T12:00')})`,$('uyari'))}));
