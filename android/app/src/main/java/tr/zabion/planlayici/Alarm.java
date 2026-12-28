@@ -17,9 +17,9 @@ public class Alarm extends BroadcastReceiver {
         m.notify(n.getIntExtra("id", 0), new Notification.Builder(c, "plan2")
                 .setSmallIcon(R.drawable.ic_bildirim)
                 .setColor(0xFF00A698)
-                .setContentTitle("Sıradaki görevin var: " + n.getStringExtra("b"))
-                .setContentText("Başlamaya hazır mısın? · " + n.getStringExtra("m"))
-                .setStyle(new Notification.BigTextStyle().bigText("Başlamaya hazır mısın?\n" + n.getStringExtra("m")))
+                .setContentTitle(n.getStringExtra("t") != null ? n.getStringExtra("t") : "Sıradaki görevin var: " + n.getStringExtra("b"))
+                .setContentText(n.getStringExtra("t") != null ? n.getStringExtra("m") : "Başlamaya hazır mısın? · " + n.getStringExtra("m"))
+                .setStyle(new Notification.BigTextStyle().bigText(n.getStringExtra("t") != null ? n.getStringExtra("m") : "Başlamaya hazır mısın?\n" + n.getStringExtra("m")))
                 .setContentIntent(ac)
                 .setAutoCancel(true)
                 .build());
