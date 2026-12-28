@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'tr.zabion.planlayici'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'tr.zabion.planlayici'
+        minSdk 26
+        targetSdk 34
+        versionCode((findProperty('surumNo') ?: '1') as int)
+        versionName '1.' + (findProperty('surumNo') ?: '1')
+        buildConfigField 'String', 'SAHIP', '"' + (findProperty('sahip') ?: 'yerel').toLowerCase() + '"'
+    }
+    buildFeatures { buildConfig true }
+}
