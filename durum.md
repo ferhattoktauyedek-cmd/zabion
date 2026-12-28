@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 01:16:38 · güncellendi: planlayici/motor.js · Her güne boş zaman ayrılıyor (varsayılan 3 saat).
 - 29.12.2026 00:46:35 · güncellendi: planlayici/panel.html · Sınav saati seçme, tek ekranda düzenleme, temaya uygun pencereler ve sınav sayacı eklendi.
 - 29.12.2026 00:41:35 · güncellendi: planlayici/yz.js · Sınav çalışma süresi en çok 10 saat; sınıf süzme ve görsel okuma düzeltmeleri duruyor.
 - 29.12.2026 00:31:55 · güncellendi: planlayici/motor.js · Uzaktaki sınavların çalışması ilk haftaya yığılmıyor, sınav gününe kadar yayılıyor.
