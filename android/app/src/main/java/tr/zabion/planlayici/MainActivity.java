@@ -6,10 +6,54 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.webkit.*;
-import java.io.IOException;
+import java.io.*;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.util.*;
+import java.util.regex.*;
 
 public class MainActivity extends Activity {
     private ValueCallback<Uri[]> dosya;
+
+    // Her APK sürümünün kendi klasörü: yeni APK eski indirilenleri kullanmaz
+    private File klasor() {
+        return new File(getFilesDir(), "panel-" + BuildConfig.VERSION_CODE);
+    }
+
+    private byte[] indir(String ad) throws IOException {
+        URL u = new URL("https://" + BuildConfig.SAHIP + ".github.io/" + BuildConfig.DEPO
+                + "/planlayici/" + ad + "?t=" + System.currentTimeMillis());
+        HttpURLConnection h = (HttpURLConnection) u.openConnection();
+        h.setConnectTimeout(4000);
+        h.setReadTimeout(4000);
+        h.setUseCaches(false);
+        try {
+            if (h.getResponseCode() != 200) throw new IOException("hata " + h.getResponseCode());
+            try (InputStream g = h.getInputStream(); ByteArrayOutputStream c = new ByteArrayOutputStream()) {
+                byte[] t = new byte[8192];
+                for (int n; (n = g.read(t)) > 0; ) c.write(t, 0, n);
+                return c.toByteArray();
+            }
+        } finally { h.disconnect(); }
+    }
+
+    // Önce hepsini indirir; biri bile eksikse eldeki sürüm kalır
+    private void guncelle() {
+        try {
+            Map<String, byte[]> yeni = new LinkedHashMap<>();
+            byte[] panel = indir("panel.html");
+            String metin = new String(panel, "UTF-8");
+            if (!metin.trim().endsWith("</html>")) return;
+            Matcher m = Pattern.compile("<script src=\"([a-z0-9_-]+\\.js)\"").matcher(metin);
+            while (m.find()) yeni.put(m.group(1), indir(m.group(1)));
+            yeni.put("panel.html", panel);
+            File k = klasor();
+            k.mkdirs();
+            for (Map.Entry<String, byte[]> e : yeni.entrySet())
+                try (FileOutputStream f = new FileOutputStream(new File(k, e.getKey() + ".yeni"))) { f.write(e.getValue()); }
+            for (String ad : yeni.keySet()) new File(k, ad + ".yeni").renameTo(new File(k, ad));
+        } catch (IOException e) { android.util.Log.i("zb", "güncellenemedi: " + e); }
+    }
 
     @Override
     protected void onCreate(Bundle b) {
@@ -34,7 +78,9 @@ public class MainActivity extends Activity {
                 if (!host.equals(u.getHost()) || yol == null || !yol.startsWith("/planlayici/")) return null;
                 try {
                     String tur = yol.endsWith(".js") ? "text/javascript" : "text/html";
-                    return new WebResourceResponse(tur, "utf-8", getAssets().open(yol.substring(1)));
+                    File f = new File(klasor(), yol.substring("/planlayici/".length()));
+                    InputStream g = f.isFile() ? new FileInputStream(f) : getAssets().open(yol.substring(1));
+                    return new WebResourceResponse(tur, "utf-8", g);
                 } catch (IOException e) { return null; }
             }
             // Uygulamanın içinde yalnız panel açılır
@@ -55,7 +101,10 @@ public class MainActivity extends Activity {
             }
         });
         setContentView(w);
-        w.loadUrl("https://" + host + "/planlayici/panel.html");
+        new Thread(() -> {
+            guncelle();
+            runOnUiThread(() -> w.loadUrl("https://" + host + "/planlayici/panel.html"));
+        }).start();
     }
 
     @Override
