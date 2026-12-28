@@ -82,14 +82,17 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
         : kalan > 90 ? 50 : kalan;
       const h = g.hazirlik || 0;
       if (parca + h > d.kota) return false;
-      const b = yer(d.bos(), parca + h, 0, g.son ? (g.son - d.t) / 60000 : 1e9);
+      const sinir = g.son ? (g.son - d.t) / 60000 : 1e9;
+      // Yüksek öncelikli iş önce verimli saate denenir
+      let b = rutin.verimli && g.oncelik === 3 ? yer(d.bos(), parca + h, rutin.verimli[0], Math.min(sinir, rutin.verimli[1])) : null;
+      b ??= yer(d.bos(), parca + h, 0, sinir);
       if (b === null) return false;
       d.ekle(g.ad, b + h, b + h + parca, 'gorev', { id: g.id, hazirlik: h });
       d.kota -= parca + h;
       if (gunluk) g.gunKalan -= parca; else g.kalan -= parca;
       return true;
     };
-    isler.forEach(g => { if (g.tip === 'gunluk') g.gunKalan = g.sure });
+    isler.forEach(g => { if (g.tip === 'gunluk') g.gunKalan = g.sure - (g.gunYapilan?.tarih === d.t.toLocaleDateString('sv') ? g.gunYapilan.dk : 0) });
     // Önce her işe bir parça, sonra günlük ve sıkışan işlere devam
     isler.forEach(koy);
     let ilerledi = true;
