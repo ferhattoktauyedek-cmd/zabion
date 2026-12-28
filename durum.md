@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 01:16:53 · güncellendi: planlayici/yz.js · Planlama koçu eklendi.
 - 29.12.2026 01:16:46 · güncellendi: planlayici/panel.html · Sesle ya da yazıyla istek, yapay zekâ koçu ve onaylı öneriler eklendi.
 - 29.12.2026 01:16:38 · güncellendi: planlayici/motor.js · Her güne boş zaman ayrılıyor (varsayılan 3 saat).
 - 29.12.2026 00:46:35 · güncellendi: planlayici/panel.html · Sınav saati seçme, tek ekranda düzenleme, temaya uygun pencereler ve sınav sayacı eklendi.
