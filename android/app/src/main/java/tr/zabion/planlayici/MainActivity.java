@@ -5,6 +5,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.speech.RecognizerIntent;
 import android.webkit.*;
 import java.io.*;
 import java.net.HttpURLConnection;
@@ -14,6 +15,7 @@ import java.util.regex.*;
 
 public class MainActivity extends Activity {
     private ValueCallback<Uri[]> dosya;
+    private WebView ekran;
 
     // Her APK sürümünün kendi klasörü: yeni APK eski indirilenleri kullanmaz
     private File klasor() {
@@ -62,12 +64,27 @@ public class MainActivity extends Activity {
             requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 1);
         final String host = BuildConfig.SAHIP + ".github.io";
         WebView w = new WebView(this);
+        ekran = w;
         w.setFitsSystemWindows(true);
         w.getSettings().setJavaScriptEnabled(true);
         w.getSettings().setDomStorageEnabled(true);
         w.addJavascriptInterface(new Object() {
             @JavascriptInterface
             public void kur(String liste) { Zamanlayici.kaydet(getApplicationContext(), liste); }
+            @JavascriptInterface
+            public void bildir(String baslik, String metin) {
+                new Alarm().onReceive(getApplicationContext(), new Intent().putExtra("t", baslik).putExtra("b", "").putExtra("m", metin).putExtra("id", 900));
+            }
+            @JavascriptInterface
+            public void dinle() {
+                runOnUiThread(() -> {
+                    Intent i = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
+                            .putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                            .putExtra(RecognizerIntent.EXTRA_LANGUAGE, "tr-TR");
+                    try { startActivityForResult(i, 3); }
+                    catch (Exception e) { android.widget.Toast.makeText(MainActivity.this, "Ses tanıma bulunamadı", android.widget.Toast.LENGTH_LONG).show(); }
+                });
+            }
         }, "ZB");
         w.setWebViewClient(new WebViewClient() {
             // Panel dosyaları uygulamanın içinden verilir, internetsiz açılır
@@ -109,6 +126,10 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onActivityResult(int kod, int sonuc, Intent d) {
+        if (kod == 3 && d != null) {
+            ArrayList<String> s = d.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
+            if (s != null && !s.isEmpty()) ekran.evaluateJavascript("window.zbSes&&zbSes(" + org.json.JSONObject.quote(s.get(0)) + ")", null);
+        }
         if (kod == 2 && dosya != null) {
             dosya.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(sonuc, d));
             dosya = null;
