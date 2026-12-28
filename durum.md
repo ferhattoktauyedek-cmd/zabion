@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 28.12.2026 22:25:55 · güncellendi: planlayici/kural.js
 - 28.12.2026 22:25:12 · güncellendi: planlayici/motor.js
 - 28.12.2026 22:24:50 · güncellendi: planlayici/yz.js
 - 28.12.2026 22:24:31 · güncellendi: planlayici/panel.html
