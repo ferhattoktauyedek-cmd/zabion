@@ -4194,7 +4194,7 @@ const zvar=(k,t)=>(YUVA[k.tur]||[]).some(x=>x.startsWith(t+':'));
 const zsay=t=>{const h=L.filter(k=>zvar(k,t));return{h,eksik:h.filter(k=>!dolu(k,t))}};
 const zkart=(a,x)=>`<div class="k">${a}<b>${x.h.length-x.eksik.length} / ${x.h.length}</b><progress max="${x.h.length}" value="${x.h.length-x.eksik.length}"></progress></div>`;
 const zliste=(a,x)=>`<details class="k"><summary>${a}: ${x.eksik.length}</summary>${x.eksik.map(k=>`<a style="display:block;color:#93c5fd;padding:6px 0" href="#kayit/${k.id}">${esc(k.ad)} <small>(${esc(k.bad)})</small></a>`).join('')}</details>`;
-const zmenu=[['genel','Genel Bakış'],['denetim','Denetim'],['yayin','Yayınlama ve Yedekler'],['dosya','Dosyalar'],['gorev','Görevler'],['baglanti','Bağlantılar'],['ayar','Ayarlar']];
+const zmenu=[['genel','Genel Bakış'],['denetim','Denetim'],['yayin','Yayınlama ve Yedekler'],['dosya','Dosyalar'],['gorev','Görevler'],['arac','Site Araçları'],['baglanti','Bağlantılar'],['ayar','Ayarlar']];
 const zanahtar=(k,a)=>`<div class="k"><h3>${a} anahtarı</h3><p><small>${al_(k)?'Kayıtlı':'Kayıtlı değil'}. Yalnızca bu cihazda saklanır.</small></p><input type="password" id="z_${k}" autocomplete="off" placeholder="Yeni anahtar"><button data-kaydet="${k}">Kaydet</button></div>`;
 function core(){
  zc.hidden=location.hash!=='#core'||!(yetki()||zac);if(zc.hidden)return;
@@ -4209,6 +4209,7 @@ function core(){
   :zliste('Görseli eksik',g)+zliste('3B modeli eksik',m)+zliste('Şeması eksik',se)+'<p><small>Sayılar bu cihazın gördüğü kayıtlara göredir.</small></p>';}
  if(zsek==='yayin')ic=`<div class="k"><p>Dosya seç veya kodu yapıştır. Eski sürüm önce yedek klasörüne kaydedilir.</p><input type="file" accept=".html" id="zdos"><p><textarea id="zkod" placeholder="Kodu buraya yapıştır"></textarea></p><button id="zyay">Yedekle ve yayınla</button><p id="zdur" role="status"></p></div>`;
  if(zsek==='yayin')ic+=`<div class="k"><h3>Yedekler</h3><button id="zyedek">Şimdi yedek al</button><button id="zyliste">Yedekleri gör ve geri dön</button></div>`;
+ if(zsek==='arac')ic=`<div class="k">${[['gorsel','Görseller'],['guncelle','Güncelleme'],['sema','Şemalar'],['model','3B modeller'],['anahtar','Ek API’ler'],['yedek','Şifre ve güvenlik'],['genel','Yardımcı Zabion ve diğerleri']].map(([k,a])=>`<button data-arac="${k}">${a}</button>`).join('')}<p id="zdur" role="status"></p></div>`;
  if(zsek==='baglanti')ic=`<div class="k"><h3>GitHub anahtarı</h3><p><small>Depo: ${esc(sahip+'/'+depo)}</small></p><input type="password" id="zgh" autocomplete="off" placeholder="Yeni anahtar"><button id="zgir">Sına ve kaydet</button></div>`+zanahtar('gmn','Gemini')+zanahtar('sft','Sketchfab')+`<div class="k"><button id="zsina">Tüm anahtarları sına</button><p id="zdur" role="status"></p></div>`;
  if(zsek==='ayar')ic=`<div class="k"><h3>Görünüm</h3><p><small>Açılış bölümü</small></p><select id="zbas">${zmenu.map(([i,a])=>`<option value="${i}" ${al_('zb-core-bas')===i?'selected':''}>${a}</option>`).join('')}</select><button id="zyazi">${al_('zb-core-buyuk')==='1'?'Normal yazıya dön':'Büyük yazı kullan'}</button></div><div class="k"><h3>GitHub sayfaları</h3>${dis(gh,'Depo')}${dis(gh+'/actions','Actions')}${dis(gh+'/settings/pages','Yayın ayarları (Pages)')}</div><div class="k"><h3>Oturum</h3><button id="zsil">Bu cihazdan çık</button></div>`;
  if(zsek==='dosya'||zsek==='gorev'){ic='<p id="zdur" role="status"></p><div id="zic">Yükleniyor…</div>';setTimeout(()=>zsek==='dosya'?zdizin(zyol):zgorev())}
@@ -4298,6 +4299,10 @@ zc.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||
   const r=await Promise.all([dene('GitHub','ght',`https://api.github.com/repos/${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}`,{Authorization:'Bearer '+al_('ght')}),dene('Gemini','gmn','https://generativelanguage.googleapis.com/v1beta/models',{'x-goog-api-key':al_('gmn')}),dene('Sketchfab','sft','https://api.sketchfab.com/v3/me',{Authorization:'Token '+al_('sft')})]);
   zyaz_(r.join(' · '))}
 });
+// Eski yönetim merkezinin sekmelerini Core'dan açar (pencere kapanınca Core'a dönülür)
+zc.addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.arac;if(!k||!yetki())return;
+ try{document.getElementById('oc')||obsidian();document.querySelector(`#oc [data-b="${k}"]`)?.click()}
+ catch(x){zyaz_('Açılamadı: '+x.message)}});
 // Gizli giriş: sol üst köşeye basılı tut
 addEventListener('contextmenu',e=>{if(e.clientX<90&&e.clientY<90){e.preventDefault();zac=true;location.hash='core';core()}},true);
 addEventListener('hashchange',core);
