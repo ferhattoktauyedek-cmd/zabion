@@ -1,6 +1,6 @@
 // zb-yol: planlayici/motor.js
 // zb-ne: Planlama motoru
-// zb-degisiklik: Uzaktaki sınavların çalışması ilk haftaya yığılmıyor, sınav gününe kadar yayılıyor.
+// zb-degisiklik: Her güne boş zaman ayrılıyor (varsayılan 3 saat).
 // Planlama motoru: arayüzden bağımsız, yapay zekâsız, aynı girdiye aynı sonuç.
 (function (kok) {
 const dk = s => { const [h, m] = s.split(':').map(Number); return h * 60 + m };
@@ -46,10 +46,15 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       ekle(x.ad, dk(x.bas), dk(x.son), 'gorev', { id: x.id });
       kabulDk[x.id] = (kabulDk[x.id] || 0) + dk(x.son) - dk(x.bas);
     }
-    for (const x of rutin.esnek || []) {
-      if (!i && dk(x.gec) < bas) continue;
+    // "Kahvaltıdan sonra" gibi bağlı işler, bağlandığı iş yerleştikten sonra konur
+    for (const x of [...(rutin.esnek || [])].sort((a, c) => !!a.sonra - !!c.sonra)) {
+      if (!x.sonra && !i && dk(x.gec) < bas) continue;
       if (x.aralik > 1 && Math.round((t - new Date(x.tbas + 'T00:00')) / 864e5) % x.aralik !== 0) continue;
-      const b = yer(bos, x.sure, dk(x.en), dk(x.gec) + x.sure);
+      const once = x.sonra && bloklar.find(k => k.ad.toLocaleLowerCase('tr').startsWith(x.sonra.toLocaleLowerCase('tr')));
+      if (x.sonra && !once) continue;
+      // Önce istenen aralık; dolu ise aynı gün sonraki ilk boşluk
+      const en = once ? once.s : dk(x.en);
+      const b = yer(bos, x.sure, en, (once ? once.s + 90 : dk(x.gec)) + x.sure) ?? yer(bos, x.sure, en);
       if (b === null) uyarilar.push(`${t.toLocaleDateString('tr-TR')}: ${x.ad} için yer yok.`);
       else ekle(x.ad, b, b + x.sure, 'rutin');
     }
@@ -64,7 +69,9 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       else if (i) uyarilar.push(`${t.toLocaleDateString('tr-TR')}: Ar-Ge için kesintisiz ${arge} dk yok.`);
     }
     // Günün boş süresinin en fazla %80'i doldurulur
-    const kota = Math.floor(bos.reduce((a, [x, y]) => a + y - x, 0) * 0.8);
+    const serbest = bos.reduce((a, [x, y]) => a + y - x, 0);
+    // Boş zaman ders ile doldurulmaz
+    const kota = Math.max(0, Math.min(Math.floor(serbest * 0.8), serbest - (rutin.bos ?? 180)));
     return { t, kota, bloklar, ekle, cs, arge: argeDk, bos: () => bos };
   });
 
