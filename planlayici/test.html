@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motor denemesi</title>
+<style>:root{color-scheme:light dark}body{font:16px system-ui;max-width:640px;margin:auto;padding:16px}textarea{width:100%;height:280px;box-sizing:border-box;font:13px monospace}button{padding:10px 16px;margin:8px 0}li{margin:4px 0}</style>
+<h1>Motor denemesi</h1>
+<p>Örnek rutini kendine göre değiştir, sonra planla.</p>
+<textarea id="veri">{
+ "rutin": {
+  "kalk": "07:00", "yat": "00:00", "mola": 10,
+  "sabit": [{"ad":"Okul","bas":"08:30","son":"15:30","gunler":[1,2,3,4,5],"hazirlik":30}],
+  "esnek": [
+   {"ad":"Kahvaltı","en":"07:00","gec":"10:00","sure":25},
+   {"ad":"Öğle yemeği","en":"12:00","gec":"16:00","sure":30},
+   {"ad":"Akşam yemeği","en":"18:30","gec":"20:30","sure":40},
+   {"ad":"Duş","en":"21:00","gec":"23:00","sure":20}
+  ]
+ },
+ "gorevler": [
+  {"id":1,"ad":"Ders çalışma","sure":120,"tip":"gunluk"},
+  {"id":2,"ad":"Spor","sure":60,"tip":"haftalik","kez":3,"hazirlik":20},
+  {"id":3,"ad":"Rapor","sure":180,"son":"2027-01-01T17:00","oncelik":3},
+  {"id":4,"ad":"Kargo ara","sure":10,"oncelik":1}
+ ]
+}</textarea>
+<button id="git">Planla</button>
+<div id="sonuc"></div>
+<script src="motor.js"></script>
+<script>
+document.getElementById('git').onclick=()=>{
+ const s=document.getElementById('sonuc');s.textContent='';
+ const ekle=(t,m)=>s.appendChild(Object.assign(document.createElement(t),{textContent:m}));
+ try{
+  const v=JSON.parse(document.getElementById('veri').value),p=planla(v.rutin,v.gorevler);
+  p.uyarilar.forEach(u=>ekle('p','⚠ '+u));
+  p.gunler.forEach(g=>{ekle('h3',new Date(g.tarih+'T12:00').toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'}));
+   const l=ekle('ul','');g.bloklar.forEach(b=>l.appendChild(Object.assign(document.createElement('li'),{textContent:`${b.bas}–${b.son} ${b.ad}${b.hazirlik?` (${b.hazirlik} dk hazırlık)`:''}`})))});
+ }catch(e){ekle('p','Plan çıkmadı: '+e.message)}
+};
+</script>
+</html>
