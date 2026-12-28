@@ -1,5 +1,7 @@
 <!doctype html>
 <!-- zb-yol: planlayici/panel.html -->
+<!-- zb-ne: Planlayıcı ekranı -->
+<!-- zb-degisiklik: Android uygulaması için bildirim listesi ve anahtar girişi eklendi, kayıt çakışmasında artık soruyor. -->
 <html lang="tr" translate="no"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Planlayıcı</title>
 <style>:root{color-scheme:light dark;--c:#8883;--v:#2b8fa8}body{font:16px/1.4 system-ui;max-width:640px;margin:auto;padding:12px 12px 80px}h1{font-size:1.4rem;margin:4px 0}h2{font-size:1.05rem;margin:18px 0 6px}
@@ -30,7 +32,7 @@ nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:Canvas;border
 <label>Kesintisiz Ar-Ge bloğu (dk, 0 = kapalı)<input id="arge" type="number" min="0"></label><label>Randevu/toplantı hazırlığı (dk)<input id="hazR" type="number" min="0"></label><label>Sınav hazırlığı (dk)<input id="hazS" type="number" min="0"></label>
 <label>Dolu saatler (ad, saat, günler 1=Pzt … 0=Paz, hazırlık dk)<textarea id="sabit" placeholder="Okul 08:30-15:30 12345 30"></textarea></label>
 <label>Öğün ve duş (ad, en erken-en geç başlangıç, süre dk)<textarea id="esnek"></textarea></label>
-<button id="rutinKaydet">Rutini kaydet</button></details><details><summary>Analiz</summary><div id="analiz"></div></details><details><summary>Plan geçmişi</summary><div id="gecmis"></div></details></section>
+<button id="rutinKaydet">Rutini kaydet</button></details><details id="anahtarlar" hidden><summary>Uygulama anahtarları</summary><label>GitHub anahtarı<input id="k-ght" type="password"></label><label>Gemini anahtarı<input id="k-pl-gmn" type="password"></label><label>Groq anahtarı<input id="k-zb-groq" type="password"></label><button id="anahtarKaydet">Anahtarları kaydet</button><small>Boş bıraktığın değişmez.</small></details><details><summary>Analiz</summary><div id="analiz"></div></details><details><summary>Plan geçmişi</summary><div id="gecmis"></div></details></section>
 <nav><button data-s="bugun">Bugün</button><button data-s="ekle">Ekle</button><button data-s="hafta">Hafta</button><button data-s="ayar">Ayarlar</button></nav>
 <script src="motor.js"></script>
 <script src="kural.js"></script>
@@ -47,10 +49,10 @@ const kodla=t=>{let s='';new TextEncoder().encode(t).forEach(c=>s+=String.fromCh
 const coz=b=>new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 async function yukle(){
  const yerel=al('pl-veri');if(yerel)V=JSON.parse(yerel);
- if(!al('ght'))return de('Önce Core’da GitHub anahtarını kaydet.');
+ if(!al('ght'))return de(window.ZB?'Ayarlar → Uygulama anahtarları’na GitHub anahtarını yaz.':'Önce Core’da GitHub anahtarını kaydet.');
  try{const r=await iste();
   if(r.ok){const j=await r.json();
-   if(al('pl-bekliyor')&&j.sha===sha){hazir=true;kaydet()}
+   if(al('pl-bekliyor')&&(j.sha===sha||confirm('İki kayıt çakıştı.\nTamam: bu telefondaki değişiklikler kalsın\nİptal: depodaki kayıt kalsın'))){sha=j.sha;koy('pl-sha',sha);hazir=true;kaydet()}
    else{if(al('pl-bekliyor'))koy('pl-cakisma',yerel);V=JSON.parse(coz(j.content));sha=j.sha;koy('pl-sha',sha);koy('pl-veri',JSON.stringify(V));localStorage.removeItem('pl-bekliyor');de('Depodan yüklendi.')}}
   else if(r.status===404){sha=undefined;de('Depoda henüz kayıt yok. İlk kayıtta oluşacak.')}
   else return de('Depo okunamadı (hata '+r.status+'). Anahtarı kontrol et.');
@@ -97,8 +99,13 @@ function isaretle(g,sonuc,blok){
  V.kabul=(V.kabul||[]).filter(x=>!(x.id===g.id&&x.tarih===gunu()&&x.bas===blok.bas));
  V.kayit.push({id:g.id,ad:g.ad,sonuc,gercek:tam?toplam:gercek,tam,saat:+blok.bas.slice(0,2),zaman:Date.now()});degisti(g.ad+' '+sonuc);
 }
+// Android uygulamasında: planı bildirim olarak telefona kurar
+function bildir(p){if(!window.ZB||!hazir)return;
+ const L=p.gunler.flatMap(d=>d.bloklar.map(b=>({t:new Date(d.tarih+'T'+b.bas).getTime()+(b.bas<V.rutin.kalk?864e5:0)-b.hazirlik*60000,b:b.ad,m:`${b.bas}–${b.son}${b.hazirlik?' · hazırlık '+b.hazirlik+' dk':''}`}))).filter(x=>x.t>Date.now()).sort((a,b)=>a.t-b.t).slice(0,200);
+ ZB.kur(JSON.stringify(L))}
 function ciz(){
  const p=plan();['uyari','bugun','hafta','liste'].forEach(i=>$(i).textContent='');
+ bildir(p);
  p.uyarilar.forEach(u=>el('p','⚠ '+u,$('uyari')));
  const dk=t=>+t.slice(0,2)*60+ +t.slice(3),E=(V.etkinlik||[]).filter(e=>e.tarih>=gunu());
  E.forEach((x,i)=>E.slice(i+1).forEach(y=>{if(x.tarih===y.tarih&&x.bas<y.son&&y.bas<x.son)el('p',`⚠ Çakışma: ${x.ad} ve ${y.ad} (${tarihli(x.tarih+'T12:00')})`,$('uyari'))}));
@@ -222,6 +229,9 @@ async function belgeOku(){
 }
 const sekme=k=>document.querySelectorAll('nav button').forEach(b=>{const on=b.dataset.s===k;$('s-'+b.dataset.s).hidden=!on;on?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')});
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>sekme(b.dataset.s));sekme('bugun');
+if(window.ZB){$('anahtarlar').hidden=false;$('anahtarlar').open=!al('ght');
+ $('anahtarKaydet').onclick=()=>{['ght','pl-gmn','zb-groq'].forEach(k=>{const v=$('k-'+k).value.trim();if(v)koy(k,v)});location.reload()};
+ if(!al('ght'))sekme('ayar')}
 yukle().then(ciz);
 addEventListener('online',()=>{if(al('pl-bekliyor'))yukle().then(ciz)});
 </script>
