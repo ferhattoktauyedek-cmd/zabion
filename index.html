@@ -4694,6 +4694,17 @@ window.zbDosya=d=>{
   catch(e){bilgi.textContent='Yüklenemedi: '+e.message+'. Dosyayı yeniden seç.';onay.hidden=true}
   onay.disabled=false};
  geri.onclick=async()=>{geri.disabled=true;try{await koy(son.yol,son.eski,son.sha);bilgi.textContent='Eski hâli geri yüklendi: '+son.yol;geri.hidden=true}catch(e){bilgi.textContent='Geri alınamadı: '+e.message+'. Yedek klasörüne bak.'}geri.disabled=false};
+  const pk=document.createElement('div');pk.className='k';pk.innerHTML='<h3>Planlayıcı veri deposu</h3><button type="button">Gizli depoyu aç</button><p role="status"></p>';d.append(pk);
+  const pb=pk.querySelector('button'),pd=pk.querySelector('p');
+  pb.onclick=async()=>{pb.disabled=true;pd.textContent='Bakılıyor…';
+   try{const H={Authorization:'Bearer '+al_('ght').replace(/[\s"']/g,''),Accept:'application/vnd.github+json'},u='https://api.github.com/repos/'+location.hostname.split('.')[0]+'/planlayici-veri';
+    let r=await fetch(u,{headers:H,cache:'no-store'}),yeni=false;
+    if(r.status===404){const c=await fetch('https://api.github.com/user/repos',{method:'POST',headers:H,body:JSON.stringify({name:'planlayici-veri',private:true,auto_init:true})});
+     if(!c.ok)throw Error('Depo açılamadı (hata '+c.status+'). Anahtarın depo açma izni olmayabilir.');yeni=true;r=c}
+    if(!r.ok)throw Error('Depoya erişilemedi (hata '+r.status+').');
+    if(!(await r.json()).private)throw Error('planlayici-veri deposu gizli değil. GitHub’dan gizli yap.');
+    pd.textContent=yeni?'planlayici-veri gizli olarak açıldı.':'planlayici-veri zaten var ve gizli.';
+   }catch(e){pd.textContent=e.message}pb.disabled=false};
 };
 window.zbBolum=k=>{zsek=k;window.zbCore();core()};
 window.zbCore=()=>{zac=true;if(location.hash==='#core')core();else location.hash='core'};
@@ -4784,17 +4795,6 @@ async function zdizin(p){
  try{const l=await(await ziste(zyolu(p))).json(),k=zc.querySelector('#zic');if(!k)return;zyol=p;zacik=null;
   k.innerHTML=`<div class="k"><p>/${esc(p)}</p>${p?`<button data-dizin="${encodeURIComponent(p.split('/').slice(0,-1).join('/'))}">Üst klasör</button>`:''}${l.map(f=>`<button data-${f.type==='dir'?'dizin':'dosya'}="${encodeURIComponent(f.path)}">${f.type==='dir'?'Klasör: ':''}${esc(f.name)}</button>`).join('')}</div><div class="k"><button id="zyeni">Yeni dosya</button></div>`;
   const kap=document.createElement('div');kap.className='k';kap.innerHTML='<h3>Dosya seç, yerini Core bulsun</h3>';k.append(kap);window.zbDosya(kap);
-  const pk=document.createElement('div');pk.className='k';pk.innerHTML='<h3>Planlayıcı veri deposu</h3><button type="button">Gizli depoyu aç</button><p role="status"></p>';k.append(pk);
-  const pb=pk.querySelector('button'),pd=pk.querySelector('p');
-  pb.onclick=async()=>{pb.disabled=true;pd.textContent='Bakılıyor…';
-   try{const H={Authorization:'Bearer '+al_('ght').replace(/[\s"']/g,''),Accept:'application/vnd.github+json'},u='https://api.github.com/repos/'+location.hostname.split('.')[0]+'/planlayici-veri';
-    let r=await fetch(u,{headers:H,cache:'no-store'}),yeni=false;
-    if(r.status===404){const c=await fetch('https://api.github.com/user/repos',{method:'POST',headers:H,body:JSON.stringify({name:'planlayici-veri',private:true,auto_init:true})});
-     if(!c.ok)throw Error('Depo açılamadı (hata '+c.status+'). Anahtarın depo açma izni olmayabilir.');yeni=true;r=c}
-    if(!r.ok)throw Error('Depoya erişilemedi (hata '+r.status+').');
-    if(!(await r.json()).private)throw Error('planlayici-veri deposu gizli değil. GitHub’dan gizli yap.');
-    pd.textContent=yeni?'planlayici-veri gizli olarak açıldı.':'planlayici-veri zaten var ve gizli.';
-   }catch(e){pd.textContent=e.message}pb.disabled=false};
  }catch(e){zyaz_('Okunamadı: '+e.message)}
 }
 async function zac_(p){
