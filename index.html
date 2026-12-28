@@ -4652,6 +4652,9 @@ window.zbDosyaYeri=(isim,icerik,modeller,bilgiler)=>{
  // telefonun eklediği "(1)" ve "__1_" eklerini at
  const k=slug(isim.replace(/\.[a-z0-9]+$/i,'').replace(/(\s*\(\d+\)|__\d+_)$/,''));
  if(/ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{50}|AIza[0-9A-Za-z_-]{35}/.test(icerik))return{hata:'Dosyanın içinde bir anahtar var. Yüklemedim.'};
+ const sade=isim.replace(/(\s*\(\d+\)|__\d+_)(?=\.[a-z0-9]+$)/i,'');
+ if(sade==='motor.js'&&icerik.includes('function planla('))return{yol:'planlayici/motor.js',tur:'Planlayıcı motoru'};
+ if(sade==='test.html'&&icerik.includes('src="motor.js"'))return{yol:'planlayici/test.html',tur:'Planlayıcı deneme sayfası'};
  if(uz==='html'){
   if(icerik.includes('id="zb-hakkinda"'))return/<\/html>\s*$/i.test(icerik)?{yol:'index.html',tur:'Sitenin ana dosyası'}:{hata:'Ana dosya yarım görünüyor. Yüklemedim.'};
   if(k==='lab')return{yol:'lab.html',tur:'Laboratuvar sayfası'};
@@ -4665,7 +4668,7 @@ window.zbDosya=d=>{
  const yap=(t,o)=>{const e=Object.assign(document.createElement(t),o);d.append(e);return e};
  const sec=yap('input',{type:'file',accept:'.html,.js,.json'}),bilgi=yap('div',{role:'status'}),onay=yap('button',{type:'button',textContent:'Yükle',hidden:true}),geri=yap('button',{type:'button',textContent:'Geri al',hidden:true});
  bilgi.style.cssText='white-space:pre-wrap;padding:8px 0';
- const bul=async yol=>{const i=yol.lastIndexOf('/'),dizin=yol.slice(0,Math.max(i,0));const l=await(await ziste(zyolu(dizin).replace(/\/$/,''))).json();return l.find(f=>f.path===yol)};
+ const bul=async yol=>{const i=yol.lastIndexOf('/'),dizin=yol.slice(0,Math.max(i,0));try{const l=await(await ziste(zyolu(dizin).replace(/\/$/,''))).json();return l.find(f=>f.path===yol)}catch(e){if(e.message==='hata 404')return;throw e}};
  const koy=(yol,icerik,sha)=>ziste(zyolu(yol),{method:'PUT',body:JSON.stringify({message:'Dosya Sorumlusu: '+yol,content:icerik,sha})});
  let is=null,son=null;
  sec.onchange=async()=>{const x=sec.files[0];onay.hidden=true;is=null;if(!x)return;bilgi.textContent='Bakılıyor…';
@@ -4777,6 +4780,7 @@ const zyaz_=m=>{const d=zc.querySelector('#zdur');if(d)d.textContent=m};
 async function zdizin(p){
  try{const l=await(await ziste(zyolu(p))).json(),k=zc.querySelector('#zic');if(!k)return;zyol=p;zacik=null;
   k.innerHTML=`<div class="k"><p>/${esc(p)}</p>${p?`<button data-dizin="${encodeURIComponent(p.split('/').slice(0,-1).join('/'))}">Üst klasör</button>`:''}${l.map(f=>`<button data-${f.type==='dir'?'dizin':'dosya'}="${encodeURIComponent(f.path)}">${f.type==='dir'?'Klasör: ':''}${esc(f.name)}</button>`).join('')}</div><div class="k"><button id="zyeni">Yeni dosya</button></div>`;
+  const kap=document.createElement('div');kap.className='k';kap.innerHTML='<h3>Dosya seç, yerini Core bulsun</h3>';k.append(kap);window.zbDosya(kap);
  }catch(e){zyaz_('Okunamadı: '+e.message)}
 }
 async function zac_(p){
