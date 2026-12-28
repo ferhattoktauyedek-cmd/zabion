@@ -68,12 +68,13 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     const puan = (g.oncelik || 2) * 20 + Math.min(g.erteleme || 0, 5) * 4 +
       (son ? 100 / (Math.max(pay, 0) / 120 + 1) : 0) + (g.tip === 'gunluk' ? 10 : 0);
     const gunAdet = son ? gunler.filter(d => d.t < son && d.bos().length).length + Math.max(0, Math.floor((son - bugun) / 864e5) - gunSayisi) : 1;
-    const tavan = son && g.tip === 'tek' ? Math.max(120, Math.ceil(kalan / Math.max(1, gunAdet))) : 1e9;
+    const tavan = son && g.tip === 'tek' ? Math.ceil(kalan / Math.max(1, gunAdet) / 10) * 10 : 1e9;
     return { ...g, son, kalan, puan, tavan, gunluk_dk: {} };
   }).sort((a, b) => b.puan - a.puan || b.sure - a.sure || String(a.id).localeCompare(String(b.id)));
 
   // 3) Yerleştir. Uzun işler 50 dakikalık parçalara bölünür.
-  const yerlestir = (d, sinirli) => {
+  const AZAMI = rutin.azami || 240, calisma = {};
+  const yerlestir = (d, ek) => {
     const koy = g => {
       const gunluk = g.tip === 'gunluk';
       const gun = d.t.toLocaleDateString('sv');
@@ -82,26 +83,30 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       if (kalan <= 0) return false;
       let parca = g.tip === 'haftalik' ? Math.min(g.sure, kalan)
         : kalan > 90 ? 50 : kalan;
-      if (sinirli && g.tavan < 1e9) {
-        const hak = g.tavan - (g.gunluk_dk[gun] || 0);
-        if (hak < Math.min(20, kalan)) return false;
+      if (g.son && g.tip === 'tek') {
+        const hak = Math.min(Math.max(50, g.tavan) + ek - (g.gunluk_dk[gun] || 0), AZAMI - (calisma[gun] || 0));
+        if (hak < Math.min(30, kalan)) return false;
         parca = Math.min(parca, hak);
       }
+      // 30 dakikadan kısa artık bırakma
+      if (parca < kalan && kalan - parca < 30) parca = kalan <= parca + 29 && !(g.son && g.tip === 'tek') ? kalan : Math.max(30, kalan - 30);
       const h = g.hazirlik || 0;
+      const cb = dk(rutin.calBas || '09:00'), cs = dk(rutin.calSon || '22:00');
       if (parca + h > d.kota) return false;
       if (g.tip === 'haftalik' && d.bloklar.some(x => x.id === g.id)) return false;
       const sinir = g.son && g.son > simdi ? (g.son - d.t) / 60000 : 1e9;
       // Yüksek öncelikli iş önce verimli saate denenir
-      let b = rutin.verimli && g.oncelik === 3 ? yer(d.bos(), parca + h, rutin.verimli[0], Math.min(sinir, rutin.verimli[1])) : null;
-      b ??= yer(d.bos(), parca + h, 0, sinir);
+      let b = rutin.verimli && g.oncelik === 3 ? yer(d.bos(), parca + h, Math.max(cb, rutin.verimli[0]), Math.min(sinir, cs, rutin.verimli[1])) : null;
+      b ??= yer(d.bos(), parca + h, cb, Math.min(sinir, cs));
       if (b === null) return false;
       d.ekle(g.ad, b + h, b + h + parca, 'gorev', { id: g.id, hazirlik: h });
       d.kota -= parca + h;
       g.gunluk_dk[gun] = (g.gunluk_dk[gun] || 0) + parca;
+      if (g.son && g.tip === 'tek') calisma[gun] = (calisma[gun] || 0) + parca;
       if (gunluk) g.gunKalan -= parca; else g.kalan -= parca;
       return true;
     };
-    if (!sinirli) { while (isler.filter(g => g.son && g.tip === 'tek').map(koy).includes(true)); return; }
+    if (ek) { while (isler.filter(g => g.son && g.tip === 'tek').map(koy).includes(true)); return; }
     isler.forEach(g => { if (g.tip === 'gunluk') g.gunKalan = g.sure - (g.gunYapilan?.tarih === d.t.toLocaleDateString('sv') ? g.gunYapilan.dk : 0) });
     // Önce her işe bir parça, sonra günlük ve sıkışan işlere devam
     isler.forEach(koy);
@@ -111,13 +116,12 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       for (const g of isler) if ((g.tip === 'gunluk' || g.son) && koy(g)) ilerledi = true;
     }
   };
-  gunler.forEach(d => yerlestir(d, true));
-  gunler.forEach(d => yerlestir(d, false));
+  for (let ek = 0; ek <= AZAMI; ek += 30) gunler.forEach(d => yerlestir(d, ek));
 
   // 4) Yetişmeyenleri söyle
   const ufuk = new Date(bugun); ufuk.setDate(ufuk.getDate() + gunSayisi);
   for (const g of isler)
-    if (g.tip !== 'gunluk' && g.kalan > 0 && (!g.son || g.son < ufuk))
+    if (g.tip !== 'gunluk' && g.kalan > 0 && (!g.son || g.kalan > Math.max(0, Math.floor((g.son - ufuk) / 864e5)) * AZAMI))
       uyarilar.push(`${g.ad}: ${g.kalan} dakikası ${g.son && g.son > simdi ? 'teslime yetişmiyor' : 'bu haftaya sığmadı'}.`);
 
   return {
