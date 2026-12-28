@@ -1,0 +1,39 @@
+name: Planlayici APK
+on:
+  push:
+    paths: ['android/**', 'planlayici/**', '.github/workflows/apk.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: apk
+  cancel-in-progress: true
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: planlayici-imza-v1
+      - name: Imza anahtari
+        run: |
+          mkdir -p ~/.android
+          [ -f ~/.android/debug.keystore ] || keytool -genkeypair -keystore ~/.android/debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+      - name: Panel dosyalarini uygulamaya koy
+        run: |
+          mkdir -p android/app/src/main/assets/planlayici
+          cp planlayici/panel.html planlayici/*.js android/app/src/main/assets/planlayici/
+      - name: Derle
+        run: gradle -p android assembleDebug -PsurumNo=${{ github.run_number }} -Psahip=${{ github.repository_owner }}
+      - name: Yayinla
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk planlayici.apk
+          gh release view apk >/dev/null 2>&1 || gh release create apk -t "Planlayici APK" -n "En son surum"
+          gh release upload apk planlayici.apk --clobber
