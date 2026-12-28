@@ -1826,7 +1826,7 @@ function obsidian(){
  const BOL=[['genel','Genel bakış','M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'],['gorsel','Görseller','M3 5h18v14H3zM3 16l5-5 5 5 3-3 5 5'],['guncelle','Güncelleme','M12 16V4M7 9l5-5 5 5M4 20h16'],['sema','Şemalar','M4 4h6v6H4zM14 14h6v6h-6zM10 7h7v7'],['model','3B modeller','M12 3l9 5v8l-9 5-9-5V8zM3 8l9 5 9-5M12 13v8'],['anahtar','Anahtarlar','M14 10a5 5 0 1 0-4 4l1-1h2v-2h2zM7 8h.1'],['yedek','Yedek ve güvenlik','M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6z']];
  d.innerHTML=`<nav><button data-daralt aria-label="Menüyü daralt">☰ <span>Obsidian Control</span></button>${BOL.map(([k,a,p])=>`<button data-b="${k}" aria-label="${a}"><svg viewBox="0 0 24 24"><path d="${p}"/></svg><span>${a}</span></button>`).join('')}</nav>
  <header><div><h1></h1><small data-durum>GitHub bağlantısı sınanıyor…</small></div><div><button class="duzen" data-duzen></button><button data-kapat>Siteye dön</button></div></header><main></main><output aria-live="polite"></output>`;
- document.body.append(d);d.showModal();d.onclose=()=>d.remove();
+ const yer=document.querySelector('#zcore:not([hidden]) main');if(!yer)return window.zbCore?.();yer.replaceChildren(d);d.show();d.onclose=()=>{d.remove();window.zbCore()};
  const dz=d.querySelector('[data-duzen]'),dzYaz=()=>{const a=!!ls('duzen');dz.textContent=a?'Düzenleme açık':'Düzenleme kapalı';dz.setAttribute('aria-pressed',a)};dzYaz();
   dz.onclick=()=>{set('duzen',ls('duzen')?'':'1');dzYaz();M.querySelectorAll('.gun').forEach(x=>x.remove());M.querySelectorAll('[data-s]').forEach(x=>delete x.dataset.s);route()};
   const q=s=>d.querySelector(s),ana=q('main'),say=t=>q('output').textContent=t;let no=0;
@@ -3378,6 +3378,7 @@ function zbKatlar(eski){
     yap('div',{textContent:'● '+(ad==='Kalite Kontrol'?'Sorunlu işler':'Gelen işler')+' (çalışıyor)'},d).style.padding='6px 0 0';
     const kap=yap('div',{},d),ciz=()=>{if(!kap.isConnected)return document.removeEventListener('zb-is',ciz);window.zbSorunlu(kap,ad==='Görsel'?'g':ad==='3B Model'?'m':ad==='Bilim Editörü'?'b':'')};
     document.addEventListener('zb-is',ciz);d.addEventListener('toggle',()=>d.open&&ciz())}
+   if(ad==='Görsel')window.zbEksikGorsel?.(d,(t,m,p)=>{const e=document.createElement(t);if(m)e.textContent=m;if(t==='button'){e.type='button';e.style.margin='4px 6px 4px 0'}p.append(e);return e});
    if(ad==='Genel Müdür'){
     yap('div',{textContent:'● '+parca.join(', ')+' (çalışıyor)'},d).style.padding='6px 0 0';
     const kap=yap('div',{},d),ciz=()=>{if(!kap.isConnected)return document.removeEventListener('zb-is',ciz);window.zbMudur(kap)};
@@ -4272,7 +4273,7 @@ document.head.append(zs);
 const al_=k=>localStorage.getItem(k)||'';
 let zsek=al_('zb-core-bas')||'genel',zac=false;
 const zyetki=()=>!!(al_('ghok')&&al_('ght'));
-const zcekmece=[['Genel',['genel','denetim']],['İçerik',['@gorsel','@sema','@model','!duzen']],['Yayın ve dosyalar',['@guncelle','dosya','gorev']],['Ayarlar',['baglanti','ayar','@sirket']]];
+const zcekmece=[['Genel',['genel','denetim']],['İçerik',['@gorsel','@sema','@model','!duzen']],['Yayın ve dosyalar',['@guncelle','yayin','dosya','gorev']],['Ayarlar',['baglanti','ayar','@sirket']]];
 const zad={gorsel:'Görseller',sema:'Şemalar',model:'3B modeller',guncelle:'Güncelle ve yedekle',sirket:'Şirket'};
 const zdugme=i=>i==='!duzen'?`<button data-duzenle aria-pressed="${!!al_('duzen')}">Düzenleme: ${al_('duzen')?'açık':'kapalı'}</button>`:i[0]==='@'?`<button data-arac="${i.slice(1)}">${zad[i.slice(1)]}</button>`:`<button data-z="${i}" aria-pressed="${zsek===i}">${zmenu.find(m=>m[0]===i)[1]}</button>`;
 let zacik_=new Set(['Genel']);
@@ -4324,7 +4325,7 @@ window.zbGorselEkle=(d,ad,yap)=>{
  const goster=()=>{const o=JSON.parse(al_('zb-oneri')||'{}')[is];if(!o)return;bul.hidden=true;
   const i=yap('img','',kap);i.src=o.u;i.alt=ad;i.style.cssText='display:block;max-width:220px;border-radius:8px';
   const a=yap('a',o.l+' · '+o.y,kap);a.href=o.s;a.target='_blank';a.rel='noopener';a.style.display='block';
-  const yayin=yap('button','Onayla ve yayımla',kap),ret=yap('button','Reddet',kap);
+  const yayin=yap('button','Onayla ve yayımla',kap),ret=yap('button','Geç',kap);
   const sil=()=>{const x=JSON.parse(al_('zb-oneri')||'{}');delete x[is];localStorage.setItem('zb-oneri',JSON.stringify(x));i.remove();a.remove();yayin.remove();ret.remove();bul.hidden=false};
   ret.onclick=()=>{const e=JSON.parse(al_('zb-elenen')||'{}');(e[is]||=[]).push(o.u);localStorage.setItem('zb-elenen',JSON.stringify(e));sil();durum.textContent='Reddedildi.'};
   yayin.onclick=async()=>{yayin.disabled=ret.disabled=true;durum.textContent='Yayımlanıyor…';
@@ -4684,10 +4685,17 @@ window.zbDosya=d=>{
 window.zbBolum=k=>{zsek=k;window.zbCore();core()};
 window.zbCore=()=>{zac=true;if(location.hash==='#core')core();else location.hash='core'};
 const zvar=(k,t)=>(YUVA[k.tur]||[]).some(x=>x.startsWith(t+':'));
+window.zbEksikGorsel=(d,yap)=>{
+ const l=zsay('ana').eksik,kap=yap('div','',d);let n=0;
+ yap('p',l.length+' konunun görseli eksik.',kap);
+ const b=yap('button','5 öneri hazırla',kap),yer=yap('div','',kap);
+ b.onclick=async()=>{b.disabled=true;for(const k of l.slice(n,n+=5)){const c=yap('div','',yer);c.style.cssText='border-top:1px solid #30414C;padding:8px 0';yap('b',k.ad,c);window.zbGorselEkle(c,k.ad,yap);const o=[...c.querySelectorAll('button')].find(x=>x.textContent==='Görsel öner');if(o&&!o.parentElement.hidden&&!o.hidden)await o.onclick()}
+  b.textContent='Sonraki 5';b.disabled=n>=l.length};
+};
 const zsay=t=>{const h=L.filter(k=>zvar(k,t));return{h,eksik:h.filter(k=>!dolu(k,t))}};
 const zkart=(a,x)=>`<div class="k">${a}<b>${x.h.length-x.eksik.length} / ${x.h.length}</b><progress max="${x.h.length}" value="${x.h.length-x.eksik.length}"></progress></div>`;
 const zliste=(a,x)=>`<details class="k"><summary>${a}: ${x.eksik.length}</summary>${x.eksik.map(k=>`<a style="display:block;color:#93c5fd;padding:6px 0" href="#kayit/${k.id}">${esc(k.ad)} <small>(${esc(k.bad)})</small></a>`).join('')}</details>`;
-const zmenu=[['genel','Genel Bakış'],['denetim','Denetim'],['dosya','Dosyalar'],['gorev','Görevler'],['baglanti','Bağlantılar'],['ayar','Ayarlar']];
+const zmenu=[['genel','Genel Bakış'],['denetim','Denetim'],['dosya','Dosyalar'],['gorev','Görevler'],['yayin','Yayınla ve geri dön'],['baglanti','Bağlantılar'],['ayar','Ayarlar']];
 const zanahtar=(k,a)=>`<div class="k"><h3>${a} anahtarı</h3><p><small>${al_(k)?'Kayıtlı':'Kayıtlı değil'}. Yalnızca bu cihazda saklanır.</small></p><input type="password" id="z_${k}" autocomplete="off" placeholder="Yeni anahtar"><button data-kaydet="${k}">Kaydet</button></div>`;
 function core(){
  zc.hidden=location.hash!=='#core'||!(zyetki()||zac);if(zc.hidden)return;
@@ -4797,6 +4805,7 @@ zc.addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.arac
  try{if(!window.zbObsidian)throw Error('yönetim merkezi yüklenmedi');document.getElementById('oc')||window.zbObsidian();const o=document.getElementById('oc');o.classList.add('tek');setTimeout(()=>(k==='sirket'?o.querySelector('#zsb'):o.querySelector(`[data-b="${k}"]`))?.click());const g=document.querySelector('#oc [data-kapat]');if(g)g.textContent='Core’a dön'}
  catch(x){const p=zc.querySelector('#zarac');if(p)p.textContent='Açılamadı: '+x.message}});
 zc.addEventListener('toggle',e=>{const d=e.target.dataset?.c;if(d)zacik_[e.target.open?'add':'delete'](d)},true);
+zs.textContent+=`#zcore#zcore #oc#oc[open]{position:static;width:100%;height:auto;max-width:none;max-height:none;margin:0;border:0;padding:0}#zcore#zcore #oc#oc [data-kapat]{display:none}`;
 zs.textContent+=`${Z} .n{display:block}${Z} .n summary{padding:12px 4px;cursor:pointer;font-weight:600}${Z} .n details button{margin:0 0 6px!important}
 #oc.tek nav,#oc.tek [data-duzen]{display:none}#oc#oc.tek[open]{grid-template:auto 1fr auto/minmax(0,1fr)}#oc#oc.tek header{grid-row:1}#oc#oc.tek main{grid-row:2}#oc#oc.tek output{grid-column:1;grid-row:3}`;
 zc.addEventListener('click',e=>{if(!e.target.closest('[data-duzenle]')||!zyetki())return;localStorage.setItem('duzen',al_('duzen')?'':'1');core()});
