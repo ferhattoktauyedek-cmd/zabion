@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 28.12.2026 23:45:30 · güncellendi: index.html · 28.12.2026: Bildirimde iki kez titreşim ve üstteki fazla başlığın kaldırılması eklendi (APK dosyaları yeniden kurulacak). Yeni arayüz taslağı onay bekliyor.
 - 28.12.2026 23:31:07 · güncellendi: index.html · 28.12.2026: "Planlayıcıyı kur / güncelle" düğmesi ve eski paketi kaldırıldı. Planlayıcıda kalan: testler ve gerçek kullanımda deneme (yeni APK telefonda denenecek).
 - 28.12.2026 23:30:35 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 28.12.2026 23:18:59 · güncellendi: index.html · 28.12.2026: Logo ve bildirim metni kullanıcının gönderdiği tasarıma göre yenilendi, uygulama adı "Zabion" oldu (APK dosyaları yeniden kurulacak, henüz denenmedi).
