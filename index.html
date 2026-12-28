@@ -1819,6 +1819,7 @@ async function yayinla({icerik,sha}){if(!sha){const r=await gh('/git/blobs',{met
  const yeni=sha;if(yeni===eski.sha)throw Error('Bu sürüm zaten yayında.');
  const yedek='yedek/index-'+new Date().toISOString().slice(0,19).replace(/:/g,'-')+'.html',fazla=tum.filter(f=>/^yedek\/index-.*\.html$/.test(f.path)&&f.sha!==yeni).map(f=>f.path).sort().slice(0,-9);
  const t=await post('/git/trees',{base_tree:agac,tree:[{path:'index.html',mode:'100644',type:'blob',sha:yeni},{path:yedek,mode:'100644',type:'blob',sha:eski.sha},...fazla.map(path=>({path,mode:'100644',type:'blob',sha:null}))]}),c=await post('/git/commits',{message:'Site güncellendi',tree:t.sha,parents:[bas]});await post('/git/refs/heads/'+dal,{sha:c.sha},'PATCH');return}catch(e){if(e.kod!==422||deneme>=4)throw e;await new Promise(t=>setTimeout(t,2000*deneme))}}
+window.zbObsidian=()=>obsidian();
 function obsidian(){
  if(!(ls('ghok')&&ls('ght')))return cekmece();
  const d=document.createElement('dialog');d.id='oc';
@@ -4301,7 +4302,7 @@ zc.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||
 });
 // Eski yönetim merkezinin sekmelerini Core'dan açar (pencere kapanınca Core'a dönülür)
 zc.addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.arac;if(!k||!yetki())return;
- try{document.getElementById('oc')||obsidian();document.querySelector(`#oc [data-b="${k}"]`)?.click()}
+ try{if(!window.zbObsidian)throw Error('yönetim merkezi yüklenmedi');document.getElementById('oc')||window.zbObsidian();document.querySelector(`#oc [data-b="${k}"]`)?.click()}
  catch(x){zyaz_('Açılamadı: '+x.message)}});
 // Gizli giriş: sol üst köşeye basılı tut
 addEventListener('contextmenu',e=>{if(e.clientX<90&&e.clientY<90){e.preventDefault();zac=true;location.hash='core';core()}},true);
