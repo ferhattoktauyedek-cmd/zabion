@@ -1,13 +1,14 @@
 <!doctype html>
 <!-- zb-yol: planlayici/panel.html -->
 <!-- zb-ne: Planlayıcı ekranı -->
-<!-- zb-degisiklik: ZABİON adı ve yeni koyu turkuaz arayüz, Şimdi kartı eklendi. -->
+<!-- zb-degisiklik: Belge okumada ders kodu gösteriliyor, onay kutuları satır başında, PFE dersleri işaretsiz geliyor. -->
 <html lang="tr" translate="no"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ZABİON</title>
 <style>:root{color-scheme:light dark;--c:#8883;--v:#2b8fa8}body{font:16px/1.4 system-ui;max-width:640px;margin:auto;padding:12px 12px 80px}h1{font-size:1.4rem;margin:4px 0}h2{font-size:1.05rem;margin:18px 0 6px}
 input,select,textarea,button{font:inherit;padding:10px;margin:3px 0;max-width:100%;border-radius:10px;border:1px solid #8886}input,textarea{box-sizing:border-box;width:100%}textarea{height:90px}button{margin-right:6px;cursor:pointer}#anla{background:var(--v);color:#fff}
 ul{list-style:none;padding:0}li,#yaklasan p,#uyari p,details{background:var(--c);border-radius:12px;padding:10px 12px;margin:8px 0}li{border-left:4px solid #888}li.gorev{border-color:var(--v)}li.sabit{border-color:#c98a2b}li.rutin{border-color:#5a9e6f}li.arge{border-color:#8a6fd1}#ay{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}#ay button{margin:0;padding:8px 0}#ay button.dolu{background:var(--v);color:#fff}li button{padding:5px 12px}#uyari p{border-left:4px solid #d9534f}summary{font-weight:600}meter{width:100%}#durum,small{opacity:.7;font-size:.85rem}
 nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:Canvas;border-top:1px solid #8886;padding:6px}nav button{flex:1;margin:0 3px;border:0;background:none}nav button[aria-current]{background:var(--v);color:#fff}[hidden]{display:none}
+#onizleme input[type=checkbox]{width:auto;margin:0 8px 0 0}#onizleme label{margin:8px 0}
 :root{color-scheme:dark;--c:#0D2427;--v:#62EBD3;--y:#1B3B3D;--s:#8FB3B0}body{background:#06161A;color:#EAF7F5;font-family:Manrope,system-ui,sans-serif;padding:20px 18px 110px}
 h1{font-size:1.8rem;font-weight:800;margin:0}#tarih{color:var(--s);font-size:.85rem;margin:0}h2{font-size:1rem;margin:22px 0 8px}
 input,select,textarea,button{background:var(--c);color:#EAF7F5;border:1px solid var(--y);border-radius:14px}button{font-weight:600;min-height:44px}#anla,#yenile,#rutinKaydet,#ekle,#anahtarKaydet{background:var(--v);color:#04181B;border:0}
@@ -225,9 +226,9 @@ async function belgeOku(){
   for(const x of liste){const ad=String(x.ad||'').slice(0,80).trim();let son=x.son,not='';
    if(x.tur==='sinav'&&S.test(x.bas)&&!S.test(son)){const d=Math.min(1439,+x.bas.slice(0,2)*60+ +x.bas.slice(3)+90);son=String(d/60|0).padStart(2,'0')+':'+String(d%60).padStart(2,'0');not=' (bitiş yazmıyor, 90 dk sayıldı)'}
    const ders=x.tur==='ders'&&Number.isInteger(x.gun)&&x.gun>=0&&x.gun<7,sinav=x.tur==='sinav'&&/^\d{4}-\d\d-\d\d$/.test(x.tarih)&&x.tarih>=gunu();
-   const satirM=`${ad||'Adsız'}: ${ders?['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'][x.gun]:x.tarih||'tarih yok'} ${x.bas||'saat yok'}-${son||''}${not}`;
+   const satirM=`${x.kod?x.kod+' ':''}${ad||'Adsız'}: ${ders?['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'][x.gun]:x.tarih||'tarih yok'} ${x.bas||'saat yok'}-${son||''}${not}`;
    if(!ad||!(ders||sinav)||!S.test(x.bas)||!S.test(son)||son<=x.bas){el('p','✗ Eklenmeyecek (eksik ya da geçmiş) '+satirM,o);continue}
-   const l=el('label','',o),k=document.createElement('input');k.type='checkbox';k.checked=true;l.append(k,' '+satirM);l.style.display='block';secili.push([k,{ders,ad,gun:x.gun,tarih:x.tarih,bas:x.bas,son}])}
+   const l=el('label','',o),k=document.createElement('input');k.type='checkbox';k.checked=!/^PFE/i.test(x.kod||'');l.append(k,' '+satirM);l.style.display='block';secili.push([k,{ders,ad,gun:x.gun,tarih:x.tarih,bas:x.bas,son}])}
   if(!secili.length){el('p','Eklenecek ders ya da sınav bulunamadı. Dosyayı ya da sınıf notunu kontrol et.',o);return}
   el('button','İşaretlileri plana ekle',o).onclick=async ev=>{
    ev.target.disabled=true;const sureler=await Promise.all(secili.map(([k,x])=>k.checked&&!x.ders?yzSure(x.ad,V.belgeNotu):0));
