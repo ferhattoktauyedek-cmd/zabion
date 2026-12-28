@@ -4347,6 +4347,13 @@ window.zbMudur=async kap=>{
  bolum('Reddedilenler',ret,[['Geri al',x=>ver(x)]]);
  bolum('3 denemede çözülemeyenler',takilan,[['Sayacı sıfırla',x=>{const o=oku('zb-deneme');delete o[x.is];yaz('zb-deneme',o);gunluk('Sayaç sıfırlandı: '+x.ad);document.dispatchEvent(new Event('zb-is'))}]]);
  const g=yap('details','',kap);yap('summary','İşlem günlüğü',g);for(const m of [].concat(oku('zb-islem')).filter(m=>typeof m==='string'))yap('p',m,g);
+ // Eksikler: Core > Denetim'deki liste, sorumlusuyla birlikte
+ yap('b','Eksikler',kap).style.cssText='display:block;margin-top:14px';
+ for(const[ad,tur,kim]of[['Görseli eksik','ana','Görsel'],['3B modeli eksik','3b','3B Model'],['Şeması eksik','sema','Görsel']]){
+  const x=zsay(tur),d=yap('details','',kap);d.style.cssText='border-top:1px solid #30414C;padding:8px 0';
+  yap('summary',`${ad}: ${x.eksik.length} · sorumlu: ${kim}`,d);
+  for(const k of x.eksik){const a=yap('a',`${k.ad} (${k.bad})`,d);a.href='#kayit/'+k.id;a.style.cssText='display:block;color:#93c5fd;padding:6px 0';a.onclick=()=>document.getElementById('oc')?.close()}}
+ yap('small','Sayılar bu cihazın gördüğü kayıtlara göredir.',kap);
 };
 // Tasarımcı: açık sayfada taşma, küçük düğme, renk karşıtlığı, tekrar denetimi (yalnızca okur)
 window.zbTasarim=async yaz=>{
