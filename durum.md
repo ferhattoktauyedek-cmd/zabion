@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 28.12.2026 22:36:39 · güncellendi: index.html · 28.12.2026: Devam kuralı, zb-degisiklik satırı ve planlayıcı paketinin günlüğe yazılması eklendi. Tarayıcıda henüz denenmedi.
 - 28.12.2026 22:25:55 · güncellendi: planlayici/kural.js
 - 28.12.2026 22:25:12 · güncellendi: planlayici/motor.js
 - 28.12.2026 22:24:50 · güncellendi: planlayici/yz.js
