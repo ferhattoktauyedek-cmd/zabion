@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- zb-yol: planlayici/panel.html -->
 <!-- zb-ne: Planlayıcı ekranı -->
-<!-- zb-degisiklik: 05:00 yapay zekâ incelemesi; öneriler tek tek seçilerek uygulanıyor. -->
+<!-- zb-degisiklik: Koç önerisi kaydediliyor; bildirimden açınca görünüyor. -->
 <html lang="tr" translate="no"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ZABİON</title>
 <style>:root{color-scheme:light dark;--c:#8883;--v:#2b8fa8}body{font:16px/1.4 system-ui;max-width:640px;margin:auto;padding:12px 12px 80px}h1{font-size:1.4rem;margin:4px 0}h2{font-size:1.05rem;margin:18px 0 6px}
@@ -281,16 +281,19 @@ function goster(y,bitti=()=>{}){
  return{L,m}}
 async function sor(istek){
  const k=$('kocKart');if(!hazir||kocta)return;kocta=true;k.textContent=istek?'Tamam, bakıyorum…':'Planını inceliyorum…';
- try{const{L,m}=goster(await yzAkil(istek,durumu()));
+ try{const y=await yzAkil(istek,durumu());koy('pl-oneri',JSON.stringify(y));const{L,m}=goster(y,oneriSil);
   if(istek||L.length)window.ZB?.bildir?.('Zabion: önerin hazır',m)}
  catch(e){k.textContent='Yapılamadı: '+e.message;if(istek)$('istek').value=istek}
  kocta=false}
+// Koçun son önerisi, sen karar verene kadar saklanır
+const oneriSil=()=>localStorage.removeItem('pl-oneri');
+function oneriGoster(){const t=al('pl-oneri');if(t&&hazir)try{goster(JSON.parse(t),oneriSil)}catch(e){oneriSil()}}
 // 05:00 incelemesi: soruyu ve anahtarları uygulamaya bırakır
 const SABAH='Sabah incelemesi: önümüzdeki günlerin takvimini gözden geçir. Çakışma, yetişmeyecek iş, tekrar kayıt ya da dengesiz gün varsa düzeltme öner; iyileştirme önerilerini de ekle. En çok 5 değişiklik. Gerek yoksa liste boş kalsın.';
 function sabahBirak(){if(!window.ZB?.sabahKaydet||!hazir)return;const dur=al('zb-dur'),a=k=>dur?'':(al(k)||'').replace(/^"|"$/g,'').trim();
  ZB.sabahKaydet(JSON.stringify({soru:yzSoru(SABAH,durumu(8)),gmn:a('pl-gmn'),groq:a('zb-groq')}))}
 window.zbSabah=()=>{if(!window.ZB?.sabahOku||!hazir||kocta)return false;const t=ZB.sabahOku();if(!t)return false;
- try{goster(JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1)),()=>ZB.sabahSil());return true}catch(e){ZB.sabahSil();return false}};
+ try{goster(JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1)),()=>ZB.sabahSil());oneriSil();return true}catch(e){ZB.sabahSil();return false}};
 const gonder=()=>{const t=$('istek').value.trim();if(kocta)return;$('istek').value='';sor(t)};
 $('gonder').onclick=gonder;$('istek').onkeydown=e=>{if(e.key==='Enter')gonder()};
 window.zbSes=t=>{$('istek').value=t;gonder()};
@@ -336,7 +339,7 @@ if(window.ZB){$('anahtarlar').hidden=false;$('anahtarlar').open=!al('ght');
  $('anahtarKaydet').onclick=()=>{['ght','pl-gmn','zb-groq'].forEach(k=>{const v=$('k-'+k).value.trim();if(v)koy(k,v)});location.reload()};
  if(!al('ght'))sekme('ayar')}
 // Günde bir kez, açılışta kendiliğinden öneri getirir
-yukle().then(()=>{ciz();if(zbSabah())koy('pl-koc',gunu());if(hazir&&al('pl-koc')!==gunu()&&(localStorage.getItem('pl-gmn')||localStorage.getItem('zb-groq'))){koy('pl-koc',gunu());sor('')}});
+yukle().then(()=>{ciz();if(zbSabah())koy('pl-koc',gunu());else oneriGoster();if(hazir&&al('pl-koc')!==gunu()&&(localStorage.getItem('pl-gmn')||localStorage.getItem('zb-groq'))){koy('pl-koc',gunu());sor('')}});
 addEventListener('online',()=>{if(al('pl-bekliyor'))yukle().then(ciz)});
 </script>
 </html>
