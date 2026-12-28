@@ -4178,39 +4178,39 @@ repoReady.then(()=>{if(!el.hidden)show()});
 show();
 // Zabion Core: yönetim merkezi (#core)
 const zc=document.createElement('section');zc.id='zcore';zc.hidden=true;document.body.append(zc);
-const zs=document.createElement('style');zs.textContent=`
-#zcore{position:fixed;inset:0;z-index:2147483000;overflow:auto;background:radial-gradient(circle at 80% 0,#12418a,#040d24 50%,#020817);color:#e8f4ff;display:grid;grid-template-columns:210px minmax(0,1fr);align-content:start}#zcore[hidden]{display:none}
-#zcore .n{padding:14px;display:flex;flex-direction:column;gap:8px}#zcore .n b{font-size:1.5em;color:#5ee7ff}
-#zcore#zcore#zcore button,#zcore#zcore#zcore .n a{font:inherit!important;color:#e8f4ff!important;background:#081c45!important;border:1px solid #1f6fc0!important;border-radius:12px!important;padding:11px!important;margin:0!important;text-align:left;text-decoration:none}
-#zcore#zcore#zcore button[aria-pressed=true]{background:linear-gradient(90deg,#0d5ea8,#123a80)!important;border-color:#5ee7ff!important;box-shadow:0 0 16px #38bdf899!important}
-#zcore main{padding:12px;min-width:0;margin:0;width:auto;max-width:none}
-#zcore .k{border:1px solid #2487d8;border-radius:16px;padding:14px;margin-bottom:12px;background:linear-gradient(150deg,#0b2354ee,#06122eee);box-shadow:0 0 18px #1d7fe044,inset 0 0 30px #38bdf81a}
-#zcore h2,#zcore h3{margin:0 0 8px}#zcore .h{display:flex;gap:12px;align-items:center}#zcore .h i{font-style:normal;font-size:3em;color:#5ee7ff;text-shadow:0 0 18px #38bdf8}
-#zcore .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#zcore .g b{display:block;font-size:1.7em;color:#5ee7ff}
-#zcore .e button{display:block;width:100%;margin-bottom:8px!important}
-#zcore progress{appearance:none;width:100%;height:8px;border:0;border-radius:8px;overflow:hidden;background:#14305f}#zcore progress::-webkit-progress-bar{background:#14305f}#zcore progress::-webkit-progress-value{background:linear-gradient(90deg,#38bdf8,#8b6cff)}#zcore progress::-moz-progress-bar{background:#8b6cff}
-#zcore input{width:100%;box-sizing:border-box;margin:0 0 8px;padding:10px;background:#020916;color:#e8f4ff;border:1px solid #1f6fc0;border-radius:10px}
-#zcore textarea{width:100%;box-sizing:border-box;height:30vh;background:#020916;color:#e8f4ff;border:1px solid #1f6fc0;border-radius:12px}
-@media(max-width:700px){#zcore{grid-template-columns:minmax(0,1fr)}#zcore .n{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#zcore .n b,#zcore#zcore#zcore .n a{grid-column:1/-1}#zcore .n button{text-align:center;font-size:.85em!important;padding:8px 4px!important}}`;
+const zs=document.createElement('style');const Z='#zcore#zcore';
+zs.textContent=`Z{position:fixed;inset:0;z-index:2147483000;overflow:auto;background:#0a1222;color:#e6edf7;display:grid;grid-template-columns:220px minmax(0,1fr);align-content:start;line-height:1.5}Z[hidden]{display:none}Z.buyuk{font-size:1.15em}
+Z .n{display:flex;flex-direction:column;gap:4px;padding:16px;border-right:1px solid #1e2c47}Z .n b{font-size:1.25em;letter-spacing:.04em;margin-bottom:8px}
+Z button,Z .d{font:inherit!important;display:block;box-sizing:border-box;color:#e6edf7!important;background:#152443!important;border:1px solid #2a3f66!important;border-radius:8px!important;box-shadow:none!important;padding:10px 12px!important;margin:0 0 8px!important;text-align:left;text-decoration:none;width:100%}
+Z .n button,Z .n .d{margin:0!important}Z .n button{background:transparent!important;border-color:transparent!important}Z .n button[aria-pressed=true]{background:#1b3560!important;border-color:#3b82f6!important}
+Z main{padding:16px;margin:0;width:auto;max-width:760px;min-width:0}Z h2,Z h3{margin:0 0 10px;font-family:inherit}Z .k{background:#101b31;border:1px solid #1e2c47;border-radius:10px;padding:16px;margin-bottom:12px}
+Z .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}Z .g b{display:block;font-size:1.6em}Z small{color:#93a4c0}
+Z progress{width:100%;height:6px;accent-color:#3b82f6}Z input[type=password],Z select,Z textarea{width:100%;box-sizing:border-box;margin:0 0 8px;padding:10px;background:#070e1c;color:#e6edf7;border:1px solid #2a3f66;border-radius:8px}Z textarea{height:30vh}
+@media(max-width:700px){Z{grid-template-columns:minmax(0,1fr)}Z .n{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-right:0;border-bottom:1px solid #1e2c47}Z .n b,Z .n .d{grid-column:1/-1}}`.replace(/Z(?=[ {\[.])/g,Z);
 document.head.append(zs);
-let zsek='genel',zac=false;
+const al_=k=>localStorage.getItem(k)||'';
+let zsek=al_('zb-core-bas')||'genel',zac=false;
 const zvar=(k,t)=>(YUVA[k.tur]||[]).some(x=>x.startsWith(t+':'));
 const zsay=t=>{const h=L.filter(k=>zvar(k,t));return{h,eksik:h.filter(k=>!dolu(k,t))}};
 const zkart=(a,x)=>`<div class="k">${a}<b>${x.h.length-x.eksik.length} / ${x.h.length}</b><progress max="${x.h.length}" value="${x.h.length-x.eksik.length}"></progress></div>`;
-const zliste=(a,x)=>`<details class="k"><summary>${a}: ${x.eksik.length}</summary>${x.eksik.map(k=>`<a style="display:block;color:#9fd8ff;padding:6px 0" href="#kayit/${k.id}">${esc(k.ad)} <small>(${esc(k.bad)})</small></a>`).join('')}</details>`;
+const zliste=(a,x)=>`<details class="k"><summary>${a}: ${x.eksik.length}</summary>${x.eksik.map(k=>`<a style="display:block;color:#93c5fd;padding:6px 0" href="#kayit/${k.id}">${esc(k.ad)} <small>(${esc(k.bad)})</small></a>`).join('')}</details>`;
+const zmenu=[['genel','Genel Bakış'],['denetim','Denetim'],['yayin','Yayınlama'],['github','GitHub Ayarları'],['site','Site Ayarları'],['core','Core Ayarları']];
+const zanahtar=(k,a)=>`<div class="k"><h3>${a} anahtarı</h3><p><small>${al_(k)?'Kayıtlı':'Kayıtlı değil'}. Yalnızca bu cihazda saklanır.</small></p><input type="password" id="z_${k}" autocomplete="off" placeholder="Yeni anahtar"><button data-kaydet="${k}">Kaydet</button></div>`;
 function core(){
  zc.hidden=location.hash!=='#core'||!(yetki()||zac);if(zc.hidden)return;
- if(!yetki()){zc.innerHTML='<main style="grid-column:1/-1"><div class="k"><h2>Yönetici girişi</h2><p>GitHub anahtarını yapıştır.</p><input type="password" id="zgh" autocomplete="off"><button id="zgir">Giriş</button><p id="zdur" role="status"></p><a href="#">← Siteye dön</a></div></main>';return}
- const g=zsay('ana'),m=zsay('3b'),se=zsay('sema');
- const nav=[['genel','🏠 Genel Bakış'],['denetim','🔍 Denetim'],['yayin','☁️ Yayınlama'],['anahtar','🔑 Anahtarlar']].map(([i,a])=>`<button data-z="${i}" aria-pressed="${zsek===i}">${a}</button>`).join('');
+ zc.classList.toggle('buyuk',al_('zb-core-buyuk')==='1');
+ if(!yetki()){zc.innerHTML='<main style="grid-column:1/-1"><div class="k"><h2>Yönetici girişi</h2><p>GitHub anahtarını yapıştır.</p><input type="password" id="zgh" autocomplete="off"><button id="zgir">Giriş</button><p id="zdur" role="status"></p><a class="d" href="#">Siteye dön</a></div></main>';return}
+ const sahip=location.hostname.split('.')[0],depo=location.pathname.split('/')[1],gh=`https://github.com/${sahip}/${depo}`;
+ const dis=(u,a)=>`<a class="d" href="${u}" target="_blank" rel="noopener">${a}</a>`;
  let ic='';
- if(zsek==='genel')ic=`<div class="g"><div class="k">Toplam konu<b>${L.length}</b></div>${zkart('Görsel',g)}${zkart('3B model',m)}${zkart('Şema',se)}</div>
-  <div class="k e"><h3>🧠 Zabion Intelligence Engine</h3>${[['Görsel',g],['3B model',m],['Şema',se]].map(([a,x])=>`<button data-z="denetim">${x.eksik.length?'⚠️':'✅'} ${x.eksik.length} konuda ${a.toLowerCase()} kaydı eksik</button>`).join('')}<small>Cihazdaki kayıtlara göre denetim. Yapay zekâ önerileri henüz bağlı değil.</small></div>
-  <div class="k"><h3>⚡ Hızlı işlemler</h3><div class="g"><button data-z="denetim">▶ Eksikleri incele</button><button data-z="yayin">☁ Dosya yayınla</button></div></div>`;
- if(zsek==='denetim')ic=zliste('Görseli eksik',g)+zliste('3B modeli eksik',m)+zliste('Şeması eksik',se)+'<p><small>Sayılar bu cihazın gördüğü kayıtlara göredir.</small></p>';
- if(zsek==='yayin')ic=yetki()?`<div class="k"><h3>index.html yayınla</h3><p>Dosya seç veya kodu yapıştır. Eski sürüm önce yedek klasörüne kaydedilir.</p><input type="file" accept=".html" id="zdos"><p><textarea id="zkod" placeholder="Kodu buraya yapıştır"></textarea></p><button id="zyay">Yedekle ve yayınla</button><p id="zdur" role="status"></p></div>`:'<div class="k">Yayınlamak için bu cihazda düzenleme açık ve GitHub anahtarı kayıtlı olmalı.</div>';
- if(zsek==='anahtar')ic=`<div class="k"><h3>Anahtarlar</h3><p>Yalnızca bu cihazda saklanır.</p><p>Gemini: ${localStorage.getItem('gmn')?'kayıtlı ✅':'yok'}</p><input type="password" id="zgm" autocomplete="off" placeholder="Yeni Gemini anahtarı"><button id="zgmk">Kaydet</button><p><button id="zsil">Bu cihazdan çık (GitHub anahtarını sil)</button></p><p id="zdur" role="status"></p></div>`;
- zc.innerHTML=`<div class="n"><b>🧬 Zabion</b>${nav}<a href="#">← Siteye dön</a></div><main><div class="k h"><i>⬡</i><div><h2>Zabion Core</h2>Akıllı Yönetim ve Geliştirme Merkezi</div></div>${ic}</main>`;
+ if(zsek==='genel'||zsek==='denetim'){const g=zsay('ana'),m=zsay('3b'),se=zsay('sema');
+  ic=zsek==='genel'?`<div class="g"><div class="k">Toplam konu<b>${L.length}</b></div>${zkart('Görsel',g)}${zkart('3B model',m)}${zkart('Şema',se)}</div><div class="k"><button data-z="denetim">Eksikleri incele</button><button data-z="yayin">Dosya yayınla</button></div>`
+  :zliste('Görseli eksik',g)+zliste('3B modeli eksik',m)+zliste('Şeması eksik',se)+'<p><small>Sayılar bu cihazın gördüğü kayıtlara göredir.</small></p>';}
+ if(zsek==='yayin')ic=`<div class="k"><p>Dosya seç veya kodu yapıştır. Eski sürüm önce yedek klasörüne kaydedilir.</p><input type="file" accept=".html" id="zdos"><p><textarea id="zkod" placeholder="Kodu buraya yapıştır"></textarea></p><button id="zyay">Yedekle ve yayınla</button><p id="zdur" role="status"></p></div>`;
+ if(zsek==='github')ic=`<div class="k"><h3>Bağlantı</h3><p>Depo: ${esc(sahip+'/'+depo)}</p><input type="password" id="zgh" autocomplete="off" placeholder="Yeni GitHub anahtarı"><button id="zgir">Anahtarı sına ve kaydet</button><p id="zdur" role="status"></p></div><div class="k"><h3>GitHub sayfaları</h3>${dis(gh,'Depo dosyaları')}${dis(gh+'/tree/main/yedek','Yedekler')}${dis(gh+'/actions','Otomatik görevler (Actions)')}${dis(gh+'/settings/pages','Yayın ayarları (Pages)')}</div>`;
+ if(zsek==='site')ic=zanahtar('gmn','Gemini')+zanahtar('sft','Sketchfab')+'<div class="k"><a class="d" href="#">Siteyi aç</a></div>';
+ if(zsek==='core')ic=`<div class="k"><h3>Açılış bölümü</h3><select id="zbas">${zmenu.map(([i,a])=>`<option value="${i}" ${al_('zb-core-bas')===i?'selected':''}>${a}</option>`).join('')}</select><h3>Yazı boyutu</h3><button id="zyazi">${al_('zb-core-buyuk')==='1'?'Normal yazıya dön':'Büyük yazı kullan'}</button></div><div class="k"><h3>Oturum</h3><button id="zsil">Bu cihazdan çık</button></div>`;
+ zc.innerHTML=`<div class="n"><b>ZABION CORE</b>${zmenu.map(([i,a])=>`<button data-z="${i}" aria-pressed="${zsek===i}">${a}</button>`).join('')}<a class="d" href="#">Siteye dön</a></div><main><h2>${(zmenu.find(x=>x[0]===zsek)||zmenu[0])[1]}</h2>${ic}</main>`;
 }
 async function zyayinla(){
  const d=zc.querySelector('#zdur'),btn=zc.querySelector('#zyay'),f=zc.querySelector('#zdos').files[0];
@@ -4234,9 +4234,13 @@ async function zyayinla(){
  }catch(e){d.textContent='Olmadı (hata '+e.message+'). index.html değiştirilmedi.'}
  btn.disabled=false;
 }
-zc.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.z){zsek=b.dataset.z;core()}else if(b.id==='zyay')zyayinla();else if(b.id==='zgir')zgiris();
- else if(b.id==='zgmk'){const v=zc.querySelector('#zgm').value.trim();if(v){localStorage.setItem('gmn',v);core()}}
+zc.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.z){zsek=b.dataset.z;core()}
+ else if(b.id==='zyay')zyayinla();else if(b.id==='zgir')zgiris();
+ else if(b.dataset.kaydet){const v=zc.querySelector('#z_'+b.dataset.kaydet).value.trim();if(v){localStorage.setItem(b.dataset.kaydet,v);core()}}
+ else if(b.id==='zyazi'){localStorage.setItem('zb-core-buyuk',al_('zb-core-buyuk')==='1'?'0':'1');core()}
  else if(b.id==='zsil'&&confirm('Bu cihazdan çıkılsın mı?')){['ght','ghok','acik','duzen'].forEach(k=>localStorage.removeItem(k));zac=false;location.hash=''}};
+zc.onchange=e=>{if(e.target.id==='zbas')localStorage.setItem('zb-core-bas',e.target.value)};
 async function zgiris(){
  const d=zc.querySelector('#zdur'),v=zc.querySelector('#zgh').value.replace(/[\s"']/g,'');if(!v)return;
  d.textContent='Sınanıyor…';
