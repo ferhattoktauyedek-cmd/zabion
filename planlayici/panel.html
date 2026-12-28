@@ -2,12 +2,12 @@
 <!-- zb-yol: planlayici/panel.html -->
 <html lang="tr" translate="no"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Planlayıcı</title>
-<style>:root{color-scheme:light dark}body{font:16px/1.4 system-ui;max-width:640px;margin:auto;padding:16px}input,select,textarea,button{font:inherit;padding:8px;margin:3px 0;max-width:100%}input,textarea{box-sizing:border-box;width:100%}textarea{height:90px}button{margin-right:6px}li{margin:8px 0}summary{font-weight:600;padding:10px 0}</style>
+<style>:root{color-scheme:light dark}body{font:16px/1.4 system-ui;max-width:640px;margin:auto;padding:16px}input,select,textarea,button{font:inherit;padding:8px;margin:3px 0;max-width:100%}input,textarea{box-sizing:border-box;width:100%}input[type=checkbox]{width:auto}textarea{height:90px}button{margin-right:6px}li{margin:8px 0}summary{font-weight:600;padding:10px 0}</style>
 <h1>Planlayıcı</h1>
 <p id="durum" role="status">Yükleniyor…</p>
 <textarea id="cumle" placeholder="Yaz: ayın 5 inde saat 12 de ödev teslim. Her satıra bir iş."></textarea>
 <button id="anla">Ekle</button><button id="geri" hidden>Son eklemeyi geri al</button>
-<p><label>Ders programı ya da sınav takvimi yükle (fotoğraf veya PDF)<input id="belge" type="file" accept="image/*,application/pdf"></label></p>
+<p><label>Ders programı ya da sınav takvimi yükle (fotoğraf, PDF, Word, Excel veya metin). Sınıfını üstteki kutuya yaz, sonra Ekle’ye bas.<input id="belge" type="file" accept="image/*,.pdf,.docx,.xlsx,.xls,.csv,.txt"></label></p>
 <div id="onizleme" style="white-space:pre-line"></div>
 <p id="anlasilan" style="white-space:pre-line"></p>
 <div id="uyari"></div>
@@ -102,7 +102,7 @@ function ciz(){
  V.gorevler.filter(g=>!g.bitti).forEach(g=>{const li=el('li',`${g.ad} (${g.sure} dk) `,$('liste'));el('button','Sil',li).onclick=()=>{if(confirm(g.ad+' silinsin mi?')){V.gorevler=V.gorevler.filter(x=>x!==g);degisti(g.ad+' silindi')}}});
  analiz();gecmis();$('yaklasan').textContent='';
  (V.etkinlik||[]).filter(e=>e.tarih>=gunu()).sort((a,b)=>(a.tarih+a.bas).localeCompare(b.tarih+b.bas)).forEach(e=>{const s=el('p',`📌 ${new Date(e.tarih+'T12:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'})} ${e.bas} ${e.ad} `,$('yaklasan'));
-  el('button','Sil',s).onclick=()=>{if(confirm(e.ad+' silinsin mi?')){V.etkinlik=V.etkinlik.filter(x=>x!==e);degisti(e.ad+' silindi')}}});
+  el('button','Sil',s).onclick=()=>{if(confirm(e.ad+' silinsin mi?')){V.etkinlik=V.etkinlik.filter(x=>x!==e);V.gorevler=V.gorevler.filter(g=>!(g.son===e.tarih+'T'+e.bas&&g.ad.endsWith(' çalışması')));degisti(e.ad+' silindi')}}});
  $('kalk').value=V.rutin.kalk;$('yat').value=V.rutin.yat;
  $('sabit').value=V.rutin.sabit.map(x=>`${x.ad} ${x.bas}-${x.son} ${(x.gunler||[0,1,2,3,4,5,6]).join('')} ${x.hazirlik||0}`).join('\n');
  $('esnek').value=V.rutin.esnek.map(x=>`${x.ad} ${x.en}-${x.gec} ${x.sure}`).join('\n');
@@ -121,6 +121,7 @@ let onceki=null;
 const tarihli=t=>new Date(t).toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'});
 $('anla').onclick=async()=>{
  if(!hazir)return de('Veri yüklenmeden kaydedilmez.');
+ if($('belge').files[0])return belgeOku();
  const satir=$('cumle').value.split('\n').map(s=>s.trim()).filter(Boolean);if(!satir.length)return;
  const eski=JSON.stringify([V.gorevler,V.etkinlik||[],V.istisna||{}]),rapor=[],kalan=[];let n=0;V.etkinlik??=[];V.istisna??={};
  $('anla').disabled=true;const okunan=[];
@@ -136,18 +137,20 @@ $('anla').onclick=async()=>{
  if(kalan.length<satir.length){onceki=eski;$('geri').hidden=false;degisti('cümleyle ekleme')}
 };
 $('geri').onclick=()=>{const g=JSON.parse(onceki);[V.gorevler,V.etkinlik,V.istisna]=g;if(g[3])V.rutin.sabit=g[3];$('geri').hidden=true;$('anlasilan').textContent='Geri alındı.';degisti('geri alındı')};
-$('belge').onchange=async()=>{
+$('belge').onchange=()=>{$('onizleme').textContent=$('belge').files[0]?'Dosya seçildi. Sınıfını kutuya yaz (ör. 2. sınıfım), sonra Ekle’ye bas.':''};
+async function belgeOku(){
  const f=$('belge').files[0],o=$('onizleme');if(!f)return;o.textContent='';
  if(!hazir){$('belge').value='';return de('Veri yüklenmeden eklenmez.')}
- $('belge').disabled=true;o.textContent='Okunuyor…';
- try{const S=/^([01]\d|2[0-3]):[0-5]\d$/,secili=[];const liste=await yzDosya(f);o.textContent='';
+ const not=$('cumle').value.trim()||V.belgeNotu||'';
+ $('belge').disabled=$('anla').disabled=true;o.textContent='Okunuyor…'+(not?' ('+not+')':'');
+ try{const S=/^([01]\d|2[0-3]):[0-5]\d$/,secili=[];const liste=await yzDosya(f,not);o.textContent='';if(not){V.belgeNotu=not;$('cumle').value=''}
   for(const x of liste){const ad=String(x.ad||'').slice(0,80).trim();let son=x.son,not='';
    if(x.tur==='sinav'&&S.test(x.bas)&&!S.test(son)){const d=Math.min(1439,+x.bas.slice(0,2)*60+ +x.bas.slice(3)+90);son=String(d/60|0).padStart(2,'0')+':'+String(d%60).padStart(2,'0');not=' (bitiş yazmıyor, 90 dk sayıldı)'}
    const ders=x.tur==='ders'&&Number.isInteger(x.gun)&&x.gun>=0&&x.gun<7,sinav=x.tur==='sinav'&&/^\d{4}-\d\d-\d\d$/.test(x.tarih)&&x.tarih>=gunu();
    const satirM=`${ad||'Adsız'}: ${ders?['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'][x.gun]:x.tarih||'tarih yok'} ${x.bas||'saat yok'}-${son||''}${not}`;
    if(!ad||!(ders||sinav)||!S.test(x.bas)||!S.test(son)||son<=x.bas){el('p','✗ Eklenmeyecek (eksik ya da geçmiş) '+satirM,o);continue}
    const l=el('label','',o),k=document.createElement('input');k.type='checkbox';k.checked=true;l.append(k,' '+satirM);l.style.display='block';secili.push([k,{ders,ad,gun:x.gun,tarih:x.tarih,bas:x.bas,son}])}
-  if(!secili.length){el('p','Eklenecek ders ya da sınav bulunamadı. Daha net bir fotoğraf dene.',o);return}
+  if(!secili.length){el('p','Eklenecek ders ya da sınav bulunamadı. Dosyayı ya da sınıf notunu kontrol et.',o);return}
   el('button','İşaretlileri plana ekle',o).onclick=()=>{
    const eski=JSON.stringify([V.gorevler,V.etkinlik||[],V.istisna||{},V.rutin.sabit]);V.etkinlik??=[];let n=0;
    secili.forEach(([k,x],i)=>{if(!k.checked)return;const id=Date.now()+i*2;
@@ -157,8 +160,8 @@ $('belge').onchange=async()=>{
    o.textContent=n?n+' kayıt eklendi. Her sınava 6 saatlik çalışma da koydum.':'Yeni kayıt yok.';
    if(n){onceki=eski;$('geri').hidden=false;degisti('belgeden ekleme')}};
  }catch(e){o.textContent='Okunamadı: '+e.message}
- finally{$('belge').disabled=false;$('belge').value=''}
-};
+ finally{$('belge').disabled=$('anla').disabled=false;$('belge').value=''}
+}
 yukle().then(ciz);
 addEventListener('online',()=>{if(al('pl-bekliyor'))yukle().then(ciz)});
 </script>
