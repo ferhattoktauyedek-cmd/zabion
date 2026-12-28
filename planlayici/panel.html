@@ -26,9 +26,12 @@
 <label>Dolu saatler (ad, saat, günler 1=Pzt … 0=Paz, hazırlık dk)<textarea id="sabit" placeholder="Okul 08:30-15:30 12345 30"></textarea></label>
 <label>Öğün ve duş (ad, en erken-en geç başlangıç, süre dk)<textarea id="esnek"></textarea></label>
 <button id="rutinKaydet">Rutini kaydet</button></details>
+<details><summary>Analiz</summary><div id="analiz"></div></details>
+<details><summary>Plan geçmişi</summary><div id="gecmis"></div></details>
 <details><summary>Hafta</summary><div id="hafta"></div></details>
 <script src="motor.js"></script>
 <script src="kural.js"></script>
+<script src="yz.js"></script>
 <script>
 const $=i=>document.getElementById(i),el=(t,m,p)=>{const e=document.createElement(t);e.textContent=m;p?.append(e);return e};
 const al=k=>localStorage.getItem(k),koy=(k,v)=>localStorage.setItem(k,v),gunu=(d=new Date())=>d.toLocaleDateString('sv');
@@ -59,28 +62,43 @@ function kaydet(){
   sha=(await r.json()).content.sha;koy('pl-sha',sha);localStorage.removeItem('pl-bekliyor');de('Kaydedildi.')
  }catch(e){de('Bağlantı yok. Telefonda saklandı, sonra gönderilecek.')}});
 }
+const kucuk=s=>(s||'').toLocaleLowerCase('tr');
+// Aynı adlı işin son 5 gerçek süresinin ortalaması (en az 2 kayıt)
+function ogrenilen(g){if(g.harcanan||g.kismi)return null;const l=V.kayit.filter(k=>k.tam&&kucuk(k.ad)===kucuk(g.ad)).slice(-5);return l.length<2?null:Math.round(l.reduce((a,k)=>a+k.gercek,0)/l.length)}
+function dilimler(){const D={};V.kayit.forEach(k=>{if(k.saat===undefined)return;const d=D[Math.floor(k.saat/3)*3]??={n:0,ok:0};d.n++;if(k.sonuc==='yapildi')d.ok++});return Object.entries(D).filter(([,d])=>d.n>=5).sort((a,b)=>b[1].ok/b[1].n-a[1].ok/a[1].n)}
+function verimli(){const d=dilimler()[0];return d?[d[0]*60,(+d[0]+3)*60]:null}
+function analiz(){const a=$('analiz');a.textContent='';const n=V.kayit.length,ok=V.kayit.filter(k=>k.sonuc==='yapildi').length;
+ el('p',n?`${n} kayıt, tamamlanma %${Math.round(ok/n*100)}.`:'Henüz kayıt yok.',a);
+ const d=dilimler()[0];el('p',d?`En verimli saat: ${d[0]}:00–${+d[0]+3}:00.`:'Verimli saat için bir saat diliminde en az 5 kayıt gerekiyor.',a);
+ const E=V.gorevler.filter(g=>g.erteleme).sort((x,y)=>y.erteleme-x.erteleme).slice(0,3);if(E.length)el('p','En çok ertelenen: '+E.map(g=>`${g.ad} (${g.erteleme})`).join(', '),a)}
+function gecmis(){const a=$('gecmis');a.textContent='';[...V.gecmis].reverse().slice(0,10).forEach(x=>{el('p',new Date(x.zaman).toLocaleString('tr-TR')+': '+x.neden,a);
+ el('small',(x.gunler[0]?.bloklar||[]).map(b=>b.bas+' '+b.ad).join(', '),a)})}
 function plan(){
  const hafta=Date.now()-7*864e5;
- return planla({...V.rutin,sabit:[...V.rutin.sabit,...(V.etkinlik||[])],istisna:V.istisna},V.gorevler.map(g=>({...g,yapilan:V.kayit.filter(k=>k.id===g.id&&k.sonuc==='yapildi'&&k.zaman>hafta).length})));
+ return planla({...V.rutin,sabit:[...V.rutin.sabit,...(V.etkinlik||[])],istisna:V.istisna,verimli:verimli()},V.gorevler.map(g=>({...g,sure:ogrenilen(g)??g.sure,yapilan:V.kayit.filter(k=>k.id===g.id&&k.sonuc==='yapildi'&&k.zaman>hafta).length})));
 }
 function degisti(neden){
  V.gecmis=[...V.gecmis,{zaman:Date.now(),neden,gunler:plan().gunler.slice(0,1)}].slice(-30);
  kaydet();ciz();
 }
-function isaretle(g,sonuc,planlanan){
- let gercek;
- if(sonuc==='yapildi'){const c=prompt('Kaç dakika sürdü?',planlanan||g.sure);if(c===null)return;gercek=+c||planlanan||g.sure;g.yapildi=gunu();if(g.tip==='tek')g.bitti=true}
+function isaretle(g,sonuc,blok){
+ const dk=t=>+t.slice(0,2)*60+ +t.slice(3),uzun=(dk(blok.son)-dk(blok.bas)+1440)%1440;
+ let gercek,tam=false,toplam;
+ if(sonuc==='yapildi'){const c=prompt('Kaç dakika sürdü?',uzun);if(c===null)return;gercek=+c>0?+c:uzun;
+  if(g.tip==='gunluk'){const t=g.gunYapilan?.tarih===gunu()?g.gunYapilan.dk:0;g.gunYapilan={tarih:gunu(),dk:t+uzun};if(t+uzun>=(ogrenilen(g)??g.sure)){g.yapildi=gunu();tam=t===0;toplam=gercek}}
+  else if(g.tip==='tek'&&g.sure-uzun>0){g.sure-=uzun;g.harcanan=(g.harcanan||0)+gercek;g.kismi=true}
+  else{tam=true;toplam=(g.harcanan||0)+gercek;g.yapildi=gunu();if(g.tip==='tek')g.bitti=true}}
  else{g.ertelendi=gunu();g.erteleme=(g.erteleme||0)+1}
- V.kayit.push({id:g.id,sonuc,gercek,zaman:Date.now()});degisti(g.ad+' '+sonuc);
+ V.kayit.push({id:g.id,ad:g.ad,sonuc,gercek:tam?toplam:gercek,tam,saat:+blok.bas.slice(0,2),zaman:Date.now()});degisti(g.ad+' '+sonuc);
 }
 function ciz(){
  const p=plan();['uyari','bugun','hafta','liste'].forEach(i=>$(i).textContent='');
  p.uyarilar.forEach(u=>el('p','⚠ '+u,$('uyari')));
  p.gunler.forEach((d,i)=>{let l=$('bugun');if(i){el('h3',new Date(d.tarih+'T12:00').toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'}),$('hafta'));l=el('ul','',$('hafta'))}
   d.bloklar.forEach(b=>{const li=el('li',`${b.bas}–${b.son} ${b.ad}${b.hazirlik?` (${b.hazirlik} dk hazırlık)`:''} `,l),g=V.gorevler.find(g=>g.id===b.id);
-   if(!i&&g){el('button','Yaptım',li).onclick=()=>isaretle(g,'yapildi');el('button','Ertele',li).onclick=()=>isaretle(g,'ertelendi')}})});
+   if(!i&&g){el('button','Yaptım',li).onclick=()=>isaretle(g,'yapildi',b);el('button','Ertele',li).onclick=()=>isaretle(g,'ertelendi',b)}})});
  V.gorevler.filter(g=>!g.bitti).forEach(g=>{const li=el('li',`${g.ad} (${g.sure} dk) `,$('liste'));el('button','Sil',li).onclick=()=>{if(confirm(g.ad+' silinsin mi?')){V.gorevler=V.gorevler.filter(x=>x!==g);degisti(g.ad+' silindi')}}});
- $('yaklasan').textContent='';
+ analiz();gecmis();$('yaklasan').textContent='';
  (V.etkinlik||[]).filter(e=>e.tarih>=gunu()).sort((a,b)=>(a.tarih+a.bas).localeCompare(b.tarih+b.bas)).forEach(e=>{const s=el('p',`📌 ${new Date(e.tarih+'T12:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'})} ${e.bas} ${e.ad} `,$('yaklasan'));
   el('button','Sil',s).onclick=()=>{if(confirm(e.ad+' silinsin mi?')){V.etkinlik=V.etkinlik.filter(x=>x!==e);degisti(e.ad+' silindi')}}});
  $('kalk').value=V.rutin.kalk;$('yat').value=V.rutin.yat;
@@ -99,12 +117,15 @@ $('ekle').onclick=()=>{const ad=$('ad').value.trim(),sure=+$('sure').value;
  V.gorevler.push({id:Date.now(),ad,sure,tip:$('tip').value,kez:+$('kez').value,son:$('son').value||undefined,oncelik:+$('oncelik').value,hazirlik:+$('hazirlik').value||0});$('ad').value='';degisti(ad+' eklendi')};
 let onceki=null;
 const tarihli=t=>new Date(t).toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'});
-$('anla').onclick=()=>{
+$('anla').onclick=async()=>{
  if(!hazir)return de('Veri yüklenmeden kaydedilmez.');
  const satir=$('cumle').value.split('\n').map(s=>s.trim()).filter(Boolean);if(!satir.length)return;
  const eski=JSON.stringify([V.gorevler,V.etkinlik||[],V.istisna||{}]),rapor=[],kalan=[];let n=0;V.etkinlik??=[];V.istisna??={};
- for(const c of satir){const r=cumleOku(c,new Date(),V.rutin.kalk),id=Date.now()+n++;
-  if(!r){kalan.push(c);rapor.push('✗ Anlayamadım: '+c);continue}
+ $('anla').disabled=true;const okunan=[];
+ for(const c of satir){const zor=/(gün sonra|hafta sonra|ay sonu|yarım|öğleden sonra|akşam \d)/.test(kucuk(c));let r=zor?null:cumleOku(c,new Date(),V.rutin.kalk);
+  if(r)okunan.push([c,r]);else try{$('anlasilan').textContent='Yapay zekâya soruluyor…';(await yzOku(c)).forEach(x=>okunan.push([c,x]))}catch(e){kalan.push(c);rapor.push(`✗ Anlayamadım: ${c} (${e.message})`)}}
+ $('anla').disabled=false;
+ for(const[c,r] of okunan){const id=Date.now()+n++;
   if(r.tur==='uyanma'){V.istisna[r.tarih]=r.saat;rapor.push(`✓ ${tarihli(r.tarih+'T12:00')} kalkış ${r.saat}`)}
   else if(r.tur==='etkinlik'){const{tur,sinav,...e}=r;V.etkinlik.push({id,...e});rapor.push(`✓ ${e.ad}: ${tarihli(e.tarih+'T12:00')} ${e.bas}`);
    if(sinav){V.gorevler.push({id:id+0.5,ad:e.ad+' çalışması',sure:360,tip:'tek',son:e.tarih+'T'+e.bas,oncelik:3,hazirlik:0});rapor.push('  + 6 saatlik sınav çalışması')}}
