@@ -151,6 +151,12 @@ $('rutinKaydet').onclick=()=>{if(!hazir)return de('Veri yüklenmeden kaydedilmez
 $('ekle').onclick=()=>{const ad=$('ad').value.trim(),sure=+$('sure').value;
  if(!hazir)return de('Veri yüklenmeden kaydedilmez.');if(!ad||!(sure>0))return de('Ad ve süre gerekli.');
  V.gorevler.push({id:Date.now(),ad,sure,tip:$('tip').value,kez:+$('kez').value,son:$('son').value||undefined,oncelik:+$('oncelik').value,hazirlik:+$('hazirlik').value||0});$('ad').value='';degisti(ad+' eklendi')};
+function anlat(r){
+ if(r.tur==='rutin')return `${r.aralik>1?r.aralik+' günde bir':'Her gün'}: ${r.ad}, ${r.sure} dk (başlangıç ${r.en}–${r.gec} arası)`;
+ if(r.tur==='ogun')return `Günde ${r.sayi} öğün`;
+ if(r.tur==='uyanma')return `${r.tarih} günü kalkış ${r.saat}`;
+ if(r.tur==='etkinlik')return `Randevu/sınav: ${r.ad}, ${r.tarih} ${r.bas}–${r.son}`;
+ return `Görev: ${r.ad}, ${r.sure} dk${r.tip==='gunluk'?', her gün':r.tip==='haftalik'?', haftada '+r.kez:''}${r.son?', son '+r.son.replace('T',' '):''}`}
 let onceki=null,oncekiEsnek=null;
 function ogunAyarla(n){if(n<3||n>5)return null;const o=(ad,en,gec,sure)=>({ad,en,gec,sure});
  const L=[o('Kahvaltı','07:00','10:00',25),o('Öğle yemeği','12:00','14:00',30),o('Akşam yemeği','18:30','20:30',40)];
@@ -163,14 +169,22 @@ $('anla').onclick=async()=>{
  const satir=$('cumle').value.split('\n').map(s=>s.trim()).filter(Boolean);if(!satir.length)return;
  const eski=JSON.stringify([V.gorevler,V.etkinlik||[],V.istisna||{}]),rapor=[],kalan=[];let n=0;V.etkinlik??=[];V.istisna??={};
  $('anla').disabled=true;const okunan=[],eskiEsnek=V.rutin.esnek;let rutinDegisti=0;
+ V.ogrenme??=[];
  for(const c of satir){
-  const zor=/(gün sonra|hafta sonra|ay sonu|yarım|öğleden sonra)/.test(kucuk(c));let r=cumleOku(c,new Date(),V.rutin.kalk);if(zor&&!['rutin','ogun'].includes(r?.tur))r=null;
-  if(r)okunan.push([c,r]);else try{$('anlasilan').textContent='Yapay zekâya soruluyor…';(await yzOku(c)).forEach(x=>okunan.push([c,x]))}catch(e){kalan.push(c);rapor.push(`✗ Anlayamadım: ${c} (${e.message})`)}}
+  // Daha önce onaylanan tekrar kuralı: yapay zekâya sormadan kullan
+  const bildik=V.ogrenme.find(o=>kucuk(o.c)===kucuk(c)&&o.r.every(x=>x.tur==='rutin'||x.tur==='ogun'));
+  if(bildik){bildik.r.forEach(x=>okunan.push([c,{...x}]));continue}
+  let L=null,yz=false,hata='';
+  try{$('anlasilan').textContent='Yapay zekâya soruluyor…';L=await yzOku(c,V.ogrenme.slice(-12));yz=true}
+  catch(e){hata=e.message;const r=cumleOku(c,new Date(),V.rutin.kalk);if(r)L=[r]}
+  if(!L){kalan.push(c);rapor.push(`✗ Anlayamadım: ${c} (${hata})`);continue}
+  if(!confirm(`“${c}”\n\nAnladığım:\n${L.map(anlat).join('\n')}${yz?'':'\n\n(Yapay zekâya ulaşılamadı: '+hata+')'}\n\nDoğru mu?`)){kalan.push(c);rapor.push('✗ Eklenmedi, cümleyi değiştirip tekrar dene: '+c);continue}
+  V.ogrenme=[...V.ogrenme.filter(o=>kucuk(o.c)!==kucuk(c)),{c,r:L}].slice(-30);
+  L.forEach(x=>okunan.push([c,{...x}]))}
  $('anla').disabled=false;
  for(const[c,r] of okunan){const id=Date.now()+n++;
   if(r.tur==='ogun'){const m=ogunAyarla(r.sayi);if(m){rutinDegisti++;rapor.push('✓ '+m)}else rapor.push('✗ Öğün sayısı 3, 4 ya da 5 olabilir')}
-  else if(r.tur==='rutin'){const{tur,...x}=r;const soz=`${x.aralik>1?x.aralik+' günde bir':'Her gün'} ${x.en}–${x.gec} arasında başlayacak şekilde ${x.sure} dk ${x.ad}`;
-   if(!confirm(soz+'. Doğru mu?')){kalan.push(c);rapor.push('✗ Eklenmedi: '+c);continue}x.tbas=gunu();V.rutin.esnek=[x,...V.rutin.esnek.filter(e=>kucuk(e.ad)!==kucuk(x.ad))];rutinDegisti++;rapor.push('✓ '+soz)}
+  else if(r.tur==='rutin'){const{tur,...x}=r;const soz=anlat(r);x.tbas=gunu();V.rutin.esnek=[x,...V.rutin.esnek.filter(e=>kucuk(e.ad)!==kucuk(x.ad))];rutinDegisti++;rapor.push('✓ '+soz)}
   else if(r.tur==='uyanma'){V.istisna[r.tarih]=r.saat;rapor.push(`✓ ${tarihli(r.tarih+'T12:00')} kalkış ${r.saat}`)}
   else if(r.tur==='etkinlik'){const{tur,sinav,...e}=r;if(V.etkinlik.some(x=>kucuk(x.ad)===kucuk(e.ad)&&x.tarih===e.tarih&&x.bas===e.bas)){rapor.push('• Zaten ekli: '+e.ad);continue}V.etkinlik.push({id,...e});rapor.push(`✓ ${e.ad}: ${tarihli(e.tarih+'T12:00')} ${e.bas}`);
    if(sinav){const dk=await yzSure(e.ad,V.belgeNotu)??sureSor(e.ad);V.gorevler.push({id:id+0.5,ad:e.ad+' çalışması',sure:dk,tip:'tek',son:e.tarih+'T'+e.bas,oncelik:3,hazirlik:0});rapor.push(`  + ${+(dk/60).toFixed(1)} saatlik sınav çalışması`)}}
