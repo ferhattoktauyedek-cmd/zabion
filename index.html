@@ -3388,7 +3388,7 @@ function zbKatlar(eski){
     yap('div',{textContent:'● '+parca.join(', ')+' (çalışıyor)'},d).style.padding='6px 0 0';
     const kap=yap('div',{},d),ciz=()=>{if(!kap.isConnected)return document.removeEventListener('zb-is',ciz);window.zbMudur(kap)};
     document.addEventListener('zb-is',ciz);d.addEventListener('toggle',()=>d.open&&ciz());continue}
-    if(ad==='Dosya Sorumlusu'){window.zbDosya(d);continue}
+    if(ad==='Dosya Sorumlusu'){window.zbPlan?.(d);window.zbDosya(d);continue}
    for(const x of parca){
     if(x==='Sorunlu işler')continue;
     const is={'Görsel uygunluk':['5 görseli incele','zbGorselKontrol'],'3B model sınama':['15 modeli sına','zb3bSina'],'Veri çekme takibi':['Kaynakları yokla','zbKaynakTakip'],'Bilgi doğrulama':['1 konuyu doğrula','zbBilgiDogrula'],'Renk karşıtlığı':['Sayfayı denetle','zbTasarim'],'Bilgi motoru':['Eksik başlıkları tara','zbEksikBaslik'],'PageSpeed':['Hızı ölç','zbHiz'],'Reactome':['Yol ara','zbReactome'],'Okuma günlüğü':['Not ekle','zbGunluk'],'Eksik soru kaydı':['Soruları göster','zbSorular'],'PubMed':['Makale bul','zbPubMed'],'Wikidata ad doğrulama':['Ad doğrula','zbWikidata'],'Son onay':['Onay kutusuna git','zbOnayaGit'],'Catalogue of Life':['Ad ara','zbCol'],'HuBMAP':['Atlası aç','zbHubmap'],'Michigan histoloji':['Siteyi aç','zbMichigan'],'Yayılış haritası':['Harita aç','zbYayilis'],'ntfy bildirimi':['Deneme bildirimi yolla','zbNtfy'],'Groq':['Anahtar gir','zbGroq'],'Tema renkleri':['Renkleri göster','zbTema'],'Kart kalıpları':['Kartları say','zbKart'],'Mobil kuralları':['Mobil denetimi yap','zbTasarim'],'Hizalama':['Hizayı denetle','zbHizala'],'Yardımcı Zabion':['Yardımcıyı aç','zbYardimci'],'Sesli soru':['Sesle sor','zbSesSor'],'Sesli okuma':['Metin oku','zbSesOku'],'Çeviri':['Çevir','zbCevir'],'Büyüme ajanı':['Büyüme Merkezi’ni aç','zbBuyume'],'Ders düzenleme':['Dersleri göster','zbDers'],'Kaynak araştırma':['Kaynak ara','zbKaynakAra']}[x];
@@ -4674,6 +4674,17 @@ window.zbDosya=d=>{
  const bul=async yol=>{const i=yol.lastIndexOf('/'),dizin=yol.slice(0,Math.max(i,0));try{const l=await(await ziste(zyolu(dizin).replace(/\/$/,''))).json();return l.find(f=>f.path===yol)}catch(e){if(e.message==='hata 404')return;throw e}};
  const koy=(yol,icerik,sha)=>ziste(zyolu(yol),{method:'PUT',body:JSON.stringify({message:'Dosya Sorumlusu: '+yol,content:icerik,sha})});
  let is=null,son=null;
+ // Otomatik günlük: her yükleme durum.md dosyasına yazılır
+ const gunlukOku=async()=>{const f=await bul('durum.md');if(!f)return{metin:''};return{sha:f.sha,metin:await(await ziste(zyolu('durum.md'),{headers:{Accept:'application/vnd.github.raw+json'}})).text()}};
+ const gunlukYaz=async satir=>{const g=await gunlukOku(),m=['- '+new Date().toLocaleString('tr-TR')+' · '+satir,...g.metin.split('\n').filter(x=>x.startsWith('- '))].slice(0,40);
+  await koy('durum.md',await zb64(new Blob(['ZABION GÜNLÜK (otomatik, en yeni üstte)\n'+m.join('\n')+'\n'])),g.sha)};
+ window.zbGunlukOku=async()=>(await gunlukOku()).metin;
+ window.zbGuncelIndex=async()=>{
+  const m=await(await ziste(zyolu('index.html'),{headers:{Accept:'application/vnd.github.raw+json'}})).text();
+  const bas='<script type="text/plain" id="zb-'+'gunluk">',son_='<\/script>';
+  let t=m;const a=t.indexOf(bas);if(a>=0)t=t.slice(0,a)+t.slice(t.indexOf(son_,a)+son_.length).replace(/^\n/,'');
+  const blok=bas+'\n'+(await gunlukOku()).metin.replace(/<\//g,'< /')+son_+'\n',i=t.lastIndexOf('</body>');
+  return t.slice(0,i)+blok+t.slice(i)};
  sec.onchange=async()=>{const x=sec.files[0];onay.hidden=true;is=null;if(!x)return;bilgi.textContent='Bakılıyor…';
   try{const ad=async y=>(await(await ziste('contents/'+y)).json()).map(f=>f.name);
    const y=zbDosyaYeri(x.name,await x.text(),await ad('modeller'),await ad('bilgi'));
@@ -4690,10 +4701,12 @@ window.zbDosya=d=>{
    son={yol:is.yol,eski,sha:r.content.sha};
    // Model değiştiyse eski sınama sonucunu sil, yeniden sınansın
    if(is.yol.startsWith('modeller/')){const k=JSON.parse(al_('zb-kalite3b')||'{}');for(const n in k)if(k[n].u===is.yol)delete k[n];localStorage.setItem('zb-kalite3b',JSON.stringify(k));document.dispatchEvent(new Event('zb-is'))}geri.hidden=!eski;onay.hidden=true;
-   bilgi.textContent='Yüklendi: '+is.yol+'\nSitede görünmesi birkaç dakika sürebilir.'}
+   bilgi.textContent='Yüklendi: '+is.yol+'\nSitede görünmesi birkaç dakika sürebilir.';
+   try{const not=is.ne||(is.yol==='index.html'?((await is.dosya.text()).match(/\nSON DURUM[^\n]*\n- ([^\n]+)/)||[])[1]:'');await gunlukYaz((eski?'güncellendi: ':'eklendi: ')+is.yol+(not?' · '+not:''))}
+   catch(e){bilgi.textContent+='\nGünlük yazılamadı: '+e.message}}
   catch(e){bilgi.textContent='Yüklenemedi: '+e.message+'. Dosyayı yeniden seç.';onay.hidden=true}
   onay.disabled=false};
- geri.onclick=async()=>{geri.disabled=true;try{await koy(son.yol,son.eski,son.sha);bilgi.textContent='Eski hâli geri yüklendi: '+son.yol;geri.hidden=true}catch(e){bilgi.textContent='Geri alınamadı: '+e.message+'. Yedek klasörüne bak.'}geri.disabled=false};
+ geri.onclick=async()=>{geri.disabled=true;try{await koy(son.yol,son.eski,son.sha);bilgi.textContent='Eski hâli geri yüklendi: '+son.yol;geri.hidden=true;await gunlukYaz('geri alındı: '+son.yol).catch(()=>{})}catch(e){bilgi.textContent='Geri alınamadı: '+e.message+'. Yedek klasörüne bak.'}geri.disabled=false};
   const pk=document.createElement('div');pk.className='k';pk.style.display='block';pk.innerHTML='<h3>Planlayıcı veri deposu</h3><button type="button">Gizli depoyu aç</button><p role="status"></p>';d.append(pk);
   d.append(Object.assign(document.createElement('a'),{href:'planlayici/panel.html',textContent:'Planlayıcıyı aç',style:'display:block;margin:12px 0;padding:14px;border:1px solid currentColor;border-radius:12px;text-align:center;color:inherit'}));
   // Planlayıcı paketi: tek düğmeyle dosyaları yerlerine yazar
@@ -4907,7 +4920,52 @@ KURALLAR
 YAPILANLAR
 Görsel uygunluk, 3B model sınama, Veri çekme takibi, Bilgi doğrulama (Vikipedi ile), Sorunlu işler ve ilgili sorumlulara Gelen işler, Genel Müdür (görev panosu, onay kutusu, öncelik, günlük rapor, çakışma sırası), Otomatik işlem ve Acil durdurma, işlem günlüğü, geri alma, 3 deneme kuralı, Tasarımcı denetimi (hizalama henüz yok), konu türüne göre eksik alt başlık taraması, otomatik denetim turu. Gerçek anahtarlarla henüz denenmedi.
 
+SON DURUM (bu bölümü, dosyayı değiştiren yapay zekâ her teslimde günceller; kullanıcıdan not istenmez; en yeni satır en üstte)
+- 28.12.2026: Dosya Sorumlusu yüklemeleri durum.md dosyasına otomatik yazıyor; "Güncel index'i indir" günlüğü index'e ekliyor. Gerçek anahtarla denenmedi.
+- 28.12.2026: Core > Şirket > Dosya Sorumlusu'na "Site planını indir" düğmesi eklendi. Tarayıcıda henüz denenmedi.
+- Sıradaki öneri (onay bekliyor): büyük index.html'i küçük dosyalara bölmek.
+- Geliştirme, Dosya Sorumlusu üzerinden dosya yükleyerek yapılır.
+
 KALANLAR (sırayla)
 1. İsteğe bağlı: GitHub Actions ile site kapalıyken çalışma (anahtarlar GitHub Secrets'ta, ntfy bildirimi).
+</script>
+<script>
+// Zabion site planı: küçük özet dosyası
+window.zbPlan=d=>{
+ const ekle=(t,o)=>{const e=Object.assign(document.createElement(t),o);d.append(e);return e};
+ ekle('div',{textContent:'● Site planlayıcı'}).style.padding='8px 0 4px';
+ const durum=document.createElement('small');
+ ekle('button',{type:'button',textContent:'Site planını indir',onclick:async()=>{
+  durum.textContent='Plan hazırlanıyor…';
+  try{
+   const r=await fetch(location.pathname,{cache:'no-store'});if(!r.ok)throw 0;
+   const m=await r.text(),sat=m.split('\n'),liste=[];
+   sat.forEach((x,i)=>{
+    const y=x.match(/^\s*\/\/\s*(.{4,90})/);if(y)liste.push((i+1)+'  # '+y[1].trim());
+    for(const f of x.matchAll(/(?:\bfunction\s+([\wçğıöşüÇĞİÖŞÜ$]+)\s*\(|\bwindow\.(zb[\wçğıöşüÇĞİÖŞÜ]+)\s*=(?!=))/g))liste.push((i+1)+'  '+(f[1]||f[2]))});
+   const hak=document.getElementById('zb-hakkinda');
+   let gunluk='';try{gunluk=await window.zbGunlukOku()}catch(_){gunluk='(günlük okunamadı)'}
+   const plan=['ZABION SİTE PLANI · '+new Date().toLocaleString('tr-TR'),
+    'index.html: '+sat.length+' satır, '+Math.round(new Blob([m]).size/1024)+' KB',
+    '','ÇALIŞMA ŞEKLİ','Dosyaları Core > Şirket > Dosya Sorumlusu üzerinden yüklüyorum; geliştirme buna göre yapılsın.',
+    'Bu dosya yalnızca haritadır. Kodu değiştirmeden önce gereken satır aralığını iste; görmediğin kodu tahmin etme.',
+    '','SON YÜKLEMELER',gunluk||'(henüz kayıt yok)',
+    '','HAKKINDA',hak?hak.textContent.trim():'(bulunamadı)',
+    '','KOD HARİTASI (satır  ad)',...liste].join('\n');
+   const u=URL.createObjectURL(new Blob([plan],{type:'text/plain;charset=utf-8'}));
+   const l=Object.assign(document.createElement('a'),{href:u,download:'zabion-site-plani.txt'});
+   document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);
+   durum.textContent='Plan indirildi ('+Math.round(plan.length/1024)+' KB).';
+  }catch(_){durum.textContent='Plan alınamadı. Siteyi internet üzerinden açıp tekrar dene.'}
+ }}).style.margin='6px 8px 6px 0';
+ ekle('button',{type:'button',textContent:'Güncel index’i indir',onclick:async()=>{
+  durum.textContent='Index hazırlanıyor…';
+  try{const u=URL.createObjectURL(new Blob([await window.zbGuncelIndex()],{type:'text/html'}));
+   const l=Object.assign(document.createElement('a'),{href:u,download:'index.html'});document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);
+   durum.textContent='Index, günlüğüyle birlikte indirildi.'}
+  catch(e){durum.textContent='İndirilemedi: '+(e.message||e)}
+ }}).style.margin='6px 8px 6px 0';
+ d.append(durum);
+};
 </script>
 </body></html>
