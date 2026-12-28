@@ -23,7 +23,8 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
   // 1) Sabit işler, öğünler, duş
   const gunler = Array.from({ length: gunSayisi }, (_, i) => {
     const t = new Date(bugun); t.setDate(t.getDate() + i);
-    const kalk = dk(rutin.kalk);
+    const gun = t.toLocaleDateString('sv');
+    const kalk = dk(rutin.istisna?.[gun] || rutin.kalk);
     let yat = dk(rutin.yat); if (yat <= kalk) yat += 1440;
     const bas = i ? kalk : Math.max(kalk, Math.ceil((simdi - bugun) / 300000) * 5);
     let bos = bas < yat - 30 ? [[bas, yat - 30]] : [];
@@ -33,7 +34,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       bos = cikar(bos, b - (ek.hazirlik || 0), s + (tur === 'gorev' ? mola : 0));
     };
     for (const x of rutin.sabit || []) {
-      if (x.gunler && !x.gunler.includes(t.getDay())) continue;
+      if (x.tarih ? x.tarih !== gun : x.gunler && !x.gunler.includes(t.getDay())) continue;
       if (i || dk(x.son) > bas) ekle(x.ad, dk(x.bas), dk(x.son), 'sabit', { hazirlik: x.hazirlik || 0 });
     }
     for (const x of rutin.esnek || []) {
@@ -59,7 +60,9 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
         const serbest = d.bos().reduce((c, [x, y]) => c + Math.max(0, Math.min(y, sinir) - x), 0);
         return a + Math.min(serbest, d.kota);
       }, 0);
-      pay = bosVakit - kalan;
+      // 7 günden uzak teslimler için kalan günleri de say
+      const fazla = Math.max(0, (son - bugun) / 864e5 - gunSayisi);
+      pay = bosVakit + fazla * (gunler[gunSayisi - 1]?.kota || 0) - kalan;
       if (son < simdi) uyarilar.push(`${g.ad}: teslim tarihi geçti.`);
     }
     const puan = (g.oncelik || 2) * 20 + Math.min(g.erteleme || 0, 5) * 4 +
