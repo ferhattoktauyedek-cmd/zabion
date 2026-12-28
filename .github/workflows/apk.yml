@@ -3,6 +3,9 @@ on:
   push:
     paths: ['android/**', 'planlayici/**', '.github/workflows/apk.yml']
   workflow_dispatch:
+  # imza anahtarı önbellekten silinmesin
+  schedule:
+    - cron: '0 3 */5 * *'
 permissions:
   contents: write
 concurrency:
@@ -30,7 +33,7 @@ jobs:
           mkdir -p android/app/src/main/assets/planlayici
           cp planlayici/panel.html planlayici/*.js android/app/src/main/assets/planlayici/
       - name: Derle
-        run: gradle -p android assembleDebug -PsurumNo=${{ github.run_number }} -Psahip=${{ github.repository_owner }}
+        run: gradle -p android assembleDebug -PsurumNo=${{ github.run_number }} -Psahip=${{ github.repository_owner }} -Pdepo=${{ github.event.repository.name }}
       - name: Yayinla
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
