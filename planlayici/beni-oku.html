@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- zb-yol: planlayici/beni-oku.html -->
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planlayıcı: proje notu</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:640px;margin:auto;padding:16px}code{overflow-wrap:anywhere}</style>
+<h1>Planlayıcı: proje notu</h1>
+<p>Son güncelleme: 28 Aralık 2026. Yeni bir sohbette bu dosyayı ekle ve “buradan devam edelim” de. Kişisel veri, şifre ve anahtar buraya yazılmaz.</p>
+
+<h2>Amaç</h2>
+<p>Günümü planlayan, sıkışmamı önleyen, süresi yaklaşanları bildiren, kayıtlardan öğrenen kişisel sistem. Sade ve mobil. Öncelik: işlev, güvenilirlik, kendi kararını verme, veri güvenliği, kolaylık, görünüm.</p>
+
+<h2>Kararlar</h2>
+<ul>
+<li>Rutin planlamada onay istenmez. Silme ve geri alınamaz işlerde istenir. Eski planlar saklanır.</li>
+<li>Motor kurallarla çalışır. Gemini ve Groq yalnız anlaşılamayan cümleler içindir. Yapay zekâya her şey yüklenmez.</li>
+<li>Kod Zabion deposunda <code>planlayici/</code>, veriler gizli <code>planlayici-veri</code> deposunda.</li>
+<li>Bildirimler Android APK ile: internet varken güncellenir, yokken son planla çalışır. APK’yı GitHub Actions derler.</li>
+<li>Adım adım ilerlenir. Dosyalar Core → Şirket → Dosya Sorumlusu’ndan yüklenir.</li>
+</ul>
+
+<h2>Yapılanlar</h2>
+<ul>
+<li><code>motor.js</code>: sabit işler, öğün ve duş aralıkları, hazırlık payı, teslim payı ve öncelikle sıralama, uzun işi bölme, yetişmeyen işi uyarma.</li>
+<li><code>test.html</code>: motoru örnek verilerle deneme sayfası.</li>
+<li>Core: planlayıcı dosyalarını tanıyor (ilk satırlardaki <code>zb-yol</code> etiketiyle) ve gizli depo açma düğmesi var.</li>
+</ul>
+
+<h2>Sırada</h2>
+<ol>
+<li>Gizli deponun açıldığını doğrulamak.</li>
+<li>Gerçek rutini almak, motoru canlıda denemek.</li>
+<li>Panel: görev ve rutin ekleme, gizli depoya kaydetme.</li>
+<li>Serbest cümle okuyan kural okuyucu, sonra Gemini/Groq yedeği.</li>
+<li>Dosyadan plan okuma (metin, Word, Excel, PDF).</li>
+<li>Takvim, yeniden planlama, plan geçmişi.</li>
+<li>Android APK ve internetsiz bildirim.</li>
+<li>Analiz: verimli saat, süre düzeltme, erteleme, alışkanlık.</li>
+<li>Testler ve hata düzeltme.</li>
+</ol>
+
+<h2>Bilinen sınırlar</h2>
+<p>Görevin yapıldığını kendisi bilemez (Başladım / Bitti düğmesi gerekir). Telefon kapalıysa bildirim gelmez; pil tasarrufu geciktirebilir. Depo düğmesi kutusu telefonda sıkışık, düzeltilecek.</p>
+</html>
