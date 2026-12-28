@@ -1,3 +1,6 @@
+// zb-yol: planlayici/motor.js
+// zb-ne: Planlama motoru
+// zb-degisiklik: Uzaktaki sınavların çalışması ilk haftaya yığılmıyor, sınav gününe kadar yayılıyor.
 // Planlama motoru: arayüzden bağımsız, yapay zekâsız, aynı girdiye aynı sonuç.
 (function (kok) {
 const dk = s => { const [h, m] = s.split(':').map(Number); return h * 60 + m };
@@ -65,6 +68,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     return { t, kota, bloklar, ekle, cs, arge: argeDk, bos: () => bos };
   });
 
+  const ufuk = new Date(bugun); ufuk.setDate(ufuk.getDate() + gunSayisi);
   // 2) Görevleri puanla: pay (boş vakit - kalan iş), öncelik, erteleme
   const isler = gorevler.filter(g => !g.bitti).map(g => {
     const son = g.son ? new Date(g.son) : null;
@@ -86,9 +90,14 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       (son ? 100 / (Math.max(pay, 0) / 120 + 1) : 0) + (g.tip === 'gunluk' ? 10 : 0);
     const gunAdet = son ? gunler.filter(d => d.t < son && d.bos().length).length + Math.max(0, Math.floor((son - bugun) / 864e5) - gunSayisi) : 1;
     const tavan = son && g.tip === 'tek' ? Math.ceil(kalan / Math.max(1, gunAdet) / 10) * 10 : 1e9;
-    return { ...g, son, kalan, puan, tavan, gunluk_dk: {} };
+    // Teslim bu 7 günün ötesindeyse yalnız bu haftanın payı yerleştirilir, gerisi sonraki günlere kalır
+    const simdilik = son && g.tip === 'tek' && son > ufuk
+      ? Math.min(kalan, Math.max(30, Math.ceil(kalan * gunSayisi / Math.max(gunSayisi, gunAdet) / 10) * 10)) : kalan;
+    return { ...g, son, kalan: simdilik, sonraya: kalan - simdilik, puan, tavan, gunluk_dk: {} };
   }).sort((a, b) => b.puan - a.puan || b.sure - a.sure || String(a.id).localeCompare(String(b.id)));
 
+  // Uzak sınavların bu haftaki payı günlere eşit bölünür
+  const hedef = Math.ceil(isler.filter(g => g.son > ufuk && g.tip === 'tek').reduce((a, g) => a + g.kalan, 0) / gunSayisi / 10) * 10;
   // 3) Yerleştir. Uzun işler 50 dakikalık parçalara bölünür.
   const AZAMI = rutin.azami || 240, TOPLAM = rutin.toplam || 360, calisma = {};
   gunler.forEach(d => { calisma[d.t.toLocaleDateString('sv')] = d.bloklar.reduce((a, b) => a + (b.tur === 'gorev' ? b.s - b.b : 0), 0) });
@@ -102,7 +111,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       let parca = g.tip === 'haftalik' ? Math.min(g.sure, kalan)
         : kalan > 90 ? 50 : kalan;
       if (g.son && g.tip === 'tek') {
-        const hak = Math.min(Math.max(50, g.tavan) + ek - (g.gunluk_dk[gun] || 0), Math.min(AZAMI, TOPLAM - d.arge) - (calisma[gun] || 0));
+        const hak = Math.min(Math.max(50, g.tavan) + ek - (g.gunluk_dk[gun] || 0), Math.min(AZAMI, TOPLAM - d.arge, g.son > ufuk ? hedef + ek : AZAMI) - (calisma[gun] || 0));
         if (hak < Math.min(30, kalan)) return false;
         parca = Math.min(parca, hak);
       }
@@ -137,9 +146,8 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
   for (let ek = 0; ek <= AZAMI; ek += 30) gunler.forEach(d => yerlestir(d, ek));
 
   // 4) Yetişmeyenleri söyle
-  const ufuk = new Date(bugun); ufuk.setDate(ufuk.getDate() + gunSayisi);
   for (const g of isler)
-    if (g.tip !== 'gunluk' && g.kalan > 0 && (!g.son || g.kalan > Math.max(0, Math.floor((g.son - ufuk) / 864e5)) * AZAMI))
+    if (g.tip !== 'gunluk' && g.kalan > 0 && (!g.son || g.kalan + g.sonraya > Math.max(0, Math.floor((g.son - ufuk) / 864e5)) * AZAMI))
       uyarilar.push(`${g.ad}: ${g.kalan} dakikası ${g.son && g.son > simdi ? 'teslime yetişmiyor' : 'bu haftaya sığmadı'}.`);
 
   return {
