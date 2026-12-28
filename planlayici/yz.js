@@ -18,31 +18,56 @@ async function israrli(u,o){let r;for(const bekle of [0,3000,8000]){if(bekle)awa
 const ogeler=t=>JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1)).ogeler||[];
 // Fotoğrafı küçültür (Groq büyük görseli kabul etmez)
 async function kucult(f){const b=await createImageBitmap(f),o=Math.min(1,2000/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*o);c.height=Math.round(b.height*o);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(b,0,0,c.width,c.height);return c.toDataURL('image/jpeg',0.85)}
-async function groqDosya(f){
- const r=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',signal:AbortSignal.timeout(90000),headers:{'Content-Type':'application/json',Authorization:'Bearer '+al('zb-groq')},body:JSON.stringify({model:'qwen/qwen3.8-27b',messages:[{role:'user',content:[{type:'text',text:oku+new Date().toLocaleDateString('sv')},{type:'image_url',image_url:{url:await kucult(f)}}]}],response_format:{type:'json_object'}})});
+async function groqDosya(f,istek){
+ const r=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',signal:AbortSignal.timeout(90000),headers:{'Content-Type':'application/json',Authorization:'Bearer '+al('zb-groq')},body:JSON.stringify({model:'qwen/qwen3.8-27b',messages:[{role:'user',content:[{type:'text',text:istek},{type:'image_url',image_url:{url:await kucult(f)}}]}],response_format:{type:'json_object'}})});
  if(!r.ok)throw Error('Groq '+r.status);
  return ogeler((await r.json()).choices[0].message.content)}
-window.yzDosya=async f=>{
+// Word, Excel, metin: yazı telefonda çıkarılır, yapay zekâya yalnız yazı gider.
+const yukluK={};
+const kutuphane=u=>yukluK[u]??=new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=()=>{delete yukluK[u];s.remove();no(Error('Okuyucu indirilemedi, internet gerekli'))};document.head.append(s)});
+async function metinCikar(f){
+ const uz=f.name.toLowerCase().split('.').pop();
+ if(['txt','csv'].includes(uz))return f.text();
+ if(uz==='docx'){await kutuphane('https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js');
+  const h=(await mammoth.convertToHtml({arrayBuffer:await f.arrayBuffer()},{convertImage:mammoth.images.imgElement(()=>Promise.resolve({src:''}))})).value;
+  return h.replace(/<\/t[dh]>/g,' | ').replace(/<\/(p|tr|h\d|li)>/g,'\n').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&')}
+ if(['xlsx','xls'].includes(uz)){await kutuphane('https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js');
+  const k=XLSX.read(await f.arrayBuffer());return k.SheetNames.map(n=>'Sayfa: '+n+'\n'+XLSX.utils.sheet_to_csv(k.Sheets[n],{blankrows:false})).join('\n')}
+ return null}
+async function metinOku(metin,istek){
+ if(!metin.trim())throw Error('Dosyada okunacak yazı yok');
+ if(metin.length>60000)throw Error('Dosya çok uzun. Yalnız ilgili sayfayı yükle');
+ const tam=istek+'\nBelge metni:\n'+metin;let hata=Error('Core’da planlayıcı Gemini anahtarı ya da Groq anahtarı gerekli');
+ if(al('pl-gmn'))try{const r=await israrli('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',sure:90000,headers:{'Content-Type':'application/json','x-goog-api-key':al('pl-gmn')},body:JSON.stringify({contents:[{parts:[{text:tam}]}],generationConfig:{responseMimeType:'application/json'}})});
+  if(!r.ok)throw Error('Gemini '+r.status);return ogeler((await r.json()).candidates[0].content.parts.map(p=>p.text||'').join(''))}catch(e){hata=e}
+ if(al('zb-groq')){const r=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',signal:AbortSignal.timeout(90000),headers:{'Content-Type':'application/json',Authorization:'Bearer '+al('zb-groq')},body:JSON.stringify({model:'openai/gpt-oss-120b',messages:[{role:'user',content:tam}],response_format:{type:'json_object'}})});
+  if(!r.ok)throw Error('Groq '+r.status);return ogeler((await r.json()).choices[0].message.content)}
+ throw hata}
+window.yzDosya=async(f,not='')=>{
+ const istek=oku+new Date().toLocaleDateString('sv')+'\nHer dersi ve her sınavı ayrı öğe yap, ad alanına dersin adını yaz. Bölüm ya da tablo başlığını ders sayma.'+(not?'\nKullanıcının kendisi hakkındaki notu (yalnız süzmek için kullan): '+JSON.stringify(not)+'. Yalnız bu nota uyan sınıfın, şubenin ve grubun satırlarını al.':'');
+ if(al('zb-dur'))throw Error('Core’da acil durdurma açık');
+ if(f.size>10e6)throw Error('Dosya 10 MB’tan büyük');
+ const metin=await metinCikar(f);if(metin!==null)return metinOku(metin,istek);
  const gorsel=/^image\//.test(f.type),yedek=gorsel&&al('zb-groq');
  if(al('zb-dur'))throw Error('Core’da acil durdurma açık');
- if(!al('gmn')&&yedek)return groqDosya(f);
+ if(!al('pl-gmn')&&yedek)return groqDosya(f,istek);
  if(al('zb-dur'))throw Error('Core’da acil durdurma açık');
- if(!al('gmn'))throw Error(gorsel?'Core’da Gemini ya da Groq anahtarı gerekli':'PDF okumak için Core’da Gemini anahtarı gerekli');
- if(!/^(image\/|application\/pdf$)/.test(f.type))throw Error('Yalnız görsel ya da PDF yükle');
+ if(!al('pl-gmn'))throw Error(gorsel?'Core’da planlayıcı Gemini anahtarı ya da Groq anahtarı gerekli':'PDF okumak için Core’da planlayıcı Gemini anahtarı gerekli');
+ if(!/^(image\/|application\/pdf$)/.test(f.type))throw Error('Bu dosya türü okunamıyor (eski .doc ise .docx olarak kaydet)');
  if(f.size>10e6)throw Error('Dosya 10 MB’tan büyük');
  try{
  const data=await new Promise((ok,no)=>{const o=new FileReader();o.onload=()=>ok(o.result.split(',')[1]);o.onerror=()=>no(Error('Dosya okunamadı'));o.readAsDataURL(f)});
- const r=await israrli('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',sure:90000,headers:{'Content-Type':'application/json','x-goog-api-key':al('gmn')},body:JSON.stringify({contents:[{parts:[{inline_data:{mime_type:f.type,data}},{text:oku+new Date().toLocaleDateString('sv')}]}],generationConfig:{responseMimeType:'application/json'}})});
+ const r=await israrli('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',sure:90000,headers:{'Content-Type':'application/json','x-goog-api-key':al('pl-gmn')},body:JSON.stringify({contents:[{parts:[{inline_data:{mime_type:f.type,data}},{text:istek}]}],generationConfig:{responseMimeType:'application/json'}})});
  if(!r.ok)throw Error('Gemini '+r.status);
  const t=(await r.json()).candidates[0].content.parts.map(p=>p.text||'').join('');
  return ogeler(t)
- }catch(e){if(yedek)return groqDosya(f);throw e}};
+ }catch(e){if(yedek)return groqDosya(f,istek);throw e}};
 window.yzOku=async c=>{
  if(al('zb-dur'))throw Error('Core’da acil durdurma açık');
  const yollar=[];
- if(al('gmn'))yollar.push(async()=>{const r=await israrli('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',sure:30000,headers:{'Content-Type':'application/json','x-goog-api-key':al('gmn')},body:JSON.stringify({contents:[{parts:[{text:istem(c)}]}]})});if(!r.ok)throw Error('Gemini '+r.status);return ayikla((await r.json()).candidates[0].content.parts.map(p=>p.text||'').join(''))});
+ if(al('pl-gmn'))yollar.push(async()=>{const r=await israrli('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',sure:30000,headers:{'Content-Type':'application/json','x-goog-api-key':al('pl-gmn')},body:JSON.stringify({contents:[{parts:[{text:istem(c)}]}]})});if(!r.ok)throw Error('Gemini '+r.status);return ayikla((await r.json()).candidates[0].content.parts.map(p=>p.text||'').join(''))});
  if(al('zb-groq'))yollar.push(async()=>{const r=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',signal:AbortSignal.timeout(30000),headers:{'Content-Type':'application/json',Authorization:'Bearer '+al('zb-groq')},body:JSON.stringify({model:'openai/gpt-oss-120b',messages:[{role:'user',content:istem(c)}]})});if(!r.ok)throw Error('Groq '+r.status);return ayikla((await r.json()).choices[0].message.content)});
- if(!yollar.length)throw Error('Gemini ya da Groq anahtarı yok');
+ if(!yollar.length)throw Error('planlayıcı Gemini anahtarı ya da Groq anahtarı yok');
  let hata;for(const y of yollar)try{return await y()}catch(e){hata=e}
  throw hata};
 })();
