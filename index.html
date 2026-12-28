@@ -1,6 +1,6 @@
 <!doctype html><!--
 zb-ne: Zabion ana sayfası
-zb-degisiklik: Kendi yapay zekâ ve gelişim motoru kaldırıldı, eski iş akışları kapatılıyor.
+zb-degisiklik: Zabion AI sohbet yardımcısı kaldırıldı.
 --><!-- YAPAY ZEKÂ: önce dosyadaki "zb-hakkinda" ve "zb-gunluk" bloklarını oku, son yapılanları söyle ve devam edelim mi diye sor. --><html lang="tr"><head><script>if(location.search==='?denetim'){window.__h=[];addEventListener('error',e=>__h.push(e.message||('Yüklenemedi: '+(e.target.src||e.target.href||'').slice(-60))),true);addEventListener('unhandledrejection',e=>__h.push(String(e.reason)))}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zabion: dijital biyoloji müzesi</title><link rel="icon" href="img/6843d187b22dd53f.png">
 <style>
@@ -1486,7 +1486,7 @@ async function sakla(){set('yz',JSON.stringify(B));if(ls('ghok')&&ls('ght')){if(
 const ogren=(istek,sonuc)=>{B.hafiza.push({istek:istek.slice(0,300),sonuc});B.hafiza=B.hafiza.slice(-60)};
 const kucult=async f=>{const i=await createImageBitmap(f),o=Math.min(1,1280/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*o;c.height=i.height*o;c.getContext('2d').drawImage(i,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.85).split(',')[1]};
 window.zac=ac;
-function ac(){
+function ac(){return;
  document.getElementById('yz')?.remove();const d=document.createElement('dialog');d.id='yz';
  d.innerHTML=`<h3>Yardımcı Zabion</h3><p><label>Örnek görsel<br><input type="file" accept="image/*"></label></p><textarea data-i rows="4" placeholder="Nasıl olmasını istiyorsun?"></textarea><p><button data-x="sor">Zabion’a sor</button> <button data-x="baska">Başka AI’ye sor</button> <button data-x="kapat">Kapat</button></p><textarea data-c rows="3" placeholder="Başka AI’nin cevabını buraya yapıştır"></textarea><p><button data-x="oku">Cevabı göster</button></p><p role="status"></p><div data-o></div><div data-a hidden><button data-x="onay">Onayla, aç</button> <button data-x="ret">Beğenmedim</button></div><p><button data-x="gsor">Başka AI’ye sor (komutu kopyala)</button> <button data-x="gindir">Komutu .txt indir</button></p><textarea data-gc rows="4" placeholder="Başka yapay zekânın cevabını buraya yapıştır"></textarea><p><label>ya da dosya yükle<br><input data-gf type="file" accept=".txt,.md,.json,.html,text/*"></label></p><p><button data-x="gekle">Cevabı değerlendir</button></p><h4 hidden>Kendi kendine gelişim</h4><p hidden><button data-x="kur"></button><button data-x="calistir"></button></p><h4>Gelen özellikler</h4><div data-z></div><h4>Kayıtlı cevaplar (${B.hafiza.length} ders)</h4><div data-g></div>`;
  d.insertAdjacentHTML('beforeend','<div data-alt aria-live="polite" style="position:sticky;bottom:0;background:#06120f;color:#9fc;font-size:12px;padding:6px 0">Hazır.</div>');
@@ -1768,7 +1768,7 @@ const benim=()=>decodeURIComponent(location.hash.slice(1)).startsWith('y:');
 function sayfa(){const s=B.sayfalar.find(p=>p.id===decodeURIComponent(location.hash.slice(1)).slice(2)),m=document.querySelector('main');if(!s){m.innerHTML='<p>Sayfa bulunamadı.</p>';return}ciz(m,s,true)}
 addEventListener('hashchange',e=>{if(!benim())return;e.stopImmediatePropagation();run++;STUDYO.stop();d3stop?.();d3stop=null;document.body.classList.remove('home','doku');scrollTo(0,0);sayfa()},true);
 function susle(){const kat=document.querySelector('.zc');
- const h=document.querySelector('[data-duzen]');if(h&&!h.parentNode.querySelector('.yzd')){const x=document.createElement('button');x.className='yzd';x.textContent='Yardımcı Zabion';x.onclick=ac;h.before(x)}}
+ const h=document.querySelector('[data-duzen]');if(h&&!h.parentNode.querySelector('.yzd')){const x=document.createElement('button');x.className='yzd';x.remove()}}
 new MutationObserver(susle).observe(document.body,{childList:true,subtree:true});
 bilgiAl('yardimci').then(v=>{const y=oku(ls('yz'));B=v?.sayfalar?v:y||B;susle();if(benim()){run++;sayfa()}});
 })();
@@ -2327,19 +2327,6 @@ addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&
 @keyframes zk{0%,100%{box-shadow:0 0 8px var(--e,#4ff0b4),0 0 18px var(--e,#4ff0b4)}50%{box-shadow:0 0 14px var(--e,#4ff0b4),0 0 36px var(--e,#4ff0b4)}}
 </style>
 <script>
-addEventListener('DOMContentLoaded',()=>{
- const b=document.createElement('button');b.id='zkure';b.type='button';b.textContent='Z';b.setAttribute('aria-label','Zabion AI');document.body.append(b);
- let x=innerWidth-84,y=innerHeight-160,bas=null,kaydi=false;
- try{const k=JSON.parse(localStorage.getItem('zb-kure'));if(k)[x,y]=k}catch(e){}
- const koy=()=>{x=Math.max(8,Math.min(x,innerWidth-74));y=Math.max(8,Math.min(y,innerHeight-74));b.style.left=x+'px';b.style.top=y+'px'};
- koy();addEventListener('resize',koy);
- b.onpointerdown=e=>{bas=[e.clientX,e.clientY,x,y];kaydi=false;b.setPointerCapture(e.pointerId)};
- b.onpointermove=e=>{if(!bas)return;const dx=e.clientX-bas[0],dy=e.clientY-bas[1];if(Math.hypot(dx,dy)>6)kaydi=true;if(kaydi){x=bas[2]+dx;y=bas[3]+dy;koy()}};
- b.onpointerup=b.onpointercancel=()=>{bas=null;try{localStorage.setItem('zb-kure',JSON.stringify([x,y]))}catch(e){}};
- b.onclick=e=>{e.stopPropagation();if(!kaydi)window.zac?.();kaydi=false};
-});
-</script>
-<script>
 addEventListener('load',()=>{
  const oku=k=>{try{return localStorage.getItem(k)}catch(e){return null}},yaz=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
  const anahtar=t=>'zb-taslak-'+[...t.attributes].map(a=>a.name).filter(a=>a.startsWith('data-')).join('-');
@@ -2405,8 +2392,8 @@ async function tur(){
   koy('zb-konular',JSON.stringify(K));koy('zb-bitti',JSON.stringify([...oku('zb-bitti',[]),konu].slice(-600)));durum()
  }catch(e){durum(e.message)}finally{calisiyor=false}
 }
-setInterval(tur,60000);
-addEventListener('load',async()=>{document.body.append(serit);await bak();await beyinAl();durum();tur();setInterval(beyinAl,300000);setInterval(()=>bak().then(()=>{if(!calisiyor)durum()}),60000)});
+
+
 function pdfYap(metin){
  const W=1240,H=1754,K=90,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
  const satir=[];g.font='30px sans-serif';
@@ -2777,7 +2764,7 @@ async function tur(){
  return L.length}
 async function bak(){
  if(!al('zb-topla')||calisiyor||Date.now()<sonraki||document.hidden||Date.now()-Number(localStorage.getItem('zb-topla-son'))<3600000)return;
-  localStorage.setItem('zb-topla-son',Date.now());
+  return;
  calisiyor=true;sonraki=Date.now()+3600000;
  try{const n=await tur();durum='Son tur: '+n+' konu. Toplam: '+await depo('readonly',o=>o.count())}
  catch(e){sonraki=Date.now()+600000;durum=e.message+'. 10 dakika bekliyorum.'}
@@ -2932,7 +2919,7 @@ const KATLAR=[
 ['Yapay Zekâ',['Gemini','Groq','OpenRouter','Mistral','DeepSeek']],
 ['Teknik',['Sağlık kontrolü','ntfy bildirimi','Cloudflare sunucusu','Çevrimdışı önbellek','PageSpeed']],
 ['Tasarımcı',['Tema renkleri','Kart kalıpları','Mobil kuralları','Renk karşıtlığı','Hizalama']],
-['Danışma',['Yardımcı Zabion','Sesli soru','Sesli okuma','Çeviri','Eksik soru kaydı']],
+['Danışma',['Sesli soru','Sesli okuma','Çeviri','Eksik soru kaydı']],
 ['Ar-Ge',['Büyüme ajanı','Ders düzenleme','Okuma günlüğü','Kaynak araştırma','Deneme sürümü']],
 ['Dosya Sorumlusu',['Dosya tanıma','Yer ve ad belirleme','Yedek alma','GitHub’a yükleme','Geri alma']]]]];
 // [üstü, birlikte çalıştıkları, işleyiş]
@@ -3297,8 +3284,8 @@ el('style',{textContent:`#zsx{position:fixed;inset:0;z-index:900;overflow:auto;b
 #zsx .tabs{display:grid!important;grid-template-columns:1fr 1fr;gap:4px;overflow:visible}#zsx .alt{grid-template-columns:1fr 1fr!important}#zsx .sim,#zsx .sim #sm{height:420px!important;width:100%!important}#zsx .sim .arac{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}#zsx .sim label{width:46%}#zsx .sim input[type=range]{width:100%}}
 `},document.head);
 const n=document.querySelector('header nav');0;
-addEventListener('click',e=>{if(e.target.closest?.('[data-n="sistemler"]')){e.preventDefault();e.stopImmediatePropagation();ac()}},true);
-addEventListener('click',e=>{const k=e.target.closest?.('.zd,.soon');if(k&&/Sistemler/.test(k.textContent)){e.preventDefault();e.stopImmediatePropagation();ac()}},true);
+addEventListener('click',e=>{if(e.target.closest?.('[data-n="sistemler"]')){}},true);
+addEventListener('click',e=>{const k=e.target.closest?.('.zd,.soon');if(k&&/Sistemler/.test(k.textContent)){}},true);
 })();
 </script>
 <script>
@@ -4548,6 +4535,7 @@ YAPILANLAR
 Görsel uygunluk, 3B model sınama, Veri çekme takibi, Bilgi doğrulama (Vikipedi ile), Sorunlu işler ve ilgili sorumlulara Gelen işler, Genel Müdür (görev panosu, onay kutusu, öncelik, günlük rapor, çakışma sırası), Otomatik işlem ve Acil durdurma, işlem günlüğü, geri alma, 3 deneme kuralı, Tasarımcı denetimi (hizalama henüz yok), konu türüne göre eksik alt başlık taraması, otomatik denetim turu. Gerçek anahtarlarla henüz denenmedi.
 
 SON DURUM (bu bölümü, dosyayı değiştiren yapay zekâ her teslimde günceller; kullanıcıdan not istenmez; en yeni satır en üstte)
+- 29.12.2026: Zabion AI sohbet yardımcısı ve arka plan öğrenmesi kapatıldı (denenmedi).
 - 29.12.2026: Gelişim motoru düğmeleri kaldırıldı; site açılınca eski üç iş akışını GitHub’da kapatıyor (denenmedi).
 - 29.12.2026: Kendi model, model eğitimi, arka plan öğrenme kurulumu ve otomatik büyüme kaldırıldı; GitHub’daki iş akışları elle kapatılmalı (denenmedi).
 - 29.12.2026: Bilim Editörü uyuşmayan Vikipedi maddesini kullanmıyor, eski itirazları yeniden tarıyor; metin kayıtlarında yalnız “Metni koru” var (denenmedi).
