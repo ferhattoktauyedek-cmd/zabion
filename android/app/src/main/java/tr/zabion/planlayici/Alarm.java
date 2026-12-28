@@ -10,9 +10,11 @@ public class Alarm extends BroadcastReceiver {
         m.createNotificationChannel(new NotificationChannel("plan", "Plan hatırlatmaları", NotificationManager.IMPORTANCE_HIGH));
         PendingIntent ac = PendingIntent.getActivity(c, 0, new Intent(c, MainActivity.class), PendingIntent.FLAG_IMMUTABLE);
         m.notify(n.getIntExtra("id", 0), new Notification.Builder(c, "plan")
-                .setSmallIcon(android.R.drawable.ic_popup_reminder)
-                .setContentTitle(n.getStringExtra("b"))
-                .setContentText(n.getStringExtra("m"))
+                .setSmallIcon(R.drawable.ic_bildirim)
+                .setColor(0xFF00A698)
+                .setContentTitle("Sıradaki görevin var: " + n.getStringExtra("b"))
+                .setContentText("Başlamaya hazır mısın? · " + n.getStringExtra("m"))
+                .setStyle(new Notification.BigTextStyle().bigText("Başlamaya hazır mısın?\n" + n.getStringExtra("m")))
                 .setContentIntent(ac)
                 .setAutoCancel(true)
                 .build());
