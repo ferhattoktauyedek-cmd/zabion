@@ -1820,13 +1820,14 @@ async function yayinla({icerik,sha}){if(!sha){const r=await gh('/git/blobs',{met
  const yedek='yedek/index-'+new Date().toISOString().slice(0,19).replace(/:/g,'-')+'.html',fazla=tum.filter(f=>/^yedek\/index-.*\.html$/.test(f.path)&&f.sha!==yeni).map(f=>f.path).sort().slice(0,-9);
  const t=await post('/git/trees',{base_tree:agac,tree:[{path:'index.html',mode:'100644',type:'blob',sha:yeni},{path:yedek,mode:'100644',type:'blob',sha:eski.sha},...fazla.map(path=>({path,mode:'100644',type:'blob',sha:null}))]}),c=await post('/git/commits',{message:'Site güncellendi',tree:t.sha,parents:[bas]});await post('/git/refs/heads/'+dal,{sha:c.sha},'PATCH');return}catch(e){if(e.kod!==422||deneme>=4)throw e;await new Promise(t=>setTimeout(t,2000*deneme))}}
 window.zbObsidian=()=>obsidian();
-function obsidian(){
+window.zbGom=(hedef,bolum)=>{document.getElementById('oc')?.remove();obsidian(hedef);const o=document.getElementById('oc');o.classList.add('tek','gomulu');o.querySelector(`[data-b="${bolum}"]`).click()};
+function obsidian(hedef){
  if(!(ls('ghok')&&ls('ght')))return cekmece();
  const d=document.createElement('dialog');d.id='oc';
  const BOL=[['genel','Genel bakış','M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'],['gorsel','Görseller','M3 5h18v14H3zM3 16l5-5 5 5 3-3 5 5'],['guncelle','Güncelleme','M12 16V4M7 9l5-5 5 5M4 20h16'],['sema','Şemalar','M4 4h6v6H4zM14 14h6v6h-6zM10 7h7v7'],['model','3B modeller','M12 3l9 5v8l-9 5-9-5V8zM3 8l9 5 9-5M12 13v8'],['anahtar','Anahtarlar','M14 10a5 5 0 1 0-4 4l1-1h2v-2h2zM7 8h.1'],['yedek','Yedek ve güvenlik','M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6z']];
  d.innerHTML=`<nav><button data-daralt aria-label="Menüyü daralt">☰ <span>Obsidian Control</span></button>${BOL.map(([k,a,p])=>`<button data-b="${k}" aria-label="${a}"><svg viewBox="0 0 24 24"><path d="${p}"/></svg><span>${a}</span></button>`).join('')}</nav>
  <header><div><h1></h1><small data-durum>GitHub bağlantısı sınanıyor…</small></div><div><button class="duzen" data-duzen></button><button data-kapat>Siteye dön</button></div></header><main></main><output aria-live="polite"></output>`;
- const yer=document.querySelector('#zcore:not([hidden]) main');if(!yer)return window.zbCore?.();yer.replaceChildren(d);d.show();d.onclose=()=>{d.remove();window.zbCore()};
+ const yer=hedef||document.querySelector('#zcore:not([hidden]) main');if(!yer)return window.zbCore?.();yer.replaceChildren(d);d.show();d.onclose=()=>{d.remove();if(!hedef)window.zbCore()};
  const dz=d.querySelector('[data-duzen]'),dzYaz=()=>{const a=!!ls('duzen');dz.textContent=a?'Düzenleme açık':'Düzenleme kapalı';dz.setAttribute('aria-pressed',a)};dzYaz();
   dz.onclick=()=>{set('duzen',ls('duzen')?'':'1');dzYaz();M.querySelectorAll('.gun').forEach(x=>x.remove());M.querySelectorAll('[data-s]').forEach(x=>delete x.dataset.s);route()};
   const q=s=>d.querySelector(s),ana=q('main'),say=t=>q('output').textContent=t;let no=0;
@@ -1851,7 +1852,7 @@ function obsidian(){
    for(const yol of l){const c=el('figure'),i=el('img'),f=el('input');i.loading='lazy';i.src=DEGISIM[yol]||yol;i.alt=yol;f.type='file';f.accept='image/*';c.append(i,f);
     f.onchange=async()=>{const x=f.files[0];if(!x)return;try{say('Yükleniyor…');const ad='sema-'+Date.now()+'.webp',bm=await createImageBitmap(x),o=Math.min(1,1600/Math.max(bm.width,bm.height)),cv=el('canvas');cv.width=bm.width*o;cv.height=bm.height*o;cv.getContext('2d').drawImage(bm,0,0,cv.width,cv.height);const blob=await new Promise(ok=>cv.toBlob(ok,'image/webp',.9));await yaz('gorseller',ad,blob);const eski=DEGISIM[yol];DEGISIM[yol]='gorseller/'+ad;await yazMap();if(eski)await sil('gorseller',[eski.split('/')[1]]);i.src=URL.createObjectURL(blob);say('Değiştirildi. Yayına çıkması birkaç dakika sürebilir.')}catch(e){say(e.message)}};
     dugme(c,'Eskisine dön',async()=>{const eski=DEGISIM[yol];if(!eski)throw Error('Bu görsel zaten ilk hali.');delete DEGISIM[yol];await yazMap();await sil('gorseller',[eski.split('/')[1]]);i.src=yol;say('İlk görsele dönüldü.')});iz.append(c)}},
- async model(n){const l=await modeller();if(n!==no)return;const k=kart('3B sistem kayıtları',l.length?'Kaydı açınca model ekranı gelir.':'Henüz model yayımlanmadı.');for(const f of l){const s=el('div','satir'),ad=f.name.replace('.json','');s.append(el('span','',ad+', '+boyut(f.size)));dugme(s,'Aç',()=>{d.close();simAc(ad,ad.replace(/^canli-/,''))});k.append(s)}
+ async model(n){const l=await modeller();if(n!==no)return;const k=kart('3B sistem kayıtları',l.length?'Kaydı açınca model ekranı gelir.':'Henüz model yayımlanmadı.');for(const f of l){const s=el('div','satir'),ad=f.name.replace('.json','');s.append(el('span','',ad+', '+boyut(f.size)));dugme(s,'Aç',()=>{d.close();if(hedef){history.replaceState(null,'',location.pathname);document.getElementById('zcore').hidden=true}simAc(ad,ad.replace(/^canli-/,''))});k.append(s)}
    const t=await liste('modeller');if(n!==no)return;const m=kart('3B dosyalar',t.length?'':'Klasör boş.');for(const f of t)m.append(el('div','satir',f.name+', '+boyut(f.size)))},
   async anahtar(){const k=kart('API anahtarları','Yalnızca bu cihazda saklanır. Yazdığınız anda kaydedilir.');for(const [a,e] of [['ght','GitHub'],['gmn','Gemini'],['sft','Sketchfab']]){const l=el('label','',e+' '),i=el('input'),r=el('em','',ls(a)?'Kayıtlı':'Girilmemiş');i.type='password';i.value=ls(a);i.autocomplete='new-password';i.oninput=()=>{set(a,i.value.trim());r.textContent=i.value?'Kayıtlı':'Girilmemiş'};l.append(r,i);k.append(l)}
    dugme(k,'Bu cihazdaki anahtarları sil',async()=>{if(!await ZB.onay('Bu cihazdaki tüm anahtarlar silinsin mi?'))return;['ght','gmn','sft','ghok','acik','duzen'].forEach(a=>{try{localStorage.removeItem(a)}catch(e){}});d.close();location.reload()},'kritik');
@@ -3333,51 +3334,55 @@ const KATLAR=[
 ['3. kat · Yönetim',[['Genel Müdür',['Görev panosu','Öncelik sıralaması','Onay kutusu','Günlük rapor','Çakışma çözücü']]]],
 ['2. kat · Denetim',[['Kalite Kontrol',['Görsel uygunluk','3B model sınama','Veri çekme takibi','Bilgi doğrulama','Sorunlu işler']]]],
 ['1. kat · Sorumlular',[
-['3B Model',['GLB/GLTF','Sketchfab','NIH 3D','Fotoğraftan model','Toplu model']],
-['Görsel',['Commons','Openverse','Görsel yapıştırma','Kırpma ve arka plan silme','Şema yönetimi']],
+['3B Model',[]],
+['Görsel',[]],
 ['Bilim Editörü',['Bilgi motoru','Vikipedi','PubMed','Europe PMC','Crossref']],
 ['Canlılar',['GBIF','iNaturalist','Catalogue of Life','Wikidata ad doğrulama','Yayılış haritası']],
 ['Molekül ve Doku',['UniProt','RCSB PDB','HuBMAP','Michigan histoloji','Reactome']],
 ['Yapay Zekâ',['Gemini','Groq','OpenRouter','Mistral','DeepSeek']],
 ['Teknik',['Sağlık kontrolü','ntfy bildirimi','Cloudflare sunucusu','Çevrimdışı önbellek','PageSpeed']],
-['Yayıncı',['Yayımlama','Yedek','Geri alma','Dosyalar','GitHub görevleri']],
 ['Tasarımcı',['Tema renkleri','Kart kalıpları','Mobil kuralları','Renk karşıtlığı','Hizalama']],
 ['Danışma',['Yardımcı Zabion','Sesli soru','Sesli okuma','Çeviri','Eksik soru kaydı']],
 ['Ar-Ge',['Büyüme ajanı','Ders düzenleme','Okuma günlüğü','Kaynak araştırma','Deneme sürümü']],
 ['Dosya Sorumlusu',['Dosya tanıma','Yer ve ad belirleme','Yedek alma','GitHub’a yükleme','Geri alma']]]]];
 // [üstü, birlikte çalıştıkları, işleyiş]
 const BAG={
-'Dosya Sorumlusu':['Genel Müdür','Yayıncı, 3B Model, Teknik','Verdiğin dosyayı tanır, yerini ve adını belirler; onayınla yedek alıp GitHub’a yükler.'],
+'Dosya Sorumlusu':['Genel Müdür','3B Model, Teknik','Verdiğin dosyayı tanır, yerini ve adını belirler; onayınla yedek alıp GitHub’a yükler.'],
 'Sen':['Yok','Genel Müdür','Onay kutusuna düşen işleri onaylar ya da geri çevirirsin.'],
 'Genel Müdür':['Sen','Kalite Kontrol ve bütün sorumlular','Raporu alır, sıraya koyar, işi sorumluya verir, sonucu sana sunar.'],
 'Kalite Kontrol':['Genel Müdür','Bütün sorumlular','Yapılan işi sınar. Sorunluysa sorumluya geri yollar, en fazla 3 denemeden sonra Sorunlu işlere atar.'],
-'3B Model':['Genel Müdür','Kalite Kontrol, Bilim Editörü, Yayıncı','Model bulur, Kalite Kontrol açılışını sınar, onaydan sonra Yayıncı yayımlar.'],
-'Görsel':['Genel Müdür','Kalite Kontrol, Bilim Editörü, Tasarımcı, Yayıncı','Görsel bulur, uygunluk kontrolünden geçirir, onaya yollar.'],
+'3B Model':['Genel Müdür','Kalite Kontrol, Bilim Editörü, Dosya Sorumlusu','Model bulur, Kalite Kontrol açılışını sınar, onaydan sonra Dosya Sorumlusu yükler.'],
+'Görsel':['Genel Müdür','Kalite Kontrol, Bilim Editörü, Tasarımcı, Dosya Sorumlusu','Görsel bulur, uygunluk kontrolünden geçirir, onaya yollar.'],
 'Bilim Editörü':['Genel Müdür','Canlılar, Molekül ve Doku, Kalite Kontrol','Kaynaktan taslak hazırlar, ikinci kaynakla sınatır, onaysız yayımlamaz.'],
 'Canlılar':['Genel Müdür','Bilim Editörü, Görsel','Ad ve sınıflandırmayı doğrular, veriyi Bilim Editörüne verir.'],
 'Molekül ve Doku':['Genel Müdür','Bilim Editörü, 3B Model','Protein, molekül ve doku verisini çeker.'],
 'Yapay Zekâ':['Genel Müdür','Yapay zekâ kullanan herkes','İsteği uygun modele yollar, sınır dolunca yedeğe geçer.'],
-'Teknik':['Genel Müdür','Yayıncı, Tasarımcı','Siteyi denetler, sorunu bildirir.'],
-'Yayıncı':['Genel Müdür','Teknik ve içerik sorumluları','Önce yedek alır, onaylı işi yayımlar, gerekirse geri alır.'],
+'Teknik':['Genel Müdür','Tasarımcı','Siteyi denetler, sorunu bildirir.'],
 'Tasarımcı':['Genel Müdür','Teknik, Görsel, Kalite Kontrol','Kusuru işaretler, düzeltme taslağını onaya yollar.'],
 'Danışma':['Genel Müdür','Bilim Editörü','Ziyaretçiye cevap verir, cevapsız soruyu Bilim Editörüne iletir.'],
-'Ar-Ge':['Genel Müdür','Yapay Zekâ, Yayıncı','Yeni yöntemi deneme sürümünde sınar.']};
+'Ar-Ge':['Genel Müdür','Yapay Zekâ, Dosya Sorumlusu','Yeni yöntemi deneme sürümünde sınar.']};
 const YENI=['Görev panosu','Öncelik sıralaması','Onay kutusu','Günlük rapor','Çakışma çözücü','3B model sınama','Veri çekme takibi','Bilgi doğrulama','Sorunlu işler','Reactome','PageSpeed','Renk karşıtlığı','Hizalama','Eksik soru kaydı','Okuma günlüğü','Kaynak araştırma'];
 // Mevcut ekranı olan sistemler (@ ile başlayanlar Core bölümü)
 const BAGLI={};
-for(const[h,l] of [['model',['GLB/GLTF','Sketchfab','NIH 3D','Fotoğraftan model','Toplu model']],['gorsel',['Commons','Openverse','Görsel yapıştırma','Kırpma ve arka plan silme']],['sema',['Şema yönetimi']],['guncelle',['Yayımlama','Yedek','Geri alma']],['anahtar',['Gemini','OpenRouter','Mistral','DeepSeek','Cloudflare sunucusu']],['@dosya',['Dosyalar']],['@gorev',['GitHub görevleri']]])for(const x of l)BAGLI[x]=h;
+for(const[h,l] of [['anahtar',['Gemini','OpenRouter','Mistral','DeepSeek','Cloudflare sunucusu']]])for(const x of l)BAGLI[x]=h;
 function zbKatlar(eski){
  const k=document.createElement('div');k.className='zbk';
  const yap=(t,o,p)=>{const e=Object.assign(document.createElement(t),o);p.append(e);return e};
  const kutu='border:1px solid #30414C;border-radius:8px;padding:10px 12px;margin:0 0 8px';
- for(const[kat,kisiler] of KATLAR){yap('h2',{textContent:kat},k).style.margin='16px 0 8px';
-  for(const[ad,parca] of kisiler){const d=yap('details',{},k);d.name='zb-sorumlu';d.style.cssText=kutu;const o=yap('summary',{textContent:ad},d);o.style.cssText='cursor:pointer;display:flex;justify-content:space-between;align-items:center';
-   yap('span',{textContent:'İncele'},o).style.cssText='border:1px solid #30414C;border-radius:8px;padding:6px 12px;background:#263640';
+ for(const[kat,kisiler] of KATLAR){const w=yap('div',{className:kisiler.length>1?'kat dallar':'kat'},k);
+  for(const[ad,parca] of kisiler){const d=yap('details',{},w);d.name='zb-sorumlu';d.addEventListener('toggle',()=>requestAnimationFrame(()=>{for(const c of w.children)c.dataset.yan=c.offsetLeft>w.clientWidth/3?'sag':'sol'}));d.style.cssText=kutu;const o=yap('summary',{textContent:ad},d);yap('small',{textContent:kat.split(' · ')[1]==='Sorumlular'?'Sorumlu':kat.split(' · ')[1]},o);
    const[ust,bag,isleyis]=BAG[ad];for(const[a,v] of [['Bağlı olduğu',ust],['Birlikte çalıştığı',bag],['İşleyiş',isleyis],['Sistemleri','']]){const r=yap('div',{},d);r.style.padding='8px 0 0';yap('b',{textContent:a+(v?': ':'')},r);r.append(v)}
    if(ad==='Görsel'||ad==='3B Model'||ad==='Bilim Editörü'||ad==='Kalite Kontrol'){
     yap('div',{textContent:'● '+(ad==='Kalite Kontrol'?'Sorunlu işler':'Gelen işler')+' (çalışıyor)'},d).style.padding='6px 0 0';
     const kap=yap('div',{},d),ciz=()=>{if(!kap.isConnected)return document.removeEventListener('zb-is',ciz);window.zbSorunlu(kap,ad==='Görsel'?'g':ad==='3B Model'?'m':ad==='Bilim Editörü'?'b':'')};
     document.addEventListener('zb-is',ciz);d.addEventListener('toggle',()=>d.open&&ciz())}
+   for(const[yazi,bol] of ({}[ad]||[])){const x=yap('div',{textContent:'◐ '+yazi},d);x.style.padding='6px 0 0';yap('button',{type:'button',textContent:'Ekranı aç',onclick:()=>window.zbBolum(bol)},x)}
+   if(ad==='Tasarımcı'){const x=yap('div',{textContent:'● Sayfa düzenleme modu'},d);x.style.padding='6px 0 0';const t=yap('button',{type:'button',textContent:localStorage.getItem('duzen')?'Kapat':'Aç',onclick:()=>{const a=!localStorage.getItem('duzen');localStorage.setItem('duzen',a?'1':'');t.textContent=a?'Kapat':'Aç'}},x)}
+   if(ad==='3B Model'){const x=yap('details',{},d);x.style.padding='8px 0 0';yap('summary',{textContent:'Depodaki 3B kayıt ve dosyalar'},x);const ic=yap('div',{},x);x.ontoggle=()=>{x.open?window.zbGom(ic,'model'):ic.replaceChildren()};
+    yap('small',{textContent:'Model arama ve ekleme konu sayfasında.'},d)}
+   if(ad==='Teknik'){for(const[yazi,bol] of [['Bağlantılar ve anahtarlar','baglanti'],['Ayarlar ve oturum','ayar']]){const x=yap('details',{},d);x.name='zb-teknik';x.style.padding='8px 0 0';yap('summary',{textContent:yazi},x);const ic=yap('div',{},x);x.ontoggle=()=>{x.open?window.zbIc(ic,bol):ic.replaceChildren()}}}
+   if(ad==='Görsel'){for(const[yazi,bol] of [['Depodaki görseller ve yükleme','gorsel'],['Sitedeki görsel ve şemaları değiştir','sema']]){const x=yap('details',{},d);x.name='zb-gorsel';x.style.padding='8px 0 0';yap('summary',{textContent:yazi},x);const ic=yap('div',{},x);x.ontoggle=()=>{x.open?window.zbGom(ic,bol):ic.replaceChildren()}}
+    yap('small',{textContent:'Arama, yapıştırma ve kırpma konu sayfasındaki görsel seçicide.'},d)}
    if(ad==='Görsel')window.zbEksikGorsel?.(d,(t,m,p)=>{const e=document.createElement(t);if(m)e.textContent=m;if(t==='button'){e.type='button';e.style.margin='4px 6px 4px 0'}p.append(e);return e});
    if(ad==='Genel Müdür'){
     yap('div',{textContent:'● '+parca.join(', ')+' (çalışıyor)'},d).style.padding='6px 0 0';
@@ -3389,7 +3394,7 @@ function zbKatlar(eski){
     const is={'Görsel uygunluk':['5 görseli incele','zbGorselKontrol'],'3B model sınama':['15 modeli sına','zb3bSina'],'Veri çekme takibi':['Kaynakları yokla','zbKaynakTakip'],'Bilgi doğrulama':['1 konuyu doğrula','zbBilgiDogrula'],'Renk karşıtlığı':['Sayfayı denetle','zbTasarim'],'Bilgi motoru':['Eksik başlıkları tara','zbEksikBaslik'],'PageSpeed':['Hızı ölç','zbHiz'],'Reactome':['Yol ara','zbReactome'],'Okuma günlüğü':['Not ekle','zbGunluk'],'Eksik soru kaydı':['Soruları göster','zbSorular'],'PubMed':['Makale bul','zbPubMed'],'Wikidata ad doğrulama':['Ad doğrula','zbWikidata'],'Son onay':['Onay kutusuna git','zbOnayaGit'],'Catalogue of Life':['Ad ara','zbCol'],'HuBMAP':['Atlası aç','zbHubmap'],'Michigan histoloji':['Siteyi aç','zbMichigan'],'Yayılış haritası':['Harita aç','zbYayilis'],'ntfy bildirimi':['Deneme bildirimi yolla','zbNtfy'],'Groq':['Anahtar gir','zbGroq'],'Tema renkleri':['Renkleri göster','zbTema'],'Kart kalıpları':['Kartları say','zbKart'],'Mobil kuralları':['Mobil denetimi yap','zbTasarim'],'Hizalama':['Hizayı denetle','zbHizala'],'Yardımcı Zabion':['Yardımcıyı aç','zbYardimci'],'Sesli soru':['Sesle sor','zbSesSor'],'Sesli okuma':['Metin oku','zbSesOku'],'Çeviri':['Çevir','zbCevir'],'Büyüme ajanı':['Büyüme Merkezi’ni aç','zbBuyume'],'Ders düzenleme':['Dersleri göster','zbDers'],'Kaynak araştırma':['Kaynak ara','zbKaynakAra']}[x];
     const hedef=BAGLI[x];
     if(!is&&hedef){const r=yap('div',{textContent:'◐ '+x+' '},d);r.style.padding='6px 0 0';
-     yap('button',{type:'button',textContent:'Ekranı aç',onclick:()=>{if(hedef[0]==='@'){document.getElementById('oc')?.close();return window.zbBolum(hedef.slice(1))}document.getElementById('oc')||window.zbObsidian();document.querySelector(`#oc [data-b="${hedef}"]`)?.click()}},r);continue}
+     yap('button',{type:'button',textContent:'Ekranı aç',onclick:()=>{if(hedef[0]==='@'){document.getElementById('oc')?.close();return window.zbBolum(hedef.slice(1))}document.getElementById('oc')||window.zbObsidian();document.getElementById('oc')?.classList.add('tek');document.querySelector(`#oc [data-b="${hedef}"]`)?.click()}},r);continue}
     const kaynak=!is&&window.zbKaynaklar?.find(k=>k[0]===x);
     if(kaynak){const r=yap('div',{textContent:'● '+x+' '},d);r.style.padding='6px 0 0';const sonuc=document.createElement('span');sonuc.setAttribute('role','status');
      yap('button',{type:'button',textContent:'Bağlantıyı yokla',onclick:async e=>{const b=e.target;b.disabled=true;sonuc.textContent=' Yoklanıyor…';try{const y=await fetch(kaynak[1],{cache:'no-store',signal:AbortSignal.timeout(15000)});sonuc.textContent=y.ok?' Çalışıyor':' Hata '+y.status}catch(h){sonuc.textContent=' Ulaşılamadı'}b.disabled=false}},r);r.append(sonuc);continue}
@@ -3405,6 +3410,7 @@ function zbKatlar(eski){
  yap('div',{textContent:document.getElementById('zb-hakkinda')?.textContent.trim()||''},h).style.cssText='white-space:pre-wrap;padding-top:8px';
  const d=yap('details',{},k);d.style.cssText=kutu;yap('summary',{textContent:'Mevcut şirket araçları'},d);d.dataset.aracKutu='';d.append(eski);
  return k}
+window.zbSirketCiz=()=>zbKatlar(panel());
 new MutationObserver(()=>{const nav=document.querySelector('dialog>nav button[data-b="anahtar"]')?.parentElement;if(!nav||nav.querySelector('#zsb'))return;
  const d=nav.parentElement;el('button',{type:'button',id:'zsb',textContent:'🏢 Şirket',onclick:e=>{e.stopPropagation();d.querySelector(':scope>header h1').textContent='Şirket';d.querySelector(':scope>main').replaceChildren(zbKatlar(panel()))}},nav)}).observe(document.body,{childList:true,subtree:true});
 })();
@@ -4271,7 +4277,7 @@ Z progress{width:100%;height:6px;accent-color:#3b82f6}Z input[type=password],Z s
 @media(max-width:700px){Z{grid-template-columns:minmax(0,1fr)}Z .n{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-right:0;border-bottom:1px solid #1e2c47}Z .n b,Z .n .d{grid-column:1/-1}}`.replace(/Z(?=[ {\[.])/g,Z);
 document.head.append(zs);
 const al_=k=>localStorage.getItem(k)||'';
-let zsek=al_('zb-core-bas')||'genel',zac=false;
+let zsek='sirket',zac=false;
 const zyetki=()=>!!(al_('ghok')&&al_('ght'));
 const zcekmece=[['Genel',['genel','denetim']],['İçerik',['@gorsel','@sema','@model','!duzen']],['Yayın ve dosyalar',['@guncelle','yayin','dosya','gorev']],['Ayarlar',['baglanti','ayar','@sirket']]];
 const zad={gorsel:'Görseller',sema:'Şemalar',model:'3B modeller',guncelle:'Güncelle ve yedekle',sirket:'Şirket'};
@@ -4417,6 +4423,7 @@ window.zbMudur=async kap=>{
  zbGeriListe(kap,yap);
  // Eksikler: Core > Denetim'deki liste, sorumlusuyla birlikte
  yap('b','Eksikler',kap).style.cssText='display:block;margin-top:14px';
+ yap('div','Toplam konu: '+L.length,kap);
  for(const[ad,tur,kim]of[['Görseli eksik','ana','Görsel'],['3B modeli eksik','3b','3B Model'],['Şeması eksik','sema','Görsel']]){
   const x=zsay(tur),d=yap('details','',kap);d.style.cssText='border-top:1px solid #30414C;padding:8px 0';
   yap('summary',`${ad}: ${x.eksik.length} · sorumlu: ${kim}`,d);
@@ -4703,29 +4710,26 @@ window.zbEksikGorsel=(d,yap)=>{
   b.disabled=false};
  b.onclick=goster;
 };
+window.zbIc=(k,t)=>{if(t==='baglanti'||t==='ayar'){const sahip=location.hostname.split('.')[0],depo=location.pathname.split('/')[1],gh=`https://github.com/${sahip}/${depo}`,dis=(u,a)=>`<a class="d" href="${u}" target="_blank" rel="noopener">${a}</a>`;zc.querySelectorAll('#zdur').forEach(e=>e.remove());k.innerHTML=t==='baglanti'?`<div class="k"><h3>GitHub anahtarı</h3><p><small>Depo: ${esc(sahip+'/'+depo)}</small></p><input type="password" id="zgh" autocomplete="off" placeholder="Yeni anahtar"><button id="zgir">Sına ve kaydet</button></div>`+zanahtar('gmn','Gemini')+zanahtar('sft','Sketchfab')+`<div class="k"><button id="zsina">Tüm anahtarları sına</button><p id="zdur" role="status"></p></div>`:`<div class="k"><h3>Görünüm</h3><button id="zyazi">${al_('zb-core-buyuk')==='1'?'Normal yazıya dön':'Büyük yazı kullan'}</button></div><div class="k"><h3>GitHub sayfaları</h3>${dis(gh,'Depo')}${dis(gh+'/actions','Actions')}${dis(gh+'/settings/pages','Yayın ayarları (Pages)')}</div><div class="k"><h3>Oturum</h3><button id="zsil">Bu cihazdan çık</button></div>`;return}zc.querySelectorAll('#zic,#zdur').forEach(e=>e.remove());k.innerHTML='<p id="zdur" role="status"></p><div id="zic">Yükleniyor…</div>';t==='dosya'?zdizin(zyol):zgorev()};
 const zsay=t=>{const h=L.filter(k=>zvar(k,t));return{h,eksik:h.filter(k=>!dolu(k,t))}};
 const zkart=(a,x)=>`<div class="k">${a}<b>${x.h.length-x.eksik.length} / ${x.h.length}</b><progress max="${x.h.length}" value="${x.h.length-x.eksik.length}"></progress></div>`;
 const zliste=(a,x)=>`<details class="k"><summary>${a}: ${x.eksik.length}</summary>${x.eksik.map(k=>`<a style="display:block;color:#93c5fd;padding:6px 0" href="#kayit/${k.id}">${esc(k.ad)} <small>(${esc(k.bad)})</small></a>`).join('')}</details>`;
-const zmenu=[['genel','Genel Bakış'],['denetim','Denetim'],['dosya','Dosyalar'],['gorev','Görevler'],['yayin','Yayınla ve geri dön'],['baglanti','Bağlantılar'],['ayar','Ayarlar']];
+const zmenu=[['sirket','Şirket'],['dosya','Dosyalar'],['gorev','Görevler'],['yayin','Yayınla ve geri dön'],];
 const zanahtar=(k,a)=>`<div class="k"><h3>${a} anahtarı</h3><p><small>${al_(k)?'Kayıtlı':'Kayıtlı değil'}. Yalnızca bu cihazda saklanır.</small></p><input type="password" id="z_${k}" autocomplete="off" placeholder="Yeni anahtar"><button data-kaydet="${k}">Kaydet</button></div>`;
 function core(){
  zc.hidden=location.hash!=='#core'||!(zyetki()||zac);if(zc.hidden)return;
  zc.classList.toggle('buyuk',al_('zb-core-buyuk')==='1');
  if(!zyetki()){zc.innerHTML='<main style="grid-column:1/-1"><div class="k"><h2>Yönetici girişi</h2><p>GitHub anahtarını yapıştır.</p><input type="password" id="zgh" autocomplete="off"><button id="zgir">Giriş</button><p id="zdur" role="status"></p><a class="d" href="#">Siteye dön</a></div></main>';return}
- if(!zmenu.some(x=>x[0]===zsek))zsek='genel';
+ if(!zmenu.some(x=>x[0]===zsek))zsek='sirket';
  const sahip=location.hostname.split('.')[0],depo=location.pathname.split('/')[1],gh=`https://github.com/${sahip}/${depo}`;
  const dis=(u,a)=>`<a class="d" href="${u}" target="_blank" rel="noopener">${a}</a>`;
  let ic='';
- if(zsek==='genel'||zsek==='denetim'){const g=zsay('ana'),m=zsay('3b'),se=zsay('sema');
-  ic=zsek==='genel'?`<div class="g"><div class="k">Toplam konu<b>${L.length}</b></div>${zkart('Görsel',g)}${zkart('3B model',m)}${zkart('Şema',se)}</div>`
-  :zliste('Görseli eksik',g)+zliste('3B modeli eksik',m)+zliste('Şeması eksik',se)+'<p><small>Sayılar bu cihazın gördüğü kayıtlara göredir.</small></p>';}
  if(zsek==='yayin')ic=`<div class="k"><p>Dosya seç veya kodu yapıştır. Eski sürüm önce yedek klasörüne kaydedilir.</p><input type="file" accept=".html" id="zdos"><p><textarea id="zkod" placeholder="Kodu buraya yapıştır"></textarea></p><button id="zyay">Yedekle ve yayınla</button><p id="zdur" role="status"></p></div>`;
  if(zsek==='yayin')ic+=`<div class="k"><h3>Yedekler</h3><button id="zyedek">Şimdi yedek al</button><button id="zyliste">Yedekleri gör ve geri dön</button></div>`;
  if(zsek==='arac')ic=`<div class="k">${[['gorsel','Görseller'],['guncelle','Güncelleme'],['sema','Şemalar'],['model','3B modeller'],['anahtar','Ek API’ler'],['yedek','Şifre ve güvenlik'],['genel','Yardımcı Zabion ve diğerleri']].map(([k,a])=>`<button data-arac="${k}">${a}</button>`).join('')}<p id="zdur" role="status"></p></div>`;
- if(zsek==='baglanti')ic=`<div class="k"><h3>GitHub anahtarı</h3><p><small>Depo: ${esc(sahip+'/'+depo)}</small></p><input type="password" id="zgh" autocomplete="off" placeholder="Yeni anahtar"><button id="zgir">Sına ve kaydet</button></div>`+zanahtar('gmn','Gemini')+zanahtar('sft','Sketchfab')+`<div class="k"><button id="zsina">Tüm anahtarları sına</button><p id="zdur" role="status"></p></div>`;
- if(zsek==='ayar')ic=`<div class="k"><h3>Görünüm</h3><p><small>Açılış bölümü</small></p><select id="zbas">${zmenu.map(([i,a])=>`<option value="${i}" ${al_('zb-core-bas')===i?'selected':''}>${a}</option>`).join('')}</select><button id="zyazi">${al_('zb-core-buyuk')==='1'?'Normal yazıya dön':'Büyük yazı kullan'}</button></div><div class="k"><h3>GitHub sayfaları</h3>${dis(gh,'Depo')}${dis(gh+'/actions','Actions')}${dis(gh+'/settings/pages','Yayın ayarları (Pages)')}</div><div class="k"><h3>Oturum</h3><button id="zsil">Bu cihazdan çık</button></div>`;
  if(zsek==='dosya'||zsek==='gorev'){ic='<p id="zdur" role="status"></p><div id="zic">Yükleniyor…</div>';setTimeout(()=>zsek==='dosya'?zdizin(zyol):zgorev())}
- zc.innerHTML=`<div class="n"><b>ZABION CORE</b>${zmenuHtml()}<a class="d" href="#">Siteye dön</a></div><main><h2>${(zmenu.find(x=>x[0]===zsek)||zmenu[0])[1]}</h2><p id="zarac" role="status"></p>${ic}</main>`;
+ zc.innerHTML=`<div class="n"><b>ZABION CORE</b><button data-z="sirket">‹ Şirket</button><a class="d" href="#">Siteye dön</a></div><main><h2>${(zmenu.find(x=>x[0]===zsek)||zmenu[0])[1]}</h2><p id="zarac" role="status"></p>${ic}</main>`;
+ if(zsek==='sirket')zc.querySelector('main').append(window.zbSirketCiz());
 }
 async function zyayinla(){
  const d=zc.querySelector('#zdur'),btn=zc.querySelector('#zyay'),f=zc.querySelector('#zdos').files[0];
@@ -4771,7 +4775,7 @@ const zyolu=p=>'contents/'+p.split('/').map(encodeURIComponent).join('/');
 const zb64=t=>new Promise(c=>{const r=new FileReader();r.onload=()=>c(r.result.split(',')[1]||'');r.readAsDataURL(new Blob([t]))});
 const zyaz_=m=>{const d=zc.querySelector('#zdur');if(d)d.textContent=m};
 async function zdizin(p){
- try{const l=await(await ziste(zyolu(p))).json(),k=zc.querySelector('#zic');if(!k||zsek!=='dosya')return;zyol=p;zacik=null;
+ try{const l=await(await ziste(zyolu(p))).json(),k=zc.querySelector('#zic');if(!k)return;zyol=p;zacik=null;
   k.innerHTML=`<div class="k"><p>/${esc(p)}</p>${p?`<button data-dizin="${encodeURIComponent(p.split('/').slice(0,-1).join('/'))}">Üst klasör</button>`:''}${l.map(f=>`<button data-${f.type==='dir'?'dizin':'dosya'}="${encodeURIComponent(f.path)}">${f.type==='dir'?'Klasör: ':''}${esc(f.name)}</button>`).join('')}</div><div class="k"><button id="zyeni">Yeni dosya</button></div>`;
  }catch(e){zyaz_('Okunamadı: '+e.message)}
 }
@@ -4784,7 +4788,7 @@ async function zac_(p){
  }catch(e){zyaz_('Açılamadı: '+e.message)}
 }
 async function zgorev(){
- try{const w=await(await ziste('actions/workflows')).json(),r=await(await ziste('actions/runs?per_page=10')).json(),k=zc.querySelector('#zic');if(!k||zsek!=='gorev')return;
+ try{const w=await(await ziste('actions/workflows')).json(),r=await(await ziste('actions/runs?per_page=10')).json(),k=zc.querySelector('#zic');if(!k)return;
   k.innerHTML=`<div class="k"><h3>Görevler</h3>${w.workflows.map(x=>`<button data-calistir="${x.id}">Çalıştır: ${esc(x.name)}</button>`).join('')||'Görev yok.'}</div><div class="k"><h3>Son çalışmalar</h3>${r.workflow_runs.map(x=>`<p>${esc(x.name)}: ${esc(x.conclusion||x.status)}<br><small>${new Date(x.created_at).toLocaleString('tr')}</small></p>`).join('')||'Kayıt yok.'}</div>`;
  }catch(e){zyaz_('Görevler okunamadı: '+e.message+'. Anahtarın Actions iznini kontrol et.')}
 }
@@ -4817,6 +4821,8 @@ zc.addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.arac
  catch(x){const p=zc.querySelector('#zarac');if(p)p.textContent='Açılamadı: '+x.message}});
 zc.addEventListener('toggle',e=>{const d=e.target.dataset?.c;if(d)zacik_[e.target.open?'add':'delete'](d)},true);
 zs.textContent+=`#zcore#zcore #oc#oc[open]{position:static;width:100%;height:auto;max-width:none;max-height:none;margin:0;border:0;padding:0}#zcore#zcore #oc#oc [data-kapat]{display:none}`;
+zs.textContent+=`#zcore#zcore #oc#oc.gomulu header{display:none}`;
+zs.textContent+=`.zbk .kat{position:relative;padding-top:26px}.zbk .kat:first-child{padding-top:0}.zbk .kat:not(:first-child)::before{content:'';position:absolute;left:calc(50% - 1px);top:0;height:26px;width:2px;background:#39B99A}.zbk .kat>details{position:relative;margin:0 auto!important;max-width:80%;border:1.5px solid #39B99A!important;border-radius:14px!important;background:#16232c}.zbk .kat>details>summary{list-style:none;cursor:pointer;text-align:center;font-weight:700}.zbk .kat>details>summary::-webkit-details-marker{display:none}.zbk .kat>details>summary small{display:block;font-weight:400;color:#5eead4;margin-top:2px}.zbk .kat>details[open]{max-width:100%}.zbk .dallar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 24px;grid-auto-flow:row dense;align-items:start}.zbk .dallar:not(:first-child)::before{height:calc(100% - 30px)}.zbk .dallar>details{max-width:100%;width:100%;box-sizing:border-box;z-index:1}.zbk .dallar>details[open]{grid-column:1/-1}.zbk .dallar>details:not([open])::after{content:'';position:absolute;top:50%;width:13px;height:2px;background:#39B99A}.zbk .dallar>details:nth-child(odd)::after,.zbk .dallar>details[data-yan=sol]::after{right:-14px;left:auto}.zbk .dallar>details:nth-child(even)::after,.zbk .dallar>details[data-yan=sag]::after{left:-14px;right:auto}`;
 zs.textContent+=`.zbk.zbk details>div:has(>button){display:flex;justify-content:space-between;align-items:center;gap:8px}#oc#oc .zbk details>div>button{width:auto!important;flex:none;min-height:36px!important;height:auto;margin:0!important;padding:4px 12px!important}`;
 zs.textContent+=`${Z} .n{display:block}${Z} .n summary{padding:12px 4px;cursor:pointer;font-weight:600}${Z} .n details button{margin:0 0 6px!important}
 #oc.tek nav,#oc.tek [data-duzen]{display:none}#oc#oc.tek[open]{grid-template:auto 1fr auto/minmax(0,1fr)}#oc#oc.tek header{grid-row:1}#oc#oc.tek main{grid-row:2}#oc#oc.tek output{grid-column:1;grid-row:3}`;
