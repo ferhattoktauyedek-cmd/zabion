@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 21:10:58 · güncellendi: core/core.html · Virüsler Biyolojik Yapılar'dan çıkarıldı; hücreler Prokaryot ve Ökaryot alt-üst başlıklarına ayrıldı (telefonda denenmedi).
 - 29.12.2026 21:01:18 · güncellendi: core/core.html · Canlılar Atlası ayrı Canlılar Alt-Üst Başlık sayfasına taşındı; virüsler GBIF'ten geliyor, sınıflandırma alt başlıkları tamamlandı, Türkçe ve Latince önerili canlı araması eklendi (telefonda denenmedi).
 - 29.12.2026 20:52:19 · güncellendi: core/core.html · Canlılar Atlası ayrı Canlılar Alt-Üst Başlık sayfasına taşındı; virüsler GBIF'ten geliyor, sınıflandırma alt başlıkları tamamlandı (telefonda denenmedi).
 - 29.12.2026 06:46:49 · güncellendi: core/core.html · İçerik adı ZBN bilgi oldu, iki soluk başlık silindi; çizimi olmayan 3B dosyalarının yanına boş yazılıyor (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 01:39:44 · güncellendi: planlayici/panel.html · 05:00 yapay zekâ incelemesi; öneriler tek tek seçilerek uygulanıyor.
 - 29.12.2026 01:39:37 · güncellendi: planlayici/yz.js · Sabah incelemesi için koç sorusu dışarı açıldı.
 - 29.12.2026 01:18:18 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
-- 29.12.2026 01:17:12 · güncellendi: index.html · 29.12.2026: Uygulamaya ses düğmesi ve öneri bildirimi eklendi (APK yeniden kurulacak, derlenmedi).
