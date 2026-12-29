@@ -1,0 +1,33 @@
+<!doctype html><!--
+zb-yol: core/kalip.html
+zb-ne: Bütün konuların kullanacağı tek sayfa kalıbının denemesi.
+zb-degisiklik: İlk sürüm.
+--><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion kalıp denemesi</title><style>
+body{margin:0;background:#06121a;color:#eafff7;font:16px/1.55 system-ui,sans-serif}main{max-width:620px;margin:auto;padding:12px}
+.k{background:#0d201f;border:1px solid #1d3b38;border-radius:12px;padding:12px;margin:8px 0}.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.g .k{margin:0}
+.m,small{color:#a9c3bd;font-size:13px}button,a.b{font:inherit;color:inherit;background:#12302d;border:1px solid #2b5c55;border-radius:10px;min-height:44px;padding:8px 14px;margin:0 4px 4px 0;text-decoration:none;display:inline-block;box-sizing:border-box}
+button[aria-pressed=true]{background:#34d399;color:#04130f}h1,h2{margin:0;font-size:22px}h2{font-size:17px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+img,iframe{width:100%;border:0;border-radius:8px}img{max-height:60vh;object-fit:contain}iframe{height:60vh}.s{display:none;color:#e6c36a;font-size:12px}.goster .s{display:block}
+</style></head><body><main id="m">Yükleniyor…</main><script>
+const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const istek=new URLSearchParams(location.search).get('konu'),id=['cekirdek','golgi'].includes(istek)?istek:'cekirdek';
+const sor=ad=>`<div class="s">Sorumlu: ${ad}</div>`;
+const var_=async u=>{try{return(await fetch(u,{method:'HEAD',cache:'no-store'})).ok}catch(x){return false}};
+function ciz(K){
+ $('#m').innerHTML=`<a class="b" href="kalip.html?konu=cekirdek">Çekirdek</a><a class="b" href="kalip.html?konu=golgi">Golgi</a><button id="sg" aria-pressed="false">Sorumluları göster</button>
+ <div class="k">${sor('Bilim Editörü')}<h1>${e(K.ad)}</h1><div class="m">${e(K.tanim)}</div></div>
+ <div class="g">${K.kutular.map(([a,b])=>`<div class="k">${sor('Bilim Editörü')}<small>${e(a)}</small><div>${e(b)}</div></div>`).join('')}</div>
+ <div class="k">${sor('Görsel (çizim, mikroskop) · 3B Model (3B)')}<div>${['Çizim','Mikroskop','3B'].map((t,i)=>`<button data-t="${i}" aria-pressed="${!i}">${t}</button>`).join('')}</div><div id="sahne"></div></div>
+ ${K.bolumler.map(([baslik,alt])=>`<div class="k">${sor('Bilim Editörü')}<h2>${e(baslik)}</h2>${alt.length?alt.map(([a,b])=>`<details><summary>${e(a)}</summary><p>${e(b)}</p></details>`).join(''):'<p class="m">Henüz eklenmedi.</p>'}</div>`).join('')}
+ <div class="k">${sor('Bilim Editörü')}<h2>Kaynaklar</h2><p class="m">Taslak: metinler sitedeki mevcut içerikten alındı, kaynakla karşılaştırılmadı.</p><a class="b" target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/books/?term=${encodeURIComponent(K.ara)}">NCBI Bookshelf'te ara</a></div>`;
+ $('#sg').onclick=b=>{const a=document.body.classList.toggle('goster');$('#sg').setAttribute('aria-pressed',a)};
+ let sira=0;
+ async function sahne(t){const n=++sira,S=$('#sahne'),yok=x=>`<p class="m">${x} henüz eklenmedi.</p>`;S.innerHTML='<p class="m">Yükleniyor…</p>';let h;
+  if(t===0){let d={};try{d=await(await fetch('../ayar/gorsel-degisim.json',{cache:'no-store'})).json()}catch(x){}h=`<img src="../${e(d[K.cizim]||K.cizim)}" alt="${e(K.ad)} çizimi">`}
+  else if(t===1){h=yok('Mikroskop görüntüsü');for(const u of['webp','jpg','png'].map(x=>'../gorseller/mikroskop-'+id+'.'+x))if(await var_(u)){h=`<img src="${u}" alt="${e(K.ad)} mikroskop görüntüsü">`;break}}
+  else{const u='../modeller/'+id+'.html';h=await var_(u)?`<iframe sandbox="allow-scripts" src="${u}" title="3B model"></iframe>`:yok('3B model')}
+  if(n===sira)S.innerHTML=h}
+ document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x===b));sahne(+b.dataset.t)});
+ sahne(0)}
+const s=document.createElement('script');s.src='../veri/'+id+'.js?t='+Date.now();s.onload=()=>ciz(window.ZB_KONU);s.onerror=()=>$('#m').textContent='Konu dosyası bulunamadı: veri/'+id+'.js';document.head.append(s);
+</script></body></html>
