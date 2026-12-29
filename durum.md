@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 05:01:36 · güncellendi: core/core.html · Canlılar düğmesi kaldırıldı; Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 04:31:56 · güncellendi: index.html · 29.12.2026: Core’da sekme ayarı Tasarımcıya, sekme görselleri Görsele, tür ekleme Canlılara taşındı (denenmedi).
 - 29.12.2026 04:31:45 · güncellendi: core/core.html · Sekme ayarı Tasarımcıya, sekme görselleri Görsele taşındı; her sekmenin kendi arama sözü var.
 - 29.12.2026 04:19:48 · güncellendi: core/core.html · Konulara açılıp kapatılabilen görsel sekmeleri eklendi.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 23:45:30 · güncellendi: index.html · 28.12.2026: Bildirimde iki kez titreşim ve üstteki fazla başlığın kaldırılması eklendi (APK dosyaları yeniden kurulacak). Yeni arayüz taslağı onay bekliyor.
 - 28.12.2026 23:31:07 · güncellendi: index.html · 28.12.2026: "Planlayıcıyı kur / güncelle" düğmesi ve eski paketi kaldırıldı. Planlayıcıda kalan: testler ve gerçek kullanımda deneme (yeni APK telefonda denenecek).
 - 28.12.2026 23:30:35 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
-- 28.12.2026 23:18:59 · güncellendi: index.html · 28.12.2026: Logo ve bildirim metni kullanıcının gönderdiği tasarıma göre yenilendi, uygulama adı "Zabion" oldu (APK dosyaları yeniden kurulacak, henüz denenmedi).
