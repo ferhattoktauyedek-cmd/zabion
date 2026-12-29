@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 06:35:58 · güncellendi: index.html · 29.12.2026: Core’da 3B Model bölümü, Görsel ve Yapısal Tasarımcı ve 3B kutusu eklendi; yapılacaklara 3B’ye alternatif arama yazıldı (denenmedi).
 - 29.12.2026 06:35:47 · güncellendi: core/core.html · Boş organeller dolu görünmüyor; Yapısal Tasarımcıda düğme yalnız dokunulan başlıkta; konu tasarımında yalnız 3B kutusu (denenmedi).
 - 29.12.2026 06:22:53 · güncellendi: core/core.html · İçerik altına 3B Model eklendi; Tasarımcı Görsel ve Yapısal (3B) Tasarımcı olarak ayrıldı; müze değişmedi (denenmedi).
 - 29.12.2026 05:55:26 · güncellendi: index.html · 29.12.2026: core/core.html’e Bilgi Sistemi bölümü ve başlık silme düğmesi eklendi; anlatım motoru daha hazırlanmadı (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 01:16:53 · güncellendi: planlayici/yz.js · Planlama koçu eklendi.
 - 29.12.2026 01:16:46 · güncellendi: planlayici/panel.html · Sesle ya da yazıyla istek, yapay zekâ koçu ve onaylı öneriler eklendi.
 - 29.12.2026 01:16:38 · güncellendi: planlayici/motor.js · Her güne boş zaman ayrılıyor (varsayılan 3 saat).
-- 29.12.2026 00:46:35 · güncellendi: planlayici/panel.html · Sınav saati seçme, tek ekranda düzenleme, temaya uygun pencereler ve sınav sayacı eklendi.
