@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Mekanizma, Evrim, Filogeni ve Ekoloji ayrıntılı alt başlıklara ayrıldı, Biyolojik Yapılar’daki eksikler eklendi; hepsi türüne uygun çerçeveleriyle geliyor (telefonda denenmedi).
+zb-degisiklik: Görsel motoruna bölüm seçimi, dolu-boş sayacı, 20’şer aday bulma, bekleyen adaylar ve Reactome araması eklendi (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -67,10 +67,17 @@ async function harAra(q){const m=await json('https://api.gbif.org/v1/species/mat
  for(const x of[0,1])await ciz('https://api.gbif.org/v2/map/occurrence/density/0/'+x+'/0@1x.png?srs=EPSG:4326&style=green.point&taxonKey='+m.usageKey,x);
  return[{u:c.toDataURL('image/png'),s:'https://www.gbif.org/species/'+m.usageKey,l:'GBIF haritası (atıf gerekir)',a:'GBIF, © OpenMapTiles, © OpenStreetMap katkıcıları'}]}
 /* her çerçeve kendine uygun sitede arar; sonuçlar sırayla, en çok 6 aday; biri hata verirse ötekiler çalışır */
-async function ara(y,q){const tam=q||y.q,ad=y.ek&&tam.endsWith(y.ek)?tam.slice(0,-y.ek.length).trim():tam,com=()=>commonsAra(y,q),ov=()=>openverseAra(y,q);
+/* Reactome: yolak çizimleri CC BY 4.0; yalnız mekanizma şema ve aşama çerçevelerinde */
+async function reactomeAra(q){const r=await fetch('https://reactome.org/ContentService/search/query?types=Pathway&species=Homo%20sapiens&cluster=true&query='+encodeURIComponent(q));if(r.status===404)return[];if(!r.ok)throw Error('Reactome '+r.status);
+ return((await r.json()).results||[]).flatMap(x=>x.entries||[]).slice(0,4).map(x=>({u:'https://reactome.org/ContentService/exporter/diagram/'+x.stId+'.png?quality=7',s:'https://reactome.org/content/detail/'+x.stId,l:'CC BY 4.0',a:'Reactome: '+x.name.replace(/<[^>]+>/g,'')}))}
+/* BEKLEYEN ADAYLAR: bu cihazda saklanır. Çerçeve dolunca ya da aday reddedilince listeden düşer. */
+const adayOku=()=>al('core-aday',{});
+function adaySakla(y,L){const A=adayOku();delete A[y.k];A[y.k]={y,L};const K=Object.keys(A);K.slice(0,Math.max(0,K.length-200)).forEach(k=>delete A[k]);try{localStorage.setItem('core-aday',JSON.stringify(A))}catch(h){}}
+async function ara(y,q,lim=6){const tam=q||y.q,ad=y.ek&&tam.endsWith(y.ek)?tam.slice(0,-y.ek.length).trim():tam,com=()=>commonsAra(y,q),ov=()=>openverseAra(y,q);
  const K=y.tur==='Dağılım haritası'?[()=>harAra(ad)]:y.tur==='Yaşam alanı'||y.canli&&/^(Kapak|Yakın çekim)$/.test(y.tur)?[()=>inatAra(ad),()=>gbifAra(ad),com]:y.tur==='Soy ağacı'?[com,()=>filoAra(ad)]:y.tur==='Moleküler yapı'?[()=>pdbAra(ad),com]:[com,ov];
+ if(/^(Şema|Aşamalar)$/.test(y.tur)&&KLIST.some(k=>k.ad===y.ad&&k.tur==='Mekanizma'))K.unshift(()=>reactomeAra(ad));
  const R=await Promise.allSettled(K.map(f=>f()));if(R.every(x=>x.status==='rejected'))throw Error('Kaynaklara ulaşılamadı');
- const S=R.map(x=>x.value||[]),red=al('core-red',[]),L=[],gor=new Set();for(let i=0;i<Math.max(...S.map(a=>a.length))&&L.length<6;i++)for(const a of S){const x=a[i];if(x&&!gor.has(x.s)&&!red.includes(x.s)&&L.length<6){gor.add(x.s);L.push(x)}}return L}
+ const S=R.map(x=>x.value||[]),red=al('core-red',[]),L=[],gor=new Set();for(let i=0;i<Math.max(...S.map(a=>a.length))&&L.length<lim;i++)for(const a of S){const x=a[i];if(x&&!gor.has(x.s)&&!red.includes(x.s)&&L.length<lim){gor.add(x.s);L.push(x)}}if(L.length)adaySakla(y,L);return L}
 /* otomatik bağlanmayan siteler: elle indirip 'Telefondan yükle' ile eklenir */
 const elle=(tur,q)=>{const k=encodeURIComponent(q),L=[];
  if(/Şema|şeması|Kesit|İşleyiş|Aşamalar|Anatomi|Vücuttaki|döngüsü|Kapak/.test(tur))L.push(['Servier Medical Art','https://smart.servier.com/?s='+k],['NIH BioArt','https://bioart.niaid.nih.gov/']);
@@ -85,7 +92,7 @@ function aday(y,x,kutu,sonra){const d=document.createElement('div');d.className=
 const bas=(b,h)=>{$('#m').innerHTML=(b?'<button id="geri">Şirkete dön</button>':'')+h;if(b)$('#geri').onclick=b};
 let donus;
 const MOTOR={
- 'Görsel motoru':['Görsel','Konulara görsel bulur.','Eksik çerçeveleri listeler, açık kaynaklarda arar, aday gösterir; sen onaylayınca yayınlar.','Yapay zekâya bağlı değil. Kurallarla ve açık kaynak aramasıyla çalışır.','Çalışıyor. Otomatik doldurma ve yapay zekâ kontrolü henüz yok.'],
+ 'Görsel motoru':['Görsel','Konulara görsel bulur.','Bölüm seçilir, boş çerçevelere 20’şer aday arar, adayları bu cihazda saklar; sen onaylayınca yayınlar.','Yapay zekâya bağlı değil. Kurallarla ve açık kaynak aramasıyla çalışır.','Çalışıyor. Yapay zekâ kontrolü henüz yok.'],
  'Anlatım motoru':['Bilim Editörü','Bilgi metnini hazırlar.','Kaynaktan toplar, kategorilere ayırır, sade Türkçe yazar, onaya sunar.','Henüz bağlı değil.','Henüz yapılmadı.'],
  '3B model motoru':['3B Model','Yapıyı döndürülebilir gösterir.','Model yüklenir, sınanır, yayınlanır.','Bu motor sayfasına yapay zekâ bağlanmadı.','Yükleme ve görüntüleme “3B Model” bölümünde.'],
  'Simülasyon motoru':['3B Model','Akışı ve hareketi canlandırır.','Mekanizmayı adımlara böler, sırayla oynatır.','Henüz bağlı değil.','Eski sistemde var, Core’a taşınmadı.']};
@@ -94,7 +101,7 @@ const yzKart=ad=>`<div class="k"><b>Yapay zekâ bağlantısı</b><div class="m">
 function motorAc(ad){if(ad==='Görsel motoru')return motorGorsel();bas(ev,`<h1>${ad}</h1>${yzKart(ad)}${hakkinda(ad)}`)}
 async function motorGorsel(){if(!token())return gorsel();donus=motorGorsel;
  bas(ev,'<p>Okunuyor…</p>');try{await liste();await haritaOku();await ayarOku()}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return}
- bas(ev,`<h1>Görsel motoru</h1>${yzKart('Görsel motoru')}<input id="mq" type="search" placeholder="Konu yaz" aria-label="Konu"><div class="s"><button class="ana" id="mara">Ara</button><button id="meks">Eksikleri listele</button></div><div id="msay" class="m" role="status"></div><div id="ml"></div><div class="s"><button id="mdaha" hidden>Daha fazla göster</button></div>${hakkinda('Görsel motoru')}`);
+ bas(ev,`<h1>Görsel motoru</h1>${yzKart('Görsel motoru')}<select id="mb" aria-label="Bölüm" style="width:100%;min-height:44px;background:#0d201f;color:#eafff7;border:1px solid #2b5c55;border-radius:10px;font:inherit;margin-bottom:8px"><option value="">Bütün bölümler</option>${agacKur().map(n=>`<option value="${e(n.id)}">${e(gorunen(n))}</option>`).join('')}</select><div id="sayac" class="m" role="status"></div><div class="s"><button class="ana" id="moto">20 boş çerçeveye aday bul</button><button class="dur" id="mdur">Durdur</button><button id="mbek"></button></div><div id="mdurum" class="m" role="status"></div><div id="mkutu"></div><input id="mq" type="search" placeholder="Konu yaz" aria-label="Konu"><div class="s"><button class="ana" id="mara">Ara</button><button id="meks">Eksikleri listele</button></div><div id="msay" class="m" role="status"></div><div id="ml"></div><div class="s"><button id="mdaha" hidden>Daha fazla göster</button></div>${hakkinda('Görsel motoru')}`);
  const dolu=y=>y.yol?!!harita[y.yol]:eski(y.k).some(f=>!f.name.endsWith('.txt'));
  const cerceveler=n=>{const hazir=[...YER,...EK].filter(h=>h.ad===n.ad);return sekmeler(n.ad,n.tur).filter(x=>x.acik&&x.ad!=='Çizim').map(x=>[x.ad,hazir.find(h=>h.tur===x.ad||h.tur==='Mikroskop'&&x.ad==='Elektron mikroskobu'&&!sekmeler(n.ad,n.tur).some(z=>z.acik&&z.ad==='Mikroskop'))||yuva(n.ad,n.tur,x.ad)])};
  let sonuc=[],kac=0,eksik=true;
@@ -104,9 +111,25 @@ async function motorGorsel(){if(!token())return gorsel();donus=motorGorsel;
    k.append(g);$('#ml').append(k)}
   kac+=10;$('#mdaha').hidden=kac>=sonuc.length};
  const listele=yeni=>{eksik=yeni;const q=$('#mq').value.trim().toLocaleLowerCase('tr');
-  sonuc=duz(agacKur()).filter(n=>n.tur&&(!q||gorunen(n).toLocaleLowerCase('tr').includes(q))).map(n=>[n,cerceveler(n).filter(([,y])=>!eksik||!dolu(y))]).filter(([,L])=>L.length);
+  sonuc=duz(secili()).filter(n=>n.tur&&(!q||gorunen(n).toLocaleLowerCase('tr').includes(q))).map(n=>[n,cerceveler(n).filter(([,y])=>!eksik||!dolu(y))]).filter(([,L])=>L.length);
   kac=0;$('#ml').innerHTML='';$('#msay').textContent=sonuc.length?sonuc.length+' konu bulundu'+(eksik?' (eksik çerçeveli)':''):eksik?'Eksik yok.':'Bu adla konu yok.';ekle10()};
- $('#mara').onclick=()=>listele(false);$('#mq').onkeydown=k=>{if(k.key==='Enter')listele(false)};$('#meks').onclick=()=>listele(true);$('#mdaha').onclick=ekle10}
+ $('#mara').onclick=()=>listele(false);$('#mq').onkeydown=k=>{if(k.key==='Enter')listele(false)};$('#meks').onclick=()=>listele(true);$('#mdaha').onclick=ekle10;
+ function secili(){const b=$('#mb').value,A=agacKur();return b?A.filter(n=>n.id===b):A}
+ const hepsi=()=>{const M=new Map();for(const n of duz(secili()).filter(n=>n.tur))for(const [,y] of cerceveler(n))M.set(y.k,y);return[...M.values()]};
+ const bekleyen=()=>{const K=new Set(hepsi().map(y=>y.k)),red=al('core-red',[]);return Object.values(adayOku()).map(o=>({y:o.y,L:o.L.filter(x=>!red.includes(x.s))})).filter(o=>K.has(o.y.k)&&o.L.length&&!dolu(o.y))};
+ const say=()=>{if(!$('#sayac'))return;const H=hepsi(),d=H.filter(dolu).length;$('#sayac').textContent=H.length+' çerçeve · '+d+' dolu · '+(H.length-d)+' boş';$('#mbek').textContent='Bekleyen adaylar ('+bekleyen().length+')'};
+ let durdu=false,goster=0;
+ const kart=(y,x)=>aday(y,x,$('#mkutu'),say);
+ $('#mb').onchange=()=>{$('#mkutu').innerHTML='';$('#ml').innerHTML='';$('#msay').textContent='';$('#mdaha').hidden=true;goster=0;say()};
+ $('#mbek').onclick=()=>{const B=bekleyen();if(goster>=B.length)goster=0;$('#mkutu').innerHTML='';B.slice(goster,goster+10).forEach(o=>o.L.slice(0,3).forEach(x=>kart(o.y,x)));$('#mdurum').textContent=B.length?'Gösterilen: '+(goster+1)+'-'+Math.min(goster+10,B.length)+' / '+B.length+'. Devamı için yine dokun.':'Bekleyen aday yok.';goster+=10};
+ $('#mdur').onclick=()=>durdu=true;
+ $('#moto').onclick=async()=>{const b=$('#moto');b.disabled=true;durdu=false;$('#mkutu').innerHTML='';const var_=new Set(bekleyen().map(o=>o.y.k)),denendi=new Set(al('core-bos',[]));
+  let L=hepsi().filter(y=>!dolu(y)&&!var_.has(y.k));const yeni=L.filter(y=>!denendi.has(y.k));L=(yeni.length?yeni:L).slice(0,20);let n=0,i=0,hata=0;
+  for(const y of L){if(durdu||!$('#mkutu'))break;$('#mdurum').textContent='Aranıyor '+(++i)+'/'+L.length+': '+y.ad+' / '+y.tur;
+   try{const x=(await ara(y,y.tur==='Mikroskop'?y.q+' micrograph':''))[0];if(x){kart(y,x);n++}else denendi.add(y.k)}catch(h){hata++}}
+  try{localStorage.setItem('core-bos',JSON.stringify([...denendi].slice(-2000)))}catch(h){}
+  if($('#mdurum')){$('#mdurum').textContent=i+' çerçeve arandı: '+n+' aday bulundu'+(hata?', '+hata+' aramada kaynağa ulaşılamadı':'')+'. Onaylamadan önce her birine bak.';b.disabled=false;say()}};
+ say()}
 function ev(){const G={'ZBN bilgi':['Alt-Üst Başlık','Canlılar Alt-Üst Başlık','Bilgi Sistemi','3B Model','Görsel'],'Teknik':['Teknik','Dosya','Yayıncı'],'Deneyim':['Tasarımcı','Danışma','Planlama'],'Gelişim':['Ar-Ge','Yapay Zekâ'],'Motorlar':Object.keys(MOTOR)};
  bas(0,`<h1>Zabion Core</h1><div class="s"><a class="b" href="../index.html">Müze</a><a class="b" href="../planlayici/panel.html">Planlayıcı</a></div><div class="k">Sen → Genel Müdür → Kalite Kontrol</div>`+
  Object.entries(G).map(([g,l])=>`<details class="k" ${g==='ZBN bilgi'?'open':''}><summary>${g}</summary>${l.map(n=>g==='Motorlar'?`<button class="r ana" data-motor="${n}">${n} <span>Aç</span></button>`:({Görsel:'gor','3B Model':'ucb',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Canlılar Alt-Üst Başlık':'cnl','Bilgi Sistemi':'blg'})[n]?`<button class="r ana" id="${({Görsel:'gor','3B Model':'ucb',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Canlılar Alt-Üst Başlık':'cnl','Bilgi Sistemi':'blg'})[n]}">${n} <span>Aç</span></button>`:`<div class="r m">${n}: henüz taşınmadı</div>`).join('')}</details>`).join('')+
@@ -131,7 +154,8 @@ function yer(y){const v=eski(y.yol?dosyaAdi(y):y.k).find(f=>!f.name.endsWith('.t
  bas(donus,`<h1>${e(y.ad)}</h1><div class="m">${y.canli?'Canlılar Atlası':KLIST.some(x=>x.ad===y.ad)?e(turu(y.ad)):'Biyolojik Yapılar › '+e(y.g||'Dokular')} › ${e(y.ad)} › ${y.tur}</div>${y.yol?'<p class="m">Dikkat: sayfadaki etiket noktaları eski görsele göre ayarlı. Yeni görselde kayabilir, yayından sonra kontrol et.</p>':''}${simdi?`<div class="k"><img src="${e(simdi)}" alt="Şimdiki görsel">${v?`<div class="s"><button id="kal">${y.yol?'İlk görsele dön':'Kaldır'} (yedeklenir)</button></div>`:''}</div>`:''}<input id="q" value="${e(y.q)}" aria-label="Arama sözü"><div class="s"><button class="ana" id="bul">Aday bul</button><label class="b">Telefondan yükle<input id="d" type="file" accept="image/jpeg,image/png,image/webp" hidden></label></div>${elle(y.tur,y.q)}<div id="durum" class="m" role="status"></div><div id="kutu"></div>`);
  const say=t=>$('#durum').textContent=t;
  const hazirQ=y.canli?ingilizce(y.ad).then(n=>{const q=$('#q');if(q&&q.value===y.q)q.value=(n+' '+y.ek).trim()}).catch(()=>{}):Promise.resolve();
- $('#bul').onclick=async()=>{say('Aranıyor…');$('#kutu').innerHTML='';try{const L=await ara(y,$('#q').value);L.forEach(x=>aday(y,x,$('#kutu')));say(L.length?'':'Uygun lisanslı aday çıkmadı. Arama sözünü değiştir.')}catch(h){say('Aranamadı: '+h.message)}};
+ let lim=6;const bulGetir=async()=>{say('Aranıyor…');$('#kutu').innerHTML='';try{const L=await ara(y,$('#q').value,lim);L.forEach(x=>aday(y,x,$('#kutu')));say(L.length?'':'Uygun lisanslı aday çıkmadı. Arama sözünü değiştir.');if(L.length>=lim){const d=document.createElement('button');d.textContent='Daha fazla aday';d.onclick=()=>{lim+=6;bulGetir()};$('#kutu').append(d)}}catch(h){say('Aranamadı: '+h.message)}};
+ $('#bul').onclick=()=>{lim=6;bulGetir()};
  /* görseli olmayan çerçevede arama kendiliğinden başlar; yayın yine onayla */
   if(!simdi){const b=$('#bul');hazirQ.then(()=>{if(b.isConnected)b.click()})}
   $('#d').onchange=async()=>{const f=$('#d').files[0];if(!f)return;const k=prompt('Kaynak ve lisans (örnek: Kendi çekimim)');if(!k)return say('Kaynak yazılmadan yüklenmez.');say('Yükleniyor…');try{await yaz(y,f,'Kaynak: '+k);say('Yayınlandı.')}catch(h){say(h.message)}};
