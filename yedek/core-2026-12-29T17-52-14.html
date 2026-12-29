@@ -1,0 +1,240 @@
+<!doctype html><!--
+zb-yol: core/core.html
+zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
+zb-degisiklik: İçerik adı ZBN bilgi oldu, iki soluk başlık silindi; çizimi olmayan 3B dosyalarının yanına boş yazılıyor (telefonda denenmedi).
+--><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
+body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
+button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.ana{background:#34d399;color:#04130f;border-color:#34d399}.dur{background:#be123c;border-color:#be123c}input{width:100%;background:#0d201f;border:1px solid #2b5c55;border-radius:10px;padding:8px 12px}
+.k{background:#0d201f;border:1px solid #1d3b38;border-radius:12px;padding:12px;margin:10px 0}.s{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.m{color:#a9c3bd;font-size:14px}summary{cursor:pointer;display:flex;align-items:center;font-weight:600}
+.r{width:100%;justify-content:space-between;text-align:left;margin:4px 0}img{max-width:100%;border-radius:8px}#ag details[open]:has(>details[open])>summary button{display:none}h1{font-size:24px;margin:4px 0}#ag details:has(>details[open])>.ts{display:none}</style></head><body><main id="m"></main><script>
+const DT=[["Hayvan dokuları","animal tissue histology",0],["Epitel doku","epithelium histology",1],["Örtü epiteli","covering epithelium histology",2],["Tek katlı yassı epitel","simple squamous epithelium",3],["Tek katlı kübik epitel","simple cuboidal epithelium",3],["Tek katlı prizmatik epitel","simple columnar epithelium",3],["Yalancı çok katlı silli prizmatik epitel","pseudostratified ciliated epithelium",3],["Çok katlı yassı keratinize epitel","keratinized stratified squamous epithelium",3],["Çok katlı yassı keratinize olmayan epitel","nonkeratinized stratified squamous epithelium",3],["Çok katlı kübik epitel","stratified cuboidal epithelium",3],["Çok katlı prizmatik epitel","stratified columnar epithelium",3],["Değişici epitel (Ürotelyum)","urothelium histology",3],["Salgı epiteli","gland histology",2],["Ekzokrin bezler","exocrine gland histology",3],["Endokrin bezler","endocrine gland histology",3],["Karma bezler","pancreas histology",3],["Tek hücreli bezler","goblet cell histology",3],["Çok hücreli bezler","multicellular gland histology",3],["Merokrin salgı","merocrine secretion",3],["Apokrin salgı","apocrine gland histology",3],["Holokrin salgı","sebaceous gland histology",3],["Duyu epiteli","sensory epithelium histology",2],["Bağ ve destek dokusu","connective tissue histology",1],["Gevşek bağ dokusu","loose connective tissue",2],["Sıkı bağ dokusu","dense connective tissue",2],["Yağ dokusu","adipose tissue histology",2],["Retiküler doku","reticular tissue histology",2],["Kıkırdak dokusu","cartilage histology",2],["Hiyalin kıkırdak","hyaline cartilage histology",3],["Elastik kıkırdak","elastic cartilage histology",3],["Fibröz kıkırdak","fibrocartilage histology",3],["Kemik dokusu","compact bone histology osteon",2],["Kan","blood smear",2],["Lenf","lymphatic vessel histology",2],["Kas dokusu","muscle tissue histology",1],["İskelet kası","skeletal muscle histology",2],["Kalp kası (Miyokard)","cardiac muscle histology",2],["Düz kas","smooth muscle histology",2],["Sinir dokusu","nervous tissue histology",1],["Nöronlar","neuron histology",2],["Nöroglia hücreleri","neuroglia histology",2],["Miyelinli ve miyelinsiz sinir lifleri","myelinated nerve fiber histology",2],["Sinapslar","synapse electron micrograph",2],["Bitki dokuları","plant tissue microscopy",0],["Meristem doku","meristem microscopy",1],["Apikal meristem","apical meristem",2],["İnterkalar meristem","intercalary meristem",2],["Lateral meristem","vascular cambium",2],["Primer meristem","primary meristem",2],["Sekonder meristem","cork cambium",2],["Temel doku","ground tissue plant",1],["Parankima","parenchyma plant",2],["Özümleme parankiması","palisade mesophyll",3],["Depo parankiması","storage parenchyma starch",3],["Havalandırma parankiması","aerenchyma",3],["İletim parankiması","bundle sheath parenchyma",3],["Kollenkima","collenchyma",2],["Sklerenkima","sclerenchyma",2],["Örtü doku","plant epidermis microscopy",1],["Epidermis","leaf epidermis",2],["Peridermis","periderm cork",2],["Stoma","stomata microscopy",2],["Tüyler ve emergensler","trichome microscopy",2],["İletim doku","vascular bundle",1],["Ksilem","xylem microscopy",2],["Trake","xylem vessel elements",3],["Trakeit","tracheids",3],["Ksilem parankiması","xylem parenchyma",3],["Ksilem lifleri","xylem fibres",3],["Floem","phloem microscopy",2],["Kalburlu borular","sieve tube plate",3],["Kalburlu hücreler","sieve cells phloem",3],["Arkadaş hücreleri","companion cell phloem",3],["Floem parankiması","phloem parenchyma",3],["Floem lifleri","phloem fibres",3],["Salgı doku","plant secretory tissue",1],["Salgı hücreleri","secretory cells plant",2],["Salgı kanalları","resin duct pine",2],["Salgı boşlukları","citrus oil gland",2],["Süt boruları","laticifer",2]];
+const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const al=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(x){return d}},koy=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+const token=()=>(localStorage.getItem('ght')||'').replace(/["'\s]/g,'').replace(/^(Token|Bearer)/i,'');
+const repo=location.pathname.split('/')[1],API='https://api.github.com/repos/'+location.hostname.split('.')[0]+'/'+repo+'/contents/';
+const slug=n=>n.toLocaleLowerCase('tr').replace(/[çğıöşü]/g,c=>({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u'})[c]).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const YER=DT.flatMap(([ad,q])=>[{ad,tur:'Kapak',k:slug(ad),q},{ad,tur:'Mikroskop',k:slug('Mikroskop '+ad),q}]);
+/* Sitedeki hazır görseller: ayar/gorsel-degisim.json ile değiştirilir. Mitokondri bilerek yok, değiştirilmeyecek. */
+const EK=[{"g": "Organeller", "ad": "Çekirdek", "yol": "img/f12674652014a911.webp", "q": "cell nucleus"}, {"g": "Organeller", "ad": "Kloroplast", "yol": "img/41a76136f09b65ff.webp", "q": "chloroplast"}, {"g": "Organeller", "ad": "Granüllü ER", "yol": "img/f1451c38a609e18e.webp", "q": "endoplasmic reticulum"}, {"g": "Organeller", "ad": "Düz ER", "yol": "img/c5ccb8fc86027566.webp", "q": "endoplasmic reticulum"}, {"g": "Organeller", "ad": "Golgi aygıtı", "yol": "img/e6144e71e0416e15.webp", "q": "Golgi apparatus"}, {"g": "Organeller", "ad": "Lizozom", "yol": "img/f580dac129c9109f.webp", "q": "lysosome"}, {"g": "Organeller", "ad": "Peroksizom ve koful", "yol": "img/d066ffc8222b2dba.webp", "q": "peroxisome"}, {"g": "Organeller", "ad": "Ribozom", "yol": "img/59c8d3994612db6b.webp", "q": "ribosome"}, {"g": "Organeller", "ad": "Sentrozom ve sentriyoller", "yol": "img/971b6519b9cf6235.webp", "q": "centrosome"}, {"g": "Organeller", "ad": "Hücre iskeleti", "yol": "img/e695b845ae28e5a1.webp", "q": "cytoskeleton"}, {"g": "Organeller", "ad": "Siller ve kamçılar", "yol": "img/39747bba9d834415.webp", "q": "cilia"}, {"g": "Hücreler ve virüsler", "ad": "E. coli", "yol": "img/c794a50f89f31196.webp", "q": "Escherichia coli"}, {"g": "Hücreler ve virüsler", "ad": "Bakteriyofaj", "yol": "img/8b14b803ed6f1875.webp", "q": "bacteriophage"}, {"g": "Hücreler ve virüsler", "ad": "Hayvan hücresi", "yol": "img/e076c3ef66de95e5.webp", "q": "animal cell"}, {"g": "Hücreler ve virüsler", "ad": "Bitki hücresi", "yol": "img/8be0314afb79830e.webp", "q": "plant cell"}, {"g": "Hücreler ve virüsler", "ad": "Paramesyum", "yol": "img/bfc3eef10e0c5339.webp", "q": "Paramecium"}, {"g": "Hücreler ve virüsler", "ad": "Nöron", "yol": "img/ee9145c442d46de2.webp", "q": "neuron"}, {"g": "Hücreler ve virüsler", "ad": "Siyanobakteri", "yol": "img/e55ee237d54e4efb.webp", "q": "cyanobacteria"}, {"g": "Hücreler ve virüsler", "ad": "Halobacterium", "yol": "img/9fb0dc24de8d7557.webp", "q": "Halobacterium"}, {"g": "Hücreler ve virüsler", "ad": "SARS-CoV-2", "yol": "img/fa9560486a769179.webp", "q": "SARS-CoV-2"}, {"g": "Hücreler ve virüsler", "ad": "HIV", "yol": "img/458a74ed6f837fe5.webp", "q": "HIV virion"}, {"g": "Hücreler ve virüsler", "ad": "Tütün mozaik virüsü", "yol": "img/220e710cc1a721e4.webp", "q": "tobacco mosaic virus"}].map(x=>({...x,tur:'Ana görsel',k:slug(x.g+' '+x.ad)}));
+let harita={},haritaSha;
+async function haritaOku(){const r=await gh('ayar/gorsel-degisim.json');if(r.status===404){harita={};haritaSha=undefined;return}if(!r.ok)throw Error('Görsel listesi okunamadı ('+r.status+')');const j=await r.json();haritaSha=j.sha;harita=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}
+async function haritaYaz(){await put('ayar/gorsel-degisim.json',await b64(new Blob([JSON.stringify(harita)])),haritaSha);await haritaOku()}
+const dosyaAdi=y=>harita[y.yol]?.split('/')[1].replace(/\.[^.]+$/,'');
+/* önce yenisi yazılır ve listeye işlenir, sonra eskisi yedeklenip kaldırılır */
+async function degistirYaz(y,blob,uz,kaynak){await haritaOku();const onceki=dosyaAdi(y),k=y.k+'-'+Date.now();
+ await put('gorseller/'+k+'.txt',await b64(new Blob([kaynak])));await put('gorseller/'+k+'.'+uz,await b64(blob));
+ harita[y.yol]='gorseller/'+k+'.'+uz;await haritaYaz();if(onceki)await kaldir(onceki)}
+async function ilkHal(y){await haritaOku();const onceki=dosyaAdi(y);delete harita[y.yol];await haritaYaz();if(onceki)await kaldir(onceki)}
+let dosya=[],dur=false;const acik=new Set(['by']);
+const gh=(p,o={})=>fetch(API+p,{cache:'no-store',...o,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+token()}});
+const liste=async()=>{const r=await gh('gorseller');if(r.status===404){dosya=[];return}if(!r.ok)throw Error('GitHub okunamadı ('+r.status+'). Anahtarı kontrol et.');dosya=await r.json()};
+const eski=k=>dosya.filter(f=>f.name.replace(/\.[^.]+$/,'')===k);
+const b64=b=>new Promise(o=>{const f=new FileReader();f.onload=()=>o(f.result.split(',')[1]);f.readAsDataURL(b)});
+const kayit=t=>koy('core-kayit',[new Date().toLocaleString('tr')+' · '+t,...al('core-kayit',[])].slice(0,50));
+async function put(yol,icerik,sha){const r=await gh(yol,{method:'PUT',body:JSON.stringify({message:'Core: '+yol,content:icerik,sha})});if(!r.ok)throw Error('Yazılamadı ('+r.status+')')}
+async function kaldir(k){await liste();for(const f of eski(k)){const r=await gh(f.path);if(!r.ok)throw Error('Yedek okunamadı');const j=await r.json();
+ await put('yedek/'+Date.now()+'-'+f.name,j.content.replace(/\n/g,''));const d=await gh(f.path,{method:'DELETE',body:JSON.stringify({message:'Core: kaldır '+f.name,sha:f.sha})});if(!d.ok)throw Error('Silinemedi ('+d.status+')')}}
+async function yaz(y,blob,kaynak){const uz={'image/jpeg':'jpg','image/png':'png','image/webp':'webp'}[blob.type];if(!uz)throw Error('Yalnız JPG, PNG ya da WEBP');
+ if(y.yol){await degistirYaz(y,blob,uz,kaynak);kayit(y.ad+' / '+y.tur+' değiştirildi');await liste();return}
+ await kaldir(y.k);await put('gorseller/'+y.k+'.'+uz,await b64(blob));
+ const t=await gh('gorseller/'+y.k+'.txt');await put('gorseller/'+y.k+'.txt',await b64(new Blob([kaynak])),t.ok?(await t.json()).sha:undefined);
+ kayit(y.ad+' / '+y.tur+' yayınlandı');await liste()}
+async function commonsAra(y,q){const u='https://commons.wikimedia.org/w/api.php?origin=*&format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=1000&gsrsearch='+encodeURIComponent(q||y.q);
+ const j=await(await fetch(u)).json(),red=al('core-red',[]);
+ return Object.values(j.query?.pages||{}).sort((a,b)=>a.index-b.index).map(p=>p.imageinfo[0]).map(i=>({u:i.thumburl,s:i.descriptionurl,l:i.extmetadata.LicenseShortName?.value||'',a:(i.extmetadata.Artist?.value||'belirtilmemiş').replace(/<[^>]*>/g,''),w:i.width,t:i.mime}))
+ .filter(x=>/^(cc0|cc by(-sa)? |public domain)/i.test(x.l)&&x.w>=600&&/jpeg|png/.test(x.t)&&!red.includes(x.s))}
+async function openverseAra(y,q){const r=await fetch('https://api.openverse.org/v1/images/?page_size=20&license=cc0,pdm,by,by-sa&q='+encodeURIComponent(q||y.q));if(!r.ok)throw Error('Openverse '+r.status);
+ const j=await r.json(),red=al('core-red',[]),ad={cc0:'CC0',pdm:'Public domain',by:'CC BY','by-sa':'CC BY-SA'};
+ return(j.results||[]).filter(m=>ad[m.license]&&m.width>=600&&m.url&&m.foreign_landing_url&&!red.includes(m.foreign_landing_url)).map(m=>({u:m.url,k:m.thumbnail,s:m.foreign_landing_url,l:(ad[m.license]+' '+(m.license_version||'')).trim(),a:m.creator||'belirtilmemiş'}))}
+/* iki kaynaktan sırayla en çok 6 aday; biri hata verirse öteki çalışır */
+async function ara(y,q){const R=await Promise.allSettled([commonsAra(y,q),openverseAra(y,q)]);if(R.every(x=>x.status==='rejected'))throw Error('Kaynaklara ulaşılamadı');
+ const[a,b]=R.map(x=>x.value||[]),L=[],gor=new Set();for(let i=0;i<Math.max(a.length,b.length)&&L.length<6;i++)for(const x of[a[i],b[i]])if(x&&!gor.has(x.s)&&L.length<6){gor.add(x.s);L.push(x)}return L}
+function aday(y,x,kutu,sonra){const d=document.createElement('div');d.className='k';
+ d.innerHTML=`<b>${e(y.ad)} / ${y.tur}</b><img src="${e(x.u)}" alt="Aday görsel"><div class="m">${e(x.l)} — ${e(x.a)} <a class="m" href="${e(x.s)}" target="_blank" rel="noopener">Kaynağı aç</a></div><div class="s"><button class="ana">Onayla</button><button>Reddet</button></div><div class="m" role="status"></div>`;
+ const[o,r]=d.querySelectorAll('button'),say=d.querySelector('[role]');
+ o.onclick=async()=>{o.disabled=true;say.textContent='Yayınlanıyor…';try{let g=await fetch(x.u).catch(()=>null);if((!g||!g.ok)&&x.k)g=await fetch(x.k).catch(()=>null);if(!g||!g.ok)throw Error('Görsel indirilemedi');await yaz(y,await g.blob(),'Kaynak: '+x.s+'\nLisans: '+x.l+'\nÜreten: '+x.a);say.textContent='Yayınlandı. Müzede 1-2 dakika içinde görünür.';r.remove();sonra?.()}catch(h){say.textContent=h.message;o.disabled=false}};
+ r.onclick=()=>{koy('core-red',[...al('core-red',[]),x.s]);sonra?.();d.remove()};kutu.append(d)}
+const bas=(b,h)=>{$('#m').innerHTML=(b?'<button id="geri">Şirkete dön</button>':'')+h;if(b)$('#geri').onclick=b};
+function ev(){const G={'ZBN bilgi':['Alt-Üst Başlık','Bilgi Sistemi','3B Model','Görsel'],'Teknik':['Teknik','Dosya','Yayıncı'],'Deneyim':['Tasarımcı','Danışma','Planlama'],'Gelişim':['Ar-Ge','Yapay Zekâ']};
+ bas(0,`<h1>Zabion Core</h1><div class="s"><a class="b" href="../index.html">Müze</a><a class="b" href="../planlayici/panel.html">Planlayıcı</a></div><div class="k">Sen → Genel Müdür → Kalite Kontrol</div>`+
+ Object.entries(G).map(([g,l])=>`<details class="k" ${g==='ZBN bilgi'?'open':''}><summary>${g}</summary>${l.map(n=>({Görsel:'gor','3B Model':'ucb',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Bilgi Sistemi':'blg'})[n]?`<button class="r ana" id="${({Görsel:'gor','3B Model':'ucb',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Bilgi Sistemi':'blg'})[n]}">${n} <span>Aç</span></button>`:`<div class="r m">${n}: henüz taşınmadı</div>`).join('')}</details>`).join('')+
+ `<details class="k"><summary>Kayıt</summary>${al('core-kayit',[]).map(t=>`<div class="m">${e(t)}</div>`).join('')||'<div class="m">Henüz işlem yok.</div>'}</details>`);
+ $('#gor').onclick=gorsel;$('#tas').onclick=tasarimAna;$('#ucb').onclick=icerik3b;$('#bsl').onclick=basliklar;$('#blg').onclick=bilgiSistemi}
+async function gorsel(){if(!token()){bas(ev,'<p>GitHub anahtarını yapıştır. Yalnız bu cihazda saklanır.</p><input id="t" type="password"><div class="s"><button class="ana" id="ok">Kaydet</button></div>');$('#ok').onclick=()=>{localStorage.setItem('ght',$('#t').value.trim());gorsel()};return}
+ bas(ev,'<p>Okunuyor…</p>');try{await liste();await haritaOku();await ayarOku()}catch(h){bas(ev,`<p>${e(h.message)}</p><div class="s"><button id="sil">Anahtarı yeniden gir</button></div>`);$('#sil').onclick=()=>{localStorage.removeItem('ght');gorsel()};return}
+ bas(ev,`<h1>Görsel</h1><div class="m">Canlılar Atlası, Biyolojik Yapılar, Mekanizmalar, Evrim, Filogeni ve Ekoloji bağlı. Toplu aday yalnız dokular içindir.</div><div class="s"><button class="ana" id="oto">Eksik 20 yere aday hazırla</button><button class="dur" id="dur">Durdur</button></div><div id="durum" class="m" role="status"></div><div id="kutu"></div><input id="f" placeholder="Ad ara" aria-label="Ad ara"><div id="l"></div>`);
+ const var_=y=>y.yol?!!harita[y.yol]:eski(y.k).some(f=>!f.name.endsWith('.txt'));
+ const sat=(y,ad)=>`<button class="r" data-k="${y.k}"><span>${e(ad)}</span><span class="m">${var_(y)?'Senin görselin':y.yol?'Sitedeki görsel':'Eklenmemiş'}</span></button>`;
+ const ek=new Map(),satirlar=(ad,tur)=>{const hazir=[...YER,...EK].filter(h=>h.ad===ad);return sekmeler(ad,tur).filter(x=>x.acik).map(x=>{if(x.ad==='Çizim')return EK.filter(y=>y.ad===ad).map(y=>sat(y,'Çizim (müzedeki)')).join('');let y=hazir.find(h=>h.tur===x.ad||(h.tur==='Mikroskop'&&x.ad==='Elektron mikroskobu'));if(!y){y={...yuva(ad,tur,x.ad)};ek.set(y.k,y)}return sat(y,x.ad)}).join('')};
+ const ciz=()=>{if(!$('#l'))return;const f=$('#f').value.trim().toLocaleLowerCase('tr');
+  if(!f){agacCiz($('#l'),{ic:n=>n.tur?satirlar(n.ad,n.tur):''});return}
+  $('#l').innerHTML=duz(agacKur()).filter(n=>n.tur&&gorunen(n).toLocaleLowerCase('tr').includes(f)).slice(0,30).map(n=>`<div class="m">${e(gorunen(n))}</div>`+satirlar(n.ad,n.tur)).join('')||'<div class="m">Bu adla görsel yeri yok.</div>'};
+ $('#f').oninput=ciz;ciz();$('#l').onclick=ev2=>{const b=ev2.target.closest('[data-k]');if(b)yer(ek.get(b.dataset.k)||[...YER,...EK].find(y=>y.k===b.dataset.k))};
+ $('#dur').onclick=()=>dur=true;
+ $('#oto').onclick=async b=>{dur=false;$('#oto').disabled=true;$('#kutu').innerHTML='';const L=YER.filter(y=>!eski(y.k).length&&sekmeler(y.ad,'Doku').some(x=>x.acik&&x.ad===y.tur)).slice(0,20);let n=0,i=0;
+  for(const y of L){if(dur||!$('#kutu'))break;$('#durum').textContent='Aranıyor '+(++i)+'/'+L.length+': '+y.ad;try{const x=(await ara(y,y.tur==='Mikroskop'?y.q+' micrograph':''))[0];if(x){aday(y,x,$('#kutu'),ciz);n++}}catch(h){}}
+  if($('#durum')){$('#durum').textContent=n+' aday onayını bekliyor. Her birine bakmadan onaylama.';$('#oto').disabled=false}}}
+function yer(y){const v=eski(y.yol?dosyaAdi(y):y.k).find(f=>!f.name.endsWith('.txt')),simdi=v?v.download_url:y.yol?'../'+y.yol:'';
+ bas(gorsel,`<h1>${e(y.ad)}</h1><div class="m">${y.canli?'Canlılar Atlası':KLIST.some(x=>x.ad===y.ad)?e(turu(y.ad)):'Biyolojik Yapılar › '+e(y.g||'Dokular')} › ${e(y.ad)} › ${y.tur}</div>${y.yol?'<p class="m">Dikkat: sayfadaki etiket noktaları eski görsele göre ayarlı. Yeni görselde kayabilir, yayından sonra kontrol et.</p>':''}${simdi?`<div class="k"><img src="${e(simdi)}" alt="Şimdiki görsel">${v?`<div class="s"><button id="kal">${y.yol?'İlk görsele dön':'Kaldır'} (yedeklenir)</button></div>`:''}</div>`:''}<input id="q" value="${e(y.q)}" aria-label="Arama sözü"><div class="s"><button class="ana" id="bul">Aday bul</button><label class="b">Telefondan yükle<input id="d" type="file" accept="image/jpeg,image/png,image/webp" hidden></label></div><div id="durum" class="m" role="status"></div><div id="kutu"></div>`);
+ const say=t=>$('#durum').textContent=t;
+ if(y.canli)ingilizce(y.ad).then(n=>{const q=$('#q');if(q&&q.value===y.q)q.value=(n+' '+y.ek).trim()});
+ $('#bul').onclick=async()=>{say('Aranıyor…');$('#kutu').innerHTML='';try{const L=await ara(y,$('#q').value);L.forEach(x=>aday(y,x,$('#kutu')));say(L.length?'':'Uygun lisanslı aday çıkmadı. Arama sözünü değiştir.')}catch(h){say('Aranamadı: '+h.message)}};
+ $('#d').onchange=async()=>{const f=$('#d').files[0];if(!f)return;const k=prompt('Kaynak ve lisans (örnek: Kendi çekimim)');if(!k)return say('Kaynak yazılmadan yüklenmez.');say('Yükleniyor…');try{await yaz(y,f,'Kaynak: '+k);say('Yayınlandı.')}catch(h){say(h.message)}};
+ if(v)$('#kal').onclick=async()=>{if(!confirm('Görsel kaldırılsın mı?'))return;try{await(y.yol?ilkHal(y):kaldir(y.k));kayit(y.ad+' / '+y.tur+' kaldırıldı');await liste();yer(y)}catch(h){say(h.message)}}}
+/* Konu sekmeleri: ayar/sekmeler.json. Kapatılan sekmenin görseli silinmez. */
+/* müzedeki ana başlıklar: başlık > grup > konu (İngilizce arama sözü) */
+const KONU={"Canlılar Atlası":{"Canlılık ve sınıflandırma":[],"Virüsler":[],"Taksonomik keşif":[["Filogenetik ağaç","phylogenetic tree"],["Taksonomik ağ","taxonomy tree"],["Canlı karşılaştırma","comparative anatomy"]]},"Mekanizma":{"Hücresel mekanizmalar":[["Hücre bölünmesi","cell division"],["Hücre içi taşıma","intracellular transport"],["Hücre sinyalleşmesi","cell signaling"],["Hücre ölümü","apoptosis"]],"Moleküler mekanizmalar":[["DNA replikasyonu","DNA replication"],["Transkripsiyon","transcription genetics"],["Translasyon","translation biology"],["Protein sentezi","protein synthesis"],["Enzimatik reaksiyonlar","enzyme reaction"]],"Genetik mekanizmalar":[["DNA onarımı","DNA repair"],["Mutasyon","mutation"],["Rekombinasyon","genetic recombination"]],"Fizyolojik mekanizmalar":[["Sinir iletimi","nerve impulse"],["Kas kasılması","muscle contraction"],["Homeostazi","homeostasis"],["Hücresel solunum","cellular respiration"],["Fotosentez","photosynthesis"]],"Gelişimsel mekanizmalar":[["Embriyonik gelişim","embryonic development"]]},"Evrim":{"Evrimsel temeller":[["Doğal seçilim","natural selection"],["Genetik sürüklenme","genetic drift"],["Evrimde mutasyon","mutation evolution"],["Gen akışı","gene flow"],["Adaptasyon","adaptation biology"],["Türleşme","speciation"]],"Evrimsel tarih":[["Yaşamın kökeni","origin of life"],["Jeolojik zaman çizelgesi","geologic time scale"]]},"Filogeni":{"Filogeni":[["Kladistik","cladistics"],["Ortak atalar","common descent"],["Moleküler filogeni","molecular phylogenetics"]]},"Ekoloji":{"Ekolojik organizasyon":[["Birey","organism"],["Popülasyon","population ecology"],["Komünite","community ecology"],["Ekosistem","ecosystem"],["Biyom","biome"],["Biyosfer","biosphere"]],"Ekolojik ilişkiler":[["Av-avcı ilişkisi","predation"],["Rekabet","competition biology"],["Mutualizm","mutualism biology"],["Kommensalizm","commensalism"],["Parazitizm","parasitism"]],"Besin zincirleri":[["Besin ağları","food web"],["Enerji akışı","energy flow ecosystem"],["Madde döngüleri","biogeochemical cycle"],["Biyoçeşitlilik","biodiversity"],["Habitat kaybı","habitat loss"],["Koruma biyolojisi","conservation biology"],["İklim değişikliği","climate change"]]}};
+/* alt başlığı olan konular: kendisinin de görsel yeri var */
+const UST={"Hücresel mekanizmalar":"cellular processes","Moleküler mekanizmalar":"molecular mechanism biology","Genetik mekanizmalar":"genetic mechanism","Fizyolojik mekanizmalar":"physiology","Gelişimsel mekanizmalar":"developmental biology","Canlılık ve sınıflandırma":"biological classification","Virüsler":"viruses","Taksonomik keşif":"taxonomy"};
+const KLIST=Object.entries(KONU).flatMap(([tur,G])=>Object.entries(G).flatMap(([g,l])=>[...(UST[g]?[[g,UST[g]]]:[]),...l]).map(([ad,en])=>({ad,tur,en})));
+/* canlı ağacı müzedeki gibi GBIF'ten, dal açıldıkça gelir */
+const CAD={Animalia:'Hayvanlar',Plantae:'Bitkiler',Fungi:'Mantarlar',Bacteria:'Bakteriler',Archaea:'Arkeler',Protozoa:'Protozoa',Chromista:'Kromistler'};
+const cocuk=new Map();
+async function cocukGetir(k){const r=await fetch('https://api.gbif.org/v1/species/'+k+'/children?limit=100');if(!r.ok)throw Error('GBIF '+r.status);
+ return(await r.json()).results.filter(x=>x.canonicalName&&x.taxonomicStatus==='ACCEPTED').slice(0,12).map(x=>[x.key,x.canonicalName])}
+const TUR={'Canlılar Atlası':['Kapak','Şema'],'Mekanizma':['Kapak','Şema'],'Evrim':['Kapak','Şema'],'Filogeni':['Kapak','Şema'],'Ekoloji':['Kapak','Şema'],'Doku':['Kapak','Mikroskop'],'Organel':['Kapak','Mikroskop'],'Hücre':['Kapak','Mikroskop'],'Virüs':['Kapak','Elektron mikroskobu'],'Canlı':['Kapak','Yakın çekim','Yaşam döngüsü','!Mikroskop']};
+const VIRUS=['Bakteriyofaj','SARS-CoV-2','HIV','Tütün mozaik virüsü'];
+const HAZIR=[...KLIST.map(x=>[x.ad,x.tur]),...DT.map(x=>[x[0],'Doku']),...[...EK.map(x=>x.ad),'Mitokondri'].map(a=>[a,VIRUS.includes(a)?'Virüs':EK.some(x=>x.ad===a&&x.g.startsWith('Hü'))?'Hücre':'Organel'])];
+let ayar={},ayarSha;
+async function ayarOku(){await bslOku();const r=await gh('ayar/sekmeler.json');if(r.status===404){ayar={};ayarSha=undefined;return}if(!r.ok)throw Error('Sekme ayarı okunamadı ('+r.status+')');const j=await r.json();ayarSha=j.sha;ayar=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}
+async function ayarYaz(id,kayitli){await ayarOku();ayar[id]=kayitli;await put('ayar/sekmeler.json',await b64(new Blob([JSON.stringify(ayar,null,1)])),ayarSha)}
+/* Görsel ve Tasarımcı aynı listeyi kullanır; müzede çizimi olan konuda 'Çizim' sekmesi de vardır. ad boşsa tür geneli */
+const sekmeler=(ad,tur)=>{const L=(ad&&ayar[slug(tur+' '+ad)]?.sekmeler)||ayar['_'+tur]?.sekmeler||TUR[tur].map(x=>({ad:x.replace('!',''),acik:x[0]!=='!'}));
+ const var_=ad?EK.some(y=>y.ad===ad):EK.some(y=>turu(y.ad)===tur),S=L.filter(x=>x.ad!=='Çizim');
+ return var_?[L.find(x=>x.ad==='Çizim')||{ad:'Çizim',acik:true},...S]:S};
+const ARAMA={'Kapak':'','Mikroskop':'micrograph','Elektron mikroskobu':'electron micrograph','Yakın çekim':'close-up','Yaşam döngüsü':'life cycle','Şema':'diagram'};
+const turu=ad=>HAZIR.find(x=>x[0]===ad)?.[1]||eklenen(ad)?.tur||'Canlı';
+const canliAdlari=()=>Object.values(ayar).filter(a=>a.tur==='Canlı'&&a.ad).map(a=>a.ad);
+function yuva(ad,tur,s){const sek=sekmeler(ad,tur).find(x=>x.ad===s),ek=sek?.ara??ARAMA[s]??'',temel=DT.find(x=>x[0]===ad)?.[1]||EK.find(x=>x.ad===ad)?.q.replace(/ electron micrograph$/,'')||KLIST.find(x=>x.ad===ad)?.en||eklenen(ad)?.q||ad;
+ return{ad,tur:s,ek,canli:tur==='Canlı',k:slug(s==='Kapak'?(tur==='Canlı'?'Canlı '+ad:ad):s+' '+ad),q:(temel+' '+ek).trim()}}
+/* canlının İngilizce adı Türkçe Vikipedi'nin dil bağlantısından gelir; bulunamazsa yazılan ad kalır */
+async function ingilizce(ad){try{const j=await(await fetch('https://tr.wikipedia.org/w/api.php?origin=*&format=json&action=query&redirects=1&prop=langlinks&lllang=en&titles='+encodeURIComponent(ad))).json();return Object.values(j.query.pages)[0].langlinks?.[0]['*']||ad}catch(x){return ad}}
+const hazirla=async(baslik)=>{if(!token()){gorsel();return false}bas(ev,'<p>Okunuyor…</p>');try{await ayarOku();return true}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return false}};
+/* BAŞLIK AĞACI: müzedeki başlıklar + ayar/basliklar.json (eklenen ve yeniden adlandırılanlar). Alt-Üst Başlık, Görsel ve Tasarımcı bunu okur. */
+let bsl={ek:{},ad:{},sil:{}},bslSha;
+async function bslOku(){const r=await gh('ayar/basliklar.json');if(r.status===404){bsl={ek:{},ad:{},sil:{}};bslSha=undefined;return}if(!r.ok)throw Error('Başlık listesi okunamadı ('+r.status+')');const j=await r.json();bslSha=j.sha;bsl={ek:{},ad:{},sil:{},...JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}}
+async function bslYaz(degistir){await bslOku();degistir(bsl);await put('ayar/basliklar.json',await b64(new Blob([JSON.stringify(bsl,null,1)])),bslSha);await bslOku()}
+const eklenen=ad=>Object.values(bsl.ek).flat().find(x=>x.ad===ad);
+function agacKur(){
+ const D=(id,ad,tur,alt=[],o={})=>({id,ad,tur,alt,alttur:tur,...o});
+ const G=(id,ad,alttur,alt)=>D(id,ad,null,alt,{alttur});
+ const tak=(k,ad)=>{const c=cocuk.get(String(k));return D('g'+k,ad,'Canlı',Array.isArray(c)?c.map(x=>tak(...x)):[],{gbif:String(k)})};
+ const kok=[],yol=[];DT.forEach(([ad,,d],i)=>{const n=D('n'+i,ad,'Doku');yol.length=d;(d?yol[d-1].alt:kok).push(n);yol[d]=n});
+ const yapi=(g,adlar)=>G(g,g,g==='Organeller'?'Organel':'Hücre',[...new Set(adlar)].map(ad=>D(g+ad,ad,turu(ad))));
+ const konu=([t,gr])=>G(t,t==='Mekanizma'?'Mekanizmalar':t,t,Object.entries(gr).map(([g,l])=>{const alt=l.map(([ad])=>D(t+ad,ad,t));return UST[g]?D(t+g,g,t,alt):G(t+g,g,t,alt)}));
+ const R=Object.entries(KONU).map(konu),atlas=R.shift();
+ atlas.alt=[tak(3,'Bacteria'),tak(2,'Archaea'),D('okaryot','Eukarya','Canlı',[[7,'Protozoa'],[4,'Chromista'],[5,'Fungi'],[6,'Plantae'],[1,'Animalia']].map(x=>tak(...x))),...atlas.alt,
+  ...(canliAdlari().length?[G('canli','Eklenen türler','Canlı',canliAdlari().map(a=>D('c'+a,a,'Canlı')))]:[])];
+ const by=G('by','Biyolojik Yapılar','Organel',[G('do','Dokular','Doku',kok),yapi('Organeller',[...EK.filter(y=>y.g==='Organeller').map(y=>y.ad),'Mitokondri']),yapi('Hücreler ve virüsler',EK.filter(y=>y.g==='Hücreler ve virüsler').map(y=>y.ad))]);
+ const tum=[atlas,by,...R];
+ const isle=n=>{n.alt.forEach(isle);n.alt.push(...(bsl.ek[n.id]||[]).map(x=>{const y=D(n.id+'/'+x.ad,x.ad,x.tur,[],{ozel:true,ust:n.id});isle(y);return y}))};tum.forEach(isle);const ayikla=L=>L.filter(n=>!bsl.sil[n.id]).map(n=>(n.alt=ayikla(n.alt),n));return ayikla(tum)}
+const gorunen=n=>bsl.ad[n.id]||(n.ad==='Eukarya'?'Ökaryotlar':CAD[n.ad]||n.ad);
+const duz=L=>L.flatMap(n=>[n,...duz(n.alt)]);
+/* ağacı kutuya çizer; her sayfa yalnız kendi içeriğini (ic) ve başlık düğmelerini (bas_) verir */
+function agacCiz(kutu,{ic=()=>'',dugme=()=>'',son=()=>''}){
+ const dal=n=>{const a=acik.has(n.id),c=n.gbif&&cocuk.get(n.gbif);return`<details data-d="${e(n.id)}" ${a?'open':''} style="border-left:2px solid #2b5c55;padding-left:10px;margin:6px 0"><summary style="flex-wrap:wrap;gap:6px"><span style="flex:1">${a?'▾':'▸'} ${e(gorunen(n))}</span>${dugme(n)}</summary>${a?ic(n)+n.alt.map(dal).join('')+(n.gbif&&!Array.isArray(c)?`<div class="m">${e(c||'Alt başlıklar yükleniyor…')}</div>`:'')+son(n):''}</details>`};
+ const agac=agacKur();kutu.innerHTML=agac.map(dal).join('');
+ const bul=new Map(duz(agac).map(n=>[n.id,n])),yenile=()=>{if(kutu.isConnected!==false)agacCiz(kutu,{ic,dugme,son})};
+ const getir=async n=>{try{const c=await cocukGetir(n.gbif);cocuk.set(n.gbif,c.length?c:'Alt başlık yok.')}catch(h){cocuk.set(n.gbif,'Alınamadı. Dalı kapatıp yeniden aç.')}yenile()};
+ kutu.querySelectorAll('details').forEach(d=>d.ontoggle=()=>{const n=bul.get(d.dataset.d);if(!n||d.open===acik.has(n.id))return;
+  if(d.open){acik.add(n.id);yenile();if(n.gbif&&!cocuk.has(n.gbif))getir(n)}else{acik.delete(n.id);if(n.gbif&&!Array.isArray(cocuk.get(n.gbif)))cocuk.delete(n.gbif);yenile()}});
+ return{bul,getir,yenile}}
+async function basliklar(){if(!await hazirla())return;
+ bas(ev,`<h1>Alt-Üst Başlık</h1><div class="m">Buraya eklenen başlık Görsel ve Tasarımcı'da da görünür. Müze bu listeyi henüz okumuyor.</div><div id="durum" class="m" role="status"></div><div id="ag"></div>${Object.keys(bsl.sil).length?`<details class="k"><summary>Silinenler</summary>${Object.entries(bsl.sil).map(([id,ad])=>`<button class="r" data-geri="${e(id)}">${e(ad)} <span class="m">Geri al</span></button>`).join('')}</details>`:''}`);
+ $('#m').querySelectorAll('[data-geri]').forEach(b=>b.onclick=async()=>{try{await bslYaz(x=>{delete x.sil[b.dataset.geri]});basliklar()}catch(h){$('#durum').textContent=h.message}});
+ const kucuk='style="min-height:36px;padding:4px 10px;font-size:14px"';
+ const h=agacCiz($('#ag'),{dugme:n=>`<button ${kucuk} data-is="duzen" data-n="${e(n.id)}">Düzenle</button><button ${kucuk} data-is="gun" data-n="${e(n.id)}">Güncelle</button><button style="min-height:36px;padding:4px 10px" data-is="sil" data-n="${e(n.id)}" aria-label="${e(gorunen(n))} başlığını sil">${COP}</button>`,
+  son:n=>`<button class="r" data-is="ekle" data-n="${e(n.id)}">+ Ekle: ${e(gorunen(n))} altına</button>`});
+ $('#ag').onclick=olay=>{const b=olay.target.closest('[data-is]');if(!b)return;olay.preventDefault();const n=duz(agacKur()).find(x=>x.id===b.dataset.n);if(!n)return;
+  if(b.dataset.is==='sil')baslikSil(n);else if(b.dataset.is==='duzen')baslikDuzenle(n);else if(b.dataset.is==='ekle')baslikEkle(n);
+  else if(n.gbif){cocuk.delete(n.gbif);acik.add(n.id);h.yenile();h.getir(n)}else $('#durum').textContent='Güncelle için yapay zekâ henüz bağlı değil (yapılacaklar listesinde).'}}
+function baslikEkle(n){bas(basliklar,`<h1>Yeni başlık</h1><div class="m">${e(gorunen(n))} altına eklenecek.</div><input id="y" placeholder="Başlık adı" aria-label="Başlık adı"><input id="q" placeholder="Görsel arama sözü, İngilizce (isteğe bağlı)" aria-label="Arama sözü"><div class="s"><button class="ana" id="ok">Ekle</button></div><div id="durum" class="m" role="status"></div>`);
+ $('#ok').onclick=async()=>{const ad=$('#y').value.trim(),q=$('#q').value.trim();if(!ad)return;
+  if(duz(agacKur()).some(x=>slug(x.ad)===slug(ad)||slug(gorunen(x))===slug(ad))){$('#durum').textContent='Bu adda bir başlık zaten var.';return}
+  $('#ok').disabled=true;try{await bslYaz(b=>(b.ek[n.id]=b.ek[n.id]||[]).push({ad,tur:n.alttur,...(q?{q}:{})}));acik.add(n.id);kayit('Başlık eklendi: '+ad);basliklar()}catch(h){$('#durum').textContent=h.message;$('#ok').disabled=false}}}
+function baslikDuzenle(n){const x=n.ozel&&eklenen(n.ad);bas(basliklar,`<h1>Düzenle</h1><input id="y" value="${e(gorunen(n))}" aria-label="Başlık adı">${x?`<input id="q" value="${e(x.q||'')}" placeholder="Görsel arama sözü, İngilizce" aria-label="Arama sözü">`:''}<div class="s"><button class="ana" id="ok">Kaydet</button>${x?'<button class="dur" id="sil">Kaldır</button>':''}</div><div id="durum" class="m" role="status"></div>`);
+ const yap=async f=>{try{await bslYaz(f);basliklar()}catch(h){$('#durum').textContent=h.message}};
+ $('#ok').onclick=()=>{const ad=$('#y').value.trim();if(!ad)return;yap(b=>{b.ad[n.id]=ad;if(x){const k=b.ek[n.ust].find(k=>k.ad===n.ad);k.q=$('#q').value.trim()}})};
+ if(x)$('#sil').onclick=()=>baslikSil(n)}
+/* eklenen başlık listeden çıkar; müzedeki başlık gizlenir ve Silinenler'den geri alınabilir. Görseller silinmez */
+const COP='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>';
+async function baslikSil(n){if(!confirm(gorunen(n)+' ve alt başlıkları silinsin mi? Görseller silinmez.'))return;
+ try{await bslYaz(b=>{if(!n.ozel){b.sil[n.id]=gorunen(n);return}b.ek[n.ust]=b.ek[n.ust].filter(k=>k.ad!==n.ad);for(const k of Object.keys(b.ek))if(k===n.id||k.startsWith(n.id+'/'))delete b.ek[k]});kayit('Başlık silindi: '+gorunen(n));basliklar()}catch(h){const d=$('#durum');if(d)d.textContent=h.message}}
+/* BİLGİ SİSTEMİ: aynı başlık ağacı; metinler ayar/bilgi.json içinde başlık kimliğiyle durur. Anlatım motoru henüz yok. */
+let bilgi={},bilgiSha;
+async function bilgiOku(){const r=await gh('ayar/bilgi.json');if(r.status===404){bilgi={};bilgiSha=undefined;return}if(!r.ok)throw Error('Bilgiler okunamadı ('+r.status+')');const j=await r.json();bilgiSha=j.sha;bilgi=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}
+async function bilgiSil(n,altlar){const say=t=>{const d=$('#durum');if(d)d.textContent=t};
+ try{await bilgiOku();const ids=(altlar?duz(n.alt):[n]).map(x=>x.id).filter(id=>bilgi[id]);
+  if(!ids.length)return say(gorunen(n)+(altlar?' altında':' için')+' silinecek bilgi yok.');
+  if(!confirm(gorunen(n)+(altlar?' altındaki '+ids.length+' başlığın bilgisi':' başlığının kendi bilgisi')+' silinsin mi? Başlıklar kalır.'))return;
+  ids.forEach(id=>delete bilgi[id]);await put('ayar/bilgi.json',await b64(new Blob([JSON.stringify(bilgi,null,1)])),bilgiSha);kayit('Bilgi silindi: '+gorunen(n));await bilgiSistemi();say(ids.length+' bilgi silindi.')}catch(h){say(h.message)}}
+async function bilgiSistemi(){if(!await hazirla())return;try{await bilgiOku()}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return}
+ bas(ev,`<h1>Bilgi Sistemi</h1><div class="m">Başlıklar Alt-Üst Başlık ile aynıdır. Anlatım motoru henüz hazırlanmadı.</div><div id="durum" class="m" role="status"></div><div id="ag"></div>`);
+ const kucuk='style="min-height:36px;padding:4px 10px;font-size:14px"';
+ agacCiz($('#ag'),{dugme:n=>`<button ${kucuk} data-is="doldur" data-n="${e(n.id)}">Alt doldur</button><button ${kucuk} data-is="altsil" data-n="${e(n.id)}">Alt sil</button><button ${kucuk} data-is="sil" data-n="${e(n.id)}">Sil</button>`,
+  ic:n=>`<div class="m">${bilgi[n.id]?'Bilgi var':'Bilgi yok'}</div>`});
+ $('#ag').onclick=olay=>{const b=olay.target.closest('[data-is]');if(!b)return;olay.preventDefault();const n=duz(agacKur()).find(x=>x.id===b.dataset.n);if(!n)return;
+  if(b.dataset.is==='doldur')$('#durum').textContent='Bilgi sistemi motoru daha hazırlanmadı (yapılacaklar listesinde).';else bilgiSil(n,b.dataset.is==='altsil')}}
+function tasarimAna(){bas(ev,'<h1>Tasarımcı</h1><button class="r ana" id="gt">Görsel Tasarımcı <span>Aç</span></button><button class="r ana" id="yt">Yapısal Tasarımcı (3B) <span>Aç</span></button>');$('#gt').onclick=tasarim;$('#yt').onclick=yapisal}
+/* 3B: müzenin kendi kodu gizli çerçevede çalışır; müze dosyası ve modeller/ klasörü değişmez. Core'dan yüklenen modeller icerik-3b/ klasöründedir. */
+let muze,modelim=[];
+function muzeAc(){return muze||=new Promise((ok,no)=>{const f=document.createElement('iframe');f.title='3B görüntüleyici';f.style.cssText='position:fixed;inset:0;width:100%;height:100%;border:0;background:#021014;visibility:hidden;z-index:9';
+ f.onload=()=>setTimeout(()=>ok(f),1500);f.onerror=no;f.src='../index.html';document.body.append(f)})}
+const mz=(f,k)=>{try{return f.contentWindow.eval(k)}catch(x){}};
+/* 3B alt yapısı açık/kapalı: ayar/ucb.json. Kayıt yoksa açık. */
+let ucb={},ucbSha;
+async function ucbOku(){const r=await gh('ayar/ucb.json');if(r.status===404){ucb={};ucbSha=undefined;return}if(!r.ok)throw Error('3B ayarı okunamadı ('+r.status+')');const j=await r.json();ucbSha=j.sha;ucb=JSON.parse(atob(j.content.replace(/\n/g,'')))}
+const ucbAcik=id=>ucb[id]!==false;
+async function modelOku(){const r=await gh('icerik-3b');if(r.status===404){modelim=[];return}if(!r.ok)throw Error('3B listesi okunamadı ('+r.status+')');modelim=await r.json()}
+const benim3b=ad=>modelim.find(f=>f.name.replace(/\.[^.]+$/,'')===slug(ad));
+const hazirModel=(f,ad)=>{const k=ad.toLocaleLowerCase('tr');return!!(mz(f,'REPO.m')?.[slug(ad)]||mz(f,'BVE.data')?.some(x=>x.ad.toLocaleLowerCase('tr')===k)||k==='mitokondri')};
+const dolu3b=(f,ad)=>!!benim3b(ad)||hazirModel(f,ad);
+async function goster3b(ad){const f=await muzeAc(),w=f.contentWindow,d=w.document,m=benim3b(ad),k=ad.toLocaleLowerCase('tr');
+ d.getElementById('core3b')?.remove();f.style.visibility='visible';
+ const kap=document.createElement('button');kap.id='core3b';kap.textContent='✕ Core’a dön';kap.style.cssText='position:fixed;left:8px;bottom:8px;z-index:2147483647;min-height:48px;padding:8px 16px;background:#34d399;color:#04130f;border:0;border-radius:10px';
+ let kutu;kap.onclick=()=>{f.style.visibility='hidden';kutu?.remove();kap.remove();mz(f,'d3stop?.()');w.location.hash=''};d.body.append(kap);
+ const url=m?m.download_url:mz(f,'REPO.m')?.[slug(ad)],bv=k!=='mitokondri'&&mz(f,'BVE.data')?.find(x=>x.ad.toLocaleLowerCase('tr')===k);
+ if(!url&&!bv){ /* mitokondri ve organeller: müzedeki sayfanın kendisi açılır */
+  w.location.hash=encodeURIComponent(ad);let n=0;const z=setInterval(()=>{const b=d.querySelector('[data-yuva="3b"]'),o=d.querySelector('#z-o3');if(b){b.click();b.scrollIntoView()}o?.scrollIntoView();if(b||o||++n>20)clearInterval(z)},300);return}
+ kutu=document.createElement('div');kutu.style.cssText='position:fixed;inset:0;z-index:2147483646;overflow:auto;background:#021014;color:#e8f4ff;padding:12px 12px 80px';
+ const h=document.createElement('h2');h.textContent=ad;const S=document.createElement('div');kutu.append(h,S);d.body.append(kutu);
+ try{if(url)await w.repoModel(S,url,undefined,()=>S.isConnected);else{S.innerHTML='<div class="uc zuc" style="height:55vh"></div><p>Yapıya dokunun. Temsilî model, uzman doğrulaması yok.</p>';await mz(f,'load3()');mz(f,'BVE').three(S.firstChild,bv,p=>{const x=bv.structures.find(y=>y.id===p);if(x)S.lastChild.textContent=x.ad+': '+x.aciklama})}}catch(x){S.textContent='3B görüntü açılamadı.'}}
+async function ucHazirla(){if(!await hazirla())return;bas(ev,'<p>Müzedeki 3B sistemi yükleniyor…</p>');try{await modelOku();await ucbOku();return await muzeAc()}catch(h){bas(ev,`<p>${e(h.message||'Müze açılamadı.')}</p>`)}}
+/* dosya var ama hiçbir şey çizmiyorsa "boş": model gizli çerçevede açılıp çizim çağrıları sayılır. Yanıt gelmezse bir şey yazılmaz. */
+const bosluk={},sinanan=new Set();let kuyruk=Promise.resolve();
+const htmlDene=kod=>new Promise(bitti=>{const f=document.createElement('iframe'),k='zb'+Math.random();f.sandbox='allow-scripts';f.style.cssText='position:fixed;left:-9999px;width:320px;height:320px';
+ const son=v=>{clearTimeout(sure);removeEventListener('message',dinle);f.remove();bitti(v)};const dinle=o=>{if(o.source===f.contentWindow&&o.data?.k===k)son(o.data.bos)};
+ const sure=setTimeout(()=>son(null),12000);addEventListener('message',dinle);
+ const ek=`<script>(()=>{let n=0;for(const[C,L]of[[window.WebGLRenderingContext,['drawArrays','drawElements']],[window.WebGL2RenderingContext,['drawArrays','drawElements','drawArraysInstanced','drawElementsInstanced','drawRangeElements']],[window.CanvasRenderingContext2D,['fill','stroke','fillRect','drawImage','fillText']]])for(const a of L){const o=C&&C.prototype[a];if(o)C.prototype[a]=function(...x){n++;return o.apply(this,x)}}addEventListener('load',()=>setTimeout(()=>parent.postMessage({k:'${k}',bos:!n&&!document.querySelector('svg path,svg circle,svg rect,svg polygon,model-viewer,img,video,iframe')},'*'),4000))})()<\/script>`;
+ f.srcdoc=/<head[^>]*>/i.test(kod)?kod.replace(/<head[^>]*>/i,m=>m+ek):ek+kod;document.body.append(f)});
+function denetle(f){for(const n of duz(agacKur())){const ad=n.ad,m=benim3b(ad),u=m?m.download_url:mz(f,'REPO.m')?.[slug(ad)];if(!u||sinanan.has(u))continue;sinanan.add(u);
+ kuyruk=kuyruk.then(async()=>{try{const r=await fetch(new URL(u.split('#')[0],new URL('../',location.href)));if(!r.ok)throw 0;let bos;
+  if(/\.html$/i.test(u))bos=await htmlDene(await r.text());else bos=(await r.arrayBuffer()).byteLength<200;
+  if(bos===null){sinanan.delete(u);return}bosluk[ad]=bos?'boş':'';document.querySelectorAll(`[data-bos="${CSS.escape(ad)}"]`).forEach(x=>x.textContent=bosluk[ad])}catch(x){sinanan.delete(u)}})}}
+async function icerik3b(){const f=await ucHazirla();if(!f)return;
+ bas(ev,'<h1>3B Model</h1><div class="m">Yeşil: model dosyası var. “boş”: dosyada çizim yok. Soluk: alt yapı yok.</div><div id="durum" class="m" role="status"></div><div id="ag"></div>');
+ agacCiz($('#ag'),{dugme:n=>ucbAcik(n.id)?`<button class="${dolu3b(f,n.ad)?'ana':'m'}" style="min-height:36px;padding:4px 12px" data-b="${e(n.ad)}">3B</button>${dolu3b(f,n.ad)?`<span class="m" data-bos="${e(n.ad)}">${bosluk[n.ad]||''}</span>`:''}`:''});
+ denetle(f);
+ $('#ag').onclick=o=>{const b=o.target.closest('[data-b]');if(!b)return;o.preventDefault();if(dolu3b(f,b.dataset.b))goster3b(b.dataset.b);else $('#durum').textContent=b.dataset.b+': henüz 3B model yok.'}}
+async function yapisal(){const f=await ucHazirla();if(!f)return;
+ bas(tasarimAna,'<h1>Yapısal Tasarımcı (3B)</h1><div id="ag"></div>');
+ agacCiz($('#ag'),{ic:n=>`<button class="r ts" data-a="${e(n.id)}">Bu konunun tasarımları</button>`});
+ $('#ag').onclick=o=>{const b=o.target.closest('[data-a]');if(b)tasarimlar(duz(agacKur()).find(x=>x.id===b.dataset.a))}}
+function tasarimlar(n){
+ bas(yapisal,`<h1>${e(gorunen(n))}</h1><label class="k" style="display:flex;justify-content:space-between;align-items:center;min-height:44px">3B<input id="c" type="checkbox" style="width:26px;min-height:26px;height:26px" ${ucbAcik(n.id)?'checked':''}></label><div id="durum" class="m" role="status"></div>`);
+ $('#c').onchange=async()=>{const c=$('#c'),v=c.checked;c.disabled=true;$('#durum').textContent='Kaydediliyor…';
+  try{await ucbOku();ucb[n.id]=v;await put('ayar/ucb.json',btoa(JSON.stringify(ucb).replace(/[^\x00-\x7f]/g,h=>'\\u'+h.charCodeAt(0).toString(16).padStart(4,'0'))),ucbSha);await ucbOku();$('#durum').textContent='Kaydedildi.'}catch(h){c.checked=!v;$('#durum').textContent=h.message}c.disabled=false}}
+async function tasarim(){if(!await hazirla())return;
+ bas(tasarimAna,`<h1>Görsel Tasarımcı</h1><div class="m">Bir konuyu açıp yalnız onun sekmelerini ya da aşağıdan bütün bir türü düzenle.</div><div id="ag"></div><details class="k"><summary>Tür geneli</summary>${Object.keys(TUR).map(t=>`<button class="r ana" data-t="${t}">Tüm ${t} sayfaları</button>`).join('')}</details>`);
+ agacCiz($('#ag'),{ic:n=>`<button class="r" data-a="${e(n.ad)}" data-u="${e(n.tur||n.alttur)}">Bu konunun sekmeleri</button>`});
+ $('#ag').onclick=olay=>{const b=olay.target.closest('[data-a]');if(b)duzenle(b.dataset.a,b.dataset.u)};
+ $('#m').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>duzenle(null,b.dataset.t))}
+function duzenle(ad,tur){const id=ad?slug(tur+' '+ad):'_'+tur,L=sekmeler(ad,tur).map(x=>({...x}));
+ bas(tasarim,`<h1>${e(ad||'Tüm '+tur+' sayfaları')}</h1><div class="m">İşareti kaldırmak görseli silmez.</div><div class="k">${L.map((x,i)=>`<label style="display:flex;gap:10px;min-height:44px;align-items:center"><input type="checkbox" style="width:22px;min-height:22px" data-c="${i}" ${x.acik?'checked':''}>${e(x.ad)}</label>`).join('')}<input id="yeni" placeholder="Yeni sekme adı" aria-label="Yeni sekme adı"><input id="ara" placeholder="Arama sözü, İngilizce (ör. egg)" aria-label="Arama sözü"><div class="s"><button id="ekle">Sekme ekle</button></div></div><div id="durum" class="m" role="status"></div>`);
+ const kaydet=async()=>{$('#durum').textContent='Kaydediliyor…';try{await ayarYaz(id,{...(ad?{ad,tur}:{}),sekmeler:L});duzenle(ad,tur)}catch(h){duzenle(ad,tur);$('#durum').textContent='Kaydedilemedi: '+h.message}};
+ $('#m').querySelectorAll('[data-c]').forEach(c=>c.onchange=()=>{L[c.dataset.c].acik=c.checked;kaydet()});
+ $('#ekle').onclick=()=>{const n=$('#yeni').value.trim(),q=$('#ara').value.trim();if(!n)return;if(L.some(x=>slug(x.ad)===slug(n))){$('#durum').textContent='Bu sekme zaten var.';return}if(!q){$('#durum').textContent='Arama sözünü de yaz.';return}L.push({ad:n,acik:true,ara:q});kaydet()}}
+
+ev();
+</script></body></html>
