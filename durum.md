@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 04:06:08 · eklendi: veri/cekirdek.js · İlk sürüm.
 - 29.12.2026 03:45:51 · güncellendi: index.html · 29.12.2026: Yeni Core Görsel bölümüne organeller (mitokondri hariç) ile hücre ve virüs görselleri eklendi (denenmedi).
 - 29.12.2026 03:45:39 · güncellendi: core/core.html · Görsel bölümüne organeller ile hücre ve virüs görselleri eklendi.
 - 29.12.2026 03:38:36 · güncellendi: index.html · 29.12.2026: core/core.html görsel aramasına Openverse eklendi; sonra bakılacaklar listesi yalnız bu bloğa yazıldı (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 22:45:34 · güncellendi: index.html · 28.12.2026: Planlayıcı Android uygulaması başladı (Dosya Sorumlusu > "APK dosyalarını kur / güncelle", panel.html güncellendi). Derleme ve telefonda deneme yapılmadı.
 - 28.12.2026 22:36:39 · güncellendi: index.html · 28.12.2026: Devam kuralı, zb-degisiklik satırı ve planlayıcı paketinin günlüğe yazılması eklendi. Tarayıcıda henüz denenmedi.
 - 28.12.2026 22:25:55 · güncellendi: planlayici/kural.js
-- 28.12.2026 22:25:12 · güncellendi: planlayici/motor.js
