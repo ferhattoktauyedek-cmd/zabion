@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Canlılar Atlası ayrı Canlılar Alt-Üst Başlık sayfasına taşındı; virüsler GBIF'ten geliyor, sınıflandırma alt başlıkları tamamlandı (telefonda denenmedi).
+zb-degisiklik: Canlılar Atlası ayrı Canlılar Alt-Üst Başlık sayfasına taşındı; virüsler GBIF'ten geliyor, sınıflandırma alt başlıkları tamamlandı, Türkçe ve Latince önerili canlı araması eklendi (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -112,19 +112,19 @@ function yuva(ad,tur,s){const sek=sekmeler(ad,tur).find(x=>x.ad===s),ek=sek?.ara
 async function ingilizce(ad){try{const j=await(await fetch('https://tr.wikipedia.org/w/api.php?origin=*&format=json&action=query&redirects=1&prop=langlinks&lllang=en&titles='+encodeURIComponent(ad))).json();return Object.values(j.query.pages)[0].langlinks?.[0]['*']||ad}catch(x){return ad}}
 const hazirla=async(baslik)=>{if(!token()){gorsel();return false}bas(ev,'<p>Okunuyor…</p>');try{await ayarOku();return true}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return false}};
 /* BAŞLIK AĞACI: müzedeki başlıklar + ayar/basliklar.json (eklenen ve yeniden adlandırılanlar). Alt-Üst Başlık, Görsel ve Tasarımcı bunu okur. */
-let bsl={ek:{},ad:{},sil:{}},bslSha,atlasta=false;
-async function bslOku(){const r=await gh('ayar/basliklar.json');if(r.status===404){bsl={ek:{},ad:{},sil:{}};bslSha=undefined;return}if(!r.ok)throw Error('Başlık listesi okunamadı ('+r.status+')');const j=await r.json();bslSha=j.sha;bsl={ek:{},ad:{},sil:{},...JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}}
+let bsl={ek:{},ad:{},sil:{},yol:{}},bslSha,atlasta=false,hedef=null;
+async function bslOku(){const r=await gh('ayar/basliklar.json');if(r.status===404){bsl={ek:{},ad:{},sil:{},yol:{}};bslSha=undefined;return}if(!r.ok)throw Error('Başlık listesi okunamadı ('+r.status+')');const j=await r.json();bslSha=j.sha;bsl={ek:{},ad:{},sil:{},yol:{},...JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}}
 async function bslYaz(degistir){await bslOku();degistir(bsl);await put('ayar/basliklar.json',await b64(new Blob([JSON.stringify(bsl,null,1)])),bslSha);await bslOku()}
 const eklenen=ad=>Object.values(bsl.ek).flat().find(x=>x.ad===ad);
 function agacKur(){
  const D=(id,ad,tur,alt=[],o={})=>({id,ad,tur,alt,alttur:tur,...o});
  const G=(id,ad,alttur,alt)=>D(id,ad,null,alt,{alttur});
- const tak=(k,ad)=>{const c=cocuk.get(String(k));return D('g'+k,ad,'Canlı',Array.isArray(c)?c.map(x=>tak(...x)):[],{gbif:String(k)})};
+ const tak=(k,ad)=>{const c=cocuk.get(String(k)),m=new Map(Array.isArray(c)?c:[]);for(const z of Object.values(bsl.yol||{})){const i=z.findIndex(x=>String(x[0])===String(k));if(i>=0&&z[i+1])m.set(z[i+1][0],z[i+1][1])}return D('g'+k,ad,'Canlı',[...m].map(x=>tak(...x)),{gbif:String(k)})};
  const kok=[],yol=[];DT.forEach(([ad,,d],i)=>{const n=D('n'+i,ad,'Doku');yol.length=d;(d?yol[d-1].alt:kok).push(n);yol[d]=n});
  const yapi=(g,adlar)=>G(g,g,g==='Organeller'?'Organel':'Hücre',[...new Set(adlar)].map(ad=>D(g+ad,ad,turu(ad))));
  const konu=([t,gr])=>G(t,t==='Mekanizma'?'Mekanizmalar':t,t,Object.entries(gr).map(([g,l])=>{const alt=l.map(([ad])=>D(t+ad,ad,t));return UST[g]?D(t+g,g,t,alt):G(t+g,g,t,alt)}));
  const R=Object.entries(KONU).map(konu),atlas=R.shift();
-  const vir=atlas.alt.find(n=>n.ad==='Virüsler'),vc=cocuk.get('8');if(vir){vir.gbif='8';vir.alt=Array.isArray(vc)?vc.map(x=>tak(...x)):[]}
+  const vir=atlas.alt.find(n=>n.ad==='Virüsler');if(vir){vir.gbif='8';vir.alt=tak(8,'Viruses').alt}
  atlas.alt=[tak(3,'Bacteria'),tak(2,'Archaea'),D('okaryot','Eukarya','Canlı',[[7,'Protozoa'],[4,'Chromista'],[5,'Fungi'],[6,'Plantae'],[1,'Animalia']].map(x=>tak(...x))),...atlas.alt,
   ...(canliAdlari().length?[G('canli','Eklenen türler','Canlı',canliAdlari().map(a=>D('c'+a,a,'Canlı')))]:[])];
  const by=G('by','Biyolojik Yapılar','Organel',[G('do','Dokular','Doku',kok),yapi('Organeller',[...EK.filter(y=>y.g==='Organeller').map(y=>y.ad),'Mitokondri']),yapi('Hücreler ve virüsler',EK.filter(y=>y.g==='Hücreler ve virüsler').map(y=>y.ad))]);
@@ -134,7 +134,7 @@ const gorunen=n=>bsl.ad[n.id]||(n.ad==='Eukarya'?'Ökaryotlar':CAD[n.ad]||n.ad);
 const duz=L=>L.flatMap(n=>[n,...duz(n.alt)]);
 /* ağacı kutuya çizer; her sayfa yalnız kendi içeriğini (ic) ve başlık düğmelerini (bas_) verir */
 function agacCiz(kutu,{ic=()=>'',dugme=()=>'',son=()=>'',sec=()=>true}){
- const dal=n=>{const a=acik.has(n.id),c=n.gbif&&cocuk.get(n.gbif);return`<details data-d="${e(n.id)}" ${a?'open':''} style="border-left:2px solid #2b5c55;padding-left:10px;margin:6px 0"><summary style="flex-wrap:wrap;gap:6px"><span style="flex:1">${a?'▾':'▸'} ${e(gorunen(n))}</span>${dugme(n)}</summary>${a?ic(n)+n.alt.map(dal).join('')+(n.gbif&&!Array.isArray(c)?`<div class="m">${e(c||'Alt başlıklar yükleniyor…')}</div>`:'')+son(n):''}</details>`};
+ const dal=n=>{const a=acik.has(n.id),c=n.gbif&&cocuk.get(n.gbif);return`<details data-d="${e(n.id)}" ${a?'open':''} style="border-left:2px solid #2b5c55;padding-left:10px;margin:6px 0"><summary style="flex-wrap:wrap;gap:6px"><span style="flex:1">${a?'▾':'▸'} ${e(gorunen(n))}</span>${dugme(n)}</summary>${a?ic(n)+n.alt.map(dal).join('')+(n.gbif&&!Array.isArray(c)&&(c!==undefined||!n.alt.length)?`<div class="m">${e(c||'Alt başlıklar yükleniyor…')}</div>`:'')+son(n):''}</details>`};
  const agac=agacKur();kutu.innerHTML=agac.filter(sec).map(dal).join('');
  const bul=new Map(duz(agac).map(n=>[n.id,n])),yenile=()=>{if(kutu.isConnected!==false)agacCiz(kutu,{ic,dugme,son,sec})};
  const getir=async n=>{try{const c=await cocukGetir(n.gbif);cocuk.set(n.gbif,c.length?c:'Alt başlık yok.')}catch(h){cocuk.set(n.gbif,'Alınamadı. Dalı kapatıp yeniden aç.')}yenile()};
@@ -142,14 +142,43 @@ function agacCiz(kutu,{ic=()=>'',dugme=()=>'',son=()=>'',sec=()=>true}){
   if(d.open){acik.add(n.id);yenile();if(n.gbif&&!cocuk.has(n.gbif))getir(n)}else{acik.delete(n.id);if(n.gbif&&!Array.isArray(cocuk.get(n.gbif)))cocuk.delete(n.gbif);yenile()}});
  return{bul,getir,yenile}}
 async function basliklar(){if(!await hazirla())return;
- bas(ev,`<h1>${atlasta?'Canlılar ':''}Alt-Üst Başlık</h1><div class="m">Buraya eklenen başlık Görsel ve Tasarımcı'da da görünür. Müze bu listeyi henüz okumuyor.</div><div id="durum" class="m" role="status"></div><div id="ag"></div>${Object.keys(bsl.sil).length?`<details class="k"><summary>Silinenler</summary>${Object.entries(bsl.sil).map(([id,ad])=>`<button class="r" data-geri="${e(id)}">${e(ad)} <span class="m">Geri al</span></button>`).join('')}</details>`:''}`);
+ bas(ev,`<h1>${atlasta?'Canlılar ':''}Alt-Üst Başlık</h1><div class="m">Buraya eklenen başlık Görsel ve Tasarımcı'da da görünür. Müze bu listeyi henüz okumuyor.</div>${atlasta?'<input id="cara" type="search" placeholder="Canlı ara: Türkçe ya da Latince" aria-label="Canlı ara" autocomplete="off"><div id="oneri"></div>':''}<div id="durum" class="m" role="status"></div><div id="ag"></div>${Object.keys(bsl.sil).length?`<details class="k"><summary>Silinenler</summary>${Object.entries(bsl.sil).map(([id,ad])=>`<button class="r" data-geri="${e(id)}">${e(ad)} <span class="m">Geri al</span></button>`).join('')}</details>`:''}`);
  $('#m').querySelectorAll('[data-geri]').forEach(b=>b.onclick=async()=>{try{await bslYaz(x=>{delete x.sil[b.dataset.geri]});basliklar()}catch(h){$('#durum').textContent=h.message}});
  const kucuk='style="min-height:36px;padding:4px 10px;font-size:14px"';
  const h=agacCiz($('#ag'),{sec:n=>(n.id==='Canlılar Atlası')===atlasta,dugme:n=>`<button ${kucuk} data-is="duzen" data-n="${e(n.id)}">Düzenle</button><button ${kucuk} data-is="gun" data-n="${e(n.id)}">Güncelle</button><button style="min-height:36px;padding:4px 10px" data-is="sil" data-n="${e(n.id)}" aria-label="${e(gorunen(n))} başlığını sil">${COP}</button>`,
   son:n=>`<button class="r" data-is="ekle" data-n="${e(n.id)}">+ Ekle: ${e(gorunen(n))} altına</button>`});
  $('#ag').onclick=olay=>{const b=olay.target.closest('[data-is]');if(!b)return;olay.preventDefault();const n=duz(agacKur()).find(x=>x.id===b.dataset.n);if(!n)return;
   if(b.dataset.is==='sil')baslikSil(n);else if(b.dataset.is==='duzen')baslikDuzenle(n);else if(b.dataset.is==='ekle')baslikEkle(n);
-  else if(n.gbif){cocuk.delete(n.gbif);acik.add(n.id);h.yenile();h.getir(n)}else $('#durum').textContent='Güncelle için yapay zekâ henüz bağlı değil (yapılacaklar listesinde).'}}
+  else if(n.gbif){cocuk.delete(n.gbif);acik.add(n.id);h.yenile();h.getir(n)}else $('#durum').textContent='Güncelle için yapay zekâ henüz bağlı değil (yapılacaklar listesinde).'}
+  if(atlasta){canliArama();if(hedef){const n=h.bul.get('g'+hedef);hedef=null;if(n){if(!cocuk.has(n.gbif))h.getir(n);setTimeout(()=>document.querySelector(`[data-d="${n.id}"]`)?.scrollIntoView({block:'center'}),100)}}}}
+/* CANLI ARAMA: öneriler Vikiveri ve Türkçe Vikipedi'den (Türkçe ad) ile GBIF'ten (Latince ad) gelir */
+const jal=async u=>{const r=await fetch(u);if(!r.ok)throw Error('Kaynağa ulaşılamadı ('+r.status+')');return r.json()};
+async function canliOner(q){const w='https://www.wikidata.org/w/api.php?origin=*&format=json&',Q=encodeURIComponent(q);
+ const R=await Promise.allSettled([jal(w+'action=wbsearchentities&type=item&language=tr&uselang=tr&limit=20&search='+Q),
+  jal('https://tr.wikipedia.org/w/api.php?origin=*&format=json&action=query&generator=prefixsearch&gpslimit=15&prop=pageprops&ppprop=wikibase_item&gpssearch='+Q),
+  jal('https://api.gbif.org/v1/species/suggest?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&limit=8&q='+Q)]);
+ if(R.every(x=>x.status==='rejected'))throw Error('Kaynaklara ulaşılamadı');
+ const [a,b,g]=R.map(x=>x.value),ids=[...new Set([...(a?.search||[]).map(x=>x.id),...Object.values(b?.query?.pages||{}).sort((x,y)=>x.index-y.index).map(x=>x.pageprops?.wikibase_item)].filter(Boolean))].slice(0,35),L=[];
+ if(ids.length){const j=await jal(w+'action=wbgetentities&props=labels|claims&languages=tr|mul|en&ids='+ids.join('|'));
+  for(const id of ids){const x=j.entities?.[id],v=p=>x?.claims?.[p]?.[0]?.mainsnak?.datavalue?.value,sci=v('P225');if(sci)L.push({tr:x.labels?.tr?.value,sci,key:+v('P846')||0})}}
+ for(const x of g||[]){const sci=x.canonicalName||x.scientificName;if(sci&&!L.some(y=>y.sci===sci))L.push({sci,key:x.key})}
+ return L.slice(0,10)}
+function canliArama(){const i=$('#cara'),kutu=$('#oneri');let z,sira=0;
+ i.oninput=()=>{clearTimeout(z);const q=i.value.trim(),no=++sira;kutu.innerHTML='';if(q.length<2)return;
+  z=setTimeout(async()=>{kutu.innerHTML='<div class="m">Aranıyor…</div>';try{const L=await canliOner(q);if(no!==sira)return;
+   kutu.innerHTML=L.map((x,n)=>`<button class="r" data-o="${n}">${x.tr&&x.tr!==x.sci?e(x.tr)+' <span class="m">'+e(x.sci)+'</span>':e(x.sci)}</button>`).join('')||'<div class="m">Bulunamadı.</div>';
+   kutu.querySelectorAll('[data-o]').forEach(d=>d.onclick=()=>{sira++;canliSec(L[d.dataset.o])})}catch(h){if(no===sira)kutu.innerHTML=`<div class="m">${e(h.message)}</div>`}},350)}}
+async function canliSec(x){const say=t=>{const d=$('#durum');if(d)d.textContent=t};$('#oneri').innerHTML='';say('Soy ağacı getiriliyor…');
+ try{const G='https://api.gbif.org/v1/species/';let key=x.key;
+  if(!key){const m=await jal(G+'match?name='+encodeURIComponent(x.sci));key=m.matchType!=='NONE'&&m.usageKey}
+  if(!key)return say(x.sci+' GBIF’te bulunamadı.');
+  let t=await jal(G+key);if(t.acceptedKey){key=t.acceptedKey;t=await jal(G+key)}
+  const zincir=[...await jal(G+key+'/parents'),t].map(y=>[y.key,y.canonicalName||y.scientificName]),alem=zincir[0][0];
+  if(alem<1||alem>8)return say(x.sci+' için âlem bilgisi yok.');
+  const ara=alem===8?['Canlılar AtlasıVirüsler']:alem===2||alem===3?[]:['okaryot'],son=zincir[zincir.length-1][0];
+  const yollar=['Canlılar Atlası',...ara,...zincir.slice(alem===8?1:0).map(y=>'g'+y[0])];
+  await bslYaz(b=>{b.yol[son]=zincir;yollar.forEach(id=>delete b.sil[id]);if(x.tr&&x.tr!==x.sci&&!b.ad['g'+son])b.ad['g'+son]=x.tr+' ('+zincir[zincir.length-1][1]+')'});
+  yollar.forEach(id=>acik.add(id));hedef=String(son);kayit('Canlı arandı: '+x.sci);basliklar()}catch(h){say(h.message)}}
 function baslikEkle(n){bas(basliklar,`<h1>Yeni başlık</h1><div class="m">${e(gorunen(n))} altına eklenecek.</div><input id="y" placeholder="Başlık adı" aria-label="Başlık adı"><input id="q" placeholder="Görsel arama sözü, İngilizce (isteğe bağlı)" aria-label="Arama sözü"><div class="s"><button class="ana" id="ok">Ekle</button></div><div id="durum" class="m" role="status"></div>`);
  $('#ok').onclick=async()=>{const ad=$('#y').value.trim(),q=$('#q').value.trim();if(!ad)return;
   if(duz(agacKur()).some(x=>slug(x.ad)===slug(ad)||slug(gorunen(x))===slug(ad))){$('#durum').textContent='Bu adda bir başlık zaten var.';return}
