@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Görsel bölümüne organeller ile hücre ve virüs görselleri eklendi.
+zb-degisiklik: Konulara açılıp kapatılabilen görsel sekmeleri eklendi.
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -57,10 +57,10 @@ function aday(y,x,kutu,sonra){const d=document.createElement('div');d.className=
  r.onclick=()=>{koy('core-red',[...al('core-red',[]),x.s]);sonra?.();d.remove()};kutu.append(d)}
 const bas=(b,h)=>{$('#m').innerHTML=(b?'<button id="geri">Şirkete dön</button>':'')+h;if(b)$('#geri').onclick=b};
 function ev(){const G={'İçerik':['Bilim Editörü','Canlılar','Molekül ve Doku','3B Model','Görsel'],'Teknik':['Teknik','Dosya','Yayıncı'],'Deneyim':['Tasarımcı','Danışma','Planlama'],'Gelişim':['Ar-Ge','Yapay Zekâ']};
- bas(0,`<h1>Zabion Core</h1><div class="s"><a class="b" href="../index.html">Müze</a><a class="b" href="../planlayici/panel.html">Planlayıcı</a></div><div class="k">Sen → Genel Müdür → Kalite Kontrol</div>`+
+ bas(0,`<h1>Zabion Core</h1><div class="s"><a class="b" href="../index.html">Müze</a><a class="b" href="../planlayici/panel.html">Planlayıcı</a></div><div class="k">Sen → Genel Müdür → Kalite Kontrol</div><button class="r ana" id="konu">Konular ve sekmeler <span>Aç</span></button>`+
  Object.entries(G).map(([g,l])=>`<details class="k" ${g==='İçerik'?'open':''}><summary>${g}</summary>${l.map(n=>n==='Görsel'?'<button class="r ana" id="gor">Görsel <span>Aç</span></button>':`<div class="r m">${n}: henüz taşınmadı</div>`).join('')}</details>`).join('')+
  `<details class="k"><summary>Kayıt</summary>${al('core-kayit',[]).map(t=>`<div class="m">${e(t)}</div>`).join('')||'<div class="m">Henüz işlem yok.</div>'}</details>`);
- $('#gor').onclick=gorsel}
+ $('#gor').onclick=gorsel;$('#konu').onclick=konular}
 async function gorsel(){if(!token()){bas(ev,'<p>GitHub anahtarını yapıştır. Yalnız bu cihazda saklanır.</p><input id="t" type="password"><div class="s"><button class="ana" id="ok">Kaydet</button></div>');$('#ok').onclick=()=>{localStorage.setItem('ght',$('#t').value.trim());gorsel()};return}
  bas(ev,'<p>Okunuyor…</p>');try{await liste();await haritaOku()}catch(h){bas(ev,`<p>${e(h.message)}</p><div class="s"><button id="sil">Anahtarı yeniden gir</button></div>`);$('#sil').onclick=()=>{localStorage.removeItem('ght');gorsel()};return}
  bas(ev,`<h1>Görsel</h1><div class="m">Dokular, Organeller, Hücreler ve virüsler bağlı. Toplu aday yalnız dokular içindir.</div><div class="s"><button class="ana" id="oto">Eksik 20 yere aday hazırla</button><button class="dur" id="dur">Durdur</button></div><div id="durum" class="m" role="status"></div><div id="kutu"></div><input id="f" placeholder="Ad ara" aria-label="Ad ara"><div id="l"></div>`);
@@ -83,5 +83,33 @@ function yer(y){const v=eski(y.yol?dosyaAdi(y):y.k).find(f=>!f.name.endsWith('.t
  $('#bul').onclick=async()=>{say('Aranıyor…');$('#kutu').innerHTML='';try{const L=await ara(y,$('#q').value);L.forEach(x=>aday(y,x,$('#kutu')));say(L.length?'':'Uygun lisanslı aday çıkmadı. Arama sözünü değiştir.')}catch(h){say('Aranamadı: '+h.message)}};
  $('#d').onchange=async()=>{const f=$('#d').files[0];if(!f)return;const k=prompt('Kaynak ve lisans (örnek: Kendi çekimim)');if(!k)return say('Kaynak yazılmadan yüklenmez.');say('Yükleniyor…');try{await yaz(y,f,'Kaynak: '+k);say('Yayınlandı.')}catch(h){say(h.message)}};
  if(v)$('#kal').onclick=async()=>{if(!confirm('Görsel kaldırılsın mı?'))return;try{await(y.yol?ilkHal(y):kaldir(y.k));kayit(y.ad+' / '+y.tur+' kaldırıldı');await liste();yer(y)}catch(h){say(h.message)}}}
+/* Konu sekmeleri: ayar/sekmeler.json. Kapatılan sekmenin görseli silinmez. */
+const TUR={'Doku':['Kapak','Mikroskop'],'Organel':['Kapak','Mikroskop'],'Hücre':['Kapak','Mikroskop'],'Virüs':['Kapak','Elektron mikroskobu'],'Canlı':['Kapak','Yakın çekim','Yaşam döngüsü','!Mikroskop']};
+const HAZIR=[...DT.map(x=>[x[0],'Doku']),...['Çekirdek','Mitokondri','Kloroplast','Granüllü ER','Düz ER','Golgi aygıtı','Lizozom','Peroksizom ve koful','Ribozom','Sentrozom ve sentriyoller','Hücre iskeleti','Siller ve kamçılar'].map(a=>[a,'Organel']),...['E. coli','Siyanobakteri','Halobacterium (arke)','Hayvan hücresi','Bitki hücresi','Nöron','Paramesyum'].map(a=>[a,'Hücre']),...['T4 bakteriyofajı','SARS-CoV-2','HIV-1','Tütün mozaik virüsü'].map(a=>[a,'Virüs'])];
+let ayar={},ayarSha;
+async function ayarOku(){const r=await gh('ayar/sekmeler.json');if(r.status===404){ayar={};ayarSha=undefined;return}if(!r.ok)throw Error('Sekme ayarı okunamadı ('+r.status+')');const j=await r.json();ayarSha=j.sha;ayar=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}
+async function ayarYaz(id,kayitli){await ayarOku();ayar[id]=kayitli;await put('ayar/sekmeler.json',await b64(new Blob([JSON.stringify(ayar,null,1)])),ayarSha)}
+const sekmeler=(ad,tur)=>ayar[slug(tur+' '+ad)]?.sekmeler||TUR[tur].map(x=>({ad:x.replace('!',''),acik:x[0]!=='!'}));
+const yuva=(ad,tur,s)=>({ad,tur:s,k:slug(s==='Kapak'?(tur==='Canlı'?'Canlı '+ad:ad):s+' '+ad),q:ad});
+async function konular(){if(!token())return gorsel();bas(ev,'<p>Okunuyor…</p>');try{await liste();await ayarOku()}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return}
+ const hepsi=[...HAZIR,...Object.values(ayar).filter(a=>a.tur==='Canlı').map(a=>[a.ad,'Canlı'])];
+ bas(ev,`<h1>Konular</h1><input id="f" placeholder="Konu ara" aria-label="Konu ara"><div id="l"></div><div class="k"><b>Canlı türü ekle</b><input id="y" placeholder="Tür adı" aria-label="Tür adı"><div class="s"><button class="ana" id="ekle">Aç</button></div></div>`);
+ const ciz=()=>{const f=$('#f').value.trim().toLocaleLowerCase('tr');$('#l').innerHTML=Object.keys(TUR).map(t=>{const L=hepsi.map((x,i)=>[...x,i]).filter(x=>x[1]===t&&x[0].toLocaleLowerCase('tr').includes(f));return L.length?`<details class="k" ${f?'open':''}><summary>${t}</summary>${L.map(x=>`<button class="r" data-i="${x[2]}">${e(x[0])}</button>`).join('')}</details>`:''}).join('')};
+ $('#f').oninput=ciz;ciz();
+ $('#l').onclick=o=>{const b=o.target.closest('[data-i]');if(b)konuAc(...hepsi[b.dataset.i])};
+ $('#ekle').onclick=()=>{const ad=$('#y').value.trim();if(ad)konuAc(ad,'Canlı')}}
+function konuAc(ad,tur){const L=sekmeler(ad,tur),id=slug(tur+' '+ad);
+ bas(konular,`<h1>${e(ad)}</h1><div class="m">${tur} · Sorumlu: Görsel. İşareti kaldırmak görseli silmez.</div><div class="k">${L.map((x,i)=>`<label style="display:flex;gap:10px;min-height:44px;align-items:center"><input type="checkbox" style="width:22px;min-height:22px" data-c="${i}" ${x.acik?'checked':''}>${e(x.ad)}</label>`).join('')}<input id="yeni" placeholder="Yeni sekme adı" aria-label="Yeni sekme adı"><div class="s"><button id="ekle">Sekme ekle</button></div></div><div id="durum" class="m" role="status"></div>`+
+ L.filter(x=>x.acik).map(x=>{const y=yuva(ad,tur,x.ad),v=eski(y.k).find(f=>!f.name.endsWith('.txt'));return `<div class="k"><b>${e(x.ad)}</b>${v?`<img src="${e(v.download_url)}" alt="${e(x.ad)}">`:'<div class="m">Görsel eklenmedi</div>'}<div class="s"><button data-y="${e(x.ad)}">${v?'Değiştir':'Görsel ekle'}</button></div></div>`}).join(''));
+ const kaydet=async()=>{$('#durum').textContent='Kaydediliyor…';document.querySelectorAll('#m input,#m button').forEach(x=>x.disabled=true);try{await ayarYaz(id,{ad,tur,sekmeler:L});konuAc(ad,tur)}catch(h){konuAc(ad,tur);$('#durum').textContent='Kaydedilemedi: '+h.message}};
+ document.querySelectorAll('[data-c]').forEach(c=>c.onchange=()=>{L[c.dataset.c]={...L[c.dataset.c],acik:c.checked};kaydet()});
+ $('#ekle').onclick=()=>{const n=$('#yeni').value.trim();if(!n)return;if(L.some(x=>slug(x.ad)===slug(n))){$('#durum').textContent='Bu sekme zaten var.';return}L.push({ad:n,acik:true});kaydet()};
+ document.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>sekmeGorsel(ad,tur,b.dataset.y))}
+function sekmeGorsel(ad,tur,s){const y=yuva(ad,tur,s),v=eski(y.k).find(f=>!f.name.endsWith('.txt'));
+ bas(()=>konuAc(ad,tur),`<h1>${e(ad)}</h1><div class="m">${e(s)}</div><input id="q" value="${e(y.q)}" aria-label="Arama sözü"><div class="s"><button class="ana" id="bul">Aday bul</button><label class="b">Telefondan yükle<input id="d" type="file" accept="image/jpeg,image/png,image/webp" hidden></label>${v?'<button id="kal">Kaldır (yedeklenir)</button>':''}</div><div id="durum" class="m" role="status"></div><div id="kutu"></div>`);
+ const say=t=>$('#durum').textContent=t;
+ $('#bul').onclick=async()=>{say('Aranıyor…');$('#kutu').innerHTML='';try{const A=await ara(y,$('#q').value);A.forEach(x=>aday(y,x,$('#kutu')));say(A.length?'':'Uygun aday çıkmadı. Arama sözünü değiştir.')}catch(h){say(h.message)}};
+ $('#d').onchange=async()=>{const f=$('#d').files[0];if(!f)return;const k=prompt('Kaynak ve lisans');if(!k)return say('Kaynak yazılmadan yüklenmez.');say('Yükleniyor…');try{await yaz(y,f,'Kaynak: '+k);say('Yayınlandı.')}catch(h){say(h.message)}};
+ if(v)$('#kal').onclick=async()=>{if(!confirm('Görsel kaldırılsın mı?'))return;try{await kaldir(y.k);await liste();sekmeGorsel(ad,tur,s)}catch(h){say(h.message)}}}
 ev();
 </script></body></html>
