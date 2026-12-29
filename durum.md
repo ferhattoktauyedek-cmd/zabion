@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 04:31:45 · güncellendi: core/core.html · Sekme ayarı Tasarımcıya, sekme görselleri Görsele taşındı; her sekmenin kendi arama sözü var.
 - 29.12.2026 04:19:48 · güncellendi: core/core.html · Konulara açılıp kapatılabilen görsel sekmeleri eklendi.
 - 29.12.2026 04:06:17 · eklendi: core/kalip.html · İlk sürüm.
 - 29.12.2026 04:06:12 · eklendi: veri/golgi.js · İlk sürüm.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 23:30:35 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 28.12.2026 23:18:59 · güncellendi: index.html · 28.12.2026: Logo ve bildirim metni kullanıcının gönderdiği tasarıma göre yenilendi, uygulama adı "Zabion" oldu (APK dosyaları yeniden kurulacak, henüz denenmedi).
 - 28.12.2026 22:52:26 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
-- 28.12.2026 22:46:15 · güncellendi: planlayici/panel.html · Planlayıcı ekranı
