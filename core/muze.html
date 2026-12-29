@@ -1,0 +1,75 @@
+<!doctype html><!--
+zb-yol: core/muze.html
+zb-ne: Yeni sade müze arayüzünün deneme sayfası; başlıkları ve onaylı görselleri Core'dan okur
+zb-degisiklik: İlk sürüm (telefonda denenmedi).
+--><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Zabion</title><style>
+*{box-sizing:border-box}body{margin:0;background:#06121a;color:#eafff7;font:16px/1.55 system-ui,sans-serif}
+header{padding:10px 12px 0}h1{margin:0;text-align:center;color:#34d399;font-size:22px}
+.yatay{display:flex;gap:8px;overflow-x:auto;padding:8px 0}.yatay button{flex:1 0 auto}
+button{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid #2b5c55;background:#0d201f;color:#eafff7;font:inherit;font-size:14px}
+button.s{background:#34d399;color:#04130f;border-color:#34d399}button.bos{opacity:.5}
+#govde{display:grid;grid-template-columns:240px minmax(0,1fr) 240px;gap:10px;padding:0 12px 16px}
+nav,aside,.k{background:#0b1b1d;border:1px solid #1d3b38;border-radius:12px;padding:10px}
+nav{max-height:82vh;overflow:auto}nav button{display:block;width:100%;text-align:left;border:0;background:none}nav button.s{background:#34d399}
+#cer{height:52vh;display:flex;align-items:center;justify-content:center;text-align:center}
+#cer img{max-width:100%;max-height:100%;border-radius:8px;background:#fff}
+h2{margin:8px 0;font-size:20px}.k{margin-top:8px}a{color:#34d399;overflow-wrap:anywhere}#ac{display:none}
+@media(max-width:800px){#govde{grid-template-columns:minmax(0,1fr)}#ac{display:block}
+nav{display:none;position:fixed;inset:0 20% 0 0;max-height:none;z-index:2;border-radius:0}nav.acik{display:block}#cer{height:45vh}}
+</style></head><body>
+<header><h1>Zabion</h1><div class="yatay" id="ust"></div></header>
+<div id="govde"><nav id="agac" aria-label="Konular"></nav>
+<main><button id="ac">☰ Konular</button><h2 id="ad">Yükleniyor…</h2><div class="yatay" id="sek"></div><div class="k" id="cer"></div>
+<div class="k">Bu konunun anlatımı henüz eklenmedi.</div></main>
+<aside><b>Künye</b><div id="kun"></div><details><summary>Kaynak</summary><div id="kay"></div></details></aside></div>
+<script>
+const $=s=>document.querySelector(s),el=(t,o,a)=>{const x=Object.assign(document.createElement(t),o);a?.append(x);return x};
+const repo=location.hostname.endsWith('.github.io')?location.hostname.split('.')[0]+'/'+(location.pathname.split('/')[1]):'ferhattoktauyedek-cmd/zabion';
+let C,kok=[],ust,sec,dosyalar=[];const acik=new Set();
+const oku=async(yol,yedek)=>{try{const r=await fetch('../'+yol,{cache:'no-store'});return r.ok?await r.json():yedek}catch(h){return yedek}};
+/* başlık ağacı ve görsel adları Core'un kendi kodundan alınır; böylece iki yer ayrışmaz */
+const core=()=>new Promise((tamam,hata)=>{const f=el('iframe',{hidden:true,title:'Core'});f.onload=()=>tamam(f.contentWindow);f.onerror=hata;f.src='core.html';document.body.append(f)});
+const gorunen=n=>C.eval('gorunen')(n),duz=L=>L.flatMap(n=>[n,...duz(n.alt)]);
+
+function ciz(){
+ $('#ust').replaceChildren();for(const n of kok)el('button',{textContent:gorunen(n),className:n.id===ust?'s':'',onclick:()=>{ust=n.id;sec=n;acik.clear();ciz();goster();$('#agac').classList.add('acik')}},$('#ust'));
+ const A=$('#agac'),kay=A.scrollTop;A.replaceChildren();
+ const dal=(L,d)=>{for(const n of L){const alt=n.alt.length||n.gbif;
+  el('button',{textContent:(alt?(acik.has(n.id)?'▾ ':'▸ '):'')+gorunen(n),className:sec?.id===n.id?'s':'',onclick:()=>tikla(n)},A).style.paddingLeft=10+d*14+'px';
+  if(acik.has(n.id))dal(n.alt,d+1)}};
+ dal(kok.find(n=>n.id===ust)?.alt||[],0);A.scrollTop=kay}
+
+async function tikla(n){
+ sec=n;const alt=n.alt.length||n.gbif;
+ if(acik.has(n.id))acik.delete(n.id);else if(alt)acik.add(n.id);
+ if(!alt)$('#agac').classList.remove('acik');
+ ciz();goster();
+ if(n.gbif&&acik.has(n.id)&&!n.alt.length){try{await C.eval('cocukGetir')(n.gbif);agac();ciz()}catch(h){$('#ad').textContent='Alt başlıklar alınamadı.'}}}
+
+function agac(){kok=C.eval('agacKur()');if(sec)sec=duz(kok).find(n=>n.id===sec.id)||sec}
+
+function goster(){
+ const n=sec;$('#ad').textContent=gorunen(n);$('#sek').replaceChildren();$('#cer').replaceChildren();$('#kay').textContent='';
+ $('#kun').textContent=n.tur?'Tür: '+n.tur:'Ana başlık';
+ if(!n.tur){$('#cer').textContent='Soldaki listeden bir konu seç.';return}
+ const eski=C.eval('EK').find(x=>x.ad===n.ad);
+ const L=C.eval('sekmeler')(n.ad,n.tur).filter(s=>s.acik).map(s=>{
+  const k=C.eval('yuva')(n.ad,n.tur,s.ad).k,f=dosyalar.find(d=>d.replace(/\.(jpg|png|webp)$/,'')===k);
+  return{ad:s.ad,k,yol:f?'../gorseller/'+f:s.ad==='Çizim'&&eski?'../'+eski.yol:''}});
+ const bas=s=>{[...$('#sek').children].forEach(b=>b.classList.toggle('s',b.textContent===s.ad));$('#kay').textContent='Kaynak bilgisi yok.';
+  if(!s.yol){$('#cer').textContent='Bu görsel henüz eklenmedi.';return}
+  $('#cer').replaceChildren(el('img',{src:s.yol,alt:gorunen(n)+' · '+s.ad}));
+  if(s.yol.startsWith('../gorseller/'))fetch('../gorseller/'+s.k+'.txt',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{if(t&&sec===n){$('#kay').textContent=t;$('#kay').style.whiteSpace='pre-wrap'}})};
+ for(const s of L)el('button',{textContent:s.ad,className:s.yol?'':'bos',onclick:()=>bas(s)},$('#sek'));
+ const ilk=L.find(s=>s.yol)||L[0];if(ilk)bas(ilk)}
+
+$('#ac').onclick=()=>$('#agac').classList.toggle('acik');
+(async()=>{try{
+ C=await core();
+ const bsl=await oku('ayar/basliklar.json',{}),ayar=await oku('ayar/sekmeler.json',{});
+ C.eval('bsl='+JSON.stringify({ek:{},ad:{},sil:{},yol:{},...bsl})+';ayar='+JSON.stringify(ayar));
+ try{const r=await fetch('https://api.github.com/repos/'+repo+'/contents/gorseller');if(r.ok)dosyalar=(await r.json()).map(f=>f.name);else throw 0}
+ catch(h){el('div',{className:'k',textContent:'Onaylı görsel listesi alınamadı, biraz sonra yenile.'},$('main'))}
+ agac();ust=kok.find(n=>n.id==='by')?.id||kok[0].id;sec=kok.find(n=>n.id===ust);ciz();goster();
+}catch(h){$('#ad').textContent='Müze açılamadı: '+(h.message||h)}})();
+</script></body></html>
