@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Başlıklara silme düğmesi eklendi, alt başlık açıkken üst düğmeler gizleniyor; Alt-Üst Başlık bölümü eklendi, Görsel ve Tasarımcı aynı başlık ağacını okuyor; Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
+zb-degisiklik: Bilgi Sistemi bölümü eklendi (motoru henüz yok); Başlıklara silme düğmesi eklendi, alt başlık açıkken üst düğmeler gizleniyor; Alt-Üst Başlık bölümü eklendi, Görsel ve Tasarımcı aynı başlık ağacını okuyor; Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -56,11 +56,11 @@ function aday(y,x,kutu,sonra){const d=document.createElement('div');d.className=
  o.onclick=async()=>{o.disabled=true;say.textContent='Yayınlanıyor…';try{let g=await fetch(x.u).catch(()=>null);if((!g||!g.ok)&&x.k)g=await fetch(x.k).catch(()=>null);if(!g||!g.ok)throw Error('Görsel indirilemedi');await yaz(y,await g.blob(),'Kaynak: '+x.s+'\nLisans: '+x.l+'\nÜreten: '+x.a);say.textContent='Yayınlandı. Müzede 1-2 dakika içinde görünür.';r.remove();sonra?.()}catch(h){say.textContent=h.message;o.disabled=false}};
  r.onclick=()=>{koy('core-red',[...al('core-red',[]),x.s]);sonra?.();d.remove()};kutu.append(d)}
 const bas=(b,h)=>{$('#m').innerHTML=(b?'<button id="geri">Şirkete dön</button>':'')+h;if(b)$('#geri').onclick=b};
-function ev(){const G={'İçerik':['Alt-Üst Başlık','Bilim Editörü','Molekül ve Doku','3B Model','Görsel'],'Teknik':['Teknik','Dosya','Yayıncı'],'Deneyim':['Tasarımcı','Danışma','Planlama'],'Gelişim':['Ar-Ge','Yapay Zekâ']};
+function ev(){const G={'İçerik':['Alt-Üst Başlık','Bilgi Sistemi','Bilim Editörü','Molekül ve Doku','3B Model','Görsel'],'Teknik':['Teknik','Dosya','Yayıncı'],'Deneyim':['Tasarımcı','Danışma','Planlama'],'Gelişim':['Ar-Ge','Yapay Zekâ']};
  bas(0,`<h1>Zabion Core</h1><div class="s"><a class="b" href="../index.html">Müze</a><a class="b" href="../planlayici/panel.html">Planlayıcı</a></div><div class="k">Sen → Genel Müdür → Kalite Kontrol</div>`+
- Object.entries(G).map(([g,l])=>`<details class="k" ${g==='İçerik'?'open':''}><summary>${g}</summary>${l.map(n=>({Görsel:'gor',Tasarımcı:'tas','Alt-Üst Başlık':'bsl'})[n]?`<button class="r ana" id="${({Görsel:'gor',Tasarımcı:'tas','Alt-Üst Başlık':'bsl'})[n]}">${n} <span>Aç</span></button>`:`<div class="r m">${n}: henüz taşınmadı</div>`).join('')}</details>`).join('')+
+ Object.entries(G).map(([g,l])=>`<details class="k" ${g==='İçerik'?'open':''}><summary>${g}</summary>${l.map(n=>({Görsel:'gor',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Bilgi Sistemi':'blg'})[n]?`<button class="r ana" id="${({Görsel:'gor',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Bilgi Sistemi':'blg'})[n]}">${n} <span>Aç</span></button>`:`<div class="r m">${n}: henüz taşınmadı</div>`).join('')}</details>`).join('')+
  `<details class="k"><summary>Kayıt</summary>${al('core-kayit',[]).map(t=>`<div class="m">${e(t)}</div>`).join('')||'<div class="m">Henüz işlem yok.</div>'}</details>`);
- $('#gor').onclick=gorsel;$('#tas').onclick=tasarim;$('#bsl').onclick=basliklar}
+ $('#gor').onclick=gorsel;$('#tas').onclick=tasarim;$('#bsl').onclick=basliklar;$('#blg').onclick=bilgiSistemi}
 async function gorsel(){if(!token()){bas(ev,'<p>GitHub anahtarını yapıştır. Yalnız bu cihazda saklanır.</p><input id="t" type="password"><div class="s"><button class="ana" id="ok">Kaydet</button></div>');$('#ok').onclick=()=>{localStorage.setItem('ght',$('#t').value.trim());gorsel()};return}
  bas(ev,'<p>Okunuyor…</p>');try{await liste();await haritaOku();await ayarOku()}catch(h){bas(ev,`<p>${e(h.message)}</p><div class="s"><button id="sil">Anahtarı yeniden gir</button></div>`);$('#sil').onclick=()=>{localStorage.removeItem('ght');gorsel()};return}
  bas(ev,`<h1>Görsel</h1><div class="m">Canlılar Atlası, Biyolojik Yapılar, Mekanizmalar, Evrim, Filogeni ve Ekoloji bağlı. Toplu aday yalnız dokular içindir.</div><div class="s"><button class="ana" id="oto">Eksik 20 yere aday hazırla</button><button class="dur" id="dur">Durdur</button></div><div id="durum" class="m" role="status"></div><div id="kutu"></div><input id="f" placeholder="Ad ara" aria-label="Ad ara"><div id="l"></div>`);
@@ -161,6 +161,21 @@ function baslikDuzenle(n){const x=n.ozel&&eklenen(n.ad);bas(basliklar,`<h1>Düze
 const COP='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>';
 async function baslikSil(n){if(!confirm(gorunen(n)+' ve alt başlıkları silinsin mi? Görseller silinmez.'))return;
  try{await bslYaz(b=>{if(!n.ozel){b.sil[n.id]=gorunen(n);return}b.ek[n.ust]=b.ek[n.ust].filter(k=>k.ad!==n.ad);for(const k of Object.keys(b.ek))if(k===n.id||k.startsWith(n.id+'/'))delete b.ek[k]});kayit('Başlık silindi: '+gorunen(n));basliklar()}catch(h){const d=$('#durum');if(d)d.textContent=h.message}}
+/* BİLGİ SİSTEMİ: aynı başlık ağacı; metinler ayar/bilgi.json içinde başlık kimliğiyle durur. Anlatım motoru henüz yok. */
+let bilgi={},bilgiSha;
+async function bilgiOku(){const r=await gh('ayar/bilgi.json');if(r.status===404){bilgi={};bilgiSha=undefined;return}if(!r.ok)throw Error('Bilgiler okunamadı ('+r.status+')');const j=await r.json();bilgiSha=j.sha;bilgi=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}
+async function bilgiSil(n,altlar){const say=t=>{const d=$('#durum');if(d)d.textContent=t};
+ try{await bilgiOku();const ids=(altlar?duz(n.alt):[n]).map(x=>x.id).filter(id=>bilgi[id]);
+  if(!ids.length)return say(gorunen(n)+(altlar?' altında':' için')+' silinecek bilgi yok.');
+  if(!confirm(gorunen(n)+(altlar?' altındaki '+ids.length+' başlığın bilgisi':' başlığının kendi bilgisi')+' silinsin mi? Başlıklar kalır.'))return;
+  ids.forEach(id=>delete bilgi[id]);await put('ayar/bilgi.json',await b64(new Blob([JSON.stringify(bilgi,null,1)])),bilgiSha);kayit('Bilgi silindi: '+gorunen(n));await bilgiSistemi();say(ids.length+' bilgi silindi.')}catch(h){say(h.message)}}
+async function bilgiSistemi(){if(!await hazirla())return;try{await bilgiOku()}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return}
+ bas(ev,`<h1>Bilgi Sistemi</h1><div class="m">Başlıklar Alt-Üst Başlık ile aynıdır. Anlatım motoru henüz hazırlanmadı.</div><div id="durum" class="m" role="status"></div><div id="ag"></div>`);
+ const kucuk='style="min-height:36px;padding:4px 10px;font-size:14px"';
+ agacCiz($('#ag'),{dugme:n=>`<button ${kucuk} data-is="doldur" data-n="${e(n.id)}">Alt doldur</button><button ${kucuk} data-is="altsil" data-n="${e(n.id)}">Alt sil</button><button ${kucuk} data-is="sil" data-n="${e(n.id)}">Sil</button>`,
+  ic:n=>`<div class="m">${bilgi[n.id]?'Bilgi var':'Bilgi yok'}</div>`});
+ $('#ag').onclick=olay=>{const b=olay.target.closest('[data-is]');if(!b)return;olay.preventDefault();const n=duz(agacKur()).find(x=>x.id===b.dataset.n);if(!n)return;
+  if(b.dataset.is==='doldur')$('#durum').textContent='Bilgi sistemi motoru daha hazırlanmadı (yapılacaklar listesinde).';else bilgiSil(n,b.dataset.is==='altsil')}}
 async function tasarim(){if(!await hazirla())return;
  bas(ev,`<h1>Sayfa sekmeleri</h1><div class="m">Bir konuyu açıp yalnız onun sekmelerini ya da aşağıdan bütün bir türü düzenle.</div><div id="ag"></div><details class="k"><summary>Tür geneli</summary>${Object.keys(TUR).map(t=>`<button class="r ana" data-t="${t}">Tüm ${t} sayfaları</button>`).join('')}</details>`);
  agacCiz($('#ag'),{ic:n=>n.tur?`<button class="r" data-a="${e(n.ad)}" data-u="${e(n.tur)}">Bu konunun sekmeleri</button>`:''});
