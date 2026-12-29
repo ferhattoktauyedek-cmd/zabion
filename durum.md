@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 05:21:57 · güncellendi: core/core.html · Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 05:16:56 · güncellendi: core/core.html · Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 05:13:06 · güncellendi: core/core.html · Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 05:07:07 · güncellendi: core/core.html · Canlılar düğmesi kaldırıldı; Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 00:16:07 · güncellendi: planlayici/yz.js · Sınıf, ders kodundan kodla süzülüyor; görsel daha az küçültülüyor.
 - 29.12.2026 00:15:53 · güncellendi: planlayici/panel.html · Belge okumada ders kodu gösteriliyor, onay kutuları satır başında, PFE dersleri işaretsiz geliyor.
 - 28.12.2026 23:52:10 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
-- 28.12.2026 23:46:22 · güncellendi: planlayici/panel.html · ZABİON adı ve yeni koyu turkuaz arayüz, Şimdi kartı eklendi.
