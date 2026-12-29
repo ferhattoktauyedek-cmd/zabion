@@ -1,6 +1,6 @@
 <!doctype html><!--
 zb-ne: Zabion ana sayfası
-zb-degisiklik: Hakkında bloğundaki son durum ve sonra bakılacaklar listesi güncellendi.
+zb-degisiklik: Yapılacaklar listesine Alt-Üst Başlık için yapay zekâ bağlantısı notu eklendi.
 --><!-- YAPAY ZEKÂ: önce dosyadaki "zb-hakkinda" ve "zb-gunluk" bloklarını oku, son yapılanları söyle ve devam edelim mi diye sor. --><html lang="tr"><head><script>if(location.search==='?denetim'){window.__h=[];addEventListener('error',e=>__h.push(e.message||('Yüklenemedi: '+(e.target.src||e.target.href||'').slice(-60))),true);addEventListener('unhandledrejection',e=>__h.push(String(e.reason)))}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zabion: dijital biyoloji müzesi</title><link rel="icon" href="img/6843d187b22dd53f.png">
 <style>
@@ -4535,6 +4535,7 @@ YAPILANLAR
 Görsel uygunluk, 3B model sınama, Veri çekme takibi, Bilgi doğrulama (Vikipedi ile), Sorunlu işler ve ilgili sorumlulara Gelen işler, Genel Müdür (görev panosu, onay kutusu, öncelik, günlük rapor, çakışma sırası), Otomatik işlem ve Acil durdurma, işlem günlüğü, geri alma, 3 deneme kuralı, Tasarımcı denetimi (hizalama henüz yok), konu türüne göre eksik alt başlık taraması, otomatik denetim turu. Gerçek anahtarlarla henüz denenmedi.
 
 SON DURUM (bu bölümü, dosyayı değiştiren yapay zekâ her teslimde günceller; kullanıcıdan not istenmez; en yeni satır en üstte)
+- 29.12.2026: core/core.html’e Alt-Üst Başlık bölümü eklendi; Görsel ve Tasarımcı aynı başlık ağacını okuyor (ayar/basliklar.json). Müze henüz okumuyor (telefonda denenmedi).
 - 29.12.2026: Core’da sekme ayarı Tasarımcıya, sekme görselleri Görsele, tür ekleme Canlılara taşındı (denenmedi).
 - 29.12.2026: Yeni Core Görsel bölümüne organeller (mitokondri hariç) ile hücre ve virüs görselleri eklendi (denenmedi).
 - 29.12.2026: core/core.html görsel aramasına Openverse eklendi; sonra bakılacaklar listesi yalnız bu bloğa yazıldı (denenmedi).
@@ -4570,6 +4571,8 @@ Hedef: eski sistemdeki her parça yeni Core'a taşınacak; her biri için gerekl
 - Taşınmadı: Görsel'de canlılar ve şema yerleri, uygunluk kontrolü, Gelen işler, kırpma.
 - Denenecek: organel ve hücre görseli değiştirme, ilk görsele dönme, etiket noktalarının hizası.
 
+- Yapılacak: Alt-Üst Başlık bölümündeki Güncelle düğmesine yapay zekâ bağlanacak.
+- Yapılacak: müze başlıkları ayar/basliklar.json dosyasından da okuyacak.
 - Sekmeler (ayar/sekmeler.json): müze henüz okumuyor; bağlanacak. Telefonda denenecek.
 
 KALANLAR (sırayla)
@@ -4633,6 +4636,16 @@ window.zbPlan=d=>{
 </script>
 <script type="text/plain" id="zb-gunluk">
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 04:31:56 · güncellendi: index.html · 29.12.2026: Core’da sekme ayarı Tasarımcıya, sekme görselleri Görsele, tür ekleme Canlılara taşındı (denenmedi).
+- 29.12.2026 04:31:45 · güncellendi: core/core.html · Sekme ayarı Tasarımcıya, sekme görselleri Görsele taşındı; her sekmenin kendi arama sözü var.
+- 29.12.2026 04:19:48 · güncellendi: core/core.html · Konulara açılıp kapatılabilen görsel sekmeleri eklendi.
+- 29.12.2026 04:06:17 · eklendi: core/kalip.html · İlk sürüm.
+- 29.12.2026 04:06:12 · eklendi: veri/golgi.js · İlk sürüm.
+- 29.12.2026 04:06:08 · eklendi: veri/cekirdek.js · İlk sürüm.
+- 29.12.2026 03:45:51 · güncellendi: index.html · 29.12.2026: Yeni Core Görsel bölümüne organeller (mitokondri hariç) ile hücre ve virüs görselleri eklendi (denenmedi).
+- 29.12.2026 03:45:39 · güncellendi: core/core.html · Görsel bölümüne organeller ile hücre ve virüs görselleri eklendi.
+- 29.12.2026 03:38:36 · güncellendi: index.html · 29.12.2026: core/core.html görsel aramasına Openverse eklendi; sonra bakılacaklar listesi yalnız bu bloğa yazıldı (denenmedi).
+- 29.12.2026 03:38:26 · güncellendi: core/core.html · Görsel aramasına Openverse kaynağı eklendi.
 - 29.12.2026 03:22:03 · güncellendi: core/core.html · Görsel listesi açılır alt başlıklara ayrıldı.
 - 29.12.2026 03:10:24 · eklendi: core/core.html · İlk sürüm.
 - 29.12.2026 02:40:24 · güncellendi: index.html · 29.12.2026: Zabion AI sohbet yardımcısı ve arka plan öğrenmesi kapatıldı (denenmedi).
@@ -4663,15 +4676,5 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 23:31:07 · güncellendi: index.html · 28.12.2026: "Planlayıcıyı kur / güncelle" düğmesi ve eski paketi kaldırıldı. Planlayıcıda kalan: testler ve gerçek kullanımda deneme (yeni APK telefonda denenecek).
 - 28.12.2026 23:30:35 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 28.12.2026 23:18:59 · güncellendi: index.html · 28.12.2026: Logo ve bildirim metni kullanıcının gönderdiği tasarıma göre yenilendi, uygulama adı "Zabion" oldu (APK dosyaları yeniden kurulacak, henüz denenmedi).
-- 28.12.2026 22:52:26 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
-- 28.12.2026 22:46:15 · güncellendi: planlayici/panel.html · Planlayıcı ekranı
-- 28.12.2026 22:45:34 · güncellendi: index.html · 28.12.2026: Planlayıcı Android uygulaması başladı (Dosya Sorumlusu > "APK dosyalarını kur / güncelle", panel.html güncellendi). Derleme ve telefonda deneme yapılmadı.
-- 28.12.2026 22:36:39 · güncellendi: index.html · 28.12.2026: Devam kuralı, zb-degisiklik satırı ve planlayıcı paketinin günlüğe yazılması eklendi. Tarayıcıda henüz denenmedi.
-- 28.12.2026 22:25:55 · güncellendi: planlayici/kural.js
-- 28.12.2026 22:25:12 · güncellendi: planlayici/motor.js
-- 28.12.2026 22:24:50 · güncellendi: planlayici/yz.js
-- 28.12.2026 22:24:31 · güncellendi: planlayici/panel.html
-- 28.12.2026 22:18:04 · güncellendi: planlayici/yz.js
-- 28.12.2026 22:17:40 · güncellendi: planlayici/kural.js
 </script>
 </body></html>
