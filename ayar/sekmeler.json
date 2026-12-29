@@ -1,0 +1,20 @@
+{
+ "organel-mitokondri": {
+  "ad": "Mitokondri",
+  "tur": "Organel",
+  "sekmeler": [
+   {
+    "ad": "Kapak",
+    "acik": true
+   },
+   {
+    "ad": "Mikroskop",
+    "acik": true
+   },
+   {
+    "ad": "yakın çekim",
+    "acik": true
+   }
+  ]
+ }
+}
