@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 03:45:39 · güncellendi: core/core.html · Görsel bölümüne organeller ile hücre ve virüs görselleri eklendi.
 - 29.12.2026 03:38:36 · güncellendi: index.html · 29.12.2026: core/core.html görsel aramasına Openverse eklendi; sonra bakılacaklar listesi yalnız bu bloğa yazıldı (denenmedi).
 - 29.12.2026 03:38:26 · güncellendi: core/core.html · Görsel aramasına Openverse kaynağı eklendi.
 - 29.12.2026 03:22:03 · güncellendi: core/core.html · Görsel listesi açılır alt başlıklara ayrıldı.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 22:25:55 · güncellendi: planlayici/kural.js
 - 28.12.2026 22:25:12 · güncellendi: planlayici/motor.js
 - 28.12.2026 22:24:50 · güncellendi: planlayici/yz.js
-- 28.12.2026 22:24:31 · güncellendi: planlayici/panel.html
