@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 30.12.2026 02:30:33 · güncellendi: core/core.html · SVG adaylar onayda PNG'ye çevriliyor, şemalar beyaz zeminle gösterilip yayınlanıyor, şema aramasında genom ve filogeni grafikleri eleniyor (telefonda denenmedi).
 - 30.12.2026 02:24:46 · güncellendi: core/core.html · Şema aramasında genom ve filogeni grafikleri eleniyor, konu adı dosya başlığında geçen adaylar öne alınıyor (telefonda denenmedi).
 - 30.12.2026 02:07:41 · güncellendi: core/core.html · Mikroskop çerçevesi bakteri, arke, protozoa, kromist, mantar ve virüs türlerinde açık geliyor; onayda görsel türü içerikten tanınıyor (telefonda denenmedi).
 - 30.12.2026 02:00:31 · güncellendi: core/core.html · Onayda görsel türü dosya içeriğinden tanınıyor (Reactome hatası); adından başka dilde olduğu anlaşılan adaylar eleniyor (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 04:06:08 · eklendi: veri/cekirdek.js · İlk sürüm.
 - 29.12.2026 03:45:51 · güncellendi: index.html · 29.12.2026: Yeni Core Görsel bölümüne organeller (mitokondri hariç) ile hücre ve virüs görselleri eklendi (denenmedi).
 - 29.12.2026 03:45:39 · güncellendi: core/core.html · Görsel bölümüne organeller ile hücre ve virüs görselleri eklendi.
-- 29.12.2026 03:38:36 · güncellendi: index.html · 29.12.2026: core/core.html görsel aramasına Openverse eklendi; sonra bakılacaklar listesi yalnız bu bloğa yazıldı (denenmedi).
