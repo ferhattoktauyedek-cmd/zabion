@@ -1,0 +1,3 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-69306
+Lisans: CC BY 4.0
+Üreten: Reactome: DNA Replication
