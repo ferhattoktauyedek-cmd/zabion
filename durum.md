@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 21:34:46 · güncellendi: core/core.html · Biyolojik Yapılar'a Organlar ve Sistemler eklendi; Sistemler seçimi hayvan dokularından kaldırıldı (telefonda denenmedi).
 - 29.12.2026 21:23:37 · güncellendi: index.html · 29.12.2026: Devir notu ve Core linki eklendi.
 - 29.12.2026 21:20:54 · güncellendi: core/core.html · Bir başlık açılınca aynı düzeydeki diğerleri kapanıyor; hayvanlar ve hayvan dokuları için Görsel Tasarımcıya seçilebilir Sistemler eklendi (telefonda denenmedi).
 - 29.12.2026 21:10:58 · güncellendi: core/core.html · Virüsler Biyolojik Yapılar'dan çıkarıldı; hücreler Prokaryot ve Ökaryot alt-üst başlıklarına ayrıldı (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 01:55:07 · güncellendi: index.html · 29.12.2026: Bilim Editörü kanıtı İngilizce adla arıyor, sormadan düzeltiyor; düzeltmeler düzenlenebiliyor. Gerçek anahtarla denenmedi.
 - 29.12.2026 01:42:47 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 29.12.2026 01:39:56 · güncellendi: index.html · 29.12.2026: Sabah 05:00 incelemesi yapay zekâya bağlandı, öneriler onayla uygulanıyor (panel.html, yz.js ve APK; derlenmedi, denenmedi).
-- 29.12.2026 01:39:44 · güncellendi: planlayici/panel.html · 05:00 yapay zekâ incelemesi; öneriler tek tek seçilerek uygulanıyor.
