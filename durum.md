@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 03:38:26 · güncellendi: core/core.html · Görsel aramasına Openverse kaynağı eklendi.
 - 29.12.2026 03:22:03 · güncellendi: core/core.html · Görsel listesi açılır alt başlıklara ayrıldı.
 - 29.12.2026 03:10:24 · eklendi: core/core.html · İlk sürüm.
 - 29.12.2026 02:40:24 · güncellendi: index.html · 29.12.2026: Zabion AI sohbet yardımcısı ve arka plan öğrenmesi kapatıldı (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 22:24:50 · güncellendi: planlayici/yz.js
 - 28.12.2026 22:24:31 · güncellendi: planlayici/panel.html
 - 28.12.2026 22:18:04 · güncellendi: planlayici/yz.js
-- 28.12.2026 22:17:40 · güncellendi: planlayici/kural.js
