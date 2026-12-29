@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 03:10:24 · eklendi: core/core.html · İlk sürüm.
 - 29.12.2026 02:40:24 · güncellendi: index.html · 29.12.2026: Zabion AI sohbet yardımcısı ve arka plan öğrenmesi kapatıldı (denenmedi).
 - 29.12.2026 02:31:32 · güncellendi: index.html · 29.12.2026: Gelişim motoru düğmeleri kaldırıldı; site açılınca eski üç iş akışını GitHub’da kapatıyor (denenmedi).
 - 29.12.2026 02:17:37 · güncellendi: index.html · 29.12.2026: Bilim Editörü uyuşmayan Vikipedi maddesini kullanmıyor, eski itirazları yeniden tarıyor; metin kayıtlarında yalnız “Metni koru” var (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 28.12.2026 22:18:04 · güncellendi: planlayici/yz.js
 - 28.12.2026 22:17:40 · güncellendi: planlayici/kural.js
 - 28.12.2026 22:17:23 · güncellendi: planlayici/motor.js
-- 28.12.2026 22:17:04 · güncellendi: planlayici/panel.html
