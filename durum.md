@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 05:55:14 · güncellendi: core/core.html · Bilgi Sistemi bölümü eklendi (motoru henüz yok); Başlıklara silme düğmesi eklendi, alt başlık açıkken üst düğmeler gizleniyor; Alt-Üst Başlık bölümü eklendi, Görsel ve Tasarımcı aynı başlık ağacını okuyor; Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 05:43:17 · güncellendi: core/core.html · Başlıklara silme düğmesi eklendi, alt başlık açıkken üst düğmeler gizleniyor; Alt-Üst Başlık bölümü eklendi, Görsel ve Tasarımcı aynı başlık ağacını okuyor; Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 05:35:33 · güncellendi: index.html · 29.12.2026: core/core.html’e Alt-Üst Başlık bölümü eklendi; Görsel ve Tasarımcı aynı başlık ağacını okuyor (ayar/basliklar.json). Müze henüz okumuyor (telefonda denenmedi).
 - 29.12.2026 05:35:22 · güncellendi: core/core.html · Alt-Üst Başlık bölümü eklendi, Görsel ve Tasarımcı aynı başlık ağacını okuyor; Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 00:41:35 · güncellendi: planlayici/yz.js · Sınav çalışma süresi en çok 10 saat; sınıf süzme ve görsel okuma düzeltmeleri duruyor.
 - 29.12.2026 00:31:55 · güncellendi: planlayici/motor.js · Uzaktaki sınavların çalışması ilk haftaya yığılmıyor, sınav gününe kadar yayılıyor.
 - 29.12.2026 00:26:15 · güncellendi: planlayici/panel.html · İşaretlileri ekle düğmesi durumunu gösteriyor, yapay zekâyı en çok 15 saniye bekliyor.
-- 29.12.2026 00:19:50 · güncellendi: index.html · 29.12.2026: Dosya Sorumlusu artık birden fazla dosyayı birlikte yüklüyor. GitHub’da ve telefonda denenmedi.
