@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 06:22:53 · güncellendi: core/core.html · İçerik altına 3B Model eklendi; Tasarımcı Görsel ve Yapısal (3B) Tasarımcı olarak ayrıldı; müze değişmedi (denenmedi).
 - 29.12.2026 05:55:26 · güncellendi: index.html · 29.12.2026: core/core.html’e Bilgi Sistemi bölümü ve başlık silme düğmesi eklendi; anlatım motoru daha hazırlanmadı (telefonda denenmedi).
 - 29.12.2026 05:55:14 · güncellendi: core/core.html · Bilgi Sistemi bölümü eklendi (motoru henüz yok); Başlıklara silme düğmesi eklendi, alt başlık açıkken üst düğmeler gizleniyor; Alt-Üst Başlık bölümü eklendi, Görsel ve Tasarımcı aynı başlık ağacını okuyor; Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 05:43:17 · güncellendi: core/core.html · Başlıklara silme düğmesi eklendi, alt başlık açıkken üst düğmeler gizleniyor; Alt-Üst Başlık bölümü eklendi, Görsel ve Tasarımcı aynı başlık ağacını okuyor; Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 01:16:38 · güncellendi: planlayici/motor.js · Her güne boş zaman ayrılıyor (varsayılan 3 saat).
 - 29.12.2026 00:46:35 · güncellendi: planlayici/panel.html · Sınav saati seçme, tek ekranda düzenleme, temaya uygun pencereler ve sınav sayacı eklendi.
 - 29.12.2026 00:41:35 · güncellendi: planlayici/yz.js · Sınav çalışma süresi en çok 10 saat; sınıf süzme ve görsel okuma düzeltmeleri duruyor.
-- 29.12.2026 00:31:55 · güncellendi: planlayici/motor.js · Uzaktaki sınavların çalışması ilk haftaya yığılmıyor, sınav gününe kadar yayılıyor.
