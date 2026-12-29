@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Virüsler Biyolojik Yapılar'dan çıkarıldı; hücreler Prokaryot ve Ökaryot alt-üst başlıklarına ayrıldı (telefonda denenmedi).
+zb-degisiklik: Bir başlık açılınca aynı düzeydeki diğerleri kapanıyor; hayvanlar ve hayvan dokuları için Görsel Tasarımcıya seçilebilir Sistemler eklendi (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -143,7 +143,7 @@ function agacCiz(kutu,{ic=()=>'',dugme=()=>'',son=()=>'',sec=()=>true}){
  const bul=new Map(duz(agac).map(n=>[n.id,n])),yenile=()=>{if(kutu.isConnected!==false)agacCiz(kutu,{ic,dugme,son,sec})};
  const getir=async n=>{try{const c=await cocukGetir(n.gbif);cocuk.set(n.gbif,c.length?c:'Alt başlık yok.')}catch(h){cocuk.set(n.gbif,'Alınamadı. Dalı kapatıp yeniden aç.')}yenile()};
  kutu.querySelectorAll('details').forEach(d=>d.ontoggle=()=>{const n=bul.get(d.dataset.d);if(!n||d.open===acik.has(n.id))return;
-  if(d.open){acik.add(n.id);yenile();if(n.gbif&&!cocuk.has(n.gbif))getir(n)}else{acik.delete(n.id);if(n.gbif&&!Array.isArray(cocuk.get(n.gbif)))cocuk.delete(n.gbif);yenile()}});
+  if(d.open){const es=[agac,...duz(agac).map(x=>x.alt)].find(L=>L.includes(n));duz(es.filter(x=>x!==n)).forEach(x=>acik.delete(x.id));acik.add(n.id);yenile();kutu.querySelector(`[data-d="${CSS.escape(n.id)}"]`)?.scrollIntoView({block:'nearest'});if(n.gbif&&!cocuk.has(n.gbif))getir(n)}else{acik.delete(n.id);if(n.gbif&&!Array.isArray(cocuk.get(n.gbif)))cocuk.delete(n.gbif);yenile()}});
  return{bul,getir,yenile}}
 async function basliklar(){if(!await hazirla())return;
  bas(ev,`<h1>${atlasta?'Canlılar ':''}Alt-Üst Başlık</h1><div class="m">Buraya eklenen başlık Görsel ve Tasarımcı'da da görünür. Müze bu listeyi henüz okumuyor.</div>${atlasta?'<input id="cara" type="search" placeholder="Canlı ara: Türkçe ya da Latince" aria-label="Canlı ara" autocomplete="off"><div id="oneri"></div>':''}<div id="durum" class="m" role="status"></div><div id="ag"></div>${Object.keys(bsl.sil).length?`<details class="k"><summary>Silinenler</summary>${Object.entries(bsl.sil).map(([id,ad])=>`<button class="r" data-geri="${e(id)}">${e(ad)} <span class="m">Geri al</span></button>`).join('')}</details>`:''}`);
@@ -261,13 +261,19 @@ function tasarimlar(n){
   try{await ucbOku();ucb[n.id]=v;await put('ayar/ucb.json',btoa(JSON.stringify(ucb).replace(/[^\x00-\x7f]/g,h=>'\\u'+h.charCodeAt(0).toString(16).padStart(4,'0'))),ucbSha);await ucbOku();$('#durum').textContent='Kaydedildi.'}catch(h){c.checked=!v;$('#durum').textContent=h.message}c.disabled=false}}
 async function tasarim(){if(!await hazirla())return;
  bas(tasarimAna,`<h1>Görsel Tasarımcı</h1><div class="m">Bir konuyu açıp yalnız onun sekmelerini ya da aşağıdan bütün bir türü düzenle.</div><div id="ag"></div><details class="k"><summary>Tür geneli</summary>${Object.keys(TUR).map(t=>`<button class="r ana" data-t="${t}">Tüm ${t} sayfaları</button>`).join('')}</details>`);
- agacCiz($('#ag'),{ic:n=>`<button class="r" data-a="${e(n.ad)}" data-u="${e(n.tur||n.alttur)}">Bu konunun sekmeleri</button>`});
- $('#ag').onclick=olay=>{const b=olay.target.closest('[data-a]');if(b)duzenle(b.dataset.a,b.dataset.u)};
+ agacCiz($('#ag'),{ic:n=>`<button class="r" data-a="${e(n.ad)}" data-u="${e(n.tur||n.alttur)}" data-i="${e(n.id)}">Bu konunun sekmeleri</button>`});
+ $('#ag').onclick=olay=>{const b=olay.target.closest('[data-a]');if(b){sisAcik=false;duzenle(b.dataset.a,b.dataset.u,sistemli(b.dataset.i))}};
  $('#m').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>duzenle(null,b.dataset.t))}
-function duzenle(ad,tur){const id=ad?slug(tur+' '+ad):'_'+tur,L=sekmeler(ad,tur).map(x=>({...x}));
- bas(tasarim,`<h1>${e(ad||'Tüm '+tur+' sayfaları')}</h1><div class="m">İşareti kaldırmak görseli silmez.</div><div class="k">${L.map((x,i)=>`<label style="display:flex;gap:10px;min-height:44px;align-items:center"><input type="checkbox" style="width:22px;min-height:22px" data-c="${i}" ${x.acik?'checked':''}>${e(x.ad)}</label>`).join('')}<input id="yeni" placeholder="Yeni sekme adı" aria-label="Yeni sekme adı"><input id="ara" placeholder="Arama sözü, İngilizce (ör. egg)" aria-label="Arama sözü"><div class="s"><button id="ekle">Sekme ekle</button></div></div><div id="durum" class="m" role="status"></div>`);
- const kaydet=async()=>{$('#durum').textContent='Kaydediliyor…';try{await ayarYaz(id,{...(ad?{ad,tur}:{}),sekmeler:L});duzenle(ad,tur)}catch(h){duzenle(ad,tur);$('#durum').textContent='Kaydedilemedi: '+h.message}};
+const SISTEM=[['Sindirim','digestive'],['Solunum','respiratory'],['Dolaşım','circulatory'],['Boşaltım','excretory'],['Sinir','nervous'],['Endokrin','endocrine'],['İskelet','skeletal'],['Kas','muscular'],['Üreme','reproductive'],['Bağışıklık','immune'],['Örtü','integumentary'],['Duyu','sensory']].map(([a,q])=>({ad:a+' sistemi',ara:q+' system'}));
+const sistemli=id=>duz(agacKur()).filter(n=>n.id==='g1'||n.ad==='Hayvan dokuları').some(n=>duz([n]).some(x=>x.id===id));
+let sisAcik=false;
+function duzenle(ad,tur,sis=false){const id=ad?slug(tur+' '+ad):'_'+tur,L=sekmeler(ad,tur).map(x=>({...x}));
+ const isSis=x=>SISTEM.some(y=>y.ad===x.ad),kutu=(x,i)=>`<label style="display:flex;gap:10px;min-height:44px;align-items:center"><input type="checkbox" style="width:22px;min-height:22px" data-c="${i}" ${x.acik?'checked':''}>${e(x.ad)}</label>`;
+ if(sis)SISTEM.forEach(y=>{if(!L.some(x=>x.ad===y.ad))L.push({...y,acik:false})});
+ bas(tasarim,`<h1>${e(ad||'Tüm '+tur+' sayfaları')}</h1><div class="m">İşareti kaldırmak görseli silmez.</div><div class="k">${L.map((x,i)=>sis&&isSis(x)?'':kutu(x,i)).join('')}${sis?`<details id="sis" ${sisAcik?'open':''}><summary>Sistemler (${L.filter(x=>isSis(x)&&x.acik).length} seçili)</summary>${L.map((x,i)=>isSis(x)?kutu(x,i):'').join('')}</details>`:''}<input id="yeni" placeholder="Yeni sekme adı" aria-label="Yeni sekme adı"><input id="ara" placeholder="Arama sözü, İngilizce (ör. egg)" aria-label="Arama sözü"><div class="s"><button id="ekle">Sekme ekle</button></div></div><div id="durum" class="m" role="status"></div>`);
+ const kaydet=async()=>{$('#durum').textContent='Kaydediliyor…';try{await ayarYaz(id,{...(ad?{ad,tur}:{}),sekmeler:L.filter(x=>x.acik||!isSis(x))});duzenle(ad,tur,sis)}catch(h){duzenle(ad,tur,sis);$('#durum').textContent='Kaydedilemedi: '+h.message}};
  $('#m').querySelectorAll('[data-c]').forEach(c=>c.onchange=()=>{L[c.dataset.c].acik=c.checked;kaydet()});
+ if(sis)$('#sis').ontoggle=()=>{sisAcik=$('#sis').open};
  $('#ekle').onclick=()=>{const n=$('#yeni').value.trim(),q=$('#ara').value.trim();if(!n)return;if(L.some(x=>slug(x.ad)===slug(n))){$('#durum').textContent='Bu sekme zaten var.';return}if(!q){$('#durum').textContent='Arama sözünü de yaz.';return}L.push({ad:n,acik:true,ara:q});kaydet()}}
 
 ev();
