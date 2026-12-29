@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 29.12.2026 23:48:58 · güncellendi: core/core.html · Bütün konulara yeni çerçeveler, iNaturalist, GBIF, PhyloPic, RCSB PDB aramaları ve elle bakılacak site bağlantıları eklendi; boş çerçevede aday araması kendiliğinden başlıyor (telefonda denenmedi).
 - 29.12.2026 23:33:29 · güncellendi: core/core.html · Bütün konulara yeni çerçeveler, iNaturalist, GBIF, PhyloPic, RCSB PDB aramaları ve elle bakılacak site bağlantıları eklendi; boş çerçevede aday araması kendiliğinden başlıyor (telefonda denenmedi).
 - 29.12.2026 22:07:56 · güncellendi: core/core.html · Bütün konulara yeni çerçeveler, iNaturalist, GBIF, PhyloPic, RCSB PDB aramaları ve elle bakılacak site bağlantıları eklendi; boş çerçevede aday araması kendiliğinden başlıyor (telefonda denenmedi).
 - 29.12.2026 22:07:41 · güncellendi: index.html · 29.12.2026: core/core.html’de bütün konulara yeni çerçeveler, iNaturalist, GBIF, PhyloPic, RCSB PDB aramaları ve elle bakılacak site bağlantıları eklendi; boş çerçevede aday araması kendiliğinden başlıyor (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 02:40:24 · güncellendi: index.html · 29.12.2026: Zabion AI sohbet yardımcısı ve arka plan öğrenmesi kapatıldı (denenmedi).
 - 29.12.2026 02:31:32 · güncellendi: index.html · 29.12.2026: Gelişim motoru düğmeleri kaldırıldı; site açılınca eski üç iş akışını GitHub’da kapatıyor (denenmedi).
 - 29.12.2026 02:17:37 · güncellendi: index.html · 29.12.2026: Bilim Editörü uyuşmayan Vikipedi maddesini kullanmıyor, eski itirazları yeniden tarıyor; metin kayıtlarında yalnız “Metni koru” var (denenmedi).
-- 29.12.2026 02:03:29 · güncellendi: planlayici/panel.html · Koç önerisi kaydediliyor; bildirimden açınca görünüyor.
