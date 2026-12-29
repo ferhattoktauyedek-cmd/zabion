@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Mikroskop çerçevesi bakteri, arke, protozoa, kromist, mantar ve virüs türlerinde açık geliyor; onayda görsel türü içerikten tanınıyor (telefonda denenmedi).
+zb-degisiklik: Şema aramasında genom ve filogeni grafikleri eleniyor, konu adı dosya başlığında geçen adaylar öne alınıyor (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -47,11 +47,11 @@ async function yaz(y,blob,kaynak){const uz=await gorselTuru(blob);if(!uz)throw E
  kayit(y.ad+' / '+y.tur+' yayınlandı');await liste()}
 async function commonsAra(y,q){const u='https://commons.wikimedia.org/w/api.php?origin=*&format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=1000&gsrsearch='+encodeURIComponent(q||y.q);
  const j=await(await fetch(u)).json(),red=al('core-red',[]);
- return Object.values(j.query?.pages||{}).sort((a,b)=>a.index-b.index).map(p=>p.imageinfo[0]).map(i=>({u:i.thumburl,s:i.descriptionurl,l:i.extmetadata.LicenseShortName?.value||'',a:(i.extmetadata.Artist?.value||'belirtilmemiş').replace(/<[^>]*>/g,''),w:i.width,t:i.mime}))
+ return Object.values(j.query?.pages||{}).sort((a,b)=>a.index-b.index).map(p=>({...p.imageinfo[0],title:p.title})).map(i=>({baslik:i.title,metin:i.title+' '+(i.extmetadata.ImageDescription?.value||''),u:i.thumburl,s:i.descriptionurl,l:i.extmetadata.LicenseShortName?.value||'',a:(i.extmetadata.Artist?.value||'belirtilmemiş').replace(/<[^>]*>/g,''),w:i.width,t:i.mime}))
  .filter(x=>/^(cc0|cc by(-sa)? |public domain)/i.test(x.l)&&x.w>=600&&/jpeg|png/.test(x.t)&&!red.includes(x.s))}
 async function openverseAra(y,q){const r=await fetch('https://api.openverse.org/v1/images/?page_size=20&license=cc0,pdm,by,by-sa&q='+encodeURIComponent(q||y.q));if(!r.ok)throw Error('Openverse '+r.status);
  const j=await r.json(),red=al('core-red',[]),ad={cc0:'CC0',pdm:'Public domain',by:'CC BY','by-sa':'CC BY-SA'};
- return(j.results||[]).filter(m=>ad[m.license]&&m.width>=600&&m.url&&m.foreign_landing_url&&!red.includes(m.foreign_landing_url)).map(m=>({u:m.url,k:m.thumbnail,s:m.foreign_landing_url,l:(ad[m.license]+' '+(m.license_version||'')).trim(),a:m.creator||'belirtilmemiş'}))}
+ return(j.results||[]).filter(m=>ad[m.license]&&m.width>=600&&m.url&&m.foreign_landing_url&&!red.includes(m.foreign_landing_url)).map(m=>({baslik:m.title||'',metin:(m.title||'')+' '+(m.tags||[]).map(t=>t.name).join(' '),u:m.url,k:m.thumbnail,s:m.foreign_landing_url,l:(ad[m.license]+' '+(m.license_version||'')).trim(),a:m.creator||'belirtilmemiş'}))}
 const json=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u.split('/')[2]+' '+r.status);return r.json()};
 const lisans=u=>/zero|publicdomain/.test(u)?'CC0 / Public domain':/\/by-sa\//.test(u)?'CC BY-SA':/\/by\//.test(u)?'CC BY':'';
 async function inatAra(q){const j=await json('https://api.inaturalist.org/v1/observations?photo_license=cc0,cc-by,cc-by-sa&quality_grade=research&order_by=votes&per_page=8&taxon_name='+encodeURIComponent(q));
@@ -82,7 +82,9 @@ async function ara(y,q,lim=6){const tam=q||y.q,ad=y.ek&&tam.endsWith(y.ek)?tam.s
  const K=y.tur==='Dağılım haritası'?[()=>harAra(ad)]:y.tur==='Yaşam alanı'||y.canli&&/^(Kapak|Yakın çekim)$/.test(y.tur)?[()=>inatAra(ad),()=>gbifAra(ad),com]:y.tur==='Soy ağacı'?[com,()=>filoAra(ad)]:y.tur==='Moleküler yapı'?[()=>pdbAra(ad),com]:[com,ov];
  if(/^(Şema|Aşamalar)$/.test(y.tur)&&KLIST.some(k=>k.ad===y.ad&&k.tur==='Mekanizma'))K.unshift(()=>reactomeAra(ad));
  const R=await Promise.allSettled(K.map(f=>f()));if(R.every(x=>x.status==='rejected'))throw Error('Kaynaklara ulaşılamadı');
- const S=R.map(x=>x.value||[]),red=al('core-red',[]),L=[],gor=new Set();for(let i=0;i<Math.max(...S.map(a=>a.length))&&L.length<lim;i++)for(const a of S){const x=a[i];if(x&&!yabanciDil(x.s)&&!yabanciDil(x.u)&&!gor.has(x.s)&&!red.includes(x.s)&&L.length<lim){gor.add(x.s);L.push(x)}}if(L.length)adaySakla(y,L);return L}
+ /* şema kutularında genom ve filogeni grafikleri elenir (konunun kendisi buysa elenmez); adı başlığında geçen öne alınır */
+ const konu=ad.replace(/ (structure )?diagram$/i,'').toLowerCase(),ele=/şema/i.test(y.tur)&&!/genom|circos|phylo|filogen/i.test(y.ad+' '+tam)&&!KLIST.some(k=>k.ad===y.ad&&k.tur==='Filogeni'),puan=x=>(x.baslik||'').toLowerCase().includes(konu)?0:1;
+ const S=R.map(x=>(x.value||[]).filter(a=>!ele||!/genom|circos|phylogen|cladogram/i.test(a.metin||'')).sort((a,b)=>puan(a)-puan(b))),red=al('core-red',[]),L=[],gor=new Set();for(let i=0;i<Math.max(...S.map(a=>a.length))&&L.length<lim;i++)for(const a of S){const x=a[i];if(x&&!yabanciDil(x.s)&&!yabanciDil(x.u)&&!gor.has(x.s)&&!red.includes(x.s)&&L.length<lim){gor.add(x.s);delete x.metin;delete x.baslik;L.push(x)}}if(L.length)adaySakla(y,L);return L}
 /* otomatik bağlanmayan siteler: elle indirip 'Telefondan yükle' ile eklenir */
 const elle=(tur,q)=>{const k=encodeURIComponent(q),L=[];
  if(/Şema|şeması|Kesit|İşleyiş|Aşamalar|Anatomi|Vücuttaki|döngüsü|Kapak/.test(tur))L.push(['Servier Medical Art','https://smart.servier.com/?s='+k],['NIH BioArt','https://bioart.niaid.nih.gov/']);
