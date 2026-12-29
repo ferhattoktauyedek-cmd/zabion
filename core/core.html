@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Görsel aramasına Openverse kaynağı eklendi.
+zb-degisiklik: Görsel bölümüne organeller ile hücre ve virüs görselleri eklendi.
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -15,6 +15,17 @@ const token=()=>(localStorage.getItem('ght')||'').replace(/["'\s]/g,'').replace(
 const repo=location.pathname.split('/')[1],API='https://api.github.com/repos/'+location.hostname.split('.')[0]+'/'+repo+'/contents/';
 const slug=n=>n.toLocaleLowerCase('tr').replace(/[çğıöşü]/g,c=>({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u'})[c]).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const YER=DT.flatMap(([ad,q])=>[{ad,tur:'Kapak',k:slug(ad),q},{ad,tur:'Mikroskop',k:slug('Mikroskop '+ad),q}]);
+/* Sitedeki hazır görseller: ayar/gorsel-degisim.json ile değiştirilir. Mitokondri bilerek yok, değiştirilmeyecek. */
+const EK=[{"g": "Organeller", "ad": "Çekirdek", "yol": "img/f12674652014a911.webp", "q": "cell nucleus"}, {"g": "Organeller", "ad": "Kloroplast", "yol": "img/41a76136f09b65ff.webp", "q": "chloroplast"}, {"g": "Organeller", "ad": "Granüllü ER", "yol": "img/f1451c38a609e18e.webp", "q": "endoplasmic reticulum"}, {"g": "Organeller", "ad": "Düz ER", "yol": "img/c5ccb8fc86027566.webp", "q": "endoplasmic reticulum"}, {"g": "Organeller", "ad": "Golgi aygıtı", "yol": "img/e6144e71e0416e15.webp", "q": "Golgi apparatus"}, {"g": "Organeller", "ad": "Lizozom", "yol": "img/f580dac129c9109f.webp", "q": "lysosome"}, {"g": "Organeller", "ad": "Peroksizom ve koful", "yol": "img/d066ffc8222b2dba.webp", "q": "peroxisome"}, {"g": "Organeller", "ad": "Ribozom", "yol": "img/59c8d3994612db6b.webp", "q": "ribosome"}, {"g": "Organeller", "ad": "Sentrozom ve sentriyoller", "yol": "img/971b6519b9cf6235.webp", "q": "centrosome"}, {"g": "Organeller", "ad": "Hücre iskeleti", "yol": "img/e695b845ae28e5a1.webp", "q": "cytoskeleton"}, {"g": "Organeller", "ad": "Siller ve kamçılar", "yol": "img/39747bba9d834415.webp", "q": "cilia"}, {"g": "Hücreler ve virüsler", "ad": "E. coli", "yol": "img/c794a50f89f31196.webp", "q": "Escherichia coli"}, {"g": "Hücreler ve virüsler", "ad": "Bakteriyofaj", "yol": "img/8b14b803ed6f1875.webp", "q": "bacteriophage"}, {"g": "Hücreler ve virüsler", "ad": "Hayvan hücresi", "yol": "img/e076c3ef66de95e5.webp", "q": "animal cell"}, {"g": "Hücreler ve virüsler", "ad": "Bitki hücresi", "yol": "img/8be0314afb79830e.webp", "q": "plant cell"}, {"g": "Hücreler ve virüsler", "ad": "Paramesyum", "yol": "img/bfc3eef10e0c5339.webp", "q": "Paramecium"}, {"g": "Hücreler ve virüsler", "ad": "Nöron", "yol": "img/ee9145c442d46de2.webp", "q": "neuron"}, {"g": "Hücreler ve virüsler", "ad": "Siyanobakteri", "yol": "img/e55ee237d54e4efb.webp", "q": "cyanobacteria"}, {"g": "Hücreler ve virüsler", "ad": "Halobacterium", "yol": "img/9fb0dc24de8d7557.webp", "q": "Halobacterium"}, {"g": "Hücreler ve virüsler", "ad": "SARS-CoV-2", "yol": "img/fa9560486a769179.webp", "q": "SARS-CoV-2"}, {"g": "Hücreler ve virüsler", "ad": "HIV", "yol": "img/458a74ed6f837fe5.webp", "q": "HIV virion"}, {"g": "Hücreler ve virüsler", "ad": "Tütün mozaik virüsü", "yol": "img/220e710cc1a721e4.webp", "q": "tobacco mosaic virus"}].map(x=>({...x,tur:'Ana görsel',k:slug(x.g+' '+x.ad)}));
+let harita={},haritaSha;
+async function haritaOku(){const r=await gh('ayar/gorsel-degisim.json');if(r.status===404){harita={};haritaSha=undefined;return}if(!r.ok)throw Error('Görsel listesi okunamadı ('+r.status+')');const j=await r.json();haritaSha=j.sha;harita=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}
+async function haritaYaz(){await put('ayar/gorsel-degisim.json',await b64(new Blob([JSON.stringify(harita)])),haritaSha);await haritaOku()}
+const dosyaAdi=y=>harita[y.yol]?.split('/')[1].replace(/\.[^.]+$/,'');
+/* önce yenisi yazılır ve listeye işlenir, sonra eskisi yedeklenip kaldırılır */
+async function degistirYaz(y,blob,uz,kaynak){await haritaOku();const onceki=dosyaAdi(y),k=y.k+'-'+Date.now();
+ await put('gorseller/'+k+'.txt',await b64(new Blob([kaynak])));await put('gorseller/'+k+'.'+uz,await b64(blob));
+ harita[y.yol]='gorseller/'+k+'.'+uz;await haritaYaz();if(onceki)await kaldir(onceki)}
+async function ilkHal(y){await haritaOku();const onceki=dosyaAdi(y);delete harita[y.yol];await haritaYaz();if(onceki)await kaldir(onceki)}
 let dosya=[],dur=false;const acik=new Set(['by']);
 const gh=(p,o={})=>fetch(API+p,{cache:'no-store',...o,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+token()}});
 const liste=async()=>{const r=await gh('gorseller');if(r.status===404){dosya=[];return}if(!r.ok)throw Error('GitHub okunamadı ('+r.status+'). Anahtarı kontrol et.');dosya=await r.json()};
@@ -25,6 +36,7 @@ async function put(yol,icerik,sha){const r=await gh(yol,{method:'PUT',body:JSON.
 async function kaldir(k){await liste();for(const f of eski(k)){const r=await gh(f.path);if(!r.ok)throw Error('Yedek okunamadı');const j=await r.json();
  await put('yedek/'+Date.now()+'-'+f.name,j.content.replace(/\n/g,''));const d=await gh(f.path,{method:'DELETE',body:JSON.stringify({message:'Core: kaldır '+f.name,sha:f.sha})});if(!d.ok)throw Error('Silinemedi ('+d.status+')')}}
 async function yaz(y,blob,kaynak){const uz={'image/jpeg':'jpg','image/png':'png','image/webp':'webp'}[blob.type];if(!uz)throw Error('Yalnız JPG, PNG ya da WEBP');
+ if(y.yol){await degistirYaz(y,blob,uz,kaynak);kayit(y.ad+' / '+y.tur+' değiştirildi');await liste();return}
  await kaldir(y.k);await put('gorseller/'+y.k+'.'+uz,await b64(blob));
  const t=await gh('gorseller/'+y.k+'.txt');await put('gorseller/'+y.k+'.txt',await b64(new Blob([kaynak])),t.ok?(await t.json()).sha:undefined);
  kayit(y.ad+' / '+y.tur+' yayınlandı');await liste()}
@@ -50,26 +62,26 @@ function ev(){const G={'İçerik':['Bilim Editörü','Canlılar','Molekül ve Do
  `<details class="k"><summary>Kayıt</summary>${al('core-kayit',[]).map(t=>`<div class="m">${e(t)}</div>`).join('')||'<div class="m">Henüz işlem yok.</div>'}</details>`);
  $('#gor').onclick=gorsel}
 async function gorsel(){if(!token()){bas(ev,'<p>GitHub anahtarını yapıştır. Yalnız bu cihazda saklanır.</p><input id="t" type="password"><div class="s"><button class="ana" id="ok">Kaydet</button></div>');$('#ok').onclick=()=>{localStorage.setItem('ght',$('#t').value.trim());gorsel()};return}
- bas(ev,'<p>Okunuyor…</p>');try{await liste()}catch(h){bas(ev,`<p>${e(h.message)}</p><div class="s"><button id="sil">Anahtarı yeniden gir</button></div>`);$('#sil').onclick=()=>{localStorage.removeItem('ght');gorsel()};return}
- bas(ev,`<h1>Görsel</h1><div class="m">Şimdilik yalnız Dokular bağlı.</div><div class="s"><button class="ana" id="oto">Eksik 20 yere aday hazırla</button><button class="dur" id="dur">Durdur</button></div><div id="durum" class="m" role="status"></div><div id="kutu"></div><input id="f" placeholder="Doku adı ara" aria-label="Doku adı ara"><div id="l"></div>`);
- const var_=y=>eski(y.k).some(f=>!f.name.endsWith('.txt'));
- const sat=(y,ad)=>`<button class="r" data-k="${y.k}"><span>${e(ad)}</span><span class="m">${var_(y)?'Senin görselin':'Eklenmemiş'}</span></button>`;
+ bas(ev,'<p>Okunuyor…</p>');try{await liste();await haritaOku()}catch(h){bas(ev,`<p>${e(h.message)}</p><div class="s"><button id="sil">Anahtarı yeniden gir</button></div>`);$('#sil').onclick=()=>{localStorage.removeItem('ght');gorsel()};return}
+ bas(ev,`<h1>Görsel</h1><div class="m">Dokular, Organeller, Hücreler ve virüsler bağlı. Toplu aday yalnız dokular içindir.</div><div class="s"><button class="ana" id="oto">Eksik 20 yere aday hazırla</button><button class="dur" id="dur">Durdur</button></div><div id="durum" class="m" role="status"></div><div id="kutu"></div><input id="f" placeholder="Ad ara" aria-label="Ad ara"><div id="l"></div>`);
+ const var_=y=>y.yol?!!harita[y.yol]:eski(y.k).some(f=>!f.name.endsWith('.txt'));
+ const sat=(y,ad)=>`<button class="r" data-k="${y.k}"><span>${e(ad)}</span><span class="m">${var_(y)?'Senin görselin':y.yol?'Sitedeki görsel':'Eklenmemiş'}</span></button>`;
  const kok=[],yol=[];DT.forEach(([ad,,d],i)=>{const n={ad,i,alt:[]};yol.length=d;(d?yol[d-1].alt:kok).push(n);yol[d]=n});
  const dal=(id,ad,ic)=>`<details data-d="${id}" ${acik.has(id)?'open':''} style="border-left:2px solid #2b5c55;padding-left:10px;margin:6px 0"><summary>${e(ad)}</summary>${ic}</details>`;
  const agac=n=>dal('n'+n.i,n.ad,sat(YER[2*n.i],'Kapak')+sat(YER[2*n.i+1],'Mikroskop')+n.alt.map(agac).join(''));
  const ciz=()=>{if(!$('#l'))return;const f=$('#f').value.trim().toLocaleLowerCase('tr');
-  $('#l').innerHTML=f?YER.filter(y=>y.ad.toLocaleLowerCase('tr').includes(f)).slice(0,40).map(y=>sat(y,y.ad+' › '+y.tur)).join('')||'<div class="m">Bu adla doku yok.</div>':dal('by','Biyolojik Yapılar',dal('do','Dokular',kok.map(agac).join('')));
+  $('#l').innerHTML=f?[...YER,...EK].filter(y=>y.ad.toLocaleLowerCase('tr').includes(f)).slice(0,40).map(y=>sat(y,y.ad+' › '+y.tur)).join('')||'<div class="m">Bu adla görsel yeri yok.</div>':dal('by','Biyolojik Yapılar',dal('do','Dokular',kok.map(agac).join(''))+['Organeller','Hücreler ve virüsler'].map(g=>dal(g,g,EK.filter(y=>y.g===g).map(y=>sat(y,y.ad)).join(''))).join(''));
   $('#l').querySelectorAll('details').forEach(d=>d.ontoggle=()=>d.open?acik.add(d.dataset.d):acik.delete(d.dataset.d))};
- $('#f').oninput=ciz;ciz();$('#l').onclick=ev2=>{const b=ev2.target.closest('[data-k]');if(b)yer(YER.find(y=>y.k===b.dataset.k))};
+ $('#f').oninput=ciz;ciz();$('#l').onclick=ev2=>{const b=ev2.target.closest('[data-k]');if(b)yer([...YER,...EK].find(y=>y.k===b.dataset.k))};
  $('#dur').onclick=()=>dur=true;
  $('#oto').onclick=async b=>{dur=false;$('#oto').disabled=true;$('#kutu').innerHTML='';const L=YER.filter(y=>!eski(y.k).length).slice(0,20);let n=0,i=0;
   for(const y of L){if(dur||!$('#kutu'))break;$('#durum').textContent='Aranıyor '+(++i)+'/'+L.length+': '+y.ad;try{const x=(await ara(y,y.tur==='Mikroskop'?y.q+' micrograph':''))[0];if(x){aday(y,x,$('#kutu'),ciz);n++}}catch(h){}}
   if($('#durum')){$('#durum').textContent=n+' aday onayını bekliyor. Her birine bakmadan onaylama.';$('#oto').disabled=false}}}
-function yer(y){const v=eski(y.k).find(f=>!f.name.endsWith('.txt'));
- bas(gorsel,`<h1>${e(y.ad)}</h1><div class="m">Biyolojik Yapılar › Dokular › ${e(y.ad)} › ${y.tur}</div>${v?`<div class="k"><img src="${e(v.download_url)}" alt="Şimdiki görsel"><div class="s"><button id="kal">Kaldır (yedeklenir)</button></div></div>`:''}<input id="q" value="${e(y.q)}" aria-label="Arama sözü"><div class="s"><button class="ana" id="bul">Aday bul</button><label class="b">Telefondan yükle<input id="d" type="file" accept="image/jpeg,image/png,image/webp" hidden></label></div><div id="durum" class="m" role="status"></div><div id="kutu"></div>`);
+function yer(y){const v=eski(y.yol?dosyaAdi(y):y.k).find(f=>!f.name.endsWith('.txt')),simdi=v?v.download_url:y.yol?'../'+y.yol:'';
+ bas(gorsel,`<h1>${e(y.ad)}</h1><div class="m">Biyolojik Yapılar › ${e(y.g||'Dokular')} › ${e(y.ad)} › ${y.tur}</div>${y.yol?'<p class="m">Dikkat: sayfadaki etiket noktaları eski görsele göre ayarlı. Yeni görselde kayabilir, yayından sonra kontrol et.</p>':''}${simdi?`<div class="k"><img src="${e(simdi)}" alt="Şimdiki görsel">${v?`<div class="s"><button id="kal">${y.yol?'İlk görsele dön':'Kaldır'} (yedeklenir)</button></div>`:''}</div>`:''}<input id="q" value="${e(y.q)}" aria-label="Arama sözü"><div class="s"><button class="ana" id="bul">Aday bul</button><label class="b">Telefondan yükle<input id="d" type="file" accept="image/jpeg,image/png,image/webp" hidden></label></div><div id="durum" class="m" role="status"></div><div id="kutu"></div>`);
  const say=t=>$('#durum').textContent=t;
  $('#bul').onclick=async()=>{say('Aranıyor…');$('#kutu').innerHTML='';try{const L=await ara(y,$('#q').value);L.forEach(x=>aday(y,x,$('#kutu')));say(L.length?'':'Uygun lisanslı aday çıkmadı. Arama sözünü değiştir.')}catch(h){say('Aranamadı: '+h.message)}};
  $('#d').onchange=async()=>{const f=$('#d').files[0];if(!f)return;const k=prompt('Kaynak ve lisans (örnek: Kendi çekimim)');if(!k)return say('Kaynak yazılmadan yüklenmez.');say('Yükleniyor…');try{await yaz(y,f,'Kaynak: '+k);say('Yayınlandı.')}catch(h){say(h.message)}};
- if(v)$('#kal').onclick=async()=>{if(!confirm('Görsel kaldırılsın mı?'))return;try{await kaldir(y.k);kayit(y.ad+' / '+y.tur+' kaldırıldı');await liste();yer(y)}catch(h){say(h.message)}}}
+ if(v)$('#kal').onclick=async()=>{if(!confirm('Görsel kaldırılsın mı?'))return;try{await(y.yol?ilkHal(y):kaldir(y.k));kayit(y.ad+' / '+y.tur+' kaldırıldı');await liste();yer(y)}catch(h){say(h.message)}}}
 ev();
 </script></body></html>
