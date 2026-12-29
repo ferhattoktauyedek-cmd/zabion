@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 30.12.2026 02:58:17 · güncellendi: core/muze.html · Yan menü kaldırıldı, Core tarzı ağaç, eski logo ve arama eklendi, görsel sekmeleri köşeli levha çerçevesinin içine alındı (telefonda denenmedi).
 - 30.12.2026 02:48:16 · güncellendi: core/core.html · Yazar adları düzeltildi ve kısaltıldı, yabancı alfabeli şema eleme genişletildi, yol satırındaki yanlış Dokular yazısı düzeltildi (telefonda denenmedi).
 - 30.12.2026 02:48:08 · eklendi: core/muze.html · İlk sürüm (telefonda denenmedi).
 - 30.12.2026 02:37:00 · güncellendi: core/core.html · Yazar adları düzeltildi ve kısaltıldı, yabancı alfabeli şema eleme genişletildi, yol satırındaki yanlış Dokular yazısı düzeltildi (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 04:31:45 · güncellendi: core/core.html · Sekme ayarı Tasarımcıya, sekme görselleri Görsele taşındı; her sekmenin kendi arama sözü var.
 - 29.12.2026 04:19:48 · güncellendi: core/core.html · Konulara açılıp kapatılabilen görsel sekmeleri eklendi.
 - 29.12.2026 04:06:17 · eklendi: core/kalip.html · İlk sürüm.
-- 29.12.2026 04:06:12 · eklendi: veri/golgi.js · İlk sürüm.
