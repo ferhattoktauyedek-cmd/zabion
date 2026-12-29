@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Boş organeller dolu görünmüyor; Yapısal Tasarımcıda düğme yalnız dokunulan başlıkta; konu tasarımında yalnız 3B kutusu (denenmedi).
+zb-degisiklik: İçerik adı ZBN bilgi oldu, iki soluk başlık silindi; çizimi olmayan 3B dosyalarının yanına boş yazılıyor (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -56,9 +56,9 @@ function aday(y,x,kutu,sonra){const d=document.createElement('div');d.className=
  o.onclick=async()=>{o.disabled=true;say.textContent='Yayınlanıyor…';try{let g=await fetch(x.u).catch(()=>null);if((!g||!g.ok)&&x.k)g=await fetch(x.k).catch(()=>null);if(!g||!g.ok)throw Error('Görsel indirilemedi');await yaz(y,await g.blob(),'Kaynak: '+x.s+'\nLisans: '+x.l+'\nÜreten: '+x.a);say.textContent='Yayınlandı. Müzede 1-2 dakika içinde görünür.';r.remove();sonra?.()}catch(h){say.textContent=h.message;o.disabled=false}};
  r.onclick=()=>{koy('core-red',[...al('core-red',[]),x.s]);sonra?.();d.remove()};kutu.append(d)}
 const bas=(b,h)=>{$('#m').innerHTML=(b?'<button id="geri">Şirkete dön</button>':'')+h;if(b)$('#geri').onclick=b};
-function ev(){const G={'İçerik':['Alt-Üst Başlık','Bilgi Sistemi','Bilim Editörü','Molekül ve Doku','3B Model','Görsel'],'Teknik':['Teknik','Dosya','Yayıncı'],'Deneyim':['Tasarımcı','Danışma','Planlama'],'Gelişim':['Ar-Ge','Yapay Zekâ']};
+function ev(){const G={'ZBN bilgi':['Alt-Üst Başlık','Bilgi Sistemi','3B Model','Görsel'],'Teknik':['Teknik','Dosya','Yayıncı'],'Deneyim':['Tasarımcı','Danışma','Planlama'],'Gelişim':['Ar-Ge','Yapay Zekâ']};
  bas(0,`<h1>Zabion Core</h1><div class="s"><a class="b" href="../index.html">Müze</a><a class="b" href="../planlayici/panel.html">Planlayıcı</a></div><div class="k">Sen → Genel Müdür → Kalite Kontrol</div>`+
- Object.entries(G).map(([g,l])=>`<details class="k" ${g==='İçerik'?'open':''}><summary>${g}</summary>${l.map(n=>({Görsel:'gor','3B Model':'ucb',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Bilgi Sistemi':'blg'})[n]?`<button class="r ana" id="${({Görsel:'gor','3B Model':'ucb',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Bilgi Sistemi':'blg'})[n]}">${n} <span>Aç</span></button>`:`<div class="r m">${n}: henüz taşınmadı</div>`).join('')}</details>`).join('')+
+ Object.entries(G).map(([g,l])=>`<details class="k" ${g==='ZBN bilgi'?'open':''}><summary>${g}</summary>${l.map(n=>({Görsel:'gor','3B Model':'ucb',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Bilgi Sistemi':'blg'})[n]?`<button class="r ana" id="${({Görsel:'gor','3B Model':'ucb',Tasarımcı:'tas','Alt-Üst Başlık':'bsl','Bilgi Sistemi':'blg'})[n]}">${n} <span>Aç</span></button>`:`<div class="r m">${n}: henüz taşınmadı</div>`).join('')}</details>`).join('')+
  `<details class="k"><summary>Kayıt</summary>${al('core-kayit',[]).map(t=>`<div class="m">${e(t)}</div>`).join('')||'<div class="m">Henüz işlem yok.</div>'}</details>`);
  $('#gor').onclick=gorsel;$('#tas').onclick=tasarimAna;$('#ucb').onclick=icerik3b;$('#bsl').onclick=basliklar;$('#blg').onclick=bilgiSistemi}
 async function gorsel(){if(!token()){bas(ev,'<p>GitHub anahtarını yapıştır. Yalnız bu cihazda saklanır.</p><input id="t" type="password"><div class="s"><button class="ana" id="ok">Kaydet</button></div>');$('#ok').onclick=()=>{localStorage.setItem('ght',$('#t').value.trim());gorsel()};return}
@@ -201,9 +201,21 @@ async function goster3b(ad){const f=await muzeAc(),w=f.contentWindow,d=w.documen
  const h=document.createElement('h2');h.textContent=ad;const S=document.createElement('div');kutu.append(h,S);d.body.append(kutu);
  try{if(url)await w.repoModel(S,url,undefined,()=>S.isConnected);else{S.innerHTML='<div class="uc zuc" style="height:55vh"></div><p>Yapıya dokunun. Temsilî model, uzman doğrulaması yok.</p>';await mz(f,'load3()');mz(f,'BVE').three(S.firstChild,bv,p=>{const x=bv.structures.find(y=>y.id===p);if(x)S.lastChild.textContent=x.ad+': '+x.aciklama})}}catch(x){S.textContent='3B görüntü açılamadı.'}}
 async function ucHazirla(){if(!await hazirla())return;bas(ev,'<p>Müzedeki 3B sistemi yükleniyor…</p>');try{await modelOku();await ucbOku();return await muzeAc()}catch(h){bas(ev,`<p>${e(h.message||'Müze açılamadı.')}</p>`)}}
+/* dosya var ama hiçbir şey çizmiyorsa "boş": model gizli çerçevede açılıp çizim çağrıları sayılır. Yanıt gelmezse bir şey yazılmaz. */
+const bosluk={},sinanan=new Set();let kuyruk=Promise.resolve();
+const htmlDene=kod=>new Promise(bitti=>{const f=document.createElement('iframe'),k='zb'+Math.random();f.sandbox='allow-scripts';f.style.cssText='position:fixed;left:-9999px;width:320px;height:320px';
+ const son=v=>{clearTimeout(sure);removeEventListener('message',dinle);f.remove();bitti(v)};const dinle=o=>{if(o.source===f.contentWindow&&o.data?.k===k)son(o.data.bos)};
+ const sure=setTimeout(()=>son(null),12000);addEventListener('message',dinle);
+ const ek=`<script>(()=>{let n=0;for(const[C,L]of[[window.WebGLRenderingContext,['drawArrays','drawElements']],[window.WebGL2RenderingContext,['drawArrays','drawElements','drawArraysInstanced','drawElementsInstanced','drawRangeElements']],[window.CanvasRenderingContext2D,['fill','stroke','fillRect','drawImage','fillText']]])for(const a of L){const o=C&&C.prototype[a];if(o)C.prototype[a]=function(...x){n++;return o.apply(this,x)}}addEventListener('load',()=>setTimeout(()=>parent.postMessage({k:'${k}',bos:!n&&!document.querySelector('svg path,svg circle,svg rect,svg polygon,model-viewer,img,video,iframe')},'*'),4000))})()<\/script>`;
+ f.srcdoc=/<head[^>]*>/i.test(kod)?kod.replace(/<head[^>]*>/i,m=>m+ek):ek+kod;document.body.append(f)});
+function denetle(f){for(const n of duz(agacKur())){const ad=n.ad,m=benim3b(ad),u=m?m.download_url:mz(f,'REPO.m')?.[slug(ad)];if(!u||sinanan.has(u))continue;sinanan.add(u);
+ kuyruk=kuyruk.then(async()=>{try{const r=await fetch(new URL(u.split('#')[0],new URL('../',location.href)));if(!r.ok)throw 0;let bos;
+  if(/\.html$/i.test(u))bos=await htmlDene(await r.text());else bos=(await r.arrayBuffer()).byteLength<200;
+  if(bos===null){sinanan.delete(u);return}bosluk[ad]=bos?'boş':'';document.querySelectorAll(`[data-bos="${CSS.escape(ad)}"]`).forEach(x=>x.textContent=bosluk[ad])}catch(x){sinanan.delete(u)}})}}
 async function icerik3b(){const f=await ucHazirla();if(!f)return;
- bas(ev,'<h1>3B Model</h1><div class="m">Yeşil: dolu. Soluk: boş.</div><div id="durum" class="m" role="status"></div><div id="ag"></div>');
- agacCiz($('#ag'),{dugme:n=>ucbAcik(n.id)?`<button class="${dolu3b(f,n.ad)?'ana':'m'}" style="min-height:36px;padding:4px 12px" data-b="${e(n.ad)}">${dolu3b(f,n.ad)?'3B':'3B boş'}</button>`:''});
+ bas(ev,'<h1>3B Model</h1><div class="m">Yeşil: model dosyası var. “boş”: dosyada çizim yok. Soluk: alt yapı yok.</div><div id="durum" class="m" role="status"></div><div id="ag"></div>');
+ agacCiz($('#ag'),{dugme:n=>ucbAcik(n.id)?`<button class="${dolu3b(f,n.ad)?'ana':'m'}" style="min-height:36px;padding:4px 12px" data-b="${e(n.ad)}">3B</button>${dolu3b(f,n.ad)?`<span class="m" data-bos="${e(n.ad)}">${bosluk[n.ad]||''}</span>`:''}`:''});
+ denetle(f);
  $('#ag').onclick=o=>{const b=o.target.closest('[data-b]');if(!b)return;o.preventDefault();if(dolu3b(f,b.dataset.b))goster3b(b.dataset.b);else $('#durum').textContent=b.dataset.b+': henüz 3B model yok.'}}
 async function yapisal(){const f=await ucHazirla();if(!f)return;
  bas(tasarimAna,'<h1>Yapısal Tasarımcı (3B)</h1><div id="ag"></div>');
