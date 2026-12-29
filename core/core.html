@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Görsel listesi açılır alt başlıklara ayrıldı.
+zb-degisiklik: Görsel aramasına Openverse kaynağı eklendi.
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -28,14 +28,20 @@ async function yaz(y,blob,kaynak){const uz={'image/jpeg':'jpg','image/png':'png'
  await kaldir(y.k);await put('gorseller/'+y.k+'.'+uz,await b64(blob));
  const t=await gh('gorseller/'+y.k+'.txt');await put('gorseller/'+y.k+'.txt',await b64(new Blob([kaynak])),t.ok?(await t.json()).sha:undefined);
  kayit(y.ad+' / '+y.tur+' yayınlandı');await liste()}
-async function ara(y,q){const u='https://commons.wikimedia.org/w/api.php?origin=*&format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=1000&gsrsearch='+encodeURIComponent(q||y.q);
+async function commonsAra(y,q){const u='https://commons.wikimedia.org/w/api.php?origin=*&format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=1000&gsrsearch='+encodeURIComponent(q||y.q);
  const j=await(await fetch(u)).json(),red=al('core-red',[]);
  return Object.values(j.query?.pages||{}).sort((a,b)=>a.index-b.index).map(p=>p.imageinfo[0]).map(i=>({u:i.thumburl,s:i.descriptionurl,l:i.extmetadata.LicenseShortName?.value||'',a:(i.extmetadata.Artist?.value||'belirtilmemiş').replace(/<[^>]*>/g,''),w:i.width,t:i.mime}))
- .filter(x=>/^(cc0|cc by(-sa)? |public domain)/i.test(x.l)&&x.w>=600&&/jpeg|png/.test(x.t)&&!red.includes(x.s)).slice(0,4)}
+ .filter(x=>/^(cc0|cc by(-sa)? |public domain)/i.test(x.l)&&x.w>=600&&/jpeg|png/.test(x.t)&&!red.includes(x.s))}
+async function openverseAra(y,q){const r=await fetch('https://api.openverse.org/v1/images/?page_size=20&license=cc0,pdm,by,by-sa&q='+encodeURIComponent(q||y.q));if(!r.ok)throw Error('Openverse '+r.status);
+ const j=await r.json(),red=al('core-red',[]),ad={cc0:'CC0',pdm:'Public domain',by:'CC BY','by-sa':'CC BY-SA'};
+ return(j.results||[]).filter(m=>ad[m.license]&&m.width>=600&&m.url&&m.foreign_landing_url&&!red.includes(m.foreign_landing_url)).map(m=>({u:m.url,k:m.thumbnail,s:m.foreign_landing_url,l:(ad[m.license]+' '+(m.license_version||'')).trim(),a:m.creator||'belirtilmemiş'}))}
+/* iki kaynaktan sırayla en çok 6 aday; biri hata verirse öteki çalışır */
+async function ara(y,q){const R=await Promise.allSettled([commonsAra(y,q),openverseAra(y,q)]);if(R.every(x=>x.status==='rejected'))throw Error('Kaynaklara ulaşılamadı');
+ const[a,b]=R.map(x=>x.value||[]),L=[],gor=new Set();for(let i=0;i<Math.max(a.length,b.length)&&L.length<6;i++)for(const x of[a[i],b[i]])if(x&&!gor.has(x.s)&&L.length<6){gor.add(x.s);L.push(x)}return L}
 function aday(y,x,kutu,sonra){const d=document.createElement('div');d.className='k';
  d.innerHTML=`<b>${e(y.ad)} / ${y.tur}</b><img src="${e(x.u)}" alt="Aday görsel"><div class="m">${e(x.l)} — ${e(x.a)} <a class="m" href="${e(x.s)}" target="_blank" rel="noopener">Kaynağı aç</a></div><div class="s"><button class="ana">Onayla</button><button>Reddet</button></div><div class="m" role="status"></div>`;
  const[o,r]=d.querySelectorAll('button'),say=d.querySelector('[role]');
- o.onclick=async()=>{o.disabled=true;say.textContent='Yayınlanıyor…';try{const g=await fetch(x.u);if(!g.ok)throw Error('Görsel indirilemedi');await yaz(y,await g.blob(),'Kaynak: '+x.s+'\nLisans: '+x.l+'\nÜreten: '+x.a);say.textContent='Yayınlandı. Müzede 1-2 dakika içinde görünür.';r.remove();sonra?.()}catch(h){say.textContent=h.message;o.disabled=false}};
+ o.onclick=async()=>{o.disabled=true;say.textContent='Yayınlanıyor…';try{let g=await fetch(x.u).catch(()=>null);if((!g||!g.ok)&&x.k)g=await fetch(x.k).catch(()=>null);if(!g||!g.ok)throw Error('Görsel indirilemedi');await yaz(y,await g.blob(),'Kaynak: '+x.s+'\nLisans: '+x.l+'\nÜreten: '+x.a);say.textContent='Yayınlandı. Müzede 1-2 dakika içinde görünür.';r.remove();sonra?.()}catch(h){say.textContent=h.message;o.disabled=false}};
  r.onclick=()=>{koy('core-red',[...al('core-red',[]),x.s]);sonra?.();d.remove()};kutu.append(d)}
 const bas=(b,h)=>{$('#m').innerHTML=(b?'<button id="geri">Şirkete dön</button>':'')+h;if(b)$('#geri').onclick=b};
 function ev(){const G={'İçerik':['Bilim Editörü','Canlılar','Molekül ve Doku','3B Model','Görsel'],'Teknik':['Teknik','Dosya','Yayıncı'],'Deneyim':['Tasarımcı','Danışma','Planlama'],'Gelişim':['Ar-Ge','Yapay Zekâ']};
