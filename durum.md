@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 30.12.2026 15:31:22 · güncellendi: core/core.html · Görsel motoruna otomatik doldurma ve onaylanmayanı kaldırma eklendi (telefonda denenmedi).
 - 30.12.2026 15:12:09 · güncellendi: core/core.html · Yapay zekâ destekli görsel arama, çerçeve kuralları ve çerçeveye özel ret eklendi (telefonda denenmedi).
 - 30.12.2026 04:33:49 · güncellendi: core/core.html · Yapay zekâ destekli görsel arama, çerçeve kuralları ve çerçeveye özel ret eklendi (telefonda denenmedi).
 - 30.12.2026 04:08:26 · güncellendi: core/core.html · Grup (üst) başlıklarına türüne uygun görsel çerçeveleri tanımlandı (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 05:35:33 · güncellendi: index.html · 29.12.2026: core/core.html’e Alt-Üst Başlık bölümü eklendi; Görsel ve Tasarımcı aynı başlık ağacını okuyor (ayar/basliklar.json). Müze henüz okumuyor (telefonda denenmedi).
 - 29.12.2026 05:35:22 · güncellendi: core/core.html · Alt-Üst Başlık bölümü eklendi, Görsel ve Tasarımcı aynı başlık ağacını okuyor; Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 05:21:57 · güncellendi: core/core.html · Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
-- 29.12.2026 05:16:56 · güncellendi: core/core.html · Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
