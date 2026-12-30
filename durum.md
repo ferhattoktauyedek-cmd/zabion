@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 30.12.2026 03:37:43 · güncellendi: core/muze.html · Geniş ekranda paneller ayrı kayıyor, ağaçta üst başlıklar derine indikçe küçülüyor (telefonda ve tablette denenmedi).
 - 30.12.2026 03:25:11 · güncellendi: core/muze.html · Bilgi başlıkları eklendi, yazı orta panelde açılıyor, bütün görsel sekmeleri görünüyor (telefonda ve tablette denenmedi).
 - 30.12.2026 03:13:08 · güncellendi: core/muze.html · Köşeler yumuşatıldı, ağaçta yalnız açılan kol gösteriliyor, yalnız dolu görsel sekmeleri çıkıyor, aramaya canlılar eklendi (telefonda denenmedi).
 - 30.12.2026 02:58:17 · güncellendi: core/muze.html · Yan menü kaldırıldı, Core tarzı ağaç, eski logo ve arama eklendi, görsel sekmeleri köşeli levha çerçevesinin içine alındı (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 05:07:07 · güncellendi: core/core.html · Canlılar düğmesi kaldırıldı; Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 05:01:36 · güncellendi: core/core.html · Canlılar düğmesi kaldırıldı; Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
 - 29.12.2026 04:31:56 · güncellendi: index.html · 29.12.2026: Core’da sekme ayarı Tasarımcıya, sekme görselleri Görsele, tür ekleme Canlılara taşındı (denenmedi).
-- 29.12.2026 04:31:45 · güncellendi: core/core.html · Sekme ayarı Tasarımcıya, sekme görselleri Görsele taşındı; her sekmenin kendi arama sözü var.
