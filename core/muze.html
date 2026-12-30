@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/muze.html
 zb-ne: Yeni sade müze arayüzünün deneme sayfası; başlıkları ve onaylı görselleri Core'dan okur
-zb-degisiklik: Grup başlıkları orta panelde açılıyor; alt başlıklar ve türüne uygun görsel çerçeveleri görünüyor (telefonda ve tablette denenmedi).
+zb-degisiklik: Boş görsel çerçeveleri gizlendi (telefonda ve tablette denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Zabion</title><style>
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}
@@ -114,7 +114,7 @@ function goster(){
  const eski=C.eval('EK').find(x=>x.ad===n.ad);
  const L=C.eval('sekmeler')(n.ad,n.tur).filter(s=>s.acik).map(s=>{
   const k=C.eval('yuva')(n.ad,n.tur,s.ad).k,f=dosyalar.find(d=>d.replace(/\.(jpg|png|webp)$/,'')===k);
-  return{ad:s.ad,k,yol:f?'../gorseller/'+f:s.ad==='Çizim'&&eski?'../'+eski.yol:''}});
+  return{ad:s.ad,k,yol:f?'../gorseller/'+f:s.ad==='Çizim'&&eski?'../'+eski.yol:''}}).filter(s=>s.yol);/* boş çerçeve gösterilmez */
  const bas=s=>{$('#bilgi').querySelectorAll('button').forEach(b=>b.classList.remove('s'));[...$('#sek').children].forEach(b=>b.classList.toggle('s',b.textContent===s.ad));$('#kay').textContent='Kaynak bilgisi yok.';
   if(!s.yol){$('#cer').textContent='Bu görsel henüz eklenmedi.';return}
   $('#cer').replaceChildren(el('img',{src:s.yol,alt:gorunen(n)+' · '+s.ad}));
@@ -122,7 +122,7 @@ function goster(){
  for(const s of L)el('button',{textContent:s.ad,className:s.yol?'':'bos',onclick:()=>bas(s)},$('#sek'));
  bilgi(n);
  if(n.grup){grup(n,bas);return}
- const ilk=L.find(s=>s.yol)||L[0];if(ilk)bas(ilk)}
+ const ilk=L.find(s=>s.yol)||L[0];if(ilk)bas(ilk);else $('#cer').textContent='Bu konunun görseli henüz eklenmedi.'}
 
 /* grup başlığı (ör. Bakteriler): alt başlıkları listeler, bilgi bölümleri de açılır */
 function grup(n){
