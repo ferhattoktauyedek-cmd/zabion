@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 30.12.2026 16:41:16 · güncellendi: core/core.html · Görsel motoruna tek Otomatik düğmesi, sistem ve yapay zekâ bölümleri, tür seçimi ve canlı güncellenen gruplu yerleşenler listesi eklendi (telefonda denenmedi).
 - 30.12.2026 16:08:41 · güncellendi: core/core.html · Kapak çerçeveleri Wikipedia madde görselinden doğrudan doldurulabiliyor (telefonda denenmedi).
 - 30.12.2026 15:59:48 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
 - 30.12.2026 15:55:17 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 06:35:58 · güncellendi: index.html · 29.12.2026: Core’da 3B Model bölümü, Görsel ve Yapısal Tasarımcı ve 3B kutusu eklendi; yapılacaklara 3B’ye alternatif arama yazıldı (denenmedi).
 - 29.12.2026 06:35:47 · güncellendi: core/core.html · Boş organeller dolu görünmüyor; Yapısal Tasarımcıda düğme yalnız dokunulan başlıkta; konu tasarımında yalnız 3B kutusu (denenmedi).
 - 29.12.2026 06:22:53 · güncellendi: core/core.html · İçerik altına 3B Model eklendi; Tasarımcı Görsel ve Yapısal (3B) Tasarımcı olarak ayrıldı; müze değişmedi (denenmedi).
-- 29.12.2026 05:55:26 · güncellendi: index.html · 29.12.2026: core/core.html’e Bilgi Sistemi bölümü ve başlık silme düğmesi eklendi; anlatım motoru daha hazırlanmadı (telefonda denenmedi).
