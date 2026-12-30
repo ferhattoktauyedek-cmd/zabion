@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 30.12.2026 16:08:41 · güncellendi: core/core.html · Kapak çerçeveleri Wikipedia madde görselinden doğrudan doldurulabiliyor (telefonda denenmedi).
 - 30.12.2026 15:59:48 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
 - 30.12.2026 15:55:17 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
 - 30.12.2026 15:48:16 · güncellendi: core/muze.html · Boş görsel çerçeveleri gizlendi (telefonda ve tablette denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 06:35:47 · güncellendi: core/core.html · Boş organeller dolu görünmüyor; Yapısal Tasarımcıda düğme yalnız dokunulan başlıkta; konu tasarımında yalnız 3B kutusu (denenmedi).
 - 29.12.2026 06:22:53 · güncellendi: core/core.html · İçerik altına 3B Model eklendi; Tasarımcı Görsel ve Yapısal (3B) Tasarımcı olarak ayrıldı; müze değişmedi (denenmedi).
 - 29.12.2026 05:55:26 · güncellendi: index.html · 29.12.2026: core/core.html’e Bilgi Sistemi bölümü ve başlık silme düğmesi eklendi; anlatım motoru daha hazırlanmadı (telefonda denenmedi).
-- 29.12.2026 05:55:14 · güncellendi: core/core.html · Bilgi Sistemi bölümü eklendi (motoru henüz yok); Başlıklara silme düğmesi eklendi, alt başlık açıkken üst düğmeler gizleniyor; Alt-Üst Başlık bölümü eklendi, Görsel ve Tasarımcı aynı başlık ağacını okuyor; Canlılar düğmesi kaldırıldı; Canlılar Atlası, Mekanizmalar, Evrim, Filogeni ve Ekoloji Görsel ile Tasarımcıya dallı olarak eklendi (denenmedi).
