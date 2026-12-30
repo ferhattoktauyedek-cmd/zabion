@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/muze.html
 zb-ne: Yeni sade müze arayüzünün deneme sayfası; başlıkları ve onaylı görselleri Core'dan okur
-zb-degisiklik: Geniş ekranda paneller ayrı kayıyor, ağaçta üst başlıklar derine indikçe küçülüyor (telefonda ve tablette denenmedi).
+zb-degisiklik: Grup başlıkları orta panelde açılıyor; alt başlıklar ve türüne uygun görsel çerçeveleri görünüyor (telefonda ve tablette denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Zabion</title><style>
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}
@@ -67,6 +67,7 @@ main{display:flex;flex-direction:column;padding:6px}
 #cer img{min-height:0}
 #kay{max-height:18vh;overflow-y:auto}
 }
+.yazi .alt{display:block;width:100%;text-align:left;padding:0 14px;margin:6px 0;border:1px solid #2b5c55;font-weight:600}
 </style></head><body>
 <header><img id="logo" src="../img/f934a9956999a57f.webp" alt="Zabion" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'ZABION'}))"><button id="arabtn" aria-label="Ara"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button></header>
 <div id="arama" hidden><input id="ara" type="search" placeholder="Konu ara" aria-label="Konu ara" autocomplete="off"><div id="sonuc"></div></div>
@@ -107,7 +108,8 @@ async function tikla(n,kardes){
 function agac(){kok=C.eval('agacKur()');if(sec)sec=duz(kok).find(n=>n.id===sec.id)||sec}
 
 function goster(){
- const n=sec;$('#durum').textContent='';$('#levha').hidden=!n.tur;$('#bilgi').hidden=!n.tur;if(!n.tur)return;
+ const n=sec;$('#durum').textContent='';$('#levha').hidden=false;$('#levha details').hidden=!n.tur;
+ if(!n.tur){$('#sek').replaceChildren();return}
  $('#ad').textContent=gorunen(n);$('#kun').textContent=n.tur.toLocaleUpperCase('tr');$('#sek').replaceChildren();$('#cer').replaceChildren();$('#kay').textContent='';
  const eski=C.eval('EK').find(x=>x.ad===n.ad);
  const L=C.eval('sekmeler')(n.ad,n.tur).filter(s=>s.acik).map(s=>{
@@ -118,8 +120,23 @@ function goster(){
   $('#cer').replaceChildren(el('img',{src:s.yol,alt:gorunen(n)+' · '+s.ad}));
   if(s.yol.startsWith('../gorseller/'))fetch('../gorseller/'+s.k+'.txt',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{if(t&&sec===n){$('#kay').textContent=t;$('#kay').style.whiteSpace='pre-wrap'}})};
  for(const s of L)el('button',{textContent:s.ad,className:s.yol?'':'bos',onclick:()=>bas(s)},$('#sek'));
- const ilk=L.find(s=>s.yol)||L[0];if(ilk)bas(ilk);
- /* bilgi başlığı orta paneli kullanır; üstteki sekmeye basınca görsel geri gelir */
+ bilgi(n);
+ if(n.grup){grup(n,bas);return}
+ const ilk=L.find(s=>s.yol)||L[0];if(ilk)bas(ilk)}
+
+/* grup başlığı (ör. Bakteriler): alt başlıkları listeler, bilgi bölümleri de açılır */
+function grup(n){
+ $('#kun').textContent='KONU';
+ const liste=()=>{
+  $('#bilgi').querySelectorAll('button').forEach(b=>b.classList.remove('s'));[...$('#sek').children].forEach((b,i)=>b.classList.toggle('s',!i));$('#kay').textContent='';
+  const k=el('div',{className:'yazi'});el('h3',{textContent:'Alt başlıklar'},k);
+  for(const c of n.alt)el('button',{textContent:gorunen(c),className:'alt',onclick:()=>{acik.add(n.id);tikla(c,n.alt)}},k);
+  $('#cer').replaceChildren(k)};
+ $('#sek').prepend(el('button',{textContent:'Alt başlıklar',onclick:liste}));
+ liste()}
+
+/* bilgi başlığı orta paneli kullanır; üstteki sekmeye basınca görsel geri gelir */
+function bilgi(n){
  $('#bilgi').hidden=false;$('#bilgi').replaceChildren(el('b',{textContent:gorunen(n)+' hakkında'}));
  for(const baslik of BILGI)el('button',{textContent:baslik,onclick:e=>{
   for(const b of [...$('#sek').children,...$('#bilgi').querySelectorAll('button')])b.classList.remove('s');e.currentTarget.classList.add('s');
