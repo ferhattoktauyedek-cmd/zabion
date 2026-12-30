@@ -116,8 +116,11 @@ async function yzBak(y,L){if(!gmn())return;const C=al('core-yzbak',{}),ilk=L.sli
  for(const x of ilk){const v=C[y.k+'|'+x.s];if(v!==undefined)x.yz=v}}
 async function yzSozler(y){const C=al('core-yzsoz',{});if(!C[y.k]){C[y.k]=await geminiSor([{text:`Wikimedia Commons'ta "${y.ad}" konusu için "${y.tur}" görseli arıyorum. 2 ya da 3 kısa İngilizce arama sözü ver (canlıysa Latince ad). Yalnız JSON metin dizisi.`}]);sakla('core-yzsoz',C)}return C[y.k].slice(0,3)}
 const yzSira=x=>x.yz===true?0:x.yz===false?2:1;
-async function yzAra(y,q,lim=6){let L=await ara(y,q,lim),not='';if(!gmn())return{L,not:'Gemini anahtarı bulunamadı, kontrolsüz gösteriliyor.'};
- try{await yzBak(y,L);if(!L.some(x=>x.yz!==false))for(const w of await yzSozler(y)){const M=(await ara(y,w,lim)).filter(a=>!L.some(b=>b.s===a.s));if(!M.length)continue;await yzBak(y,M);L=[...M,...L];if(M.some(x=>x.yz!==false))break}}catch(h){not='Yapay zekâ bakamadı: '+h.message}
+/* boş dönerse ücretsiz kısaltma: önce 'histology' gibi ara sözler, sonra çerçeve türü sözü atılır */
+const kisalt=q=>{const a=q.replace(/\b(histology|structure)\b/gi,'').replace(/\s+/g,' ').trim(),b=a.replace(/\s*\b(diagram|micrograph|electron micrograph|TEM|cross section)$/i,'').trim();return[...new Set([a,b])].filter(x=>x&&x!==q)};
+async function yzAra(y,q,lim=6){let L=await ara(y,q,lim),not='';if(!L.length)for(const v of kisalt(q||y.q)){L=await ara(y,v,lim);if(L.length){not='Genel arama ile bulundu: '+v+'.';break}}
+ if(!gmn())return{L,not:(not+' Gemini anahtarı bulunamadı.').trim()};
+ try{await yzBak(y,L);if(!L.some(x=>x.yz!==false))for(const w of await yzSozler(y)){const M=(await ara(y,w,lim)).filter(a=>!L.some(b=>b.s===a.s));if(!M.length)continue;await yzBak(y,M);L=[...M,...L];if(M.some(x=>x.yz!==false))break}if(!L.length)not='Gemini yeni söz önerdi, yine aday çıkmadı.'}catch(h){not='Yapay zekâ bakamadı: '+h.message}
  L.sort((a,b)=>yzSira(a)-yzSira(b));if(L.length)adaySakla(y,L);return{L,not}}
 /* uygun bulunmayanlar silinmez, kapalı bölümde durur */
 function yzDiz(y,L,kutu,sonra){let alt;for(const x of L){if(x.yz===false&&!alt){alt=document.createElement('details');alt.innerHTML='<summary>Yapay zekânın uygun bulmadıkları</summary>';kutu.append(alt)}aday(y,x,x.yz===false?alt:kutu,sonra)}}
@@ -134,7 +137,7 @@ const MOTOR={
  '3B model motoru':['3B Model','Yapıyı döndürülebilir gösterir.','Model yüklenir, sınanır, yayınlanır.','Bu motor sayfasına yapay zekâ bağlanmadı.','Yükleme ve görüntüleme “3B Model” bölümünde.'],
  'Simülasyon motoru':['3B Model','Akışı ve hareketi canlandırır.','Mekanizmayı adımlara böler, sırayla oynatır.','Henüz bağlı değil.','Eski sistemde var, Core’a taşınmadı.']};
 const hakkinda=ad=>{const [s,g,n,,d]=MOTOR[ad];return`<details class="k"><summary>Motor hakkında</summary><p><b>Görevi:</b> ${g}</p><p><b>Nasıl çalışır:</b> ${n}</p><p><b>Sorumlu:</b> ${s}</p><p><b>Durum:</b> ${d}</p></details>`};
-const yzKart=ad=>`<div class="k"><b>Yapay zekâ bağlantısı</b><div class="m">${MOTOR[ad][3]}</div></div>`;
+const yzKart=ad=>`<div class="k"><b>Yapay zekâ bağlantısı</b><div class="m">${ad!=='Görsel motoru'?MOTOR[ad][3]:gmn()?'Gemini anahtarı bu cihazda kayıtlı. Adaylara bakar ve gerekirse arama sözü önerir.':'Bu cihazda Gemini anahtarı yok. Kurallarla ve açık kaynak aramasıyla çalışır.'}</div></div>`;
 function motorAc(ad){if(ad==='Görsel motoru')return motorGorsel();bas(ev,`<h1>${ad}</h1>${yzKart(ad)}${hakkinda(ad)}`)}
 async function motorGorsel(){if(!token())return gorsel();donus=motorGorsel;
  bas(ev,'<p>Okunuyor…</p>');try{await liste();await haritaOku();await ayarOku()}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return}
@@ -157,7 +160,7 @@ async function motorGorsel(){if(!token())return gorsel();donus=motorGorsel;
  const say=()=>{if(!$('#sayac'))return;const H=hepsi(),d=H.filter(dolu).length;$('#sayac').textContent=H.length+' çerçeve · '+d+' dolu · '+(H.length-d)+' boş';$('#mbek').textContent='Bekleyen adaylar ('+bekleyen().length+')'};
  let durdu=false,goster=0;
  const gosterilen=new Map(),kart=(y,x)=>{const g=gosterilen.get(y.k)||{y,L:[]};if(!g.L.some(a=>a.s===x.s))g.L.push(x);gosterilen.set(y.k,g);aday(y,x,$('#mkutu'),say)};
-  const yzd=document.createElement('button');yzd.textContent='Yapay zekâ ile kontrol et';$('#mkutu').before(yzd);
+  const yzd=document.createElement('button');yzd.textContent='Yapay zekâ ile kontrol et';yzd.style.marginBottom='8px';$('#mkutu').before(yzd);
   yzd.onclick=async()=>{const d=$('#mdurum');if(!gmn()){d.textContent='Gemini anahtarı bulunamadı.';return}const G=[...gosterilen.values()];if(!G.length){d.textContent='Önce aday ara ya da bekleyenleri aç.';return}yzd.disabled=true;let i=0;try{for(const g of G){d.textContent='Bakılıyor '+(++i)+'/'+G.length;await yzBak(g.y,g.L)}d.textContent='Kontrol bitti.'}catch(h){d.textContent='Yapay zekâ bakamadı: '+h.message}$('#mkutu').innerHTML='';for(const g of G)yzDiz(g.y,g.L,$('#mkutu'),say);yzd.disabled=false};
  $('#mb').onchange=()=>{$('#mkutu').innerHTML='';$('#ml').innerHTML='';$('#msay').textContent='';$('#mdaha').hidden=true;goster=0;say()};
  $('#mbek').onclick=()=>{const B=bekleyen();if(goster>=B.length)goster=0;$('#mkutu').innerHTML='';gosterilen.clear();B.slice(goster,goster+10).forEach(o=>o.L.slice(0,3).forEach(x=>kart(o.y,x)));$('#mdurum').textContent=B.length?'Gösterilen: '+(goster+1)+'-'+Math.min(goster+10,B.length)+' / '+B.length+'. Devamı için yine dokun.':'Bekleyen aday yok.';goster+=10};
@@ -193,7 +196,7 @@ function yer(y){const v=eski(y.yol?dosyaAdi(y):y.k).find(f=>!f.name.endsWith('.t
  bas(donus,`<h1>${e(y.ad)}</h1><div class="m">${y.canli?'Canlılar Atlası':KLIST.some(x=>x.ad===y.ad)?e(turu(y.ad)):'Biyolojik Yapılar › '+e(y.g||{Organel:'Organeller','Hücre':'Hücreler',Organ:'Organlar',Sistem:'Sistemler'}[turu(y.ad)]||'Dokular')} › ${e(y.ad)} › ${y.tur}</div>${y.yol?'<p class="m">Dikkat: sayfadaki etiket noktaları eski görsele göre ayarlı. Yeni görselde kayabilir, yayından sonra kontrol et.</p>':''}${simdi?`<div class="k"><img src="${e(simdi)}" alt="Şimdiki görsel">${v?`<div class="s"><button id="kal">${y.yol?'İlk görsele dön':'Kaldır'} (yedeklenir)</button></div>`:''}</div>`:''}<input id="q" value="${e(y.q)}" aria-label="Arama sözü"><div class="s"><button class="ana" id="bul">Aday bul</button><label class="b">Telefondan yükle<input id="d" type="file" accept="image/jpeg,image/png,image/webp" hidden></label></div>${elle(y.tur,y.q)}<div id="durum" class="m" role="status"></div><div id="kutu"></div>`);
  const say=t=>$('#durum').textContent=t;
  const hazirQ=y.canli?ingilizce(y.ad).then(n=>{const q=$('#q');if(q&&q.value===y.q)q.value=(n+' '+y.ek).trim()}).catch(()=>{}):Promise.resolve();
- let lim=6;const bulGetir=async()=>{say('Aranıyor…');$('#kutu').innerHTML='';try{const {L,not}=await yzAra(y,$('#q').value,lim);yzDiz(y,L,$('#kutu'));say(L.length?not:'Uygun lisanslı aday çıkmadı. Arama sözünü değiştir.');if(L.length>=lim){const d=document.createElement('button');d.textContent='Daha fazla aday';d.onclick=()=>{lim+=6;bulGetir()};$('#kutu').append(d)}}catch(h){say('Aranamadı: '+h.message)}};
+ let lim=6;const bulGetir=async()=>{say('Aranıyor…');$('#kutu').innerHTML='';try{const {L,not}=await yzAra(y,$('#q').value,lim);yzDiz(y,L,$('#kutu'));say(L.length?not:('Uygun lisanslı aday çıkmadı. Arama sözünü değiştir. '+not).trim());if(L.length>=lim){const d=document.createElement('button');d.textContent='Daha fazla aday';d.onclick=()=>{lim+=6;bulGetir()};$('#kutu').append(d)}}catch(h){say('Aranamadı: '+h.message)}};
  $('#bul').onclick=()=>{lim=6;bulGetir()};
  /* görseli olmayan çerçevede arama kendiliğinden başlar; yayın yine onayla */
   if(!simdi){const b=$('#bul');hazirQ.then(()=>{if(b.isConnected)b.click()})}
