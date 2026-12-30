@@ -117,7 +117,11 @@ function goster(){
   return{ad:s.ad,k,yol:f?'../gorseller/'+f:s.ad==='Çizim'&&eski?'../'+eski.yol:''}}).filter(s=>s.yol);/* boş çerçeve gösterilmez */
  const bas=s=>{$('#bilgi').querySelectorAll('button').forEach(b=>b.classList.remove('s'));[...$('#sek').children].forEach(b=>b.classList.toggle('s',b.textContent===s.ad));$('#kay').textContent='Kaynak bilgisi yok.';
   if(!s.yol){$('#cer').textContent='Bu görsel henüz eklenmedi.';return}
-  $('#cer').replaceChildren(el('img',{src:s.yol,alt:gorunen(n)+' · '+s.ad}));
+  const im=el('img',{src:s.yol,alt:gorunen(n)+' · '+s.ad});let den=0;
+  /* yeni yüklenen görsel yayına çıkana kadar beklenir */
+  im.onerror=()=>{if(!im.isConnected)return;if(++den>9){$('#cer').textContent='Görsel açılamadı. Sayfayı biraz sonra yenile.';return}
+   const y=el('p',{textContent:'Görsel yayına hazırlanıyor…'});im.hidden=true;$('#cer').append(y);setTimeout(()=>{y.remove();im.hidden=false;im.src=s.yol+'?t='+Date.now()},20000)};
+  $('#cer').replaceChildren(im);
   if(s.yol.startsWith('../gorseller/'))fetch('../gorseller/'+s.k+'.txt',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{if(t&&sec===n){$('#kay').textContent=t;$('#kay').style.whiteSpace='pre-wrap'}})};
  for(const s of L)el('button',{textContent:s.ad,className:s.yol?'':'bos',onclick:()=>bas(s)},$('#sek'));
  bilgi(n);
