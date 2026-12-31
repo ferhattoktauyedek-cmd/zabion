@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9609507
+Lisans: CC BY 4.0
+Üreten: Reactome: Protein localization
+Durum: otomatik yerleştirildi, henüz onaylanmadı
