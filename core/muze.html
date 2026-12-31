@@ -71,7 +71,9 @@ main{display:flex;flex-direction:column;padding:6px}
 #cer:has(>.kagit){padding:0;background:none}
 .yazi.kagit{height:100%;background:#dfcb9c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .24 0 0 0 0 .08 0 0 0 .28 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");color:#261d0f;border-radius:0;padding:22px 20px 28px 24px;font:17px/1.75 Georgia,'Times New Roman',serif;box-shadow:inset 0 0 42px rgba(110,72,20,.45),inset 12px 0 16px -10px rgba(70,45,10,.45)}
 .yazi.kagit h3{color:#261d0f;font-size:21px;border-bottom:1px solid #9c8450;padding-bottom:6px}
-.kagit .kv,.kagit a{color:#8e1b12!important}
+.kagit .kv{color:#8e1b12}
+.kagit .kyn{border-top:1px solid #9c8450;margin-top:18px;padding-top:8px;font-size:12px;line-height:1.5}
+.kagit .kyn a{display:block;margin-top:4px;color:#5c4a2a;overflow-wrap:anywhere}
 @media(max-width:800px){#cer:has(>.kagit){height:68vh}}
 </style></head><body>
 <header><img id="logo" src="../img/f934a9956999a57f.webp" alt="Zabion" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'ZABION'}))"><button id="arabtn" aria-label="Ara"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button></header>
@@ -164,7 +166,7 @@ function bilgi(n){
    for(const b of [...$('#sek').children,...$('#bilgi').querySelectorAll('button')])b.classList.remove('s');e.currentTarget.classList.add('s');
    const k=el('div',{className:'yazi kagit'});el('h3',{textContent:baslik},k);const p=el('p',{style:'white-space:pre-wrap'},k);
    g.join('\n').trim().split(/\*\*(.+?)\*\*/).forEach((t,i)=>{if(i%2)el('b',{textContent:t,className:'kv'},p);else p.append(t)});
-   el('b',{textContent:'Kaynaklar'},k);for(const u of v.kaynak||[])if(/^https?:/.test(u))el('a',{href:u,textContent:u,target:'_blank',rel:'noopener',style:'display:block;color:#34d399;overflow-wrap:anywhere'},k);
+   const s=el('div',{className:'kyn'},k);el('b',{textContent:'Kaynaklar'},s);for(const u of v.kaynak||[])if(/^https?:/.test(u))el('a',{href:u,textContent:u,target:'_blank',rel:'noopener'},s);
    $('#cer').replaceChildren(k);$('#kay').textContent=v.yontem||'';
    if(innerWidth<=800)$('#levha').scrollIntoView({behavior:'smooth'})}},$('#bilgi'))}
 }
