@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9925563
+Lisans: CC BY 4.0
+Üreten: Reactome: Developmental Lineage of Pancreatic Ductal Cells
+Durum: otomatik yerleştirildi, henüz onaylanmadı

@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9945266
+Lisans: CC BY 4.0
+Üreten: Reactome: Differentiation of T cells
+Durum: otomatik yerleştirildi, henüz onaylanmadı
