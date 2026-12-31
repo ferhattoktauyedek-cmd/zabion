@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 17:07:56 · güncellendi: core/muze.html · Anlatım metni eski kitap kâğıdında gösteriliyor, önemli kavramlar koyu kırmızı (telefonda denenmedi).
 - 31.12.2026 16:55:36 · güncellendi: core/muze.html · Anlatım metni eski kitap kâğıdında gösteriliyor, önemli kavramlar koyu kırmızı (telefonda denenmedi).
 - 31.12.2026 16:55:27 · güncellendi: core/core.html · Anlatım motoru önemli kavramları işaretliyor (telefonda denenmedi).
 - 31.12.2026 16:44:21 · güncellendi: index.html · 31.12.2026: core/core.html’e Anlatım motoru (arama, eksik listesi, otomatik yazım, elle sor, txt yükleme), core/muze.html’e metin ve kaynak gösterimi eklendi (telefonda denenmedi). İstek: bilimsel üslup, konuya göre bölüm, alt başlık ayrıntısına girmeme. Açık: otomatik yazım yalnız Vikipedi kullanıyor.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 02:58:17 · güncellendi: core/muze.html · Yan menü kaldırıldı, Core tarzı ağaç, eski logo ve arama eklendi, görsel sekmeleri köşeli levha çerçevesinin içine alındı (telefonda denenmedi).
 - 30.12.2026 02:48:16 · güncellendi: core/core.html · Yazar adları düzeltildi ve kısaltıldı, yabancı alfabeli şema eleme genişletildi, yol satırındaki yanlış Dokular yazısı düzeltildi (telefonda denenmedi).
 - 30.12.2026 02:48:08 · eklendi: core/muze.html · İlk sürüm (telefonda denenmedi).
-- 30.12.2026 02:37:00 · güncellendi: core/core.html · Yazar adları düzeltildi ve kısaltıldı, yabancı alfabeli şema eleme genişletildi, yol satırındaki yanlış Dokular yazısı düzeltildi (telefonda denenmedi).
