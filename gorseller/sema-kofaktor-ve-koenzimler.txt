@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-196783
+Lisans: CC BY 4.0
+Üreten: Reactome: Coenzyme A biosynthesis
+Durum: otomatik yerleştirildi, henüz onaylanmadı
