@@ -1816,5 +1816,241 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "EkolojiEkolojik niş": {
+  "baslik": "Ekolojik niş",
+  "baglanti": [
+   "Ekoloji",
+   "EkolojiEkolojik organizasyon",
+   "EkolojiBirey",
+   "EkolojiEkolojik tolerans",
+   "EkolojiHabitat",
+   "EkolojiPopülasyon",
+   "EkolojiKomünite",
+   "EkolojiTür zenginliği",
+   "EkolojiEkolojik süksesyon",
+   "EkolojiKilit taşı türler",
+   "EkolojiEkosistem",
+   "EkolojiBiyotik etmenler",
+   "EkolojiAbiyotik etmenler",
+   "EkolojiEkolojik ilişkiler",
+   "EkolojiAv-avcı ilişkisi",
+   "EkolojiRekabet",
+   "EkolojiSimbiyoz",
+   "EkolojiMutualizm",
+   "EkolojiKommensalizm",
+   "EkolojiParazitizm",
+   "EkolojiOtçulluk",
+   "EkolojiAmensalizm",
+   "EkolojiAllelopati",
+   "EkolojiBesin zincirleri",
+   "EkolojiBesin ağları",
+   "EkolojiÜreticiler",
+   "EkolojiTüketiciler",
+   "EkolojiAyrıştırıcılar",
+   "EkolojiEnerji akışı",
+   "EkolojiTrofik düzeyler",
+   "EkolojiEkolojik piramitler"
+  ],
+  "metin": "## Giriş ve Temel Kavramlar\nEkoloji biliminde **ekolojik niş** kavramı, bir türün ya da popülasyonun çevresiyle olan ilişkisini tanımlayan spesifik çevresel koşullar bütünü olarak ifade edilir. Tarihsel süreçte bu terim ilk kez 1910 yılında Roswell Hill Johnson tarafından ortaya atılmış, ancak ekolojik araştırmalar bağlamındaki ilk kavramsal çalışmalar 1917 yılında Joseph Grinnell tarafından gerçekleştirilmiştir. Grinnell yaklaşımına göre bir türün nişi, o türün yaşadığı **habitat** (canlının doğal olarak yaşayıp ürediği fiziksel ortam) ve bu ortama uyum sağlamasını mümkün kılan davranışsal adaptasyonlar tarafından belirlenir. Bu bağlamda niş, bir canlının fiziksel özelliklerinin ve davranışlarının içinde bulunduğu habitatla uyumlu bir şekilde bir araya gelmesiyle şekillenir. [1] [2]\n\n\n\nHabitat ve ekolojik niş kavramları sıklıkla birbiriyle karıştırılsa aralarında temel bir ayrım bulunmaktadır; habitat bir organizmanın adresini (yaşadığı yeri) ifade ederken, ekolojik niş ise o organizmanın o adresteki mesleğini, ekosistemdeki rolünü ve çevresiyle kurduğu ilişkiler ağını temsil eder. Örneğin, Charles Sutherland Elton 1927 yılında niş tanımını geliştirerek bu kavramın kapsamını, bir hayvanın biyotik çevresindeki yerini, besin kaynakları ve düşmanlarıyla olan ilişkilerini kapsayacak biçimde genişletmiştir. Eltonian yaklaşım, türlerin beslenme faaliyetlerini (beslenme alışkanlıklarını) temel alarak nişleri sınıflandırmış ve organizmaların ekosistemdeki işlevsel rollerine odaklanmıştır. [3] [4]\n\n\n\nEkim 1957'de G. Evelyn Hutchinson tarafından yapılan çalışmalarla niş kavramı çok boyutlu bir yapı kazanmış ve türlerin ekosistemde nasıl bir arada var olabildiğini açıklamaya çalışan modellerin temelini oluşturmuştur. Genel ekosistem işlevleri çerçevesinde ekolojik nişler; tür çeşitliliğini, türlerin bir arada yaşama dinamiklerini ve biyocoğrafi mekansal örüntüleri anlamada merkezi bir rol oynar. Bu kavram sayesinde ekosistemlerde hem **ekolojik eşdeğer** (farklı taksonomik gruplardan gelen ancak benzer habitatlarda benzer adaptasyonlar gösteren organizmalar, örneğin Amerikan ve Afrika çöllerindeki kaktüs ve euphorbia gibi bitkiler) hem de **boş niş** (bir türün ortadan kalkmasıyla veya çevresel bozulmalarla boş kalan ve diğer organizmalarca doldurulabilecek ekolojik alanlar) gibi olguların varlığı açıklanabilmektedir. [5] [6] [7]\n\n## Grinnell Yaklaşımı ve Abiyotik Faktörler\nJoseph Grinnell, 1917 yılında yürüttüğü California Thrasher kuş türüne dair saha çalışmalarında, ekolojik niş kavramını ilk defa yapılandırılmış bir araştırma programı içinde kullanmıştır. Bir **Grinnellian niche** (Grinnell nişi), temelde bir türün yaşamını sürdürdüğü spesifik habitatı ve bu yaşama eşlik eden davranışsal adaptasyonları ifade eder. Bu yaklaşımda organizmanın ekosistemdeki yeri, doğrudan onun coğrafi konumunu belirleyen çevresel koşullarla tanımlanır. Grinnellian niş yapıları, türlerin dağılımını ve bolluğunu açıklamak amacıyla çoğunlukla iklimsel bir perspektifle ele alınmıştır. [8]\n\n\nBu niş sınıfı, etkileşimsiz yani abiyotik değişkenler ve geniş ölçekli çevresel koşullar tarafından belirlenmektedir. Grinnell nişini tanımlayan temel abiyotik değişkenler arasında **ortalama sıcaklık** (coğrafi bir alandaki uzun vadeli ısı ortalaması), **yağış** (bölgeye düşen su miktarı), **güneş radyasyonu** (yüzeye ulaşan güneş enerjisi miktarı) ve arazi yönelimi olan **terrain aspect** (topoğrafyanın bakı açısı) yer alır. Bu değişkenler, mekansal ölçekler genelinde giderek daha erişilebilir hale gelmiş olup, türlerin coğrafi sınırlarını çizen dışsal çerçeveyi oluşturur. Eğer bu abiyotik faktörler bir türün fizyolojik tolerans eşiklerinin dışına çıkarsa, ilgili organizma o alanda hayatta kalıp üreyemez; bu da doğrudan türün dağılım alanının daralmasına yol açar. [9]\n\n\nGeniş mekânsal ölçeklerde, **coğrafi range** (bir türün yeryüzünde doğal olarak kapladığı coğrafi alan) ile abiyotik şablon arasındaki ilişki, nişin mekânsal yansımasını gösterir. Bir türün uygun çevresel koşullara sahip olduğu, dispersal yani yayılma veya kolonizasyon engelleriyle kısıtlanmadığı tüm alan onun **fundamental geographic range** (temel coğrafi alanı) olarak tanımlanır. Ancak organizmalar, abiyotik engeller veya topoğrafik sınırlar nedeniyle bu potansiyel alanın yalnızca bir kısmını işgal edebilirler. Bu durum, mekânsal ölçeklerde iklimsel ve fizyografik değişkenlerin türlerin yayılım sınırlarını doğrudan nasıl biçimlendirdiğini ortaya koyar. [10]\n\n\nGünümüzde, türlerin iklim değişikliğine vereceği tepkileri tahmin etmek, büyük ölçüde değişen çevresel koşulların tür dağılımları üzerine olan projeksiyonlarına dayanmaktadır. Hızla gerçekleşen ve benzeri görülmemiş **iklim değişikliği** (küresel iklim sisteminde insan ve doğal kaynaklı etkenlerle oluşan uzun süreli değişimler), tarihsel süreçte şekillenmiş olan bu ekosistem içi dağılım örüntülerini sekteye uğratmaktadır. Bu durum, orman sağlığı, biyolojik çeşitlilik ve ekosistem hizmetleri üzerinde kritik tehditler oluşturmaktadır. Mevcut çevresel bozulmalar aksarsa, yani sıcaklık ve yağış rejimleri türlerin fizyolojik toleranslarının ötesine hızla kayarsa, popülasyonlar yerel olarak yok olma riskiyle karşı karşıya kalır. [11]\n\n\nİklim değişikliğinin tür dağılımı üzerindeki olumsuz etkilerini öngörmek ve yönetmek amacıyla, **ecological niche models (ENMs)** veya diğer adıyla **species distribution models (SDMs)** (tür dağılım modelleri) adı verilen araçlar geliştirilmiştir. Bu ekolojik modeller, türlerin mevcut coğrafi konumsal verilerini iklim gibi çevresel değişkenlerle ilişkilendirerek, uygun habitatların gelecekte iklim değişikliğine bağlı olarak nasıl kayacağını tahmin eden öngörücü bir çerçeve sunar. Bu süreçte kullanılan **Climate Niche Models (CNMs)** (iklim nişi modelleri) ve **Bioclimate Envelope Models (BEMs)** (biyoklimatik zarf modelleri) gibi alt modeller, özellikle iklimsel değişkenlerin tür dağılımı üzerindeki etkilerine odaklanarak gelecekteki olası habitat kayıplarını veya genişlemelerini haritalandırır. [12]\n\n## Elton Yaklaşımı ve Biyotik Etkileşimler\nİngiliz ekolog Charles Sutherland Elton, 1927 yılında ekolojik nişi, bir hayvanın biyotik çevredeki yerini, besin kaynakları ve düşmanlarıyla olan ilişkilerini tanımlayan bir kavram olarak ortaya koymuştur. Bu yaklaşım, organizmaların yerel ölçekteki biyotik etkileşimlerine ve **consumer-resource dynamics** (tüketici-kaynak dinamikleri) süreçlerine odaklanır; çünkü Elton'a göre bir türün ekosistemdeki işlevi tamamen ne yediği ve kimler tarafından avlandığı ile belirlenir. Bu bağlamda Elton, nişleri organizmaların beslenme faaliyetlerine ve besin alışkanlıklarına göre sınıflandırmış, böylece ekosistem içindeki **trophic levels** (trofik düzeyler) yani besin basamaklarını niş tanımlamasının temel ekseni haline getirmiştir. [13]\n\nEltonian nişler, geniş coğrafi alanlarda ölçülmesi zor olduğu için genellikle belirli bireysel olguların ayrıntılı saha çalışmaları biçiminde incelenir. Bu yaklaşım, canlıların sadece pasif bir şekilde çevreye uyum sağlayan varlıklar olmadığını, aksine **impact niche** (**etki nişi**) adı verilen bir süreçle çevrelerini aktif olarak dönüştürdüklerini savunur. Çağdaş niş teorisinde etki nişi, bir tüketicinin hem kullandığı kaynaklar hem de ekosistemdeki diğer tüketiciler üzerindeki etkilerinin bileşimi olarak tanımlanır ve bu yönüyle Eltonçı niş tanımıyla birebir örtüşür. [14]\n\nBu teorik çerçevede organizmaların çevreleriyle olan etkileşimi iki yönlüdür: türler yalnızca iklimsel koşullara ve besin mevcudiyetine tepki vermekle kalmaz, aynı zamanda büyürken bu faktörlerin davranışını ve mevcudiyetini de değiştirirler. Bu durumu somutlaştıran en net örneklerden biri **beavers** (kunduzlar) tarafından inşa edilen barajlardır; kunduzlar hayatta kalmak ve üremek için belirli kaynaklara ihtiyaç duyar ancak aynı zamanda nehirdeki su akışını değiştiren barajlar inşa ederek çevrelerini dönüştürürler. Bu baraj inşası, akarsu havzasında yaşayan diğer tüm türlerin hem biyotik hem de abiyotik koşullarını doğrudan etkiler. [15]\n\nBu süreçteki neden-sonuç zinciri şu şekilde işler: kunduzun bireysel beslenme ve barınma gereksinimi (tetikleyici), su akışının yapay olarak engellenmesine ve su seviyesinin yükselmesine yol açar (adım adım değişim). Bu fiziksel değişim, su havzasındaki oksijen miktarını, tortu birikimini ve mikrohabitat çeşitliliğini değiştirerek hem su içi hem de karasal diğer türlerin yaşam alanlarını yeniden şekillendirir; çünkü suyun akış dinamiği bozulduğunda buradaki besin ağları ve avcı-av ilişkileri kökten etkilenir. Eğer bu tür ekosistem mühendisliği faaliyetleri aksarsa, yani kunduz popülasyonları ortadan kalkarsa, barajlar zamanla yıkılır, su akışı eski rejimine döner, sulak alanlar daralır ve bu habitatın dönüştürdüğü eşsiz biyotik topluluklar yerel olarak yok olma veya göç etme baskısıyla karşı karşıya kalır.\n\n## Hutchinson Çok Boyutlu Hiperhacim Modeli\nEkoloji disiplininde türlerin belirli bir yaşam ortamında neden bu kadar kalabalık ve çeşitli biçimde bir arada bulunabildiği sorusunu yanıtlamak amacıyla zoolog G. Evelyn Hutchinson 1957 yılında **Hutchinsonian niche** kavramını ortaya atmıştır. Bu modelin temelini, bir organizmanın veya popülasyonun sürdürülebilir bir şekilde varlığını devam ettirebilmesi için gerekli olan çevresel koşulların ve kaynakların oluşturduğu **n-dimensional hypervolume** (n-boyutlu hiperhacim) oluşturur. Bu çok boyutlu uzay içerisindeki \"hiperhacim\", organizmaların kullanımına açık olan ve bilfiil yararlandıkları ışık, besin maddeleri ve yapısal unsurlar gibi tüm kaynakların oluşturduğu çok boyutlu koordinat sistemini ifade eder; bu sistemde incelenen türlerin dışındaki diğer tüm türler doğrudan koordinat sisteminin bir parçası olarak kabul edilir. [16]\n\nBu kavramsal çerçevede, herhangi bir türün çevresel değişkenler ve bu değişkenlerin sınırları dahilinde var olabildiği alan, türün **fundamental niche** (temel niş) olarak tanımlanır ve bu alan bireyin diğer türlerden hiçbir müdahale veya baskı görmediği senaryoda hayatta kalabildiği ve üreyebildiği tüm abiyotik ile biyotik koşul aralığını kapsar. Çevresel faktörlerin ve kaynakların tetiklediği bu ideal durumda, tür, potansiyel olarak kullanabileceği tüm kaynak spektrumunu serbestçe kullanabilir; çünkü ortamda türler arası etkileşimleri kısıtlayacak başka bir organizma bulunmamaktadır. Eğer bu özgür durum ortadan kalkarsa, yani türler arasında kaynak paylaşımı veya doğrudan baskı başlarsa, organizmanın maruz kaldığı ekolojik sınırlar ve süreçler bütünüyle değişime uğrar. [17]\n\nTemel nişin aksine, doğadaki karmaşık biyotik etkileşimler ve özellikle **interspecific competition** (türler arası rekabet) baskısı, organizmaların teorik olarak var olabilecekleri alanlardan daha dar bir alana sıkışmasına yol açar. Diğer organizmalarla olan bu sürekli etkileşim zinciri, bireyin çoğunlukla en üst düzeyde adapte olduğu daraltılmış bir alanı işgal etmesini tetikler ve bu dar alan **realized niche** (gerçekleşmiş niş) adını alır. Bu süreç şu mekanizmayla işler: tür, temel nişindeki tüm kaynakları tüketebilecek kapasiteye sahipken, rakip türlerin varlığı ve oluşturduğu baskı nedeniyle kaynaklara erişimi kısıtlanır, bu da popülasyonun sadece rekabet edebildiği veya baskın tür dışındaki dar aralıklarda hayatta kalabildiği bir gerçekleşmiş nişe hapsolmasına neden olur. [18]\n\nHutchinson modelinin ekolojik analizlerde daha somut bir biçimde ölçülebilmesi için Robert MacArthur ve Richard Levins istatistiksel yöntemleri entegre ederek **resource-utilization niche** (kaynak kullanım nişi) yaklaşımını geliştirmişlerdir; bu yaklaşımda frekans dağılımlarını tanımlamak amacıyla histogramlar kullanılarak bir Hutchinson koordinatının fonksiyonu olarak ortaya çıkma sıklığı hesaplanmıştır. Örneğin, bir çan eğrisi şeklinde olan Gauss dağılımı, bir türün belirli bir boyuttaki avı tüketme sıklığını matematiksel olarak betimler ve böylece ortalama av boyutu gibi tek bir değer yerine çok daha ayrıntılı bir niş tanımı sağlar. Bu dağılımlar incelendiğinde, dar dağılımlara sahip türlerin uç noktalarında av için rekabet etmediği, ancak dağılım genişledikçe **niche overlap** (niş örtüşmesi) durumunun ortaya çıktığı ve bunun türler arasında doğrudan rekabeti tetikleyebileceği açıkça görülür. [19]\n\nAncak bu istatistiksel kaynak kullanım yaklaşımı bazı durumlarda yanıltıcı sonuçlar doğurabilir; çünkü örtüşme bölgesindeki kaynaklar **non-limiting** (sınırlandırıcı olmayan) nitelikte olabilir ve bu durum niş örtüşmesine rağmen ilgili kaynak için hiçbir rekabetin yaşanmamasına neden olur. Neden-sonuç zinciri açısından incelendiğinde, kaynakların bol olduğu bu tür senaryolarda nişlerin örtüşmesi tetikleyici bir unsur olsa bile, bireylerin kaynak tüketim baskısı hissetmemesi nedeniyle rekabet adımı gerçekleşmez ve popülasyonlar arası dışlama gözlenmez. Eğer bu ekolojik dengeler aksar, yani kaynaklar sınırlayıcı hale gelirse, niş örtüşmesinin yarattığı gizli gerilim açığa çıkar ve türler arasında ekolojik kısıtlamalar baş göstererek popülasyon dinamiklerini doğrudan yeniden şekillendirir. [20]\n\n## Rekabetçi Dışlama İlkesi ve Türlerin Birlikte Yaşamı\nEkolojik teoride türler arası ilişkilerin temelini oluşturan **Competitive Exclusion Principle** (rekabetçi dışlama ilkesi), aynı ekolojik rolü paylaşan organizmaların kaderini belirler. Bu ilkeye göre, özdeş nişlere sahip iki tür aynı ortamda rekabet ettiğinde, kaynakları daha etkin kullanan taraf diğerini kaçınılmaz olarak yerel yok oluşa sürükler. Neden-sonuç zinciri açısından incelendiğinde, bu durum ortak bir kaynağın sınırlayıcı olmasından tetiklenir; türler aynı çevresel gereksinimler için yarışırken üstün olan taraf avantaj sağlar, adım adım zayıf rakibin popülasyon büyüklüğünü düşürür ve nihayetinde o ortamdan silinmesine yol açar. Eğer bu ekolojik süreçler aksar, yani ortamda türlerin gereksinim duyduğu kaynaklar sınırlayıcı olmaktan çıkıp bollaşırsa, dışlama baskısı ortadan kalkar ve rekabet eden popülasyonlar bir süre daha aynı alanda varlığını sürdürmeye devam edebilir. [21]\n\n\nAynı ortamda benzer özelliklere sahip türlerin uzun süre barınabilmesi, nişlerin belirli düzeyde farklılaşmasına bağlıdır. Neden-sonuç zinciri çerçevesinde, geçmişte benzer nişleri paylaşan türler arasında yaşanan şiddetli rekabet, zayıf rekabetçilerin elenmesini tetikler; bu eleme süreci sonucunda geriye yalnızca niş örtüşmesi bulunmayan ve birlikte yaşayabilen en üstün rekabetçi türler kalır. Bu durum, bireylerin fizyolojisinde ani bir evrimsel değişiklik yaratmaz, doğrudan rekabetçi dışlama mekanizmasının bir ürünü olarak ortaya çıkar. Bu mekanizma aksar ve türler nişlerini ayırt edemezse, rekabet yeniden şiddetlenir ve nihai topluluktaki tür çeşitliliği hızla azalır. [22]\n\n\nRekabet baskısı, türler arasında sadece eleme yoluyla değil, aynı zamanda nesiller boyu süren evrimsel süreçlerle de sonuçlanabilir. Neden-sonuç zincirine göre, iki rakip türün aynı kaynakları hedeflemesi yüksek düzeyde bir rekabeti tetikler; bu durum, türlerin kaynak kullanım kalıplarında farklılaşma evrimleştirmesine neden olur ve böylece doğrudan rekabetten kaçınırlar. Bu evrimsel ayrışma tamamlandığında güncel rekabet ortadan kalkar veya minimum seviyeye iner. Eğer bu adaptif süreç aksar ve türler kaynak kullanım kalıplarını değiştiremezse, sürekli kılınan rekabet popülasyonların çöküşüne yol açar. [23]\n\n\nBirlikte yaşam dinamikleri her zaman klasik niş ayrışması kurallarına uymamakla birlikte istisnai durumlar da barındırır. Örneğin, aynı besini tüketen ve aynı habitatı paylaşan bazı kine türleri, aralarında hiçbir saldırganlık gözlenmeksizin bir arada yaşar. Neden-sonuç zinciri açısından, bu tür istisnai durumlarda besin ve habitat kaynaklarının sınırlayıcı olmaması ile birlikte yüksek oranlardaki avcılık ve parazitizm baskısı tetikleyici rol oynar; bu faktörlerin birleşimi, niş ayrışması kanıtı olmasa bile türlerin birlikte yaşamasına olanak tanır. Bu dengeler aksar ve kaynaklar sınırlayıcı hale gelirse, kine türleri arasında da rekabetçi dışlama kuralları devreye girer. [24]\n\n## Niş Genişliği, Spesyalizasyon ve Generalizasyon\nTürlerin kaynak kullanımı bakımından dar bir yelpazeye uyum sağlaması veya geniş bir esneklik göstermesi, ekosistemdeki işlevlerini ve hayatta kalma stratejilerini belirler. Kaynak tüketimi konusunda belirli bir gruba bağımlı olan popülasyonlar **spesyalist** (uzmanlaşmış) olarak adlandırılırken, çok çeşitli kaynakları kullanabilenler **generalist** (esnek) olarak tanımlanır. Bu durum, organizmaların çevresel değişimlere karşı gösterdiği toleransı ve ekolojik esneklik kapasitesini doğrudan şekillendirir. [25]\n\n\nEkosistemlerde türlerin sahip olduğu bu **niş genişliği** (çeşitli kaynakların veya habitatların bir tür tarafından kullanılma derecesi), ekosistemin genel kararlılığını ve tür çeşitliliğini korumasında kritik bir rol oynar. Kaynakların sınırlı olduğu durumlarda, aşırı uzmanlaşmış türler ani çevresel dalgalanmalardan veya besin kıtlığından doğrudan etkilenerek yok olma riskiyle karşı karşıya kalır. Buna karşın, esnek kaynak kullanımına sahip türler, bir besin kaynağı azaldığında veya tükendiğinde alternatif kaynaklara yönelerek popülasyon devamlılıklarını sağlarlar. [26]\n\n\nMatematiksel modeller ve kaynak-kullanım yaklaşımları, niş genişliğinin istatistiksel dağılımlarını çan eğrisi formunda analiz ederek türler arası rekabetin boyutlarını gözler önüne serer. Dar niş genişliğine sahip türlerin grafiksel dağılımlarında örtüşme minimum düzeyde olduğundan, uçlardaki kaynaklar için bireyler veya türler arası rekabet ortaya çıkmaz. Aksine, niş genişliği arttıkça **niş örtüşmesi** (farklı türler tarafından kaynak kullanımının çakışması) artar ve bu durum sistem genelinde rekabetin şiddetlenmesini tetikler. [27]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "The term was coined in 1910 by Roswell Hill Johnson, but the first conceptual work done in the context of ecology research was by Joseph Grinnell in 1917."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "The Grinnellian niche concept embodies the idea that the niche of a species is determined by the habitat in which it lives and its accompanying behavioral adaptations."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "The Eltonian niche differs from Grinnell's definition by emphasizing the role that a species plays in its biotic environment, its relationship to the ecosystem, and its use of resources."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "In 1927 Charles Sutherland Elton, a British ecologist, defined a niche as follows: \"The 'niche' of an animal means its place in the biotic environment, its relations to food and enemies."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "In 1957, G. Evelyn Hutchinson coined the Hutchinsonian niche as the set of environmental variables and their ranges over which a species can persist."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "An ecological equivalent to an organism is an organism from a different taxonomic group exhibiting similar adaptations in a similar habitat, an example being the different succulents found in American and African deserts…"
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "Once a niche is left vacant, other organisms can fill that position."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "A Grinnellian niche is determined by the habitat in which a species lives and its accompanying behavioral adaptations."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "Grinnellian niches can be defined by non-interactive (abiotic) variables and environmental conditions on broad scales."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "The geographic range of a species can be viewed as a spatial reflection of its niche, along with characteristics of the geographic template and the species that influence its potential to colonize."
+   },
+   {
+    "n": 11,
+    "ad": "Advancements in ecological niche models for forest adaptation to climate change: a comprehensive review.",
+    "u": "https://europepmc.org/article/PMC/PMC12227795",
+    "tur": "Kullanıldı",
+    "alinti": "However, current rapid and unprecedented climate change is disrupting these established distribution patterns, posing critical threats to biodiversity, forest health, productivity, and the provision of ecosystem services…"
+   },
+   {
+    "n": 12,
+    "ad": "Advancements in ecological niche models for forest adaptation to climate change: a comprehensive review.",
+    "u": "https://europepmc.org/article/PMC/PMC12227795",
+    "tur": "Kullanıldı",
+    "alinti": "ENMs are particularly valuable in the context of climate change, as they can integrate temporal climate change projections to forecast potential future habitats for species."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "In 1927 Charles Sutherland Elton, a British ecologist, defined a niche as follows: \"The 'niche' of an animal means its place in the biotic environment, its relations to food and enemies."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "Eltonian niches focus on biotic interactions and consumer–resource dynamics (biotic variables) on local scales."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "In an extreme example, beavers require certain resources in order to survive and reproduce, but also construct dams that alter water flow in the river where the beaver lives."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "The Hutchinsonian niche is an \"n-dimensional hypervolume\", where the dimensions are environmental conditions and resources, that define the requirements of an individual or a species to practice its way of life, more par…"
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "An organism free of interference from other species could use the full range of conditions (biotic and abiotic) and resources in which it could survive and reproduce which is called its fundamental niche."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "However, as a result of pressure from, and interactions with, other organisms (i.e. inter-specific competition) species are usually forced to occupy a niche that is narrower than this, and to which they are mostly highly…"
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "Statistics were introduced into the Hutchinson niche by Robert MacArthur and Richard Levins using the 'resource-utilization' niche employing histograms to describe the 'frequency of occurrence' as a function of a Hutchin…"
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "For instance, the resource in the overlap region can be non-limiting, in which case there is no competition for this resource despite niche overlap."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "The competitive exclusion principle states that if two species with identical niches (ecological roles) compete, then one will inevitably drive the other to extinction."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "However, through competitive exclusion, the less competitive species were eliminated, leaving only the species that were able to coexist (i.e. the most competitive species whose realized niches did not overlap)."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "Finally, niche differentiation can arise as an evolutionary effect of competition."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Kullanıldı",
+    "alinti": "Some competing species have been shown to coexist on the same resource with no observable evidence of niche differentiation and in \"violation\" of the competitive exclusion principle."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Yorumlandı",
+    "alinti": "Both paradigms agree that species are never \"universal\" in the sense that they occupy all possible niches; they are always specialized, although the degree of specialization varies."
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Yorumlandı",
+    "alinti": "led to the concepts of 'niche breadth' (the variety of resources or habitats used by a given species)"
+   },
+   {
+    "n": 27,
+    "ad": "Wikipedia: Ecological niche",
+    "u": "https://en.wikipedia.org/wiki/Ecological_niche",
+    "tur": "Yorumlandı",
+    "alinti": "where it is clear that for the narrower distributions (top) there is no competition for prey between the extreme left and extreme right species, while for the broader distribution (bottom), niche overlap indicates compet…"
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Ecological_niche",
+   "https://europepmc.org/article/PMC/PMC12227795"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
