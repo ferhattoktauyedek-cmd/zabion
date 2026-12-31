@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
+zb-degisiklik: Kalan çerçeve türlerine puanlama ve beş çerçeveye elle seçilmiş görsel eklendi (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -296,7 +296,28 @@ async function motorGorsel(){const muzede=window.zbMuzede;if(!muzede&&!token())r
    const SEMA=/diagram|schem[ae]|structure|labell?ed|anatomy|cross.?section|şema|yapısı|kesit/i,SEMA_DEGIL=/\b(graph|chart|plot|histogram|map|portrait|photo(graph)?|micrograph|phylogen\w*|tree|timeline)\b|harita|grafik|portre|fotoğraf|mikrograf|mikroskop|soy ağacı/i;
    const PUAN={'Şema':[SEMA,SEMA_DEGIL],'Anatomi':[/anatom|labell?ed|parts of|kısımlar/i,SEMA_DEGIL],'Kesit':[/cross.?section|longitudinal|sagittal|transverse|section of|kesit/i,SEMA_DEGIL],
      'Mikroskop':[/micrograph|microscopy|under (a|the) microscope|histolog|stain|magnif|mikrograf|mikroskop|boyama|büyütme/i,/\b(diagram|schem\w*|drawing|illustration|graph|chart|plot|map|tree|electron|SEM|TEM)\b|şema|çizim|elektron|grafik|harita|\.svg$/i],
-     'Elektron mikroskobu':[/electron (micro|image)|elektron mikro|\b(SEM|TEM)\b/i,/\b(diagram|schem\w*|drawing|illustration|graph|chart|plot|map|tree)\b|şema|çizim|grafik|harita|\.svg$/i]};
+     'Elektron mikroskobu':[/electron (micro|image)|elektron mikro|\b(SEM|TEM)\b/i,/\b(diagram|schem\w*|drawing|illustration|graph|chart|plot|map|tree)\b|şema|çizim|grafik|harita|\.svg$/i]
+     ,'Soy ağacı':[/phylogen|cladogram|tree of life|family tree|soy ağacı/i,/\b(portrait|map|photo)\b/i]
+     ,'Yaşam döngüsü':[/life.?cycle|yaşam döngüsü/i,/\b(map|portrait|tree)\b/i]
+     ,'Çoğalma döngüsü':[/replication|life.?cycle|infection cycle|lytic|çoğalma/i,/\b(map|tree|micrograph)\b/i]
+     ,'Döngü şeması':[/cycle|döngü/i,/\b(life.?cycle|map|tree)\b/i]
+     ,'Aşamalar':[/stages?|phases?|steps|aşama|evre/i,/\b(map|tree|portrait)\b/i]
+     ,'İşleyiş':[/mechanism|pathway|process|function|physiolog|işleyiş|mekanizma/i,/\b(map|tree|portrait)\b/i]
+     ,'Grafik':[/graph|chart|curve|plot|grafik/i,/\b(portrait|photograph)\b/i]
+     ,'Zaman çizelgesi':[/timeline|geologic|zaman/i,/\b(portrait)\b/i]
+     ,'Besin ağı':[/food.?(web|chain)|trophic|besin/i,/\b(portrait)\b/i]
+     ,'Tıbbi görüntü':[/x-?ray|\bMRI\b|ultrasound|radiograph|\bCT\b|röntgen/i,/\b(diagram|drawing|illustration)\b/i]
+     ,'Fosil':[/fossil|fosil/i,/\b(map|diagram|tree)\b/i]
+     ,'Yapı şeması':[/structure|diagram|schem|yapı/i,/\b(micrograph|photo|map|tree)\b/i]
+     ,'Moleküler yapı':[/structure|crystal|ribbon|molecul|yapı/i,/\b(micrograph|map|tree|portrait)\b/i]
+     ,'Vücuttaki yeri':[/location|position|human body|anatom|konum/i,/\b(micrograph|histolog|graph)\b/i]
+     ,'Karşılaştırmalı anatomi':[/homolog|comparative|analog|vestigial|karşılaştır/i,/\b(portrait|map)\b/i]
+     ,'Yakın çekim':[/close.?up|head|face|detail|yakın/i,/\b(diagram|skull|tree|chart)\b/i]
+     ,'Yaşam alanı':[/habitat|natural environment|in the wild|yaşam alanı/i,/\b(diagram|skull|tree|chart)\b/i]
+     ,'Habitat fotoğrafı':[/habitat|landscape|ecosystem|biome|manzara/i,/\b(diagram|skull|tree|chart)\b/i]
+     ,'Dağılım haritası':[/distribution|range|dağılım|yayılış/i,/\b(skull|tree|photo)\b/i]};
+   /* ELLE SEÇİLENLER: 'Konu|Çerçeve' için Commons dosyası; puanlamadan önce denenir */
+   const SECILEN={'Mitoz|Aşamalar':'Mitosis Stages.svg','Mayoz|Aşamalar':'MajorEventsInMeiosis.svg','Azot döngüsü|Döngü şeması':'Nitrogen Cycle.svg','Karbon döngüsü|Döngü şeması':'Carbon cycle-cute diagram.svg','Canlılar Atlası|Soy ağacı':'Phylogenetic tree.svg'};
    const semaAday=async(h,t,tur)=>{const[IYI,KOTU]=PUAN[tur];const r=await fetch('https://'+h+'/w/api.php?'+new URLSearchParams({action:'parse',format:'json',formatversion:2,origin:'*',redirects:1,prop:'text|properties',page:t}));if(!r.ok)throw Error('Wikipedia '+r.status);
     const p=(await r.json()).parse;if(!p||p.properties?.disambiguation!==undefined)return[];
     const kok=t.toLocaleLowerCase('en').replace(/\(.*?\)/g,'').split(/[^\p{L}\p{N}]+/u).filter(w=>w.length>2).map(w=>w.slice(0,Math.max(4,w.length-2))),konu=m=>{const a=m.toLocaleLowerCase('en');return kok.length>0&&kok.every(w=>a.includes(w))};
@@ -311,8 +332,8 @@ async function motorGorsel(){const muzede=window.zbMuzede;if(!muzede&&!token())r
      const puan=(ay?3:0)+(df?2:0)+(svg?1:0)+(konu(alt)?3:0)+(konu(f)?2:0)+(bilgi?2:L.length<3?1:0)-(KOTU.test(alt+' '+f)?5:0);
      if(puan>=4)L.push({f,puan})}
     return L.sort((a,b)=>b.puan-a.puan)};
-   const maddeIci=async(y,red)=>{const kural=KURALAD[y.tur];if(!kural)return null;const q=(yuva(y.ad,sekTur(y),'Kapak').q||'').replace(/\s+(electron micrograph|micrograph|histology)$/i,''),kullanilan=new Set(Object.values(oto()).map(o=>o.x.s));
-   for(const[h,t]of[['en.wikipedia.org',WIKI[y.ad]||q],['tr.wikipedia.org',y.ad]]){if(!t)continue;let F;if(PUAN[y.tur])F=(await semaAday(h,t,y.tur)).slice(0,8).map(a=>a.f);else{const p=await api(h,{titles:t,redirects:1,prop:'images|pageprops',imlimit:100});
+   const maddeIci=async(y,red)=>{const kural=KURALAD[y.tur],sec=SECILEN[y.ad+'|'+y.tur];if(!kural&&!PUAN[y.tur]&&!sec)return null;const q=(yuva(y.ad,sekTur(y),'Kapak').q||'').replace(/\s+(electron micrograph|micrograph|histology)$/i,''),kullanilan=new Set(Object.values(oto()).map(o=>o.x.s));
+   for(const[h,t]of[...(sec?[['',sec]]:[]),['en.wikipedia.org',WIKI[y.ad]||q],['tr.wikipedia.org',y.ad]]){if(!t)continue;let F;if(!h)F=[t];else if(PUAN[y.tur])F=(await semaAday(h,t,y.tur)).slice(0,8).map(a=>a.f);else{const p=await api(h,{titles:t,redirects:1,prop:'images|pageprops',imlimit:100});
     if(!p?.images||p.pageprops?.disambiguation!==undefined)continue;
     F=p.images.map(r=>r.title.replace(/^[^:]+:/,'')).filter(f=>kural.test(f)&&!/logo|icon|symbol|question|wiki|commons|ambox|oojs/i.test(f)).slice(0,6)}
      for(const f of F){
@@ -333,7 +354,7 @@ async function motorGorsel(){const muzede=window.zbMuzede;if(!muzede&&!token())r
        const x=await bulunan.get(y.k);if(x&&!goster(t,y,x))return}catch(h){bulunan.delete(y.k)}}};
     return}
    wd.onclick=async()=>{const yaz_=t=>{const d=$('#mdurum');if(d)d.textContent=t};if(!secili_.size){yaz_('Önce en az bir tür seç.');return}
-   mesgul(true);durdu=false;koy('core-otoacik',[]);const atla=new Set(al('core-wikiatla',[])),red=al('core-red',[]);let n=0,ust=0;
+   mesgul(true);durdu=false;koy('core-otoacik',[]);const atla=new Set(al('core-wikiatla2',[])),red=al('core-red',[]);let n=0,ust=0;
    try{await navigator.wakeLock.request('screen')}catch(h){}
    if(!acik)ol.onclick();
    const L=hepsi().filter(y=>secili_.has(y.tur)&&!y.yol&&!dolu(y)&&(/^(Şema|Anatomi|Kesit)$/.test(y.tur)||!atla.has(y.k)));
@@ -344,7 +365,7 @@ async function motorGorsel(){const muzede=window.zbMuzede;if(!muzede&&!token())r
      if(!x)atla.add(y.k);
      else{const g=await fetch(x.u);if(!g.ok)throw Error('Görsel indirilemedi ('+g.status+')');const b=await g.blob();
       if(!/jpeg|png|webp/.test(b.type))atla.add(y.k);else{await yaz(y,b,yazi(x)+not_);const o=oto();o[y.k]={y,x};otoKoy(o);n++;$('#mkutu').querySelector(':scope>p')?.remove();say2();turCiz()}}
-     ust=0;koy('core-wikiatla',[...atla].slice(-4000))}
+     ust=0;koy('core-wikiatla2',[...atla].slice(-4000))}
     catch(h){if(++ust<3){i--;await new Promise(o=>setTimeout(o,5000))}else{ust=0;const son=Date.now()+20*60000;yaz_(h.message+' · 20 dakika sonra sürecek.');while(Date.now()<son&&!durdu&&$('#mkutu'))await new Promise(o=>setTimeout(o,1000))}}}
    mesgul(false);say();yaz_(n+' görsel yerleştirildi.'+(durdu?' Durduruldu.':''))};
   od.onclick=async()=>{if(od.disabled)return;mesgul(true);goster_(PY);durdu=false;koy('core-otoacik',[1]);try{await navigator.wakeLock.request('screen')}catch(h){}
