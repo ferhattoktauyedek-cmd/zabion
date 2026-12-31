@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9845576
+Lisans: CC BY 4.0
+Üreten: Reactome: Glycosphingolipid transport
+Durum: otomatik yerleştirildi, henüz onaylanmadı
