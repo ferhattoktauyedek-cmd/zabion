@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Anlatım motoru öğretici yazıyor ve GitHub robotuyla site kapalıyken de çalışıyor (denenmedi).
+zb-degisiklik: Anlatım robotu site kapalıyken sürekli yazıyor, sıradaki konuya kendisi geçiyor; Yayınlananlar listesi eklendi (denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -66,34 +66,50 @@ const [sahip,depo]=process.env.GITHUB_REPOSITORY.split('/');
 </script><script type="text/plain" id="am-robot-js">
 // Anlatım robotu: Core'un Anlatım motorunu GitHub'da çalıştırır
 const {chromium}=require('playwright');
-const [sahip,depo]=process.env.GITHUB_REPOSITORY.split('/');
+const repo=process.env.GITHUB_REPOSITORY,[sahip,depo]=repo.split('/');
+const git=(yol,govde)=>fetch(`https://api.github.com/repos/${repo}/${yol}`,{method:'POST',headers:{Authorization:'Bearer '+process.env.GITHUB_TOKEN,Accept:'application/vnd.github+json'},body:govde&&JSON.stringify(govde)});
 (async()=>{
  if(!process.env.GEMINI_KEY)throw Error('GEMINI_KEY gizli anahtarı yok');
  const b=await chromium.launch(),p=await b.newPage();
- await p.addInitScript(([t,g,q])=>{localStorage.setItem('ght',t);localStorage.setItem('gmn',g);localStorage.setItem('zb-groq',q);window.zbMuzede=true},[process.env.GITHUB_TOKEN,process.env.GEMINI_KEY,process.env.GROQ_KEY||'']);
+ p.on('dialog',d=>d.dismiss());
+ await p.addInitScript(([t,g])=>{localStorage.setItem('ght',t);localStorage.setItem('gmn',g);window.zbMuzede=true},[process.env.GITHUB_TOKEN,process.env.GEMINI_KEY]);
  await p.goto(`https://${sahip}.github.io/${depo}/core/core.html`);
- const ids=await p.evaluate(async()=>{
-  await anlatimMotoru();
-  if(!(await rOku('ayar/anlatim-robot.json',{})).v.calis)return[];
-  const atla=new Set((await rOku('ayar/anlatim-durum.json',{})).v.bos||[]);
-  return amHepsi().filter(n=>{const v=bilgi[n.id];return !atla.has(n.id)&&(!v||v.onay===false&&!v.surum&&String(v.yontem).startsWith('otomatik'))}).map(n=>n.id)});
- const son=Date.now()+40*60000;let hata=0,yazilan=0;
- for(const id of ids){
-  if(Date.now()>son||hata>=3)break;
-  try{
-   const r=await p.evaluate(async id=>{
-    if(!(await rOku('ayar/anlatim-robot.json',{})).v.calis)return'dur';
-    const n=amHepsi().find(x=>x.id===id),ok=await amYaz(n),d=await rOku('ayar/anlatim-durum.json',{}),bos=d.v.bos||[];
-    if(!ok)bos.push(id);
-    await rYaz('ayar/anlatim-durum.json',{bos,son:Date.now(),konu:ok?amAd(n):d.v.konu},d.sha);
-    return ok?'yazildi':'kaynak yok'},id);
-   console.log(id,r);if(r==='dur')break;if(r==='yazildi')yazilan++;hata=0;
-  }catch(h){hata++;console.log(id,h.message)}
-  await p.waitForTimeout(6000);
+ await p.evaluate(()=>anlatimMotoru());
+ const son=Date.now()+300*60000;let hata=0,yapi=0,calis=true;
+ while(Date.now()<son&&hata<3){
+  const r=await p.evaluate(async()=>{
+   const a=(await rOku('ayar/anlatim-robot.json',{})).v;if(!a.calis)return'dur';
+   await bilgiOku();
+   const d=await rOku('ayar/anlatim-durum.json',{});let bos=d.v.bos||[];
+   const eksik=amHepsi().filter(n=>{const v=bilgi[n.id];return !v||!(v.surum>=3)&&String(v.yontem).startsWith('otomatik')});
+   if(!eksik.length)return'bitti';
+   let L=eksik.filter(n=>!bos.includes(n.id));
+   if(!L.length){bos=[];L=eksik}
+   /* önce sıraya alınanlar, sonra öteki bütün konular */
+   const o=a.oncelik||[],n=o.map(id=>L.find(x=>x.id===id)).find(Boolean)||L[0],anahtar='zb-yarim-'+n.id;
+   const y=await rOku('ayar/anlatim-yarim.json',{});if(y.v[n.id])localStorage.setItem(anahtar,y.v[n.id]);
+   let ok=false,sorun='';
+   try{ok=await amYaz(n)}catch(h){sorun=h.message}
+   /* yarım kalan bölümler depoda saklanır, sonraki çalışma oradan sürer */
+   const z=await rOku('ayar/anlatim-yarim.json',{}),par=localStorage.getItem(anahtar);
+   if(par)z.v[n.id]=par;else delete z.v[n.id];
+   await rYaz('ayar/anlatim-yarim.json',z.v,z.sha);
+   if(sorun)return'hata: '+sorun;
+   if(!ok)bos.push(n.id);
+   const e=await rOku('ayar/anlatim-durum.json',{});
+   await rYaz('ayar/anlatim-durum.json',{bos,son:Date.now(),konu:ok?amAd(n):e.v.konu},e.sha);
+   return ok?'yazildi':'kaynak yok'}).catch(h=>'hata: '+h.message);
+  console.log(r);
+  if(r==='dur'||r==='bitti'){calis=false;break}
+  if(/kullanım sınırı/.test(r)){calis=false;break} /* sınır dolu: saatlik zamanlama sürdürür */
+  if(r.startsWith('hata'))hata++;else hata=0;
+  if(r==='yazildi'&&Date.now()-yapi>15*60000){await git('pages/builds');yapi=Date.now()}
+  await p.waitForTimeout(r.startsWith('hata')?60000:6000);
  }
- console.log('yazilan',yazilan,'sirada',ids.length);
+ await git('pages/builds');
+ /* süre dolduysa kendini yeniden başlatır */
+ if(calis&&hata<3){const r=await git('actions/workflows/anlatim-robot.yml/dispatches',{ref:process.env.GITHUB_REF_NAME});console.log('devam',r.status)}
  await b.close();
- if(hata>=3)process.exit(1);
 })().catch(h=>{console.error(h.message);process.exit(1)});
 </script><script type="text/plain" id="am-robot-yml">
 name: Anlatim robotu
@@ -101,12 +117,12 @@ on:
   schedule: [{cron: '43 * * * *'}]
   push: {paths: ['ayar/anlatim-robot.json']}
   workflow_dispatch:
-permissions: {contents: write, pages: write}
+permissions: {contents: write, pages: write, actions: write}
 concurrency: {group: anlatim-robot}
 jobs:
   yaz:
     runs-on: ubuntu-24.04
-    timeout-minutes: 65
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -117,10 +133,6 @@ jobs:
           GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}'
           GEMINI_KEY: '${{ secrets.GEMINI_KEY }}'
           GROQ_KEY: '${{ secrets.GROQ_KEY }}'
-      - name: Siteyi yenile
-        if: always()
-        run: |
-          curl -sf -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" https://api.github.com/repos/${{ github.repository }}/pages/builds
 </script><script type="text/plain" id="robot-yml">
 name: Gorsel robotu
 on:
@@ -1071,7 +1083,7 @@ const amKural=n=>`Konu: ${amAd(n)}
 Konunun yeri: ${amYol(n)}
 Amaç bilgi vermek değil, konuyu hiç bilmeyen birine ÖĞRETMEK: iyi bir üniversite ders kitabı gibi yaz. Önce büyük resmi ve çözülen sorunu ver, sonra basitten karmaşığa ilerle. Her süreçte neden-sonuç zincirini kur: ne tetikler, adım adım ne olur, neden öyle olur, aksarsa ne olur. Yalnız ad sayıp geçme; adı geçen her yapı ve molekülün görevini açıkla. Zor noktaları somut örnek veya benzetmeyle pekiştir, benzetmenin sınırını belirt.
 Dil Türkçe, üslup bilimsel: nesnel, kesin, açık. Süs, hikâye, okura sesleniş yok. Terim ilk geçtiğinde tanımlanır. Önemli kavramları ilk geçtikleri yerde **kavram** biçiminde işaretle; her paragrafta en çok 3 tane, bölüm başlıklarında işaret olmasın. Kesin olmayan bilgi kesin gibi yazılmaz. Kaynaktan cümle kopyalanmaz.
-Konu yüzeysel geçilmez, kendi düzeyinde eksiksiz anlatılır. Bölümleri konuya göre sen belirle; her bölüm "## Bölüm adı" satırıyla başlar.
+Konu yüzeysel geçilmez, kendi düzeyinde eksiksiz anlatılır. Bölümleri konuya göre sen belirle; her bölüm, iki diyez işareti, boşluk ve bölümün kendi adından oluşan bir satırla başlar (örnek: "## Zar yapısı"). Paragraflar genelde 3-5 cümle olsun, aralarında boş satır bulunsun.
 ${n.alt.length?'Şu alt başlıkların ayrıntısına girme, her birini yalnız bir cümleyle tanıt: '+n.alt.map(amAd).join(', ')+'.':'Alt başlığı yok, ayrıntıya in: yapısını, işleyişini, içinde geçen tepkime ve döngüleri (varsa adım adım) anlat; temel hiçbir süreci atlama.'}`;
 const amPrompt=n=>`${amKural(n)}
 Güvenilir kaynaklara dayan (ders kitabı, NCBI Bookshelf, OpenStax, Vikipedi, üniversite siteleri); uydurma bilgi ve bağlantı verme.
@@ -1087,44 +1099,76 @@ async function amWiki(dil,q,ll='en'){const u=`https://${dil}.wikipedia.org/w/api
  const p=Object.values((await(await fetch(u)).json()).query?.pages||{})[0];return p&&p.extract?{u:p.fullurl,m:p.extract.slice(0,120000),en:p.langlinks?.[0]?.['*']}:null}
 async function amVikikitap(q){try{const u=`https://en.wikibooks.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&gsrsearch=${encodeURIComponent(q)}&prop=extracts|info&explaintext=1&inprop=url`;
  const p=Object.values((await(await fetch(u)).json()).query?.pages||{})[0];return p&&p.extract?{u:p.fullurl,m:p.extract.slice(0,40000)}:null}catch(h){return null}}
-async function amMakale(q){try{const u=`https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=3&query=${encodeURIComponent(`TITLE:"${q}" AND PUB_TYPE:"review" AND OPEN_ACCESS:y`)}`;
- return((await(await fetch(u)).json()).resultList?.result||[]).filter(r=>r.abstractText).map(r=>({u:`https://europepmc.org/article/${r.source}/${r.id}`,m:r.title+'\n'+r.abstractText}))}catch(h){return[]}}
-async function amGemini(t){let d='';for(const m of['gemini-flash-latest','gemini-flash-lite-latest']){const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+m+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':gmn()},body:JSON.stringify({contents:[{parts:[{text:t}]}]})});
- if(r.ok)return(await r.json()).candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('')||'';d=r.status}throw Error(d===429?'Gemini kullanım sınırı doldu':'Gemini hatası '+d)}
-async function amSabirli(t){for(let i=0;;i++){try{return await amGemini(t)}catch(h){if(i>4||!/sınırı|hatası 50[0-9]/.test(h.message))throw h;const d=$('#durum');if(d)d.textContent='Gemini yoğun ya da sınırda: 60 sn bekleniyor';await new Promise(o=>setTimeout(o,60000))}}}
-async function amKaydet(liste){await bilgiOku();for(const[id,v]of liste)bilgi[id]={...v,tarih:new Date().toISOString().slice(0,10)};
- await put('ayar/bilgi.json',await b64(new Blob([JSON.stringify(bilgi,null,1)])),bilgiSha);await bilgiOku()}
-async function amYaz(n){const ad=(await amGemini(`Biyoloji sitesindeki konu yolu: ${amYol(n)}\nSon konuyu anlatan İngilizce Vikipedi maddesinin adını yaz. Yalnız adı yaz.`)).replace(/["*`\n]/g,'').trim()||n.ad;
- const en=await amWiki('en',ad,'tr');const tr=await amWiki('tr',en?.en||amAd(n));const q=ad;const K=[tr,en,await amVikikitap(q),...await amMakale(q)].filter(Boolean);
+const amTemiz=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const amBol=(k)=>{const P=[];let t='';for(const s of k.m.split(/\n+/)){if(t&&t.length+s.length>1200){P.push({k,m:t});t=''}t+=(t?'\n':'')+s}if(t)P.push({k,m:t});return P.flatMap(p=>(p.m.match(/[\s\S]{1,2400}/g)||[]).map(m=>({k,m})))};
+const amXml=x=>new DOMParser().parseFromString(x,'text/xml');
+/* açık erişimli derlemelerin tam metni */
+async function amMakale(q,adet=3){try{const u=`https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=lite&pageSize=${adet}&query=${encodeURIComponent(q+' AND PUB_TYPE:"review" AND OPEN_ACCESS:y AND IN_EPMC:y')}`;
+ const L=(await(await fetch(u)).json()).resultList?.result||[],K=[];
+ for(const r of L.filter(r=>r.pmcid)){try{const y=await fetch(`https://www.ebi.ac.uk/europepmc/webservices/rest/${r.pmcid}/fullTextXML`);if(!y.ok)continue;
+   const m=[...amXml(await y.text()).querySelectorAll('body p')].map(p=>p.textContent.replace(/\s+/g,' ')).join('\n').slice(0,60000);
+   if(m)K.push({u:'https://europepmc.org/article/PMC/'+r.pmcid,ad:r.title,m})}catch(h){}}
+ return K}catch(h){return[]}}
+/* OpenStax Biology 2e: kitabın açık GitHub deposu; bölüm adları bir kez toplanıp saklanır */
+const OS='https://raw.githubusercontent.com/openstax/osbooks-biology-bundle/main/';
+let amOsListe;
+async function amOsIndeks(){if(amOsListe)return amOsListe;const a=await rOku('ayar/openstax.json',null);if(a.v)return amOsListe=a.v;
+ const r=await fetch(OS+'collections/biology-2e.collection.xml');if(!r.ok)throw Error('OpenStax listesi alınamadı');
+ const ids=[...(await r.text()).matchAll(/document="(m\d+)"/g)].map(x=>x[1]),L=[];
+ for(let i=0;i<ids.length;i+=12)L.push(...await Promise.all(ids.slice(i,i+12).map(async id=>{const y=await fetch(OS+'modules/'+id+'/index.cnxml');return{id,ad:y.ok?(((await y.text()).match(/<(?:md:)?title>([^<]+)</)||[])[1]||''):''}})));
+ if(!L.some(x=>x.ad))throw Error('OpenStax bölümleri okunamadı');await rYaz('ayar/openstax.json',L);return amOsListe=L}
+async function amOpenStax(q){try{const W=amTemiz(q).split(' ').filter(w=>w.length>3).map(w=>w.replace(/(ia|ion|es|s)$/,''));
+ const S=(await amOsIndeks()).map(x=>({...x,p:W.filter(w=>amTemiz(x.ad).includes(w)).length})).filter(x=>x.p).sort((a,b)=>b.p-a.p).slice(0,3),K=[];
+ for(const x of S){const y=await fetch(OS+'modules/'+x.id+'/index.cnxml');if(!y.ok)continue;
+  const m=[...amXml(await y.text()).getElementsByTagName('para')].map(p=>p.textContent.replace(/\s+/g,' ')).join('\n');
+  if(m)K.push({u:'https://openstax.org/details/books/biology-2e',ad:'OpenStax Biology 2e: '+x.ad+' (CC BY-NC-SA 4.0)',m})}
+ return K}catch(h){console.log('OpenStax',h.message);return[]}}
+/* kendi ders notların: yalnız bu cihazda durur */
+const amNot=id=>localStorage.getItem('zb-not-'+id)||'';
+async function amGemini(t){let d=0;for(const m of['gemini-flash-latest','gemini-flash-lite-latest']){const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+m+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':gmn()},body:JSON.stringify({contents:[{parts:[{text:t}]}]})});
+ if(r.ok){const y=(await r.json()).candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('')||'';if(y.trim())return y;d='boş cevap';continue}d=r.status}
+ throw Error(d===429?'Gemini kullanım sınırı doldu':'Gemini hatası '+d)}
+/* sınıra takılınca kendisi bekleyip yeniden dener; robotta 6 denemeden sonra sonraki saate bırakır */
+async function amSabirli(t){for(let i=0;;i++){try{return await amGemini(t)}catch(h){
+  if(!/sınırı|hatası (50\d|boş)|fetch|network|load failed/i.test(h.message)||window.zbMuzede&&i>=5)throw h;
+  const dk=[1,1,2,5,10,15][Math.min(i,5)],d=$('#durum');
+  for(let s=dk*60;s>0;s-=5){if(d)d.textContent=`${h.message}. ${s} sn sonra kendisi yeniden deneyecek (sayfa açık kalsın).`;await new Promise(o=>setTimeout(o,5000))}}}}
+async function amKaydet(liste){for(let i=0;;i++){await bilgiOku();for(const[id,v]of liste)bilgi[id]={...v,onay:true,tarih:new Date().toISOString().slice(0,10)};
+ try{await put('ayar/bilgi.json',await b64(new Blob([JSON.stringify(bilgi,null,1)])),bilgiSha);break}catch(h){if(i>4||!/409|422/.test(h.message))throw h;await new Promise(o=>setTimeout(o,3000))}}
+ await bilgiOku()}
+const amBicim=`Paragraf tek fikri anlatır, genelde 3-5 cümledir; bölünemeyen bir mekanizma uzayabilir. Paragraflar arasında boş satır bırak. Uzun bölümde "### " ile küçük ara başlık aç. Adım adım süreçleri "1. " biçiminde numaralı listeyle yaz.`;
+async function amYaz(n){const durum=t=>{const d=$('#durum');if(d)d.textContent=amAd(n)+': '+t};
+ const ad=(await amSabirli(`Biyoloji sitesindeki konu yolu: ${amYol(n)}\nSon konuyu anlatan İngilizce Vikipedi maddesinin adını yaz. Yalnız adı yaz.`)).replace(/["*`\n]/g,'').trim()||n.ad;
+ durum('kaynaklar toplanıyor');
+ const en=await amWiki('en',ad,'tr'),tr=await amWiki('tr',en?.en||amAd(n)),vk=await amVikikitap(ad);
+ const K=[];if(amNot(n.id))K.push({u:'',ad:'Ders notu (site sahibi)',m:amNot(n.id)});
+ if(tr)K.push({...tr,ad:'Vikipedi (Türkçe): '+(en?.en||amAd(n))});if(en)K.push({...en,ad:'Wikipedia: '+ad});if(vk)K.push({...vk,ad:'Vikikitap (İngilizce): '+ad});
+ K.push(...await amOpenStax(ad),...await amMakale(`TITLE:"${ad}"`));
  if(!K.length)return false;
- const kay=K.map((k,i)=>'KAYNAK '+(i+1)+' '+k.u+'\n'+k.m).join('\n\n'),durum=t=>{const d=$('#durum');if(d)d.textContent=amAd(n)+': '+t};
- durum('bölüm planı çıkarılıyor');
- const plan=(await amSabirli(`${amKural(n)}\nŞimdi metni YAZMA, yalnız ayrıntılı bölüm planı çıkar. Kaynaklardaki bütün ana konuları kapsa (tanım, yapı, işleyiş, aşamalar, düzenlenme, çeşitler, önemi gibi; konuya uymayanı alma). Her satır bir bölüm, biçim: BOLUM: ad | o bölümde anlatılacak noktaların tümü. Kaynaklar konuyla ilgili değilse yalnız KONU_YOK yaz.\n\n${kay}`)).replace(/\*\*/g,'');
- const bolumler=plan.split('\n').filter(x=>x.trim().startsWith('BOLUM:')).map(x=>x.trim().slice(6).trim());
- if(plan.includes('KONU_YOK')||!bolumler.length)return false;
- const parcalar=[],kullanilan=new Set();
- for(let i=0;i<bolumler.length;i++){durum(`bölüm ${i+1} / ${bolumler.length} yazılıyor`);
-  const y=await amSabirli(`${amKural(n)}\nBu metnin tüm planı:\n${bolumler.join('\n')}\n\nŞimdi YALNIZ şu bölümü yaz:\n${bolumler[i]}\nBir önceki bölümün sonu (tekrar etme, akışı buradan sürdür):\n${(parcalar[i-1]||'').replace(/\**DAYANAK:.*/g,'').trim().slice(-1500)}\nÖzet geçme. Listelenen her noktayı ayrı ayrı açıkla: ne olduğu, nerede ve nasıl gerçekleştiği, neden önemli olduğu; kaynakta varsa molekül adları, sayılar, örnekler. Bölümü kaynak elverdiği ölçüde derinlemesine, gereken uzunlukta anlat; bölümün sonunda "Özetle:" ile başlayan 2-3 cümlede ana fikri topla; tekrarla ve boş cümleyle uzatma. Diğer bölümlerin konusunu yineleme.\nYalnız aşağıdaki kaynaklardaki bilgiyi kullan. Kaynak listesi ekleme. Her bölümün sonuna "DAYANAK:" ile başlayan tek paragraf koy: o bölümü destekleyen kaynak cümlelerinden en önemlilerini aynen yaz (en çok 8 cümle), paragrafı boş satırsız tut.\nEn son satıra yalnız bilgi aldığın kaynakların numaralarını yaz, biçim: KULLANILAN: 1,2\n\n${kay}`);
-  for(const s of((y.match(/KULLANILAN:(.*)/)||[])[1]||'').match(/\d+/g)||[])kullanilan.add(+s);
-  parcalar.push(y.replace(/\**KULLANILAN:.*/g,'').trim())}
- const c=parcalar.join('\n\n');
- if(!c.includes('## '))return false;const S=K.filter((k,i)=>kullanilan.has(i+1));
- const ham=c,temiz=ham.replace(/^\**DAYANAK:.*(\n(?!\s*\n|##).*)*/gm,'').replace(/\n{3,}/g,'\n\n').trim();
-  const notlar=await amDenet(n,ham);
-  await amKaydet([[n.id,{baslik:amAd(n),metin:temiz,onay:false,denetim:notlar,kaynak:(S.length?S:K.slice(0,2)).map(k=>k.u),yontem:'otomatik, onaylanmadı',surum:2}]]);return true}
-async function amGroq(t){const k=(localStorage.getItem('zb-groq')||'').replace(/"/g,'').trim();if(!k)throw Error('Groq anahtarı yok');
- for(let i=0;;i++){const r=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+k},body:JSON.stringify({model:'openai/gpt-oss-120b',messages:[{role:'user',content:t}]})});
-  if(r.ok)return(await r.json()).choices?.[0]?.message?.content?.trim()||'';
-  if(r.status!==429||i>1)throw Error('Groq hatası '+r.status);await new Promise(o=>setTimeout(o,1000*Math.min(+r.headers.get('retry-after')||30,60)))}}
-async function amDenet(n,ham){const B=ham.split(/^(?=## )/m).filter(b=>b.startsWith('## ')),N=[];
- try{for(const b of B){const ad=b.split('\n')[0].slice(3),s=$('#durum');if(s)s.textContent='Groq denetliyor: '+ad;
-   const c=await amGroq(`Konu: ${amAd(n)}. Aşağıda Türkçe bir bölüm ve DAYANAK adıyla kaynak cümleleri var. Bölümde dayanakla desteklenmeyen, çelişen ya da biyolojik olarak yanlış cümle varsa her birini tek satırda Türkçe nedeniyle yaz. Yoksa yalnız TAMAM yaz.\n\n${b.split(/^\**DAYANAK:/m).map((p,i)=>(i?'DAYANAK: ':'')+p.slice(0,8000)).join('\n')}`);
-   if(!/^TAMAM\.?$/i.test(c))N.push(ad+': '+c)}
-  const e_=await amGroq(`Biyoloji konusu: ${amAd(n)}. Metindeki bölümler ve paragraf başları:\n${ham.replace(/^\**DAYANAK:.*$/gm,'').split('\n').filter(x=>x.trim()).map(x=>x.slice(0,150)).join('\n').slice(0,12000)}\nBu konu için temel olup hiç anlatılmamış başlıklar varsa Türkçe, virgülle yaz. Yoksa yalnız TAMAM yaz.`);
-  if(!/^TAMAM\.?$/i.test(e_))N.push('Eksik olabilir: '+e_)}
- catch(h){N.push('Groq denetimi tamamlanamadı: '+h.message)}return N}
-async function amOnay(id){await bilgiOku();if(!bilgi[id])return;bilgi[id].onay=true;await put('ayar/bilgi.json',await b64(new Blob([JSON.stringify(bilgi,null,1)])),bilgiSha);await bilgiOku()}
-let amCalisiyor=false;
+ const P=K.flatMap(amBol),anahtar='zb-yarim-'+n.id;let S={};try{S=JSON.parse(localStorage.getItem(anahtar))||{}}catch(h){}
+ if(!S.plan){durum('bölüm planı çıkarılıyor');
+  const ozet=K.map(k=>k.ad+'\n'+k.m.slice(0,6000)).join('\n\n').slice(0,45000);
+  const plan=(await amSabirli(`${amKural(n)}\nŞimdi metni YAZMA, yalnız ayrıntılı bölüm planı çıkar; bütün ana konuları kapsa. Her satır bir bölüm, biçim: BOLUM: Türkçe bölüm adı | anlatılacak noktalar | 3-6 İngilizce anahtar kelime. Kaynaklar konuyla ilgili değilse yalnız KONU_YOK yaz.\n\n${ozet}`)).replace(/\*\*/g,'');
+  const L=plan.split('\n').filter(x=>x.trim().startsWith('BOLUM:')).map(x=>x.trim().slice(6).split('|').map(a=>a.trim()));
+  if(plan.includes('KONU_YOK')||!L.length)return false;S={plan:L,parca:[],dipnot:[],kay:[]}}
+ for(let i=S.parca.length;i<S.plan.length;i++){const[baslik,noktalar='',ing='']=S.plan[i];durum(`bölüm ${i+1} / ${S.plan.length} için kaynak aranıyor`);
+  const W=amTemiz(ing+' '+baslik).split(' ').filter(w=>w.length>3);
+  const ek=ing?await amMakale(`TITLE:"${ad}" AND (${ing.split(/[,;]/).map(x=>'"'+x.trim()+'"').join(' OR ')})`,1):[];
+  let boy=0;const sec=[...P,...ek.flatMap(amBol)].map(p=>{const t=amTemiz(p.m);return{...p,p:(p.k.u?0:100)+W.filter(w=>t.includes(w)).length}}).sort((a,b)=>b.p-a.p).filter(p=>(boy+=p.m.length)<32000);
+  durum(`bölüm ${i+1} / ${S.plan.length} yazılıyor`);
+  const y=await amSabirli(`${amKural(n)}\nMetnin bölümleri: ${S.plan.map(x=>x[0]).join('; ')}\nŞimdi YALNIZ "${baslik}" bölümünün metnini yaz. Bölüm başlığı yazma. Noktalar: ${noktalar}\nÖnceki bölümün sonu (tekrar etme):\n${(S.parca[i-1]||'').slice(-1000)}\nÖzet geçme; her noktayı ayrıntılı açıkla. Yalnız aşağıdaki parçalardaki bilgiyi kullan.\nHer paragraftan hemen sonraki satıra o paragrafın dayanağını yaz, biçim: DIPNOT: P3 | KULLANILDI ya da YORUMLANDI | parçadan hiç değiştirmeden kopyalanmış tek cümle\n\n${sec.map((p,j)=>`[P${j+1}] ${p.k.ad}\n${p.m}`).join('\n\n')}`);
+  const satir=[];for(const s of y.split('\n')){const d=s.match(/^\W*DIPNOT:\W*P(\d+)\W*\|\s*\**(KULLANILDI|YORUMLANDI)\**\s*\|\s*(.+)$/i);
+   if(!d){if(!/DIPNOT:/i.test(s)&&!/^## /.test(s))satir.push(s);continue}
+   const p=sec[d[1]-1],c=d[3].trim().replace(/^["“'*]+|["”'*]+$/g,''),t=amTemiz(c);
+   /* cümle kaynakta gerçekten yoksa dipnot konmaz */
+   if(!p||t.length<25||!amTemiz(p.m).includes(t))continue;
+   let j=satir.length-1;while(j>=0&&!satir[j].trim())j--;if(j<0)continue;
+   const no=S.dipnot.length+1;S.dipnot.push({n:no,ad:p.k.ad,u:p.k.u,tur:d[2].toUpperCase()==='KULLANILDI'?'Kullanıldı':'Yorumlandı',alinti:c.length>220?c.slice(0,220)+'…':c});satir[j]+=` [${no}]`;
+   if(p.k.u&&!S.kay.includes(p.k.u))S.kay.push(p.k.u)}
+  S.parca.push(`## ${baslik.replace(/^Bölüm adı\s*[:\-–]?\s*/i,'')||'Genel bakış'}\n${satir.join('\n').trim()}`);
+  try{localStorage.setItem(anahtar,JSON.stringify(S))}catch(h){}}
+ await amKaydet([[n.id,{baslik:amAd(n),metin:S.parca.join('\n\n'),dipnot:S.dipnot,kaynak:S.kay.length?S.kay:K.filter(k=>k.u).slice(0,3).map(k=>k.u),yontem:'otomatik',surum:3}]]);
+ localStorage.removeItem(anahtar);return true}
 async function amDoldur(n){const say=t=>{const d=$('#durum');if(d)d.textContent=t};if(amCalisiyor)return say('Yazım zaten sürüyor.');if(!gmn())return say('Bu cihazda Gemini anahtarı yok.');
  amCalisiyor=true;let y=0,bos=[];try{await bilgiOku();const L=[n,...duz(n.alt)].filter(x=>!bilgi[x.id]);if(!L.length)return say('Hepsi dolu.');
   for(let i=0;i<L.length;i++){say(`${i+1} / ${L.length} yazılıyor: ${amAd(L[i])}`);if(await amYaz(L[i]))y++;else bos.push(amAd(L[i]));if(i<L.length-1)await new Promise(o=>setTimeout(o,6000))}
@@ -1136,28 +1180,29 @@ async function amAktar(metin){const say=t=>$('#durum').textContent=t;const T=amH
   const ad=(b.match(/KONU:\s*(.+)/)||[])[1]?.trim(),id=(b.match(/KIML[Iİ]K:\s*(.+)/)||[])[1]?.trim(),es=T.filter(x=>amAd(x)===ad),n=T.find(x=>x.id===id)||(es.length===1&&es[0]);
   const bas_=b.indexOf('## '),ks=b.search(/^\s*KAYNAKLAR:/m),kaynak=ks<0?[]:b.slice(ks).match(/https?:\/\/[^\s)\]>]+/g)||[];
   if(!n)R.push((ad||'?')+': başlık bulunamadı');else if(bas_<0||ks<bas_)R.push(ad+': biçim uymuyor');else if(!kaynak.length)R.push(ad+': kaynak yok');
-  else L.push([n.id,{baslik:amAd(n),metin:b.slice(bas_,ks).trim(),kaynak,yontem:'elle'}])}
+  else L.push([n.id,{baslik:amAd(n),metin:b.slice(bas_,ks).replace(/^## *Bölüm adı *[:\-–]? */gim,'## ').trim(),kaynak,yontem:'elle'}])}
  if(!L.length)return say(R.join(' · ')||'KONU: satırı bulunamadı.');
  try{await bilgiOku();const v=L.filter(x=>bilgi[x[0]]).map(x=>x[1].baslik);if(v.length&&!confirm(v.join(', ')+' dolu. Üzerine yazılsın mı?'))return;
   await amKaydet(L);kayit('Anlatım yüklendi: '+L.length);say(['Yerleşti: '+L.map(x=>x[1].baslik).join(', '),...R].join(' · '))}catch(h){say(h.message)}}
 function amSatir(n){const d=document.createElement('div'),v=bilgi[n.id];d.className='k';
- d.innerHTML=`<b>${e(amAd(n))}</b><div class="m">${e(amYol(n))} · ${v?'Metin var ('+e(v.yontem||'')+')':'Metin yok'}</div><button class="r">Otomatik yaz</button> <button class="r">Elle sor</button>${v?`<details><summary>Oku</summary><p style="white-space:pre-wrap">${e(v.metin.replace(/\*\*/g,'')+'\n\n'+(v.kaynak||[]).join('\n'))}</p></details>`:''}`;
- const[o,el_]=d.querySelectorAll('button');o.onclick=async()=>{if(v&&!confirm('Metin var. Yeniden yazılsın mı?'))return;if(!gmn())return $('#durum').textContent='Gemini anahtarı yok.';$('#durum').textContent='Yazılıyor…';try{$('#durum').textContent=await amYaz(n)?'Yazıldı: '+amAd(n):'Uygun kaynak bulunamadı.'}catch(h){$('#durum').textContent=h.message}};el_.onclick=()=>amElle(n);
-  if(v&&v.onay===false){const u=document.createElement('div');u.innerHTML=`<p class="m" style="white-space:pre-wrap"><b>Onay bekliyor.</b> ${e((v.denetim||[]).join('\n')||'Groq sorun bulmadı.')}</p><button class="r ana">Onayla, müzede göster</button>`;u.querySelector('button').onclick=async()=>{try{await amOnay(n.id);d.replaceWith(amSatir(n))}catch(h){$('#durum').textContent=h.message}};d.append(u)}return d}
+ d.innerHTML=`<b>${e(amAd(n))}</b><div class="m">${e(amYol(n))} · ${v?'Metin var ('+e(v.yontem||'')+')':'Metin yok'}</div><button class="r">Otomatik yaz</button> <button class="r">Elle sor</button> <button class="r" data-sira>Robota sıraya al</button><details><summary>Ders notu ekle (yalnız bu cihazda)</summary><textarea rows="4" style="width:100%" placeholder="Notunu yapıştır">${e(amNot(n.id))}</textarea><input type="file" accept=".txt" aria-label="Not dosyası"></details>${v?`<details><summary>Oku</summary><p style="white-space:pre-wrap">${e(v.metin.replace(/\*\*/g,'')+'\n\n'+(v.kaynak||[]).join('\n'))}</p></details>`:''}`;
+ d.querySelector('[data-sira]').onclick=async()=>{const t=$('#durum');try{const a=await rOku('ayar/anlatim-robot.json',{});await rYaz('ayar/anlatim-robot.json',{...a.v,oncelik:[...new Set([...(a.v.oncelik||[]),n.id])]},a.sha);t.textContent='Sıraya alındı: '+amAd(n)}catch(h){t.textContent=h.message}};
+ const[o,el_]=d.querySelectorAll('button'),nt=d.querySelector('textarea'),nf=d.querySelector('input'),ns=()=>{try{localStorage.setItem('zb-not-'+n.id,nt.value);localStorage.removeItem('zb-yarim-'+n.id)}catch(h){$('#durum').textContent='Not çok büyük, saklanamadı.'}};nt.onchange=ns;nf.onchange=async()=>{nt.value=await nf.files[0].text();ns()};o.onclick=async()=>{if(v&&!confirm('Metin var. Yeniden yazılsın mı?'))return;if(!gmn())return $('#durum').textContent='Gemini anahtarı yok.';$('#durum').textContent='Yazılıyor…';try{$('#durum').textContent=await amYaz(n)?'Yazıldı: '+amAd(n):'Uygun kaynak bulunamadı.'}catch(h){$('#durum').textContent=h.message}};el_.onclick=()=>amElle(n);
+  return d}
 async function anlatimMotoru(){if(!await hazirla())return;try{await bilgiOku()}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return}
- bas(ev,`<h1>Anlatım motoru</h1><input id="amq" placeholder="Konu ara" aria-label="Konu ara"> <button class="r" id="amara">Ara</button> <button class="r" id="ameks">Eksikleri listele</button> <button class="r" id="amon">Onay bekleyenler</button>
+ bas(ev,`<h1>Anlatım motoru</h1><input id="amq" placeholder="Konu ara" aria-label="Konu ara"> <button class="r" id="amara">Ara</button> <button class="r" id="ameks">Eksikleri listele</button> <button class="r" id="amyay">Yayınlananlar</button>
  <div class="k"><b>Elle alınan dosyayı yükle</b><br><input type="file" id="amf" accept=".txt" multiple><textarea id="amt" rows="3" style="width:100%" placeholder="Dosya alamazsan metni buraya yapıştır"></textarea><button class="r" id="amy">Yerleştir</button></div><div id="durum" class="m" role="status"></div><div id="aml"></div>`);
  const goster=L=>{$('#aml').replaceChildren(...L.slice(0,60).map(amSatir))};
  const ara=()=>{const q=$('#amq').value.trim().toLocaleLowerCase('tr');const L=q?amHepsi().filter(n=>amAd(n).toLocaleLowerCase('tr').includes(q)):[];$('#durum').textContent=L.length+' sonuç';goster(L)};
- $('#amon').onclick=async()=>{await bilgiOku();const L=amHepsi().filter(n=>bilgi[n.id]?.onay===false);$('#durum').textContent=L.length+' metin onay bekliyor';goster(L)};
-  $('#amara').onclick=ara;$('#amq').onkeydown=k=>{if(k.key==='Enter')ara()};
+ $('#amyay').onclick=async()=>{await bilgiOku();const L=amHepsi().filter(n=>bilgi[n.id]).sort((a,b)=>String(bilgi[b.id].tarih).localeCompare(String(bilgi[a.id].tarih)));$('#durum').textContent=L.length+' metin yayında'+(L.length>60?' (en yeni 60 gösteriliyor)':'');goster(L)};
+ $('#amara').onclick=ara;$('#amq').onkeydown=k=>{if(k.key==='Enter')ara()};
  $('#ameks').onclick=async()=>{await bilgiOku();const T=amHepsi(),L=T.filter(n=>!bilgi[n.id]);$('#durum').textContent=`${T.length} başlığın ${L.length} tanesi eksik`+(L.length>60?' (ilk 60 gösteriliyor)':'');goster(L)};
  $('#amf').onchange=async()=>{await amAktar((await Promise.all([...$('#amf').files].map(f=>f.text()))).join('\n'));$('#amf').value=''};
  $('#amy').onclick=()=>amAktar($('#amt').value)}
 /* anlatım robotu: site kapalıyken GitHub'da yazar */
 async function amRobot(calis){const d=$('#amrd');try{d.textContent='Yapılıyor…';
  if(calis){await rDosya('motor/anlatim-robot.js',$('#am-robot-js').textContent.trim()+'\n');await rDosya('.github/workflows/anlatim-robot.yml',$('#am-robot-yml').textContent.trim()+'\n')}
- const a=await rOku('ayar/anlatim-robot.json',{});await rYaz('ayar/anlatim-robot.json',{calis,zaman:Date.now()},a.sha);
+ const a=await rOku('ayar/anlatim-robot.json',{});await rYaz('ayar/anlatim-robot.json',{...a.v,calis,zaman:Date.now()},a.sha);
  d.textContent=calis?'Başlatıldı. İlk kayıt birkaç dakika sürebilir.':'Durduruldu.'}catch(h){d.textContent=h.message+(calis?' · Anahtarda Contents ve Workflows yazma izni olmalı.':'')}}
 const amrEski=anlatimMotoru;anlatimMotoru=async function(){await amrEski();const y=$('#durum');if(!y)return;
  y.insertAdjacentHTML('beforebegin','<div class="k"><b>Site kapalıyken yaz</b><br><button class="r ana" id="amrb">Başlat</button> <button class="r" id="amrs">Durdur</button><div class="m" id="amrd"></div></div>');
