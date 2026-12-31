@@ -6,6 +6,11 @@ import android.content.*;
 public class Alarm extends BroadcastReceiver {
     @Override
     public void onReceive(Context c, Intent n) {
+        if (n.getBooleanExtra("sabah", false)) {
+            Zamanlayici.sabahKur(c);
+            SabahIsi.baslat(c);
+            return;
+        }
         NotificationManager m = c.getSystemService(NotificationManager.class);
         // Titreşim ayarı kanal açılınca kilitlendiği için yeni kanal kullanılır
         NotificationChannel k = new NotificationChannel("plan2", "Plan hatırlatmaları", NotificationManager.IMPORTANCE_HIGH);
