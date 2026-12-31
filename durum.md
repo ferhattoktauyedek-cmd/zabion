@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 13:37:55 · güncellendi: core/core.html · GitHub’da site kapalıyken de görsel toplayan robot eklendi (Başlat ve Durdur düğmeli; denenmedi).
 - 31.12.2026 13:26:42 · güncellendi: core/core.html · Müzede tıklanan başlığın görselleri kendiliğinden bulunup kaydediliyor; yerleşenlerde Canlılar Atlası ayrı bölüm oldu (telefonda denenmedi).
 - 31.12.2026 13:25:34 · güncellendi: core/muze.html · Tıklanan başlığın boş görselleri kendiliğinden bulunup gösteriliyor ve sahibin cihazında kaydediliyor (telefonda denenmedi).
 - 31.12.2026 12:27:15 · güncellendi: index.html · 31.12.2026: Görsel çerçeveleri nasıl çalışır (Sistem otomasyonu, yapay zekâ yok). KAPAK: Wikipedia maddesinin editörlerce seçilmiş ana görselini alır (önce İngilizce, sonra Türkçe; yalnız serbest lisanslı). ŞEMA, ANATOMİ, KESİT: maddenin sayfasındaki görselleri alt yazı, dosya adı, konu adı ve yerine göre puanlar, en yüksek puanlıyı alır. DİĞER ÇERÇEVELER: maddedeki dosyalardan adı kurala uyan ilk uygun görseli alır. Kapak dışındakiler maddede bulamazsa iNaturalist, GBIF, RCSB PDB ve Reactome'a bakar; orada da yoksa boş kalır. Şema puanlaması kullanıcı tarafından telefonda denendi ve iyi sonuç verdi; Anatomi ve Kesit henüz denenmedi. Genel başlıkların görselini kullanıcı sonra elle seçecek.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 21:23:37 · güncellendi: index.html · 29.12.2026: Devir notu ve Core linki eklendi.
 - 29.12.2026 21:20:54 · güncellendi: core/core.html · Bir başlık açılınca aynı düzeydeki diğerleri kapanıyor; hayvanlar ve hayvan dokuları için Görsel Tasarımcıya seçilebilir Sistemler eklendi (telefonda denenmedi).
 - 29.12.2026 21:10:58 · güncellendi: core/core.html · Virüsler Biyolojik Yapılar'dan çıkarıldı; hücreler Prokaryot ve Ökaryot alt-üst başlıklarına ayrıldı (telefonda denenmedi).
-- 29.12.2026 21:01:18 · güncellendi: core/core.html · Canlılar Atlası ayrı Canlılar Alt-Üst Başlık sayfasına taşındı; virüsler GBIF'ten geliyor, sınıflandırma alt başlıkları tamamlandı, Türkçe ve Latince önerili canlı araması eklendi (telefonda denenmedi).
