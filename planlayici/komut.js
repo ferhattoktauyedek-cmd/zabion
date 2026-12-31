@@ -22,11 +22,16 @@ async function yerelKomut(c){const t=kucuk(c).trim().replace(/[.!?]+$/,'');let m
     degistir(is+' eklendi',()=>[[bas,'çalıştır'],[son,'boşalt']].forEach(([n,y])=>V.rutin.sabit.push({ad:is+' makinesini '+y,bas:yazSaat(n),son:yazSaat(n+15),hazirlik:0,...(g>=0?{gunler:[g]}:{tarih:tek})})));return true}}
  if(m=t.match(/^her (pazartesi|salı|çarşamba|perşembe|cumartesi|cuma|pazar)(?: günü)?(?: saat)? (\d{1,2})(?:[.:](\d\d))?(?:['’]?[dt][ea])? (.+?)(?: var| ekle)?$/)){const bas=(+m[2]>=1&&+m[2]<=6?+m[2]+12:+m[2])*60+(+m[3]||0),ad=m[4][0].toLocaleUpperCase('tr')+m[4].slice(1);if(bas>1380||ad.split(' ').length>4)return false;
   if(await onayla(`Her ${m[1]} ${yazSaat(bas)} ${ad}, 1 saat. Eklensin mi?`))degistir(ad+' haftalık eklendi',()=>V.rutin.sabit.push({ad,bas:yazSaat(bas),son:yazSaat(bas+60),gunler:[GUNLER.indexOf(m[1])],hazirlik:30}));return true}
- if(m=t.match(/^(.+?) yarısını (yaptım|bitirdim)$/)){const g=kayitBul(m[1]);if(!g?.sure)return false;degistir(g.ad+': kalan süre yarıya indi',()=>g.sure=Math.max(10,Math.round(g.sure/2)));return true}
+ if(m=t.match(/^(.+?) yarısını (yaptım|bitirdim)$/)){const g=kayitBul(m[1]);if(!g?.sure)return false;
+  if(g.tip==='haftalik')return goster('Haftalık işte yarım kayıt tutulmuyor. Bitince “Yaptım” de.');
+  if(g.tip==='gunluk'){const y=g.gunYapilan?.tarih===gunu()?g.gunYapilan.dk:0;degistir(g.ad+': bugünkü kalan yarıya indi',()=>g.gunYapilan={tarih:gunu(),dk:y+Math.round(Math.max(0,g.sure-y)/2)});return true}
+  degistir(g.ad+': kalan süre yarıya indi',()=>{g.sure=Math.max(10,Math.round(g.sure/2));g.kismi=true});return true}
  if(m=t.match(/^(.+?) (al|taşı|ertele|çek)$/)){let q=m[1];const g=gunBul(q),s=q.match(/(?:saat )?\b(\d{1,2})(?:[.:](\d\d))?(?:['’]?(?:e|a|ye|ya))?$/);
   if(s)q=q.replace(s[0],'');q=q.replace(/(yarın|bugün|pazartesi|salı|çarşamba|perşembe|cumartesi|cuma|pazar)(a|e|ya|ye)?(?![a-zçğıöşü])/g,'').trim();
   const x=kayitBul(q);if(!x||(!g&&!s))return false;
   if(x.tarih){let h=s?+s[1]:null;if(h>=1&&h<=6)h+=12;const bas=s?h*60+(+s[2]||0):dak(x.bas),sure=dak(x.son)-dak(x.bas),tarih=g||x.tarih;if(bas>1438)return false;
    if(await onayla(`${x.ad}: ${tarihli(tarih+'T12:00')} ${yazSaat(bas)} olsun mu?`))degistir(x.ad+' taşındı',()=>{const c=calismasi(x);Object.assign(x,{tarih,bas:yazSaat(bas),son:yazSaat(Math.min(1439,bas+sure))});if(c)c.son=tarih+'T'+x.bas})}
-  else if(g&&!s)degistir(x.ad+' ertelendi',()=>{if(g>gunu())x.ertelendi=gunu()});else return false;return true}
+  else if(g&&!s&&g>gunu())degistir(x.ad+' ertelendi',()=>{x.ertelendi=gunu();if(!x.tip||x.tip==='tek')x.baslama=g});else return false;return true}
  return false}
+
+
