@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-2132295
+Lisans: CC BY 4.0
+Üreten: Reactome: MHC class II antigen presentation
+Durum: otomatik yerleştirildi, henüz onaylanmadı

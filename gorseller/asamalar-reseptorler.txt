@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-216083
+Lisans: CC BY 4.0
+Üreten: Reactome: Integrin cell surface interactions
+Durum: otomatik yerleştirildi, henüz onaylanmadı
