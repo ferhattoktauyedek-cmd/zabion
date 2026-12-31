@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/muze.html
 zb-ne: Yeni sade müze arayüzünün deneme sayfası; başlıkları ve onaylı görselleri Core'dan okur
-zb-degisiklik: Görsel klasörü artık 1000 dosya sınırı olmadan okunuyor (denenmedi).
+zb-degisiklik: Bilgi bölümleri ve kaynaklar ayar/bilgi.json dosyasından gösteriliyor (denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Zabion</title><style>
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}
@@ -77,7 +77,7 @@ main{display:flex;flex-direction:column;padding:6px}
 <script>
 const $=s=>document.querySelector(s),el=(t,o,a)=>{const x=Object.assign(document.createElement(t),o);a?.append(x);return x};
 const repo=location.hostname.endsWith('.github.io')?location.hostname.split('.')[0]+'/'+(location.pathname.split('/')[1]):'ferhattoktauyedek-cmd/zabion';
-const BILGI=['Kısa tanım','Yapısı ve bölümleri','Görevi ve işleyişi','Diğer yapılarla ilişkisi','İlgili hastalıklar','Sık karıştırılan noktalar'];
+let METIN={};
 let C,kok=[],ust,sec,dosyalar=[];const acik=new Set(),boy=new Map();
 const oku=async(yol,yedek)=>{try{const r=await fetch('../'+yol,{cache:'no-store'});return r.ok?await r.json():yedek}catch(h){return yedek}};
 /* başlık ağacı ve görsel adları Core'un kendi kodundan alınır; böylece iki yer ayrışmaz */
@@ -153,11 +153,15 @@ function grup(n){
 /* bilgi başlığı orta paneli kullanır; üstteki sekmeye basınca görsel geri gelir */
 function bilgi(n){
  $('#bilgi').hidden=false;$('#bilgi').replaceChildren(el('b',{textContent:gorunen(n)+' hakkında'}));
- for(const baslik of BILGI)el('button',{textContent:baslik,onclick:e=>{
-  for(const b of [...$('#sek').children,...$('#bilgi').querySelectorAll('button')])b.classList.remove('s');e.currentTarget.classList.add('s');
-  const k=el('div',{className:'yazi'});el('h3',{textContent:baslik},k);el('p',{textContent:'Bu bölümün anlatımı henüz eklenmedi.'},k);
-  $('#cer').replaceChildren(k);$('#kay').textContent='';
-  if(innerWidth<=800)$('#levha').scrollIntoView({behavior:'smooth'})}},$('#bilgi'))}
+ const v=METIN[n.id];if(!v){el('p',{textContent:'Anlatım henüz eklenmedi.'},$('#bilgi'));return}
+ for(const parca of v.metin.split(/^## /m).filter(x=>x.trim())){const[baslik,...g]=parca.split('\n');
+  el('button',{textContent:baslik,onclick:e=>{
+   for(const b of [...$('#sek').children,...$('#bilgi').querySelectorAll('button')])b.classList.remove('s');e.currentTarget.classList.add('s');
+   const k=el('div',{className:'yazi'});el('h3',{textContent:baslik},k);el('p',{textContent:g.join('\n').trim(),style:'white-space:pre-wrap'},k);
+   el('b',{textContent:'Kaynaklar'},k);for(const u of v.kaynak||[])if(/^https?:/.test(u))el('a',{href:u,textContent:u,target:'_blank',rel:'noopener',style:'display:block;color:#34d399;overflow-wrap:anywhere'},k);
+   $('#cer').replaceChildren(k);$('#kay').textContent=v.yontem||'';
+   if(innerWidth<=800)$('#levha').scrollIntoView({behavior:'smooth'})}},$('#bilgi'))}
+}
 
 $('#ac').onclick=()=>{$('#agac').hidden=!$('#agac').hidden};
 $('#arabtn').onclick=()=>{$('#arama').hidden=!$('#arama').hidden;$('#ara').focus()};
@@ -179,6 +183,7 @@ $('#ara').oninput=()=>{clearTimeout(zaman);const q=kucult($('#ara').value.trim()
 (async()=>{try{
  C=await core();
  const bsl=await oku('ayar/basliklar.json',{}),ayar=await oku('ayar/sekmeler.json',{});
+ METIN=await oku('ayar/bilgi.json',{});
  C.eval('bsl='+JSON.stringify({ek:{},ad:{},sil:{},yol:{},...bsl})+';ayar='+JSON.stringify(ayar));
  try{const r=await fetch('https://api.github.com/repos/'+repo+'/git/trees/main:gorseller');if(r.ok)dosyalar=(await r.json()).tree.map(f=>f.path);else throw 0}
  catch(h){el('div',{className:'k',textContent:'Onaylı görsel listesi alınamadı, biraz sonra yenile.'},$('main'))}
