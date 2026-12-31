@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 15:22:46 · güncellendi: core/core.html · Kalan çerçeve türlerine puanlama ve beş çerçeveye elle seçilmiş görsel eklendi (telefonda denenmedi).
 - 31.12.2026 15:07:28 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
 - 31.12.2026 14:35:52 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
 - 31.12.2026 14:21:12 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 01:44:39 · güncellendi: core/core.html · Mekanizma, Evrim, Filogeni ve Ekoloji ayrıntılı alt başlıklara ayrıldı, Biyolojik Yapılar’daki eksikler eklendi; hepsi türüne uygun çerçeveleriyle geliyor (telefonda denenmedi).
 - 30.12.2026 01:34:40 · güncellendi: core/core.html · Mekanizma, Evrim, Filogeni ve Ekoloji ayrıntılı alt başlıklara ayrıldı, Biyolojik Yapılar’daki eksikler eklendi; hepsi türüne uygun çerçeveleriyle geliyor (telefonda denenmedi).
 - 29.12.2026 23:48:58 · güncellendi: core/core.html · Bütün konulara yeni çerçeveler, iNaturalist, GBIF, PhyloPic, RCSB PDB aramaları ve elle bakılacak site bağlantıları eklendi; boş çerçevede aday araması kendiliğinden başlıyor (telefonda denenmedi).
-- 29.12.2026 23:33:29 · güncellendi: core/core.html · Bütün konulara yeni çerçeveler, iNaturalist, GBIF, PhyloPic, RCSB PDB aramaları ve elle bakılacak site bağlantıları eklendi; boş çerçevede aday araması kendiliğinden başlıyor (telefonda denenmedi).
