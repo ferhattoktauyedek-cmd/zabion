@@ -1,0 +1,193 @@
+<!doctype html><!--
+zb-yol: core/muze.html
+zb-ne: Yeni sade müze arayüzünün deneme sayfası; başlıkları ve onaylı görselleri Core'dan okur
+zb-degisiklik: Bilgi bölümleri ve kaynaklar ayar/bilgi.json dosyasından gösteriliyor (denenmedi).
+--><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Zabion</title><style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}
+header{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #2b5c55}
+#logo{height:44px;max-width:65%;object-fit:contain;object-position:left}
+#logo+b{color:#34d399;font-size:22px;letter-spacing:.08em}
+button,input{font:inherit;color:inherit;min-height:44px}
+button{background:none;border:0;cursor:pointer}
+#arabtn{margin-left:auto;width:44px;border:1px solid #34d399;color:#34d399}
+#arama{padding:10px 12px}#ara{width:100%;padding:0 12px;background:#0b1b1d;border:1px solid #34d399}
+#sonuc button,#agac button{display:block;width:100%;text-align:left;padding:8px 4px;font-weight:600}
+#ust{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#2b5c55;border-bottom:1px solid #2b5c55}
+#ust button{background:#06121a;font-size:13px;padding:4px;line-height:1.2}
+#ust button.s{background:#34d399;color:#04130f;font-weight:700}
+#govde{padding:12px}
+#ac{width:100%;border:1px solid #2b5c55;text-align:left;padding:0 12px;letter-spacing:.14em;font-size:13px}
+.dal{border-left:2px solid #2b5c55;padding-left:10px;margin:4px 0}
+#agac button.s{color:#34d399}
+#levha{margin-top:12px;border:1px solid #34d399;padding:4px;position:relative}
+#levha::before,#levha::after{content:"";position:absolute;width:18px;height:18px;border:3px solid #34d399}
+#levha::before{top:-5px;left:-5px;border-width:3px 0 0 3px}#levha::after{bottom:-5px;right:-5px;border-width:0 3px 3px 0}
+#ic{border:1px solid #2b5c55}
+#bas{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 10px;border-bottom:1px solid #2b5c55}
+h2{margin:0;font-size:20px}#kun{font-size:12px;letter-spacing:.14em;color:#34d399}
+#sek{display:flex;overflow-x:auto;border-bottom:1px solid #2b5c55;scrollbar-width:none}
+#sek button{flex:1 0 auto;padding:4px 10px;font-size:13px;border-right:1px solid #2b5c55;border-bottom:3px solid transparent}
+#sek button.s{border-bottom-color:#34d399;color:#34d399;font-weight:700}#sek button.bos{opacity:.45}
+#cer{height:48vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:repeating-linear-gradient(0deg,transparent 0 23px,#12302d 23px 24px),repeating-linear-gradient(90deg,transparent 0 23px,#12302d 23px 24px)}
+#cer img{max-width:100%;max-height:100%;background:#fff}
+details{border-top:1px solid #2b5c55;padding:0 10px}summary{min-height:44px;display:flex;align-items:center;font-size:13px;letter-spacing:.14em;cursor:pointer}
+#kay{white-space:pre-wrap;overflow-wrap:anywhere;padding-bottom:10px;font-size:14px}
+@media(min-width:801px){#govde{display:grid;grid-template-columns:300px minmax(0,1fr);gap:16px}#ac{display:none}#agac{display:block!important;grid-column:1}main{grid-column:2;grid-row:1}#levha{margin:0}#cer{height:60vh}}
+button,#ara{border-radius:14px}#arabtn{border-radius:50%}#ac{border-radius:14px}
+#ara:focus{outline:2px solid #34d399;outline-offset:0}
+#ust{gap:8px;background:none;padding:10px 12px}#ust button{border:1px solid #2b5c55;border-radius:14px}
+#levha{border-radius:24px;padding:5px}#levha::before,#levha::after{width:30px;height:30px}
+#levha::before{border-radius:24px 0 0 0}#levha::after{border-radius:0 0 24px 0}
+#ic{border-radius:19px;overflow:hidden}
+.dal{border-radius:0 0 0 10px}
+#sek{flex-wrap:wrap;gap:6px;padding:8px;overflow:visible}
+#sek button{flex:1 0 auto;border:1px solid #2b5c55;min-height:40px}
+#sek button.s{background:#34d399;border-color:#34d399;color:#04130f}
+#cer img{border-radius:14px}#cer.yok{height:22vh}
+#sonuc button{border-bottom:1px solid #1d3b38;border-radius:0}#sonuc small{display:block;font-weight:400;opacity:.65}
+#bilgi{margin-top:14px}#bilgi b{display:block;color:#34d399;margin-bottom:6px}
+#bilgi button{display:block;width:100%;text-align:left;padding:0 14px;margin:6px 0;border:1px solid #2b5c55}
+#bilgi button.s{background:#34d399;border-color:#34d399;color:#04130f;font-weight:700}
+.yazi{align-self:stretch;width:100%;overflow:auto;text-align:left;background:#06121a;border-radius:14px;padding:12px}
+.yazi h3{margin:0 0 8px;color:#34d399}
+@media(min-width:801px){#govde{grid-template-columns:260px minmax(0,1fr) 260px}#bilgi{grid-column:3;grid-row:1;margin:0}}
+#agac button{min-height:38px;padding:5px 4px;transition:font-size .35s}
+@media(min-width:801px) and (min-height:500px){
+body{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+header,#arama,#ust{flex:none}#sonuc{max-height:40vh;overflow-y:auto}
+#govde{flex:1;min-height:0;grid-template-rows:minmax(0,1fr)}
+#govde>*{min-height:0;overflow-y:auto;overscroll-behavior:contain}
+#govde>div{grid-row:1}
+main{display:flex;flex-direction:column;padding:6px}
+#levha{flex:1;min-height:360px;display:flex;flex-direction:column}
+#levha #ic{flex:1;min-height:0;display:flex;flex-direction:column}
+#bas,#sek,details{flex:none}
+#cer{flex:1;height:auto;min-height:0}#cer.yok{height:auto}
+#cer img{min-height:0}
+#kay{max-height:18vh;overflow-y:auto}
+}
+.yazi .alt{display:block;width:100%;text-align:left;padding:0 14px;margin:6px 0;border:1px solid #2b5c55;font-weight:600}
+</style></head><body>
+<header><img id="logo" src="../img/f934a9956999a57f.webp" alt="Zabion" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'ZABION'}))"><button id="arabtn" aria-label="Ara"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button></header>
+<div id="arama" hidden><input id="ara" type="search" placeholder="Konu ara" aria-label="Konu ara" autocomplete="off"><div id="sonuc"></div></div>
+<div id="ust"></div>
+<div id="govde"><div><button id="ac">☰ KONULAR</button><nav id="agac" aria-label="Konular"></nav></div>
+<main><div id="levha" hidden><div id="ic"><div id="bas"><h2 id="ad"></h2><span id="kun"></span></div><div id="sek"></div><div id="cer"></div><details><summary>KAYNAK</summary><div id="kay"></div></details></div></div><div id="durum" role="status">Yükleniyor…</div></main><aside id="bilgi" hidden></aside></div>
+<script>
+const $=s=>document.querySelector(s),el=(t,o,a)=>{const x=Object.assign(document.createElement(t),o);a?.append(x);return x};
+const repo=location.hostname.endsWith('.github.io')?location.hostname.split('.')[0]+'/'+(location.pathname.split('/')[1]):'ferhattoktauyedek-cmd/zabion';
+let METIN={};
+let C,kok=[],ust,sec,dosyalar=[];const acik=new Set(),boy=new Map();
+const oku=async(yol,yedek)=>{try{const r=await fetch('../'+yol,{cache:'no-store'});return r.ok?await r.json():yedek}catch(h){return yedek}};
+/* başlık ağacı ve görsel adları Core'un kendi kodundan alınır; böylece iki yer ayrışmaz */
+const core=()=>new Promise((tamam,hata)=>{const f=el('iframe',{hidden:true,title:'Core'});f.onload=()=>tamam(f.contentWindow);f.onerror=hata;f.src='core.html';document.body.append(f)});
+const gorunen=n=>C.eval('gorunen')(n),duz=L=>L.flatMap(n=>[n,...duz(n.alt)]);
+
+function ciz(){
+ $('#ust').replaceChildren();for(const n of kok)el('button',{textContent:gorunen(n),className:n.id===ust?'s':'',onclick:()=>{ust=n.id;sec=n;acik.clear();$('#agac').hidden=false;ciz();goster()}},$('#ust'));
+ const A=$('#agac');A.replaceChildren();
+ /* Core'daki ağaç: çizgili dallar, aynı düzeyde tek açık dal */
+ /* açık yolun üst başlıkları, derine indikçe kademeli küçülür (en az 12.5px) */
+ let derin=0;for(let L=kok.find(n=>n.id===ust)?.alt||[],y;(y=L.find(n=>acik.has(n.id)));L=y.alt)derin++;
+ const dal=(L,kap,d0=0)=>{const yol=L.find(n=>acik.has(n.id));for(const n of yol?[yol]:L){const alt=n.alt.length||n.gbif,d=el('div',{className:'dal'},kap);
+  const b=el('button',{textContent:(alt?(acik.has(n.id)?'▾ ':'▸ '):'')+gorunen(n),className:sec?.id===n.id?'s':'',onclick:()=>tikla(n,L)},d);b.dataset.n=n.id;
+  const hedef=acik.has(n.id)?Math.max(12.5,16-(derin-d0)*1.2):16;
+  b.style.fontSize=(boy.get(n.id)||16)+'px';boy.set(n.id,hedef);requestAnimationFrame(()=>requestAnimationFrame(()=>b.style.fontSize=hedef+'px'));
+  if(acik.has(n.id))dal(n.alt,d,d0+1)}};
+ dal(kok.find(n=>n.id===ust)?.alt||[],A);
+ if(matchMedia('(min-width:801px) and (min-height:500px)').matches)A.querySelector('button.s')?.scrollIntoView({block:'nearest'})}
+
+async function tikla(n,kardes){
+ sec=n;const alt=n.alt.length||n.gbif;
+ if(acik.has(n.id))acik.delete(n.id);else if(alt){duz(kardes||[]).forEach(x=>acik.delete(x.id));acik.add(n.id)}
+ if(!alt&&innerWidth<=800)$('#agac').hidden=true;
+ ciz();goster();
+ if(n.gbif&&acik.has(n.id)&&!n.alt.length){try{await C.eval('cocukGetir')(n.gbif).then(c=>C.eval('cocuk').set(n.gbif,c));agac();ciz()}catch(h){$('#durum').textContent='Alt başlıklar alınamadı.'}}}
+
+function agac(){kok=C.eval('agacKur()');if(sec)sec=duz(kok).find(n=>n.id===sec.id)||sec}
+
+function goster(){
+ const n=sec;$('#durum').textContent='';$('#levha').hidden=false;$('#levha details').hidden=!n.tur;
+ if(!n.tur){$('#sek').replaceChildren();return}
+ $('#ad').textContent=gorunen(n);$('#kun').textContent=n.tur.toLocaleUpperCase('tr');$('#sek').replaceChildren();$('#cer').replaceChildren();$('#kay').textContent='';
+ const eski=C.eval('EK').find(x=>x.ad===n.ad);
+ const L=C.eval('sekmeler')(n.ad,n.tur).filter(s=>s.acik).map(s=>{
+  const k=C.eval('yuva')(n.ad,n.tur,s.ad).k,f=dosyalar.find(d=>d.replace(/\.(jpg|png|webp)$/,'')===k);
+  return{ad:s.ad,k,yol:f?'../gorseller/'+f:s.ad==='Çizim'&&eski?'../'+eski.yol:''}}).filter(s=>s.yol);/* boş çerçeve gösterilmez */
+ const bas=s=>{$('#bilgi').querySelectorAll('button').forEach(b=>b.classList.remove('s'));[...$('#sek').children].forEach(b=>b.classList.toggle('s',b.textContent===s.ad));$('#kay').textContent=s.not||'Kaynak bilgisi yok.';
+  if(!s.yol){$('#cer').textContent='Bu görsel henüz eklenmedi.';return}
+  const im=el('img',{src:s.yol,alt:gorunen(n)+' · '+s.ad});let den=0;
+  /* yeni yüklenen görsel yayına çıkana kadar beklenir */
+  im.onerror=()=>{if(!im.isConnected)return;if(++den>9){$('#cer').textContent='Görsel açılamadı. Sayfayı biraz sonra yenile.';return}
+   const y=el('p',{textContent:'Görsel yayına hazırlanıyor…'});im.hidden=true;$('#cer').append(y);setTimeout(()=>{y.remove();im.hidden=false;im.src=s.yol+'?t='+Date.now()},20000)};
+  $('#cer').replaceChildren(im);
+  if(s.yol.startsWith('../gorseller/'))fetch('../gorseller/'+s.k+'.txt',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{if(t&&sec===n){$('#kay').textContent=t;$('#kay').style.whiteSpace='pre-wrap'}})};
+ for(const s of L)el('button',{textContent:s.ad,className:s.yol?'':'bos',onclick:()=>bas(s)},$('#sek'));
+ bilgi(n);
+ if(n.grup){grup(n,bas);otomatik(n,L,bas);return}
+ const ilk=L.find(s=>s.yol)||L[0];if(ilk)bas(ilk);else $('#cer').textContent='Görsel aranıyor…';
+  otomatik(n,L,bas)}
+
+/* boş çerçeveler tıklanınca internetten gelir; arama ve kayıt Core'un kendi kodundadır */
+async function otomatik(n,L,bas){
+ if(!C.zbMuze)return;const var_=new Set(dosyalar.map(d=>d.replace(/\.(jpg|png|webp)$/,''))),burada=()=>sec?.id===n.id&&$('#ad').textContent===gorunen(n);
+ try{await C.zbMuze(n,ust===kok.find(k=>k.id==='Canlılar Atlası'||k.ad==='Canlılar Atlası')?.id,k=>var_.has(k),(ad,y,x)=>{
+  if(!burada())return false;if([...$('#sek').children].some(b=>b.textContent===ad))return true;
+  const s={ad,k:y.k,yol:x.u,not:'Kaynak: '+x.s+'\nLisans: '+x.l+'\nÜreten: '+x.a+'\nDurum: otomatik, henüz onaylanmadı'};
+  el('button',{textContent:ad,onclick:()=>bas(s)},$('#sek'));
+  if(!n.grup&&!$('#cer').querySelector('img,.yazi'))bas(s);return true},t=>{$('#durum').textContent=t})}catch(h){$('#durum').textContent='Görsel aranamadı: '+h.message}
+ if(burada()&&!n.grup&&!$('#cer').querySelector('img,.yazi'))$('#cer').textContent='Bu konu için uygun görsel bulunamadı.'}
+
+/* grup başlığı (ör. Bakteriler): alt başlıkları listeler, bilgi bölümleri de açılır */
+function grup(n){
+ $('#kun').textContent='KONU';
+ const liste=()=>{
+  $('#bilgi').querySelectorAll('button').forEach(b=>b.classList.remove('s'));[...$('#sek').children].forEach((b,i)=>b.classList.toggle('s',!i));$('#kay').textContent='';
+  const k=el('div',{className:'yazi'});el('h3',{textContent:'Alt başlıklar'},k);
+  for(const c of n.alt)el('button',{textContent:gorunen(c),className:'alt',onclick:()=>{acik.add(n.id);tikla(c,n.alt)}},k);
+  $('#cer').replaceChildren(k)};
+ $('#sek').prepend(el('button',{textContent:'Alt başlıklar',onclick:liste}));
+ liste()}
+
+/* bilgi başlığı orta paneli kullanır; üstteki sekmeye basınca görsel geri gelir */
+function bilgi(n){
+ $('#bilgi').hidden=false;$('#bilgi').replaceChildren(el('b',{textContent:gorunen(n)+' hakkında'}));
+ const v=METIN[n.id];if(!v){el('p',{textContent:'Anlatım henüz eklenmedi.'},$('#bilgi'));return}
+ for(const parca of v.metin.split(/^## /m).filter(x=>x.trim())){const[baslik,...g]=parca.split('\n');
+  el('button',{textContent:baslik,onclick:e=>{
+   for(const b of [...$('#sek').children,...$('#bilgi').querySelectorAll('button')])b.classList.remove('s');e.currentTarget.classList.add('s');
+   const k=el('div',{className:'yazi'});el('h3',{textContent:baslik},k);el('p',{textContent:g.join('\n').trim(),style:'white-space:pre-wrap'},k);
+   el('b',{textContent:'Kaynaklar'},k);for(const u of v.kaynak||[])if(/^https?:/.test(u))el('a',{href:u,textContent:u,target:'_blank',rel:'noopener',style:'display:block;color:#34d399;overflow-wrap:anywhere'},k);
+   $('#cer').replaceChildren(k);$('#kay').textContent=v.yontem||'';
+   if(innerWidth<=800)$('#levha').scrollIntoView({behavior:'smooth'})}},$('#bilgi'))}
+}
+
+$('#ac').onclick=()=>{$('#agac').hidden=!$('#agac').hidden};
+$('#arabtn').onclick=()=>{$('#arama').hidden=!$('#arama').hidden;$('#ara').focus()};
+/* arama: kelime başından eşleşir; canlılar Core'un Wikidata ve GBIF aramasıyla bulunur */
+let zaman,sira=0;
+const kucult=t=>t.toLocaleLowerCase('tr');
+const sonucEkle=(ad,yol,tikla)=>{const b=el('button',{textContent:ad,onclick:tikla},$('#sonuc'));el('small',{textContent:yol},b)};
+const kapat=()=>{sira++;$('#arama').hidden=true;$('#ara').blur()};
+$('#ara').oninput=()=>{clearTimeout(zaman);const q=kucult($('#ara').value.trim()),no=++sira;$('#sonuc').replaceChildren();if(q.length<2)return;
+ const bul=(L,yol)=>L.flatMap(n=>[[n,yol],...bul(n.alt,[...yol,n])]);
+ const puan=([n])=>kucult(gorunen(n)).startsWith(q)?0:1;
+ const L=bul(kok,[]).filter(([n])=>(' '+kucult(gorunen(n))).includes(' '+q)).sort((x,y)=>puan(x)-puan(y)).slice(0,8);
+ for(const [n,yol] of L)sonucEkle(gorunen(n),yol.map(gorunen).join(' › ')||'Ana başlık',()=>{ust=(yol[0]||n).id;sec=n;acik.clear();yol.forEach(x=>acik.add(x.id));kapat();$('#agac').hidden=innerWidth<=800&&!n.alt.length;ciz();goster()});
+ const durum=el('small',{textContent:'Canlılarda aranıyor…'},$('#sonuc'));
+ zaman=setTimeout(async()=>{try{const C_=await C.eval('canliOner')($('#ara').value.trim());if(no!==sira)return;
+  durum.textContent=C_.length||L.length?'':'Bulunamadı.';
+  for(const x of C_){const ad=x.tr||x.sci;sonucEkle(ad,'Canlı · '+x.sci,()=>{const id='ara-'+x.sci;C.eval('bsl').ad[id]=ad;sec={id,ad:x.sci,tur:'Canlı',alt:[]};ust=kok.find(n=>n.id==='Canlılar Atlası')?.id||ust;acik.clear();kapat();$('#agac').hidden=innerWidth<=800;ciz();goster()})}
+ }catch(h){if(no===sira)durum.textContent='Canlı araması yapılamadı.'}},400)};
+(async()=>{try{
+ C=await core();
+ const bsl=await oku('ayar/basliklar.json',{}),ayar=await oku('ayar/sekmeler.json',{});
+ METIN=await oku('ayar/bilgi.json',{});
+ C.eval('bsl='+JSON.stringify({ek:{},ad:{},sil:{},yol:{},...bsl})+';ayar='+JSON.stringify(ayar));
+ try{const r=await fetch('https://api.github.com/repos/'+repo+'/git/trees/main:gorseller');if(r.ok)dosyalar=(await r.json()).tree.map(f=>f.path);else throw 0}
+ catch(h){el('div',{className:'k',textContent:'Onaylı görsel listesi alınamadı, biraz sonra yenile.'},$('main'))}
+   try{C.zbMuzede=true;await C.motorGorsel()}catch(h){console.warn(h)}
+ agac();ust=kok.find(n=>n.id==='by')?.id||kok[0].id;sec=kok.find(n=>n.id===ust);ciz();goster();
+}catch(h){$('#durum').textContent='Müze açılamadı: '+(h.message||h)}})();
+</script></body></html>
