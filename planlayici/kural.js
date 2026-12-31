@@ -7,12 +7,13 @@ const iki = n => String(n).padStart(2, '0');
 const hm = m => iki(Math.floor(m / 60) % 24) + ':' + iki(m % 60);
 
 function oku(cumle, simdi = new Date(), kalk = '07:00') {
-  let s = ' ' + cumle.toLocaleLowerCase('tr').replace(/[’',!?]/g, ' ').replace(/akşma|aksam/g, 'akşam').replace(/her ?g[uü]n(?![a-zçğıöşü])/g, 'her gün').replace(/\s+/g, ' ').trim() + ' ';
+  let s = ' ' + cumle.toLocaleLowerCase('tr').replace(/[’',!?]/g, ' ').replace(/akşma|aksam/g, 'akşam').replace(/her ?g[uü]n(?![a-zçğıöşü])/g, 'her gün').replace(/\s+/g, ' ').replace(/bir buçuk saat/g, '90 dakika').replace(/yarım saat(lik)?/g, '30 dakika').replace(/(\d)(de|da|te|ta)(?= |$)/g, '$1').trim() + ' ';
   let m, tarih = null, dakika = null;
   const al = re => { const x = s.match(re); if (x) s = s.replace(x[0], ' '); return x };
   const gunEkle = n => { const d = new Date(simdi); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + n); return d };
 
-  const aksam = / (akşam|gece) /.test(s);
+  const aksam = / (akşam|gece|öğleden sonra) /.test(s);
+  s = s.replace(' öğleden sonra ', ' ');
   // Her gün tekrarlanan rutin: "her gün güne başlarken yarım saat koşu"
   const ogun = s.match(/ öğün sayı\S* (\d) | (\d) öğün /);
   if (ogun) return { tur: 'ogun', sayi: +(ogun[1] || ogun[2]) };
@@ -41,6 +42,7 @@ function oku(cumle, simdi = new Date(), kalk = '07:00') {
   const sureS = al(/ (\d+(?:[.,]5)?) saat(?:lik)? /), sureD = al(/ (\d+) ?(?:dk|dakika)(?:lık)? /);
   if (zaman) {
     let h = +zaman[1]; if (aksam && h < 12) h += 12;
+    if (h >= 1 && h <= 6 && !/ (sabah|gece) /.test(s)) h += 12;
     if (h < 24) dakika = h * 60 + (+zaman[2] || 0);
   }
   if ((m = al(/ ayın (\d{1,2})(?: ?(?:inde|ında|unda|ünde|i|ı|sinde|sında))?(?= )/))) {
@@ -50,7 +52,12 @@ function oku(cumle, simdi = new Date(), kalk = '07:00') {
   } else if ((m = al(new RegExp(` (haftaya |gelecek hafta )?(pazartesi|salı|çarşamba|perşembe|cumartesi|cuma|pazar)(?: günü)?(?= )`)))) {
     const n = (GUN.indexOf(m[2]) - simdi.getDay() + 7) % 7;
     tarih = gunEkle(n + (m[1] ? 7 : 0));
-  } else if (al(/ yarın /)) tarih = gunEkle(1);
+  } else if (al(/ hafta ?sonu(nda)? /)) tarih = gunEkle((6 - simdi.getDay() + 7) % 7);
+  else if (al(/ ay ?sonu(nda)? /)) tarih = new Date(simdi.getFullYear(), simdi.getMonth() + 1, 0);
+  else if ((m = al(/ (\d{1,2}|bir|iki|üç) saat sonra /))) { const d = new Date(+simdi + ({ bir: 1, iki: 2, 'üç': 3 }[m[1]] || +m[1]) * 36e5); dakika = d.getHours() * 60 + d.getMinutes(); tarih = new Date(d); tarih.setHours(0, 0, 0, 0); }
+  else if (al(/ (öbür|ertesi) gün /)) tarih = gunEkle(2);
+  else if ((m = al(/ (\d{1,2}) gün sonra /))) tarih = gunEkle(+m[1]);
+  else if (al(/ yarın /)) tarih = gunEkle(1);
   else if (al(/ bugün /)) tarih = gunEkle(0);
   else if (aksam) tarih = gunEkle(0);
   const gunAdi = d => d.toLocaleDateString('sv');
@@ -61,8 +68,9 @@ function oku(cumle, simdi = new Date(), kalk = '07:00') {
     return { tur: 'uyanma', tarih: gunAdi(d), saat: hm(t) };
   }
   al(/ (akşam|sabah|gece|öğlen)(?= )/);
-  const ad = s.replace(/ (teslim|etmem|etmeliyim|gerek|gerekiyor|lazım|var|yapmam|yapmak|istiyorum|hazırlamam|bitirmem|kadar|saat|günü|de|da)(?= )/g, '')
+  let ad = s.replace(/ (teslim|etmem|etmeliyim|gerek|gerekiyor|lazım|var|yapmam|yapmak|istiyorum|hazırlamam|bitirmem|kadar|saat|günü|de|da)(?= )/g, '')
     .replace(/\s+/g, ' ').trim().replace(/(sınav|randevu|toplantı)(ım|um|m)(?= |$)/, '$1').replace(/(çalışma)m(?= |$)/, '$1');
+  ad = ad.replace(/(ma|me)m$/, '$1');
   if (!ad) return null;
   const Ad = ad[0].toLocaleUpperCase('tr') + ad.slice(1);
   const sure = sureS ? Math.round(parseFloat(sureS[1].replace(',', '.')) * 60) : sureD ? +sureD[1] : null;
