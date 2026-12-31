@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-72312
+Lisans: CC BY 4.0
+Üreten: Reactome: rRNA processing
+Durum: otomatik yerleştirildi, henüz onaylanmadı
