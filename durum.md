@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 18:14:01 · güncellendi: core/muze.html · Onay bekleyen anlatım metinleri gösterilmiyor (denenmedi).
 - 31.12.2026 17:13:17 · güncellendi: core/core.html · Anlatım motoru önemli kavramları işaretliyor (telefonda denenmedi).
 - 31.12.2026 17:08:04 · güncellendi: core/core.html · Anlatım motoru önemli kavramları işaretliyor (telefonda denenmedi).
 - 31.12.2026 17:07:56 · güncellendi: core/muze.html · Anlatım metni eski kitap kâğıdında gösteriliyor, önemli kavramlar koyu kırmızı (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 03:37:43 · güncellendi: core/muze.html · Geniş ekranda paneller ayrı kayıyor, ağaçta üst başlıklar derine indikçe küçülüyor (telefonda ve tablette denenmedi).
 - 30.12.2026 03:25:11 · güncellendi: core/muze.html · Bilgi başlıkları eklendi, yazı orta panelde açılıyor, bütün görsel sekmeleri görünüyor (telefonda ve tablette denenmedi).
 - 30.12.2026 03:13:08 · güncellendi: core/muze.html · Köşeler yumuşatıldı, ağaçta yalnız açılan kol gösteriliyor, yalnız dolu görsel sekmeleri çıkıyor, aramaya canlılar eklendi (telefonda denenmedi).
-- 30.12.2026 02:58:17 · güncellendi: core/muze.html · Yan menü kaldırıldı, Core tarzı ağaç, eski logo ve arama eklendi, görsel sekmeleri köşeli levha çerçevesinin içine alındı (telefonda denenmedi).
