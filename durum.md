@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 16:00:35 · güncellendi: core/core.html · Soyu tükenmişlere Fosil, sistemlere Anatomi, beş organele Mikroskop ve mikroplara Yapı şeması çerçevesi eklendi (telefonda denenmedi).
 - 31.12.2026 15:22:58 · güncellendi: index.html · 31.12.2026: core/core.html’de kalan çerçeve türlerine puanlama ve beş çerçeveye elle seçilmiş görsel eklendi (telefonda denenmedi). İstek: görselleri yapay zekâ seçsin, kalanlarda puanlama da olsun. Açık: seçim yalnız ilk parti; dolu çerçeveye dokunmaz.
 - 31.12.2026 15:22:46 · güncellendi: core/core.html · Kalan çerçeve türlerine puanlama ve beş çerçeveye elle seçilmiş görsel eklendi (telefonda denenmedi).
 - 31.12.2026 15:07:28 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 02:00:31 · güncellendi: core/core.html · Onayda görsel türü dosya içeriğinden tanınıyor (Reactome hatası); adından başka dilde olduğu anlaşılan adaylar eleniyor (telefonda denenmedi).
 - 30.12.2026 01:54:33 · güncellendi: core/core.html · Görsel motoruna bölüm seçimi, dolu-boş sayacı, 20’şer aday bulma, bekleyen adaylar ve Reactome araması eklendi (telefonda denenmedi).
 - 30.12.2026 01:44:39 · güncellendi: core/core.html · Mekanizma, Evrim, Filogeni ve Ekoloji ayrıntılı alt başlıklara ayrıldı, Biyolojik Yapılar’daki eksikler eklendi; hepsi türüne uygun çerçeveleriyle geliyor (telefonda denenmedi).
-- 30.12.2026 01:34:40 · güncellendi: core/core.html · Mekanizma, Evrim, Filogeni ve Ekoloji ayrıntılı alt başlıklara ayrıldı, Biyolojik Yapılar’daki eksikler eklendi; hepsi türüne uygun çerçeveleriyle geliyor (telefonda denenmedi).
