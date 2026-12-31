@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-69895
+Lisans: CC BY 4.0
+Üreten: Reactome: Transcriptional  activation of  cell cycle inhibitor p21 
+Durum: otomatik yerleştirildi, henüz onaylanmadı

@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-169911
+Lisans: CC BY 4.0
+Üreten: Reactome: Regulation of Apoptosis
+Durum: otomatik yerleştirildi, henüz onaylanmadı
