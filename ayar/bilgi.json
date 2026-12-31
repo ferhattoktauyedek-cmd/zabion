@@ -3167,5 +3167,138 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "Canlılar AtlasıTaksonomik ağ": {
+  "baslik": "Taksonomik ağ",
+  "metin": "## Taksonomik Hiyerarşinin Mantığı ve Büyük Resim\nBiyolojik çeşitliliği düzenleme sorunu, yeryüzündeki milyonlarca canlı türünün incelenmesini, adlandırılmasını ve aralarındaki ilişkilerin anlaşılmasını zorlaştıran kaotik durumun çözülmesini amaçlar. Bu karmaşayı aşmak için organizmalar; **takson** adı verilen ve ortak özelliklere ya da evrimsel bağlara sahip gruplar halinde sınıflandırılır; bu sınıflandırma süreci biyolojik çeşitliliğin yönetilmesini sağlar. [1]\n\nMutlak ve göreceli seviyeler, sınıflandırma sistemlerinin organizmaları organize ederken izlediği iki farklı yöntemi ifade eder. **Mutlak seviyeler**, önceden tanımlanmış ve tür, cins, familya, takım, sınıf, şube, âlem ile üst âlem gibi belirli açıklayıcı terimlerden oluşan katı bir izin verilen kategoriler kümesini kullanır. Buna karşılık, **göreceli seviyeler** sisteminde ise seviyeler, girintili bir taksonomiyle belirlenir; burada girinti seviyesi hiyerarşideki konumu yansıtır ve kesin bir mutlak liste zorunluluğu olmaksızın daha ince ayrıntıların yakalanması için yeni grupların süresiz olarak eklenmesine olanak tanır. [2]\n\nİç içe geçmiş küme mantığı, taksonomik hiyerarşinin temelini oluşturur ve en kapsamlı grupların en üstte yer alıp daha az kapsamlı grupları kendi içinde barındırmasını sağlar. Örneğin, en kapsamlı gruplar olan hücre çekirdeğine sahip tüm organizmaları içeren Eukarya üst âlemi en üst düzeyde bulunur ve altındaki Animalia âlemini, o da Chordata şubesini kapsayacak şekilde iç içe geçer. Bu hiyerarşik düzende, yüksek seviyeli taksonlar daha fazla alt takson grubu barındırırken, en az alt takson grubuna sahip olan veya hiç barındırmayan birimler tür veya alt tür düzeyindedir; bu durum taksonomik hiyerarşinin ters piramit grafiğiyle gösterilir. [3]\n\n## Ana Taksonomik Seviyeler ve Linnaeus Sistemi\nCarl Linnaeus, *Systema Naturae* adlı eserlerinde ālem, sınıf, takım, cins, tür ve türün altında bir seviye olan varyete ile sınırlı bir derecelendirme ölçeği kullanmış ve popülerleştirmiştir. Bu tarihsel yaklaşımda amaç, gözlemlenebilir özelliklere dayanarak örnekleri tür düzeyinde hızlıca tanımlamak olduğundan, oluşturulan gruplar evrimsel bir süreç barındırmaz. Günümüzde ise bu sistem bilimsel adlandırma kodları ile düzenlenmektedir ve yaygın modern sistemlerde âlemden türe uzanan yedi temel basamak yer almaktadır. [4]\n\n\nBu yedi ana taksonomik **seviye**; âlem, şube (veya botanikte bölünme), sınıf, takım, familya, cins ve türden oluşur. Bu temel yedi seviyenin öncesinde, Carl Woese tarafından 1990 yılında önerilen ve hiçbir adlandırma kodunda geçmemesine rağmen günümüzde yaygın olarak kullanılan bir **üst âlem** (regio veya dominium) sekizinci temel basamak olarak yer alır. Âlemden türe doğru inildikçe kategoriler daha az genel hale gelir ve daha belirli yaşam formlarını barındırır; tersi yönde ise ortak atadan alınan fenotipik özelliklerle birbirine bağlı organizmalar gruplanır. [5]\n\n\nHerhangi bir türe resmî ad verildiğinde taksonomik seviyesi de belirlenir; bu sistemde temel seviyeler **tür** ve **cins**tir. Bir organizmaya tür adı verildiğinde o organizma belirli bir cinse bağlanmış olur ve cins adı tür adının ayrılmaz bir parçasını oluşturur. Organizmanın tanımlanması için yalnızca bu iki taksonomik seviyenin bilinmesi temel düzeyde yeterlidir. [6]\n\n\nTür adına aynı zamanda **ikili adlandırma** (binomal adlandırma) denir ve bu adlandırma iki kelimeden oluşur. Örneğin insan türünün zoolojik adı *Homo sapiens*'tir; buradaki ilk kelime olan *Homo* **cins adı**nı belirtir ve büyük harfle başlar, ikinci kelime olan *sapiens* ise türü belirtir ve küçük harfle başlar. Yazılı metinlerde bu isimler italik yazılır veya italik yazılamıyorsa altı çizilir. [7]\n\n## Zoolojik Adlandırma Kodları ve Alt Seviyeler\nUluslararası Zoolojik Adlandırma Kodu, zoolojik sınıflandırmalarda kullanılan adları üç ana gruba ayırır; bu gruplar familya grup adları, cins grup adları ve tür grup adları olarak belirlenmiştir. Bu gruplama, organizmaların taksonomik hiyerarşide hangi kategoride yer aldığını ve hangi adlandırma kurallarına tabi olacağını düzenler. [8]\n\nFamilya grup adları kategorisi, üst familya seviyesinden alt oymak seviyesine kadar olan basamakları kapsar. Bu kategoride yer alan taksonomik seviyeler sırasıyla üst familya, **familya**, alt familya, **oymak** ve alt oymaktır. Kodda yer alan kurallar, üst familyadan alt türe kadar olan ana ve ara basamaklar için doğrudan uygulanır; üst familyanın üzerindeki seviyeler için ise bu kurallar yalnızca kısmen geçerlidir. [9]\n\nÜst familya seviyesinden başlayarak alt oymak seviyesine kadar olan bu familya grubu adları, genellikle **tip cins** adı verilen temsilci bir cinsi temel alır ve standart sonekler alarak oluşturulur. Üst familya seviyesi *-oidea* sonecini, familya seviyesi *-idae* sonecini, alt familya seviyesi *-inae* sonecini, oymak seviyesi *-ini* sonecini ve alt oymak seviyesi ise *-ina* sonecini alır. Bu standart sonekler, zoolojik adlandırmalarda ilgili taksonun hangi familya grubuna ait olduğunu ve hiyerarşik yerini kesin olarak gösterir. [10]\n\nCins grup adları kategorisi, **cins** ve alt cins seviyelerini içerirken; tür grup adları kategorisi ise **tür** ve alt tür seviyelerini barındırır. Uluslararası Zoolojik Adlandırma Kodu kurallarına göre, cins grup adları ile tür grup adları arasında resmî olarak başka hiçbir seviyenin kullanımına izin verilmez. Bu kural, özellikle çok fazla tür içeren kalabalık soy ağaçlarında (kladlarda) adlandırma karmaşasını önlemek amacıyla konulmuştur.\n\nCins ve tür grupları arasında resmî ara basamakların bulunmaması, özellikle *Drosophila* gibi çok sayıda tür barındıran cinslerde taksonomistleri zorlar. Bu eksikliği gidermek ve pratiklik sağlamak amacıyla zoologlar bazen resmî olmayan tür grubu, tür alt grubu, tür kompleksi ve üst tür gibi ek ara seviyeler kullanırlar. Ancak bu terimler resmî kodlar tarafından tanımlanmamış olup yalnızca araştırma kolaylığı sunmak amacıyla geçici olarak tercih edilir. [11]\n\nFamilya ve bu basamağın üzerindeki daha yüksek seviyelerde, mevcut kategorilerin altında daha dar grupları ifade etmek amacıyla **infra** öneki kullanılır. \"Daha aşağı\" anlamına gelen bu önek, ilgili ana seviyenin altına yerleştirilen yeni bir alt basamağı tanımlar. Örneğin alt takım seviyesinin altında infra takım veya alt familya seviyesinin altında infra familya kategorisi bu yöntemle oluşturulur. [12]\n\n## Evrimsel Tarihçe ve Ortak Ata İlkesi\nGeçmişte bitki ve hayvan sınıflamalarında grupların başka grupların içinde yer aldığı iç içe bir düzen tespit edilmiş ve bu desenler, Charles Darwin'in Türlerin Kökeni adlı eseri yayımlanmadan çok önce, 18. yüzyılın sonlarına doğru hayvan ve bitki âlemlerini gösteren ağaç diyagramları biçiminde temsil edilmeye başlanmıştır. Bu erken dönem temsiller, organizmaların dış görünüş, organik yapı ve davranışlarındaki benzerliklere dayanan ve fenotipik özellikleri merkeze alan fenomenolojik yaklaşımlara dayanmaktaydı. Carl Linnaeus'un *Systema Naturae* adlı eserinde kullanılan sınıflandırma yapısı, evrim gibi herhangi bir türetici veya başlangıç süreci içermemekte, bunun yerine gözlemlenebilir özelliklere güvenmekte ve öncelikli olarak örneklerin tür düzeyinde hızlıca tanınmasını sağlayan bir kılavuz görevi görmekteydi.  [13]\n\n\nDarwin’in evrim teorisinin ortaya çıkışıyla birlikte, biyolojik bir sınıflandırmanın Darwinci **ortak ata** (**common descent**) ilkesini yansıtması gerektiği kısa sürede genel kabul görmüştür. Bu kuramsal dönüşüm, sınıflandırma sistemlerinin yalnızca dışsal benzerlikleri sıralayan statik kataloglar olmaktan çıkıp, organizmaların nesiller boyu geçirdiği tarihsel dönüşümleri ve soy bağı ilişkilerini simgeleyen dinamik ağlara evrilmesini tetiklemiştir. Bu bağlamda, fosil atalarıyla bağdaştırılan ilk modern gruplardan biri kuşlar olmuştur; o dönemde yeni keşfedilen *Archaeopteryx* ve *Hesperornis* fosillerini kullanan Thomas Henry Huxley, bu organizmaların 1842 yılında Richard Owen tarafından adlandırılan **dinozor** (**dinosaur**) grubundan evrimleştiğini öne sürmüştür. Ortaya çıkan bu betimleme, yani dinozorların kuşları \"meydana getirmesi\" ya da kuşların \"ataları olması\", evrimsel taksonomik düşüncenin temel alametifarikasını oluşturur. [14]\n\n\n1940'ların başındaki modern evrimsel sentezle birlikte, ana grupların evrimine ilişkin esasta modern bir anlayış yerleşmiş olup evrimsel taksonomi Linnean taksonomik seviyelerine dayandığı için bu iki terim modern kullanımda büyük ölçüde birbirinin yerine geçebilir niteliktedir. 1960'lardan bu yana gelişen **kladistik** (**cladistic**) yöntemde ise temel amaç, taksonların hiyerarşik bir evrimsel ağaç şeklinde düzenlenmesi ve adlandırılan tüm taksonların ortak bir ataya dayanan **monofiletik** (**monophyletic**) olmasıdır. Bir takson, atasal bir formun tüm **torunlarını** (**descendant**) içeriyorsa monofiletik olarak adlandırılır; buna karşılık, kendisinden torun gruplar çıkarılmış gruplar **parafiletik** (**paraphyletic**), yaşam ağacının birden fazla dalını temsil eden gruplar ise **polifiletik** (**polyphyletic**) olarak adlandırılır. Monofiletik gruplar, paylaşılan türemiş karakter durumları olan **sinapomorfi** (**synapomorphy**) kavramı temelinde tanınır ve teşhis edilir. [15]\n\n## Kladistik ve Monofiletik Gruplama\n1960'lardan bu yana geliştirilen kladistik yöntem, taksonların hiyerarşik bir evrimsel ağaç şeklinde düzenlenmesini amaçlar. Bu yöntemde temel hedef, adlandırılan tüm taksonların ortak bir ataya dayanan **monofiletik** olmasıdır. Bir takson, atasal bir formun tüm torunlarını içeriyorsa monofiletik olarak kabul edilir. [16]\n\nEğer bir gruptan bazı torun gruplar çıkarılmışsa bu yapılar **parafiletik** olarak adlandırılır. Yaşam ağacının birden fazla dalını temsil eden gruplar ise **polifiletik** adını alır. Bu durum, sınıflandırmanın evrimsel gerçekliği ne ölçüde yansıttığını belirleyen temel kriterleri oluşturur. [17]\n\nMonofiletik gruplar, organizmaların paylaşılan türemiş karakter durumları olan **sinapomorfi** kavramı temelinde tanınır ve teşhis edilir. Bu ortak karakterler, organizmaların yakın zamanda ortak bir atadan ayrıldığını kanıtlar. Aksini varsayan sınıflandırmalar evrimsel süreci doğru temsil edemez.",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Yorumlandı",
+    "alinti": "In biological taxonomy, a taxonomic rank determines the level that a group of organisms—either taxon or clade—occupies in a hierarchical system of classification, which is usually but not necessarily based on evolutionar…"
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Kullanıldı",
+    "alinti": "Ranks can be either \"absolute\", in which a pre-defined set of several descriptive terms (such as species, genus, tribe, family, order, class, phylum, kingdom, and domain) constitutes the set of allowable ranks for taxa; …"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Yorumlandı",
+    "alinti": "High-ranking taxa (e.g., domains or kingdoms) contain more sub-taxa groups than lower-ranking taxa, such as phyla or genera—as illustrated by the inverted pyramid graphic of taxonomic rank."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Kullanıldı",
+    "alinti": "There are 7 (or sometimes 8) ranks common to almost every popular modern system of absolute taxonomic ranks."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Kullanıldı",
+    "alinti": "These include seven main taxonomic ranks: kingdom, phylum or division, class, order, family, genus, and species; these seven ranks are often preceded by an eighth fundamental rank, that of domain, which was proposed by C…"
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Kullanıldı",
+    "alinti": "A taxon is usually assigned a rank when it is given its formal name."
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Taksonomik seviye",
+    "u": "https://tr.wikipedia.org/wiki/Taksonomik_seviye",
+    "tur": "Kullanıldı",
+    "alinti": "Örneğin insan türünün zoolojik adı Homo sapienstir."
+   },
+   {
+    "n": 8,
+    "ad": "Vikipedi (Türkçe): Taksonomik seviye",
+    "u": "https://tr.wikipedia.org/wiki/Taksonomik_seviye",
+    "tur": "Kullanıldı",
+    "alinti": "Uluslararası Zoolojik Adlandırma Kodu adları üç gruba ayırır: \"Familya grup adları\", \"cins grup adları\" ve \"tür grup adları\"."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Taksonomik seviye",
+    "u": "https://tr.wikipedia.org/wiki/Taksonomik_seviye",
+    "tur": "Kullanıldı",
+    "alinti": "Kodda bulunan kurallar üst familyadan alt türe kadar olan seviyeler için uygulanır."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Kullanıldı",
+    "alinti": "Superfamily (-oidea), Family (-idae), Subfamily (-inae), Tribe (-ini), Subtribe (-ina)"
+   },
+   {
+    "n": 11,
+    "ad": "Vikipedi (Türkçe): Taksonomik seviye",
+    "u": "https://tr.wikipedia.org/wiki/Taksonomik_seviye",
+    "tur": "Kullanıldı",
+    "alinti": "Zoologlar bazen resmî olmayan tür grubu, tür alt grubu, tür kompleksi ve üst tür gibi seviyeleri örneğin Drosophila çok türü olan cinslerde kolaylık olması açısından kullanırlar."
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Taksonomik seviye",
+    "u": "https://tr.wikipedia.org/wiki/Taksonomik_seviye",
+    "tur": "Kullanıldı",
+    "alinti": "Familya ve daha üst seviyelerde daha aşağı bir seviye için daha aşağı anlamında \"infra\" öneki kullanılabilir."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Yorumlandı",
+    "alinti": "A pattern of groups nested within groups was specified by Linnaeus' classifications of plants and animals, and these patterns began to be represented as tree diagrams of the animal and plant kingdoms toward the end of th…"
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Yorumlandı",
+    "alinti": "With Darwin's theory, it was soon generally accepted that a classification should reflect the Darwinian principle of common descent."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Kullanıldı",
+    "alinti": "The cladistic method has emerged since the 1960s."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Yorumlandı",
+    "alinti": "The salient feature is the arrangement of taxa in a hierarchical evolutionary tree, with the desired objective of all named taxa being monophyletic (based on a common ancestor)."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Taxonomic rank",
+    "u": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+    "tur": "Yorumlandı",
+    "alinti": "Groups that have descendant groups removed from them are termed paraphyletic, while groups representing more than one branch from the tree of life are called polyphyletic."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Taxonomic_rank",
+   "https://tr.wikipedia.org/wiki/Taksonomik_seviye"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
