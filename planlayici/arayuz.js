@@ -45,3 +45,34 @@ window.ekKomut=async t=>{let m;const goster=x=>{$('kocKart').textContent=x;retur
  if(/neyi.*ertel/.test(t)){const L=V.gorevler.filter(g=>g.erteleme).sort((a,b)=>b.erteleme-a.erteleme).slice(0,3);return goster(L.map(g=>`${g.ad}: ${g.erteleme} kez`).join('\n')||'Ertelenen iş yok.')}
  if(/yetiş(ir|ecek) m/.test(t)){const u=plan().uyarilar.filter(u=>/yetiş|sığma|geçti/.test(u));return goster(u.join('\n')||'Şu anki plana göre hepsi yetişiyor.')}
  return false};
+
+// Alarm: vakti gelen iş, onaylanana kadar titrer
+(()=>{
+const oku=()=>{try{return JSON.parse(al('pl-alarm'))||{}}catch(e){return{}}};
+const yaz=(k,v)=>{const L=oku(),bugun=gunu(new Date(Date.now()-864e5));for(const a in L)if(a<bugun)delete L[a];L[k]=v;koy('pl-alarm',JSON.stringify(L))};
+const etiket=el('label','Vakti gelince alarm çal (titreşim)'),kutu=el('input','',etiket);
+kutu.type='checkbox';kutu.style.cssText='width:auto;margin-right:10px';etiket.prepend(kutu);kutu.checked=al('pl-alarm-kapali')!=='1';
+kutu.onchange=()=>koy('pl-alarm-kapali',kutu.checked?'0':'1');$('s-ayar').prepend(etiket);
+let acik=false;
+function bak(){
+ if(acik||!sonPlan||al('pl-alarm-kapali')==='1')return;
+ const n=Date.now(),L=oku(),d=sonPlan.gunler[0];
+ const b=[...JSON.parse(al('pl-izle')||'[]'),...d.bloklar.map(x=>({...x,tarih:d.tarih}))].find(x=>{const k=L[x.tarih+'|'+x.ad+'|'+x.bas];
+  return k!==true&&!(k>n)&&an(x.tarih,x.bas)-(x.hazirlik||0)*60000<=n&&bitisAn(x)>n});
+ if(b)cal(b)}
+function cal(b){
+ acik=true;const k=b.tarih+'|'+b.ad+'|'+b.bas,pencere_=el('dialog','',document.body);
+ el('h2',b.ad,pencere_);el('p',`${b.bas} – ${b.son}`+(b.hazirlik?` · ${b.hazirlik} dk hazırlık`:''),pencere_);
+ const s=el('div','',pencere_);s.className='dugmeler';
+ const titre=()=>navigator.vibrate?.([700,300]);titre();const z=setInterval(titre,1000);
+ const bitir=()=>{clearInterval(z);navigator.vibrate?.(0);pencere_.close();pencere_.remove();acik=false};
+ const dugme=(ad,fn,c)=>{const d=el('button',ad,s);d.type='button';d.className=c||'';d.onclick=()=>{bitir();fn()}};
+ const g=V.gorevler.find(g=>g.id===b.id);
+ if(g)dugme('Bugün yapamam',()=>isaretle(g,'ertelendi',b),'sil');
+ dugme('10 dk sonra',()=>yaz(k,Date.now()+6e5));
+ dugme(g?'Başladım':'Tamam',()=>yaz(k,true),'ana');
+ pencere_.oncancel=e=>e.preventDefault();
+ pencere_.onclose=()=>{if(acik&&pencere_.isConnected)bitir()};
+ pencere_.showModal();s.querySelector('.ana').focus()}
+setInterval(bak,5000);
+})();
