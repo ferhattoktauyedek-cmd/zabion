@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-5250941
+Lisans: CC BY 4.0
+Üreten: Reactome: Negative epigenetic regulation of rRNA expression
+Durum: otomatik yerleştirildi, henüz onaylanmadı
