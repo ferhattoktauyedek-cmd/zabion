@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-5617833
+Lisans: CC BY 4.0
+Üreten: Reactome: Cilium Assembly
+Durum: otomatik yerleştirildi, henüz onaylanmadı
