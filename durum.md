@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 14:09:08 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
 - 31.12.2026 13:53:33 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller 200’lük toplu kaydediliyor (denenmedi).
 - 31.12.2026 13:53:21 · güncellendi: core/muze.html · Görsel klasörü artık 1000 dosya sınırı olmadan okunuyor (denenmedi).
 - 31.12.2026 13:37:55 · güncellendi: core/core.html · GitHub’da site kapalıyken de görsel toplayan robot eklendi (Başlat ve Durdur düğmeli; denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 22:07:41 · güncellendi: index.html · 29.12.2026: core/core.html’de bütün konulara yeni çerçeveler, iNaturalist, GBIF, PhyloPic, RCSB PDB aramaları ve elle bakılacak site bağlantıları eklendi; boş çerçevede aday araması kendiliğinden başlıyor (telefonda denenmedi).
 - 29.12.2026 21:34:59 · güncellendi: index.html · 29.12.2026: core/core.html’de Biyolojik Yapılar’a Organlar ve Sistemler eklendi; Sistemler seçimi hayvan dokularından kaldırıldı, Hayvanlar’da duruyor (telefonda denenmedi).
 - 29.12.2026 21:34:46 · güncellendi: core/core.html · Biyolojik Yapılar'a Organlar ve Sistemler eklendi; Sistemler seçimi hayvan dokularından kaldırıldı (telefonda denenmedi).
-- 29.12.2026 21:23:37 · güncellendi: index.html · 29.12.2026: Devir notu ve Core linki eklendi.
