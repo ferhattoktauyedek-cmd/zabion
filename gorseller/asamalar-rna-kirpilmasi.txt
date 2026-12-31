@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-72172
+Lisans: CC BY 4.0
+Üreten: Reactome: mRNA Splicing
+Durum: otomatik yerleştirildi, henüz onaylanmadı
