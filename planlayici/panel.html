@@ -24,6 +24,7 @@ dialog h2{margin:0 0 12px}dialog label{display:block;margin:10px 0;color:var(--s
 #sinavlar details{background:none;border:0;padding:0}#sinavlar summary{min-height:32px}
 .soyle{display:flex;gap:6px;align-items:center}.soyle input{flex:1;min-width:0;margin:0}.soyle button{margin:0;min-width:48px;height:48px;display:grid;place-items:center;padding:0}#kocKart:not(:empty){background:var(--c);border:1px solid var(--y);border-radius:16px;padding:12px 16px;margin-top:8px;white-space:pre-line}
 #durum{position:fixed;bottom:82px;left:24px;right:24px;margin:0;text-align:center;pointer-events:none;z-index:2;text-shadow:0 0 6px #000}
+li{position:relative;padding-right:52px}li button.kalem{position:absolute;top:8px;right:8px;margin:0;width:36px;min-height:36px;padding:0;display:grid;place-items:center;background:transparent}
 </style>
 <p id="tarih"></p><h1>ZABİON</h1><p id="durum" role="status">Yükleniyor…</p>
 <section id="s-bugun"><div id="soru"></div><div id="simdi" hidden></div><div id="koc"><div class="soyle"><input id="istek" aria-label="Zabion’a söyle" placeholder="Zabion’a söyle…" enterkeyhint="send"><button id="mik" type="button" aria-label="Sesle söyle"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><button id="gonder" type="button" class="ana" aria-label="Gönder"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div><div id="kocKart" aria-live="polite"></div></div><div id="sinavlar"></div><div id="uyari"></div><div id="oneri"></div><button id="yenile">Planı yenile</button><h2>Günün akışı</h2><ul id="bugun"></ul><h2 id="yakBaslik">Yaklaşanlar</h2><div id="yaklasan"></div></section>
@@ -55,6 +56,7 @@ dialog h2{margin:0 0 12px}dialog label{display:block;margin:10px 0;color:var(--s
 <script src="kural.js"></script>
 <script src="yz.js"></script>
 <script src="komut.js"></script>
+<script src="anlama.js"></script>
 <script>
 const $=i=>document.getElementById(i),el=(t,m,p)=>{const e=document.createElement(t);e.textContent=m;p?.append(e);return e};
 const al=k=>localStorage.getItem(k),koy=(k,v)=>localStorage.setItem(k,v),gunu=(d=new Date())=>d.toLocaleDateString('sv');
@@ -170,6 +172,7 @@ function sorCiz(){const a=$('soru');a.textContent='';for(const b of JSON.parse(a
  const k=el('p',`Yaptın mı? ${b.ad} (${b.bas}–${b.son}) `,a);el('button','Yaptım',k).onclick=()=>isaretle(g,'yapildi',b);el('button','Yapamadım',k).onclick=()=>isaretle(g,'ertelendi',b)}}
 // Bugün ekranındaki büyük kart: süren ya da sıradaki iş
 let sonPlan=null;
+const KALEM='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4zM13 7l4 4"/></svg>';
 function simdiCiz(){const a=$('simdi');if(!sonPlan)return;a.textContent='';sorCiz();const n=Date.now();
  const tum=[...JSON.parse(al('pl-izle')||'[]'),...sonPlan.gunler[0].bloklar.map(b=>({...b,tarih:sonPlan.gunler[0].tarih}))].filter(b=>bitisAn(b)>n);
  const b=tum.find(b=>an(b.tarih,b.bas)<=n)||tum.sort((x,y)=>an(x.tarih,x.bas)-an(y.tarih,y.bas))[0];a.hidden=!b;if(!b)return;const suruyor=an(b.tarih,b.bas)<=n;
@@ -182,19 +185,20 @@ function ciz(){
  p.uyarilar.forEach(u=>el('p','⚠ '+u,$('uyari')));
  const dk=t=>+t.slice(0,2)*60+ +t.slice(3),E=(V.etkinlik||[]).filter(e=>e.tarih>=gunu());
  E.forEach((x,i)=>E.slice(i+1).forEach(y=>{if(x.tarih===y.tarih&&x.bas<y.son&&y.bas<x.son)el('p',`⚠ Çakışma: ${x.ad} ve ${y.ad} (${tarihli(x.tarih+'T12:00')})`,$('uyari'))}));
- const satir=(b,l,bugunMu)=>{const li=el('li',`${b.bas}–${b.son} ${b.ad}${b.hazirlik?` (${b.hazirlik} dk hazırlık)`:''} `,l),g=V.gorevler.find(g=>g.id===b.id);li.className=b.tur;
-  if(bugunMu&&g){el('br','',li);el('button','Ertele',li).onclick=()=>isaretle(g,'ertelendi',b)}};
+ const satir=(b,l,bugunMu,tarih)=>{const li=el('li',`${b.bas}–${b.son} ${b.ad}${b.hazirlik?` (${b.hazirlik} dk hazırlık)`:''} `,l),g=V.gorevler.find(g=>g.id===b.id);li.className=b.tur;
+  if(bugunMu&&g){el('br','',li);el('button','Ertele',li).onclick=()=>isaretle(g,'ertelendi',b)}
+  const k=el('button','',li);k.type='button';k.className='kalem';k.setAttribute('aria-label',b.ad+' düzenle');k.innerHTML=KALEM;k.onclick=()=>blokDuzenle(b,tarih)};
  p.gunler.forEach(d=>{const F=d.bloklar.filter(b=>b.tur==='sabit');F.forEach((x,i)=>F.slice(i+1).forEach(y=>{if(x.bas<y.son&&y.bas<x.son&&!(V.etkinlik||[]).some(e=>e.ad===x.ad)|| x.bas<y.son&&y.bas<x.son&&!(V.etkinlik||[]).some(e=>e.ad===y.ad))el('p',`⚠ Çakışma: ${x.ad} ve ${y.ad} (${tarihli(d.tarih+'T12:00')})`,$('uyari'))}))});
  p.gunler.forEach((d,i)=>{const yuk=d.bloklar.filter(b=>b.tur==='gorev'||b.tur==='arge').reduce((a,b)=>a+dk(b.son)-dk(b.bas),0),k=el('details','',$('hafta'));
   const oz=el('summary',`${i?tarihli(d.tarih+'T12:00'):'Bugün'} · ${+(yuk/60).toFixed(1)} sa çalışma`,k);const c=el('meter','',oz);c.max=360;c.value=yuk;const l=el('ul','',k);
-  d.bloklar.forEach(b=>{satir(b,l);if(!i)satir(b,$('bugun'),true)})});
+  d.bloklar.forEach(b=>{satir(b,l,false,d.tarih);if(!i)satir(b,$('bugun'),true,d.tarih)})});
  if(!$('bugun').children.length)el('li','Bugün için başka iş yok.',$('bugun'));
  V.gorevler.filter(g=>!g.bitti).forEach(g=>satirDugme($('liste'),g.ad,g.son?'Son: '+tarihli(g.son):'',saatYaz(g.sure),()=>gorevDuzenle(g)));
  sinavCiz();
  oneriCiz(p);ayCiz();
  analiz();gecmis();yaklasanCiz();
  $('once_dk').value=V.rutin.once??15;$('arge').value=V.rutin.arge??180;$('hazR').value=V.rutin.hazRandevu??30;$('hazS').value=V.rutin.hazSinav??60;$('calBas').value=V.rutin.calBas||'09:00';$('calSon').value=V.rutin.calSon||'22:00';$('kalk').value=V.rutin.kalk;$('yat').value=V.rutin.yat;
- $('sabit').value=V.rutin.sabit.filter(x=>!x.tarih).map(x=>`${x.ad} ${x.bas}-${x.son} ${(x.gunler||[0,1,2,3,4,5,6]).join('')} ${x.hazirlik||0}`).join('\n');
+ $('sabit').value=V.rutin.sabit.filter(x=>!x.tarih&&!x.ayinGunu).map(x=>`${x.ad} ${x.bas}-${x.son} ${(x.gunler||[0,1,2,3,4,5,6]).join('')} ${x.hazirlik||0}`).join('\n');
  $('esnek').value=V.rutin.esnek.map(x=>x.sonra?`${x.ad} sonra:${x.sonra} ${x.sure}`:`${x.ad} ${x.en}-${x.gec} ${x.sure}${x.aralik>1?' '+x.aralik+'gün':''}`).join('\n');
 }
 const saatYaz=dk=>+(dk/60).toFixed(1)+' sa';
@@ -243,7 +247,8 @@ $('rutinKaydet').onclick=()=>{if(!hazir)return de('Veri yüklenmeden kaydedilmez
  const esnek=satirlar('esnek',new RegExp(`^(.+?) +(${S.replace('(','(?:')})-(${S.replace('(','(?:')}) +(\\d+)(?: +(\\d+)gün)?$`),m=>({ad:m[1],en:m[2],gec:m[3],sure:+m[4],aralik:+m[5]||1,tbas:V.rutin.esnek.find(e=>e.ad===m[1])?.tbas||gunu()}));
  if(!$('kalk').value||!$('yat').value)throw Error('Kalkış ve yatış saatini gir.');
  esnek.push(...bagliler);$('esnek').value=duzMetin;
- const ek=x=>({...x,atla:V.rutin.sabit.find(y=>y.ad===x.ad&&y.bas===x.bas)?.atla});sabit.splice(0,sabit.length,...sabit.map(ek),...V.rutin.sabit.filter(x=>x.tarih));
+ const ek=x=>({...x,atla:V.rutin.sabit.find(y=>y.ad===x.ad&&y.bas===x.bas)?.atla});sabit.splice(0,sabit.length,...sabit.map(x=>({...ek(x),bitis:V.rutin.sabit.find(y=>y.ad===x.ad&&y.bas===x.bas)?.bitis})),...V.rutin.sabit.filter(x=>x.tarih||x.ayinGunu));
+ esnek.forEach(x=>{const o=V.rutin.esnek.find(y=>y.ad===x.ad);if(o)for(const k of ['gunler','bitis','atla'])if(o[k])x[k]=o[k]});
  V.rutin={...V.rutin,once:Math.max(0,+$('once_dk').value||0),arge:+$('arge').value,hazRandevu:+$('hazR').value,hazSinav:+$('hazS').value,calBas:$('calBas').value,calSon:$('calSon').value,kalk:$('kalk').value,yat:$('yat').value,sabit,esnek};degisti('rutin değişti')}catch(e){de(e.message)}};
 $('ekle').onclick=()=>{const ad=$('ad').value.trim(),sure=+$('sure').value;
  if(!hazir)return de('Veri yüklenmeden kaydedilmez.');if(!ad||!(sure>0))return de('Ad ve süre gerekli.');
@@ -300,7 +305,7 @@ $('anla').onclick=async()=>{
  if(kalan.length<satir.length){onceki=eski;oncekiEsnek=rutinDegisti?eskiEsnek:null;$('geri').hidden=false;degisti('cümleyle ekleme')}
 };
 // "spor sil", "yarınki toplantıyı iptal et"
-async function silOku(c){const m=kucuk(c).trim().replace(/[.!]+$/,'').match(/^(.+?)\s+(sil|kaldır|çıkar|iptal et|iptal)$/);if(!m)return false;
+async function silOku(c){if(await window.akilliKomut?.(c))return true;const m=kucuk(c).trim().replace(/[.!]+$/,'').match(/^(.+?)\s+(sil|kaldır|çıkar|iptal et|iptal)$/);if(!m)return false;
  const gun=/yarın/.test(m[1])?gunu(new Date(Date.now()+864e5)):/bugün/.test(m[1])?gunu():null;
  const q=m[1].replace(/(yarınki|bugünkü|yarın|bugün)/g,'').replace(/\s+(görevini|görevi|rutinini|rutini|dersini|dersi)$/,'').trim(),kok=q.replace(/['’]?(y?[ıiuü]|n[ıiuü])$/,'');
  const uy=x=>(kucuk(x.ad).includes(q)||kok.length>2&&kucuk(x.ad).includes(kok))&&(!gun||(x.tarih||x.son?.slice(0,10))===gun);
