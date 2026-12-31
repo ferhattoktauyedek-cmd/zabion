@@ -2052,5 +2052,236 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "Canlılar Atlasıİkili adlandırma": {
+  "baslik": "İkili adlandırma",
+  "metin": "## Tarihsel Arka Plan ve Polinomial Sistem\nModern bilimsel sınıflandırma sisteminin temelini oluşturmadan önce, canlı türlerini adlandırmak amacıyla **polinomial adlandırma** sistemi kullanılırdı. Bu erken dönem yaklaşımında, her bir bilimsel ad bir **cins adı** ile bu ismi takip eden bir ila birkaç kelimeden oluşan özel bir bileşenden meydana gelirdi. Bu sistemin temel yapısı, adların aynı anda iki farklı işlevi birden yerine getirmesini zorunlu kılıyordu. Bu işlevlerden ilki türü tanımlamak veya etiketlemek, ikincisi ise türün ayrıntılı bir tanımını veya teşhisini sağlamaktı.  [1]\n\n\nPolinomial adlandırma sistemi, az sayıda tür barındıran basit cinsler içinde oldukça elverişli bir şekilde işlerdi. Sınırlı tür çeşitliliğinin bulunduğu bu durumlarda, tek kelimelik bir cins adı ile tek kelimelik açıklayıcı bir kelimenin birleşimi türleri birbirinden ayırmak için yeterli oluyordu. Ancak zamanla doğada yeni türler keşfedildikçe, sistemin işleyişinde yapısal aksaklıklar baş gösterdi. Açıklayıcı doğanın bir zorunluluk olması, yeni keşfedilen benzer türleri birbirinden ayırmak için ek sıfatların ve tanımlayıcı ibarelerin adlara eklenmesini tetikledi. Bu durum, adların kaçınılmaz olarak uzamasına ve hantal bir hâl almasına yol açtı. [2]\n\n\nBu sistemsel hantallığın en net örneği, günümüzde **Plantago media** olarak bilinen bitkinin geçmişte maruz kaldığı isimlendirmedir. Bu türü tanımlamak için polinomial sistemde \"Plantago foliis ovato-lanceolatus pubescentibus, spica cylindrica, scapo tereti\" gibi metrelerce uzunlukta tanımlayıcı ibareler kullanılırdı. Burada geçen *Plantago* yapısı bitkinin ait olduğu cinsi belirtirken, takip eden uzun kelime öbeği ise tüylü yumurtamsı-mızrak biçimli yaprakları, silindirik başak başını ve silindirik çiçek sapını ifade eden ayrıntılı bir tanım işlevi görüyordu.  [3]\n\n\nAçıklayıcı doğanın doğurduğu bu karmaşa, adlandırma sisteminin temel hedefleri olan etiketleme ve tanımlama amaçlarının birbiriyle bağdaşmadığını, yani uyumsuz olduğunu ortaya koydu. Bilim insanları, adlandırma ile tanımsal betimlemenin aynı yapıda birleştirilmesinin işlevsiz olduğunu fark ettiler. Eğer bir türün adı aynı zamanda onun tam bir tanımı olmaya çalışırsa, yeni özellikler keşfedildikçe veya benzer türler bulundukça isimlerin sürekli olarak uzaması kaçınılmaz hâle geliyordu. Bu yapısal aksaklık, bilimsel iletişimi zorlaştırıyor ve hataya açık, akılda tutulması imkânsız bir bilgi yığını yaratıyordu. [4]\n\n## Carl Linnaeus ve İkili Adlandırmanın Doğuşu\nPolinomial sistemin yarattığı karmaşayı ortadan kaldırmak amacıyla, İsveçli botanikçi ve hekim **Carl Linnaeus** (1707–1778), türlerin adlandırılmasında devrim niteliğinde bir yaklaşım geliştirmiştir. Bu süreç, bilim insanlarının adlandırma ile tanımsal betimleme işlevlerini birbirinden ayırmasını tetiklemiş ve adların işlevselliğini artırmıştır. Linnaeus, 1753 yılında yayımladığı çığır açıcı eseri *Species Plantarum* ile **ikili adlandırma** (binomial nomenklatür) sistemini tutarlı ve sistematik bir şekilde uygulamaya başlamıştır. Daha önceleri *Critica Botanica* (1737) ve *Philosophia Botanica* (1751) gibi eserlerinde de ipuçlarını verdiği bu yöntem, uzun ve hantal tanımlayıcı ibarelerin yerini almıştır. [5]\n\n\nBu devrimsel sistemin temel mantığı, bir **cins adı** (genus name) ile bunu izleyen tek kelimelik bir **trivyal ad** (*nomen triviale*) bileşimine dayanır. Günümüz terminolojisinde trivyal ad, botanikte **spesifik epitet** (specific epithet) veya zoolojide **spesifik ad** (specific name) olarak adlandırılmaktadır. Örneğin, modern insanlar *Homo* cinsine ve bu cins içinde *Homo sapiens* türüne dahildir; burada ilk kelime cinsi belirtirken ikinci kelime türü cins içindeki diğer bireylerden ayırır. Bu yapı sayesinde, isimlerin işlevi etiketleme ve uluslararası düzeyde anlaşılabilirlik kazanmış, ortak isimlerin dilden dile değişen karmaşası ortadan kalkmıştır. [6]\n\n\nLinnaeus'un getirdiği bu yenilik, bir adın artık betimleyici olmak zorunda olmadığını, aksine tür için sadece benzersiz bir etiket işlevi görebileceğini kanıtlamıştır. Bu esneklik sayesinde epitetler veya cins adları, doğadaki fiziksel özelliklerin ötesinde insan isimlerinden de türetilebilmiştir. Örneğin, Gerard'ın uzun *Phalangium ephemerum virginianum* tanımı, İngiliz botanikçi John Tradescant the Younger'ın onuruna *Tradescantia virginiana* olarak kısaltılmıştır. Benzer şekilde, papağan familyasından bir kuş, Doğu papağanlarını Yunanistan'a getiren Büyük İskender'e atfen *Psittacus alexandri* olarak adlandırılmıştır. [7]\n\n\nBu sistemin aksamadan çalışması ve evrensel bir nitelik kazanması, adlandırmanın katı kurallara bağlanmasını zorunlu kılmıştır. Farklı disiplinler, Linnaeus'un eserlerini bu sistemin miladı olarak kabul etmişlerdir; botanikte *Species Plantarum* eseriyle 1753 yılı başlangıç noktası kabul edilirken, zoolojide *Systema Naturae* eserinin 10. basımının yayımlandığı 1 Ocak 1758 tarihi esas alınmıştır. Bu tarihsel ve mantıksal temel, bilimsel iletişimde ekonomik, kararlı ve doğrulanabilir bir dil yaratmış, polinomial sistemin yarattığı bilgi yığınını kalıcı olarak tasfiye etmiştir. [8]\n\n## İkili Adlandırma Kuralları ve Dil Bilgisi\nLatince, 18. yüzyılda sanat ve bilimlerin temel dili olması nedeniyle bilimsel adlandırmanın kökenini oluşturur; ancak bir türün eksiksiz iki parçalı adı, dil bilgisel olarak Latince bir ifade şeklinde işleme tabi tutulur. Bu bağlamda, türleri adlandırmak için kullanılan biçimsel sistem olan **ikili adlandırma**, kelime kökenleri Latince olmak zorunda olmasa da kelime yapıları ve yazım kuralları bakımından tamamen Latin gramer kurallarına uyarlanır. Adın ilk bileşeni olan **cins adı**, ilgili türün ait olduğu cinsi tanımlarken, ikinci bileşen olan **epitet adı** (veya zoolojideki adıyla **spesifik ad**), türü cins içerisindeki diğer türlerden ayırt eder. [9]\n\nCins adının ilk harfi yazıda her zaman büyük harfle başlatılır ve bu ad, ilgili adlandırma kodunun yetki alanı içinde benzersiz olmak zorundadır. Cins adı gramer açısından aday hâlde bulunan Latince tekil bir isim olarak ele alınmak zorundadır. Buna karşılık, epitet adının ilk harfi, özel bir isimden türetilmiş olsa dahi hiçbir zaman büyük harfle yazılmaz. Normal metin içinde her iki parça da italik olarak dizilir; eğer ad elle yazılıyorsa altı çizilir. Örneğin, Thomas Drummond adlı botanikçinin onuruna adlandırılan yıllık phlox bitkisinin adı *Phlox drummondii* şeklinde yazılır ve metin içinde bu tür ilk kez tanıtıldıktan sonraki anmalarda cins adı ilk harfine kısaltılarak *P. drummondii* biçimini alabilir. [10]\n\nCins adı ile epitet adını oluşturan kelimeler klasik, orta çağ veya modern dönem Latince sözcüklerden türetilebileceği gibi, klasik Yunanca sözcüklerin Latinceye dönüştürülmüş biçimlerinden de kaynaklanabilir. Örneğin, Yunanca bir cins adı olan *Erythroxylum*, kırmızı anlamına gelen *erythros* ile ahşap anlamına gelen *xylon* sözcüklerinden türetilmiş olup, sonundaki nötr Yunanca *-on* eki Latincedeki nötr *-um* ekine dönüştürülmüştür. Bunun yanı sıra, kelime kökenleri Aymara ve Keçuşça gibi diğer dillerden, kişi adlarından ya da coğrafi yer isimlerinden de alınabilir. Eğer epitet adı bir kişi adından türetiliyorsa, bitkilerde (ICNafp koduna göre) ve hayvanlarda (ICZN koduna göre) farklı kurallar uygulanır; bitkilerde isim önce Latinceye uyarlanıp iyelik bildiren genitif hâle getirilirken, zoolojide ek doğrudan kişi adının sonuna eklenebilir. [11]\n\nİkinci parça konumundaki epitet adının dil bilgisel yapısı üç farklı biçimde kurgulanabilir ve her bir formun kendine özgü kuralları bulunur. Birinci ihtimal olarak epitet bir sıfat olabilir; bu durumda sıfatın biçimi, cins adının gramatik cinsiyeti ile uyum sağlamak zorundadır. Latince isimler eril, dişil ve nötr olmak üzere üç cinsiyete sahip olduğundan, sıfatlar niteledikleri cins adının cinsiyetine göre ek alır; örneğin, *Passer domesticus* adındaki *domesticus* erkeğe uyarlanırken, dişil olan *Nandina* cinsinde bu ad *Nandina domestica* şeklini alır. İkinci ihtimal olarak epitet, aday hâlde bir isim olabilir ve cins adıyla **uyum** (apposition) oluşturur; bu durumda iki ismin cinsiyetçe uyuşması zorunlu değildir, nitekim dişil olan *Panthera* ile eril olan *leo* birleşerek *Panthera leo* adını oluşturur. [12]\n\nÜçüncü ihtimal olarak epitet, iyelik bildiren genitif hâlde bir isim olabilir ve bu yapı genellikle bir kişinin ya da yerin adını belirtmek için kullanılır. Genitif durum, kelimenin çekimine bağlı olarak tekilde eril ve nötrler için *-ii* veya *-i*, çoğulda *-orum*; dişil isimler için ise tekilde *-ae*, çoğulda *-arum* ekleriyle kurulur. Örneğin, *Pantholops hodgsonii* veya *Magnolia hodgsonii* adındaki *-ii* eki, adın adcandığı kişinin bir erkek olduğunu gösterirken, eğer kişi kadın olsaydı *-ae* eki kullanılacaktı. Cins adı kod içinde tek olmak zorundayken, epitet adı farklı cinslerde tekrar tekrar kullanılabilir; ancak tam ikili ad her bir nomenclatür kodu içinde benzersiz olmak zorundadır. [13]\n\n## Hiyerarşik Sınıflandırma ve Taksonomi\nCanlılar arasındaki benzerlik ve farklılık derecelerini ayırt etmek ve biyolojik çeşitliliği düzenlemek amacıyla İsveçli botanikçi Carl Linnaeus tarafından geliştirilen **taksonomi**, organizmaların sınıflandırılması pratiğidir; burada \"taxis\" düzenleme, \"nomos\" ise yöntem anlamına gelir. Sınıflandırma sürecinde, benzerlik düzeylerini belirlemek üzere kullanılan her bir sınıflandırma grubuna **takson** (çoğulu **taksa**) adı verilir ve bu hiyerarşik yapı en geniştir en özele doğru belirli basamaklardan oluşur. Taksonomik basamakların hiyerarşik sıralaması en üstten en alta doğru; alan, âlem, şube, sınıf, takım, aile, cins ve tür şeklindedir. Bu hiyerarşide en geniş kategori **alan** iken, en spesifik kategori **tür** basamağıdır. [14] [15] [16]\n\n\n\n\nHiyerarşik basamakların en tepesinde yer alan alan kategorisi, prokaryotik ve ökaryotik hücre yapısı arasındaki temel farklılıklara dayanarak üç gruba ayrılır. Bilim insanlarının yeni keşifler ve bilgiler doğrultusunda organizmaları yeniden organize etmesi sonucunda **alan** taksonu Carl Woese tarafından 1990 yılında sisteme dâhil edilmiştir. Bu bağlamda, güncel taksonomide arkeler, öbakteriler ve ökaryotlar olmak üzere üç temel alan bulunur. [17] [18]\n\n\n\nÜç alanın altında, organizmaların hücresel özelliklerine ve evrimsel kökenlerine göre altı **âlem** yer alır. Arkeler alanı aşırı çevresel koşullarda yaşayan **arkebakteriler** grubunu kapsarken, öbakteriler alanı günlük yaşamda karşılaşılan daha tipik bakterileri içeren öbakteri âlemini barındırır. Dünyadaki görünür canlıların büyük kısmını kapsayan ökaryotlar alanı ise protista, mantarlar, bitkiler ve hayvanlar olmak üzere dört farklı âlem altında incelenir. [19] [20]\n\n\n\nÂlem basamağının hemen altında yer alan ve omurgasızlar ile omurgalılar gibi ana grupları kapsayan **şube** kategorisi bulunur. Şubenin altında organizmaların fizyolojik ve anatomik ortak özelliklerine göre **sınıf**, sınıfın altında ise benzer yapısal ve ekolojik özellikleri paylaşan **takım** basamakları yer alır. Takım basamağından sonra gelen ve organizmalar ile yakın akrabalarının özel karakterlerini belirten **aile** kategorisi konumlanır. [21] [22] [23]\n\n\n\n\nHiyerarşinin alt basamaklarında ise ikili adlandırma sisteminin temel yapı taşları olan **cins** ve tür yer alır; cins, organizmanın ikili adındaki ilk kelimeyi oluştururken, tür en özel ve spesifik sınıflandırma birimini teşkil eder. Örneğin Avrupa tavşanının (*Lepus europaeus*) hiyerarşik sıralaması incelendiğinde, bu organizma sırasıyla ökaryotlar alanından başlayıp hayvanlar âlemine, kordalılar şubesine, memeliler sınıfına, lagomorpha takımına, leporidae ailesine ve en nihayetinde *Lepus* cinsine ait *Lepus europaeus* türüne kadar daralan bir basamak zinciri izler. Şayet bu sınıflandırma basamaklarında herhangi bir kural dışılık veya aksama olursa, organizmaların akrabalık ilişkileri yanlış yorumlanır ve taksonomik bütünlük bozulur. [24] [25]\n\n## Kodlar ve Otorite Atıfları\nBilimsel adlandırma süreçlerinin keyfiliğini önlemek ve uluslararası düzeyde geçerliliği sağlamak amacıyla, **ikili adlandırma** sisteminin uygulanması çeşitli uluslararası mutabakata dayalı kurallar bütünü olan **nomenklatür kodu** tarafından yönetilir. Bu kodlar arasında en önemlileri, hayvanlar için **Uluslararası Zoolojik Nomenklatür Kodu** (**ICZN**) ve algler, mantarlar ile bitkiler için **Uluslararası Nomenklatür Kodu** (**ICNafp** veya **ICN**) olarak belirlenmiştir; ayrıca bakteriler için ICNB ve virüsler için ICTV sistemleri de mevcuttur. Her bir kod, ilgili organizma grubunun adlandırılmasında uyulması zorunlu olan yönergeleri belirler; şayet bu kurallara uyulmazsa bilimsel iletişimde karışıklıklar baş gösterir ve taksonomik denge bozulur. [26]\n\n\nAkademik ve bilimsel metinlerde, ikili adın en azından ilk veya ana kullanımından sonra, o adı ilk yayımlayan bilim insanını belirtmek için **otorite** atfı eklenir. Zoolojide ICZN kurallarına tabi adlar için yazarın soyadı genellikle tam olarak yazılır ve bunu yayım tarihi izler; örneğin \"Patella vulgata Linnaeus, 1753\" ifadesindeki Linnaeus adı ve 1753 yılı, türün tanımının ilk kez yapıldığı kaynağı gösterir. Botanikte ise ICNafp kuralları gereği yazar adı standart bir kısaltmaya indirgenir ve tarih atlanır; örneğin \"Amaranthus retroflexus L.\" yazımındaki \"L.\" harfi, Carl Linnaeus için kullanılan onaylı botanikçi kısaltma görevini üstlenir. [27]\n\n\nBir tür zamanla bir cinsten diğerine taşındığında, her iki kod da orijinal yazarın adını yay ayraç (parantez) içine alarak durumu belirtir. ICNafp ayrıca bu değişikliği yapan kişinin adının da verilmesini zorunlu koutuğundan orijinal ad **basionim** olarak anılırken, ICZN ise cinsi değiştiren kişinin adının veya tarihinin verilmesini zorunlu kılmamaktadır. Örneğin bitkilerde *Hyacinthoides italica* (L.) Rothm. kullanımında Linnaeus türü ilk adlandıran kişi iken Rothm. cinsi değiştirendir; hayvancılıkta ise *Passer domesticus* (Linnaeus, 1758) örneğinde orijinal adı veren Linnaeus parantez içindedir ancak cinsi değiştiren Mathurin Jacques Brisson adı kod gereği dışarıda bırakılır. [28]\n\n## Nomenklatür Problemleri ve Çözümleri\nBir türün zaman içinde yeni bir **cins** yapısına taşınması, taksonomik bilgilerin güncellenmesiyle doğrudan tetiklenir. Bu yer değiştirme sürecinde, eski **spesifik epitet** veya **belirli ad**, yeni cinste zaten önceden kullanılmış olabilir. Aksama durumunda, yani aynı ismin çakışması halinde, ikili adlandırma sisteminde adın değiştirilmesi zorunluluğu doğar. [29]\n\n\nCins değişikliklerinin tetiklediği diğer bir mekanik sorun, cins adını niteleyen sıfatların cinsiyet uyumundan kaynaklanır. Latince gramer kurallarına göre **spesifik sıfat**, yeni cinsin gramatik cinsiyetiyle uyum sağlamak zorundadır. Ad, yeni cinse uyarlandığında cinsiyet uyumsuzluğu meydana gelirse, sıfatın son eki değiştirilerek yeni cins adı ile uyumlu hale getirilir. [30]\n\n\nFarklı taksonomik kodlar kullanıldığı için, cins adları yalnızca kendi kodlarının sınırları içinde benzersiz kabul edilir. Bu durum, farklı krallıklarda yer alan organizmaların aynı cins adını paylaşmasıyla **eş adlılık** (homonimi) sorununu ortaya çıkarır. Bu aksaklık, özellikle zooloji ve botanik arasında en az 1.258 kez cins adı çakışması yaşanmasına yol açmıştır. [31]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "Before the adoption of the modern binomial system of naming species, a scientific name consisted of a generic name combined with a specific name that was from one to several words long."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "In a simple genus that contained few species, it was easy to tell them apart with a one-word genus and a one-word specific name; but as more species were discovered, the names necessarily became longer and unwieldy—for i…"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Yorumlandı",
+    "alinti": "Plantago foliis ovato-lanceolatus pubescentibus, spica cylindrica, scapo tereti (\"plantain with pubescent ovate-lanceolate leaves, a cylindric spike and a terete scape\"), which we know today as Plantago media."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Yorumlandı",
+    "alinti": "These two goals were eventually found to be incompatible."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Yorumlandı",
+    "alinti": "The adoption by biologists of a system of strictly binomial nomenclature is due to Swedish botanist and physician Carl Linnaeus (1707–1778)."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Yorumlandı",
+    "alinti": "The first part of the name – the generic name – identifies the genus to which the species belongs, whereas the second part – the specific name or specific epithet – distinguishes the species within the genus."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Yorumlandı",
+    "alinti": "Linnaeus's trivial names introduced the idea that the function of a name could simply be to give a species a unique label, meaning that the name no longer needed to be descriptive."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Yorumlandı",
+    "alinti": "In botany, the starting point will often be in 1753 (the year Carl Linnaeus first published Species Plantarum)."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "The first part of the name – the generic name – identifies the genus to which the species belongs, whereas the second part – the specific name or specific epithet – distinguishes the species within the genus."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "In modern usage, the first letter of the generic name is always capitalized in writing, while that of the specific epithet is not, even when derived from a proper noun such as the name of a person or place."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "Erythroxylum is derived from the Greek words erythros, red, and xylon, wood."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "If so, the form of the adjective must agree with the genus name in gender."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "Common endings for masculine and neuter nouns are -ii or -i in the singular and -orum in the plural, and for feminine nouns -ae in the singular and -arum in the plural."
+   },
+   {
+    "n": 14,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "The modern taxonomic system was developed by the Swedish botanist Carolus Linnaeus (1707-1778)."
+   },
+   {
+    "n": 15,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "To distinguish different levels of similarity, each classifying group, called taxon (pl. taxa) is subdivided into other groups."
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "The domain is the broadest category, while species is the most specific category available."
+   },
+   {
+    "n": 17,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "The taxon Domain was only introduced in 1990 by Carl Woese, as scientists reorganise things based on new discoveries and information."
+   },
+   {
+    "n": 18,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "The three domains are organized based on the difference between eukaryotes and prokaryotes."
+   },
+   {
+    "n": 19,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "Under the three domains are six kingdoms in taxonomy:"
+   },
+   {
+    "n": 20,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "Eukaryote encompasses most of the world's visible living things."
+   },
+   {
+    "n": 21,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "Phylum - Invertebrates, Vertebrates"
+   },
+   {
+    "n": 22,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "Class - Fish, Bird, Mammal, Amphibian"
+   },
+   {
+    "n": 23,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "Family - Special characteristics of the Organism and its relatives"
+   },
+   {
+    "n": 24,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "Genus - First name of Organism"
+   },
+   {
+    "n": 25,
+    "ad": "Vikikitap (İngilizce): Binomial nomenclature",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life",
+    "tur": "Kullanıldı",
+    "alinti": "For example, the European Hare would be classified as follows: Eukaryote --> Animalia --> Chordata --> Mammalia --> Lagomorpha --> Leporidae --> Lepus --> Lepus europaeus."
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "The application of binomial nomenclature is now governed by various internationally agreed codes of rules, of which the two most important are the International Code of Zoological Nomenclature (ICZN) for animals and the …"
+   },
+   {
+    "n": 27,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "In zoology \"Patella vulgata Linnaeus, 1753\"."
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "When the original name is changed, e.g., the species is moved to a different genus, both codes use parentheses around the original authority; the ICNafp also requires the person who made the change to be given."
+   },
+   {
+    "n": 29,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "Binomial nomenclature for species has the effect that when a species is moved from one genus to another, sometimes the specific name or epithet must be changed as well."
+   },
+   {
+    "n": 30,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "This may happen because the specific name is already used in the new genus, or to agree in gender with the new genus if the specific epithet is an adjective modifying the genus name."
+   },
+   {
+    "n": 31,
+    "ad": "Wikipedia: Binomial nomenclature",
+    "u": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+    "tur": "Kullanıldı",
+    "alinti": "Because genus names are unique only within a nomenclature code, it is possible for homonyms (two or more species sharing the same genus name) to happen, and even the same binomial if they occur in different kingdoms."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+   "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Classification_and_Domains_of_Life"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
