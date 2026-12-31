@@ -1024,7 +1024,7 @@ metin
 KAYNAKLAR:
 - https://...
 SON`;
-async function amWiki(dil,q){const u=`https://${dil}.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&gsrsearch=${encodeURIComponent(q)}&prop=extracts|info|langlinks&explaintext=1&inprop=url&lllang=en`;
+async function amWiki(dil,q,ll='en'){const u=`https://${dil}.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&gsrsearch=${encodeURIComponent(q)}&prop=extracts|info|langlinks&explaintext=1&inprop=url&lllang=${ll}`;
  const p=Object.values((await(await fetch(u)).json()).query?.pages||{})[0];return p&&p.extract?{u:p.fullurl,m:p.extract.slice(0,15000),en:p.langlinks?.[0]?.['*']}:null}
 async function amVikikitap(q){try{const u=`https://en.wikibooks.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&gsrsearch=${encodeURIComponent(q)}&prop=extracts|info&explaintext=1&inprop=url`;
  const p=Object.values((await(await fetch(u)).json()).query?.pages||{})[0];return p&&p.extract?{u:p.fullurl,m:p.extract.slice(0,8000)}:null}catch(h){return null}}
@@ -1034,7 +1034,9 @@ async function amGemini(t){let d='';for(const m of['gemini-flash-latest','gemini
  if(r.ok)return(await r.json()).candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('')||'';d=r.status}throw Error(d===429?'Gemini kullanım sınırı doldu':'Gemini hatası '+d)}
 async function amKaydet(liste){await bilgiOku();for(const[id,v]of liste)bilgi[id]={...v,tarih:new Date().toISOString().slice(0,10)};
  await put('ayar/bilgi.json',await b64(new Blob([JSON.stringify(bilgi,null,1)])),bilgiSha);await bilgiOku()}
-async function amYaz(n){const tr=await amWiki('tr',amAd(n));const en=await amWiki('en',tr?.en||n.ad);const q=tr?.en||n.ad;const K=[tr,en,await amVikikitap(q),...await amMakale(q)].filter(Boolean);if(!K.length)return false;
+async function amYaz(n){const ad=(await amGemini(`Biyoloji sitesindeki konu yolu: ${amYol(n)}\nSon konuyu anlatan İngilizce Vikipedi maddesinin adını yaz. Yalnız adı yaz.`)).replace(/["*`\n]/g,'').trim()||n.ad;
+ const en=await amWiki('en',ad,'tr');const tr=await amWiki('tr',en?.en||amAd(n));const q=ad;const K=[tr,en,await amVikikitap(q),...await amMakale(q)].filter(Boolean);
+ if(!K.length)return false;
  const c=(await amGemini(`${amKural(n)}
 Yalnız aşağıdaki kaynaklardaki bilgiyi kullan. Kaynaklar bu konuyla ilgili değilse yalnız KONU_YOK yaz. Kaynak listesi ekleme. Konuyla ilgisiz kaynağı kullanma. En son satıra yalnız bilgi aldığın kaynakların numaralarını yaz, biçim: KULLANILAN: 1,2
 ${K.map((k,i)=>'KAYNAK '+(i+1)+' '+k.u+'\n'+k.m).join('\n\n')}`)).trim();
