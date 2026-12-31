@@ -254,6 +254,10 @@ async function motorGorsel(){const muzede=window.zbMuzede;if(!muzede&&!token())r
   let acik=false;const secili_=new Set(al('core-turler',['Kapak']));
   const turCiz=()=>{const T=new Map();for(const y of hepsi().filter(y=>!y.yol)){const t=T.get(y.tur)||[0,0];t[0]++;if(dolu(y))t[1]++;T.set(y.tur,t)}
    turKutu.innerHTML='<b>Doldurulacak çerçeve türleri</b>'+[...T].map(([t,[n,d]])=>`<label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" value="${e(t)}"${secili_.has(t)?' checked':''} style="width:22px;height:22px;flex:none"><span style="flex:1">${e(t)}</span><span class="m">${d} / ${n} dolu</span></label>`).join('');
+   /* EKSİKLER: türün boş çerçeveleri listelenir, dokunulunca elle seçim açılır */
+   turKutu.querySelectorAll('input').forEach(c=>{const L=c.parentElement,t=c.value,satir=document.createElement('div');satir.style.cssText='display:flex;align-items:center;gap:8px';L.before(satir);satir.append(L);L.style.flex='1';
+    const b=yap('Eksik','',satir);b.style.cssText='padding:4px 10px;font-size:14px';b.onclick=()=>{window.eksikAcik=window.eksikAcik===t?'':t;turCiz()};
+    if(window.eksikAcik===t){const K=document.createElement('div');K.className='k';satir.after(K);const E=hepsi().filter(y=>y.tur===t&&!y.yol&&!dolu(y));if(!E.length)K.textContent='Eksik yok.';for(const y of E)yap(y.ad,'r',K).onclick=()=>yer(y)}});
    turKutu.querySelectorAll('input').forEach(c=>c.onchange=()=>{c.checked?secili_.add(c.value):secili_.delete(c.value);koy('core-turler',[...secili_])})};
   /* YERLEŞENLER: türe göre gruplu, ağaç sırasında; yenisi geldikçe kendiliğinden eklenir */
   const yenile=()=>{const K=$('#mkutu');if(!K||!acik)return;const O=oto(),sira=new Map(hepsi().map((y,i)=>[y.k,i]));
