@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 16:44:21 · güncellendi: index.html · 31.12.2026: core/core.html’e Anlatım motoru (arama, eksik listesi, otomatik yazım, elle sor, txt yükleme), core/muze.html’e metin ve kaynak gösterimi eklendi (telefonda denenmedi). İstek: bilimsel üslup, konuya göre bölüm, alt başlık ayrıntısına girmeme. Açık: otomatik yazım yalnız Vikipedi kullanıyor.
 - 31.12.2026 16:44:09 · güncellendi: core/muze.html · Bilgi bölümleri ve kaynaklar ayar/bilgi.json dosyasından gösteriliyor (denenmedi).
 - 31.12.2026 16:44:01 · güncellendi: core/core.html · Anlatım motoru eklendi: arama, eksik listesi, otomatik yazım, elle sor ve txt yükleme (telefonda denenmedi).
 - 31.12.2026 16:00:44 · güncellendi: index.html · 31.12.2026: core/core.html’de soyu tükenmişlere Fosil, sistemlere Anatomi, beş organele Mikroskop ve mikroplara Yapı şeması çerçevesi eklendi (telefonda denenmedi). Açık: soyu tükenmişler yalnız ad listesinden tanınıyor.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 02:37:00 · güncellendi: core/core.html · Yazar adları düzeltildi ve kısaltıldı, yabancı alfabeli şema eleme genişletildi, yol satırındaki yanlış Dokular yazısı düzeltildi (telefonda denenmedi).
 - 30.12.2026 02:30:33 · güncellendi: core/core.html · SVG adaylar onayda PNG'ye çevriliyor, şemalar beyaz zeminle gösterilip yayınlanıyor, şema aramasında genom ve filogeni grafikleri eleniyor (telefonda denenmedi).
 - 30.12.2026 02:24:46 · güncellendi: core/core.html · Şema aramasında genom ve filogeni grafikleri eleniyor, konu adı dosya başlığında geçen adaylar öne alınıyor (telefonda denenmedi).
-- 30.12.2026 02:07:41 · güncellendi: core/core.html · Mikroskop çerçevesi bakteri, arke, protozoa, kromist, mantar ve virüs türlerinde açık geliyor; onayda görsel türü içerikten tanınıyor (telefonda denenmedi).
