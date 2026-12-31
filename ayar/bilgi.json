@@ -307,5 +307,154 @@
   ],
   "yontem": "otomatik, onaylanmadı",
   "tarih": "2026-12-31"
+ },
+ "g4": {
+  "baslik": "Kromistler",
+  "metin": "## Kromistlerin Evrimsel Kökeni ve Tanımı\nÖkaryotik ağaçta **Chromista** (kromistler), bitki (**Plantae**) ve hayvan (**Animalia**) krallıkları kadar çeşitlilik gösteren, tek hücreli ve çok hücreli türleri içeren önerilmiş ancak tartışmalı bir biyolojik krallık olarak yer alır. Bu grubun evrimsel konumunu anlamak, ökaryotların tarihindeki ortak ataları ve hücre içi ortak yaşam süreçlerini incelemeyi gerektirir. Sınıflandırma tarihindeki bu karmaşık yapı, moleküler verilerin gelişmesiyle birlikte sürekli güncellenen filogenetik modellerin doğmasına yol açmıştır. [1]\n\n\nİngiliz biyolog Thomas Cavalier-Smith, 1981 yılında **Cavalier-Smith hipotezi**'ni öne sürerek kromistleri tipik protozoa ve bitkilerden ayırmak amacıyla ayrı bir krallık olarak tanımlamıştır. Bu hipoteze göre kromistler, plastidlerinde klorofil c pigmenti barındırmaları ve benzer fotosentetik organellere sahip olmaları temelinde bir araya getirilmiştir. Başlangıçta yalnızca fotosentetik algleri kapsayan bu grup, yapılan sonraki analizler sonucunda fotosentez yeteneğini ikincil olarak kaybetmiş birçok heterotrof protozoanı da içine alacak biçimde genişletilmiştir. [2]\n\n\nCavalier-Smith'in modelinin merkezinde, kromist plastidlerinin **ikincil endosimbiyoz** (sekonder simbiyogenez) adı verilen evrimsel bir süreçle köken aldığı savı bulunur. Bu süreçte heterotrof bir ökaryot konukçu hücre, halihazırda fotosentetik olan özerk bir ökaryotik hücreyi (kırmızı alg - **Rhodophyta**) yutmuş ancak sindirememiştir; bunun sonucunda yutulan alg hücresi kalıcı bir endosimbiyonta dönüşmüştür. Bitkilerin plastidlerini siyanobakterilerden birincil endosimbiyozla almasına kıyasla, kromistler kırmızı alglerin köleleştirilmesiyle bu organeli edinmiştir. [3]\n\n\nBu ikincil endosimbiyoz olayının mekanik sonucu, kromist plastidlerini çevreleyen **dört zarlı plastid topolojisi** adı verilen benzersiz zar mimarisidir. İçten dışa doğru sıralandığında, en içte orijinal kırmızı algin iç ve dış zarını temsil eden yapılar bulunur; bunların etrafında kırmızı algin hücre zarından türeyen periplastid zar ve en dışta ise konukçu hücrenin endoplazmik retikulumu ile süreklilik gösteren ek bir zar yer alır. Bu karmaşık zar yapısı, moleküllerin organelin içine ve dışına taşınabilmesi için sonradan edinilmiş çok sayıda zar proteininin evrimleşmesini zorunlu kılmıştır. [4]\n\n## Hücresel ve Yapısal Özellikler\nKromistlerde hücre içi organizasyon, ikincil endosimbiyozun evrimsel mirası olan karmaşık zar sistemleri ve benzersiz organel kompartmanları üzerine kuruludur. Bu yapısal mimarinin merkezinde, fotosentetik pigment bileşimini ve hücrenin genel fizyolojisini doğrudan belirleyen özel moleküler adaptasyonlar yer alır.\n\nPlastid yapısının en karakteristik bileşenlerinden biri, fotosentetik aktivitede rol oynayan **klorofil c** pigmentidir; bu molekül, ışık enerjisinin soğurulmasını ve fotosentetik elektron taşınım zincirine aktarılmasını sağlar. Klorofil c içeren bu plastid, hücre içinde alışılagelmiş sitoplazmik konumlardan farklı olarak, doğrudan **kaba endoplazmik retikulum** lümeninin içinde yer alır. Bu entegrasyonun fiziksel sonucu, plastidin etrafını saran ve orijinal kırmızı alg zarından türeyen yapıların dışında, konukçu ER zarıyla süreklilik gösteren ek bir zar katmanının bulunmasıdır.\n\nBu olağanüstü yerleşimin en dış katmanını oluşturan ek zar, hücre içi biyosentetik merkez olan kaba endoplazmik retikulum ile doğrudan bağlantılıdır. Bu süreklilik, çekirdeğin dış zarından uzanan perinükleer sarnıç ile plastid zarları arasında doğrudan bir topolojik devamlılık sağlar. Eğer bu endoplazmik retikulum ilişkisi ve zar sürekliliği kesintiye uğrasaydı, çekirdek ile plastid arasındaki metabolik ve genetik iletişim kopar, nükleer kodlu plastid proteinlerinin hedeflenmesi ve organel içine nakledilmesi imkânsız hale gelirdi.\n\nPlastidi çevreleyen bu çok katmanlı zar sisteminin hemen altında, organelin kendi bütünlüğünü koruyan ve kırmızı alg atadan miras kalan **peripastid zar** bulunur. Bu zar, plastid stroması ile konukçu ER lümeni arasında seçirgen bir bariyer oluşturarak iki farklı kompartıman arasındaki moleküler ve iyonik dengenin yalıtılmasını sağlar. Peripastid zarın işlevselliği aksarsa, organel içi homeostazi bozulur ve fotosentetik metabolitlerin sitoplazma ile alışverişi tamamen sekteye uğrar.\n\nKromist hücrelerinin zar ve hareket organelleri düzeyindeki bir diğer ayırt edici yapısal özelliği, hücre yüzeyindeki kirpiklerin yapısında bulunan **üçlü tübüler kıllar**dır. Bu rigid ve tübüler yapılar, kirpik ekseni boyunca düzenli bir şekilde dizilerek hidrodinamik direnci artırır ve hücrenin su ortamında yönlü bir şekilde hareket etmesini sağlar. Üçlü tübüler kılların yapısında meydana gelen kalıtsal veya işlevsel bir aksama, hücrenin yüzme verimliliğini, besin arama kapasitesini ve akıntıya karşı koyma yeteneğini doğrudan ortadan kaldırır.\n\n## Başlıca Sınıflandırma Grupları ve Çeşitlilik\nKromist aleminin en temel yapı taşlarını oluşturan **heterokontlar** (stramenopiller), **haptofitler** ve **kriptofitler**, İngiliz biyolog Thomas Cavalier-Smith tarafından 1981 yılında tipik protozoa ve bitkilerden ayırt edilmek amacıyla tek bir grupta toplanmıştır. Bu grupların bir araya getirilmesindeki temel etken, hücrelerinin temel yapısında yer alan ve **klorofil c** pigmentini barındıran plastidlerin varlığıdır. Bu plastidler, kaba endoplazmik retikulumun lümeninde yer alan ekstra bir zar yapısı ile çevrelenmiştir. Bu organizmaların büyük bir kısmı fotosentetik alglerden oluşsa da, zamanla bazı soylarda fotosentez yeteneğinin kaybolması veya plastidlerin değişime uğraması çeşitliliği artırmıştır.\n\n\nHeterokontlar, kahverengi algler, diyatomlar ve su küfleri gibi geniş bir organizma yelpazesini kapsarken; haptofitler ve kriptomonadlar ile birlikte alemin ana omurgasını oluştururlar. Bu yapıların tümü, moleküler kanıtlara göre plastidlerini ikincil simbiyogenez yoluyla tek bir olayda kırmızı bir algden türetmiştir. Bu süreçte, konukçu ökaryot hücre kırmızı algi köleleştirmiş ve onun fotosentetik organelini kendi hücresel sistemine entegre etmiştir. Bu evrimsel entegrasyon aksarsa, hücrenin enerji üretimi ve karbon metabolizması temelden çöker. [5]\n\n\n\nZaman içinde yapılan kapsamlı genetik ve morfolojik analizler, kromistlerin sınıflandırılmasında büyük dönüşümlere yol açmıştır. Cavalier-Smith, 2010 yılında yaptığı yeniden düzenleme ile alemin kapsamını genişleterek **SAR süper grubu** (Stramenopiles, Alveolata ve Rhizaria) ile **Hacrobia** (Haptista ve Cryptista) gruplarını tek bir çatı altında birleştirmiştir. Bu birleşme, hücrelerin evrimsel kökenindeki ortak moleküler imzaları tek bir merkeze toplamak amacıyla gerçekleştirilmiştir. Eğer bu entegrasyon mekanizmaları hücresel düzeyde senkronize çalışmazsa, farklı soylardan gelen organellerin bir arada yaşaması imkansız hale gelir. [6]\n\n\nBu sistemin temelini oluşturan SAR grubundaki bazı organizmalar, örneğin chlorarachnid rhizariyanlar, yeşil alg kökenli plastidlere sahip olmalarına rağmen halvarian homologlarıyla gruplanan özel bir protein kodlarlar. Bu durum, bu organizmaların atalarının da diğer kromistler gibi kırmızı alg kökenli plastidlere sahip bir geçmişten geldiğini gösterir. Bu köken bağı koparsa, hücre içi protein sentez mekanizmaları ve filogenetik işaretler tamamen karışır. [7]\n\n\n\nKromistlerin tek bir ortak atadan gelip gelmediği konusu, modern biyolojide uzun süredir devam eden taksonomik tartışmaların odak noktasıdır. Bazı araştırmacılar, kromist kloroplastlarının ortak bir atadan miras alınmadığını, aksine farklı grupların başka bir kromisti \"köleleştirerek\" plastidleri defalarca ve bağımsız bir şekilde elde ettiğini öne sürmektedir. Bu **seri endosimbiyoz** modeli, kırmızı alg kökenli plastidlerin Rhodophyta'dan Cryptophytina'ya, buradan da Ochrophyta ve Haptophyta gruplarına yatay olarak yayıldığını savunur. Bu yayılım mekanizması sekteye uğrasaydı, günümüzdeki plastid çeşitliliği ve genetik transferler asla gerçekleşemezdi. [8]\n\n\nBu durum, kromist aleminin gerçekte **polifilik** bir yapı sergilediği, yani üyelerinin son ökaryotik ortak atadan bağımsız evrimsel kollar olarak ayrı ayrı ortaya çıktığı hipotezini güçlendirir. Moleküler filogenetik ağaçlar, bu farklı gruplar arasındaki tam akrabalık ilişkilerini çözmede sıklıkla zorluk yaşamaktadır. Örneğin, haptofitler ve kriptomonadların heterokontlar veya SAR soyu ile doğrudan bir arada bulunmadığı, aksine bitkilerin atası olan Archaeplastida ile daha yakın ilişkili olabileceği yönünde güçlü kanıtlar mevcuttur. Bu genetik ayrışma göz ardı edilirse, ökaryotik evrimin ağaç yapısı mantıksal bir tutarsızlığa düşer. [9]\n\n## Fitopatojen Kromistler ve Phytophthora Örneği\nFitopatojen kromistler, bitkilerde kök çürüklüğü, ur, yaprak yanıklığı ve nihayetinde konak bitkinin ölümü ile sonuçlanan ciddi enfeksiyonlara yol açan **fitopatojen** organizmalardır. Bu grupta yer alan cinslerden biri olan **Phytophthora**, Yunancada bitki ve yıkım kelimelerinin birleşiminden türetilmiş olup bitki yok edici anlamına gelir ve ilk kez Heinrich Anton de Bary tarafından 1875 yılında tanımlanmıştır. Morfolojik olarak mantarlara benzetilmelerine rağmen, bu organizmalar mantarlardan tamamen farklı bir alem olan Stramenopila içinde sınıflandırılır ve genetik olarak hayvanlardan ziyade bitkilere daha yakın bir akrabalık sergilerler. [10]\n\nMantarların hücre duvarı esas olarak kitinden inşa edilirken, stramenopil veya eski adıyla kromist üyelerinin hücre duvarları ağırlıklı olarak **selüloz** polimerlerinden oluşur. Bu yapısal fark, hücre duvarının mekanik direncini ve enzimlere karşı direncini belirleyen temel etkendir; eğer bu duvar sentezi aksarsa osmotik basınç dengesi bozulur ve hücre bütünlüğü ortadan kalkar. Geniş bir konak aralığına sahip olan bu cins, özellikle dikotiledon bitkiler üzerinde özgül parazitler olarak etki gösterir ve tarımsal açıdan büyük ekonomik kayıplara neden olur.\n\nBu cinsin en yıkıcı etkilerinden biri, İrlanda patates kıtlığına yol açan patates yanıklığı (Irish potato famine) salgınının etkeni olan Phytophthora infestans türüdür. Cinsin üyeleri, konak bitki bulunmasa bile toprakta uzun süre canlılığını koruyabilir ve uygun ıslak koşullarda kimyasal izleri takip ederek **zoospor** adı verilen hareketli üreme hücreleri ile konak bitkilere doğru yüzer. Enfeksiyon gerçekleştikten sonra bitkinin tedavi edilmesi imkansız hale gelir; ancak konak bitkinin doğal direncine bağlı olarak yapraktan besleme ile bir süre canlı tutulması mümkündür. [11]\n\nOrganizma, enfekte olmuş tarım aletleri yoluyla kolayca yayılır ve genellikle enfekte fidanlık stokları aracılığıyla yeni alanlara taşınır. Sporlar ve vejetatif dokular rüzgar veya hayvanlar vasıtasıyla da dağılabileceği için, karantina ve sanitasyon önlemleri alınmazsa salgınlar çok geniş alanlara hızla sıçrar. Çevresel yayılımın bu kadar etkili olması, patojenin toprak ve su ekosistemlerindeki kalıcılığını artırarak tarım alanlarında sürdürülebilir üretimi tehdit eder. [12]\n\nPhytophthora türleri hem eşeyli hem de eşeysiz üreme döngülerine sahip olup, yaşam döngüleri boyunca farklı yapısal evrelerden geçerler. Eşeysiz üreme döngüsünde **sporangia** (sporangiyum) adı verilen yapılar üretilir ve bu yapılardan hareketli zoosporlar veya doğrudan çimlenen **chlamydospores** (klamidospor) yapıları meydana gelir. Eşeyli üreme döngüsünde ise çevresel stres koşullarına karşı son derece dayanıklı olan **oospores** (oospor) adı verilen eşeyli sporlar oluşturulur. [13]\n\nBu üreme formları, patojenin hem elverişli mevsimlerde hızla çoğalmasını hem de elverişsiz kış şartlarında toprakta canlı kalmasını tetikler. Zoosporların nemli ortamlarda flagella (kamçı) yardımıyla yönelimli hareket etmesi, konak köklerine veya yapraklarına ulaşmasını sağlayan kritik bir adımdır; bu hareket kabiliyeti engellenirse enfeksiyon başlatılamaz. Üreme döngüsünün karmaşık basamakları, kimyasal mücadelenin etkinliğini sınırlamakta, bu nedenle dayanıklı kültür bitkilerinin yetiştirilmesi ve drenajı artıran yüksek yatak teknikleri gibi kültürel kontrollerin uygulanmasını zorunlu kılmaktadır. [14]\n\n## Deniz Alplerinde Lipid Metabolizması ve n-3 LC-PUFA Sentezi\nDeniz mikroalgleri ve kromistler, insan sağlığı için kritik öneme sahip olan ve balık çiftliklerinde yem olarak kullanılan uzun zincirli çoklu doymamış omega-3 yağ asitlerinin (n-3 LC-PUFA) birincil üreticileridir. Balıklar bu yağ asitlerini doğrudan üretemezken, deniz besin zinciri yoluyla mikroalglerden alır; bu durum, deniz mikroalglerini eikosapentaenoik asit (**EPA**) ve dokosaheksaenoik asit (**DHA**) üretimi için hedef haline getirir. Balık yağlarının küresel arzındaki durağanlık ve su ürünleri yetiştiriciliğinin artan talebi, alternatif sürdürülebilir kaynak olarak kromistlerin endüstriyel potansiyelini artırmaktadır. [15]\n\n\nEndüstriyel ölçekli üretimde, hücre kuru ağırlığının yüzde 43'üne varan DHA içeriğine ulaşabilen Schizochytrium gibi thraustochytrid türleri kullanılmaktadır. Kromistlerin karbondioksit tüketebilmesi, tuzlu suda ve tarım arazileriyle rekabet etmeden yetişebilmesi önemli bir avantajdır; ancak düşük biyokütle yoğunluğu nedeniyle fotosentetik üretim henüz kârlı değildir. Çevresel stres faktörleri olan nitrat açlığı, artan tuzluluk ve ışık şiddeti değişiklikleri lipid sentezini tetikleyerek **triaçilgliseroller** (**TAG**) gibi lipid cisimciklerinin birikimini artırır. [16]\n\n\nModel diatom Phaeodactylum tricornutum, moleküler düzeyde en iyi çalışılan organizmalardan biridir ve genomunun dizilenmesiyle transkriptomik çalışmaların önü açılmıştır. Azot açlığı, bu organizmada karbon akış ağını değiştirerek karbonhidrat içeriğini azaltır ve lipid birikimine yönelik metabolik bir anahtarı tetikler. Enzim kodlayan 106 genin belirlendiği ko-ekpresyon ağları, trikarboksilik asit (**TCA**) döngüsü ile yağ asidi metabolizması arasındaki kritik ilişkileri ortaya koymaktadır. [17]\n\n\nEkstra-kloroplastik EPA sentezi için gerekli olan C18 yağ asitleri sitozolik açil-CoA havuzundan sağlanır ve bu süreçteki membran bağlı desatürazlar endoplazmik retikulum (**ER**) zarına yerleşmiştir. Stearik asidin oleik aside desatürasyonu kloroplast veya sitozolde gerçekleşebilirken, ER'ye bağlı olanlar substrat olarak açil-lipidleri kullanır. ER'de ikamet eden lizofosfolipid açiltransferazlar (**LPLAT**), açil-CoA:gliserol-3-fosfat açiltransferaz (**GPAT**) ve açil-CoA:lisofosfatidik açiltransferaz (**LPAAT**), yağ asitlerinin gliserol omurgasına esterleşmesini katalize eder. [18]\n\n\nKromistler, EPA'yı DHA'ya dönüştürmek için memelilerden farklı olarak Sprecher yolunu kullanmaz; bunun yerine özgül Δ5 elongaz ve Δ4 desaturaz aktiviteleri içeren daha kısa bir yol izlerler. Heterotrofik thraustochytrid türleri, aerobik desatürasyona ihtiyaç duymayan ve malonyl-CoA kullanarak serbest n-3 LC-PUFA üreten alternatif bir anaerobik poliketit sentaz (**PKS**) yoluna sahiptir. Bu mekanizmalar, kromistlerin **metabolik mühendislik** uygulamaları için enzymatik açıdan son derece avantajlı adaylar olmasını sağlar. [19]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Chromista",
+    "u": "https://en.wikipedia.org/wiki/Chromista",
+    "tur": "Kullanıldı",
+    "alinti": "Chromista as a taxon was created by the British biologist Thomas Cavalier-Smith in 1981 to distinguish the stramenopiles, haptophytes, and cryptophytes."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Chromista",
+    "u": "https://tr.wikipedia.org/wiki/Chromista",
+    "tur": "Kullanıldı",
+    "alinti": "Biyolojik bir krallık olarak, İngiliz biyolog Thomas Cavalier-Smith tarafından 1981'de bazı protistleri (yani heterokont, haptofit ve kriptofitler) tipik protozoa ve bitkilerden ayırmak için yaratıldı."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Chromista",
+    "u": "https://en.wikipedia.org/wiki/Chromista",
+    "tur": "Kullanıldı",
+    "alinti": "Molecular evidence indicates that the plastids in chromists were derived from red algae through secondary symbiogenesis in a single event."
+   },
+   {
+    "n": 4,
+    "ad": "Vikipedi (Türkçe): Chromista",
+    "u": "https://tr.wikipedia.org/wiki/Chromista",
+    "tur": "Kullanıldı",
+    "alinti": "Bu plastidler artık iki ekstra hücre zarıyla kapatılarak dört zarlı bir zarf oluşturur ve sonucunda molekülleri organellerin içine ve dışına taşımak için birçok başka zar proteini edinirler."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Chromista",
+    "u": "https://en.wikipedia.org/wiki/Chromista",
+    "tur": "Kullanıldı",
+    "alinti": "Molecular evidence indicates that the plastids in chromists were derived from red algae through secondary symbiogenesis in a single event."
+   },
+   {
+    "n": 6,
+    "ad": "Vikipedi (Türkçe): Chromista",
+    "u": "https://tr.wikipedia.org/wiki/Chromista",
+    "tur": "Kullanıldı",
+    "alinti": "Cavalier-Smith 2010 yılında, Chromista'yı SAR süper grubunu (dahil edilen Stramenopiles, Alveolata ve Rhizaria grupları olarak adlandırılmıştır) ve Hacrobia'yı (Haptista ve Cryptista ) içerecek şekilde yeniden düzenledi."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Chromista",
+    "u": "https://en.wikipedia.org/wiki/Chromista",
+    "tur": "Kullanıldı",
+    "alinti": "The author interpreted this as strong evidence that rhizarians had an ancestor with red alga-derived plastids like other chromists and that \"[a]ncestral photophagotrophy of Chromista is close to being firmly established."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Chromista",
+    "u": "https://en.wikipedia.org/wiki/Chromista",
+    "tur": "Kullanıldı",
+    "alinti": "They propose that the plastids were transmitted between groups as follows: Model 1: Rhodophyta → Cryptophyta → Ochrophyta → Haptophyta ↘ Myzozoa Model 2: Rhodophyta → Cryptophyta → Ochrophyta ↘ Haptophyta → Myzozoa"
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Chromista",
+    "u": "https://tr.wikipedia.org/wiki/Chromista",
+    "tur": "Kullanıldı",
+    "alinti": "Moleküler ağaçlar, farklı gruplar arasındaki ilişkileri çözmede bazı zorluklar yaşadı. Üçü de alveolatlarla ortak bir atayı paylaşabilir (bkz. kromalveolatlar ), ancak haptofitlerin ve kriptomonadların heterokontlar veya…"
+   },
+   {
+    "n": 10,
+    "ad": "Vikikitap (İngilizce): Chromista",
+    "u": "https://en.wikibooks.org/wiki/Horticulture/Phytophthora",
+    "tur": "Yorumlandı",
+    "alinti": "Phytophthora (from Greek phytón, “plant” and phthorá, “destruction”, “plant-destroyer”) is a genus of plant-damaging Protists of the Oomycetes (water moulds)."
+   },
+   {
+    "n": 11,
+    "ad": "Vikikitap (İngilizce): Chromista",
+    "u": "https://en.wikibooks.org/wiki/Horticulture/Phytophthora",
+    "tur": "Kullanıldı",
+    "alinti": "Phytophthora infestans was the infective agent of the potato blight that caused the Irish potato famine."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Chromista",
+    "u": "https://en.wikibooks.org/wiki/Horticulture/Phytophthora",
+    "tur": "Yorumlandı",
+    "alinti": "Phytophthora is easily spread by infected tools, and is often introduced through infected nursery stock."
+   },
+   {
+    "n": 13,
+    "ad": "Vikikitap (İngilizce): Chromista",
+    "u": "https://en.wikibooks.org/wiki/Horticulture/Phytophthora",
+    "tur": "Kullanıldı",
+    "alinti": "Phytophthoras reproduce both sexually and asexually."
+   },
+   {
+    "n": 14,
+    "ad": "Vikikitap (İngilizce): Chromista",
+    "u": "https://en.wikibooks.org/wiki/Horticulture/Phytophthora",
+    "tur": "Yorumlandı",
+    "alinti": "During wet conditions, the zoospores swim towards host plants following chemical traces."
+   },
+   {
+    "n": 15,
+    "ad": "Pathways of lipid metabolism in marine algae, co-expression network, bottlenecks and candidate genes for enhanced production of EPA and DHA in species of Chromista.",
+    "u": "https://europepmc.org/article/PMC/PMC3853752",
+    "tur": "Kullanıldı",
+    "alinti": "Long chain polyunsaturated n-3 fatty acids (LC-PUFAs) are of increasing interest, due to their many positive effects for human health and their use as feed for fish farming."
+   },
+   {
+    "n": 16,
+    "ad": "Pathways of lipid metabolism in marine algae, co-expression network, bottlenecks and candidate genes for enhanced production of EPA and DHA in species of Chromista.",
+    "u": "https://europepmc.org/article/PMC/PMC3853752",
+    "tur": "Kullanıldı",
+    "alinti": "At present, mostly thraustochytrids like Schizochytrium spp. are used in industrial-scale n-3 LC-PUFA production as they can reach a DHA content of 43% (cell dry weight) and have a productivity of up to 7.2 g of DHA per …"
+   },
+   {
+    "n": 17,
+    "ad": "Pathways of lipid metabolism in marine algae, co-expression network, bottlenecks and candidate genes for enhanced production of EPA and DHA in species of Chromista.",
+    "u": "https://europepmc.org/article/PMC/PMC3853752",
+    "tur": "Kullanıldı",
+    "alinti": "Phaedactylum tricornutum is one of the diatoms best studied at the molecular level."
+   },
+   {
+    "n": 18,
+    "ad": "Pathways of lipid metabolism in marine algae, co-expression network, bottlenecks and candidate genes for enhanced production of EPA and DHA in species of Chromista.",
+    "u": "https://europepmc.org/article/PMC/PMC3853752",
+    "tur": "Kullanıldı",
+    "alinti": "The cytosolic acyl-CoA pool provides C18 FAs for the extra-chloroplastic EPA synthesis."
+   },
+   {
+    "n": 19,
+    "ad": "Pathways of lipid metabolism in marine algae, co-expression network, bottlenecks and candidate genes for enhanced production of EPA and DHA in species of Chromista.",
+    "u": "https://europepmc.org/article/PMC/PMC3853752",
+    "tur": "Kullanıldı",
+    "alinti": "Besides EPA (20:5n-3), DHA (20:6n-3) is the other high-valuable n-3 LC-PUFA which can be found in several Chromista species."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Chromista",
+   "https://tr.wikipedia.org/wiki/Chromista",
+   "https://en.wikibooks.org/wiki/Horticulture/Phytophthora",
+   "https://europepmc.org/article/PMC/PMC3853752"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
