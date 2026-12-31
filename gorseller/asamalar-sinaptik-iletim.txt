@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-112315
+Lisans: CC BY 4.0
+Üreten: Reactome: Transmission across Chemical Synapses
+Durum: otomatik yerleştirildi, henüz onaylanmadı
