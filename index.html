@@ -4663,6 +4663,20 @@ window.zbPlan=d=>{
    durum.textContent='Index, core ve muze indirildi.'}
   catch(e){durum.textContent='İndirilemedi: '+(e.message||e)}
  }}).style.margin='6px 8px 6px 0';
+ ekle('button',{type:'button',textContent:'Planlayıcıyı indir',onclick:async()=>{
+   durum.textContent='Planlayıcı alınıyor…';
+   try{
+    const kok=`https://api.github.com/repos/${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}/contents/`;
+    const al=async(y,tur)=>{const r=await fetch(kok+y,{cache:'no-store',headers:{Accept:tur,Authorization:'Bearer '+(localStorage.getItem('ght')||'').replace(/[\s"']/g,'')}});if(!r.ok)throw Error(y+' alınamadı ('+r.status+')');return r};
+    const liste=(await(await al('planlayici','application/vnd.github+json')).json()).filter(f=>f.type==='file'&&/\.(html|js|json)$/.test(f.name));
+    const parca=[];
+    for(const f of liste)parca.push('\n\n===== '+f.path+' =====\n'+await(await al(f.path,'application/vnd.github.raw+json')).text());
+    const u=URL.createObjectURL(new Blob(parca,{type:'text/plain;charset=utf-8'}));
+    const l=Object.assign(document.createElement('a'),{href:u,download:'planlayici-hepsi.txt'});
+    document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);
+    durum.textContent=liste.length+' dosya indirildi: '+liste.map(f=>f.name).join(', ');
+   }catch(e){durum.textContent='İndirilemedi: '+(e.message||e)}
+  }}).style.margin='6px 8px 6px 0';
  d.append(durum);
 };
 </script>
@@ -4685,6 +4699,11 @@ window.zbPlan=d=>{
 </script>
 <script type="text/plain" id="zb-gunluk">
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 22:35:51 · güncellendi: index.html · 31.12.2026: core/muze.html’de Bağlantılı konular büyük sol kutudan sağ altta küçük, kapalı başlayan pencereye taşındı (kullanıcı isteği).
+- 31.12.2026 22:35:42 · güncellendi: core/muze.html · Bağlantılı konular sağ altta küçük, açılır kapanır pencere oldu.
+- 31.12.2026 22:20:09 · güncellendi: core/core.html · “Alt doldur” düğmesinin çalışmama hatası giderildi; durum yazısı üstte sabit duruyor.
+- 31.12.2026 22:18:16 · güncellendi: core/muze.html · Sol alta Bağlantılı konular kutusu eklendi; metinler onaysız, dipnotlu gösteriliyor (denenmedi).
+- 31.12.2026 22:11:36 · güncellendi: core/muze.html · Anlatım metinleri onaysız gösteriliyor; dipnot, kaynakça, rahat paragraf düzeni ve inceleme notu eklendi (denenmedi).
 - 31.12.2026 20:30:59 · güncellendi: core/core.html · Anlatım motoru öğretici yazıyor ve GitHub robotuyla site kapalıyken de çalışıyor (denenmedi).
 - 31.12.2026 19:56:09 · güncellendi: core/core.html · Anlatım motoru ders kitabı gibi öğreterek ve bölümleri tek tek yazıyor (denenmedi).
 - 31.12.2026 18:34:10 · güncellendi: core/core.html · Anlatım motoru önce bölüm planı çıkarıp bölümleri ayrıntılı yazıyor; Groq denetiminde dayanak kesilmiyor (denenmedi).
@@ -4720,10 +4739,5 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 15:55:17 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
 - 30.12.2026 15:48:16 · güncellendi: core/muze.html · Boş görsel çerçeveleri gizlendi (telefonda ve tablette denenmedi).
 - 30.12.2026 15:42:10 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
-- 30.12.2026 15:31:22 · güncellendi: core/core.html · Görsel motoruna otomatik doldurma ve onaylanmayanı kaldırma eklendi (telefonda denenmedi).
-- 30.12.2026 15:12:09 · güncellendi: core/core.html · Yapay zekâ destekli görsel arama, çerçeve kuralları ve çerçeveye özel ret eklendi (telefonda denenmedi).
-- 30.12.2026 04:33:49 · güncellendi: core/core.html · Yapay zekâ destekli görsel arama, çerçeve kuralları ve çerçeveye özel ret eklendi (telefonda denenmedi).
-- 30.12.2026 04:08:26 · güncellendi: core/core.html · Grup (üst) başlıklarına türüne uygun görsel çerçeveleri tanımlandı (telefonda denenmedi).
-- 30.12.2026 03:45:27 · güncellendi: core/muze.html · Grup başlıkları orta panelde açılıyor; alt başlıklar ve türüne uygun görsel çerçeveleri görünüyor (telefonda ve tablette denenmedi).
 </script>
 </body></html>
