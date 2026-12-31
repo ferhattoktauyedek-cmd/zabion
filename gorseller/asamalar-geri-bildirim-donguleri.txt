@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-5674499
+Lisans: CC BY 4.0
+Üreten: Reactome: Negative feedback regulation of MAPK pathway
+Durum: otomatik yerleştirildi, henüz onaylanmadı

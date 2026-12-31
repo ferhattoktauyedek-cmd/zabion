@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9843743
+Lisans: CC BY 4.0
+Üreten: Reactome: Transcriptional regulation of brown and beige adipocyte differentiation
+Durum: otomatik yerleştirildi, henüz onaylanmadı
