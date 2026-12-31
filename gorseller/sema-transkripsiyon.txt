@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9985686
+Lisans: CC BY 4.0
+Üreten: Reactome: Mitochondrial transcription
+Durum: otomatik yerleştirildi, henüz onaylanmadı
