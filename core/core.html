@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: GitHub’da site kapalıyken de görsel toplayan robot eklendi (Başlat ve Durdur düğmeli; denenmedi).
+zb-degisiklik: Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller 200’lük toplu kaydediliyor (denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -17,30 +17,44 @@ const [sahip,depo]=process.env.GITHUB_REPOSITORY.split('/');
  const b=await chromium.launch(),p=await b.newPage();
  await p.addInitScript(t=>{localStorage.setItem('ght',t);window.zbMuzede=true},process.env.GITHUB_TOKEN);
  await p.goto(`https://${sahip}.github.io/${depo}/core/core.html`);
+ const {execSync}=require('child_process'),fs=require('fs');let bekleyen=0;
+ await p.exposeFunction('diske',(ad,veri)=>{fs.mkdirSync('gorseller',{recursive:true});fs.writeFileSync('gorseller/'+ad,Buffer.from(veri,'base64'))});
  const bas=await p.evaluate(async()=>{
   await motorGorsel();
-  if(!(await rOku('ayar/robot.json',{})).v.calis)return null;
+  const ayr=(await rOku('ayar/robot.json',{})).v;if(!ayr.calis)return null;window.zbTurler=ayr.turler||[];
   koy('core-red',(await rOku('ayar/red.json',[])).v);
   await liste();
+  /* görseller tek tek API ile değil, diske yazılıp toplu gönderilir */
+  window.zbToplu=true;window.rSayi=0;
+  yaz=async(y,blob,kaynak)=>{blob=await svgCevir(y,blob);const uz=await gorselTuru(blob);if(!uz)throw Error('Desteklenmeyen dosya');
+   await diske(y.k+'.'+uz,await b64(blob));await diske(y.k+'.txt',await b64(new Blob([kaynak])));R.var_.add(y.k);rSayi++};
   const A=agacKur(),kok=A.find(n=>n.id==='Canlılar Atlası'||n.ad==='Canlılar Atlası');
   window.R={L:duz(A).filter(n=>n.tur),atlas:new Set(kok?duz([kok]):[]),var_:new Set(dosya.map(f=>f.name.replace(/\.(jpg|png|webp)$/,''))),hata:[]};
   return{n:R.L.length,i:(await rOku('ayar/robot-durum.json',{i:0})).v.i||0}});
  if(!bas||!bas.n){console.log('Robot durdurulmuş ya da başlık yok.');return b.close()}
- const son=Date.now()+40*60000;let i=bas.i%bas.n,bakilan=0;
+ const son=Date.now()+50*60000;let i=bas.i%bas.n,bakilan=0,onceki=0;
+ const gonder=async()=>{
+  const oto=await p.evaluate(()=>al('core-oto',{}));let eski={};
+  try{eski=JSON.parse(fs.readFileSync('ayar/robot-oto.json','utf8'))}catch(h){}
+  fs.mkdirSync('ayar',{recursive:true});fs.writeFileSync('ayar/robot-oto.json',JSON.stringify({...eski,...oto}));
+  fs.writeFileSync('ayar/robot-durum.json',JSON.stringify({i,son:new Date().toISOString()}));
+  execSync('git add ayar/robot-oto.json ayar/robot-durum.json && (test ! -d gorseller || git add gorseller)');
+  execSync('git config user.name robot && git config user.email robot@users.noreply.github.com');
+  execSync('git commit -m "Robot: toplu gorsel" || true');
+  execSync('git pull --rebase -X theirs && git push',{stdio:'inherit'})};
  while(Date.now()<son&&bakilan<bas.n){
   const r=await p.evaluate(async i=>{
    const n=R.L[i];
    try{await zbMuze(n,R.atlas.has(n)?'atlas':undefined,k=>R.var_.has(k),()=>true,m=>R.hata.push(m));await zbBekle()}catch(h){R.hata.push(h.message)}
-   return{yeni:Object.keys(al('core-oto',{})).length,hata:R.hata.length,ad:n.ad}},i);
-  console.log(i+1+'/'+bas.n,r.ad,'yerleşen',r.yeni,'hata',r.hata);
-  i=(i+1)%bas.n;bakilan++;
-  if(r.yeni>=80||r.hata>=10)break;
-  if(bakilan%10===0&&!await p.evaluate(async()=>(await rOku('ayar/robot.json',{})).v.calis))break;
+   return{say:rSayi,hata:R.hata.length,ad:n.ad}},i);
+  console.log(i+1+'/'+bas.n,r.ad,'yerleşen',r.say,'hata',r.hata);
+  i=(i+1)%bas.n;bakilan++;bekleyen=r.say-onceki;
+  if(bekleyen>=200){await gonder();onceki=r.say}
+  if(r.hata>=50)break;
+  if(bakilan%10===0&&!await p.evaluate(async()=>{const v=(await rOku('ayar/robot.json',{})).v;window.zbTurler=v.turler||[];return v.calis}))break;
  }
- await p.evaluate(async i=>{
-  console.log(R.hata.join('\n'));
-  const o=await rOku('ayar/robot-oto.json',{});await rYaz('ayar/robot-oto.json',{...o.v,...al('core-oto',{})},o.sha);
-  const d=await rOku('ayar/robot-durum.json',{});await rYaz('ayar/robot-durum.json',{i,son:new Date().toISOString(),hata:R.hata.slice(-5)},d.sha)},i);
+ console.log((await p.evaluate(()=>R.hata)).join("\n"));
+ await gonder();
  await b.close();
 })().catch(h=>{console.error(h);process.exit(1)});
 </script><script type="text/plain" id="robot-yml">
@@ -54,7 +68,7 @@ concurrency: {group: gorsel-robot}
 jobs:
   topla:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 65
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -86,7 +100,8 @@ async function degistirYaz(y,blob,uz,kaynak){await haritaOku();const onceki=dosy
 async function ilkHal(y){await haritaOku();const onceki=dosyaAdi(y);delete harita[y.yol];await haritaYaz();if(onceki)await kaldir(onceki)}
 let dosya=[],dur=false;const acik=new Set(['by']);
 const gh=(p,o={})=>fetch(API+p,{cache:'no-store',...o,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+token()}});
-const liste=async()=>{const r=await gh('gorseller');if(r.status===404){dosya=[];return}if(!r.ok)throw Error('GitHub okunamadı ('+r.status+'). Anahtarı kontrol et.');dosya=await r.json()};
+const liste=async()=>{const r=await fetch(API.replace('/contents/','/git/trees/main:gorseller'),{cache:'no-store',headers:{Authorization:'Bearer '+token()}});if(r.status===404){dosya=[];return}if(!r.ok)throw Error('GitHub okunamadı ('+r.status+'). Anahtarı kontrol et.');const t=await r.json();if(t.truncated)throw Error('Görsel klasörü çok büyüdü');
+ const ham='https://raw.githubusercontent.com/'+location.hostname.split('.')[0]+'/'+repo+'/main/gorseller/';dosya=t.tree.map(f=>({name:f.path,path:'gorseller/'+f.path,sha:f.sha,size:f.size,download_url:ham+encodeURIComponent(f.path)}))};
 const eski=k=>dosya.filter(f=>f.name.replace(/\.[^.]+$/,'')===k);
 const b64=b=>new Promise(o=>{const f=new FileReader();f.onload=()=>o(f.result.split(',')[1]);f.readAsDataURL(b)});
 const kayit=t=>koy('core-kayit',[new Date().toLocaleString('tr')+' · '+t,...al('core-kayit',[])].slice(0,50));
@@ -298,10 +313,10 @@ async function motorGorsel(){const muzede=window.zbMuzede;if(!muzede&&!token())r
      let x=y.tur==='Kapak'?await madde(y):await maddeIci(y,red);if(!uygun_(x))x=null;
      if(!x&&y.tur!=='Kapak')x=(await ara(y,'')).find(a=>/inaturalist\.org|gbif\.org|rcsb\.org|reactome\.org/i.test(a.s)&&uygun_(a));
      return x||null};
-    const kaydet=async(y,x,hata)=>{try{await liste();if(dolu(y))return;const g=await fetch(x.u);if(!g.ok)return;const b=await g.blob();if(!/jpeg|png|webp/.test(b.type))return;
+    const kaydet=async(y,x,hata)=>{try{if(!window.zbToplu)await liste();if(dolu(y))return;const g=await fetch(x.u);if(!g.ok)return;const b=await g.blob();if(!/jpeg|png|webp/.test(b.type))return;
      await yaz(y,b,yazi(x)+not_);const o=oto();o[y.k]={y,x};otoKoy(o)}catch(h){bulunan.delete(y.k);hata('Görsel gösterildi ama kaydedilemedi: '+h.message)}};
     window.zbMuze=async(n,atlas,varMi,goster,hata)=>{turler.set(n.ad,n.tur);
-     for(const[t,y]of cerceveler(n)){if(y.yol||varMi(y.k))continue;if(atlas)y.atlas=true;
+     for(const[t,y]of cerceveler(n)){if(y.yol||varMi(y.k)||window.zbTurler&&!window.zbTurler.includes(y.tur))continue;if(atlas)y.atlas=true;
       try{if(!bulunan.has(y.k))bulunan.set(y.k,ara_(y).then(x=>{if(x&&token())kuyruk=kuyruk.then(()=>kaydet(y,x,hata));return x}));
        const x=await bulunan.get(y.k);if(x&&!goster(t,y,x))return}catch(h){bulunan.delete(y.k)}}};
     return}
@@ -932,11 +947,14 @@ async function rEsitle(){const o=(await rOku('ayar/robot-oto.json',{})).v,alinan
  const u=await rOku('ayar/red.json',[]),red=[...new Set([...u.v,...al('core-red',[])])];koy('core-red',red);if(red.length>u.v.length)await rYaz('ayar/red.json',red,u.sha)}
 async function rAyar(calis){const d=$('#rd');try{d.textContent='Yapılıyor…';
  if(calis){await rDosya('motor/gorsel-robot.js',$('#robot-js').textContent.trim()+'\n');await rDosya('.github/workflows/gorsel-robot.yml',$('#robot-yml').textContent.trim()+'\n')}
- const a=await rOku('ayar/robot.json',{});await rYaz('ayar/robot.json',{calis,zaman:Date.now()},a.sha);
- d.textContent=calis?'Başlatıldı. İlk görseller birkaç dakika içinde gelmeye başlar.':'Durduruldu.'}catch(h){d.textContent=h.message+(calis?' · Anahtarda Contents ve Workflows yazma izni olmalı.':'')}}
-const evEski=ev;ev=function(){evEski();if(window.zbMuzede||!token())return;
- $('#m').insertAdjacentHTML('beforeend','<div class="k"><b>Görsel robotu</b><div class="s"><button class="ana" id="rb">Başlat</button><button class="dur" id="rdur">Durdur</button></div><div class="m" id="rd">Okunuyor…</div></div>');
- $('#rb').onclick=()=>rAyar(true);$('#rdur').onclick=()=>rAyar(false);
- (async()=>{try{await rEsitle();const a=(await rOku('ayar/robot.json',{})).v,d=(await rOku('ayar/robot-durum.json',{})).v;if($('#rd'))$('#rd').textContent=(a.calis?'Açık':'Kapalı')+(d.son?' · son tur: '+new Date(d.son).toLocaleString('tr'):'')}catch(h){if($('#rd'))$('#rd').textContent=h.message}})()};
+ const a=await rOku('ayar/robot.json',{});const turler=al('core-turler',['Kapak']);if(calis&&!turler.length)throw Error('Önce en az bir tür seç.');
+ await rYaz('ayar/robot.json',{calis,turler:calis?turler:a.v.turler,zaman:Date.now()},a.sha);
+ d.textContent=calis?'Başlatıldı: '+turler.join(', '):'Durduruldu.'}catch(h){d.textContent=h.message+(calis?' · Anahtarda Contents ve Workflows yazma izni olmalı.':'')}}
+const mgEski=motorGorsel;motorGorsel=async function(){if(window.zbMuzede)return mgEski();
+ if(token())try{await rEsitle()}catch(h){console.warn(h)}
+ await mgEski();const d=[...document.querySelectorAll('#m button')],bul=t=>d.find(x=>x.textContent===t),wd=bul('Doldur'),sd=bul('Durdur');
+ if(!wd||!sd)return;wd.onclick=()=>rAyar(true);sd.onclick=()=>rAyar(false);
+ wd.parentElement.insertAdjacentHTML('afterend','<div class="m" id="rd"></div>');
+ try{const a=(await rOku('ayar/robot.json',{})).v,s=(await rOku('ayar/robot-durum.json',{})).v;if($('#rd'))$('#rd').textContent=(a.calis?'Açık, site kapalıyken de dolduruyor: '+(a.turler||[]).join(', '):'Kapalı')+(s.son?' · son kayıt: '+new Date(s.son).toLocaleString('tr'):'')}catch(h){if($('#rd'))$('#rd').textContent=h.message}};
 ev();
 </script></body></html>
