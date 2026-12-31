@@ -11,18 +11,201 @@
  },
  "OrganellerKloroplast": {
   "baslik": "Kloroplast",
-  "metin": "## Yapısı ve Zarlar\n\nKloroplast, çift katmanlı zarla çevrilidir; iç zar ve dış zar olmak üzere iki temel katmandan oluşur. Dış zar, küçük moleküllerin ve iyonların kolayca geçişini kontrol ederken; iç zar, madde geçişini düzenler ve lipit, yağ asidi ile karotenoid sentezini gerçekleştirir. İki zar arasında dar birlerarası boşluk bulunur. Kloroplastın içini dolduran sıvıya **stroma** denir; bu sıvı, kloroplast DNA'sı, RNA, ribozomlar, lipid damlacıkları, veziküller ve fotosentez enzimlerini barındırır. Stromada ayrıca **tilakoid** adı verilen yassı kesecikler yer alır. Bu kesecikler üst üste kümelenerek **grana** yapılarını oluşturur.\n\n## İşleyişi ve Fotosentez Tepkimeleri\n\nKloroplast, güneş enerjisini kimyasal enerjiye dönüştürerek fotosentez gerçekleştirir. Fotosentez; ışık reaksiyonları ve karanlık reaksiyonlar (Calvin çemberi) olmak üzere iki aşamada yürür. Işık reaksiyonları **grana** içindeki tilakoid zarlarda gerçekleşir. Bu evrede su (H2O) molekülleri parçalanarak oksijen (O2) açığa çıkarılır ve ışık enerjisi kullanılarak **Adenozin trifosfat** (**ATP**) ile NADPH sentezlenir. Tilakoid zarlara yerleşmiş olan fotosistem I ve fotosistem II, elektronları aktararak hidrojen iyonlarının tilakoid boşluğa pompalanmasını sağlar. Oluşan hidrojen iyonu derişim gradyanı, ATP sentaz aracılığıyla ATP üretimini tetikler. Stromada gerçekleşen Calvin çemberinde ise ışık reaksiyonlarında üretilen ATP ve NADPH kullanılarak karbondioksit (CO2) indirgenir ve gleraldehit-3-fosfat gibi organik moleküller üretilir. Bu karbon sabitleme basamağında **RuBisCO** enzimi görev yapar.",
-  "onay": true,
-  "denetim": [
-   "Yapısı ve Zarlar: Dış zar, küçük moleküllerin ve iyonların kolayca geçişini kontrol ederken; iç zar, madde geçişini düzenler ve lipit, yağ asidi ile karotenoid sentezini gerçekleştirir. – DAYANAK'ta iç zarın lipid, yağ asidi ve karotenoid sentezi yaptığı bilgisi bulunmadığından desteklenmemektedir.  \n\nİki zar arasında dar birlerarası boşluk bulunur. – DAYANAK'ta iki zar arasındaki boşluk (intermembranöz boşluk) ifadesi yer almadığı için bu cümle desteklenmemektedir.  \n\nKloroplastın içini dolduran sıvıya **stroma** denir; bu sıvı, kloroplast DNA'sı, RNA, ribozomlar, lipid damlacıkları, veziküller ve fotosentez enzimlerini barındırır. – DAYANAK sadece DNA, RNA, ribozomlar ve fotosentez enzimlerini belirtirken, lipid damlacıkları ve veziküllerin bulunmasıyla ilgili bilgi vermediği için cümle eksik desteklenmektedir.",
-   "İşleyişi ve Fotosentez Tepkimeleri: Işık reaksiyonları **grana** içindeki tilakoid zarlarda gerçekleşir. – Kaynakta bu bilgi yer almıyor.  \nBu evrede su (H₂O) molekülleri parçalanarak oksijen (O₂) açığa çıkarılır ve ışık enerjisi kullanılarak **Adenozin trifosfat** (ATP) ile NADPH sentezlenir. – Kaynakta bu bilgi yer almıyor.  \nTilakoid zarlara yerleşmiş olan fotosistem I ve fotosistem II, elektronları aktararak hidrojen iyonlarının tilakoid boşluğa pompalanmasını sağlar. – Kaynakta bu bilgi yer almıyor.  \nOluşan hidrojen iyonu derişim gradyanı, ATP sentaz aracılığıyla ATP üretimini tetikler. – Kaynakta bu bilgi yer almıyor.  \nStromada gerçekleşen Calvin çemberinde ise ışık reaksiyonlarında üretilen ATP ve NADPH kullanılarak karbondioksit (CO₂) indirgenir ve gliseraldehit‑3‑fosfat gibi organik moleküller üretilir. – Kaynakta bu bilgi yer almıyor.  \nBu karbon sabitleme basamağında **RuBisKO** enzimi görev yapar. – Kaynakta bu bilgi yer almıyor.",
-   "Eksik olabilir: Klorofil ve diğer fotosentetik pigmentler, Endosimbiyotik köken ve evrimsel tarihçe, Protein ithalatı (TOC/TIC kompleksleri), Plastid çeşitleri (kromoplast, leuko‑plast, amiloplast vb.), Kloroplast bölünmesi ve gelişim mekanizmaları, Fotosistemlerde elektron akışı (dairesel ve dairesel olmayan akış), Fotorespirasyon ve bunun metabolik etkileri, C₃, C₄ ve CAM fotosentez yolları, Retrograd sinyalizasyon (kloroplast‑çekirdek iletişimi), Stroma içinde bulunan ek enzimler (örneğin ferredoksin‑NADP⁺ redüktazu, şeker kinazları), Proton pompalama ve pH gradyanı düzenlemesi, ATP/ADP taşıyıcıları ve diğer membran taşıyıcıları, Işık toplama anten kompleksleri (fotosistem ışık toplama pigmentleri), Fotoproteksiyon ve karotenoid/antioksidan savunma mekanizmaları."
+  "baglanti": [
+   "okaryot",
+   "g4",
+   "g6",
+   "by",
+   "Organeller",
+   "OrganellerHücre zarı",
+   "OrganellerSitoplazma",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerSiyanobakteri",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerBitki hücresi",
+   "Hücreler ve virüslerProtist hücreleri",
+   "n52",
+   "MekanizmaFotosentez",
+   "MekanizmaIşığa bağımlı tepkimeler",
+   "MekanizmaCalvin döngüsü",
+   "MekanizmaC4 ve CAM bitkileri",
+   "EvrimEndosimbiyoz",
+   "FilogeniÖkaryotlar üst âlemi",
+   "FilogeniProtistler",
+   "FilogeniBitkiler âlemi",
+   "EkolojiÜreticiler"
+  ],
+  "metin": "## Kloroplastın Evrimsel Kökeni ve Endosimbiyoz Teorisi\nYaklaşık iki milyar yıl önce gerçekleşen birincil endosimbiyoz, serbest yaşantı sürdüren bir **siyanobakteri** atasının erken dönem ökaryotik bir hücre tarafından içselleştirilmesiyle tetiklenmiştir. Bu süreç, prokaryotik bir hücrenin fagositoz yoluyla başka bir hücrenin içine alınması ancak sindirim kooluna (vakuol) hapsolmaktan kurtularak hücre içinde hayatta kalmayı başarmasıyla başlar.\n\n\nİçselleşen siyanobakteri atası, fotosentez yoluyla ürettiği şekerleri konak hücreye sağlayarak karşılıklı bir avantaj oluşturmuştur; bu evrimsel iş birliği, konak hücrenin enerji metabolizmasını kökten değiştirmiştir. Zamanla bu endosimbiyont konak hücre tarafından asimile edilmiş, işlevsel entegrasyonun bir sonucu olarak siyanobakteriyel genlerin büyük bir kısmı kaybolmuş ya da konak hücrenin çekirdeğine aktarılmıştır. [1]\n\n\nGen aktarımının ve hücresel entegrasyonun bir sonucu olarak, siyanobakteriyel kökenli bazı proteinler artık konak hücre tarafından sentezlenmekte ve tekrar kloroplast içine ithal edilmektedir. Bu durum, konak hücrenin yeni kazandığı organel üzerinde zamanla tam bir kontrol mekanizması kurmasını ve kloroplastın kalıcı bir hücresel yapıya dönüşmesini sağlamıştır. [2]\n\n\nKloroplastların etrafını çevreleyen çift kat zar yapısının kökeni, sıklıkla yanlış bir şekilde konak hücrenin hücre zarının içeriye doğru katlanarak bir vezikül oluşturmasıyla açıkladığı sanılsa da bu doğru değildir. Gerçekte, kloroplastı çevreleyen her iki zar da, içselleştirilen gram-negatif siyanobakterinin orijinal çift katlı hücre duvarı zarlarına homologtur; yani bu zarlar konak hücre zarının bir ürünü değil, atasal bakterinin kendi zarlarıdır. [3]\n\n## Kloroplastın Çift Katlı Zar Mimarisi ve Geçirgenlik Özellikleri\nKloroplastın **dış zar** yapısı, küçük moleküllerin ve iyonların kolayca difüzyonla geçebildiği yarı gözenekli bir yapı niteliği taşır. Buna karşın, bu dış zar büyük proteinlere karşı geçirgen değildir; bu nedenle hücre sitoplazmasında sentezlenen kloroplast polipeptitlerinin dış zardan geçebilmesi için **TOC kompleksi** adı verilen dış zar translokon mekanizması tarafından taşınması gerekir. [4]\n\n\n\nBu geçiş sürecinde fosforilasyon, birçok proteinin polipeptide bağlanmasına yardımcı olarak proteinin erkenden katlanmasını engeller. Bu durum, kloroplast proteinlerinin aktif formlarını yanlış konumda, yani sitozolde kazanarak kloroplast işlevlerini yanlış yerde gerçekleştirmesini önlerken, aynı zamanda kloroplast tarafından tanınabilmeleri için gerekli olan esnek yapıyı korumalarını sağlar. [5]\n\n\n\nSitoplazmada sentezlenen bu polipeptitler, iki zardan oluşan zar sisteminin katmanları arasında yer alan ve genellikle 10 ila 20 nanometre kalınlığında olan ince bir **leraralarındaki boşluk** bölgesinden geçerler. Kimi durumlarda kloroplast zarları sitoplazmaya doğru uzantılar yaparak stromül adı verilen tübülleri oluşturur; bu tübüller, endoplazmik retikulum ile sarılıp dallanarak çapraz zar taşınması için kloroplast yüzey alanını artırır. [6]\n\n\n\nDış zarın hemen altında yer alan ve stroma sıvısının içine doğru uzanan zar tübüllerinden ve veziküllerden oluşan kloroplast periferik retikulumu, stroma ile hücre sitoplazması arasındaki madde alışverişine yönelik yüzey alanını daha da genişletir. Bu yapılar ve ara katmanlar sayesinde kloroplast, çevresiyle olan madde değişimini optimize eden dinamik bir topoloji sunar. [7]\n\n\n\nKloroplastın iç kısmını sınırlayan pürüzsüz **iç zar**, stromayı çevreler ve kloroplastın içine ve dışına madde geçişini seçici bir şekilde denetler. Dış zardaki TOC kompleksinden geçen polipeptitler, iç zarda yer alan **TIC kompleksi** (iç kloroplast zarı translokonu) üzerinden stromaya doğru taşınma sürecini tamamlar. [8]\n\n\n\nİç zar, yalnızca madde geçişini düzenlemekle kalmaz; aynı zamanda bitki hücresi için hayati önem taşıyan yağ asitleri, lipidler ve karotenoidlerin sentezlendiği bir tepkime merkezi olarak da işlev görür. Bu seçici geçirgenlik ve sentez kapasitesi, kloroplastın iç ortamının kimyasal bütünlüğünü korumasını ve dış sitozol ortamından yalıtılmasını sağlar. [9]\n\n## Tillakoid Sistem ve Grana Organizasyonu\nKloroplastın iç kısmında, **stroma** adı verilen; içinde DNA, RNA, ribozomlar ve fotosentez için gerekli olan enzimleri barındıran bir sıvı bulunur. Bu sıvının içinde asılı duran **tillakoid zar** sistemi, klorofilin bulunduğu ve fotosentezin ışık reaksiyonlarının gerçekleştiği birbirine bağlı küçük membranöz kesecikler koleksiyonudur. Vasküler bitkilerin çoğunda bu kesecikler, krep benzeri dairesel diskler şeklinde üst üste istiflenerek **grana** adı verilen yapıları oluşturur. Grana, güneş ışığının en fazla miktarda emilmesini sağlayarak bitkinin daha fazla fotosentez yapmasına olanak tanır. [10]\n\nElektron mikroskobuyla yapılan incelemelerde, tillakoid sisteminin granaları birbirine bağlayan uzun, karşılıklı bağlantılı **stromal tillakoidler** ile granal disklerden oluştuğu görülür. Granal tillakoidler yaklaşık 300–600 nanometre çapında pancake (krep) benzeri dairesel diskler halinde düzenlenirken, stromal tillakoidler granaların etrafında spiral çizen sarmal levhalardır. Granalar, iki ila yüz arasında değişen (en yaygın olarak 10-20 arası) yassılaşmış granal tillakoid istifinden meydana gelir. Stromal tillakoidler ise ~20°'lik bir açıyla yükselen ve köprü benzeri yarıt birleşim yerleriyle her bir granal tillakoid diskine bağlanan sağ el sarmalları şeklinde uzanır. [11]\n\nTillakoid zarlar, fotosentezin ışık reaksiyonlarını gerçekleştiren önemli protein komplekslerini barındırır. Bu protein kompleksleri arasında fotosistem II, fotosistem I, sitokrom b ve f ile ATP sentaz yer alır. Klorofil gibi **fotosentetik pigmentler**, ışık enerjisini emip aktarmak üzere bu fotosistemlerin içine gömülü olan tillakoid membranlarda bulunur. **Işık emilimi** süreci, klorofil moleküllerinin ışık enerjisini yakalamasıyla başlar ve bu enerji elektronları uyararak fotosentezin ilk basamağını tetikler.  [12]\n\nGranal tillakoidlerin yassı üst ve alt yüzeyleri, birbirlerine sıkıca tutunarak çok katmanlı granal membranları oluşturur ve bu bölgeler yalnızca nispeten yassı olan **fotosistem II** protein kompleksini içerir. Bu sıkı istiflenme, yapısal kararlılığı ve ışık yakalama yüzey alanını artırır. Buna karşılık, fotosistem I ve **ATP sentaz** gibi büyük protein kompleksleri stromaya doğru çıkıntı yapar ve sıkıca kapanmış granal membranlara sığamadıkları için stromal tillakoid membranlarında ile granal disklerin kenarlarında yer alır. Bu büyük protein kompleksleri, stromal tillakoid levhaları arasında birer ara boşluk bırakıcı (spacer) olarak da işlev görebilir. [13]\n\nTillakoid zarlara gömülü moleküller, ışık enerjisiyle uyarılmış elektronları kullanarak hidrojen iyonlarını (protonları) stıromadan tillakoid boşluğa pompalar ve bu durum içerideki pH derecesini düşürerek burayı asidik hale getirir. Bu iyon pompalanması sonucunda tillakoid zar boyunca oluşan hidrojen iyonu derişim gradyanı, bir baraj türbini gibi çalışarak ATP sentaz üzerinden stromaya geri akış sırasında **ATP** üretilmesini sağlar. Böylece tillakoid sistem, ışık enerjisini ATP ve NADPH içinde depolanan kimyasal enerjiye dönüştüren dinamik bir topolojik merkez olarak işlev görür. [14]\n\n## Fotosentetik Pigmentler ve Işık Reaksiyonlarının Temelleri\nTillakoid zarlara gömülü olarak bulunan **fotosistemler**, ışık enerjisini soğuran ve elektronları enerjilendiren **klorofil** ile karotenoidleri içeren ışık toplayıcı kompleksler barındırır. Bu sistemlerde yer alan **klorofil a**, hemen hemen tüm kloroplastlarda bulunan ve bitkilere yeşil rengini kısmen veren mavi-yeşil bir pigmenttir; ayrıca klorofil b, c, d ve f gibi aksesuar pigmentler ile beta-karoten ve zeaksantin gibi sarı-turuncu renkli **karotenoidler** de ışık enerjisinin emilimine ve fazlalık enerjinin dağıtılmasına katkı sağlar. Fotosentezin başlangıç evresi olan ışık reaksiyonları, tillakoid zar ve kompartımanında gerçekleşir ve temel amaç ışık enerjisini **ATP** ile NADPH moleküllerinde depolanan kimyasal enerjiye dönüştürmektir. [15]\n\n\nIşık enerjisi klorofil tarafından soğurulduğunda, sudan koparılan elektronlar aktive edilerek bir elektron taşıma zinciri boyunca salınır ve bu süreç fotosentezin ilk adımı olan **ışık enerjisi dönüşümü** nü başlatır. Bu elektron taşıma zincirindeki moleküller, akan elektronların enerjisini kullanarak hidrojen iyonlarını tillakoid boşluğa pompalar ve bu durum içerideki pH değerini düşürerek burayı asidik hale getirir. Oluşan bu hidrojen iyonu derişim gradyanı, tillakoid boşlukta stromaya göre bine yakın kat daha fazla iyon birikmesini sağlar; ardndan bu iyonlar **ATP sentaz** üzerinden stromaya geri akarak adenozin difosfatı (ADP) adenozin trifosfata (ATP) fosforile eder. [16]\n\n\nElektron taşıma zincirindeki bu akış sırasında elektronlar, NADP+ molekülünü elektronlarla yükleyerek onu NADPH'a indirgemek üzere sıkça kullanılır ve bu indirgeme işlemini gerçekleştiren ferredoxin-NADP+ redüktaz enzimi üretilen NADPH'ı doğrudan stromaya salar. NADP+ indirgenmesi elektron zincirindeki elektronları tükettiği için bunların yenilenmesi gerekir; bu eksikliği gidermek su moleküllerini (H2O) fotoliz yoluyla parçalayarak hidrojen atomlarından elektron elde eden **fotosistem II** üstlenir. Diğer yandan **fotosistem I**, elektron taşıma zincirinin sonunda tüketilmiş elektronları yeniden enerjilendirir; bu reenergize edilen elektronlar normalde NADP+ tarafından alınırken, bazen daha fazla hidrojen iyonu pompalayıp ATP üretmek üzere siklik fotofosforilasyonla geri akıtılabilir. [17]\n\n\nFotosistem II veya fotosistem I komplekslerinin işleyişinin sekteye uğraması fotosentezi doğrudan durdurur; nitekim bazı herbisitler bu mekanizmaları hedef alarak yabani otları öldürür. Örneğin, diuron ve atrazin gibi **fotosistem II inhibitörleri** plastokinonun aktif bölgesini bloke ederek elektronların düzenli akışını engellerken, paraquat gibi **fotosistem I inhibitörleri** ise son fotosistemden aldığı elektronları radikallere dönüştürerek hücre zarındaki lipidlere zarar veren reaktif oksijen türlerinin oluşumunu tetikler. [18]\n\n## Calvin Çemberi ve Karbon Fiksasyonu\nFotosentezin ışık reaksiyonlarında üretilen **adenozin trifosfat (ATP)** ve nikotinamid adenin dinükleotid fosfat (NADPH) molekülleri, kloroplastın içini dolduran sıvı nitelikteki **stroma** adı verilen protein zengini, alkali ve sulu matrikse aktarılır. Işıktan bağımsız evre olarak da bilinen ve en uygun pH seviyesi yaklaşık 8,1 olan **Calvin çemberi**, inorganik karbon dioksit ($CO_2$) gazını tutarak organik şeker moleküllerine dönüştüren bir dizi biyokimyasal reaksiyonlar silsilesidir. Bu evrede, ışık reaksiyonlarında depolanan kimyasal enerji ve elektron taşıyıcılar kullanılarak karbon atomları organik moleküllere bağlanır; böylece bitkinin hücre içi metabolizmasında ve enerji üretiminde kullanılacak yapı taşları elde edilir. [19]\n\nSüreç, stromada bol miktarda bulunan ve gezegendeki en yaygın proteinlerden biri olan **Rubisco** enzimi ile başlar. Rubisco, dış ortamdan alınan $CO_2$ molekülünü beş karbonlu **ribuloz bisfosfat (RuBP)** molekülüne kovalent olarak bağlar; bu kimyasal bağlama işlemine **karbon fiksasyonu** denir. Bu fiksasyon reaksiyonunun hemen sonucunda kararsız altı karbonlu ara bileşikler oluşur ve bu moleküller anında ayrılarak üç karbonlu **3-fosfogliserik asit (3-PGA)** moleküllerini meydana getirir. [20]\n\nOluşan 3-PGA molekülleri, ışık reaksiyonlarında üretilen ATP'nin hidroliziyle sağlanan enerji ve NADPH'ın aktardığı yüksek enerjili elektronlar vasıtasıyla indirgenerek **gliseraldehit-3-fosfat (G3P)** adı verilen üç karbonlu şeker moleküllerine dönüştürülür. Çemberde üretilen G3P moleküllerinin büyük bir kısmı, yine ek ATP enerjisi harcanarak başlangıç maddesi olan RuBP'ye **yenilenmesi** (regenerasyon) sürecine sokulur ki döngü durmaksızın devam edebilsin. Üretilen her altı G3P molekülünden yalnızca biri bu döngüden ayrılarak bitkinin temel karbonhidrat ve şeker sentezi ihtiyacını karşılar; bu ayrılan molekül ışıktan bağımsız reaksiyonların nihai ürünüdür. [21]\n\nRubisco enziminin katalitik etkinliği sırasında karşılaşılan en büyük biyokimyasal sorun, bu enzimin $CO_2$ ile oksijen ($O_2$) molekülünü birbirinden ayırt etmekte zorlanmasıdır. Ortamda $O_2$ konsantrasyonu aşırı yükseldiğinde Rubisco, $CO_2$ yerine yanlışlıkla $O_2$'yi RuBP molekülüne bağlar ve **fotorespirasyon** adı verilen verimsiz süreç tetiklenir. Fotorespirasyon, halihazırda üretilmiş olan ATP enerjisini ve oksijeni tüketip ek $O_2$ salgılarken hiçbir şeker üretmediği için Calvin çemberinin verimliliğini ciddi oranlarda düşürür ve kloroplastın enerji ekonomisine zarar verir. [22]\n\n## Kloroplast Genomu, Protein Sentezi ve Özerklik\nKloroplastlar, diğer endosimbiyotik organeller gibi, hücre çekirdeğinden ayrı bir **kloroplast genomu** (cpDNA) barındırır. Bu özgün DNA'nın varlığı 1959 yılında biyokimyasal olarak tanımlanmış ve 1962'de elektron mikroskobu ile doğrulanmıştır. [P1]\n\nKloroplastların kendi **ribozom** yapılarına sahip olduğunun ve protein sentezi gerçekleştirebildiğinin keşfi, organelin genetik olarak **yarı otonom yapı** (yarı bağımsız) özelliğinde olduğunu ortaya koymuştur. [P1] Kloroplast genomu ilk kez 1986 yılında dizilenmiş olup, o günden bu yana karasal bitkiler ve yeşil algler başta olmak üzere yüzlerce türün kloroplast genomu çözümlenmiştir. [P1] Kloroplastlarda bulunan yaklaşık 3000 proteinden %5 kadarı bu kendi organel genomu tarafından kodlanırken, kalan büyük kısım çekirdek genleri tarafından şifrelenir. [P2]\n\nKloroplast içerisindeki protein komplekslerinin birçoğu hem kloroplast genomundan hem de konak hücrenin nükleer genomundan gelen alt birimlerden oluşur. [P2] Bu moleküler mimari nedeniyle, protein sentezinin kloroplast ile çekirdek arasında sıkı bir şekilde koordine edilmesi gerekir. [P2] Kloroplast büyük ölçüde nükleer kontrol altında işlev görürken, aynı zamanda çekirdekteki gen ifadesini düzenleyen **retrograd sinyalleşme** (geriye dönük sinyal iletimi) sinyalleri de dışarıya verebilir. [P2]\n\nKloroplastlar içerisindeki protein sentezi süreci, iki farklı RNA polimeraz kullanılmasına dayanır. [P2] Bunlardan biri kloroplast DNA'sı tarafından kodlanırken, diğeri nükleer kökenlidir ve bu iki RNA polimeraz kloroplast genomundaki farklı tipteki **promotör** bölgelerini tanıyıp bunlara bağlanabilir. [P2] Organelin bünyesinde yer alan ribozomlar yapısal olarak bakteri ribozomlarına benzerlik gösterir. [P2]\n\nKloroplastların kendi genomlarını muhafaza etmesinin temel nedenlerinden biri, redoks dengesinin yerinde kurulmasıdır. [P3] KoRk hipotezine göre (CoRR), elektron taşıma zincirinin kilit bileşenlerine ait genlerin organelde tutulması, her bir bireysel kloroplastın kendi redoks durumunu izlemesine ve redoks dengesini korumasına olanak tanır. [P4] Bu mekanizma, kloroplastların hücresel oksidatif stresten kaçınmasını ve fotosentetik verimliliği en üst düzeyde tutmasını sağlar. [P4]\n\nÇevresel stres faktörleri kloroplastın transkripsiyon ve translasyon süreçlerini doğrudan etkileyebilir. [P13] Polipeptitlerin katlanması sentez sırasında başlar ve bu süreç **moleküler şaperonlar** (proteinlerin doğru katlanmasını sağlayan yardımcı moleküller) aracılığıyla yürütülür; böylece işlevsel olmayan protein etkileşimleri ve hidrofobik amino asit yan zincirlerinin neden olduğu protein kümelenmeleri engellenir. [P5] Transkripsiyonel düzenlemenin yanı sıra gen ifadesinin düzenlenmesi translasyon düzeyinde de gerçekleşir. [P5]\n\nEğer yeni sentezlenen zar proteininin işlevsel ortağı, halihazırda var olan bir zar protein kompleksinin bileşeniyse, çeviri yapan ribozom doğrudan tillakoid zara bağlanır. [P5] İzole edilmiş kloroplastlar üzerinde yapılan kriyoelektron tomografisi çalışmaları, klororibozomların tillakoid yığınlarının stromaya bakan yüzeylerine yakın bölgelerde bulunduğunu ve hem çözünür stroma proteinlerini hem de fotosentetik makinelerin zar proteinlerini aktif olarak çevirdiğini göstermiştir. [P5]\n\nÇekirdeğe taşınmış olan birçok kloroplast geninin protein ürünleri artık bitki hücresinin sitoplazmasında sentezlenir ve bu proteinlerin tekrar kloroplasta yönlendirilip en az iki kloroplast zarından içeri ithal edilmesi gerekir. [P7] Bu aktarılan genlerin protein ürünlerinin yaklaşık yarısı kloroplasta geri hedefletilmemiş; bunlardan bir kısmı hücre bölünmesi, protein yönlendirmesi ve hastalık direnci gibi yeni işlevler kazanarak ekzaptasyon sürecine uğramıştır. [P7] Kloroplast genomunun evrimsel süreçte korunması, protein ürünlerinin hidrofobik özellikleri ve fonksiyonel kompleksler içerisindeki merkezi konumları ile doğrudan ilişkilidir. [P6]\n\nOrganel içi düzenleyici bir bileşen olan **GUN1**, plastid gen ifadesindeki ve protein homeostazındaki bozulmaları nükleer yanıtlara bağlayan kritik bir **pentatrikopeptit tekrar proteini** (özel RNA bağlama motifleri içeren nükleer kodlu plastid proteini) olarak işlev görür. [P17] GUN1, kloroplast işlevlerinin tehlikeye girdiği durumlarda plastid transkripsiyonu, translasyonu, protein ithali ve proteostaz süreçlerinin koordine edilmesinde kilit bir arayüz görevi üstlenir. [P17] Bu mekanizmalar sayesinde kloroplast, genetik otonomisini kısmen korurken hücresel ağlarla sürekli bir iletişim ve denetim döngüsü sürdürür. [P2] [23]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Yorumlandı",
+    "alinti": "The engulfed cyanobacteria provided an advantage to the host by providing sugar from photosynthesis."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Some of the cyanobacterial proteins were then synthesized by the host cell and imported back into the chloroplast (formerly the cyanobacterium), allowing the host to control the chloroplast."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Yorumlandı",
+    "alinti": "This is often interpreted as meaning the outer chloroplast membrane is the product of the host's cell membrane infolding to form a vesicle to surround the ancestral cyanobacterium—which is not true—both chloroplast membr…"
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "The outer chloroplast membrane is a semi-porous membrane that small molecules and ions can easily diffuse across."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Phosphorylation helps many proteins bind the polypeptide, keeping it from folding prematurely."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Usually, a thin intermembrane space about 10–20 nanometers thick exists between the outer and inner chloroplast membranes."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "The chloroplast peripheral reticulum consists of a maze of membranous tubes and vesicles continuous with the inner chloroplast membrane that extends into the internal stromal fluid of the chloroplast."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "The inner chloroplast membrane borders the stroma and regulates passage of materials in and out of the chloroplast."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "In addition to regulating the passage of materials, the inner chloroplast membrane is where fatty acids, lipids, and carotenoids are synthesized."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Suspended within the chloroplast stroma is the thylakoid system, a highly dynamic collection of membranous sacks called thylakoids where chlorophyll is found and the light reactions of photosynthesis happen."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Granal thylakoids are pancake-shaped circular disks about 300–600 nanometers in diameter."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Chloroplast",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "The main function of the thylakoid membranes is to house the following protein assemblies: Photosystem I Photosystem II Cytochrome b and f ATP synthase All of these carry out photosynthesis as a whole."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "The flat tops and bottoms of granal thylakoids contain only the relatively flat photosystem II protein complex."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Molecules in the thylakoid membrane use the energized electrons to pump hydrogen ions into the thylakoid space, decreasing the pH and turning it acidic."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Embedded in the thylakoid membranes are important protein complexes which carry out the light reactions of photosynthesis."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "The two photosystems capture light energy to energize electrons taken from water, and release them down an electron transport chain."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Electrons are often removed from the electron transport chains to charge NADP+ with electrons, reducing it to NADPH."
+   },
+   {
+    "n": 18,
+    "ad": "Vikikitap (İngilizce): Chloroplast",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Some inhibitors of photosystem II are diuron and atrazine."
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Yorumlandı",
+    "alinti": "The Calvin cycle, also known as the dark reactions, is a series of biochemical reactions that fixes CO2 into G3P sugar molecules and uses the energy and electrons from the ATP and NADPH made in the light reactions."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Yorumlandı",
+    "alinti": "The Calvin cycle starts by using the enzyme RuBisCO to fix CO2 into five-carbon Ribulose bisphosphate (RuBP) molecules."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Yorumlandı",
+    "alinti": "The ATP and NADPH made in the light reactions is used to convert the 3-PGA into glyceraldehyde-3-phosphate, or G3P sugar molecules."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Photorespiration can occur when the oxygen concentration is too high."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Chloroplast",
+    "u": "https://en.wikipedia.org/wiki/Chloroplast",
+    "tur": "Kullanıldı",
+    "alinti": "Chloroplasts, like other endosymbiotic organelles, contain a genome separate from that in the cell nucleus."
+   }
   ],
   "kaynak": [
-   "https://tr.wikipedia.org/wiki/Kloroplast",
+   "https://en.wikipedia.org/wiki/Chloroplast",
    "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Chloroplast"
   ],
-  "yontem": "otomatik, onaylanmadı",
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
   "tarih": "2026-12-31"
  },
  "Hücreler ve virüslerNöron": {
