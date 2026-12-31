@@ -1511,5 +1511,156 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "Canlılar AtlasıOrganizasyon düzeyleri": {
+  "baslik": "Organizasyon düzeyleri",
+  "metin": "## Biyolojik Organizasyonun Temelleri ve Büyük Resim\nBiyolojik yapılar incelenirken başvurulan **indirgemeci yaklaşım**, karmaşık sistemlerin en temel birimlerine ayrılarak anlaşılmasını hedefler. Bu yöntem, geleneksel olarak atomlardan biyosferlere kadar uzanan bir hiyerarşik şemayı takip eder ve her bir üst düzey, öncelikle bir önceki düzeyin temel biriminden meydana gelir. [1]\n\nFiziksel sistemler olarak modellenen canlılar, en genel soyutlamasıyla **termodinamik açık sistemler** olarak işlev görür. Bu sistemler, kendi kendine organize olma davranışı sergiler ve dağıtıcı yapılar arasındaki küme ile alt küme ilişkileri bir hiyerarşi içinde karakterize edilir. [2]\n\nHiyerarşik yapının arkasındaki temel mekanizma **beliriş** ilkesidir; bu ilke gereği, üst hiyerarşik düzeyde gözlenen özellikler ve işlevler alt düzeylerde mevcut değildir ve o düzeyler için ilgisizdir. Karmaşıklığın basitlikten evrimleşmek zorunda olduğu bir dünyada, hiyerarşik yapıların kararlı olmasından ötürü bu karmaşıklık neredeyse kaçınılmaz olarak ortaya çıkmıştır. [3]\n\n## En Alt Basamak: Atomlar ve Kimyasal Bağlar\nCanlı organizmaların incelenmesinde başvurulan indirgemeci yaklaşım, karmaşık sistemlerin en temel birimlerine ayrılarak anlaşılmasını hedefler; ancak geleneksel hiyerarşik şemada moleküllerin bir gruplaması olarak görülen bir molekül ve daha da ötesinde atomların bölünebildiği **atomaltı parçacıklar** (protonlar, nötronlar ve elektronlar) biyolojik organizasyonun kapsamı dışında yer alır. Bu temel parçacıklar, elementlerin kimyasal kimliğini ve etkileşim kapasitesini belirler, ancak doğrudan yaşamın kontrolü için gerekli yeni işlevlerin ortaya çıktığı biyolojik organizasyon basamaklarının altında kalır.\n\nDİPNOT: P3 | YORUMLANDI | Örneğin, bir molekül elementlerin bir gruplaması olarak görülebilir ve bir atom da atomaltı parçacıklara bölünebilir (bu seviyeler biyolojik organizasyonun kapsamı dışındadır).\n\nCanlılığın yapı taşları olan biyolojik makromoleküller organik yapılıdır; bu durum, bu büyük moleküllerin karbon içermesini ve hidrojene bağlı olmasını ifade eder. Bu temel elementlerin ve daha küçük organik moleküllerin birleşimi, monomerlerin **kovalent bağ** (atomlar arasında elektronların ortaklaşa kullanımıyla oluşan güçlü kimyasal bağ) kurmasıyla sağlanır. Monomerler bir araya gelirken bir su molekülü açığa çıkar ve bu süreç **dehidrasyon sentezi** (su kaybederek birleşme) olarak adlandırılır.\n\nDİPNOT: P4 | KULLANILDI | Biological macromolecules are organic, meaning they contain carbon and are bound to hydrogen, and may contain oxygen, nitrogen, and additional minor elements.\n\nDehidrasyon sentezi sırasında, bir monomerin hidrojen atomu ile diğer monomerin hidroksil grubu (–OH) birleşerek bir su molekülü salınmasına neden olur. Bu kimyasal olay, monomerlerin atomlarının dış kabuklarında elektron paylaşımına elverişli bir açıklık yaratır; böylece elektronların ortaklaşa paylaşılmasıyla kovalent bağlar kurulur ve daha büyük polimer zincirleri meydana gelir.\n\nDİPNOT: P2 | KULLANILDI | In a dehydration synthesis reaction, the hydrogen of one monomer combines with the hydroxyl group of another monomer, releasing a molecule of water.\n\n## Moleküler Düzey ve Biyolojik Makromoleküller\nBiyolojik makromoleküller, karbon içeren ve hidrojene bağlı olan, ayrıca oksijen, azot ve ek minör elementler barındırabilen organik yapılardır. Yaşam için gerekli olan bu devasa moleküller, hücrenin kuru kütlesinin çoğunluğunu oluşturur ve her biri kendine özgü bir hücresel bileşen olarak geniş bir işlev yelpazesi gerçekleştirir.\n\nDİPNOT: P4 | KULLANILDI | Biological macromolecules are organic, meaning they contain carbon and are bound to hydrogen, and may contain oxygen, nitrogen, and additional minor elements.\n\nMakromoleküllerin çok büyük bir kısmı, **monomer** adı verilen tekli alt birimlerden veya yapı taşlarından meydana gelir. Monomerler, daha büyük moleküller olan **polimer** zincirlerini oluşturmak için birbirleriyle **kovalent bağ** vasıtasıyla bağlanırlar.\n\nDİPNOT: P4 | KULLANILDI | Most macromolecules are made from single subunits, or building blocks, called monomers.\n\nBu birleşme sürecinde monomerler, yan ürün olarak su molekülleri salarlar ve bu tepkime türü \"su kaybederek birleşmek\" anlamına gelen **dehidrasyon sentezi** olarak adlandırılır. Dehidrasyon sentezi sırasında, bir monomerin hidrojen atomu ile diğer monomerin hidroksil grubu birleşerek bir su molekülü açığa çıkarır ve eş zamanlı olarak monomerler elektron paylaşarak kovalent bağlar kurarlar.\n\nDİPNOT: P1 | KULLANILDI | In a dehydration synthesis reaction (), the hydrogen of one monomer combines with the hydroxyl group of another monomer, releasing a water molecule.\n\nEk monomerlerin katılımıyla, bu tekrarlanan monomer zinciri bir polimeri oluşturur ve farklı monomer türleri birçok konfigürasyonda birleşerek çeşitli bir makromolekül grubu ortaya çıkarır. Hatta tek bir monomer türü bile nişasta, glikojen ve selüloz gibi birkaç farklı polimeri oluşturmak üzere çeşitli şekillerde birleşebilir.\n\nDİPNOT: P1 | KULLANILDI | As additional monomers join, this chain of repeating monomers forms a polymer.\n\nPolimerler, aralarına bir su molekülünün sokulmasıyla **hidroliz** tepkimeleri yoluyla monomerlerine ayrışır. Bu kimyasal reaksiyon, bileşikteki kovalent bir bağın su molekülü yardımıyla kırılmasıyla gerçekleşir ve bu esnada polimer iki bileşene ayrılırken parçalanan sudan biri hidrojen atomu, diğeri ise hidroksil molekülü kazanır.\n\nDİPNOT: P1 | KULLANILDI | Polymers break down into monomers during hydrolysis.\n\nDehidrasyon ve hidroliz tepkimeleri belirli enzimler tarafından katalizlenir, yani hızlandırılır; dehidrasyon tepkimeleri yeni bağların oluşumunu içerdiği için enerji gerektirirken hidroliz tepkimeleri bağları kırarak enerji serbest bırakır.\n\nDİPNOT: P2 | KULLANILDI | Dehydration and hydrolysis reactions are catalyzed, or “sped up,” by specific enzymes; dehydration reactions involve the formation of new bonds, requiring energy, while hydrolysis reactions break bonds and release energy.\n\n## Hücrealtı Organeller ve Bölmeleşme\nHücresel düzeyde karmaşıklığın artması, kimyasal süreçlerin rastgele yürüyemeyeceği bir **bölmeleşme** gereksinimini doğurur. Bu olgu, biyolojik sistemlerde kimyasal reaksiyonların gerçekleşme yeteneğini sadece moleküllerin kimyasal uyumuna değil, onların uzay ve zamanda ortak var olup olmadığını belirleyen **zar sistemleri** ve yapısal sınırlamalara bağlar. Fiziksel organizasyon; reaktiflerin erişimini **membran** aracılığıyla denetler, yerel zenginleşmeyi sağlar ve ara ürünlerin transferini ya da kaybını sınırlar. [4]\n\nKimyasal olasılık, tek başına canlı sistemlerin işleyişini öngörmede zayıf kalır çünkü bir **katalizör**, substratına erişemeyebilir veya bir reaksiyon ortamdan dışlanma nedeniyle hücre içinde kaybolabilir. Hücrealtı düzeydeki **erişim**, yerelleşme, transfer ve kalıcılık gibi parametreler; yabancı veya yerli kimyasal akışın ne kadar ilerleyeceğini ve nerede sonlanacağını belirler. Bu nedenle, organizasyon düzeyi, reaksiyonların sadece olası olup olmadığını değil, aynı zamanda işlevsel bir ağa dönüşüp dönüşemeyeceğini kontrol eder. [5]\n\nBölünme ve kimyasal izolasyon yalnızca zarla çevrili yapılardan ibaret değildir; zarsız faz ayrışımlı bir kompartıman olan **koaservat** da substrat erişimini değiştirerek reaksiyonları destekleyebilir. Membranlar ve benzeri biyolojik materyaller; bireysel reaksiyonlar kendiliğinden gerçekleşse dahi yerel konsantrasyonları, redoks koşullarını, prekürsör tedarikini ve reaksiyon siteleri arasındaki transferi etkileyebilir. Dolayısıyla, hücrealtı organeller ve kompartımanlar, kimyasal dönüşümlerin etkinliğini ve kaderini belirleyen birer mikro çevre işlevi görür.\n\n## Hücre Düzeyi: Yaşamın Temel Birimi\nHücre, yaşamın en küçük yapısal ve işlevsel birimidir; daha alt düzeydeki moleküler bileşenlerin bir araya gelerek yeni **beliren özellikler** kazandığı ilk basamaktır. Canlılık, hücresel düzeyde başlar çünkü yalnızca bu basamakta metabolik kararlılık, kendi kendine düzenleme ve çevreden bağımsız bir iç ortam sürdürme kapasitesi eksiksiz olarak var olur. Bir hücrenin temel yapısı, kalıtım materyalini barındıran ve kimyasal süreçleri yöneten yapı ile dış çevreyi sınırlayan ve madde alışverişini denetleyen **membran** bileşenlerinden oluşur. Bu temel mimari, organizmanın evrimsel kökenine ve karmaşıklığına bağlı olarak iki ana grupta incelenir: Prokaryot hücreler ve ökaryot hücreler. Prokaryot hücreler çekirdek zarı barındırmayan ve organel bölmeleşmesi bulunmayan daha basit sistemlerken, **ökaryot** hücreler zarla çevrili organellere ve karmaşık iç bölmelere sahip yapılardır. Bu hücresel organizasyon, kimyasal reaksiyonların rastgele gerçekleşmesini önleyerek biyolojik süreçlerin düzenli bir ağ içinde yürütülmesini sağlar.\n\nProkaryot ve ökaryot hücre yapısı arasındaki en temel fark, hücresel kompartımanlaşma derecesidir; bu durum kimyasal akışın ve metabolik yolların organizasyonunu doğrudan belirler. Prokaryot hücrelerde DNA, sitoplazma içinde serbestçe bulunur ve metabolik reaksiyonlar doğrudan sitoplazmik ortamda gerçekleşirken, ökaryot hücrelerde DNA çekirdek adı verilen özel bir zarla çevrili bölgede saklanır. Ökaryot hücreler, mitokondri ve endoplazmik retikulum gibi zarla çevrili organeller sayesinde kimyasal tepkimeleri fiziksel olarak yalıtır ve her bir alt birimde farklı metabolik koşulların oluşmasına olanak tanır. Membranlar, hangi reaktanların içeri gireceğini ilk aşamada belirler ve moleküllerin yerel konsantrasyonlarını artırarak ya da azaltarak tepkime hızlarını denetler. Eğer bu zar yapıları veya bölgesel yalıtım mekanizmaları aksarsa, enzimler uygun olmayan substratlarla karşılaşır, hücresel akış bozulur ve organize kimyasal ağlar çöker. [6]\n\nHücresel düzeyde yaşamın sürekliliği, sürekli bir **homeostazi** durumunun korunmasına dayanır; bu kavram, dış çevredeki dalgalanmalara rağmen hücrenin iç ortamını kararlı ve işlevsel bir aralıkta tutma yeteneğini ifade eder. Homeostazi, hücre içindeki maddelerin giriş, çıkış, dönüşüm ve yıkım süreçlerinin hassas bir dengede tutulmasıyla sağlanır ve bu denge **metabolik ağlar** adı verilen karmaşık biyokimyasal yollarla yönetilir. Bu metabolik ağlar yalnızca standart, genetik olarak kodlanmış biyosentetik yollardan ibaret değildir; enzimlerin kusursuz olmayan tanıma yetenekleri ve ikincil aktiviteleri sayesinde hücre, beklenmeyen kimyasalları dahi işleyebilen esnek bir yapı sergiler. Örneğin yabancı bir molekül hücre içine girdiğinde, normal karbon metabolizmasının enzimleri tarafından işlenerek dönüştürülebilir ve bu durum bazen hücre için ölümcül toksik ürünlerin sentezlenmesine yol açar. Hücre, bu tür dış kaynaklı kimyasal girdileri denetlemek, zararlı ürünleri temizlemek veya metabolik rotaları çevresel koşullara göre değiştirmek zorundadır. [7]\n\nMetabolik ağların işleyişi, yalnızca kimyasal tepkimelerin olasılığına değil, aynı zamanda moleküllerin erişimine, yerelleşmesine ve sistem içindeki akışına bağlıdır. Bir reaksiyon in vitro koşullarda kimyasal olarak mümkün olsa bile, substrat ve katalizör fizyolojik koşullarda bir araya gelemiyorsa veya ürün oluştuğundan daha hızlı bir şekilde uzaklaştırılıyorsa, hücre içinde gözlemlenebilir bir **akış** (flux) gerçekleşmez. Hücre bu akışı denetlemek için taşıma, kompartımanlaşma ve temizleme mekanizmalarını kullanır; böylece ürün birikimi veya toksik maddelerin uzaklaştırılması dinamik bir dengeye oturtulur. Bu süreç aksadığında, yavaş temizlenen veya yanlış yerelleşen ara ürünler hücre içinde birikerek hücresel işlevleri engeller ya da metabolik yolların tıkanmasına neden olur. Sonuç olarak hücre, kimyasal olasılıkları fiziksel organizasyon süzgecinden geçirerek rastgele tepkimeleri işlevsel bir yaşam döngüsüne dönüştüren dinamik ve kararlı bir sistem oluşturur. [8]\n\n## Doku Düzeyi ve Hücresel Uzmanlaşma\nHiyerarşideki her seviye daha alt seviyeler tarafından tanımlanabilir; örneğin, bir organizma atomik, moleküler, hücresel, **histolojik (doku)**, organ ve organ sistemi seviyeleri de dahil olmak üzere bileşen seviyelerinin herhangi birinde tanımlanabilir [P1]. Biyolojik organizasyonun bu aşamasında, benzer yapı ve kökene sahip hücrelerin bir araya gelmesiyle oluşan dokular, **beliren özellikler** sergiler; bu yeni roller, daha düşük seviyedeki bileşenlerin tek başına yapabildiği işlevler değildir [P1]. Eğer bir organizma ilk etapta dokulardan oluşmuyorsa, histolojik düzeyde organize olamaz [P1]. Bu durum, hücrelerin yalıtılmış birer birim olmaktan çıkıp ortak bir **hücresel uzmanlaşma** amacı doğrultusunda fiziksel ve işlevsel bir bütünlük kurmasını zorunlu kılar [P3]. [9]\n\nHücrelerin doku düzeyinde organize olabilmesi ve ortak bir işlev yürütebilmesi için fiziksel olarak birbirine tutunması ve aralarındaki iletişimin kesintisiz sürmesi gerekir. Bu bağlamda, **hücreler arası bağlantılar**, hücre zarındaki özel protein kompleksleri aracılığıyla hem mekanik bütünlüğü sağlar hem de moleküler geçişlere izin verir. Bu bağlantı türlerinin yokluğunda veya yapısının bozulmasında, dokunun mikro mimarisi çöker, hücreler mekanik gerilime karşı direnç gösteremez ve koordine bir fizyolojik yanıt oluşturamaz. Sonuç olarak, hücreler arası bağlantıların kusursuz işleyişi, moleküler etkileşimlerin doku düzeyinde makroskobik bir kararlılığa dönüştürülmesinin temel koşuludur [P22]. [10]\n\n## Organ Düzeyi ve Fizyolojik Sistemler\n**Organ** düzeyinde, farklı histolojik yapılar ve dokular, kendine özgü makroskobik bir form ve belirli bir işlevsel bütünlük oluşturmak üzere bir araya gelir [P20]. Ancak dokuların ve organların yalıtılmış birimler olarak var olamayacağı, karmaşık biyolojik sistemlerde açıkça görülmektedir [P11]. Örneğin, izole edilen bir doku parçası ya da bir **organ**, dolaşım, lenfatik ve sinir sistemleri gibi hayati organ sistemlerine dikkatle yeniden bağlanmadığı takdirde varlığını sürdüremez ve nekroza uğrar [P11]. Bu durum, yapısal birimlerin tek başına işlev göremeyeceğini, aksine üst düzey fizyolojik sistemler tarafından desteklenmesi gerektiğini gösterir [P11]. [11]\n\nÇok düzeyli karmaşık sistemlerde, alt birimlerin özelliklerinin tek başına tüm yapıyı belirlemediği, aksine üst düzey kısıtlamaların da süreci şekillendirdiği **çok katmanlı nedensellik** mekanizmaları işler [P12]. Örneğin, poliploid triton larvaları üzerinde yapılan çalışmalar, hücre boyutu iki katına çıkmasına rağmen organların ve kanalların boyutlarının diploid bireylerle tamamen aynı kaldığını kanıtlamıştır [P12]. Çünkü organizma, organlarını oluştururken daha az sayıda ancak daha büyük hücreler kullanır ve bu optimizasyon, akışkanların dinamiklerine uyum sağlamak zorundadır [P12]. Bu gözlem, biyolojik akışkanların akış hızının ve **fiziksel kısıtlamalar**, yani yukarıdan aşağıya işleyen etkenlerin, mikro düzeydeki hücresel boyutları **baskılaması** (slaved) anlamına gelir [P12]. [12]\n\nHücrelerin ve organların ötesinde, bu yapılar arasındaki karmaşık etkileşimler, matematiksel olarak graf teorisine dayanan **ağ topolojisi** ile incelenebilir [P13]. Ağ içindeki düğümlerin ve kenarların fiziksel doğasından bağımsız olarak, potansiyel ve akı değerlerinin korunumu, elektrik devrelerindeki Kirchhoff yasalarına benzer bir **ağ termodinamiği** çerçevesi sunar [P13]. Karmaşık ağların yapısını belirleyen **kompleks ağ değişmezleri**, sistemin farklı tanımlama düzeylerini birleştirerek çok düzeyli organizasyonun temel özelliklerini ortaya koyar [P13]. Bu matematiksel yaklaşım, organların ve fizyolojik sistemlerin birbirine nasıl bağlandığını ve sistem genelindeki akışların nasıl koordine edildiğini açıklamaktadır [P13]. [13]\n\n## Organizma Düzeyi ve Bireysel Bütünlük\nÇok hücreli bir canlıda, farklı organ sistemlerinin ve dokuların eş zamanlı, kusursuz bir uyum içinde çalışması **organizma düzeyi** bütünlüğünü sağlar; bu durum, bireyin fiziksel sınırlarını belirlerken çevresel uyaranlara karşı sergilediği davranışsal tepkilerin de temelini oluşturur. [14]\n\n\nBir organizmanın dış dünya ile olan temasını ve kimyasal bütünlüğünü koruyan **fiziksel sınırlar**, iç ortamın homeostazisini (kararlı durum) dışarıdaki dalgalanmalardan ayırır. Bu sınırlar sayesinde, hücre toplulukları ve organlar tek bir birey olarak işlev görür, aksi takdirde dış çevrenin yıkıcı etkileri karşısında sistem hızla çöker. [15]\n\n\nCanlı, bu fiziksel sınırlar dahilinde kalabilmek ve varlığını sürdürebilmek için çevresel ipuçlarına **davranışsal tepkiler** verir. Bu tepkiler, organizmanın besin bulma, tehlikelerden kaçınma ve üreme şansını artırma yönündeki bütüncül çabalarının dışavurumudur. [16]\n\n## Popülasyon ve Tür Düzeyi\nAynı türden bireylerin oluşturduğu **popülasyon** (popülasyon düzeyi), genetik bilgi alışverişi yapabilen ve ortak bir coğrafyayı paylaşan organizmalar topluluğunu ifade eder; bu düzey, bireylerin ötesine geçerek ortak bir gen havuzunu ve bu havuzun zaman içindeki değişim dinamiklerini merkeze alır. [P1]\n\n\nPopülasyonu oluşturan bireyler, ortak bir **genetik havuz** (gen havuzu: bir popülasyondaki tüm genlerin ve allellerin tamamı) paylaşırlar ve bu havuz nesiller boyunca doğal seçilimin, mutasyonların ve gen akışının etkisiyle şekillenir. Bu süreçte bireyler aynı ekolojik **kaynaklar** (kaynaklar: besin, su, barınak gibi canlıların hayatta kalması için gereken çevresel girdiler) için doğrudan **kaynak rekabeti** (kaynak rekabeti: sınırlı çevresel imkânlar nedeniyle aynı türün bireyleri arasında yaşanan çekişme) içine girerler. [P1]\n\n\nBu rekabet ve çevresel etkileşimler, popülasyonun büyüme hızını ve birey sayısının zamana bağlı değişimini belirleyen **popülasyon dinamikleri** (popülasyon dinamikleri: popülasyonların büyüklük, yoğunluk ve yaş dağılımı gibi özelliklerinin zamanla nasıl değiştiğini inceleyen süreçler) çerçevesinde incelenir. Kaynakların sınırlı olması durumunda, popülasyondaki bireyler arasında hayatta kalma ve üreme başarısı için verilen bu mücadele, popülasyonun taşıma kapasitesine ulaşmasını ve dinamik bir denge kurmasını sağlar. [P1]\n\n## Komünite ve Biyosfer Düzeyi\nFarklı türlerin popülasyonları, aynı coğrafi alanda bir araya gelerek **komünite** (komünite: belirli bir alanda aynı anda yaşayan farklı türlere ait popülasyonların tümü) adı verilen daha üst düzey bir organizasyon oluşturur. Bu düzeyde türler arasında av-avcı ilişkileri, rekabet ve ortak yaşam biçimleri gibi karmaşık biyolojik etkileşimler baş gösterir ve her tür komünite içinde belirli bir ekolojik niş üstlenir. Bu tür etkileşimler, enerjinin üreticilerden tüketicilere ve ayrıştırıcılara doğru aktarıldığı **trofik ağlar** (trofik ağlar: bir ekosistemdeki besin zincirlerinin karmaşık bir şekilde birbirine bağlanmasıyla oluşan besin ve enerji aktarım ağı) aracılığıyla organize olur. [17]\n\nTrofik ağlar boyunca gerçekleşen bu enerji akışı, canlı bileşenlerin yanı sıra cansız çevreyi de kapsayan **ekosistemler** (ekosistemler: canlı komüniteler ile bunların fiziksel çevrelerinin karşılıklı etkileşiminden oluşan işlevsel birimler) düzeyini meydana getirir. Ekosistem düzeyinde, enerji termodinamiğin yasalarına tabi olarak tek yönlü bir akış sergilerken, kimyasal elementler biyotik ve abiyotik bileşenler arasında sürekli olarak dönüştürülür ve devir daim yapar. Bu işlevsel birimler kendi aralarında yalıtılmış olmayıp, bölgesel ve kıtasal ölçekte birbirleriyle sürekli bir madde ve enerji alışverişi içindedirler. [18]\n\nDünya üzerindeki tüm bu ekosistemlerin birleşmesiyle, gezegenin yaşam barındıran en üst düzey entegre sistemi olan **küresel ekosfer** (küresel ekosfer: yeryüzündeki tüm ekosistemleri, canlıları ve bunların etkileşim içinde olduğu atmosfer, hidrosfer ile litosferi kapsayan en büyük ekolojik birim) ortaya çıkar. Küresel ekosfer, termodinamik olarak dışarıdan güneş enerjisi alan ancak madde bakımından neredeyse kapalı olan devasa bir açık sistem mantığıyla çalışır ve hiyerarşik organizasyonun en geniş basamağını oluşturur. Bu en üst düzeydeki karmaşıklık, alt basamaklardaki moleküler ve hücresel süreçlerin kesintisiz koordinasyonu ve ekolojik ağların dinamik dengesi sayesinde varlığını sürdürür. [19]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Biological organization",
+    "u": "https://en.wikipedia.org/wiki/Biological_organisation",
+    "tur": "Kullanıldı",
+    "alinti": "The traditional hierarchy, as detailed below, extends from atoms to biospheres."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Biological organization",
+    "u": "https://en.wikipedia.org/wiki/Biological_organisation",
+    "tur": "Kullanıldı",
+    "alinti": "When biological systems are modelled as physical systems, in its most general abstraction, they are thermodynamic open systems that exhibit self-organised behaviour, and the set/subset relations between dissipative struc…"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Biological organization",
+    "u": "https://en.wikipedia.org/wiki/Biological_organisation",
+    "tur": "Kullanıldı",
+    "alinti": "The basic principle behind the organisation is the concept of emergence—the properties and functions found at a hierarchical level are not present and irrelevant at the lower levels."
+   },
+   {
+    "n": 4,
+    "ad": "The Xenoreactome: Where Foreign Chemistry Becomes Biological Organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13714727",
+    "tur": "Kullanıldı",
+    "alinti": "Physical organization can therefore select the realized network (Figure B)."
+   },
+   {
+    "n": 5,
+    "ad": "The Xenoreactome: Where Foreign Chemistry Becomes Biological Organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13714727",
+    "tur": "Kullanıldı",
+    "alinti": "Chemical possibility is a surprisingly poor predictor of what a living system will actually do."
+   },
+   {
+    "n": 6,
+    "ad": "The Xenoreactome: Where Foreign Chemistry Becomes Biological Organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13714727",
+    "tur": "Kullanıldı",
+    "alinti": "Membranes first determine which reactants gain access; confinement or phase partitioning can then enrich them locally, while interfaces and compartment boundaries determine whether intermediates are transferred or lost."
+   },
+   {
+    "n": 7,
+    "ad": "The Xenoreactome: Where Foreign Chemistry Becomes Biological Organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13714727",
+    "tur": "Kullanıldı",
+    "alinti": "The toxicity arises because a foreign substrate is processed by enzymes of normal carbon metabolism, the classical case of “lethal synthesis”."
+   },
+   {
+    "n": 8,
+    "ad": "The Xenoreactome: Where Foreign Chemistry Becomes Biological Organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13714727",
+    "tur": "Kullanıldı",
+    "alinti": "Access, localization, transfer and persistence therefore determine how far foreign chemistry propagates and where it terminates."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Biyolojik organizasyon",
+    "u": "https://tr.wikipedia.org/wiki/Biyolojik_organizasyon",
+    "tur": "Kullanıldı",
+    "alinti": "Örneğin, organizma atomik, moleküler, hücresel, histolojik (doku), organ ve organ sistemi seviyeleri de dahil olmak üzere bileşen seviyelerinin herhangi birinde tanımlanabilir."
+   },
+   {
+    "n": 10,
+    "ad": "The Xenoreactome: Where Foreign Chemistry Becomes Biological Organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13714727",
+    "tur": "Yorumlandı",
+    "alinti": "Access, localization, transfer and persistence therefore determine how far foreign chemistry propagates and where it terminates."
+   },
+   {
+    "n": 11,
+    "ad": "Agency, goal directedness, and the levels of biological organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13486002",
+    "tur": "Yorumlandı",
+    "alinti": "Similarly, isolating and moving an organ in its environment would fail in most cases, unless the organ was carefully reconnected to the other organ systems (lymphatic, circulatory, and nervous) needed to sustain it."
+   },
+   {
+    "n": 12,
+    "ad": "Networks of Networks: An Essay on Multi-Level Biological Organization.",
+    "u": "https://europepmc.org/article/PMC/PMC8255927",
+    "tur": "Yorumlandı",
+    "alinti": "This comes from the fact that the polyploid organism uses half the number of cells, though each cell was itself double in size, to build up its organs."
+   },
+   {
+    "n": 13,
+    "ad": "Networks of Networks: An Essay on Multi-Level Biological Organization.",
+    "u": "https://europepmc.org/article/PMC/PMC8255927",
+    "tur": "Yorumlandı",
+    "alinti": "Complex network invariants (Strogatz, 2001) catch the essence of multi-level organization for the simple fact that their estimation merges different level of definition of the system at hand."
+   },
+   {
+    "n": 14,
+    "ad": "Agency, goal directedness, and the levels of biological organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13486002",
+    "tur": "Kullanıldı",
+    "alinti": "In most cases, an organism can survive and reproduce for a time if it is isolated and moved within its environment without needing to be reintegrated in a particular configuration."
+   },
+   {
+    "n": 15,
+    "ad": "Agency, goal directedness, and the levels of biological organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13486002",
+    "tur": "Yorumlandı",
+    "alinti": "For our purpose, we will say that organisms are able to maintain their existence for some time and reproduce and that this capacity, although it is crude, can help us make sense of the confusion surrounding goals and age…"
+   },
+   {
+    "n": 16,
+    "ad": "Agency, goal directedness, and the levels of biological organization.",
+    "u": "https://europepmc.org/article/PMC/PMC13486002",
+    "tur": "Yorumlandı",
+    "alinti": "To claim an organism, an ecosystem, or a cell is goal directed is to claim that it is an agent with an agenda—that is, working toward an objective."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Biological organization",
+    "u": "https://en.wikipedia.org/wiki/Biological_organisation",
+    "tur": "Kullanıldı",
+    "alinti": "The higher levels of this scheme are often referred to as an ecological organisational concept, or as the field, hierarchical ecology."
+   },
+   {
+    "n": 18,
+    "ad": "Vikikitap (İngilizce): Biological organization",
+    "u": "https://en.wikibooks.org/wiki/Ecology",
+    "tur": "Kullanıldı",
+    "alinti": "The Laws of Thermodynamics as They Relate to Ecology"
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Biological organization",
+    "u": "https://en.wikipedia.org/wiki/Biological_organisation",
+    "tur": "Kullanıldı",
+    "alinti": "When biological systems are modelled as physical systems, in its most general abstraction, they are thermodynamic open systems that exhibit self-organised behaviour, and the set/subset relations between dissipative struc…"
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Biological_organisation",
+   "https://europepmc.org/article/PMC/PMC13714727",
+   "https://tr.wikipedia.org/wiki/Biyolojik_organizasyon",
+   "https://europepmc.org/article/PMC/PMC13486002",
+   "https://europepmc.org/article/PMC/PMC8255927",
+   "https://en.wikibooks.org/wiki/Ecology"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
