@@ -8,5 +8,15 @@
   ],
   "yontem": "otomatik, onaylanmadı",
   "tarih": "2026-12-31"
+ },
+ "OrganellerKloroplast": {
+  "baslik": "Kloroplast",
+  "metin": "## Yapısı ve Bileşenleri\n\nKloroplast, **sitoplazma** içinde yer alan çift katmanlı zarla çevrili bir organeldir. Dış zarı madde giriş-çıkışını kontrol eder. İç katman, fotosentez pigmentleri ve enzimler içeren yassı keseciklere dönüşmüştür. İç zar sistemi, **tillakoid** adı verilen disk benzeri yapıları barındırır. Bu yapılar **grana** adı verilen kümeler oluşturur; bu sayede güneş ışığının en fazla miktarda emilmesi sağlanır. Kloroplast bünyesinde **stroma** adı verilen; DNA, RNA, ribozomlar ve fotosentez için gerekli enzimleri barındıran bir sıvı bulunur. Kloroplastlar kendi DNA'larına ve ribozomlarına sahiptir, bu sayede bağımsız işlev görür ve kendi kendine çoğalır.\n\n## Görevi ve İşlevleri\n\nKloroplast, fotosentezin gerçekleştiği yapıdır. Güneş enerjisini moleküler bağlar halinde saklar ve bu yolla dünyada organik madde üretimi gerçekleştirilir. Işık enerjisinin emilimi, karbondioksit alınımı, karbondioksitten karbonhidrat oluşumu ve oksijen oluşumu olayları bu organelde gerçekleşir. Işıktan faydalanarak **Adenozin trifosfat** (ATP) fosfat bağlarındaki enerjiyi hücrede kullanılabilecek enerjiye çevirir. ATP'yi kullanarak karbonun hücre için gerekli organik maddelere dönüştürülmesini sağlar. Bunların yanı sıra yağ asidi sentezi, amino asit sentezi ve bitkilerde bağışıklık tepkisi gibi görevleri de vardır. Genellikle yeşil renkli olduğundan bitkilerin çoğunun yeşil renkli olmasının temel sebebidir.\n\n## Evrimsel Kökeni\n\nKloroplastlar, fotosentez yapma yeteneği kazanmış ilkin bir hücrenin içerisine girerek **simbiyoz** yaşama uymuş fotosentetik siyanobakteri atalarından evrimleşmiştir. Bu süreçte dış hücre konukçu, iç hücre ise simbiyont görev üstlenmiştir. Yaklaşık iki milyar önce gerçekleşen bu birincil olay sonucunda kloroplastlar ortaya çıkmıştır. Kloroplastlar hücre bölünmesi sırasında kız hücrelere aktarılarak çoğalır; bitki hücresi tarafından yeniden baştan yapılamaz. Bitkiler, algler ve bazı ameboid canlılarda bulunur. Bitki hücrelerinde hücre başına düşen kloroplast sayısı değişiklik gösterir. Mitokondri gibi kendi DNA'larına sahiptirler. İkincil ve üçüncül simbiyont olayları sonucunda farklı organizma gruplarında da kloroplast çeşitleri yer almıştır.",
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/Kloroplast",
+   "https://en.wikipedia.org/wiki/Chloroplast"
+  ],
+  "yontem": "otomatik, onaylanmadı",
+  "tarih": "2026-12-31"
  }
 }
