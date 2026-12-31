@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 18:34:10 · güncellendi: core/core.html · Anlatım motoru önce bölüm planı çıkarıp bölümleri ayrıntılı yazıyor; Groq denetiminde dayanak kesilmiyor (denenmedi).
 - 31.12.2026 18:14:01 · güncellendi: core/muze.html · Onay bekleyen anlatım metinleri gösterilmiyor (denenmedi).
 - 31.12.2026 17:13:17 · güncellendi: core/core.html · Anlatım motoru önemli kavramları işaretliyor (telefonda denenmedi).
 - 31.12.2026 17:08:04 · güncellendi: core/core.html · Anlatım motoru önemli kavramları işaretliyor (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 03:45:27 · güncellendi: core/muze.html · Grup başlıkları orta panelde açılıyor; alt başlıklar ve türüne uygun görsel çerçeveleri görünüyor (telefonda ve tablette denenmedi).
 - 30.12.2026 03:37:43 · güncellendi: core/muze.html · Geniş ekranda paneller ayrı kayıyor, ağaçta üst başlıklar derine indikçe küçülüyor (telefonda ve tablette denenmedi).
 - 30.12.2026 03:25:11 · güncellendi: core/muze.html · Bilgi başlıkları eklendi, yazı orta panelde açılıyor, bütün görsel sekmeleri görünüyor (telefonda ve tablette denenmedi).
-- 30.12.2026 03:13:08 · güncellendi: core/muze.html · Köşeler yumuşatıldı, ağaçta yalnız açılan kol gösteriliyor, yalnız dolu görsel sekmeleri çıkıyor, aramaya canlılar eklendi (telefonda denenmedi).
