@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Anlatım motoru eklendi: arama, eksik listesi, otomatik yazım, elle sor ve txt yükleme (telefonda denenmedi).
+zb-degisiklik: Anlatım motoru önemli kavramları işaretliyor (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -1011,7 +1011,7 @@ const amAd=n=>gorunen(n),amHepsi=()=>duz(agacKur());
 const amYol=n=>{const T=amHepsi(),y=[];let x=n;while(x){y.unshift(amAd(x));const k=x;x=T.find(p=>p.alt.includes(k))}return y.join(' > ')};
 const amKural=n=>`Konu: ${amAd(n)}
 Konunun yeri: ${amYol(n)}
-Dil Türkçe, üslup bilimsel: nesnel, kesin, sade. Süs, hikâye, okura sesleniş yok. Terim ilk geçtiğinde tanımlanır. Kesin olmayan bilgi kesin gibi yazılmaz. Kaynaktan cümle kopyalanmaz.
+Dil Türkçe, üslup bilimsel: nesnel, kesin, sade. Süs, hikâye, okura sesleniş yok. Terim ilk geçtiğinde tanımlanır. Önemli kavramları ilk geçtikleri yerde **kavram** biçiminde işaretle; her paragrafta en çok 3 tane, bölüm başlıklarında işaret olmasın. Kesin olmayan bilgi kesin gibi yazılmaz. Kaynaktan cümle kopyalanmaz.
 Konu yüzeysel geçilmez, kendi düzeyinde eksiksiz anlatılır. Bölümleri konuya göre sen belirle; her bölüm "## Bölüm adı" satırıyla başlar.
 ${n.alt.length?'Şu alt başlıkların ayrıntısına girme, her birini yalnız bir cümleyle tanıt: '+n.alt.map(amAd).join(', ')+'.':'Alt başlığı yok, ayrıntıya in.'}`;
 const amPrompt=n=>`${amKural(n)}
@@ -1043,7 +1043,7 @@ async function amDoldur(n){const say=t=>{const d=$('#durum');if(d)d.textContent=
  catch(h){say(`Durdu: ${h.message}. ${y} yazıldı; tekrar basınca kaldığı yerden sürer.`)}finally{amCalisiyor=false}}
 function amElle(n){const p=amPrompt(n);navigator.clipboard?.writeText(p).catch(()=>{});window.open('https://www.google.com/search?udm=50&q='+encodeURIComponent(p),'_blank');$('#durum').textContent='Google açıldı. İstem panoya da kopyalandı; eksik görünürse yapıştır.'}
 async function amAktar(metin){const say=t=>$('#durum').textContent=t;const T=amHepsi(),L=[],R=[];
- for(const b of metin.replace(/\r|\*\*|```\w*/g,'').split(/^(?=\s*KONU:)/m)){if(!/KONU:/.test(b))continue;
+ for(const b of metin.replace(/\r|```\w*/g,'').replace(/^(?=.*(?:KONU:|K[Iİ]ML[Iİ]K:|KAYNAKLAR|https?:|##)).*$/gm,l=>l.replace(/\*\*/g,'')).split(/^(?=\s*KONU:)/m)){if(!/KONU:/.test(b))continue;
   const ad=(b.match(/KONU:\s*(.+)/)||[])[1]?.trim(),id=(b.match(/KIML[Iİ]K:\s*(.+)/)||[])[1]?.trim(),es=T.filter(x=>amAd(x)===ad),n=T.find(x=>x.id===id)||(es.length===1&&es[0]);
   const bas_=b.indexOf('## '),ks=b.search(/^\s*KAYNAKLAR:/m),kaynak=ks<0?[]:b.slice(ks).match(/https?:\/\/[^\s)\]>]+/g)||[];
   if(!n)R.push((ad||'?')+': başlık bulunamadı');else if(bas_<0||ks<bas_)R.push(ad+': biçim uymuyor');else if(!kaynak.length)R.push(ad+': kaynak yok');
@@ -1052,7 +1052,7 @@ async function amAktar(metin){const say=t=>$('#durum').textContent=t;const T=amH
  try{await bilgiOku();const v=L.filter(x=>bilgi[x[0]]).map(x=>x[1].baslik);if(v.length&&!confirm(v.join(', ')+' dolu. Üzerine yazılsın mı?'))return;
   await amKaydet(L);kayit('Anlatım yüklendi: '+L.length);say(['Yerleşti: '+L.map(x=>x[1].baslik).join(', '),...R].join(' · '))}catch(h){say(h.message)}}
 function amSatir(n){const d=document.createElement('div'),v=bilgi[n.id];d.className='k';
- d.innerHTML=`<b>${e(amAd(n))}</b><div class="m">${e(amYol(n))} · ${v?'Metin var ('+e(v.yontem||'')+')':'Metin yok'}</div><button class="r">Otomatik yaz</button> <button class="r">Elle sor</button>${v?`<details><summary>Oku</summary><p style="white-space:pre-wrap">${e(v.metin+'\n\n'+(v.kaynak||[]).join('\n'))}</p></details>`:''}`;
+ d.innerHTML=`<b>${e(amAd(n))}</b><div class="m">${e(amYol(n))} · ${v?'Metin var ('+e(v.yontem||'')+')':'Metin yok'}</div><button class="r">Otomatik yaz</button> <button class="r">Elle sor</button>${v?`<details><summary>Oku</summary><p style="white-space:pre-wrap">${e(v.metin.replace(/\*\*/g,'')+'\n\n'+(v.kaynak||[]).join('\n'))}</p></details>`:''}`;
  const[o,el_]=d.querySelectorAll('button');o.onclick=async()=>{if(v&&!confirm('Metin var. Yeniden yazılsın mı?'))return;if(!gmn())return $('#durum').textContent='Gemini anahtarı yok.';$('#durum').textContent='Yazılıyor…';try{$('#durum').textContent=await amYaz(n)?'Yazıldı: '+amAd(n):'Uygun kaynak bulunamadı.'}catch(h){$('#durum').textContent=h.message}};el_.onclick=()=>amElle(n);return d}
 async function anlatimMotoru(){if(!await hazirla())return;try{await bilgiOku()}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return}
  bas(ev,`<h1>Anlatım motoru</h1><input id="amq" placeholder="Konu ara" aria-label="Konu ara"> <button class="r" id="amara">Ara</button> <button class="r" id="ameks">Eksikleri listele</button>
