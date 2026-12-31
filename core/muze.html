@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/muze.html
 zb-ne: Yeni sade müze arayüzünün deneme sayfası; başlıkları ve onaylı görselleri Core'dan okur
-zb-degisiklik: Tıklanan başlığın boş görselleri kendiliğinden bulunup gösteriliyor ve sahibin cihazında kaydediliyor (telefonda denenmedi).
+zb-degisiklik: Görsel klasörü artık 1000 dosya sınırı olmadan okunuyor (denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Zabion</title><style>
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}
@@ -180,7 +180,7 @@ $('#ara').oninput=()=>{clearTimeout(zaman);const q=kucult($('#ara').value.trim()
  C=await core();
  const bsl=await oku('ayar/basliklar.json',{}),ayar=await oku('ayar/sekmeler.json',{});
  C.eval('bsl='+JSON.stringify({ek:{},ad:{},sil:{},yol:{},...bsl})+';ayar='+JSON.stringify(ayar));
- try{const r=await fetch('https://api.github.com/repos/'+repo+'/contents/gorseller');if(r.ok)dosyalar=(await r.json()).map(f=>f.name);else throw 0}
+ try{const r=await fetch('https://api.github.com/repos/'+repo+'/git/trees/main:gorseller');if(r.ok)dosyalar=(await r.json()).tree.map(f=>f.path);else throw 0}
  catch(h){el('div',{className:'k',textContent:'Onaylı görsel listesi alınamadı, biraz sonra yenile.'},$('main'))}
    try{C.zbMuzede=true;await C.motorGorsel()}catch(h){console.warn(h)}
  agac();ust=kok.find(n=>n.id==='by')?.id||kok[0].id;sec=kok.find(n=>n.id===ust);ciz();goster();
