@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9656256
+Lisans: CC BY 4.0
+Üreten: Reactome: Defective OGG1 Substrate Processing
+Durum: otomatik yerleştirildi, henüz onaylanmadı
