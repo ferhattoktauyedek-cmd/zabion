@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-1300645
+Lisans: CC BY 4.0
+Üreten: Reactome: Acrosome Reaction and Sperm:Oocyte Membrane Binding
+Durum: otomatik yerleştirildi, henüz onaylanmadı
