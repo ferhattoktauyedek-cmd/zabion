@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-210744
+Lisans: CC BY 4.0
+Üreten: Reactome: Regulation of gene expression in late stage (branching morphogenesis) pancreatic bud precursor cells
+Durum: otomatik yerleştirildi, henüz onaylanmadı
