@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-212676
+Lisans: CC BY 4.0
+Üreten: Reactome: Dopamine Neurotransmitter Release Cycle
+Durum: otomatik yerleştirildi, henüz onaylanmadı
