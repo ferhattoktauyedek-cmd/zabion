@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-140180
+Lisans: CC BY 4.0
+Üreten: Reactome: COX reactions
+Durum: otomatik yerleştirildi, henüz onaylanmadı

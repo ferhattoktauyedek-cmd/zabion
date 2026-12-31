@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-5659898
+Lisans: CC BY 4.0
+Üreten: Reactome: Intestinal saccharidase deficiencies
+Durum: otomatik yerleştirildi, henüz onaylanmadı

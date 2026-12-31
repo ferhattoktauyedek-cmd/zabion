@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-611105
+Lisans: CC BY 4.0
+Üreten: Reactome: Respiratory electron transport
+Durum: otomatik yerleştirildi, henüz onaylanmadı
