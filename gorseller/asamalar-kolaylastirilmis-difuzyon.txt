@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-5619042
+Lisans: CC BY 4.0
+Üreten: Reactome: Defective RHAG causes regulator type Rh-null hemolytic anemia (RHN)
+Durum: otomatik yerleştirildi, henüz onaylanmadı

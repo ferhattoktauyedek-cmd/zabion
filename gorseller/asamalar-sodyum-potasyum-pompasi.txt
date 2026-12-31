@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-1296071
+Lisans: CC BY 4.0
+Üreten: Reactome: Potassium Channels
+Durum: otomatik yerleştirildi, henüz onaylanmadı
