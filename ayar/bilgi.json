@@ -2527,5 +2527,221 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "Canlılar AtlasıVirüsler": {
+  "baslik": "Virüsler",
+  "metin": "## Virüslerin Temel Tanımı ve Büyük Resim\nVirüslerin canlı-cansız sınırı, hücresel olmayan doğası ve konak hücreye bağımlı mutlak parazit özellikleri, bu biyolojik varlıkların anlaşılmasında merkezi bir konumdadır. Virüsler, bağımsız bir metabolizmaya sahip olmadıkları için geleneksel canlılık kriterlerini karşılamazlar ve bu durum onları **hücresel olmayan** (acellular) varlıklar kategorisinde konumlandırır. Bu bağlamda virüsler, kendi enerji üretimlerini gerçekleştirecek ribozomlardan, enzimlerden veya adenozin trifosfat (ATP) sentez mekanizmalarından tamamen yoksundur. Dolayısıyla, hücre dışı ortamda metabolik olarak inaktif birer **virion** (hücre dışındaki tam ve enfeksiyon yapıcı viral tanecik) halinde bulunurlar ve bu durum onların cansız benzeri özelliklerini açıklar. [1]\n\n\nAncak bu inaktif durum, uygun bir **konak hücre** (virüsün enfekte ettiği ve çoğalmak için moleküler makinelerini kullandığı hücre) ile karşılaştıklarında köklü bir değişim gösterir. Virüsler, kendi başlarına çoğalabilen yapılar olmadıklarından, yaşam döngülerini sürdürebilmek için mutlaka canlı bir hücrenin içine girmek zorundadır; bu zorunluluk onları **mutlak parazit** (yalnızca canlı bir konak hücre içinde çoğalabilen organizma veyaimsi yapı) yapar. Konak hücreye girdikten sonra virüs, kendi genetik materyalini hücrenin ribozomlarına ve enerji üretim yollarına dayatarak hücrenin kendi biyolojik makinelerini ele geçirir. Bu süreçte konak hücre, viral bileşenlerin üretimi için bir fabrikaya dönüştürülür ve virüs bu sayede canlılık benzeri bir çoğalma faaliyeti gösterir. [2]\n\n\nBu dinamik, virüsleri biyolojide eşsiz bir ara form yapar; hücre dışındayken kristalleştirilebilen veya kimyasal bir molekül gibi davranan bu yapılar, hücre içine girdiklerinde genetik programlarını uygulatabilen işlevsel varlıklara dönüşürler. Eğer bu süreç herhangi bir aşamada aksar ve konak hücre uygun metabolik desteği sağlayamazsa, virüs çoğalamaz ve varlığını sürdüremez. Bu mutlak bağımlılık, virüslerin evrimsel olarak hücresel yaşam formlarına sıkı sıkıya bağlı olduğunu ve onlarsız var olamayacaklarını kanıtlar. [3]\n\n## Bakteriyofaj Yapısı ve Çeşitliliği\nBakteriyofajlar, ökaryotik virüslere benzer şekilde büyük bir yapısal ve işlevsel çeşitlilik gösterir; tipik olarak proteinden oluşan bir kabuk ve içinde yer alan genetik malzemeden oluşurlar. Bu yapılar, dış kılıf ve iç çekirdek bileşenlerinin bir araya gelmesiyle (moleküler morfogenez) inşa edilir. Fajların boyutu 20 ile 200 nanometre arasında değişirken, genetik materyallerini oluşturan nükleik asit genellikle 5 ila 500 kilo baz çifti uzunluğunda çift sarmallı DNA'dan meydana gelir. Bununla birlikte, RNA bazlı fajlar gibi bazı örneklerde genom yalnızca birkaç kilobazlık en küçük boyutlara sahip olabilirken, genomu 200 kilo baz çiftini aşanlar dev fajlar (jumbo phages) ve 500 kilo baz çiftini aşanlar megafajlar olarak sınıflandırılır; bilinen en büyük bakteriyofaj genomu ise 841 kilo baz çiftidir. [4]\n\n\nGenetik materyal ve bunu çevreleyen protein kılıfın anatomik düzenlenmesi, fajın türüne göre farklılık gösterir; bazı fajlar basit yapılıyken, karmaşık kuyruklu fajlar (caudoviruses) oldukça ayrıntılı bir mimariye sahiptir. Bu bağlamda fajlar, kuyruk morfolojilerine göre üç ana gruba ayrılır: kısa ve diş benzeri kuyruk lifleriyle hücre zarını enzimsel olarak degrade eden podovirüsler, uzun ve kasılabilen kuyruk kılıfına sahip miyovirüsler ve uzun ile kasılamayan kuyruk yapısına sahip sifovirüsler. T-çift fajları gibi karmaşık yapılı bakteriyofajların anatomisinde; viral genomu barındıran baş **kapsid** (genetik materyali çevreleyen dış protein kılıfı), başı kuyruğa bağlayan yaka, kuyruk milini saran kontraktil kuyruk kılıfı, taban plakası ve bu plakadan uzanan kuyruk lifleri yer alır. Dış kısımdaki protein kapsül, iç kısımdaki nükleik asit çekirdeğini (DNA veya RNA) korur ve fajın konak hücre dışındaki zorlu çevre koşullarında bütünlüğünü sürdürmesini sağlar. [5]\n\n\nBakteriyofaj genomları, çevrelerinde bulunan milyonlarca farklı faj türü nedeniyle oldukça mozaik bir yapı sergiler; bu da birçok faj türünün genomunun, diğer faj türlerinde farklı düzenlemelerde bulunabilen çok sayıda bireysel modülden oluştuğunu gösterir. Mikobakteriyel konakları olan mikobakteriyofajlar, bu genetik mozaikliğin ve çeşitliliğin mükemmel örneklerini sunar; bu türlerde genetik çeşitleme, bölgeye özgü rekombinasyonun ve gayri meşru rekombinasyonun (faj genomunun konak bakteriyel genetik dizilerini edinmesinin sonucu) tekrarlanan olayları sonucunda gerçekleşir. Bakteriyofaj genlerini şekillendiren evrimsel mekanizmalar farklı aileler arasında değişiklik gösterir ve nükleik asidin türüne, virion yapısının özelliklerine ve viral yaşam döngüsünün moduna bağlı olarak şekillenir. [6]\n\n## Hücre Yüzeyine Bağlanma ve Özgüllük\nBakteriyofajların konak hücreyi enfekte edebilmesi için öncelikle hücre yüzeyindeki spesifik moleküler yapıları kusursuz bir şekilde tanıması ve bunlara bağlanması gerekir. Bu bağlama basamağı, virüsün hangi konak türünü veya alt türünü enfekte edebileceğini belirleyen **konak özgüllüğü** kavramının temelini oluşturur. Fajlar bağımsız olarak hareket edemezler; bu nedenle sıvı ortamda rastsal karşılaşmalar sonucunda hedef hücre yüzeyine ulaşırlar.\n\n\nHücre yüzeyindeki bu moleküler hedefler arasında en yaygın olanları lipit ve karbonhidrat bileşikleri ile dış zar proteinleridir. Özellikle **lipopolisakkaritler**, gram-negatif bakterilerin dış zarında bulunan ve fajların ilk temas noktalarından birini oluşturan önemli moleküler yapılardır. Gram-pozitif bakterilerde ise benzer bir rolü cell duvarının yapısında yer alan **teikoik asitler** üstlenir. Bu yüzey bileşenleri, fajların virion yüzeyinde taşıdığı **reseptör-bağlayıcı proteinler** ile kilit-anahtar uyumu sağlayarak bağlanmayı tetikler. [7]\n\n\nYüzey tanımasında rol oynayan yapılar yalnızca kimyasal moleküllerle sınırlı değildir; flagella (kamçı) ve pilus gibi yapısal uzantılar da kritik birer **gatekeeper** yani geçit bekçisi olarak işlev görür. Örneğin bazı faj türleri, konak hücreye tutunmak için flagellaları veya tip IV pilusları birincil ya da ikincil reseptör olarak kullanır. Bu durum, virüsün yüzey proteinleri ile bakteriyel uzantılar arasındaki hassas biyofiziksel etkileşimlerin enfeksiyon verimliliğini doğrudan kontrol ettiğini gösterir. [8]\n\n\nBakteriyel hücre duvarını koruyan ve aynı zamanda fajların ilk temasını sağlayan yapısal katmanlar, enzimatik süreçlerle de aşılabilir. Virionla ilişkili bazı polisakkarit bozucu enzimler, enfeksiyon sürecinin başlangıcında konak hücrenin dış kapsül katmanını hedef alarak bağ Выlanmayı kolaylaştırır. Bu karmaşık moleküler tanıma ve bağlanma süreci aksarsa, örneğin bakteri yüzey reseptörlerini mutasyon yoluyla değiştirirse veya ortadan kaldırırsa, faj hücreye tutunamaz ve enfeksiyon döngüsü daha başlamadan engellenmiş olur. [9]\n\n## Genetik Materyal Aktarımı ve Şırınga Mekanizması\nKarmaşık yapılı kuyruklu fajlar, konak hücre yüzeyindeki özgül reseptörlerle ilk teması kurduktan sonra genetik materyallerini hücre içine aktarmak için mekanik bir süreç başlatır. Uygun reseptörle karşılaşma sonrasında **kuyruk lifleri** (tail fibers), taban plakasını hücre yüzeyine yaklaştıracak şekilde esner ve bu durum **tersinir bağlanma** (reversible binding) olarak adlandırılır. Bu ilk ve geri dönüştürülebilir temasın ardından, virion ile bakteri yüzeyi arasındaki etkileşim kalıcı hale gelir ve **tersinir olmayan bağlanma** (irreversible binding) tetiklenir. Bu geçişin aksaması, fajın hücre zarını delecek pozisyonu alamamasına ve enfeksiyonun kesintiye uğramasına neden olur.\n\nTersinir olmayan bağlanmanın gerçekleşmesiyle birlikte, miyovirüs gibi kuyruklu fajlarda **kuyruk büzülmesi** (tail contraction) süreci devreye girer. Bu mekanizma, tıpkı hipodermik bir şırınganın pistonu gibi çalışarak kuyruk kılıfının kısalmasını ve iç kısımdaki tüp yapısının ileri doğru itilmesini sağlar. Büzülme sürecinde kuyruk yapısında bulunan **Adenozin Trifosfat (ATP)** moleküllerinin enerji sağladığı düşünülmektedir. Bu şırınga benzeri hareket, milisaniyeler içinde gerçekleşen doğrusal bir itme kuvveti üreterek virüsün içindeki nükleik asidin iletilmesi için fiziksel yolu açar. [10]\n\nKuyruk kılıfının büzülmesi, milimetrik bir hassasiyet gerektiren karmaşık bir geometrik değişimi, yani şaftın yana doğru bükülme hareketini tetikler. Şaftın hücreye doğru yaklaşırken yana esnemesi ve ardından yukarı doğru itilmesi, **taban plakası** (base plate) yapısının bakteri zarını delmek üzere kusursuz bir açıya gelmesini sağlar. Bu fiziksel zorlama, konak hücre zarında mekanik bir gerilim yaratır. Eğer bu bükülme ve iterasyon mekanizması yapısal bir kusur nedeniyle aksarsa, kuvvet aktarımı gerçekleşemez ve viral DNA dışarı atılamaz. [11]\n\nMekanik delme ve büzülme kuvvetinin tamamlanmasıyla birlikte, baş kapsülünde saklanan **viral DNA** (viral DNA) hücre zarı ve peptidoglikan tabakadan geçerek sitoplazmaya aktarılır. Bu enjeksiyon sırasında bazı fajlar nükleik asidi doğrudan zardan içeri iterken, bazıları ise yüzeyde bırakıp sadece genetik materyalin geçişine izin verir. Aktarım tamamlandığında, protein kılıf konak dışında **hayalet faj** (ghost phage) olarak kalır ve tüm hücresel makine viral genomun emirlerine terk edilir. [12]\n\n## Litik Döngü ve Hücre Makinesinin Ele Geçirilmesi\nViral genom sitoplazmaya aktarıldıktan dakikalar sonra, bakteriyel **ribozom** (ribosome) yapıları yani hücresel protein sentez makineleri, viral **mRNA** (messenger RNA) moleküllerini hedef alarak bunları proteinlere çevirmeye başlar. RNA tabanlı fajlarda ise sürecin çok erken aşamalarında **RNA replikaz** (RNA replicase) enzimi sentezlenir; bu enzim viral genomun kopyalanmasını sağlar. Bu erken evrede, üretilen bazı viral proteinler konak bakterinin kendi **RNA polimeraz** (RNA polymerase) enzimini modifiye ederek yapısını değiştirir. DİPNOT: P4 | KULLANILDI | Within minutes, bacterial ribosomes start translating viral mRNA into protein.\n\nModifiye edilen konak RNA polimeraz, normal hücresel genler yerine öncelikli olarak viral mRNA'ları transkribe etmeye zorlanır, yani genetik bilginin okunup kopyalanma yönü tamamen virüs lehine değiştirilir. Bu yönelimin değişmesiyle birlikte, konağın kendi hayati metabolizmasını sürdürmek için gerçekleştirdiği normal protein ve nükleik asit sentezi süreçleri ciddi şekilde kesintiye uğrar ve bozulur. Bakteri hücresi, kendi biokimyasal bileşenlerini üretmek yerine, tamamen viral ürünleri imal etmeye zorlanan mekanik bir fabrikaya dönüştürülür. DİPNOT: P4 | KULLANILDI | Proteins modify the bacterial RNA polymerase so it preferentially transcribes viral mRNA.\n\nBu evrede sentezlenen viral ürünler, yeni virionların yapısal bileşenleri haline gelir, yeni virionların kusursuz bir şekilde birleşmesine yardımcı olan yardımcı proteinler olarak işlev görür veya hücrenin ilerleyen aşamada parçalanmasını sağlayacak enzimatik süreçlerde görev alır. Eğer bu sentez ve modifikasyon basamakları viral proteinler tarafından kesintiye uğratılamazsa, konak hücre kendi enzimlerini kullanmaya devam eder ve virüs çoğalamaz. Bazı çift sarmallı DNA bakteriyofajları ayrıca ribozomal proteinler kodlar; bu proteinlerin, faj enfeksiyonu süresince protein translasyonunu modüle ettiği düşünülmektedir. DİPNOT: P4 | KULLANILDI | The host's normal synthesis of proteins and nucleic acids is disrupted, and it is forced to manufacture viral products instead.\n\n## Virionların İnşası ve Montaj Süreci\nT4 fajları durumunda yeni fajların inşası, özgül yardımcı proteinler gerektiren karmaşık bir süreçtir; bu süreçte her bir proteinin uygun miktarda ve dengede üretilmesi morfojenez için kritiktir. DİPNOT: P2 | KULLANILDI | In the case of the T4 phage, the construction of new virus particles involves the assistance of helper proteins that act catalytically during phage morphogenesis.\n\nYapısal inşanın ilk adımında, kodlanan faj genlerinin etkileşimiyle öncelikle **taban plakası** (taban bölgesini oluşturan multiprotein kompleks) bir araya getirilir ve **kuyruk** (genetik materyalin aktarımını sağlayan silindirik gövde) bu plakanın üzerinde yukarı doğru inşa edilir. DİPNOT: P1 | KULLANILDI | Önce taban plakası oluşur, kuyruk onun üzerinde büyür.\n\nBuna eş zamanlı olarak **kafa kapsidi** (viral genomu çevreleyen protein kılıf) ayrı birimler halinde bağımsız olarak inşa edilir ve ardından kendiliğinden kuyruk yapısıyla birleşir. DİPNOT: P1 | KULLANILDI | Kafa kapsidi, ayrı olarak oluşup kendiliğinden kuyruk ile birleşir.\n\nKapsit yapısının tamamlanmasının ardından, viral **DNA** (deoksiribonükleik asit: genetik bilgiyi taşıyan nükleik asit) tam olarak kafanın içine sıkı ve verimli bir şekilde paketlenir. DİPNOT: P1 | KULLANILDI | Henüz bilinmeyen bir şekilde DNA kafanın içine sıkı bir şekilde yerini alır.\n\nTüm bu yapısal bileşenlerin sentezlenmesi, birleşmesi ve genomun paketlenmesi dahil olmak üzere inşa sürecinin tamamı yaklaşık 15 dakika sürer. DİPNOT: P1 | KULLANILDI | Bütün süreç yaklaşık 15 dakika alır.\n\n## Lizis ve Yeni Fajların Salınımı\nViral enfeksiyon döngüsünün en son aşaması olan **lizis** (hücre parçalanması), yeni üretilen viral partiküllerin konak hücreden ayrılarak dış ortama salınmasını ve yeni konakları enfekte etmesini sağlayan kritik bir süreçtir. Bu aşamanın temelini, faj genomu tarafından kodlanan özel litik enzimleri kullanarak konak hücre duvarını içeriden yıkmak oluşturur. [13]\n\nSüreç, kuyruklu fajlar tarafından üretilen ve hücre zarını geçerek hedef yapıya ulaşan **endolizin** (peptidoglikanı parçalayan hidrolitik enzim) moleküllerinin aktivitesiyle başlar. Bu enzimin etkinliğinden önce, sitoplazmik zarın geçirgenliğini ayarlamak ve endolizinin doğru zamanda hedefe ulaşmasını sağlamak amacıyla **holin** (sitoplazmik zarda kanal oluşturan membran proteinleri) proteinleri görev yapar. [14]\n\nHolin molekülleri sitoplazmik zarda birikerek oligomerize olur ve burada kanallar açar. Bu kanalların oluşumu, endolizinlerin sitoplazmadan periplazmik mesafeye geçerek **peptidoglikan** (bakteri hücre duvarına dayanıklılık sağlayan mukopolisakkarit ağ yapısı) tabakasına ulaşmasını tetikler. [15]\n\nUlaşılan peptidoglikan tabakası üzerinde endolizin enzimleri hidroliz reaksiyonları gerçekleştirerek temel kimyasal bağları koparır ve duvarın yapısal bütünlüğünü bozar. Gram-negatif bakterilerde bu iç katman yıkımının ardından, iç ve dış zarları birbirine füze ederek dış membranı ortadan kaldıran **spanin** (Gram-negatif bakterilerde dış zarın yıkımını sağlayan kompleks proteinler) proteinleri devreye girer. [16]\n\nHücre duvarının mukavemetini yitirmesi, içerideki osmotik basıncın dengesini bozar ve yapısı zayıflayan konak hücre ani bir patlamayla parçalanır. Bu hücre ölümü ve duvar yıkımı sonucunda, ortama yüzlerce yeni **virion** (hücre dışı formda bulunan tam viral partikül) serbest bırakılır ve salınan bu yeni fajlar döngüyü devam ettirmek üzere çevreye yayılır. [17]\n\n## Lizogenik Döngü ve Profaj Entegrasyonu\nLizogenik döngü, konak hücrenin derhal parçalanmasına yol açmayan alternatif bir çoğalma stratejisidir. Bu süreci gerçekleştirebilen fajlar **ılımlı fajlar** (**temperate phage**, konak hücreyi derhal öldürmeyip genomunu konak DNA'sına entegre edebilen virüsler) olarak adlandırılır. Litik döngüden farklı olarak, bu süreçte konak hücre hayatta kalır ve varlığını sürdürür. [18]\n\n\nViral genom konak hücrenin içine aktarıldıktan sonra bakteri kromozomuna katılır. Konak genoma dahil olan bu viral yapı **profaj** (**prophage**, bakteri kromozomuna entegre olmuş veya hücre içinde plazmit olarak kalan viral genom) adını alır. Entegrasyon sonrasında virüs, konak hücreye zarar vermeden oldukça sessiz ve zararsız bir şekilde onunla beraber varlığını sürdürür. [19]\n\n\nProfaj, bakteri kromozomuyla birlikte her hücre bölünmesinde eşlenir ve bu sayede **lizogenik döngü** (**lysogenic cycle**, viral genomun konak kromozomuna entegre olduğu ve hücreyle birlikte kopyalandığı çoğalma stratejisi) konak hücrenin çoğulmasına izin verir. Hücre çoğaldıkça, virüs varlığını hücrenin yavrularında da düzenli olarak devam ettirir. Bu mekanizma sonucunda virüs, konak hücreyi öldürmeden uzun süreli bir yerleşik kalıcı duruma geçer. [20]\n\n\nKonak hücrenin sağlığı yerinde olduğu sürece profaj inaktif kalır, ancak konağın çevresel şartları bozulursa durum değişir. Örneğin besin kaynaklarının tükenmesi, DNA hasarı veya belirli antibiyotiklere maruz kalma gibi stres faktörleri bu durumu tetikler. Şartların bozulması, endojen fajların etkinleşmesine ve **profaj indüksiyonu** (**prophage induction**, stres faktörlerinin etkisiyle profajın kromozomdan ayrılıp litik döngüyü başlatması olayı) sürecinin tetiklenmesine yol açar. [21]\n\n\nİndüksiyonun gerçekleşmesiyle birlikte virüs sessiz durumdan çıkarak bir çoğalma süreci başlatır ve sistem litik döngüye geçiş yapar. Bu geçişin sonucunda viral bileşenler sentezlenir, yeni virionlar monte edilir ve nihayetinde konak hücre parçalanarak yok olur. Böylece lizogenik olarak saklanan viral bilgi, kriz anında aktif bir yıkım döngüsüne dönüşmüş olur. [22]\n\n## Lizogenik Dönüşüm ve Konak Genoma Katkı\nBazen profajlar inaktif oldukları dönemde bakteri genomuna yeni işlevler kazandırarak konak bakteriye fayda sağlarlar ve bu durum, **lizogenik dönüşüm** (lysogenic conversion, profajların inaktif oldukları dönemde bakteri genomuna yeni işlevler kazandırması ve konak bakteriye fayda sağlaması olayı) olarak adlandırılır. Bu genetik katkı süreci, zararsız bakteri suşlarının fajlar tarafından enfekte edilmesiyle onların toksin üreten patojenlere dönüşmesine yol açabilir. Bu olgunun doğada en iyi bilinen örneklerinden biri, *Vibrio cholerae* türünün zararsız bir suşunun bir faj tarafından enfekte edilerek kolera hastalığı etmenine dönüşmesidir. [23]\n\n\nBenzer bir mekanizma ile *Corynebacterium diphtheriae* bakterisinin zararsız suşları da fajlar aracılığıyla difteri hastalığına neden olan yüksek derecede virülan formlara dönüşmektedir. Profajların taşıdığı bu genetik materyal; toksinler, adezyon faktörleri ve bağışıklık sisteminden kaçış proteinleri gibi çeşitli virülans faktörlerini kapsayabilir. Bu durum, zararsız bakteriyel hücrelerin potansiyel olarak tehlikeli patojenlere evrilmesini tetikler. [24]\n\n\nAyrıca lizogenik döngü sırasında gerçekleştirilen bu tür gen transferleri ve genetik entegrasyonlar, konak bakteriye ekolojik seçilim avantajları sunar. Virüslerin konak genomuna sağladığı bu katkılar, bakteriyel metabolizmanın veya büyümenin hızlandırılmasını, ikincil enfeksiyonlara karşı koruma sağlanmasını ve hatta antibiyotik direnç genlerinin aktarımı yoluyla direnç kazanılmasını destekleyebilir. Bu süreçlerin bütünü, virüs ile konak arasındaki simbiyotik ilişkinin temelini oluşturur. [25]\n\n## Faj Terapisi ve Antibiyotik Direncine Çözüm\nGeleneksel antibiyotik tedavileri; artan antimikrobiyal direnç, tanı gecikmeleri ve geniş spektrumlu ilaçların yararlı komensal mikrobiyotayı tahrip etmesi gibi yapısal sorunlar nedeniyle klinik başarıyı zayıflatmaktadır. Bu bağlamda, patojen bakterilerin seçici olarak hedeflenmesi amacıyla **bakteriyofaj tedavisi** alternatif bir yaklaşım olarak öne çıkmaktadır. [26]\n\n\nPatojenik bakterilerin ortadan kaldırılmasında kullanılan bu virüsler, konak hücre yüzeyindeki spesifik yapılara bağlanarak enfeksiyon gerçekleştirir. Fajlar; protein, lipopolisakkarit veya pilus gibi yüzey yapılarına tam uyum sağladığı için belirli bir tür veya alttür düzeyinde yüksek **konak özgüllüğü** gösterir. Bu durum, faydalı komensal mikroorganizmaların zarar görmesini engeller ve geniş spektrumlu antibiyotiklerin yol açtığı ekolojik hasarı büyük ölçüde azaltır. [27]\n\n\nAncak bu yüksek özgüllük, hızla ilerleyen akut vakalarda doğru bakteriyel suşun zamanında teşhis edilmesini zorlaştıran bir kısıtlama yaratmaktadır. Bu sorunu aşmak için, hedef patojenin en yaygın klinik varyantlarını kapsayan ve tamamlayıcı konak aralıklarına sahip çok sayıda fajın karışımından oluşan **faj kokteylleri** kullanılır. Bu kokteyl stratejisi, tekil fajlara karşı direnç gelişimi riskini sınırlandırarak çoklu ilaç direncine karşı etkili bir alternatif kullanım sunar. [28]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikipedi (Türkçe): Bakteriyofaj",
+    "u": "https://tr.wikipedia.org/wiki/Bakteriyofaj",
+    "tur": "Kullanıldı",
+    "alinti": "Tipik olarak proteinden oluşan bir kabuk ve içinde yer alan genetik malzemeden oluşurlar."
+   },
+   {
+    "n": 2,
+    "ad": "Vikikitap (İngilizce): Bacteriophage",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Nucleic_Acid/DNA/Hershey-Chase_Experiment",
+    "tur": "Yorumlandı",
+    "alinti": "Bacteriophages, being viruses, are unable to proliferate on their own accord, as they lack the necessary system to do so."
+   },
+   {
+    "n": 3,
+    "ad": "Vikikitap (İngilizce): Bacteriophage",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Nucleic_Acid/DNA/Hershey-Chase_Experiment",
+    "tur": "Kullanıldı",
+    "alinti": "Viruses invade a host cell and inject their genetic material to the host’s own gene and allow the host to replicate the viral gene."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Bacteriophage",
+    "u": "https://en.wikipedia.org/wiki/Bacteriophage",
+    "tur": "Yorumlandı",
+    "alinti": "Studies of these two classes of mutants led to considerable insight into the functions and interactions of the proteins employed in the machinery of DNA replication, repair and recombination, and on how viruses are assem…"
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Bacteriophage",
+    "u": "https://en.wikipedia.org/wiki/Bacteriophage",
+    "tur": "Yorumlandı",
+    "alinti": "Caudoviruses are also called tailed viruses or head-tail viruses, and they are often sorted into three types based on tail morphology: podoviruses (short tail), myoviruses (long, contractile tail), and siphoviruses (long…"
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Bacteriophage",
+    "u": "https://en.wikipedia.org/wiki/Bacteriophage",
+    "tur": "Yorumlandı",
+    "alinti": "Bacteriophage genomes can be highly mosaic, i.e. the genome of many phage species appear to be composed of numerous individual modules."
+   },
+   {
+    "n": 7,
+    "ad": "Bacteriophage therapy for human deep skin infections: current evidence, topical applications, and future perspectives.",
+    "u": "https://europepmc.org/article/PMC/PMC13824093",
+    "tur": "Kullanıldı",
+    "alinti": "A phage attaches to a specific surface structure on its bacterial host, e.g., a protein, lipopolysaccharide, or pilus."
+   },
+   {
+    "n": 8,
+    "ad": "Structural Receptors and Host Adaptations Affecting the Bacteriophage Targeting of &lt;i&gt;Vibrio&lt;/i&gt; Pathogens.",
+    "u": "https://europepmc.org/article/PMC/PMC13609209",
+    "tur": "Kullanıldı",
+    "alinti": "To summarize, flagella and pili play a key role in the attachment of Vibrio phages, acting as ‘gatekeepers’ that are central to host range and co-evolutionary arms races."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Bacteriophage",
+    "u": "https://en.wikipedia.org/wiki/Bacteriophage",
+    "tur": "Kullanıldı",
+    "alinti": "Polysaccharide-degrading enzymes are virion-associated proteins that enzymatically degrade the capsular outer layer of their hosts at the initial step of a tightly programmed phage infection process."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Bacteriophage",
+    "u": "https://en.wikipedia.org/wiki/Bacteriophage",
+    "tur": "Kullanıldı",
+    "alinti": "Myovirus bacteriophages use a hypodermic syringe-like motion to inject their genetic material into the cell."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Bacteriophage",
+    "u": "https://en.wikipedia.org/wiki/Bacteriophage",
+    "tur": "Kullanıldı",
+    "alinti": "The injection is accomplished through a sort of bending motion in the shaft by going to the side, contracting closer to the cell and pushing back up."
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Bakteriyofaj",
+    "u": "https://tr.wikipedia.org/wiki/Bakteriyofaj",
+    "tur": "Kullanıldı",
+    "alinti": "Karmaşık bakteryofajlar, örneğin T-çift fajları, genetik malzemelerini hücrenin içine enjekte etmek için şırınga benzeri bir hareket kullanırlar."
+   },
+   {
+    "n": 13,
+    "ad": "Bacteriophage lysins: a promising strategy for combating foodborne pathogens in food safety.",
+    "u": "https://europepmc.org/article/PMC/PMC13423952",
+    "tur": "Kullanıldı",
+    "alinti": "Through the combined action of lysins and other associated proteins, lysis is initiated from within, serving as the primary mechanism for releasing progeny virions."
+   },
+   {
+    "n": 14,
+    "ad": "Bacteriophage therapy for human deep skin infections: current evidence, topical applications, and future perspectives.",
+    "u": "https://europepmc.org/article/PMC/PMC13824093",
+    "tur": "Kullanıldı",
+    "alinti": "Direct phage-mediated cell lysis occurs through a highly regulated, multi-step process involving specialized proteins such as holin, endolysins and/or spanins."
+   },
+   {
+    "n": 15,
+    "ad": "Bacteriophage lysins: a promising strategy for combating foodborne pathogens in food safety.",
+    "u": "https://europepmc.org/article/PMC/PMC13423952",
+    "tur": "Kullanıldı",
+    "alinti": "Holin forms channels on the intracellular membrane, allowing endolysin to cross the membrane and degrade peptidoglycan, thereby leading to cell lysis."
+   },
+   {
+    "n": 16,
+    "ad": "Bacteriophage therapy for human deep skin infections: current evidence, topical applications, and future perspectives.",
+    "u": "https://europepmc.org/article/PMC/PMC13824093",
+    "tur": "Kullanıldı",
+    "alinti": "Spanins (only in Gram-negative bacterial targets) disrupt the outer membrane (post-peptidoglycan degradation) by fusing it with the cytoplasmic membrane."
+   },
+   {
+    "n": 17,
+    "ad": "Vikipedi (Türkçe): Bakteriyofaj",
+    "u": "https://tr.wikipedia.org/wiki/Bakteriyofaj",
+    "tur": "Kullanıldı",
+    "alinti": "T4 fajları durumunda, hücre içine girmelerinden 20 dakikadan biraz sonra hücre parçalanması yoluyla sayıları 300'ü bulabilen faj salınır."
+   },
+   {
+    "n": 18,
+    "ad": "Vikipedi (Türkçe): Bakteriyofaj",
+    "u": "https://tr.wikipedia.org/wiki/Bakteriyofaj",
+    "tur": "Kullanıldı",
+    "alinti": "Lizogenik döngü, buna tezat olarak, konak hücrenin parçalanmasına neden olmaz."
+   },
+   {
+    "n": 19,
+    "ad": "Vikipedi (Türkçe): Bakteriyofaj",
+    "u": "https://tr.wikipedia.org/wiki/Bakteriyofaj",
+    "tur": "Kullanıldı",
+    "alinti": "Viral genom konak genoma dahil olur ve oldukça zararsız bir şekilde onunla beraber eşlenir."
+   },
+   {
+    "n": 20,
+    "ad": "Vikipedi (Türkçe): Bakteriyofaj",
+    "u": "https://tr.wikipedia.org/wiki/Bakteriyofaj",
+    "tur": "Kullanıldı",
+    "alinti": "İlginç bir şekilde lizogenik döngü konak hücrenin çoğalmasına izin verdiği için hücrenin yavrularında da virüs varlığını devam ettirir."
+   },
+   {
+    "n": 21,
+    "ad": "Bacteriophage Therapy in Cystic Fibrosis: Emerging Strategies for Managing Chronic &lt;i&gt;Pseudomonas aeruginosa&lt;/i&gt; Infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13678428",
+    "tur": "Kullanıldı",
+    "alinti": "However, exposure to stressors such as DNA damage or certain antibiotics can trigger prophage induction, causing a shift from the lysogenic to the lytic cycle."
+   },
+   {
+    "n": 22,
+    "ad": "Vikipedi (Türkçe): Bakteriyofaj",
+    "u": "https://tr.wikipedia.org/wiki/Bakteriyofaj",
+    "tur": "Kullanıldı",
+    "alinti": "Bir çoğalma süreci başlar, sonucunda konak hücre parçalanır."
+   },
+   {
+    "n": 23,
+    "ad": "Vikipedi (Türkçe): Bakteriyofaj",
+    "u": "https://tr.wikipedia.org/wiki/Bakteriyofaj",
+    "tur": "Yorumlandı",
+    "alinti": "Bazen profajlar inaktif oldukları dönemde bakteri genomuna yeni işlevler kazandırarak konak bakteriye fayda sağlarlar, bu olguya lizogenik dönüşüm (lysogenic conversion) denir."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Bacteriophage",
+    "u": "https://en.wikipedia.org/wiki/Bacteriophage",
+    "tur": "Yorumlandı",
+    "alinti": "Examples are the conversion of harmless strains of Corynebacterium diphtheriae or Vibrio cholerae by bacteriophages to highly virulent ones that cause diphtheria or cholera, respectively."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Bacteriophage",
+    "u": "https://en.wikipedia.org/wiki/Bacteriophage",
+    "tur": "Yorumlandı",
+    "alinti": "Some temperate phages can confer fitness advantages to their host in numerous ways, including giving antibiotic resistance through the transfer or introduction of antibiotic resistance genes (ARGs), protecting hosts from…"
+   },
+   {
+    "n": 26,
+    "ad": "Current Knowledge on the Pathophysiology of Tuberculosis and Potential of Inhaled Bacteriophage Therapy Against Tuberculosis.",
+    "u": "https://europepmc.org/article/PMC/PMC13807067",
+    "tur": "Kullanıldı",
+    "alinti": "Bacteriophage therapy presents a promising, highly targeted approach to combat multi-drug-resistant strains."
+   },
+   {
+    "n": 27,
+    "ad": "Bacteriophage therapy for human deep skin infections: current evidence, topical applications, and future perspectives.",
+    "u": "https://europepmc.org/article/PMC/PMC13824093",
+    "tur": "Kullanıldı",
+    "alinti": "A phage attaches to a specific surface structure on its bacterial host, e.g., a protein, lipopolysaccharide, or pilus."
+   },
+   {
+    "n": 28,
+    "ad": "Bacteriophage therapy for human deep skin infections: current evidence, topical applications, and future perspectives.",
+    "u": "https://europepmc.org/article/PMC/PMC13824093",
+    "tur": "Kullanıldı",
+    "alinti": "To counter this, phage therapy uses cocktails, which are mixes of numerous phages with complementing host ranges, to cover the most prevalent clinical variants of a target pathogen and limit the risk of bacterial resista…"
+   }
+  ],
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/Bakteriyofaj",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Nucleic_Acid/DNA/Hershey-Chase_Experiment",
+   "https://en.wikipedia.org/wiki/Bacteriophage",
+   "https://europepmc.org/article/PMC/PMC13824093",
+   "https://europepmc.org/article/PMC/PMC13609209",
+   "https://europepmc.org/article/PMC/PMC13423952",
+   "https://europepmc.org/article/PMC/PMC13678428",
+   "https://europepmc.org/article/PMC/PMC13807067"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
