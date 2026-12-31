@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/muze.html
 zb-ne: Yeni sade müze arayüzünün deneme sayfası; başlıkları ve onaylı görselleri Core'dan okur
-zb-degisiklik: Anlatım metinleri onaysız gösteriliyor; dipnot, kaynakça, rahat paragraf düzeni ve inceleme notu eklendi (denenmedi).
+zb-degisiklik: Sol alta Bağlantılı konular kutusu eklendi; metinler onaysız, dipnotlu gösteriliyor (denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Zabion</title><style>
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}
@@ -76,12 +76,15 @@ main{display:flex;flex-direction:column;padding:6px}
 .kagit .kyn a{display:block;margin-top:4px;color:#5c4a2a;overflow-wrap:anywhere}
 @media(max-width:800px){#cer:has(>.kagit){height:68vh}}
 .kagit p,.kagit li{line-height:1.7;text-align:left}.kagit p{margin:0 0 14px}.kagit li{margin-bottom:6px}.kagit sup{font-size:11px}.kagit h4{margin:18px 0 8px}.kagit .kyn div{margin-top:6px;overflow-wrap:anywhere}
+#bag{margin-top:14px;border:1px solid #2b5c55;border-radius:14px;padding:6px 10px;align-self:end}
+#bag>b{display:block;color:#34d399}#bag small{display:block;margin-top:8px;opacity:.65}#bag button{display:block;width:100%;text-align:left;padding:4px}
+@media(min-width:801px){#bag{grid-column:1;max-height:50vh;overflow:auto}}
 </style></head><body>
 <header><img id="logo" src="../img/f934a9956999a57f.webp" alt="Zabion" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'ZABION'}))"><button id="arabtn" aria-label="Ara"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button></header>
 <div id="arama" hidden><input id="ara" type="search" placeholder="Konu ara" aria-label="Konu ara" autocomplete="off"><div id="sonuc"></div></div>
 <div id="ust"></div>
 <div id="govde"><div><button id="ac">☰ KONULAR</button><nav id="agac" aria-label="Konular"></nav></div>
-<main><div id="levha" hidden><div id="ic"><div id="bas"><h2 id="ad"></h2><span id="kun"></span></div><div id="sek"></div><div id="cer"></div><details><summary>KAYNAK</summary><div id="kay"></div></details></div></div><div id="durum" role="status">Yükleniyor…</div></main><aside id="bilgi" hidden></aside></div>
+<main><div id="levha" hidden><div id="ic"><div id="bas"><h2 id="ad"></h2><span id="kun"></span></div><div id="sek"></div><div id="cer"></div><details><summary>KAYNAK</summary><div id="kay"></div></details></div></div><div id="durum" role="status">Yükleniyor…</div></main><aside id="bilgi" hidden></aside><nav id="bag" aria-label="Bağlantılı konular" hidden></nav></div>
 <script>
 const $=s=>document.querySelector(s),el=(t,o,a)=>{const x=Object.assign(document.createElement(t),o);a?.append(x);return x};
 const repo=location.hostname.endsWith('.github.io')?location.hostname.split('.')[0]+'/'+(location.pathname.split('/')[1]):'ferhattoktauyedek-cmd/zabion';
@@ -115,7 +118,30 @@ async function tikla(n,kardes){
 
 function agac(){kok=C.eval('agacKur()');if(sec)sec=duz(kok).find(n=>n.id===sec.id)||sec}
 
+/* bağlantılı konular: ağaçtaki yakınlar, metinlerde geçen adlar ve yazarken seçilenler */
+function bagCiz(){
+ const B=$('#bag');B.replaceChildren();B.hidden=!sec;if(!sec)return;
+ const T=duz(kok),n=sec,ad=x=>gorunen(x),kucuk=s=>s.toLocaleLowerCase('tr');
+ const desen=x=>{const a=kucuk(ad(x)).replace(/\s*\(.*?\)/g,'').trim();if(a.length<3)return null;
+  const k=a.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),y={k:'ğ',p:'b','ç':'c',t:'d'}[a.slice(-1)];
+  return new RegExp('(^|[^\\p{L}])(?:'+k+(y?'|'+k.slice(0,-1)+y:'')+')','u')};
+ const metin=x=>kucuk(METIN[x.id]?.metin||'').replace(/\*\*/g,''),benim=metin(n),d=desen(n);
+ const ust_=T.find(p=>p.alt.includes(n)),goruldu=new Set([n.id]);
+ const grup=(baslik,L)=>{L=L.filter(x=>x&&!goruldu.has(x.id)&&goruldu.add(x.id));if(!L.length)return;el('small',{textContent:baslik},B);for(const x of L)el('button',{textContent:ad(x),onclick:()=>git(x)},B)};
+ el('b',{textContent:'Bağlantılı konular'},B);
+ grup('İlişkili',(METIN[n.id]?.baglanti||[]).map(id=>T.find(x=>x.id===id)));
+ grup('Üst başlık',[ust_]);grup('Alt başlıklar',n.alt);
+ grup('Metinde geçenler',benim?T.filter(x=>{const r=desen(x);return r&&r.test(benim)}):[]);
+ grup('Bu konudan söz edenler',d?T.filter(x=>d.test(metin(x))):[]);
+ grup('Aynı düzeyde',ust_?ust_.alt:[]);
+ if(goruldu.size<2)B.hidden=true}
+function git(x){
+ const yol=(L,y=[])=>{for(const n of L){if(n.id===x.id)return[...y,n];const r=yol(n.alt,[...y,n]);if(r)return r}};
+ const p=yol(kok);if(!p)return;ust=p[0].id;acik.clear();for(const n of p.slice(1,-1))acik.add(n.id);if(x.alt.length)acik.add(x.id);sec=x;ciz();goster();
+ $('main').scrollIntoView({behavior:'smooth'})}
+
 function goster(){
+ bagCiz();
  const n=sec;$('#durum').textContent='';$('#levha').hidden=false;$('#levha details').hidden=!n.tur;
  if(!n.tur){$('#sek').replaceChildren();return}
  $('#ad').textContent=gorunen(n);$('#kun').textContent=n.tur.toLocaleUpperCase('tr');$('#sek').replaceChildren();$('#cer').replaceChildren();$('#kay').textContent='';
