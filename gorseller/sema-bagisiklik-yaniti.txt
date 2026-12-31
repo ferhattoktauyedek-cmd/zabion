@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-4755510
+Lisans: CC BY 4.0
+Üreten: Reactome: SUMOylation of immune response proteins
+Durum: otomatik yerleştirildi, henüz onaylanmadı

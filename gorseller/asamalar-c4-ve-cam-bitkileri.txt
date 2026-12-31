@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-166786
+Lisans: CC BY 4.0
+Üreten: Reactome: Creation of C4 and C2 activators
+Durum: otomatik yerleştirildi, henüz onaylanmadı
