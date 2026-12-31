@@ -701,5 +701,174 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "EkolojiEkolojik tolerans": {
+  "baslik": "Ekolojik tolerans",
+  "baglanti": [
+   "MekanizmaHomeostazi",
+   "EvrimAdaptasyon",
+   "EvrimYapısal adaptasyon",
+   "EvrimFizyolojik adaptasyon",
+   "Ekoloji",
+   "EkolojiEkolojik organizasyon",
+   "EkolojiBirey",
+   "EkolojiEkolojik niş",
+   "EkolojiHabitat",
+   "EkolojiPopülasyon",
+   "EkolojiEkosistem",
+   "EkolojiBiyotik etmenler",
+   "EkolojiAbiyotik etmenler",
+   "EkolojiBiyom"
+  ],
+  "metin": "## Ekolojik Tolerans Kavramının Temelleri ve Shelford Kanunu\nÇevresel faktörlerin canlılar üzerindeki sınırlayıcı etkileri, organizmaların hayatta kalabilmesi ve işlevlerini sürdürebilmesi açısından temel bir belirleyicidir. Her ekolojik sistemde madde, enerji, uzay, zaman ve çeşitlilik temel ekolojik değişkenler olarak işlev görür; özellikle madde bağlamında, elementlerin normal fizyolojik süreçlerinin gerçekleşebileceği bir konsantrasyon aralığı mevcuttur. Bu durum **tolarans aralığı** olarak adlandırılır ve bu aralıkta, ilgili elementin katıldığı tüm fizyolojik süreçler normal bir şekilde meydana gelebilir; örneğin topraktaki nitratlar bu duruma örnek teşkil eder. Çevresel koşulların bu aralığın dışına çıkması, canlı organizmalar üzerinde stres yaratarak hayati faaliyetleri baskılar veya tamamen durdurur. Bu mekanizmanın aksaması, organizmanın metabolik dengesini bozar ve popülasyonun devamlılığını tehlikeye atar. [1]\n\nMinimum ve maksimum eşikler, bir organizmanın çevresel faktörlere karşı dayanabildiği alt ve üst sınırları ifade eder ve bu eşiklerin aşılması organizma için ölümcül sonuçlar doğurur. Doğada hiçbir doğal kaynak sınırsız miktarda bulunmaz; ister mineral ister biyolojik olsun, bir kaynağın mevcudiyeti çeşitli abiyotik ve biyotik faktörler tarafından kısıtlanır. Örneğin, bir mineral elementin veya biyolojik molekülün uzaysal dağılımı, litosferden ya da atmosferden aktarım zorlukları gibi etkenler birleştiğinde, Dünya yüzeyinde bol bulunan kimyasal elementler bile birincil ve ikincil üretim için sınırlayıcı faktörler haline gelebilir. Eşik değerlerin ihlal edilmesi veya kaynakların kıtlığı, canlıların bu elementleri alımını engeller. Bu durum, diğer doğal kaynakların kullanımını da kısıtlayan bir baskı yaratır ve fizyolojik süreçlerin çökmesine yol açar. [2]\n\nOptimum aralık, organizmanın fizyolojik süreçlerini en yüksek verimle ve en kararlı şekilde gerçekleştirdiği ideal çevresel koşullar dilimidir. Ancak bu noktada **optimum kanunu** devreye girer; bu kanuna göre, bir besin maddesinin mevcudiyetindeki artış, üretkenlikte sınırsız bir artış üretmez. Yani kaynak artışı belirli bir noktadan sonra verimi artırmaz, aksine sabit kalmasına veya azalan verim yasasına tabi olmasına neden olur. Canlı sistemler, enerjiyi ve maddeleri en verimli şekilde dönüştüren sistemler olarak çalıştığından, optimum aralıktaki denge hayati öneme sahiptir. Bu denge mekanizmasının bozulması, enerji dönüşüm verimliliğini düşürür ve organizmanın hayatta kalma maliyetini artırır. [3]\n\nFizyolojik denge mekanizmaları, organizmanın iç ortamını kararlı tutmak için harcadığı enerji ve metabolik süreçlerin bütünüdür. Hayvanlarda enerji akışı bitkilere kıyasla daha fazla bölünmeye uğrar; bazal metabolizma, büyüme ve üreme için gereken enerjinin yanı sıra lokomosyon ve iç sıcaklığı sabit tutmak yani **homeostazi** sağlamak için belirli bir tüketim gereklidir. Bu denge mekanizmalarının işlemesi sırasında, tüketilen besinin bir kısmı hiç asimile edilmeyerek dışkı şeklinde atılırken, diğer kısmı ise dışkı, idrar ve metabolik etkinlikler sırasında yayılan ısı olarak kaybedilir. Bu süreçler aksarsa, organizma iç sıcaklığını ve kimyasal kompozisyonunu koruyamaz, bu da hücresel mekanizmalardan tüm biyosfere kadar uzanan hayati süreçlerin durmasına neden olur. [4]\n\n## Abiyotik ve Biyotik Faktörlerin Sınıflandırılması\nOrganizmaların çevresel değişimlere uyum sağlama kapasitesi, dış ortamı oluşturan faktörlerin yapısal ve zamansal özelliklerine doğrudan bağlıdır. Temel ekolojik değişkenler arasında yer alan **abiyotik faktörler**, iklim ve çevrenin fizikokimyasal kompozisyonu gibi cansız bileşenleri kapsarken, parazitizm, predasyon ve besin temini gibi canlı etkileşimleri ise **biyotik faktörler** olarak sınıflandırılır. Bu faktörler, popülasyon yoğunluğuna bağlı olarak değişiklik gösterebilir veya yoğunluktan bağımsız bir şekilde etki edebilir. Çevresel kaynakların mevcudiyeti, litosfer veya atmosferden taşınım zorlukları ve mekânsal dağılım gibi etkenlerle kısıtlandığından, birincil ve ikincil üretim üzerinde sınırlayıcı bir rol oynamaktadır.\n\n\nCevresel tetikleyiciler organizmaların tolerans sınırlarını belirlerken zamansal periyotlarına göre farklı kategorilere ayrılır. **Birincil periyodik faktörler**, sıcaklık ve ışık miktarından oluşur ve doğrudan organizmaların fizyolojik süreçlerini tetikler. **İkincil periyodik faktörler** ise nem ve bitkisel besin kaynağı gibi, birincil periyodik faktörlerden türeyen döngüsel varyasyonları kapsar. Kuraklık ve volkanik patlamalar gibi düzenli bir periyoda sahip olmayan **aperiyodik faktörler** ise organizmaların tolerans aralıklarını ani ve öngörülemez biçimde zorlayarak ekosistem üzerinde baskı oluşturur. [5]\n\n\nMineral elementlerin veya biyolojik moleküllerin yetersizliği kadar, doğal ya da insan kaynaklı kirlilikler nedeniyle aşırı miktarda bulunması da ekolojik dengeyi bozar. Bu durum, diğer doğal kaynakların alımını kısıtlayan birer faktör olarak işlev görür. Çevresel faktörlerin kararlılığı ne kadar yüksekse, ekosistemin tür **çeşitlilik** düzeyi de o kadar artar; buna karşın insan faaliyetleri öngörülemez ve döngüsel olmadığından tür çeşitliliğini kaçınılmaz olarak azaltır.  [6]\n\n## Madde Döngüleri ve Tolerans Aralığı İlişkisi\nDoğada madde, belirli bir konsantrasyon aralığında bulunduğu takdirde organizmaların hayatta kalmasını ve fizyolojik süreçlerini sürdürmesini sağlar; bu durum **tolerans aralığı** kavramını tetikler. Her bir element veya kimyasal bileşen için, ilgili organizmanın tüm fizyolojik süreçlerini normal biçimde gerçekleştirebildiği bir konsantrasyon aralığı mevcuttur. Bu ilke, ekolojide **tolerans kanunu** olarak adlandırılır ve toprakta bulunan nitratlar bu duruma somut bir örnek teşkil eder. Belirtilen bu aralığın dışına çıkılması, maddelerin eksikliği ya da fazlalığı nedeniyle organizma üzerinde baskı kurarak yaşamsal faaliyetleri aksatır. [7]\n\nMadde miktarındaki değişimler, ekosistemdeki diğer kaynakların kullanımını doğrudan etkileyen bir zincirleme reaksiyon başlatır. Mineral elementlerin veya biyolojik moleküllerin yetersizliği, birincil ve ikincil üretimi kısıtlayan birer faktör olarak işlev görür. Aynı şekilde, doğal ya da insan kaynaklı kirlilikler nedeniyle bu maddelerin aşırı miktarda bulunması da ekolojik dengeyi bozar ve diğer doğal kaynakların alımını sınırlar. Bu aksama, organizmaların besin ve mineral alım mekanizmalarını felç ederek ekosistem verimliliğini düşürür. [8]\n\nMaddenin bu dinamik hareketliliği, doğadaki temel fiziksel kurallardan biri olan **maddenin korunumu kanunu** çerçevesinde gerçekleşir. Doğada, maddelerin organik ve inorganik formlar arasında sürekli ve kusursuz bir şekilde dönüştüğü neredeyse mükemmel bir geri dönüşüm süreci işler. Bu döngüsel süreklilik, canlı organizmaların atandığı üç temel kategori tarafından hayata geçirilir. Bu kategoriler sırasıyla birincil fotosentetik üreticiler, hayvansal tüketiciler ve hayvansal ayrıştırıcılardan oluşur. [9]\n\nBiyogeokimyasal döngülerin sürekliliği, maddelerin litosferden veya atmosferden transfer edilme zorluklarına rağmen kesintisiz bir akış içinde kalmasını gerektirir. Yeryüzünde bol bulunan pek çok kimyasal element ve mineral molekül, mekansal dağılım kısıtları nedeniyle birer sınırlayıcı faktöre dönüşebilir. Canlıların metabolizma süreçlerinde büyüme sağlamak ve enerji üretmek için kullandığı bu materyallerin taşınması aksarsa, ekosistemdeki toplam canlı madde miktarı sürdürülemez bir duruma gelir. Bu durum, her ekosistemde desteklenebilecek maksimum canlı madde miktarına doğal bir sınır koyar. [10]\n\n## Enerji Akışı ve Ekolojik Verimlilik Yasaları\nEkosistemlerin sürdürülebilirliği ve işleyişi, enerjinin dönüşüm mekanizmaları ve bu mekanizmaları yöneten evrensel yasalar tarafından belirlenir. Canlı sistemler, temelde birer enerji dönüştürücüsü olarak işlev görür; bu süreç elementer hücresel mekanizmalardan tüm biyosfere kadar uzanan yaşamsal faaliyetler için zorunludur. [11]\n\n\nTermodinamiğin birinci kanunu olarak bilinen enerji korunum prensibi, enerjinin yoktan var edilemeyeceğini ve vardan yok edilemeyeceğini, yalnızca bir formdan diğerine dönüştürülebileceğini ifade eder. Bu yasa gereği, ekosistemlerde üretilen **biyokütle** (canlı organizmaların toplam kuru ağırlığı), güneş radyasyonu tarafından yönetilir ve besin ağları boyunca aktarılırken bu temel kurala tabi kalır. [12]\n\n\nTermodinamiğin ikinci kanunu, enerji dönüşüm süreçlerinin hiçbirinin enerjinin kısmi bir bozulması olmadan gerçekleşemeyeceğini ortaya koyar. Bu süreçte enerji, konsantre ve düzenli bir formdan seyrelmiş, kullanılamaz bir forma yani düşük sıcaklıktaki ısıya geçer ve **entropi** (düzensizliğin ve kullanılamayan enerjinin ölçüsü) artışına neden olur. [13]\n\n\nBesin zincirindeki herhangi bir besin basamağından bir defa geçebilen enerji, ilerledikçe kademeli olarak bozulur ve çevreye kullanılamaz bir formda yayılıp kaybedilir. Bu doğrusal ve tek yönlü enerji akışı, bitkilerde **fotosentez** (ışık enerjisinin kimyasal enerjiye dönüştürülmesi) aşamasında başlar ve gelen güneş radyasyonunun yalnızca bir kısmının dönüştürülmesiyle sınırlanır. [14]\n\n\nBitkilerde elde edilen biyokimyasal enerjinin büyük bir kısmı **solunum** (enerji üretmek için moleküllerin oksijenle parçalanması) için harcanırken, geri kalanı biyokütle olarak depolanır. Hayvanlarda ise enerji akışı, bitkilere kıyasla bazal metabolizma, büyüme, üreme, lokomotor hareketler ve iç dengeyi koruyan **homeostazi** süreçleri nedeniyle çok daha fazla bölünmeye uğrar. [15]\n\n\nHayvanlar tükettikleri besinlerin bir kısmını dışkı, diğer kısmını ise metabolik atıklar ve ısı radyasyonu şeklinde kaybeder; bu durum hayvan biyokütlesindeki enerji dönüşüm verimliliğinin düşük olmasına ve tüketilen enerjinin çok küçük bir yüzdesini temsil etmesine yol açar. Lindemann Yasası olarak bilinen kurala göre, bir topluluktaki belirli bir besin basamağına ulaşan enerjinin yalnızca bir kısmı bir üst besin basamağına aktarılabilir. [16]\n\n\nBesin zincirleri kısa tutulduğunda genel enerji verimliliği daha yüksek olur; örneğin karasal ortamlarda en yaygın zincir bitki, otçul ve etçil dizilimiyle şekillenirken suda fitoplankton, zooplankton ve balık basamaklarıyla devam eder. Öte yandan, belirli bir ekolojik nişi işgal eden türler, çevresel koşullara uyum yetenekleri sayesinde mevcut enerjiyi daha az uyumlu türlere göre optimize eder ve tüm ekosistemler bu enerjiyi en verimli kullanan topluluk yapılarına doğru evrimleşir.\n\n## Alan, Zaman ve Popülasyon Dinamikleri\nYaşam alanlarının toplam kütlesi ve bir ekosistemi doldurabilecek canlıların toplam biyokütlesi doğrudan mevcut **alan** büyüklüğüne bağlıdır. Belirli bir alanda bulunan bireylerin tür içi ve türler arası rekabet yoğunluğunu doğrudan belirleyen unsur bu kullanılabilir alandır. Popülasyonların yoğunluğu, değerlerin çok yüksek veya çok düşük olması durumunda sınırlayıcı bir faktör olarak işlev görür. Her türün bireylerinin mevcut alandaki dağılım biçimleri rastgele, kümeleşmiş veya düzenli olmak üzere temel bir rol oynar. Orman ekosistemlerindeki otçul böcekler, konukçu türlerinin düzensiz yayılım gösterdiği alanlar yerine homojen bir dağılım sergilediği ortamlarda daha hızlı gelişir ve çoğalır. Tarımsal monokültür alanları, bazı zararlı böcek türlerinin aşırı derecede çoğalması için uygun koşullar ve fırsatlar sunar. [17]\n\n\nOrganizmaların veya insanların kullanımına sunulan alan sınırlıdır çünkü dağılım gösterilen sahanın tamamı uygun nitelikte olmadığından alanın tamamı kullanılamaz. Bireylerin beslenmesini garanti altına almak için gereken kullanılabilir alan, popülasyon yoğunluğuna kıyasla çok daha hızlı bir şekilde azalır; çünkü mevcut alan hareket, yuvalanma ve benzeri faaliyetler için tahsis edilebilir. Bu durum özellikle yollar, konut yapılaşması ve benzeri alan kullanımları nedeniyle insanlar için belirgin bir geçerliliğe sahiptir. Minerallerin ve biyolojik moleküllerin uzamsal dağılımı gibi etmenler, litosferden veya atmosferden taşınma zorluklarıyla birleşerek ekosistemlerde birer sınırlayıcı faktör haline gelebilir. [18]\n\n\nHer ekolojik sistemin en uygun biyokütle ve buna bağlı olarak birim yüzey başına düşen enerji birikimiyle karakterize edilen bir olgunluk durumuna doğru evrimleşmesinde **zaman** faktörü etkilidir. Yıllık döngü süreçleri içerisinde, ekolojik faktörlerin tolere edilebilir değerlerde kaldığı zaman diliminin uzunluğu, belirli bir ortamı işgal etme kapasitesine sahip topluluk tiplerini belirler. Doğal ekosistemler üzerindeki insan faaliyetleri, öngörülebilir olmamaları ve her zaman döngüsel dışı (asiklik) karakter taşımaları nedeniyle kaçınılmaz olarak tür çeşitliliğini azaltıcı bir etki yaratır. [19]\n\n\nZamanın tür çeşitliliği üzerindeki etkisi ekolojik süksesyon süreçleriyle doğrudan ilişkilidir ve bir ekosistemin çeşitliliği zamanın bir fonksiyonu olarak artış gösterir. Ekolojik faktörlerin kararlılığının daha yüksek olduğu ortamlarda ekosistemin tür çeşitliliği de o oranda büyük olur. Belirli bir çevre faktörünün niceliğinde yaşanan zamansal değişimler veincelenen sistemin olgunlaşma süreci, türlerin zaman pencereleri içindeki tolerans sınırlarını doğrudan biçimlendirir. [20]\n\n## Biyolojik Çeşitlilik ve Kararlılık\nBelirli bir topluluğu oluşturan türlerin sayısı ne kadar fazla olursa, potansiyel **niş** (bir türün ekosistemdeki rolü ve yaşam alanı gereksinimleri) doluluğunun derecesi de o kadar büyük olur; bu durum **gıda ağı** (besin zincirlerinin birleşerek oluşturduğu karmaşık beslenme ilişkileri ağı) yapısal karmaşıklığını artırır. Tür zenginliğinin yüksek olması, işlevsel **yedeklilik** (birden fazla türün ekosistemde aynı işlevi görebilmesi durumu) mekanizmasını doğurur ve bir tür tehlikeye girdiğinde ekosistemin direncini korumasını sağlar. Daha yaşlı ekosistemler, barındırdıkları yüksek tür çeşitliliği sayesinde daha kararlı bir yapı sergilerler.\nDİPNOT: P1 | KULLANILDI | The greater the number of species in a given community, the greater is the degree of saturation of potential niches, and thus the greater is the structural complexity of the food web.\n\nKararlı faktörlere sahip ve yalnızca küçük dalgalanmalara maruz kalan ortamlarda popülasyonların kendileri de kararlıdır. Yüksek çeşitlilik, topluluğu oluşturan türler tarafından işgal edilen geniş niş çeşitliliği sayesinde çok düşük düzeyde israf taşır. Olgun ve yüksek derecede çeşitlilik kazanmış ekosistemlerde enerjinin kullanımındaki bu yüksek verimlilik, kaynak israfına yer bırakmaz ve dolayısıyla popülasyonlarda büyük dalgalanmalara izin verecek bir fazlalık yaratmaz. Yalnızca çok basit besin zincirlerine sahip ekosistemlerdeki türlerde ani popülasyon patlamaları yaşanır.\nDİPNOT: P1 | YORUMLANDI | In the stable environment subject only to small fluctuations in its ecological factors, the populations themselves are stable.\n\nEkosistemlerin çeşitliliği zamanın bir fonksiyonu olarak artış gösterir ve en çeşitlenmiş ekosistemler aynı zamanda en kararlı olanlardır. Bu tür sistemlerde gıda ağında çok daha fazla bağlantı ve işlevsel yedekliliğe sahip organizmalar bulunur. Çeşitliliğin yüksek olması, sistemin dışsal şoklara karşı direnç göstermesini sağlayan homeostatik kapasiteyi maksimize eder.\nDİPNOT: P5 | YORUMLANDI | The most diversified ecosystems are the most stable.",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Law of tolerance – there exists a range of concentrations, called the interval of tolerances, in which all physiological processes involving that element can take place normally."
+   },
+   {
+    "n": 2,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "In the light of human needs, no natural resource can be said to exist in unlimited quantities, whether it be mineral or biological."
+   },
+   {
+    "n": 3,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "‘Law of the optimum’ – An increase in the availability of a nutrient, does not produce an unlimited increase in productivity."
+   },
+   {
+    "n": 4,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "In addition to the energy needed for basal metabolism, and for growth and reproduction, there is a certain amount required for locomotion, in homeostasis, the consumption needed to maintain a constant internal temperatur…"
+   },
+   {
+    "n": 5,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Primary periodic factors: temperature and amount of light."
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "The greater the stability of ecological factors, the greater the diversity of the ecosystem."
+   },
+   {
+    "n": 7,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Law of tolerance – there exists a range of concentrations, called the interval of tolerances, in which all physiological processes involving that element can take place normally. E.g. Nitrates in soil."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Both the scarcity of a mineral element and its excess through natural or human pollution, can act as factors limiting the take up of other natural resources."
+   },
+   {
+    "n": 9,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "The law of conservation of matter: In natura there is an almost perfect and permanent recycling of matter, alternating between organic and inorganic forms, which is brought about by the three categories into which living…"
+   },
+   {
+    "n": 10,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "In every ecological system there are natural limits to the total amount of living matter that can be supported"
+   },
+   {
+    "n": 11,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "All living systems, are energy converters more than anything else."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Energy is transformed in food webs from one form to another but is neither created nor destroyed."
+   },
+   {
+    "n": 13,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "No process involving a transformation of energy can take place without a partial degradation of the energy, which passes from a concentrated, ordered form to one that is dilute and unusable (in other words, to heat at a …"
+   },
+   {
+    "n": 14,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Can only pass once through any given trophic level of the food chain – degraded as ir progresses, so that it is gradually dispersed and lost to the surroundings in a non- usable form (entropy)."
+   },
+   {
+    "n": 15,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "In animals, the energy flow undergoes a greater number of ‘partitions’ than it does in plants."
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Lindemann’s Law: Only a fraction of the energy reaching a given trophic level in a community is transmitted to a higher trophic level."
+   },
+   {
+    "n": 17,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Total mass of living organisms which can populate an ecosystem depends directly on the space available."
+   },
+   {
+    "n": 18,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "The space available to any organism or person is limited as can’t use all space in distribution as not all suitable."
+   },
+   {
+    "n": 19,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Concerned in the evolution of every ecological system towards a state of maturity (characterised by the optimum accumulation of biomass and therefore of energy – per unit surface area)."
+   },
+   {
+    "n": 20,
+    "ad": "Vikikitap (İngilizce): Ecological tolerance",
+    "u": "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources",
+    "tur": "Kullanıldı",
+    "alinti": "Tine on species diversity: Succession. The diversity of an ecosystem increases as a function of time."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikibooks.org/wiki/FHSST_Biology/Contents/Index/ES/Ecosystems/Resources"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
