@@ -1026,15 +1026,20 @@ KAYNAKLAR:
 SON`;
 async function amWiki(dil,q){const u=`https://${dil}.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&gsrsearch=${encodeURIComponent(q)}&prop=extracts|info|langlinks&explaintext=1&inprop=url&lllang=en`;
  const p=Object.values((await(await fetch(u)).json()).query?.pages||{})[0];return p&&p.extract?{u:p.fullurl,m:p.extract.slice(0,15000),en:p.langlinks?.[0]?.['*']}:null}
+async function amVikikitap(q){try{const u=`https://en.wikibooks.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&gsrsearch=${encodeURIComponent(q)}&prop=extracts|info&explaintext=1&inprop=url`;
+ const p=Object.values((await(await fetch(u)).json()).query?.pages||{})[0];return p&&p.extract?{u:p.fullurl,m:p.extract.slice(0,8000)}:null}catch(h){return null}}
+async function amMakale(q){try{const u=`https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=3&query=${encodeURIComponent(`TITLE:"${q}" AND PUB_TYPE:"review" AND OPEN_ACCESS:y`)}`;
+ return((await(await fetch(u)).json()).resultList?.result||[]).filter(r=>r.abstractText).map(r=>({u:`https://europepmc.org/article/${r.source}/${r.id}`,m:r.title+'\n'+r.abstractText}))}catch(h){return[]}}
 async function amGemini(t){let d='';for(const m of['gemini-flash-latest','gemini-flash-lite-latest']){const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+m+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':gmn()},body:JSON.stringify({contents:[{parts:[{text:t}]}]})});
  if(r.ok)return(await r.json()).candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('')||'';d=r.status}throw Error(d===429?'Gemini kullanım sınırı doldu':'Gemini hatası '+d)}
 async function amKaydet(liste){await bilgiOku();for(const[id,v]of liste)bilgi[id]={...v,tarih:new Date().toISOString().slice(0,10)};
  await put('ayar/bilgi.json',await b64(new Blob([JSON.stringify(bilgi,null,1)])),bilgiSha);await bilgiOku()}
-async function amYaz(n){const tr=await amWiki('tr',amAd(n));const en=await amWiki('en',tr?.en||n.ad);const K=[tr,en].filter(Boolean);if(!K.length)return false;
+async function amYaz(n){const tr=await amWiki('tr',amAd(n));const en=await amWiki('en',tr?.en||n.ad);const q=tr?.en||n.ad;const K=[tr,en,await amVikikitap(q),...await amMakale(q)].filter(Boolean);if(!K.length)return false;
  const c=(await amGemini(`${amKural(n)}
-Yalnız aşağıdaki kaynaklardaki bilgiyi kullan. Kaynaklar bu konuyla ilgili değilse yalnız KONU_YOK yaz. Kaynak listesi ekleme.
-${K.map(k=>'KAYNAK '+k.u+'\n'+k.m).join('\n\n')}`)).trim();
- if(c.includes('KONU_YOK')||!c.includes('## '))return false;await amKaydet([[n.id,{baslik:amAd(n),metin:c,kaynak:K.map(k=>k.u),yontem:'otomatik, onaylanmadı'}]]);return true}
+Yalnız aşağıdaki kaynaklardaki bilgiyi kullan. Kaynaklar bu konuyla ilgili değilse yalnız KONU_YOK yaz. Kaynak listesi ekleme. Konuyla ilgisiz kaynağı kullanma. En son satıra yalnız bilgi aldığın kaynakların numaralarını yaz, biçim: KULLANILAN: 1,2
+${K.map((k,i)=>'KAYNAK '+(i+1)+' '+k.u+'\n'+k.m).join('\n\n')}`)).trim();
+ if(c.includes('KONU_YOK')||!c.includes('## '))return false;const no=((c.match(/KULLANILAN:(.*)/)||[])[1]||'').match(/\d+/g)||[],S=K.filter((k,i)=>no.includes(String(i+1)));
+ await amKaydet([[n.id,{baslik:amAd(n),metin:c.replace(/\**KULLANILAN:.*/,'').trim(),kaynak:(S.length?S:K.slice(0,2)).map(k=>k.u),yontem:'otomatik, onaylanmadı'}]]);return true}
 let amCalisiyor=false;
 async function amDoldur(n){const say=t=>{const d=$('#durum');if(d)d.textContent=t};if(amCalisiyor)return say('Yazım zaten sürüyor.');if(!gmn())return say('Bu cihazda Gemini anahtarı yok.');
  amCalisiyor=true;let y=0,bos=[];try{await bilgiOku();const L=[n,...duz(n.alt)].filter(x=>!bilgi[x.id]);if(!L.length)return say('Hepsi dolu.');
