@@ -1067,24 +1067,344 @@
  },
  "OrganellerGranüllü ER": {
   "baslik": "Granüllü ER",
-  "metin": "## Giriş ve Büyük Resim\n\nÖkaryotik hücrelerin iç mimarisi, karmaşık ve birbiriyle uyum içinde çalışan bir **hücre içi kargo sistemi** barındırır. Bu sistemin merkezinde, hücre toplam membran yüzeyinin çok büyük bir kısmını oluşturan, veziküller, tüpler ve sisternalardan meydana gelmiş geniş bir zar ağı olan **endoplazmik retikulum** yer alır. Terimsel kökeni Latince \"küçük ağ\" anlamına gelen *reticulum* sözcüğüne dayanır ve sitoplazma içinde yer aldığını belirten *endoplasmic* tanımıyla birleşir. Tarihsel süreçte, bu yapı ilk kez 1897 yılında Charles Garnier tarafından ışık mikroskobu altında gözlemlenmiş ve *ergastoplasm* terimi adlandırılmıştır. Daha sonra, 1945 yılında Keith R. Porter, Albert Claude ve Ernest F. Fullam'ın elektron mikroskobu kullanarak gerçekleştirdikleri çığır açıcı çalışmalar, sitoplazmanın dantel benzeri bir ağ görünümünde olduğunu ortaya koymuş ve günümüzdeki tanımı kazandırmıştır.\n\nÖkaryotik hücrelerin büyük çoğunluğunda bulunan endoplazmik retikulum; alyuvarlar ve sperm hücreleri hariç tüm ökaryotlarda aktif olarak rol oynar. Bu organel, işlevsel ve yapısal farklılıkları temel alınarak iki ana alt tipe ayrılır: yüzeyinde protein sentezleyen tanecikler taşıyan **granüllü endoplazmik retikulum** (rough ER) ve bu taneciklerden yoksun olan **granülsüz endoplazmik retikulum** (smooth ER). Bu iki alt tipin hücre içinde varlık oranları ve dağılımları sabit değildir; hücrenin metabolik ihtiyaçlarına ve aktivitelerine bağlı olarak birbirlerine dönüşebilirler. Granüllü tip ağırlıklı olarak çekirdeğe yakın bölgelerde konumlanırken, granülsüz tip hücre zar రెండోne daha yakın alanlarda bulunur ve hücre tipine göre özelleşmiş görevler üstlenir.\n\nEndoplazmik retikulumun granüllü ve granülsüz olarak ikiye ayrılmasının temel mantığı, hücre içindeki işbölümünün optimize edilmesidir. Granüllü tip, dış yüzeyinde protein sentezinden sorumlu ribozomlar barındırması sayesinde membran proteinlerinin, hücre dışına salgılanacak proteinlerin veya lizozom gibi zarla çevrili organellerin içine gönderilecek moleküllerin çevrimini, katlanmasını ve taşınmasını üstlenir. Buna karşılık, granülsüz tip üzerinde ribozom bulundurmaz; bunun yerine lipit, fosfolipid ve steroid yapılı hormonların sentezi, karbonhidrat metabolizması, ilaç ve toksinlerin detoksifikasyonu ile kas hücrelerinde kalsiyum iyonlarının depolanması gibi farklı biyokimyasal süreçleri yürütür. Bu yapısal ve işlevsel ayrım, hücrenin hem yapısal bütünlüğünü korumasını hem de değişen çevresel ve metabolik koşullara dinamik bir şekilde uyum sağlamasını güvence altına alır.\n\n## Granüllü Endoplazmik Retikulumun Makro ve Mikro Yapısı\n\n**Granüllü endoplazmik retikulum**, genel makro yapısı itibarıyla büyük çift katlı zar tabakalarından oluşan **sisternalar** şeklinde organize olmuş bir yapıdır. Bu sisternalar, yassılaşmış kesecik yapılarıdır ve fosfolipid yapılı zar ile çevrilidir; bu zar **lumen** (veya sisternal boşluk) adı verilen iç kısmı sitozolden ayırır. Granüllü endoplazmik retikulum zarlarının kalınlığı 50-60 Å kadardır; bu kalınlık hücre zarından az olmasına rağmen iki koyu ve arasında bir açık renk tabakadan oluşan aynı zar yapısını gösterir. Organelin iç hacmi olan lumen boşluğu, nükleer zarın dış katmanı ile süreklilik arz eder ve perinükleer aralık ile doğrudan bağlantılıdır.\n\nMikro düzeydeki mimari incelendiğinde, bu yassı zar tabakalarının yığıldığı ve birbirine sağ veya sol elli sarmal rampalarla bağlandığı görülür; bu özel geçiş bölgelerine **Terasaki rampaları** adı verilir. Bu yapısal düzenlenme, bir otoparkın katlarını birbirine bağlayan rampalı sisteme benzetilebilir (bu benzetme yalnızca zarların kıvrılarak üst üste yığıldığı sarmal mimariyi görselleştirmek içindir, aksi takdirde organelin dinamik akışkanlığını veya mekanik sınırlarını tam olarak karşılamaz). Bu karmaşık çatı ve yassı kese sistemi, hücre içinde rastgele dağılmaz; **sitoskelet** (hücre iskeleti) elemanları tarafından birbirine ve hücre içi konuma sabitlenir. Örneğin insan fibroblast hücrelerinde granüllü endoplazmik retikulum her zaman mikrotübüller ile birlikte dağılım gösterir; sitoskeletin depolimerizasyonu ise organelin mitokondri gibi diğer yapılarla birlikte kümelenmesine yol açar.\n\n## Ribozomların Konumlanması ve Translokon Mekanizması\n\nGranüllü endoplazmik retikulum zarlarının sitozolik yüzü, protein sentezinden sorumlu **ribozom** yapılarıyla kaplıdır; bu durum organele pürüzsüz görünümün aksine granüllü bir karakter kazandırır. Ancak bu ribozomlar organelin yapısına kalıcı ve hareketsiz bir şekilde gömülü değildir; zar üzerinde sürekli olarak bağlanma ve ayrılma döngüsü içindedirler. Bir ribozomun granüllü endoplazmik retikulum zarına bağlanması rastgele gerçekleşmez; bu süreç ancak sitozolde özel bir protein-nükleik asit kompleksi oluştuğunda tetiklenir.\n\nBu özel mekanizma, sitozolde serbest bulunan bir ribozomun, hücresel salgılama yolağına (secretory pathway) ait bir proteinin **mRNA** (mesajcı RNA) molekülünü çevirmeye (translasyon yapmaya) başlamasıyla devreye girer. Sentezlenen polipeptit zincirinin henüz ilk 5 ila 30 amino asidi polimerize olduğunda, bu dizi moleküler bir adres etiketi işlevi gören **sinyal peptidi** (signal peptide) oluşturur. Sitolojik düzeyde bu sinyal peptidi, sitozolde serbest haldeki **sinyal tanıma parçacığı** (SRP - signal recognition particle) tarafından anında tanınır ve sıkıca bağlanılır. \n\nSinyal tanıma parçacığı sinyal peptidini bağladığı anda, ribozom üzerindeki protein sentezi geçici olarak durdurulur (**translasyon durması**). Bu durdurma adımı, henüz hedefine ulaşmamış ve yanlış yere salgılanabilecek proteinlerin sentezlenmesini önlemek açısından hayati bir emniyet sübabıdır. Durdurulan ribozom-mRNA-SRP kompleksi, granüllü endoplazmik retikulum zarında bulunan özel bir bağlanma noktası olan **translokon** yapısına yönlendirilir. \n\nZar içine gömülü çoklu protein kompleksinden oluşan **Sec61 translokon** (Sec61 translocon), yeni sentezlenen proteinlerin zardan geçişini sağlayan kanal işlevini görür. Kompleks translokona ulaştığında sinyal tanıma parçacığı serbest bırakılır ve translasyon kaldığı yerden devam eder; böylece yeni sentezlenen **nascent** (yeni doğmuş, ham) protein zinciri doğrudan granüllü endoplazmik retikulum lumenine ve/veya zarına doğru ilerlemeye başlar. Polipeptit zinciri translokon kanalından geçerken, lümende yerleşik bir enzim olan **sinyal peptidaz** (signal peptidase) devreye girerek sinyal peptidini kesip uzaklaştırır. Protein translocation tamamlandığında, buradaki ribozomlar sitozole geri salınabilir; bununla birlikte, translasyon yapmayan bazı ribozomların da translokonlarla ilişkisini sürdürdüğü bilinmektedir.\n\nÖzetle: Hücre içi salgılama yolağına ait proteinlerin mRNA'sını çeviren serbest ribozomlar, ilk üretilen sinyal peptidi aracılığıyla SRP tarafından yakalanıp translasyona ara verdirilerek Sec61 translokon yapısına yönlendirilir ve protein sentezi zar lumeninde devam ettirilir.\n\n## Lumen Ortamı ve Protein Sentez-Translokasyon Süreci\n\nYeni sentezlenen polipeptit zincirinin granüllü endoplazmik retikulum lumenine geçişi, hücre içi protein trafiğinin en kritik adımlarından biridir. Polipeptit zinciri **Sec61 translokon** kanalından geçerek ilerlerken, lümende yerleşik bir enzim olan **sinyal peptidaz** (signal peptidase) devreye girer. Sinyal peptidaz, proteinin N-uç kısmındaki adres etiketi işlevi gören sinyal peptidini kesip uzaklaştırır; böylece protein olgunlaşma sürecine başlar. Protein **translocation** (translokasyon) işlemi tamamlandığında, buradaki ribozomlar sitozole geri salınabilir, ancak translasyon yapmayan bazı ribozomların da translokonlarla ilişkisini sürdürdüğü bilinmektedir.\n\nZar proteinleri ve salgılanacak proteinler için izlenen yollar bu aşamadan itibaren farklılaşır. Sekretuvar proteinler, çoğunlukla glikoprotein yapısında olup, granüllü endoplazmik retikulum zarından içeri taşınır. Hücre dışına salgılanacak bu proteinler iki farklı yolla sevk edilir: ya herhangi bir ek etiket taşımaksızın sürekli (**constitutively**) olarak salgılanır ya da **clathrin** (klatrin) proteinleri ile sinyal peptidindeki eşleşmiş bazik amino asitleri içeren düzenleyici bir mekanizma aracılığıyla salgılanır. İntegral membran proteinleri ise veziküller granüllü endoplazmik retikulumdan çıkıp yeni zarlarla birleştiğinde zarın yapısında gömülü olarak kalmaya devam eder. Bu süreçte hedefleme olayında **Rab proteinleri** kilit rol oynarken, birleşme (**fusion**) olayını **SNAP** ve **SNARE proteinleri** gerçekleştirir.\n\n## Protein Katlanması ve Kalite Kontrolü\n\nYeni sentezlenen polipeptit zinciri granüllü endoplazmik retikulum lümenine ulaştığında, ikincil yapılar olan alfa sarmalları (alpha helix) ve beta yaprakları (beta sheets) neredeyse eşzamanlı olarak oluşur. Ancak proteinin kararlı üç boyutlu **tertiary structure** (üçüncül yapı) kazanması, lümen içerisinde gerçekleşen karmaşık bir olgunlaşma sürecini gerektirir. Bu süreçte polipeptit zincirinin doğru konformasyona ulaşmasını ve hatalı katlanmış moleküllerin uzaklaştırılmasını denetleyen özel bir kalite kontrol mekanizması devreye girer.\n\nLümendeki özelleşmiş **chaperone proteins** (şaperon proteinler), yeni sentezlenen proteinlere bağlanarak onların hidrofobik bölgelerinin uygun olmayan etkileşimler kurmasını engeller ve doğru katlanmalarına rehberlik eder. Bu şaperon moleküllerinin başında, Hsp70 ailesinin bir üyesi olan **BiP/Grp78** gelir. BiP, yeni gelen polipeptit zincirlerinin açıkta kalan hidrofobik kısımlarına geçici olarak bağlanarak erken çökelmeyi önler. Protein katlanmasını katalize eden bir diğer temel molekül ise disülfit bağlarının oluşumunu ve düzenlenmesini sağlayan **PDI** (protein disulfide isomerase) enzimidir. Membrana bağlı lektin tipi şaperonlar olan **calnexin** ve **calreticulin**, glikolize olmuş proteinlerin oligosakkarit uçlarını tanıyarak doğru katlanma sürecine katkıda bulunur. Ayrıca prolin kalitelerinin cis-trans izomerizasyonunu hızlandıran **peptidylprolyl isomerase** (peptidilprolil izomeraz) ailesi ve lümen içi katlanma dinamiklerini destekleyen **ERp29** bu ağın ayrılmaz bileşenleridir.\n\nKatlanma sürecinin ardından yalnızca kusursuz biçimde olgunlaşmış proteinler Golgi aygıtına doğru taşınmak üzere veziküllere yüklenir. Katlanması başarısız olan veya yapısı bozulmuş proteinler ise lümende alıkonulur; bu hatalı moleküller **ERAD** (Endoplasmic Reticulum Associated Degradation / Endoplazmik Retikulum İlişkili Yıkım) mekanizması aracılığıyla sitozole geri gönderilerek proteazomlar vasıtasıyla parçalanır.\n\n## Glikozilasyon ve Post-Translasyonel Modifikasyonlar\n\nProteinlerin endoplazmik retikulum lümenindeki olgunlaşma sürecinde karşılaştığı temel kovalent modifikasyonlardan biri **glikozilasyon** (karbonhidrat zincirlerinin proteinlere kovalent olarak eklenmesi) işlemidir. Endoplazmik retikulumda ilk glikozilasyon aşaması olarak **N-bağlı glikozilasyon** (N-linked glycosylation) gerçekleşir; O-bağlı glikozilasyon ise daha sonra Golgi aygıtında meydana gelir. Bu süreç, yeni sentezlenen ve lümene aktarılan polipeptit zincirlerinin doğru katlanmasını, stabilitesini ve hücresel hedeflemesini doğrudan etkileyen kritik bir kalite kontrol basamağıdır.\n\nN-bağlı glikozilasyon sürecinin katalizörü, endoplazmik retikulum zarında yerleşik bir enzim olan **oligosakkariltransferaz** (oligosaccharyltransferase) kompleksidir. Bu enzim, protein katlanması devam ederken veya tamamlanmak üzereyken spesifik bir amino asit dizisini tanır. Eğer protein düzgün bir şekilde katlanıyorsa, oligosakkariltransferaz enzimi **NXS veya NXT dizisi** (burada N asparajini, X prolin hariç herhangi bir amino asidi, S serini ve T treonini temsil eder, ayrıca S/T kalıntısının fosforilli olduğu durumlar da söz konusudur) dizilimini tanır. Tanıma gerçekleştikten sonra, enzim önceden sentezlenmiş olan **14'lü şeker omurgası** (14-sugar backbone) yapısını doğrudan asparajin kalıntısının yan zincir azotuna kovalent bağla ekler.\n\nSöz konusu 14'lü şeker omurgası oldukça spesifik bir bileşime sahiptir; bu yapı 2 adet N-asetilglukozamin, 9 adet dallanmış mannoz ve en uçta yer alan 3 adet glikoz molekülünden oluşur. Bu karmaşık karbonhidrat biriminin eklenmesi, polipeptit zincirinin fiziksel özelliklerini değiştirerek onun hidrofobik ve hidrofilik dengesini yeniden şekillendirir. Eklenen şeker uçları, özellikle uçtaki glikoz kalıntıları, lümendeki lektin tipi şaperonlar olan calnexin ve calreticulin gibi moleküller tarafından birer adres ve kalite kontrol işareti olarak okunur. Böylece kovalent modifikasyonlar, proteinin üçüncül yapısına ulaşmasını, katlanma hatalarının önlenmesini ve sonraki taşıma aşamaları için işaretlenmesini doğrudan yönlendirir.\n\nÖzetle: N-bağlı glikozilasyon, oligosakkariltransferaz enzimi aracılığıyla 14'lü şeker omurgasının asparajin kalıntılarına eklenmesini sağlayan ve protein katlanmasını yönlendiren temel bir endoplazmik retikulum modifikasyonudur. Bu kovalent eklemeler, proteinlerin lümen içindeki kalite kontrol süreçlerinden başarıyla geçerek sonraki istasyonlara yönlendirilmesinde kilit rol oynar.\n\n## Vezikül Taşınması ve Golgi ile Etkileşim\n\nEndoplazmik retikulum ile Golgi aygıtı arasında doğrudan bir membran sürekliliği bulunmamaktadır. Bu iki kompartman arasında proteinlerin ve lipidlerin taşınması, **vezikül** adı verilen zarla çevrili paketler aracılığıyla gerçekleştirilir. Bu taşıma sürecinde, endoplazmik retikulum üzerinde **geçiş (transitional) ER** adı verilen özel bölgeler bulunur; bu bölgeler, ER'de sentezlenen protein ve lipidleri içeren taşıma veziküllerinin organelden ayrılarak Golgi aygıtına doğru hareket etmeye başladığı ER çıkış sitelerini barındırır. \n\nVeziküllerin oluşumu ve hedef hücre organeline yönlendirilmesi, zarlarının etrafını saran özel **örtü proteinleri** (coating proteins) tarafından yönetilir. Bu bağlamda, **COPII** örtü proteinleri, endoplazmik retikulumdan Golgi aygıtına doğru gerçekleşen **anterograd** (ileri yönlü) taşımada görev alarak vezikülleri hedefe yönlendirir. Buna karşın, **COPI** örtü proteinleri ise ters yönde çalışan **retrograd** (geri yönlü) taşımada rol oynar ve bu proteinler vezikülleri Golgi'den granüllü endoplazmik retikulum'a geri getirmek üzere işaretler. Granüllü endoplazmik retikulum, yeni üretilen proteinleri doğru hedeflerine ulaştırmak için Golgi kompleksi ile tam bir uyum içinde çalışır.\n\nVezikül taşınmasının yanı sıra, endoplazmik retikulum ile diğer organellerin zarlarının birbirine çok yakın tutulduğu **membran temas siteleri** adı verilen alanlar bulunur; bu bölgeler, ER ile diğer kompartmanlar arasında vezikül oluşumuna gerek kalmadan lipid ve diğer küçük moleküllerin doğrudan transferini sağlar. Taşıma vezikülleri Golgi'ye ulaştığında ya da ER'ye geri döndüğünde, zar birleşmesi ve hedefleme aşamaları hayati önem taşır. Bu süreçte **Rab proteinleri** vezikülün doğru zara hedeflenmesinde kilit rol oynarken, **SNAP** ve **SNARE proteinleri** ise iki zarın birleşme (füzyon) olayını gerçekleştirerek kargonun hedef kompartmana aktarılmasını sağlar.\n\nÖzetle: Granüllü ER ve Golgi arasındaki madde alışverişi, COPII ile anterograd ve COPI ile retrograd yönlü vezikül taşınması, geçiş ER bölgeleri ile membran temas siteleri üzerinden yürütülür. Bu karmaşık akış; Rab, SNAP ve SNARE proteinlerinin hassas hedefleme ve füzyon mekanizmalarıyla kusursuz bir şekilde denetlenir.\n\n## ER Stresi ve Katlanmamış Protein Yanıtı\n\nHücre içi homeostaz bozulması durumunda, protein sentez kapasitesi ile granüllü endoplazmik retikulum'un katlama kapasitesi arasındaki denge sarsılır. Bu dengesizlik, lümende katlanmamış veya yanlış katlanmış proteinlerin birikmesini tetikler. Bu durum **ER stresi** olarak adlandırılır ve normal hücre fonksiyonlarını bozarak dinamik bir stres yanıtı sürecini başlatır. Biriken katlanmamış proteinler, **katlanmamış protein yanıtı** (UPR) adı verilen karmaşık hücre içi sinyal yolları şebekesini harekete geçirir; bu yanıtın temel amacı protein homeostazını yeniden tesis etmektir. Eğer UPR mekanizmaları hücresel stresi gideremezse, hücreyi kurtarma kararı yerine **apoptoz** (programlanmış hücre ölümü) yoluyla hasarlı hücreyi ortadan kaldırma kararı alınır.\n\n## UPR Sensörleri ve Sinyal İletim Yolları\n\nKatlanmamış protein yanıtı (UPR), granüllü endoplazmik retikulum lümeninde katlanmamış veya yanlış katlanmış proteinlerin birikimini algılayan üç temel transmembran sensör aracılığıyla tetiklenir. Bu sensörlerin her biri, hücre içi homeostazı yeniden sağlamak üzere farklı moleküler mekanizmalar ve sinyal iletim yolları kullanır. İlk sensör olan **IRE1α** (Inositol-requiring enzyme 1α), N-terminal luminal bölgeye, sitozolik kinaz ve RNase (ribonükleaz) domainlerine sahip tip I yapısında bir transmembran proteindir. IRE1α'nın aktivasyonunu açıklayan iki farklı model bulunmaktadır; birinci modelde endoplazmik retikulumda ikamet eden bir şaperon olan **BiP** (veya Grp78), IRE1α'ya bağlanarak onun oligomerizasyonunu engeller, ancak katlanmamış proteinlerin birikimi BiP'in IRE1α'dan ayrılmasına neden olur ve serbest kalan sensör katlanmamış proteinlerle etkileşerek oligomerleşir. İkinci model ise katlanmamış proteinlerin doğrudan IRE1α'nın lümen domaini ile etkileşerek oligomerizasyonu tetiklediğini savunur ve bu iki mekanizmanın birlikte çalıştığı düşünülmektedir. Oligomerleşme sürecine giren IRE1α, kinaz bölgesinin **trans-autofosforilasyon** (karşılıklı kendi kendini fosforetme) sürecini tetikler; bu olay sitozolik taraftaki RNase aktivitesini harekete geçirir. Aktive olan IRE1α, transkripsiyon faktörü olan **XBP1** (X-box binding protein 1) kodlayan mRNA'nın alternatif eklenmesini (alternative splicing) başlatır ve bu süreç daha kararlı olan eklenmiş form **XBP1s** (spliced XBP1) translasyonunu sağlar; XBP1s ise katlanma, ERAD ve kalite kontrolü ile ilişkili belirli UPR genlerinin transkripsiyonunu yukarı yönde düzenler. İkinci sensör olan **PERK** (Protein kinase RNA-activated (PKR)-like ER kinase), sitozolik kinaz domaini ile N-terminal luminal stres algılama domaini barındıran tip I transmembran bir proteindir ve aktivasyonu IRE1α ile benzer mekanizmalarla gerçekleşerek endoplazmik retikulumdaki aşırı protein sentez yükünün azaltılmasına katkı sunar. Üçüncü sensör olan **ATF6** (Activating transcription factor 6), bazal koşullarda BiP ile etkileşim halinde bulunan tip II transmembran bir proteindir; katlanmamış proteinlerin birikimi ATF6'nın BiP'ten ayrışmasını tetikler ve bu ayrılma monomerik ATF6'nın Golgi aygıtına, oradan da çekirdeğe (**nükleer translokasyon**) taşınmasına yol açarak endoplazmik retikulum şaperonlarının ve ERAD ile ilişkili genlerin transkripsiyonunu yukarı yönde uyarır.\n\nÖzetle: UPR sensörleri IRE1α, PERK ve BiP'ten ayrılan ATF6, lümendeki protein birikimini algılayarak oligomerleşir ve sırasıyla mRNA eklenmesi, translasyon kontrolü ile nükleer transkripsiyon yollarını devreye sokar.\n\n## UPR Adaptasyon Evreleri ve Apoptoz Tetiklenmesi\n\n**Katlanmamış protein yanıtı** sensörlerinin uyarılmasının ardından hücre, hasar gören endoplazmik retikulumu onarmak amacıyla ardışık dört aşamadan oluşan bir süreci devreye sokar. Bu sürecin ilk aşaması, endoplazmik retikulumdaki katlanmamış protein miktarını azaltmayı hedefler. Bu amaçla, daha önce tanıtılan **Protein kinase RNA-activated (PKR)-like ER kinase** doğrudan tüm protein sentez miktarını azaltarak katlanması zor proteinlerin üretimini durdurmaya çalışır. Ek olarak **Inositol-requiring enzyme 1α** bu aşamada makroofaji sürecini başlatarak, endoplazmik retikulum üzerindeki stresi hafifletmek için hatalı katlanmış proteinleri yok eden bir mekanizmada rol oynar.\n\nİkinci aşama, üretilen proteinlerin kalitesinin artırılmasına ve organelde homeostazın yeniden sağlanmasına odaklanır. Bu durum, öncelik sırası olmaksızın iki farklı yöntemle gerçekleştirilir. İlk olarak, **XBP1s**, **ATF6f**, **ATF4**, **AXP1s** ve **ATF6f** transkripsiyon faktörleri ortak bir şekilde şaperon aktivitesini, protein modifikasyon enzimlerini ve hem endoplazmik retikulumun hem de Golgi aygıtının boyutunu yukarı yönde düzenleyerek katlanma ve yıkım kapasitesini artırır. Bu aşamanın ikinci kısmında ise ATF4, proteinlerin katlanması için daha elverişli bir ortam sağlamak üzere endoplazmik retikulumun redoks durumunu değiştiren genlerin transkripsiyonunu artırır. Bu adımların her ikisi de hatalı katlanan protein miktarını azaltmak ve yeni proteinlerin daha yüksek bir hassasiyetle inşa edilmesini sağlayarak daha fazla katlanmamış veya hatalı katlanmış protein üretimini önlemek için çalışır.\n\nÜçüncü aşama, hücreyi hücre ölümünün, yani apoptozun daha muhtemel olduğu bir duruma geçmeye başlar. Bu aşamada, her ikisi de **CHOP** (C/EBP homologous protein) adı verilen bir protein tarafından etkilenen iki katkı faktörü bulunur. ATF4'ün aşağı yönlü akışında etki gösteren CHOP, tüm hücrenin redoks durumunu değiştirir; böylece hücre doğal durumunun dışına çıkar ve bu durum işlev görmesini zorlaştırır. Ek olarak, protein sentezini yavaşlatma girişimlerinin ardından CHOP, hücrenin protein sentezini artırarak hücreyi daha da strese sokar. Bu iki faktör, hücreyi apoptoza karşı hassaslaştırır.\n\nDördüncü ve son aşama, hücrenin apoptozudur. Endoplazmik retikulum stresi apoptozla sonuçlandığında, **BCL2** protein ailesi hücreyi apoptoza götürmek için harekete geçer; bu ailenin tüm pro-apoptotik üyeleri BH1, BH2 ve BH3 alanlarını içerir. Özellikle BH3 alanı, **BAX** ve **BAK** proteinlerinin aktivasyonunu tetikler. Bunlar daha sonra hücrelerin mitokondrisinin membranını geçirgen hale getirerek **sitokrom c** ve apoptozomu salıverir. Bu olay hücreyi apoptoz aşamasına taşır.\n\nÖzetle: Dört aşamalı süreçte hücre sırasıyla protein sentezini durdurup otofajiyi tetikler, şaperon ve redoks kapasitesini artırarak homeostazı kurmaya çalışır, CHOP proteini aracılığıyla redoksu bozup stresi artırarak hücreyi hassaslaştırır ve son olarak BCL2 ailesi üzerinden apoptozu gerçekleştirir.\n\n## ER Enerji Düzenlemesi ve Klinik Yansımalar\n\nEndoplazmik retikulum, kendi içerisinde bir ATP yenileme mekanizması barındırmaz; bu nedenle protein katlanması ve madde taşınması gibi temel hücresel işlevlerini sürdürebilmek için mitokondriden ATP ithal etmek zorundadır. Bu bağlamda, ER ATP taşıyıcısı **SLC35B1/AXER** molekülü klonlanmış ve karakterize edilmiştir. Mitokondri, ER'ye ATP tedarikini **CaATiER** (Ca2+-antagonized transport into the ER) mekanizması aracılığıyla gerçekleştirir. Bu mekanizma, yüksek nanomolardan düşük mikromolara kadar değişen sitozolik kalsiyum konsantrasyonlarına karşı duyarlılık gösterir; ancak bu süreçteki kalsiyum algılayıcı element henüz tam olarak tanımlanmamış ve doğrulanmamıştır.\n\nArtmış ve süfizyolojik düzeydeki endoplazmik retikulum stresi, pankreatik beta hücrelerinde normal insülin salgılanmasını bozarak hiperinsülinemiye ve buna bağlı olarak obezite ile ilişkili periferik insülin direncine yol açar. İnsan üzerindeki klinik çalışmalar, obezite kaynaklı insülin salgısı artışı ile periferik insülin direnci arasında nedensel bir bağ bulunduğunu düşündürmektedir. Tip 2 diyabet, yağ dokusu, kas ve karaciğerdeki insülin direnci ve/atau pankreatik beta hücrelerinden kusurlu insülin salgılanması nedeniyle artmış kan glikoz düzeyleri ile karakterizedir. Glikoz düzeyleri aşırı arttığında bir ER stresi yanıtı tetiklenir ve bu yanıtın, IRE1α'nın insülin mRNA'sını bozması yoluyla insülin gen ekspresyonunu baskıladığı düşünülmektedir. Obezite ve insülin direncine yanıt olarak beta hücreleri çoğalsa da bu durum sürekli kalmaz ve hücreler sonunda başarısız olur; beta hücresi kaybının temel nedenlerinden biri ER stresidir.\n\nTümörler etkiledikleri dokularda hipoksiye neden olur; bu durum gerçekleştiğinde ER, yeni koşullara uyum sağlamak üzere bir stres yanıtı başlatır. Normal şartlarda bu stres yanıtının çabaları vücut için yararlı olacakken, adaptasyon sonucunda tümör hücrelerinin çoğalmasına izin verilir ve ER stresi gerçekleşmeseydi ölecek olan hücrelerde tümör büyümesi tetiklenir. Bilim insanları, bu süreçte yer alan **IRE1α-XBP1** yolağının kanser tedavisi için umut vadeden bir hedef olduğunu düşünmektedir. XBP1'deki anormallikler, artmış bir endoplazmik retikulum stresi yanıtına ve dolayısıyla Alzheimer hastalığına bile katkıda bulunabilecek inflamatuar süreçlere karşı daha yüksek duyarlılığa neden olur. Kolonda XBP1 anomalileri, Crohn hastalığı dahil inflamatuar bağırsak hastalıkları ile ilişkilendirilmiştir.\n\nKorelatif kanıtlar, Alzheimer, Parkinson, ALS, Huntington ve Creutzfeldt-Jakob hastalıklarından ölen kişilerin dokularında ER stres belirteçlerinin bulunduğunu göstermektedir. Bilim insanları, nörodejeneratif hastalıklarda ER yanıtının rolünü tam olarak belirlemenin çok zor olacağının farkındadır. Sürekli ER stresi ve UPR'nin ayrıntılı incelenmesi, kanser, diyabet, nörodejeneratif hastalıklar ve inflamasyonla ilişkili hastalıklar gibi belirli rahatsızlıkların tam olarak anlaşılması için esastır; bu hastalıkların ortak noktası, anormal hücre içi ve/veya hücre dışı protein aglomerasyonları ile inklüzyonlarının birikmesidir.",
-  "onay": true,
-  "denetim": [
-   "Giriş ve Büyük Resim: Bu sistemin merkezinde, hücre toplam membran yüzeyinin çok büyük bir kısmını oluşturan … endoplazmik retikulum yer alır. – DAYANAK ER’in membran yüzeyinin büyük bir kısmını oluşturduğunu belirtmez.  \n\nBu iki alt tipin hücre içinde varlık oranları ve dağılımları sabit değildir; hücrenin metabolik ihtiyaçlarına ve aktivitelerine bağlı olarak birbirlerine dönüşebilirler. – DAYANAK RER ve SER’in birbirine dönüşebileceğine dair bir bilgi vermez.  \n\nGranülsüz tip … kas hücrelerinde kalsiyum iyonlarının depolanması gibi farklı biyokimyasal süreçleri yürütür. – DAYANAK SER’in kas hücrelerinde kalsiyum depoladığına dair bir ifade içermez.",
-   "Ribozomların Konumlanması ve Translokon Mekanizması: Bu durdurma adımı, henüz hedefine ulaşmamış ve yanlış yere salgılanabilecek proteinlerin sentezlenmesini önlemek açısından hayati bir emniyet sübabıdır. – Kaynakta bu fonksiyon yalnızca “translasyonun durduğuna” değinilmiş, güvenlik amacıyla olduğuna dair bir bilgi yer almamaktadır.",
-   "Lumen Ortamı ve Protein Sentez-Translokasyon Süreci: Yeni sentezlenen polipeptit zincirinin granüllü endoplazmik retikulum lumenine geçişi, hücre içi protein trafiğinin en kritik adımlarından biridir. nedeniyle kaynakta bu ifadenin desteklenmediği.  \nProtein translocation (translokasyon) işlemi tamamlandığında, buradaki ribozomlar sitozole geri salınabilir, ancak translasyon yapmayan bazı ribozomların da translokonlarla ilişkisini sürdürdüğü bilinmektedir. nedeniyle kaynakta bu iddia yer almıyor.  \nZar proteinleri ve salgılanacak proteinler için izlenen yollar bu aşamadan itibaren farklılaşır. nedeniyle kaynakta bu açıklama bulunmamaktadır.",
-   "Protein Katlanması ve Kalite Kontrolü: Yeni sentezlenen polipeptit zinciri granüllü endoplazmik retikulum lümenine ulaştığında, ikincil yapılar olan alfa sarmalları (alpha helix) ve beta yaprakları (beta sheets) neredeyse eşzamanlı olarak oluşur. – nedeni: Kaynak, ikincil yapıların protein sentezlenirken hemen, yani translasyon sırasında oluştuğunu, lümene ulaşmadan önce gerçekleştiğini belirtir; bu yüzden verilen cümle kaynakla çelişmektedir.",
-   "UPR Sensörleri ve Sinyal İletim Yolları: İkinci model ise katlanmamış proteinlerin doğrudan IRE1α'nın lümen domaini ile etkileşerek oligomerizasyonu tetiklediğini savunur ve bu iki mekanizmanın birlikte çalıştığı düşünülmektedir. – Kaynakta bu model yer almamaktadır; yalnızca BiP‑bağlantısı modeli desteklenmiştir.  \n\nİkinci sensör olan PERK (Protein kinase RNA‑activated (PKR)‑like ER kinase), sitozolik kinaz domaini ile N‑terminal luminal stres algılama domaini barındıran tip I transmembran bir proteindir ve aktivasyonu IRE1α ile benzer mekanizmalarla gerçekleşerek endoplazmik retikulumdaki aşırı protein sentez yükünün azaltılmasına katkı sunar. – Kaynak PERK’in tip I yapısını ve domainlerini doğrulasa da, PERK aktivasyonunun IRE1α ile “benzer mekanizmalarla” gerçekleştiği ifadesi kaynakta yer almamaktadır.  \n\nÖzetle: UPR sensörleri IRE1α, PERK ve BiP'ten ayrılan ATF6, lümendeki protein birikimini algılayarak oligomerleşir ve sırasıyla mRNA eklenmesi, translasyon kontrolü ile nükleer transkripsiyon yollarını devreye sokar. – ATF6 (ve PERK) oligomerleşir şeklinde verilen bilgi biyolojik olarak yanlıştır; ATF6 monomerik olarak Golgi’ye taşınır ve PERK’nin oligomerizasyonu kaynakta belirtilmemiştir.",
-   "UPR Adaptasyon Evreleri ve Apoptoz Tetiklenmesi: Ek olarak Inositol‑requiring enzyme 1α bu aşamada **makrofaji** sürecini başlatarak, endoplazmik retikulum üzerindeki stresi hafifletmek için hatalı katlanmış proteinleri yok eden bir mekanizmada rol oynar. – “Makrofaji” terimi yanlıştır; IRE1α’nın rolü **makro‑otofaji** (macroautophagy) sürecini başlatmaktır, makrofaji (makrofaj aktivitesi) farklı bir biyolojik süreçtir.",
-   "ER Enerji Düzenlemesi ve Klinik Yansımalar: Bu mekanizma, yüksek nanomolardan düşük mikromolara kadar değişen sitozolik kalsiyum konsantrasyonlarına karşı duyarlılık gösterir; ancak bu süreçteki kalsiyum algılayıcı element henüz tam olarak tanımlanmamış ve doğrulanmamıştır. – Kaynakta bu duyarlılık aralığı ve kalsiyum algılayıcı öğenin tanımsızlığına dair bilgi bulunmamaktadır.  \n\nİnsan üzerindeki klinik çalışmalar, obezite kaynaklı insülin salgısı artışı ile periferik insülin direnci arasında nedensel bir bağ bulunduğunu düşündürmektedir. – Kaynak sadece insanlarda bir ilişki olduğunu belirtir, “klinik çalışmalar” ve nedensel bağ ifadesi kaynakta yer almaz.  \n\nObezite ve insülin direncine yanıt olarak beta hücreleri çoğalsa da bu durum sürekli kalmaz ve hücreler sonunda başarısız olur; beta hücresi kaybının temel nedenlerinden biri ER stresidir. – Kaynak beta hücrelerinin proliferasyonu, zamanla başarısız olması ve ER stresinin ana neden olduğu iddiasını içermez.  \n\nNormal şartlarda bu stres yanıtının çabaları vücut için yararlı olacakken, adaptasyon sonucunda tümör hücrelerinin çoğalmasına izin verilir ve ER stresi gerçekleşmeseydi ölecek olan hücrelerde tümör büyümesi tetiklenir. – Kaynak, ER stresinin tümör hücresi çoğalmasını “izin vermesi” ya da ER stresi olmadan tümörün büyüyeceği yönünde bir çıkarım yapmaz.  \n\nBilim insanları, bu süreçte yer alan IRE1α‑XBP1 yolağının kanser tedavisi için umut vadeden bir hedef olduğunu düşünmektedir. – Kaynakta IRE1α‑XBP1 yolunun kanser tedavisi hedefi olduğuna dair bir ifade yoktur.  \n\nKolonda XBP1 anomalileri, Crohn hastalığı dahil inflamatuar bağırsak hastalıkları ile ilişkilendirilmiştir. – Kaynak, XBP1 anormalliklerinin Crohn hastalığı veya inflamatuar bağırsak hastalıklarıyla ilişkisini içermemektedir.  \n\nBilim insanları, nörodejeneratif hastalıklarda ER yanıtının rolünü tam olarak belirlemenin çok zor olacağının farkındadır. – Kaynak, bu tür bir yorum veya z",
-   "Eksik olabilir: Lipİt sentezi (fosfolipid ve kolesterol üretimi), kalsiyum depolama ve sinyalizasyon, oksidatif katlama ve disülfid köprü oluşumu (PDI, ERO1), ER‑bağlantılı protein yıkım ve ERAD sistemi, Sec62/63‑ve sinyal peptidaz kompleksi, ER‑mitokondri temas bölgeleri (MAM), ER‑fagositoz (ER‑fagy), membran protein entegrasyonu (ör. YidC‑homolog), ER‑içinde yağ damlacığı oluşumu ve lipit damlacığı sentezi."
+  "baglanti": [
+   "okaryot",
+   "by",
+   "Organeller",
+   "OrganellerÇekirdek",
+   "OrganellerDüz ER",
+   "OrganellerGolgi aygıtı",
+   "OrganellerRibozom",
+   "OrganellerSitoplazma",
+   "OrganellerVezikül",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaEkzositoz",
+   "MekanizmaProtein sentezi",
+   "MekanizmaTranslasyon",
+   "MekanizmaProtein katlanması",
+   "MekanizmaProtein hedeflenmesi"
+  ],
+  "metin": "## Genel Yapı ve Çözülen Sorun\nÖkaryotik hücrelerin sitoplazmasında yer alan **endoplazmik retikulum** (ER), hücre içi taşıma sisteminin temel bir parçasını oluşturur ve protein katlanması gibi hayati işlevleri üstlenir. Bu organel, birbirine bağlı yassı, zarla çevrili kesecikler ve tübüler yapılardan oluşan geniş bir membran sistemidir; öyle ki birçok ökaryotik hücrede toplam membran yüzeyinin yüzde ellisinden fazlasını kaplar. [1]\n\n\nHücrenin metabolik faaliyetlerine bağlı olarak yapısal dönüşüme uğrayabilen bu sistem, düz ve granüllü olmak üzere iki ana alt birime ayrılır. **Granüllü endoplazmik retikulum** (RER), yüzeyini kaplayan protein üretici ribozomlar nedeniyle mikroskop altında tanınır ve temel olarak çekirdeğe yakın bölgelerde konumlanır. [2]\n\n\nRER, **sisterna** adı verilen yassı, kesecik benzeri zarlı yapılardan oluşan paralel bir mimariye sahiptir ve bu yapılar **sitoskeleton** (hücre iskeleti) tarafından bir arada tutulur. Sisternaların içini çevreleyen **lümen** (veya sisternal boşluk) adı verilen bu iç bölge, dışarıdaki sitozolden kesin olarak ayrılmıştır ancak doğrudan çekirdek zarı ile süreklilik gösterir. [3]\n\n\nÇekirdek zarının dış katmanı ile RER zarları birbirinin devamı olduğundan, çekirdek zarındaki nükleer zarın iki katmanı arasındaki aralık da doğrudan RER'in lümen boşluğuna açılır. Bu kesintisiz mimari, hücrenin çekirdek bölgesinden başlayarak tüm organel ağı boyunca maddelerin ve sinyallerin düzenli bir şekilde organize edilmesini sağlar. [4]\n\n\nHücreler, sentezleyecekleri maddelerin türüne ve değişen metabolik ihtiyaçlarına göre RER miktarını ayarlayabilir; bu durum hücrenin protein ve zar lipidlerini sentezleyip ihraç etme kapasitesini doğrudan belirler. Çözülen temel sorun, yeni üretilen binlerce farklı proteinin doğru hücresel hedeflere hatasız bir şekilde ulaştırılması ve bu süreçte proteinlerin katlanma ile modifikasyon işlemlerinin güvenli bir bölgede yürütülmesidir. [5]\n\n## Zar ve Ribozom Etkileşimi\nGranüllü endoplazmik retikulum zarı, büyük ve yassı çift katlı zar tabakalarından oluşur. Bu zar yapısının dış sitozolik yüzeyi, protein sentezleyen **ribozom** adı verilen yapılarla yoğun bir şekilde kaplanmıştır ve bu görünüm organele granüllü yapısını kazandırır. [6]\n\nRibozomlar granüllü endoplazmik retikulum yapısının sabit ve kalıcı bir bileşeni değildir; zira zar üzerinde sürekli olarak bağlanır ve ayrılırlar. Serbest bir ribozom, salgılama yolağına yönlendirilmiş bir proteinin haberci RNA molekülünü çevirmeye başladığı zaman özel bir protein-nükleik asit kompleksi oluşur ve ancak bu süreçten sonra ribozom granüllü endoplazmik retikulum zarına bağlanır. [7]\n\nPolimerize olan ilk 5 ile 30 amino asit, **sinyal peptidi** adı verilen moleküler mesajı kodlar. Bu moleküler mesaj, sitozolde bulunan **sinyal tanıma parçacığı** (SRP) tarafından tanınır ve bu parçacığa bağlanır. [8]\n\nSinyal tanıma parçacığının bağlanmasının ardından protein sentezi yani translasyon geçici olarak durdurulur ve ribozom kompleksi granüllü endoplazmik retikulum zarı üzerinde bulunan **translokon** adı verilen protein kanalına bağlanır. Translokon, ribozomun zara bağlanma bölgesini oluştururken aynı zamanda yeni üretilen proteinin geçiş yapmasını sağlayan bir gözenektir; bu aşamada translasyon yeniden başlar ve yeni oluşan protein doğrudan granüllü endoplazmik retikulum lümenine ve/veya zarına doğru uzanır. [9]\n\n## Sinyal Tanıma ve Protein Hedefleme\nHücre içinde sentezlenen bazı proteinlerin ya hücre zarında konumlanması ya da hücre dışına salgılanması gerekir; bu durum, özgül polipeptit zincirlerinin doğru hücresel hedeflere yönlendirilmesi sorununu doğurur. Hücre bu sorunu, serbest ribozomlar üzerinde başlayan translasyon sürecini belirli bir moleküler etiket sayesinde granüllü endoplazmik retikulum zarına yönlendirerek çözer. [10]\n\n\nPolimerize olan ilk 5 ile 30 amino asit, proteinin nereye gideceğini belirleyen moleküler bir mesaj işlevi gören **sinyal peptidi** dizisini oluşturur. Sentezlenen polipeptit zincirinin amino terminal ucunda yer alan bu özel amino asit dizisi, proteinin hedefini belirleyen bir adres etiketi gibi çalışır. [11]\n\n\nSitozolde serbest halde bulunan bir ribozom salgılama yolağına ait bir haberci RNA molekülünü çevirmeye başladığında, ortaya çıkan sinyal peptidi sitozolik bir molekül olan **sinyal tanıma parçacığı** (SRP) tarafından tanınır ve bu parçacığa bağlanır. Sinyal tanıma parçacığının bu bağlanma olayı, protein sentezini yani translasyonu geçici olarak durdurur ve sistemin granüllü endoplazmik retikulum zarına yönlendirilmesini tetikler. [12]\n\n\nSinyal tanıma parçacığı ile yüklenen ribozom kompleksi, granüllü endoplazmik retikulum zarı üzerinde bulunan ve **translokon** adı verilen zar gömülü çoklu protein kompleksine bağlanır. Translokon, ribozomun zara bağlanma bölgesini oluştururken aynı zamanda yeni üretilen proteinin geçiş yapmasını sağlayan bir gözenek görevi görür; bu aşamada translasyon yeniden başlar ve yeni oluşan polipeptit zinciri doğrudan granüllü endoplazmik retikulum lümenine ve/veya zarına doğru uzanır. [13]\n\n\nPolipeptit zinciri translokon adı verilen bu por yapısından geçerek lümene doğru ilerlerken, membran lümen yüzeyinde bulunan enzimler devreye girer. Sinyal peptidi, granüllü endoplazmik retikulum lümenindeki **signal peptidase** adı verilen bir enzim tarafından kesilip uzaklaştırılır; böylece olgunlaşma sürecindeki protein hedefine ulaşma yolunda sonraki aşamalara geçer. [14]\n\n## Katlanma ve Kalite Kontrol\nYeni sentezlenen proteinlerin işlevsel üç boyutlu yapılarına kavuşması ve hücre içi homeostazinin korunması, granüllü endoplazmik retikulum lümeninde gerçekleşen kusursuz bir denetim mekanizmasına bağlıdır. Bu süreçte polipeptit zincirlerinin doğru konformasyona ulaşmasını sağlamak üzere **şaperon proteinleri** adı verilen özel moleküller devreye girer. Şaperonlar, yeni sentezlenen proteinlere tutunarak onların doğal konformasyonlarına katlanmasına yardımcı olur ve bu kritik görevin yanı sıra hatalı katlanmış proteinlerin lümende kalmasını sağlayarak onların erken salgılanmasını önler. [15] [16] [17]\n\n\n\n\nLümen içinde kalmaya devam eden bu hatalı katlanmış yapılar, hücre için potansiyel bir tehlike oluşturdukları için belirli bir hedefleme ve imha sürecine tabi tutulurlar. Hatalı katlanmış veya katlanamamış bu proteinler, **ER ilişkili yıkım (ERAD)** adı verilen mekanizma aracılığıyla sitozole geri gönderilerek yıkıma uğratılır. Bu kalite kontrol süzgeci, yalnızca kusursuz katlanmış moleküllerin sonraki durak olan Golgi aygıtına taşınmasına izin vererek hücresel atık birikimini engeller. [18] [19]\n\n\n\nBu kalite kontrol ve katlanma ağında meydana gelen genetik aksaklıklar, organeldeki moleküler dengenin bozulmasına ve hayati klinik tablolara yol açabilir. Örneğin **kistik fibrozis**, şaperonların işlevselliğini etkileyen ve hatalı katlanmış proteinler ile şaperonların granüllü endoplazmik retikulum lümeninde anormal bir şekilde birikmesine neden olan genetik bir hastalıktır. Bu patolojik birikim, akciğerlerde ve sindirim kanalında mukus tıkanıklıklarına sebep olarak erken ölümlere kadar ilerleyebilen ağır fizyolojik sonuçlar doğurur. [20] [21] [22]\n\n## Kovalent Modifikasyonlar\nGranüllü endoplazmik retikulum lümenine giren yeni sentezlenmiş polipeptit zincirleri, işlevsel olgunluğa erişebilmeleri için çeşitli kimyasal değişimlere uğrar. Bu bağlamda **glikozilasyon**, proteinlerin yan zincirlerine şeker moleküllerinin kovalent bağlarla eklendiği ve yeni oluşan molekülün glikoprotein adını aldığı temel bir modifikasyon sürecidir. Lümende O-bağlı glikozilasyon yalnızca Golgi aygıtında gerçekleşirken, başlangıç aşamasındaki N-bağlı glikozilasyon ise protein zincirinin uzaması devam ederken granüllü endoplazmik retikulum lümeninde başlar.  [23]\n\nN-bağlı glikozilasyon sürecinin kusursuz işleyebilmesi için, proteinin uygun şekilde katlanmış olması şarttır ve **oligosakkariltransferaz** enzimi bu aşamada kritik bir rol üstlenir. Bu enzim, amino asit diziliminde asparajin (Asn) kalıntısını içeren ve Asn-X-Ser ya da Asn-X-Thr (burada S/T kalıntısı fosforile edilmiştir) şeklindeki özel tanıma dizisini tespit eder. Bu tespitin ardından oligosakkariltransferaz, önceden hazırlanmış olan şeker yapısını hedef asparajin kalıntısının yan zincir azotuna kovalent bağla transfer eder.  [24]\n\nAktarılan bu yapı, belirli bir mimariye sahip olan 14'lü şeker zinciri yapısıdır ve iki N-asetilglukozamin, dokuz dallanan mannoz ile ucunda yer alan üç glikoz molekülünden meydana gelir. Bu büyük oligosakkarit grubunun eklenmesi, proteinin lümen içerisindeki katlanma sürecini ve diğer moleküllerle olan etkileşimlerini doğrudan yönlendiren bir kimyasal işaret görevi görür.  [25]\n\nGlikozilasyon ve katlanma olayları sürerken, yeni sentezlenen polipeptit zinciri üzerindeki ilk 5-30 amino asit tarafından kodlanan sinyal peptidi de kaderini belirleyen bir diğer unsurdur. Protein granüllü endoplazmik retikulum lümenine tamamen geçiş yaparken veya lümen içindeyken, **sinyal peptidaz** adı verilen özel bir enzim devreye girer. Bu enzim, proteinin amino ucunda bulunan sinyal peptidini kovalent bağları hidroliz yoluyla kesip uzaklaştırarak olgunlaşma sürecini ilerletir ve ribozomların translokondan ayrılmasına zemin hazırlar. [26]\n\n## Veziküler Taşıma ve Golgi Etkileşimi\nGranüllü endoplazmik retikulumda sentezlenen ve katlanma kalite kontrolünden başarıyla geçen proteinler, hedef oldukları noktalara taşınmak üzere özel bölgelerde yoğunlaşır. Geçiş endoplazmik retikulumu (transitional ER) adı verilen bu özel kısımlar, ER'de üretilen lipit ve proteinleri içeren taşıma veziküllerinin ayrıldığı ER çıkış sitelerini barındırır. Bu yapılar sayesinde, granüllü endoplazmik retikulum, yeni proteinleri doğru varış noktalarına yönlendirmek için Golgi kompleksi ile uyumlu bir şekilde çalışır.\n\nTaşıma sürecinin başlatılması için zar yüzeyinde **COPII** (coat protein complex II) proteinleri toplanarak **vezikül** adı verilen zarla çevrili protein paketlerini oluşturur. Oluşan bu COPII kaplı veziküller, maddeleri ileri yönde taşıyarak doğrudan Golgi aygıtına doğru hareket eder. Golgi içerisinden çıkan proteinler ise yeniden veziküllere paketlenerek hücre zarından dışarı salgılanmak veya zar proteini olarak işlev görmek üzere taşınır. [27]\n\nİleri yönlü taşınmanın yanı sıra, hücre içi dengenin korunması için geri dönüş mekanizmaları da aktif olarak çalışır. Zar yüzeyinde bulunan bir diğer kaplama proteini olan **COPI**, veziküllerin Golgi aygıtından granüllü endoplazmik retikulumuna geri getirilmesini işaretler. Bu sayede iki organel arasındaki moleküler trafik çift yönlü ve dengeli bir şekilde sürdürülür. [28]\n\nVeziküller hedeflerine ulaştığında doğru zara bağlanması ve zar kaynaşması (füzyon) hayati bir önem taşır. Bu hedefleme sürecinde **Rab proteinleri** zarın doğru organeli tanık etmesinde kilit rol oynar. Hedef zarla temas sağlandıktan sonra **SNAP** ve **SNARE proteinleri** iki zarın birbiriyle birleşmesini (füzyon olayını) katalize eder. [29]\n\n## ER Stresi ve Katlanmamış Protein Yanıtı (UPR)\nHücresel stres koşulları altında granüllü endoplazmik retikulumun normal işlevi bozulur; bu durum protein homeostazının değişmesine ve ER lümeninde katlanmamış veya hatalı katlanmış proteinlerin birikmesine yol açar. Bu patolojik durum **ER stresi** olarak adlandırılır. Hatalı katlanmış ve/veya katlanmamış proteinlerin bu şekilde kümelenmesi, hücresel dengeyi yeniden kurmak amacıyla protein yükünü azaltmayı hedefleyen birkaç hücre içi sinyal yolağının kombinasyonundan oluşan dinamik bir yanıt sürecini tetikler; bu süreç **katlanmamış protein yanıtı (UPR)** adını alır. [30]\n\n\nUyum sağlama çabaları sonuç vermez ve ER homeostazı yeniden sağlanamazsa, hücre genellikle ölüm sürecini aktive eder. UPR, protein katlanması, kalite kontrolü ve taşımada görevli proteinlerin miktarını artırarak dengeyi sağlayamazsa, hasar görmüş olan bu hücreyi **apoptoz** yoluyla ortadan kaldırır. Eğer stres şiddetliyse ve UPR tarafından çözülemediyse, ER'nin apoptoz için sinyaller gönderdiğine inanılmaktadır. [31]\n\n\nBu mekanizmanın temelinde, ER lümeninde katlanmamış veya hatalı katlanmış proteinlerin birikimini algılayan üç stres sensörü bulunur. Aktivasyonun ardından süreç, hücrenin önce stres altındaki ER'yi onarmaya çalıştığı dört aşamalı bir süreçle devam eder; bu onarım başarısız olursa hücre apoptoza giden yola girer. Birinci adımda hücre, ER üzerindeki katlanmamış protein miktarını azaltmaya çalışır ve bu amaçla **PERK (Protein kinase RNA-activated (PKR)-like ER kinase)** doğrudan tüm protein sentezini azaltarak zor katlanan proteinlerin üretimini durdurur.  [32]\n\n\nDört aşamalı sürecin ikinci aşamasında odak noktası, üretilen proteinlerin kalitesini artırmak ve ER'de homeostazı yeniden sağlamaktır. Bu amaçla XBP1s, ATF6f, ATF4, AXP1s ve ATF6f transkripsiyon faktörleri ortaklaşa çalışarak şaperon aktivitesini, protein modifikasyon enzimlerini ve hem ER hem de Golgi organelinin boyutunu artırarak katlanma ve yıkım kapasitesini yükseltir. Aynı adımda **ATF4**, ER'nin redoks durumunu değiştirerek proteinlerin katlanması için daha uygun bir ortam sağlayan genleri yukarı yönlü düzenler. [33]\n\n\nSürecin üçüncü aşaması, hücreyi apoptozun daha olası olduğu bir duruma geçirmeye başlar ve bu aşama **CHOP (C/EBP homologous protein)** adı verilen bir proteinin etkisinde gerçekleşir. **CHOP**, **ATF4** proteininin aşağı akışında etki göstererek tüm hücrenin redoks durumunu değiştirir; bu durum hücreyi doğal durumundan uzaklaştırarak işlev görmesini zorlaştırır. Ek olarak, protein sentezini yavaşlatma çabalarının ardından **CHOP**, hücrenin protein sentezini daha da artırarak organel üzerindeki stresi tetikler ve her iki faktör de hücreyi apoptoza duyarlı hale getirir. [34]\n\n\nAşamaların dördüncüsü ve sonuncusu hücrenin apoptozudur ve bu evrede **BCL2 protein ailesi** hücreyi programlı hücre ölümüne götürmek için görev yapar. Bu ailenin BH1, BH2 ve BH3 alanlarını içeren tüm pro-apoptotik üyelerinden özellikle **BH3**, **BAX** ve **BAK** proteinlerinin aktivasyonunu tetikler. Aktive olan **BAX** ve **BAK** proteinleri mitokondri zarını geçirgenleştirerek **sitokrom c** ve **apoptozom** salınımına yol açar ve hücreyi apoptoz evresine taşır. [35]\n\n## UPR Sensörleri ve Sinyal İletimi\nHücre içi homeostazın bozulması ve katlanmamış veya hatalı katlanmış proteinlerin **endoplazmik retikulum** lümeninde birikmesi, **ER stresi** olarak adlandırılan fizyolojik olmayan durumu tetikler. Bu birikim, hücrenin normal işlevselliğini tehdit ettiğinden, lümendeki protein yükünü azaltmak ve dengeyi yeniden kurmak amacıyla **katlanmamış protein yanıtı (UPR)** adı verilen dinamik ve çok yollu bir sinyalizasyon ağı devreye girer. Bu yanıtın başlatılmasında, organelin zarında yerleşik olan ve lümendeki protein katlanma durumunu sürekli denetleyen üç temel **transmembran sensör** kritik rol oynar; bu sensörler **IRE1α**, **PERK** ve **ATF6** proteinleridir. [36]\n\n**İnositol gerektiren enzim 1 alfa (IRE1α)**, tek geçişli bir tip I transmembran proteini olup yapısında N-terminal lüminal bölge, bir sitozolik kinaz alanı ve bir RNaz (ribonükleaz) alanı barındırır. Normal, yani stresin olmadığı bazal koşullarda, ER lümeninde ikamet eden bir şaperon olan **BiP (immünoglobulin bağlayıcı protein)** molekülü **IRE1α**'nın lüminal bölgesine bağlanarak bu sensörün oligomerizasyonunu, yani kendi aralarında birleşerek kümeler oluşturmasını engeller. Ancak lümende hatalı katlanmış proteinlerin yığılması **BiP** proteinlerinin **IRE1α**'dan ayrışmasına neden olur; böylece serbest kalan **IRE1α** lüminal alanları ya katlanmamış proteinlerle doğrudan etkileşime girer ya da kendi aralarında birleşerek oligomerleşir. Bu mekanizmaların tam olarak nasıl işlediği hâlen tartışmalıdır, ancak güncel veriler her iki modelin birlikte işleyerek **IRE1α**'yı regüle ettiğini göstermektedir. [37]\n\n**Protein kinaz RNA ile aktive olan (PKR) benzeri ER kinaz (PERK)** ise yapısında hem bir sitozolik kinaz alanı hem de N-terminal lüminal stres algılama alanı bulunduran tip I transmembran proteinidir. **PERK** proteininin aktivasyon mekanizması, yapısal olarak **IRE1α** ile büyük ölçüde benzerlik gösterir ve benzer süreçlerle tetiklenir. Aktive olan **PERK**, aşırı yüklenmiş protein sentezini azaltarak endoplazmik retikulum üzerindeki yükü hafifletmeye doğrudan katkıda bulunur ve ilk aşamada protein üretimini yavaşlatır. [38]\n\nAktivasyon mekanizması açısından farklılık gösteren üçüncü sensör **aktivasyon transkripsiyon faktörü 6 (ATF6)** olup, bu molekül bir tip II transmembran proteinidir. Bazal koşullar altında **ATF6**, **BiP** şaperonu ile sıkı bir ilişki kurarak inaktif halde tutulur; lümende katlanmamış proteinlerin birikmesi bu bağın kopmasını tetikler. **BiP** molekülünün **ATF6**'dan ayrışması, monomerik **ATF6**'nın zardan ayrılarak Golgi aygıtına ve nihayetinde çekirdeğe doğru yer değiştirmesini (translokasyonunu) başlatır. Çekirdeğe ulaşan bu faktör, ER şaperonlarının ve ER ilişkili bozunum genlerinin transkripsiyonunu yukarı yönde düzenleyerek hücrenin katlanma kapasitesini artırır. [39]\n\n## Nöronal Yanıt ve Kromatoliz\nAkson hasarı sonrasında merkezi, otonom ve periferik nöronlarda **kromatoliz** adı verilen felaket niteliğinde hücresel ve morfolojik değişiklikler gözlenir. Işık mikroskopisi altında kresil viyole veya toluidin mavisi ile yapılan boyamalarda **Nissl maddesi** kümelerinin dağılımında, organizasyonunda ve yerleşiminde belirgin bozulmalar saptanır. Elektron mikroskobu incelemeleri, Nissl cisimciklerinin dış yüzeyi ribozomlarla kaplı paralel granüllü endoplazmik retikulum sarnıçlarından oluştuğunu ve bu sarnıçların arasında serbest poli-ribozom ile monoribozom rozetlerinin bulunduğunu ortaya koyar. Bu yapıların her biri ribozomal RNA (rRNA) ve protein komplekslerinden meydana gelerek taşıyıcı RNA'lar (tRNA) ile amino asitleri kullanır ve haberci RNA'lardan (mRNA) protein sentezler; dolayısıyla Nissl cisimcikleri bir nöronun protein sentezi makinesinin ana bileşenidir.\n\nElektron mikroskobu analizleri **kromatoliz** sürecinin, granüllü endoplazmik retikulum yığınlarının parçalanarak lökositlerin aksine Nissl cisimcixlerinden yoksun berrak sitoplazma alanları bırakmasıyla gerçekleştiğini gösterir. Bu yapısal çözülme bazı durumlarda poli-ribozomların dağınık bir toz halini alacak şekilde disagregasyonuna veya parça pinç olmasına eşlik edebilir, ayrıca ribozomların granüllü endoplazmik retikulumdan tükenmesi ve monoribozomların degradasyonu da sürece eşlik eder. Aksotomi sonrasında otofajik vakuollerde ribozomlara ve endoplazmik retikulum parçalarına rastlanırken, somanın periferine kalan ribonükleoprotein komplekslerinin dağılması ve çekirdeğin eksantrik bir konuma hareket etmesi de hücresel yanıtın parçasıdır. Tüm bu gözlemler, kromatoliz tablosunun protein sentezi makinesinin kilit bileşenlerinin gözle görülür bir düzensizliği olduğunu kanıtlar. [40]\n\nErken dönem araştırmacılar bu süreci gerileyici bir olay olarak değerlendirse de, başarılı akson rejenerasyonu sırasında kromatolizin tersine çevrilebilir nitelikte olduğu saptanmıştır. Omurilik motor nöronları, periferik olarak yaralanmış dorsal kök ganglion (DRG) nöronları ve post-gangliyonik yaralanmış servikal sempatik ganglion (SCG) nöronları gibi rejenerasyon kapasitesine sahip PNS nöronlarında, ezilme yaralanmalarından sonra toplam RNA veya yeni sentezlenen toplam RNA seviyeleri genellikle artış gösterir. Bu durum, rejenere olan nöronlarda anabolik süreçlerin kromatolizin katabolik süreçlerini bastırdığını kanıtlar; buna karşılık toplam RNA içindeki mRNA oranı rRNA'ya kıyasla çok küçüktür ve bu artışın büyük kısmı yeni ribozom üretimine ayrılır. Bununla birlikte, santral sinir sistemi (SSS) nöronlarında transection (kesi) gibi rejenerasyonu engelleyen durumlar kalıcı kromatolize ve azalmış protein sentezine yol açar. [41]\n\nHücre içi ribonükleaz enzimlerinin aktivitesi çeşitli mekanizmalarla sınırlandırılır ve sağlam beyin dokusu ile yaralanmamış SCG yapılarında net **ribonükleaz** aktivitesi, endojen inhibitörlerin fazlalığı nedeniyle düşük tutulur. Bazı ribonükleazlar fosforilasyon (örneğin PMR1), oligomerizasyon (örneğin IRE1α) veya kalsiyum girişi (örneğin XendoU) yoluyla aktive olurken, salgılanan omurgalı ribonükleaz ailesi memeli **ribonükleaz inhibitörü 1 (RNH1)** tarafından sıkı bir şekilde kontrol edilir. Sitoplazmada ağırlıklı olarak bulunan RNH1, bu RNaz'lara yüksek afiniteyle bağlanarak aktivitelerini baskılar ancak hücresel stres durumlarında oksidatif stres nedeniyle bu sitoplazmik inhibisyon bozulur. Kontrolden çıkan ribonükleazlar poli-ribozomları serbest monoribozomlara, monoribozomları ise ribozom parçalarına dönüştürür; nitekim RNH1 eksikliği poli-ribozom oluşumunu azaltırken aşırı ekspresyonu bu oluşumu teşvik eder. [42]\n\nKromatoliz sürecinde RNA'ları degrade edebilecek olası adaylar arasında, tipik üyesi sığır pankreatik RNaz A olan salgılanan omurgalı ribonükleaz ailesi yer alır. İnsan genomunda bu aileye ait sekiz kanonik ribonükleaz bulunur ve bu moleküller farklı özgüllüklere sahip olarak nöronal yaralanma sonrasında farklı roller üstlenir; örneğin **Ribonükleaz 5** yalnızca tRNA'yı (mRNA veya rRNA'yı değil) keserken, Ribonükleaz 1 ve Ribonükleaz 2 hem mRNA, hem rRNA hem de tRNA'yı hidrolize eder. Yaralanma veya stres koşulları altında bu enzimlerin hücresel dağılımları değişebilir; örneğin Ribonükleaz 5 stres granüllerine taşınıp tRNA'ları parçalayarak protein çevirisini bozar, normalde nükleolusta bulunan **B23/Nükleofosmin** ise kromatolitik nöronların sitoplazmasında daha yüksek düzeylerde belirerek mRNA kaybına katkı sağlar. [43]\n\nMerkezi sinir sistemi nöronlarında omurilik yaralanması sonrasında gözlenen katabolik yanıt, nükleus ve sitoplazmadaki RNA seviyelerinin azalması ile hücre başına protein sentezinin düşmesiyle karakterizedir. SSS nöronlarında görülen bu kalıcı kromatoliz, serbest poli-ribozomların tekli birimlere ayrılmasına ve sarnıç zarlarının degranülasyonuna neden olur. Yaralanmış nöronlar stres koşullarında, etraflarında zar bulundurmayan ve proteinler ile RNA'lardan oluşan **stres granülleri** oluşturabilirler; bu yapılar mRNA'ların bozulduğu veya stres dönemi geçene kadar depolandığı bölgelerdir. Bununla birlikte, tüm nöronlar yaralanma sonrasında dramatik bir kromatoliz yaşamaz; bu durum deneğin yaşına, yaralanmanın türüne (ezilme ile kesi arasındaki fark) ve hasarın hücre gövdesine mesafesine bağlı olarak değişiklik gösterir. [44]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The endoplasmic reticulum (ER) is a part of a transportation system of the eukaryotic cell, and has many other important functions such as protein folding."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "RER is found mainly toward the nucleus of the cell and SER towards the cell membrane or plasma membrane of the cell."
+   },
+   {
+    "n": 3,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The internal section is called the lumen cavity, but is also known as the cisternal space."
+   },
+   {
+    "n": 4,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Because of this, the area between the two membranes of the envelope is also continuous to the cisternal space."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The functions of the endoplasmic reticulum can be summarized as the synthesis and export of proteins and membrane lipids, but varies between ER and cell type and cell function."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The surface of the rough endoplasmic reticulum (often abbreviated RER or rough ER; also called granular endoplasmic reticulum) is studded with protein-manufacturing ribosomes giving it a \"rough\" appearance (hence its nam…"
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "However, the ribosomes are not a stable part of this organelle's structure as they are constantly being bound and released from the membrane."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The first 5–30 amino acids polymerized encode a signal peptide, a molecular message that is recognized and bound by a signal recognition particle (SRP)."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Translation pauses and the ribosome complex binds to the RER translocon where translation continues with the nascent (new) protein forming into the RER lumen and/or membrane."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Proteins that are transported by the endoplasmic reticulum throughout the cell are marked with an address tag called a signal sequence."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The N-terminus (one end) of a polypeptide chain (i.e., a protein) contains a few amino acids that work as an address tag, which are removed when the polypeptide reaches its destination."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "This special complex forms when a free ribosome begins translating the mRNA of a protein destined for the secretory pathway."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Translation pauses and the ribosome complex binds to the RER translocon where translation continues with the nascent (new) protein forming into the RER lumen and/or membrane."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The protein is processed in the ER lumen by an enzyme (a signal peptidase), which removes the signal peptide."
+   },
+   {
+    "n": 15,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The Endoplasmic Reticulum contains a quality control mechanism called chaperones."
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "These special proteins attach themselves to newly synthesized proteins and assist them in folding into their native conformations."
+   },
+   {
+    "n": 17,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Charperones also keep mis-folded proteins in the ER to be broken down."
+   },
+   {
+    "n": 18,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "These incorrectly folded proteins are degraded through the process of ER Associated Degradation (ERAD)."
+   },
+   {
+    "n": 19,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Yorumlandı",
+    "alinti": "The ER is also used as a checkpoint before the proteins are secreted, checking the protein quality and accuracy in terms of folding and modification before the protein is allowed to exit the cell."
+   },
+   {
+    "n": 20,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "These Chaperones can be affected by genetic diseases such as Cystic fibrosis."
+   },
+   {
+    "n": 21,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Cystic fibrosis is a genetic disease that causes the buildup of chaperones and their incorrectly folded proteins in the ER."
+   },
+   {
+    "n": 22,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "This disease leads to mucus clogging the lungs and digestive track, which can lead to early death."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Initial glycosylation as assembly continues. This is N-linked (O-linking occurs in the Golgi)."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "If the protein is properly folded, oligosaccharyltransferase recognizes the AA sequence NXS or NXT (with the S/T residue phosphorylated) and adds a 14-sugar backbone (2-N-acetylglucosamine, 9-branching mannose, and 3-glu…"
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "If the protein is properly folded, oligosaccharyltransferase recognizes the AA sequence NXS or NXT (with the S/T residue phosphorylated) and adds a 14-sugar backbone (2-N-acetylglucosamine, 9-branching mannose, and 3-glu…"
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The protein is processed in the ER lumen by an enzyme (a signal peptidase), which removes the signal peptide."
+   },
+   {
+    "n": 27,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "On the surface of the vesicles, there are coating proteins called COPI and COPII."
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "COPII targets vesicles to the Golgi apparatus and COPI marks them to be brought back to the rough endoplasmic reticulum."
+   },
+   {
+    "n": 29,
+    "ad": "Wikipedia: Rough Endoplasmic Reticulum",
+    "u": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Integral membrane proteins that stay embedded in the membrane as vesicles exit and bind to new membranes. Rab proteins are key in targeting the membrane; SNAP and SNARE proteins are key in the fusion event."
+   },
+   {
+    "n": 30,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Under stress conditions, the normal function of the ER is impaired, causing the alteration of protein homeostasis and the corresponding accumulation of misfolded proteins in the ER lumen."
+   },
+   {
+    "n": 31,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "IF this does not work and the ER does not return to homeostasis, then cell death is normally activated."
+   },
+   {
+    "n": 32,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The First Step of the process attempts to decrease the amount of unfolded proteins on the ER."
+   },
+   {
+    "n": 33,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The Second Step consists of a focus on the increase in quality of proteins being produced and restoring homeostasis to the ER."
+   },
+   {
+    "n": 34,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The Third Step begins to transition the cell to a state where apoptosis is more likely."
+   },
+   {
+    "n": 35,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The Fourth Step is the apoptosis of the cell."
+   },
+   {
+    "n": 36,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "The aglomeration of misfolded and/or unfolded proteins, detonates a dynamic response process called 'unfolded protein response' (UPR), which is the combination of several intracellular signaling pathways that have as a m…"
+   },
+   {
+    "n": 37,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Inositol-requiring enzyme 1α (IRE1α): It's a type I transmembrane protein with an N-terminal luminal region, a cytosolic kinase and RNase domains."
+   },
+   {
+    "n": 38,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Protein kinase RNA-activated (PKR)-like ER kinase (PERK): It's a type I transmembrane protein that contains both a cytosolic kinase domain and an N-terminal luminal stress sensing domain."
+   },
+   {
+    "n": 39,
+    "ad": "Vikikitap (İngilizce): Rough Endoplasmic Reticulum",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+    "tur": "Kullanıldı",
+    "alinti": "Activating transcription factor 6 (ATF6): It's is a type II transmembrane protein, which under basal conditions associates with BiP."
+   },
+   {
+    "n": 40,
+    "ad": "Chromatolysis: Do injured axons regenerate poorly when ribonucleases attack rough endoplasmic reticulum, ribosomes and RNA?",
+    "u": "https://europepmc.org/article/PMC/PMC6334169",
+    "tur": "Kullanıldı",
+    "alinti": "EM shows that chromatolysis is the fragmentation of stacks of rough endoplasmic reticulum leaving clear areas of cytoplasm lacking Nissl bodies; in some cases (see below) this can be accompanied by the disaggregation and…"
+   },
+   {
+    "n": 41,
+    "ad": "Chromatolysis: Do injured axons regenerate poorly when ribonucleases attack rough endoplasmic reticulum, ribosomes and RNA?",
+    "u": "https://europepmc.org/article/PMC/PMC6334169",
+    "tur": "Kullanıldı",
+    "alinti": "Although early investigators regarded chromatolysis as a regressive event, others noted the reversible nature of chromatolysis during successful axon regeneration (Gersh and Bodian, 1943)."
+   },
+   {
+    "n": 42,
+    "ad": "Chromatolysis: Do injured axons regenerate poorly when ribonucleases attack rough endoplasmic reticulum, ribosomes and RNA?",
+    "u": "https://europepmc.org/article/PMC/PMC6334169",
+    "tur": "Kullanıldı",
+    "alinti": "A variety of mechanisms constrain the activity of ribonucleases."
+   },
+   {
+    "n": 43,
+    "ad": "Chromatolysis: Do injured axons regenerate poorly when ribonucleases attack rough endoplasmic reticulum, ribosomes and RNA?",
+    "u": "https://europepmc.org/article/PMC/PMC6334169",
+    "tur": "Kullanıldı",
+    "alinti": "A variety of ribonucleases might degrade RNAs during chromatolysis such as those in the secreted, vertebrate ribonuclease family (Ivanov and Anderson, 2011; Nicholson, 2011) whose canonical member is bovine pancreatic RN…"
+   },
+   {
+    "n": 44,
+    "ad": "Chromatolysis: Do injured axons regenerate poorly when ribonucleases attack rough endoplasmic reticulum, ribosomes and RNA?",
+    "u": "https://europepmc.org/article/PMC/PMC6334169",
+    "tur": "Kullanıldı",
+    "alinti": "Data published in the later 1970s and 1980s proved that chromatolysis in (non‐regenerative) CNS neurons involves a reduction in protein synthesis with disassembly and dispersal of the RER (Torvik and Heding, 1969; Barron…"
+   }
   ],
   "kaynak": [
-   "https://tr.wikipedia.org/wiki/Endoplazmik_retikulum",
    "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
-   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum"
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Endoplasmic_Reticulum",
+   "https://europepmc.org/article/PMC/PMC6334169"
   ],
-  "yontem": "otomatik, onaylanmadı",
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
   "tarih": "2026-12-31"
  },
  "Canlılar Atlası": {
