@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 22:11:36 · güncellendi: core/muze.html · Anlatım metinleri onaysız gösteriliyor; dipnot, kaynakça, rahat paragraf düzeni ve inceleme notu eklendi (denenmedi).
 - 31.12.2026 20:30:59 · güncellendi: core/core.html · Anlatım motoru öğretici yazıyor ve GitHub robotuyla site kapalıyken de çalışıyor (denenmedi).
 - 31.12.2026 19:56:09 · güncellendi: core/core.html · Anlatım motoru ders kitabı gibi öğreterek ve bölümleri tek tek yazıyor (denenmedi).
 - 31.12.2026 18:34:10 · güncellendi: core/core.html · Anlatım motoru önce bölüm planı çıkarıp bölümleri ayrıntılı yazıyor; Groq denetiminde dayanak kesilmiyor (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 15:12:09 · güncellendi: core/core.html · Yapay zekâ destekli görsel arama, çerçeve kuralları ve çerçeveye özel ret eklendi (telefonda denenmedi).
 - 30.12.2026 04:33:49 · güncellendi: core/core.html · Yapay zekâ destekli görsel arama, çerçeve kuralları ve çerçeveye özel ret eklendi (telefonda denenmedi).
 - 30.12.2026 04:08:26 · güncellendi: core/core.html · Grup (üst) başlıklarına türüne uygun görsel çerçeveleri tanımlandı (telefonda denenmedi).
-- 30.12.2026 03:45:27 · güncellendi: core/muze.html · Grup başlıkları orta panelde açılıyor; alt başlıklar ve türüne uygun görsel çerçeveleri görünüyor (telefonda ve tablette denenmedi).
