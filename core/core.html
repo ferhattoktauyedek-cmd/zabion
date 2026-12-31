@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Müzede tıklanan başlığın görselleri kendiliğinden bulunup kaydediliyor; yerleşenlerde Canlılar Atlası ayrı bölüm oldu (telefonda denenmedi).
+zb-degisiklik: GitHub’da site kapalıyken de görsel toplayan robot eklendi (Başlat ve Durdur düğmeli; denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -9,7 +9,63 @@ button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:bo
 .k{background:#0d201f;border:1px solid #1d3b38;border-radius:12px;padding:12px;margin:10px 0}.s{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.m{color:#a9c3bd;font-size:14px}summary{cursor:pointer;display:flex;align-items:center;font-weight:600}
 .r{width:100%;justify-content:space-between;text-align:left;margin:4px 0}img{max-width:100%;border-radius:8px}#ag details[open]:has(>details[open])>summary button{display:none}h1{font-size:24px;margin:4px 0}#ag details:has(>details[open])>.ts{display:none}
 [hidden]{display:none!important}
-</style></head><body><main id="m"></main><script>
+</style></head><body><main id="m"></main><script type="text/plain" id="robot-js">
+// Görsel robotu: Core'un kendi arama ve kayıt kodunu GitHub'da çalıştırır
+const {chromium}=require('playwright');
+const [sahip,depo]=process.env.GITHUB_REPOSITORY.split('/');
+(async()=>{
+ const b=await chromium.launch(),p=await b.newPage();
+ await p.addInitScript(t=>{localStorage.setItem('ght',t);window.zbMuzede=true},process.env.GITHUB_TOKEN);
+ await p.goto(`https://${sahip}.github.io/${depo}/core/core.html`);
+ const bas=await p.evaluate(async()=>{
+  await motorGorsel();
+  if(!(await rOku('ayar/robot.json',{})).v.calis)return null;
+  koy('core-red',(await rOku('ayar/red.json',[])).v);
+  await liste();
+  const A=agacKur(),kok=A.find(n=>n.id==='Canlılar Atlası'||n.ad==='Canlılar Atlası');
+  window.R={L:duz(A).filter(n=>n.tur),atlas:new Set(kok?duz([kok]):[]),var_:new Set(dosya.map(f=>f.name.replace(/\.(jpg|png|webp)$/,''))),hata:[]};
+  return{n:R.L.length,i:(await rOku('ayar/robot-durum.json',{i:0})).v.i||0}});
+ if(!bas||!bas.n){console.log('Robot durdurulmuş ya da başlık yok.');return b.close()}
+ const son=Date.now()+40*60000;let i=bas.i%bas.n,bakilan=0;
+ while(Date.now()<son&&bakilan<bas.n){
+  const r=await p.evaluate(async i=>{
+   const n=R.L[i];
+   try{await zbMuze(n,R.atlas.has(n)?'atlas':undefined,k=>R.var_.has(k),()=>true,m=>R.hata.push(m));await zbBekle()}catch(h){R.hata.push(h.message)}
+   return{yeni:Object.keys(al('core-oto',{})).length,hata:R.hata.length,ad:n.ad}},i);
+  console.log(i+1+'/'+bas.n,r.ad,'yerleşen',r.yeni,'hata',r.hata);
+  i=(i+1)%bas.n;bakilan++;
+  if(r.yeni>=80||r.hata>=10)break;
+  if(bakilan%10===0&&!await p.evaluate(async()=>(await rOku('ayar/robot.json',{})).v.calis))break;
+ }
+ await p.evaluate(async i=>{
+  console.log(R.hata.join('\n'));
+  const o=await rOku('ayar/robot-oto.json',{});await rYaz('ayar/robot-oto.json',{...o.v,...al('core-oto',{})},o.sha);
+  const d=await rOku('ayar/robot-durum.json',{});await rYaz('ayar/robot-durum.json',{i,son:new Date().toISOString(),hata:R.hata.slice(-5)},d.sha)},i);
+ await b.close();
+})().catch(h=>{console.error(h);process.exit(1)});
+</script><script type="text/plain" id="robot-yml">
+name: Gorsel robotu
+on:
+  schedule: [{cron: '17 * * * *'}]
+  push: {paths: ['ayar/robot.json']}
+  workflow_dispatch:
+permissions: {contents: write, pages: write}
+concurrency: {group: gorsel-robot}
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm i --no-save playwright@1.55.0 && npx playwright install --with-deps chromium
+      - run: node motor/gorsel-robot.js
+        env: {GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}'}
+      - name: Siteyi yenile
+        run: |
+          curl -sf -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" https://api.github.com/repos/${{ github.repository }}/pages/builds
+</script><script>
 const DT=[["Hayvan dokuları","animal tissue histology",0],["Epitel doku","epithelium histology",1],["Örtü epiteli","covering epithelium histology",2],["Tek katlı yassı epitel","simple squamous epithelium",3],["Tek katlı kübik epitel","simple cuboidal epithelium",3],["Tek katlı prizmatik epitel","simple columnar epithelium",3],["Yalancı çok katlı silli prizmatik epitel","pseudostratified ciliated epithelium",3],["Çok katlı yassı keratinize epitel","keratinized stratified squamous epithelium",3],["Çok katlı yassı keratinize olmayan epitel","nonkeratinized stratified squamous epithelium",3],["Çok katlı kübik epitel","stratified cuboidal epithelium",3],["Çok katlı prizmatik epitel","stratified columnar epithelium",3],["Değişici epitel (Ürotelyum)","urothelium histology",3],["Salgı epiteli","gland histology",2],["Ekzokrin bezler","exocrine gland histology",3],["Endokrin bezler","endocrine gland histology",3],["Karma bezler","pancreas histology",3],["Tek hücreli bezler","goblet cell histology",3],["Çok hücreli bezler","multicellular gland histology",3],["Merokrin salgı","merocrine secretion",3],["Apokrin salgı","apocrine gland histology",3],["Holokrin salgı","sebaceous gland histology",3],["Duyu epiteli","sensory epithelium histology",2],["Bağ ve destek dokusu","connective tissue histology",1],["Gevşek bağ dokusu","loose connective tissue",2],["Sıkı bağ dokusu","dense connective tissue",2],["Yağ dokusu","adipose tissue histology",2],["Retiküler doku","reticular tissue histology",2],["Kıkırdak dokusu","cartilage histology",2],["Hiyalin kıkırdak","hyaline cartilage histology",3],["Elastik kıkırdak","elastic cartilage histology",3],["Fibröz kıkırdak","fibrocartilage histology",3],["Kemik dokusu","compact bone histology osteon",2],["Kan","blood smear",2],["Lenf","lymphatic vessel histology",2],["Kas dokusu","muscle tissue histology",1],["İskelet kası","skeletal muscle histology",2],["Kalp kası (Miyokard)","cardiac muscle histology",2],["Düz kas","smooth muscle histology",2],["Sinir dokusu","nervous tissue histology",1],["Nöronlar","neuron histology",2],["Nöroglia hücreleri","neuroglia histology",2],["Miyelinli ve miyelinsiz sinir lifleri","myelinated nerve fiber histology",2],["Sinapslar","synapse electron micrograph",2],["Bitki dokuları","plant tissue microscopy",0],["Meristem doku","meristem microscopy",1],["Apikal meristem","apical meristem",2],["İnterkalar meristem","intercalary meristem",2],["Lateral meristem","vascular cambium",2],["Primer meristem","primary meristem",2],["Sekonder meristem","cork cambium",2],["Temel doku","ground tissue plant",1],["Parankima","parenchyma plant",2],["Özümleme parankiması","palisade mesophyll",3],["Depo parankiması","storage parenchyma starch",3],["Havalandırma parankiması","aerenchyma",3],["İletim parankiması","bundle sheath parenchyma",3],["Kollenkima","collenchyma",2],["Sklerenkima","sclerenchyma",2],["Örtü doku","plant epidermis microscopy",1],["Epidermis","leaf epidermis",2],["Peridermis","periderm cork",2],["Stoma","stomata microscopy",2],["Tüyler ve emergensler","trichome microscopy",2],["İletim doku","vascular bundle",1],["Ksilem","xylem microscopy",2],["Trake","xylem vessel elements",3],["Trakeit","tracheids",3],["Ksilem parankiması","xylem parenchyma",3],["Ksilem lifleri","xylem fibres",3],["Floem","phloem microscopy",2],["Kalburlu borular","sieve tube plate",3],["Kalburlu hücreler","sieve cells phloem",3],["Arkadaş hücreleri","companion cell phloem",3],["Floem parankiması","phloem parenchyma",3],["Floem lifleri","phloem fibres",3],["Salgı doku","plant secretory tissue",1],["Salgı hücreleri","secretory cells plant",2],["Salgı kanalları","resin duct pine",2],["Salgı boşlukları","citrus oil gland",2],["Süt boruları","laticifer",2]];
 const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const al=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(x){return d}},koy=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
@@ -237,7 +293,7 @@ async function motorGorsel(){const muzede=window.zbMuzede;if(!muzede&&!token())r
      if(i&&/^(cc0|cc[ -]by|public domain|pd)/i.test(l)&&!/\b(nc|nd)\b/i.test(l)&&!kullanilan.has(i.descriptionurl)&&!red.includes(i.descriptionurl)&&!red.includes(y.k+'|'+i.descriptionurl))return{u:i.thumburl||i.url,s:i.descriptionurl,l,a:duz_yazi(m.Artist?.value||'Bilinmiyor')}}}
    return null};
      /* MÜZE: tıklanan başlığın boş çerçeveleri bulunur, gösterilir; anahtar bu cihazdaysa bir kez kaydedilir ve "onaylanmadı" listesine girer */
-   if(muzede){const bulunan=new Map();let kuyruk=Promise.resolve();
+   if(muzede){const bulunan=new Map();let kuyruk=Promise.resolve();window.zbBekle=()=>kuyruk;
     const ara_=async y=>{const red=al('core-red',[]),uygun_=a=>a&&!red.includes(a.s)&&!red.includes(y.k+'|'+a.s);
      let x=y.tur==='Kapak'?await madde(y):await maddeIci(y,red);if(!uygun_(x))x=null;
      if(!x&&y.tur!=='Kapak')x=(await ara(y,'')).find(a=>/inaturalist\.org|gbif\.org|rcsb\.org|reactome\.org/i.test(a.s)&&uygun_(a));
@@ -866,5 +922,21 @@ function duzenle(ad,tur,sis=false){const id=ad?slug(tur+' '+ad):'_'+tur,L=sekmel
  if(sis)$('#sis').ontoggle=()=>{sisAcik=$('#sis').open};
  $('#ekle').onclick=()=>{const n=$('#yeni').value.trim(),q=$('#ara').value.trim();if(!n)return;if(L.some(x=>slug(x.ad)===slug(n))){$('#durum').textContent='Bu sekme zaten var.';return}if(!q){$('#durum').textContent='Arama sözünü de yaz.';return}L.push({ad:n,acik:true,ara:q});kaydet()}}
 
+/* GÖRSEL ROBOTU: GitHub Actions, site kapalıyken de çalışır */
+async function rOku(yol,yedek){const r=await gh(yol);if(r.status===404)return{v:yedek};if(!r.ok)throw Error(yol+' okunamadı ('+r.status+')');const j=await r.json();return{sha:j.sha,v:JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))))}}
+const rYaz=async(yol,v,sha)=>put(yol,await b64(new Blob([JSON.stringify(v)])),sha);
+async function rDosya(yol,metin){const r=await gh(yol);await put(yol,await b64(new Blob([metin])),r.ok?(await r.json()).sha:undefined)}
+/* robotun yerleştirdikleri onay listesine alınır, reddedilenler robota bildirilir */
+async function rEsitle(){const o=(await rOku('ayar/robot-oto.json',{})).v,alinan=new Set(al('core-robot-alinan',[])),oto=al('core-oto',{});
+ for(const[k,d]of Object.entries(o)){const im=k+'|'+d.x.s;if(!alinan.has(im)){oto[k]=d;alinan.add(im)}}koy('core-oto',oto);koy('core-robot-alinan',[...alinan]);
+ const u=await rOku('ayar/red.json',[]),red=[...new Set([...u.v,...al('core-red',[])])];koy('core-red',red);if(red.length>u.v.length)await rYaz('ayar/red.json',red,u.sha)}
+async function rAyar(calis){const d=$('#rd');try{d.textContent='Yapılıyor…';
+ if(calis){await rDosya('motor/gorsel-robot.js',$('#robot-js').textContent.trim()+'\n');await rDosya('.github/workflows/gorsel-robot.yml',$('#robot-yml').textContent.trim()+'\n')}
+ const a=await rOku('ayar/robot.json',{});await rYaz('ayar/robot.json',{calis,zaman:Date.now()},a.sha);
+ d.textContent=calis?'Başlatıldı. İlk görseller birkaç dakika içinde gelmeye başlar.':'Durduruldu.'}catch(h){d.textContent=h.message+(calis?' · Anahtarda Contents ve Workflows yazma izni olmalı.':'')}}
+const evEski=ev;ev=function(){evEski();if(window.zbMuzede||!token())return;
+ $('#m').insertAdjacentHTML('beforeend','<div class="k"><b>Görsel robotu</b><div class="s"><button class="ana" id="rb">Başlat</button><button class="dur" id="rdur">Durdur</button></div><div class="m" id="rd">Okunuyor…</div></div>');
+ $('#rb').onclick=()=>rAyar(true);$('#rdur').onclick=()=>rAyar(false);
+ (async()=>{try{await rEsitle();const a=(await rOku('ayar/robot.json',{})).v,d=(await rOku('ayar/robot-durum.json',{})).v;if($('#rd'))$('#rd').textContent=(a.calis?'Açık':'Kapalı')+(d.son?' · son tur: '+new Date(d.son).toLocaleString('tr'):'')}catch(h){if($('#rd'))$('#rd').textContent=h.message}})()};
 ev();
 </script></body></html>
