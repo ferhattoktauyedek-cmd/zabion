@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Anatomi ve Kesit çerçevelerine puanlama eklendi; yerleşenler listesinde şema, anatomi ve kesit görsellerine beyaz zemin verildi (telefonda denenmedi).
+zb-degisiklik: Müzede tıklanan başlığın görselleri kendiliğinden bulunup kaydediliyor; yerleşenlerde Canlılar Atlası ayrı bölüm oldu (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -141,8 +141,8 @@ const MOTOR={
 const hakkinda=ad=>{const [s,g,n,,d]=MOTOR[ad];return`<details class="k"><summary>Motor hakkında</summary><p><b>Görevi:</b> ${g}</p><p><b>Nasıl çalışır:</b> ${n}</p><p><b>Sorumlu:</b> ${s}</p><p><b>Durum:</b> ${d}</p></details>`};
 const yzKart=ad=>`<div class="k"><b>Yapay zekâ bağlantısı</b><div class="m">${ad!=='Görsel motoru'?MOTOR[ad][3]:gmn()?'Gemini anahtarı bu cihazda kayıtlı. Adaylara bakar ve gerekirse arama sözü önerir.':'Bu cihazda Gemini anahtarı yok. Kurallarla ve açık kaynak aramasıyla çalışır.'}</div></div>`;
 function motorAc(ad){if(ad==='Görsel motoru')return motorGorsel();bas(ev,`<h1>${ad}</h1>${yzKart(ad)}${hakkinda(ad)}`)}
-async function motorGorsel(){if(!token())return gorsel();donus=motorGorsel;
- bas(ev,'<p>Okunuyor…</p>');try{await liste();await haritaOku();await ayarOku()}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return}
+async function motorGorsel(){const muzede=window.zbMuzede;if(!muzede&&!token())return gorsel();donus=motorGorsel;
+ bas(ev,'<p>Okunuyor…</p>');try{if(!muzede){await liste();await haritaOku();await ayarOku()}}catch(h){bas(ev,`<p>${e(h.message)}</p>`);return}
  bas(ev,`<h1>Görsel motoru</h1>${yzKart('Görsel motoru')}<select id="mb" aria-label="Bölüm" style="width:100%;min-height:44px;background:#0d201f;color:#eafff7;border:1px solid #2b5c55;border-radius:10px;font:inherit;margin-bottom:8px"><option value="">Bütün bölümler</option>${agacKur().map(n=>`<option value="${e(n.id)}">${e(gorunen(n))}</option>`).join('')}</select><div id="sayac" class="m" role="status"></div><div class="s"><button class="ana" id="moto">20 boş çerçeveye aday bul</button><button class="dur" id="mdur">Durdur</button><button id="mbek"></button></div><div id="mdurum" class="m" role="status"></div><div id="mkutu"></div><input id="mq" type="search" placeholder="Konu yaz" aria-label="Konu"><div class="s"><button class="ana" id="mara">Ara</button><button id="meks">Eksikleri listele</button></div><div id="msay" class="m" role="status"></div><div id="ml"></div><div class="s"><button id="mdaha" hidden>Daha fazla göster</button></div>${hakkinda('Görsel motoru')}`);
  const dolu=y=>y.yol?!!harita[y.yol]:eski(y.k).some(f=>!f.name.endsWith('.txt'));
  const cerceveler=n=>{const hazir=[...YER,...EK].filter(h=>h.ad===n.ad);return sekmeler(n.ad,n.tur).filter(x=>x.acik&&x.ad!=='Çizim').map(x=>[x.ad,hazir.find(h=>h.tur===x.ad||h.tur==='Mikroskop'&&x.ad==='Elektron mikroskobu'&&!sekmeler(n.ad,n.tur).some(z=>z.acik&&z.ad==='Mikroskop'))||yuva(n.ad,n.tur,x.ad)])};
@@ -182,8 +182,9 @@ async function motorGorsel(){if(!token())return gorsel();donus=motorGorsel;
   const yenile=()=>{const K=$('#mkutu');if(!K||!acik)return;const O=oto(),sira=new Map(hepsi().map((y,i)=>[y.k,i]));
    K.querySelectorAll('[data-k]').forEach(d=>{if(!O[d.dataset.k])d.remove()});
    for(const[k,{y,x}]of Object.entries(O)){if(K.querySelector(`[data-k="${CSS.escape(k)}"]`))continue;
-    let g=K.querySelector(`details[data-t="${CSS.escape(y.tur)}"]`);
-    if(!g){g=document.createElement('details');g.open=true;g.className='k';g.dataset.t=y.tur;g.innerHTML='<summary></summary><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin-top:8px"></div>';K.append(g)}
+         let P=K;if(y.atlas||y.canli){P=K.querySelector(':scope>details[data-atlas]');if(!P){P=document.createElement('details');P.open=true;P.className='k';P.dataset.atlas='1';P.innerHTML='<summary></summary>';K.prepend(P)}}
+     let g=P.querySelector(`:scope>details[data-t="${CSS.escape(y.tur)}"]`);
+    if(!g){g=document.createElement('details');g.open=true;g.className='k';g.dataset.t=y.tur;g.innerHTML='<summary></summary><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin-top:8px"></div>';P.append(g)}
     const d=document.createElement('div');d.dataset.k=k;d.dataset.s=sira.get(k)??1e9;d.style.cssText='display:flex;flex-direction:column;gap:6px;min-width:0';
     d.innerHTML=`<b>${e(y.ad)}</b><img src="${e(x.k||x.u)}" alt="${e(y.ad)}" loading="lazy" style="height:110px;width:100%;object-fit:contain${/^(Şema|Anatomi|Kesit)$/.test(y.tur)?';background:#fff;border-radius:8px':''}"><a class="m" href="${e(x.s)}" target="_blank" rel="noopener">Kaynağı aç</a><button class="ana">Onayla</button><button>Kaldır</button><div class="m" role="status"></div>`;
     const[a,b]=d.querySelectorAll('button'),m=d.querySelector('[role]'),bitti=()=>{const o=oto();delete o[k];otoKoy(o);say2();turCiz()},
@@ -191,7 +192,8 @@ async function motorGorsel(){if(!token())return gorsel();donus=motorGorsel;
     a.onclick=is(async()=>{const p='gorseller/'+k+'.txt',t=await gh(p);if(!t.ok)throw Error('Kayıt okunamadı ('+t.status+')');await put(p,await b64(new Blob([yazi(x)])),(await t.json()).sha)});
     b.onclick=is(async()=>{await kaldir(k);koy('core-red',[...al('core-red',[]),k+'|'+x.s])});
     const G=g.lastElementChild;G.insertBefore(d,[...G.children].find(c=>+c.dataset.s>+d.dataset.s)||null)}
-   K.querySelectorAll('details[data-t]').forEach(g=>{const n=g.querySelectorAll('[data-k]').length;if(!n)g.remove();else g.firstElementChild.textContent=g.dataset.t+' ('+n+')'})};
+   K.querySelectorAll('details[data-t]').forEach(g=>{const n=g.querySelectorAll('[data-k]').length;if(!n)g.remove();else g.firstElementChild.textContent=g.dataset.t+' ('+n+')'});
+    K.querySelectorAll('details[data-atlas]').forEach(P=>{const n=P.querySelectorAll('[data-k]').length;if(!n)P.remove();else P.firstElementChild.textContent='Canlılar Atlası otomatik yerleşenler ('+n+')'})};
   const say2=()=>{ol.textContent=ol2.textContent='Otomatik yerleşenler ('+Object.keys(oto()).length+')';say();yenile()};say2();
   ol.onclick=ol2.onclick=()=>{acik=!acik;const K=$('#mkutu');K.innerHTML='';if(acik){yenile();if(!K.children.length)K.innerHTML='<p class="m">Henüz yerleşen görsel yok.</p>';K.scrollIntoView({behavior:'smooth'})}};
   const goster_=p=>{sec.hidden=false;PS.hidden=p!==PS;PY.hidden=p!==PY;sb.className=p===PS?'ana':'';yb.className=p===PY?'ana':''};
@@ -234,7 +236,20 @@ async function motorGorsel(){if(!token())return gorsel();donus=motorGorsel;
      const i=(await api('commons.wikimedia.org',{titles:'File:'+f,prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:1280}))?.imageinfo?.[0],m=i?.extmetadata||{},l=m.LicenseShortName?.value||'';
      if(i&&/^(cc0|cc[ -]by|public domain|pd)/i.test(l)&&!/\b(nc|nd)\b/i.test(l)&&!kullanilan.has(i.descriptionurl)&&!red.includes(i.descriptionurl)&&!red.includes(y.k+'|'+i.descriptionurl))return{u:i.thumburl||i.url,s:i.descriptionurl,l,a:duz_yazi(m.Artist?.value||'Bilinmiyor')}}}
    return null};
-  wd.onclick=async()=>{const yaz_=t=>{const d=$('#mdurum');if(d)d.textContent=t};if(!secili_.size){yaz_('Önce en az bir tür seç.');return}
+     /* MÜZE: tıklanan başlığın boş çerçeveleri bulunur, gösterilir; anahtar bu cihazdaysa bir kez kaydedilir ve "onaylanmadı" listesine girer */
+   if(muzede){const bulunan=new Map();let kuyruk=Promise.resolve();
+    const ara_=async y=>{const red=al('core-red',[]),uygun_=a=>a&&!red.includes(a.s)&&!red.includes(y.k+'|'+a.s);
+     let x=y.tur==='Kapak'?await madde(y):await maddeIci(y,red);if(!uygun_(x))x=null;
+     if(!x&&y.tur!=='Kapak')x=(await ara(y,'')).find(a=>/inaturalist\.org|gbif\.org|rcsb\.org|reactome\.org/i.test(a.s)&&uygun_(a));
+     return x||null};
+    const kaydet=async(y,x,hata)=>{try{await liste();if(dolu(y))return;const g=await fetch(x.u);if(!g.ok)return;const b=await g.blob();if(!/jpeg|png|webp/.test(b.type))return;
+     await yaz(y,b,yazi(x)+not_);const o=oto();o[y.k]={y,x};otoKoy(o)}catch(h){bulunan.delete(y.k);hata('Görsel gösterildi ama kaydedilemedi: '+h.message)}};
+    window.zbMuze=async(n,atlas,varMi,goster,hata)=>{turler.set(n.ad,n.tur);
+     for(const[t,y]of cerceveler(n)){if(y.yol||varMi(y.k))continue;if(atlas)y.atlas=true;
+      try{if(!bulunan.has(y.k))bulunan.set(y.k,ara_(y).then(x=>{if(x&&token())kuyruk=kuyruk.then(()=>kaydet(y,x,hata));return x}));
+       const x=await bulunan.get(y.k);if(x&&!goster(t,y,x))return}catch(h){bulunan.delete(y.k)}}};
+    return}
+   wd.onclick=async()=>{const yaz_=t=>{const d=$('#mdurum');if(d)d.textContent=t};if(!secili_.size){yaz_('Önce en az bir tür seç.');return}
    mesgul(true);durdu=false;koy('core-otoacik',[]);const atla=new Set(al('core-wikiatla',[])),red=al('core-red',[]);let n=0,ust=0;
    try{await navigator.wakeLock.request('screen')}catch(h){}
    if(!acik)ol.onclick();
