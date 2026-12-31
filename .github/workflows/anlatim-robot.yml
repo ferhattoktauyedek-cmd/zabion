@@ -3,12 +3,12 @@ on:
   schedule: [{cron: '43 * * * *'}]
   push: {paths: ['ayar/anlatim-robot.json']}
   workflow_dispatch:
-permissions: {contents: write, pages: write}
+permissions: {contents: write, pages: write, actions: write}
 concurrency: {group: anlatim-robot}
 jobs:
   yaz:
     runs-on: ubuntu-24.04
-    timeout-minutes: 65
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -19,7 +19,3 @@ jobs:
           GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}'
           GEMINI_KEY: '${{ secrets.GEMINI_KEY }}'
           GROQ_KEY: '${{ secrets.GROQ_KEY }}'
-      - name: Siteyi yenile
-        if: always()
-        run: |
-          curl -sf -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" https://api.github.com/repos/${{ github.repository }}/pages/builds
