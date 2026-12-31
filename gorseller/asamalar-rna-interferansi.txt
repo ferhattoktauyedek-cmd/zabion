@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-8953854
+Lisans: CC BY 4.0
+Üreten: Reactome: Metabolism of RNA
+Durum: otomatik yerleştirildi, henüz onaylanmadı
