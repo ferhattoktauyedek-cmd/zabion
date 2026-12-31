@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 01.01.2027 00:22:31 · güncellendi: planlayici/komut.js · İnternetsiz komutlar: taşıma, tatil, haftalık, yarım, soru
 - 01.01.2027 00:22:24 · güncellendi: planlayici/harita.js · Harita, rota, canlı koşu takibi
 - 01.01.2027 00:22:17 · güncellendi: planlayici/arayuz.js · Tek giriş kutusu, sade ekran, görsel rutin ayarı
 - 01.01.2027 00:22:10 · eklendi: planlayici/anlama.js · İnternetsiz anlama ve kalemle düzenleme
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 31.12.2026 13:26:42 · güncellendi: core/core.html · Müzede tıklanan başlığın görselleri kendiliğinden bulunup kaydediliyor; yerleşenlerde Canlılar Atlası ayrı bölüm oldu (telefonda denenmedi).
 - 31.12.2026 13:25:34 · güncellendi: core/muze.html · Tıklanan başlığın boş görselleri kendiliğinden bulunup gösteriliyor ve sahibin cihazında kaydediliyor (telefonda denenmedi).
 - 31.12.2026 12:27:15 · güncellendi: index.html · 31.12.2026: Görsel çerçeveleri nasıl çalışır (Sistem otomasyonu, yapay zekâ yok). KAPAK: Wikipedia maddesinin editörlerce seçilmiş ana görselini alır (önce İngilizce, sonra Türkçe; yalnız serbest lisanslı). ŞEMA, ANATOMİ, KESİT: maddenin sayfasındaki görselleri alt yazı, dosya adı, konu adı ve yerine göre puanlar, en yüksek puanlıyı alır. DİĞER ÇERÇEVELER: maddedeki dosyalardan adı kurala uyan ilk uygun görseli alır. Kapak dışındakiler maddede bulamazsa iNaturalist, GBIF, RCSB PDB ve Reactome'a bakar; orada da yoksa boş kalır. Şema puanlaması kullanıcı tarafından telefonda denendi ve iyi sonuç verdi; Anatomi ve Kesit henüz denenmedi. Genel başlıkların görselini kullanıcı sonra elle seçecek.
-- 31.12.2026 12:26:58 · güncellendi: core/core.html · Anatomi ve Kesit çerçevelerine puanlama eklendi; yerleşenler listesinde şema, anatomi ve kesit görsellerine beyaz zemin verildi (telefonda denenmedi).
