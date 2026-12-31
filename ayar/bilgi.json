@@ -1325,5 +1325,191 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "Canlılar AtlasıCanlılığın özellikleri": {
+  "baslik": "Canlılığın özellikleri",
+  "metin": "## Canlılığın Temel İlkesi ve Metabolizma\nCanlılık, en temel düzeyde, çevresiyle sürekli madde ve enerji alışverişi yaparak karmaşık yapısını ve düzenini koruma yeteneği olarak tanımlanır. Bu durum, tüm canlı sistemlerin fizik kurallarına, özellikle de enerji dönüşümlerini inceleyen termodinamik yasalarına uymak zorunda olduğu gerçeğinden kaynaklanır. Termodinamiğin ikinci yasası, yalıtılmış herhangi bir sistemde düzensizliğin, yani **entropi** kavramının asla azalamayacağını belirtir. Canlı organizmaların barındırdığı muazzam biyolojik karmaşıklık ilk bakışta bu yasaya zıt gibi görünse de, tüm canlılar çevreleriyle madde ve enerji alışverişi yapan açık sistemler oldukları için bu çelişki ortadan kalkar. Canlı sistemler denge durumunda bulunmaz; bunun yerine, çevrelerinin entropisinde çok daha büyük bir artışa neden olarak yüksek karmaşıklık durumlarını koruyan **dissipatif sistemler** olarak varlıklarını sürdürürler. [1]\n\n\nBu termodinamik zorunluluğu yerine getirmek için hücreler, kimyasal tepkimeler ağını son derece hassas bir şekilde yönetir. Canlı organizmalarda yaşamı düzenleyen kimyasal tepkimeler kümesine **metabolizma** denir. Metabolik reaksiyonlar, maddelerin parçalanmasına veya sentezlenmesine yol açıp açmadıklarına göre kategorize edilir ve bir dizi ardışık basamak halinde gerçekleşir. Bu basamakların her biri, belirli bir **enzim** kavramı tarafından katalizlenir, yani reaksiyonun hızlanması sağlanır. Metabolizmanın kimyasal reaksiyonları, bir kimyasalın bir dizi aşamayla başka bir kimyasala dönüştürüldüğü **metabolik yolaq** adı verilen ağlar şeklinde organize edilmiştir. [2]\n\n\nEnzimler bu yollarda katalizör görevi görerek reaksiyonların çok daha hızlı ilerlemesine izin verir ve aynı zamanda reaksiyon hızının hücrenin ortamındaki değişikliklere veya diğer hücrelerden gelen sinyallere yanıt olarak düzenlenmesini sağlar. Canlıların çevreleri sürekli değiştiği için, hücreler içindeki sabit bir koşullar setini korumak amacıyla metabolizma reaksiyonları ince bir şekilde düzenlenmelidir; bu kararlı duruma **homeostazi** denir. Metabolik düzenleme aynı zamanda organizmaların sinyallere yanıt vermesini ve çevreleriyle aktif olarak etkileşime girmesini sağlar. Bu kontrolün anlaşılmasında iki yakından bağlantılı kavram önemlidir: bir yoldaki enzimin aktivitesinin sinyallere yanıt olarak nasıl artırılıp azaltıldığı olan enzim düzenlemesi ve bu aktivite değişikliklerinin yolun genel oranına etkisini gösteren enzimin uyguladığı kontroldür. [3]\n\n## Anabolizma ve Katabolizma Dengesi\nCanlı organizmalar, termodinamiğin temel yasalarına uymak zorundadır; bu yasalar ısı ve iş transferini tanımlar. Termodinamiğin ikinci yasasına göre, herhangi bir yalıtılmış sistemde **entropi** (düzensizlik) miktarı azalamaz. Canlı organizmaların sahip olduğu karmaşık yapı bu yasaya aykırı gibi görünse de, yaşam tüm organizmaların çevreleriyle madde ve enerji alışverişi yapan açık sistemler olması sayesinde mümkündür. [4]\n\n\nCanlı sistemler dengede değildir, bunun yerine çevrelerinin entropisinde daha büyük bir artışa neden olarak yüksek karmaşıklık durumlarını koruyan **disipatif sistemler**dir. Bir hücrenin metabolizması, **katabolizma** süreçlerinin kendiliğinden gerçekleşen doğasını, **anabolizma** süreçlerinin kendiliğinden gerçekleşmeyen doğasına **eşleşmiş reaksiyonlar** (bağlanmış tepkimeler) aracılığıyla bağlayarak bu durumu başarıyla gerçekleştirir. Termodinamik terimlerle ifade etmek gerekirse, metabolizma düzensizlik yaratarak düzeni korur. [5]\n\n\nYapıcı metabolik süreçlerin bütünü olan anabolizma, katabolzmanın serbest bıraktığı enerjinin karmaşık molekülleri sentezlemek için kullanıldığı süreçlerdir. Genel bir kural olarak, hücresel yapıları oluşturan karmaşık moleküller daha küçük ve basit öncül maddelerden adım adım inşa edilir. Anabolizma üç temel aşamayı kapsar: İlk olarak amino asitler, monosakkaritler, izoprenoidler ve nükleotidler gibi **öncül** moleküllerin üretimi gerçekleşir. [6]\n\n\nİkinci aşamada bu öncül moleküller, **ATP** enerjisi kullanılarak reaktif formlara dönüştürülür ve aktive edilir. Üçüncü ve son aşamada ise bu aktif öncüller birleştirilerek proteinler, polisakkaritler, lipitler ve nükleik asitler gibi karmaşık makromoleküllere dönüştürülür. Bu yapısal ve sentezleyici olayların tam tersi yönünde işleyen süreç ise yıkımı temsil eder.\n\n\nMetabolizmanın diğer ayağını oluşturan katabolizma, büyük moleküllerin parçalanmasını sağlayan bir dizi metabolik süreçtir. Bu süreçler, gıda moleküllerinin parçalanmasını ve yükseltgenmesini (oksidasyonunu) kapsar. Katabolik reaksiyonların temel amacı, molekülleri inşa eden anabolik reaksiyonların gereksinim duyduğu enerjiyi ve yapı taşlarını sağlamaktır. [7]\n\n## Hücresel Enerji Para Birimi ATP\nAdenozin trifosfat, kısaca **ATP**, hücrelerin temel enerji para birimidir ve hücre içi kimyasal reaksiyonlar arasında kimyasal enerjinin taşınmasını sağlar. Bu nükleotid, hücrelerde çok küçük miktarlarda bulunur ancak sürekli olarak yeniden üretildiği için organizmalar günlük yaşamlarında kendi ağırlıkları kadar ATP tüketebilirler. ATP, katabolizma ile anabolizma arasında bir köprü görevi üstlenir; büyük moleküllerin parçalanmasıyla açığa çıkan enerji ATP üretimini tetiklerken, yapısal sentez süreçleri bu enerjiyi tüketmek üzere ATP'yi hidroliz eder. Yapısal olarak fosforilasyon reaksiyonlarında fosfat gruplarının taşıyıcısı olarak da işlev gören bu molekül, biyolojik sistemlerdeki enerji transferinin merkezinde yer alır.\n\n[P9] KULLANILDI | One central coenzyme is adenosine triphosphate (ATP) which is the energy currency of cells.\n\nHücresel süreçlerin kesintisiz sürdürülebilmesi için **fosforilasyon**, yani bir moleküle fosfat grubunun eklenmesi hayati bir mekanizmadır. Metabolik ağda reaksiyonların %22'si ATP, ADP, GTP, GDP veya CTP gibi nükleosit trifosfatların fosfoanhidrit bağlarının hidrolizini içerir. Bu hidroliz olaylarının önemli bir kısmı, klasik ders kitabı örneği olan biyoenerjetik kuplaj mekanizmasıyla, ATP veya GTP hidrolizinin enzimatik olarak endotermik bir reaksiyona bağlanmasını sağlar. Fizyolojik koşullar altında bu süreç reaksiyona -32 kJ·mol⁻¹'lük bir enerji katkısı sunarak, normalde kendiliğinden gerçekleşemeyecek reaksiyonların ileriye doğru yürümesini sağlar.\n\n[P1] KULLANILDI | Among those 149 reactions, 94 (22% of all metabolic reactions) involve hydrolysis of a phosphoanhydride bond in ATP, ADP, GTP, GDP, or CTP (color-coded dark blue and dark red in the figure).\n\nEnerji transfer mekanizmalarının temelini oluşturan fosforilasyon türlerinden biri olan **substrat düzeyinde fosforilasyon**, metabolik ara ürünlerin enzimler aracılığıyla doğrudan fosfat kazanması veya ADP'ye fosfat aktarması ile gerçekleşir. Örneğin glikoliz sırasında iki molekül ATP bu yolla üretilirken, bazı özel bakteriyel enzim sistemleri (örneğin fosfit dehidrojenaz) redox reaksiyonlarından elde edilen enerjiyi doğrudan fosfoanhidrit bağlarında koruyarak adenozin difosfata aktarır. Bu tür tepkimelerde aksama olması durumunda hücreler anabolik faaliyetler için gerekli olan anlık enerji girdisini sağlayamaz ve metabolik akış durur.\n\n[P4] KULLANILDI | Two molecules of ATP are also produced by substrate level phosphorylation.\n\nFosforilasyonun diğer temel türü ise **oksidatif fosforilasyon** olup, elektron taşıma zincirleri aracılığıyla bir proton konsantrasyon gradyanı oluşturulmasına dayanır. Ökaryotlarda mitokondri iç zarlarında, prokaryotlarda ise hücre iç zarlarında yer alan bu proteinler, NADH gibi indirgenmiş moleküllerin enerjisini kullanarak protonları bir zardan dışarı pompalar ve bu proton hareket kuvveti nihayetinde ATP sentezini tetikler. Eğer bu zar potansiyeli veya elektron akışı bozulursa, hücre solunum yoluyla ATP üretemez ve enerji krizine girerek hayatsal faaliyetlerini sürdüremez hale gelir.\n\n[P3] KULLANILDI | In many organisms, the capture of solar energy is similar in principle to oxidative phosphorylation, as it involves the storage of energy as a proton concentration gradient.\n\n## Enzimlerin Katalitik Rolü ve Düzenlenmesi\nMetabolik reaksiyonların sürdürülebilmesi ve hücresel gereksinimlerin karşılanması, kimyasal dönüşümlerin hızını ve yönünü belirleyen protein yapılı katalizörlerin varlığına bağlıdır. Kimyasal reaksiyonlar kendiliklerinden ilerleyebilir veya enerji açığa çıkarabilir; ancak bu süreçlerin hızı, hücrenin işlev görebilmesi için genellikle yetersizdir ve reaksiyonların **aktivasyon enerjisi** (bir kimyasal reaksiyonun başlayabilmesi için aşılması gereken enerji engeli) adı verilen eşiği geçmesi gerekir. Bu bağlamda **enzim** (biyolojik reaksiyonları hızlandıran ve reaksiyon sonunda değişmeden çıkan protein yapılı katalizör), enerji gerektiren veya kendiliğinden gerçekleşmeyen reaksiyonları, enerji açığa çıkaran spontan reaksiyonlarla eşleştirerek hücrenin bu engeli aşmasını sağlar. Eğer bu katalitik mekanizmalar aksarsa, reaksiyon hızları milyarlarca kat düşer ve hücre hayatsal kimyasal dönüşümleri zamanında gerçekleştiremediği için metabolik akış durur. [8]\n\n\nEnzimatik katalizin temelinde, reaksiyona giren kimyasal maddelerin enzimin özel bir bölgesine bağlanarak dönüşüme uğraması yatar. Enzimin üzerinde reaksiyonun gerçekleştiği spesifik bölge olan **aktif merkez** (enzimlerin substratlarını bağladığı ve katalitik dönüşümü gerçekleştirdiği üç boyutlu yapısal bölge), yüzeyindeki elektrostatik alanlar ve moleküler mimari sayesinde yüklü molekülleri ve **substrat** (enzimin üzerinde etki ettiği ve ürüne dönüştürdüğü başlangıç maddesi) moleküllerini doğru konuma getirerek reaksiyona hazır hale getirir. Bu durum, çözeltideki rastgele çarpışmalara kıyasla reaksiyon hızını muazzam ölçüde artırır; nitekim enzimler reaksiyon hızlarını 10¹⁸ kata kadar artırabilmektedir. Eğer aktif merkezin yapısı bozulursa veya substrat uygun şekilde yönlendirilemezse, katalitik etkinlik kaybolur ve hücre gerekli metabolik ara ürünleri üretemez. [9]\n\n\nHücreler, metabolik akışı sürekli sabit bir hızda tutmaz; aksine çevresel değişikliklere ve hücre içi sinyallere uyum sağlamak için enzimatik faaliyetleri sıkı bir şekilde düzenler. Bu düzenlemenin en yaygın biçimlerinden biri, bir molekülün enzime bağlanarak işlevini doğrudan değiştirmesi olan **biyokimyasal düzenleme** (moleküllerin enzimlere bağlanarak aktivitelerini doğrudan kontrol ettiği hücresel denetim mekanizması) süreçleridir. Bu doğrultuda, reaksiyonu yavaşleten veya durdıran **inhibitör** (enzim aktivitesini azaltan veya durdıran düzenleyici molekül) türleri ile diğer düzenleyici moleküller, enzimin yapısını etkileyerek yolaktaki akışı kontrol eder. Eğer bu düzenleme mekanizmaları devre dışı kalırsa, hücreler enerji kaynaklarını ve ara ürünleri kontrolsüz bir şekilde tüketir, bu da hücresel dengenin (homeostazi) bozulmasına yol açar. [10]\n\n\nHücresel düzeyde metabolik kontrol, dışarıdan gelen hormonal sinyallerin hücre içi kaskadlara dönüştürülmesiyle de zenginleştirilir. Örneğin, korku anında salgılanan epinefrin hormonu kas hücrelerinin yüzeyindeki reseptörlere bağlanarak hücre içi sinyal yollarını uyarır ve bu durum **protein kinaz** (hedef proteinlere kovalent olarak fosfat grubu ekleyen düzenleyici enzim sınıfı) aktivasyonunu tetikler. Protein kinazlar, hedef enzimlere fosfat grupları kovalent olarak bağlayarak karbonhidrat metabolizmasında görev alan enzimleri aktive eder ve bireyin kaçması veya savaşması için anlık enerji arzını artırır. Korku durumu ortadan kalktığında ise **fosfataz** (enzimlerden fosfat gruplarını uzaklaştırarak onları eski haline döndüren düzenleyici enzim) adı verilen enzimler fosfat gruplarını enzimlerden uzaklaştırarak karbonhidrat metabolizmasını orijinal seviyesine geri döndürür; bu sistemin aksaması durumunda organizma ani enerji taleplerine yanıt veremez. [11]\n\n## Karbonhidrat Metabolizması ve Glikoliz\nKarbonhidrat katabolizması, kompleks karbonhidratların hücre içine alındıktan sonra daha küçük birimlere parçalanarak hücresel işlevler için enerji elde edilmesini sağlayan temel yıkım yoludur; bu sürecin merkezinde ise altı karbonlu bir monosakkarit olan glikozun pirüvata dönüştürüldüğü **glikoliz** (glikozun on basamaklı bir dizi enzim aracılığıyla pirüvata parçalandığı ve bu sırada net enerji kazancı sağlandığı ana metabolik yol) yer alır. Hücreler dış ortamdan monosakkaritleri aldıktan sonra glikoliz mekanizmasını çalıştırır; bu süreç hücre içi biyoenerjetik gereksinimleri karşılamak amacıyla **NADH** (indirgenmiş nikotinamid adenin dinükleotit; elektron taşıma kapasitesine sahip yüksek enerjili bir koenzim) ve **ATP** (adenozin trifosfat; hücre içi süreçleri güçlendiren temel enerji taşıyıcı molekül) üretir. Glikoliz yolunun aksaması, hücrenin anlık enerji taleplerini karşılayamamasına ve metabolik dengeyin bozulmasına yol açar.\n\nGlikozun hücre içinde yıkıma uğraması, özel enzimler tarafından katalizlenen bir dizi ardışık ara basamakla gerçekleşir ve bu süreçte ilk olarak **NAD+** (nikotinamid adenin dinükleotit; glikoliz ve solunum sırasında elektron alarak indirgenen yükseltgenmiş koenzim) molekülü elektron kazanarak NADH formuna indirgenir. Bu oksidasyon ve indirgeme reaksiyonları silsilesi ilerlerken, hücreler **substrat düzeyinde fosforilasyon** (ADP'ye doğrudan bir fosfat grubunun aktarılması suretiyle enzim aracılığıyla ATP sentezlenmesi mekanizması) yoluyla net iki molekül ATP üretir. Glikoliz sonunda açığa çıkan **pirüvat** (glikolizin nihai ürünü olan ve farklı metabolik yollara giren üç karbonlu organik asit) molekülü ise ortamdaki oksijen durumuna ve hücresel taleplere bağlı olarak sitrik asit döngüsüne yönlendirilir veya alternatif fermantasyon yollarına girer. [12]\n\nOksijenin yetersiz olduğu durumlarda veya pirüvatın sitrik asit döngüsünün tüketim kapasitesinden daha hızlı üretildiği yoğun kas faaliyetleri gibi koşullarda, hücre içi dengenin korunması için anaerobik süreçler devreye girer. Bu anaerobik koşullarda pirüvat, **laktat dehidrojenaz** (pirüvatın laktata dönüşümünü ve NADH'ın NAD+'ya yeniden oksidasyonunu katalizleyen kritik enzim) adlı enzimin katalitik etkisiyle laktata dönüştürülür ve bu sırada NADH yeniden NAD+'ya yükseltgenir. Bu reaksiyon sayesinde glikolizin devamlılığı için hayati önem taşıyan NAD+ havuzu yenilenir; aksini söylemek gerekirse NAD+ tükenirse glikoliz durur ve hücreler substrat düzeyinde fosforilasyon ile ATP üretemez hale gelir. [13]\n\nHayvansal dokuların iskelet kaslarında ve bazı hücre tiplerinde gözlenen bu fermantasyon mekanizmaları, moleküler oksijen bulunmadığında NAD+ koenzimini yeniden üreterek glikolizin kesintisiz sürmesini güvence altına alır. Bu süreçte reaksiyonu yürüten laktat dehidrojenaz enzimi her iki yönde de çalışabilir; ancak ortamdaki asidik koşullar bu dönüşümün yönünü doğrudan inhibe edebilir. Hücreler bu yolla elde ettikleri NAD+ yenilenmesini sağlayamazsa, altıncı basamakta gerçekleşen oksidasyon adımı durur ve glikoz yıkımından ATP hasat edilmesi tamamen engellenir. [14]\n\nHayvansal dokuların yanı sıra maya ve bazı bitkisel veya mikrobiyal sistemlerde de anaerobik süreçler, pirüvatın farklı fermantasyon yollarına yönlendirilmesiyle çeşitlilik gösterir. Örneğin bazı durumlarda pirüvat, **pirüvat dekarboksilaz** (pirüvattan karbondioksit uzaklaştırarak asetaldehidi oluşturan ve tiamin pirofosfat ile magnezyum iyonuna bağımlı olan hız kısıtlayıcı enzim) aracılığıyla karboksilinden arındırılarak asetaldehite dönüştürülür. Ardından **alkol dehidrojenaz** (asetaldehit ile etanolün karşılıklı dönüşümünü NADH kullanarak katalizleyen temel fermantasyon enzimi) devreye girerek NADH'ı NAD+'ya yükseltger ve etanol üretimini tamamlar; bu mekanizma aksarsa hücreler enerji yokluğundan dolayı hızla metabolik çöküş yaşar. [15]\n\n## Oksidatif Fosforilasyon ve Solunum\nHücresel solunum, organik veya inorganik moleküllerden koparılan elektronların bir dizi protein kompleksinden oluşan **elektron taşıma zinciri** aracılığıyla aktarıldığı ve bu süreçte açığa çıkan enerjinin ATP sentezinde kullanıldığı temel katabolik bir süreçtir. Ökaryotlarda bu proteinler mitokondrinin iç zárında yer alırken, prokaryotlarda hücrenin iç zárında bulunur ve indirgenmiş moleküllerden elde edilen enerjiyi kullanarak zarlar arası alana proton pompalar. Aerobik solunumda **terminal elektron alıcısı** olarak bir oksijen molekülü ($O_2$) görev yapar ve yüksek enerjili elektron taşıyıcıları olan NADH veya $FADH_2$ tarafından taşınan elektronlar oksijene aktarılır.\nDİPNOT: P4 | YORUMLANDI | In oxidative phosphorylation, the electrons removed from organic molecules in areas such as the citric acid cycle are transferred to oxygen and the energy released is used to make ATP.\n\nOksijenin bulunmadığı durumlarda ise bazı canlı sistemler, elektron taşıma zincirinin terminal elektron alıcısı olarak inorganik bir molekül kullandığı **anaerobik solunum** sürecini işletir. Enerji üreten bu yollar oksijenin terminal elektron alıcısı olarak kullanıldığı aerobik veya inorganik/organik bileşiklerin kullanıldığı anaerobik olmak üzere ikiye ayrılır; prokaryotlar fotosentez oksijen üretmeden önce yaklaşık bir milyar yıl boyunca yeryüzünde yaşadığı için hem Bacteria hem de Archaea alanında pek çok tür anaerobiktir. Bu süreçlerin her ikisi de organizmaların oksijen yokluğunda enerji dönüştürmesini sağlar ve redoks çiftlerinden enerjinin kademeli olarak serbest bırakılmasına dayanır.\nDİPNOT: P10 | YORUMLANDI | Energy-producing pathways may be either aerobic, using oxygen as the terminal electron acceptor, or anaerobic, using either simple inorganic compounds or organic molecules as the terminal electron acceptor.\n\nElektron taşıma zincirindeki bu aktarım sırasında zarlar arası alanda biriken protonlar, zarda elektrokimyasal bir **proton gradyanı** oluşturur ve bu proton hareket kuvveti zár üzerindeki **ATP sentezi** mekanizmasını tetikler. Metanojenik arkelerde de benzer şekilde, tüm metanojenler **ATP sentaz** üzerine etki eden transmembran bir iyon gradyanı aracılığıyla ATP üretir ve bu süreçte substrat düzeyinde fosforilasyona dair bir kanıt bulunmamaktadır. Benzer bir prensiple, güneş enerjisinin yakalanması da bir proton konsantrasyon gradyanı olarak enerji depolanmasını içerir ve bu proton güdümlü kuvvet ATP sentezini sürdürür.\nDİPNOT: P2 | KULLANILDI | All methanogens produce ATP via a transmembrane ion gradient acting on ATP synthase.\n\nArkelerde ve metanojenlerde solunumsal enerji korunumu, fermentatif süreçlere benzer biçimde hidrojen ve karbon monoksit gibi çeşitli vericilerden türetilen elektronların nihayetinde Koenzim M ile Koenzim B'den oluşan terminal bir heterodisülfite aktarılmasıyla işler. Örneğin *Methanosarcina acetivorans* gibi model asetotrofik metanojenlerin, dış elektron alıcılarını indirgeyerek solunum yapabildiği gösterilmiş ve bu durum solunumsal büyüme modunu doğrulamıştır. Asetatın Fe(III)-bağımlı solunumsal metabolizma yoluyla büyümesinden elde edilen enerji verimi, sadece asetatın kendisinden elde edilenden önemli ölçüde yüksektir ve bu da elektron taşıma mekanizmalarına dayanan yüksek bir enerji durumuna işaret eder.\nDİPNOT: P3 | YORUMLANDI | The discovery that M. acetivorans can grow via respiration using external electron acceptors with acetate or methanol challenges previous views of the fermentative growth mode of methanogens (51–53).\n\n## Prokaryotik Metabolizma Çeşitliliği\nProkaryotik metabolizma, yeryüzündeki en eski yaşam formlarının çevrelerindeki farklı enerji ve karbon kaynaklarını kullanma kapasiteleri sayesinde olağanüstü bir çeşitlilik sergiler. Arkeler ve bakteriler, derin deniz volkanik bacalarından Antarktika buzullarına kadar her ortamda hayatta kalmalarını sağlayan çeşitli metabolik süreçlere sahiptir; bu metabolik yetenekler doğrudan organizmanın genomunda kodlanan enzim yollarının bir yansımasıdır. Bir prokaryotun metabolik sınıflandırması temel olarak iki kritere dayanır: hücrelerin biyosentez ve diğer hücresel aktiviteler için gereksinim duyduğu ATP'yi üretmek üzere kullandığı enerji kaynağı ile organik molekülleri üretmek için kullandığı karbon kaynağı. [16]\n\nEnerji kaynağına göre organizmalar, güneş ışığından yararlanan **fototrof** canlılar ve kimyasal bileşiklerden enerji elde eden **kemotrof** canlılar olarak ikiye ayrılır. Fototroflar ışık enerjisini klorofiller ya da bazı durumlarda bakteriyel rodopsin aracılığıyla yakalarken, kemotroflar enerji üretimi için redoks tepkimelerine güvenir ve indirgenmiş verici moleküllerden oksijen, nitrat veya sülfat gibi nihai elektron alıcılarına elektron transferi gerçekleştirirler. Kemotrofik organizmalardan organik bileşikleri enerji kaynağı olarak kullananlar **kemoototrof** (ya da kemoorganotrof) olarak adlandırılırken; kükürt, demir bileşikleri veya hidrojen gibi inorganik bileşikleri enerji kaynağı ve indirgeme gücü kaynağı olarak kullananlar **kemolitotrof** adını alır. [17]\n\nKarbon kaynağı ve edinim biçimi bakımından ise prokaryotlar, inorganik karbondioksiti (CO2) organik bileşiklere dönüştüren birincil üreticiler ile bu organik bileşikleri tüketen heterotroflar arasında dağılır. Özellikle fotosentetik prokaryotlarda karbon fiksasyon mekanizmaları oldukça çeşitlidir; bu canlılar CO2 fiksasyonunu Calvin-Benson döngüsü, ters sitrik asit döngüsü veya asetil-CoA karboksilasyonu gibi farklı yollarla gerçekleştirirler. Örneğin siyanobakteriler, sudan elektron sağlayarak oksijen üreten bir fotosentez gerçekleştirirken, bazı arkeler ve bakteriler anoksik tortullarda bir karbonlu bileşikler üzerinden metan ($CH_4$) üreterek karbon döngüsüne katkıda bulunurlar. [18]\n\nProkaryotik metabolizmanın küresel ölçekteki en kritik rollerinden biri, azot ve karbon döngülerindeki yaşamsal dönüşümleri yönetmesidir. Atmosferdeki gaz halindeki azot ($N_2$), bitkiler tarafından doğrudan kullanılamaz; bu nedenle azot gazının amonyağa ($NH_3$) dönüştürüldüğü **azot fiksasyonu** süreci, toprakta yaşayan *Azotobacter* ve siyanobakteriler gibi diazotrofik prokaryotlar tarafından gerçekleştirilir. Benzer şekilde *Rhizobium* cinsine ait bakteriler baklagillerin köklerinde simbiyotik bir ilişki kurarak bu fiksasyon sürecine aracılık ederler, ölü organizmaların ayrışması sırasında ise amonyak salınımı **amonifikasyon** süreciyle sağlanır. [19]\n\nOluşan amonyum iyonu, toprakta bulunan bakteri türleri tarafından kademeli olarak oksitlenir ve bu süreç **nitrifikasyon** olarak adlandırılır; bu yolak amonyumun nitrite ($NO_2^-$), ardından nitritin nitrata dönüşmesi aşamalarından geçer ve toprakta *Nitrosomonas*, *Nitrobacter* ile *Nitrospira* cinslerine ait bakteriler tarafından yürütülür. Nitrifikasyonun tersine, bazı prokaryotlar toprakta bulunan nitratı azot gazı ($N_2$), nitröz oksit ($N_2O$) ve nitrik oksit ($NO$) gibi gaz halindeki bileşiklere indirger; **denitrifikasyon** adı verilen bu süreç anaerobik koşullarda gerçekleşerek azotun atmosfere geri dönmesini sağlar. [20]\n\n## İmmünometabolizma ve Özel Metabolitler\nMakrofaj aktivasyonu, bağışıklık hücrelerinin proinflamatuar uyaranlarla karşılaştığında hücresel metabolizmasını kökten değiştirdiği ve bağışıklık yanıtını yönlendirdiği kritik bir süreçtir; bu süreçte **ACOD1** (immün-duyarlı gen 1 proteinini kodlayan ve aynı zamanda *IRG1* olarak bilinen enzim), trikarboksilik asit döngüsünün bir ara maddesi olan cis-akonitatı dekarboksile ederek **itakonat** adı verilen immünomodülatör metabolitin yüksek düzeylerde sentezlenmesini tetikler. [21]\n\n\nBu sentez, hücre içi itakonat birikiminin **suksinat dehidrojenaz (SDH)** enzimini seçici ve tersinir bir şekilde inhibe etmesine yol açar; bu inhibisyon, mitokondriyal solunum zincirinin işleyişini baskılayarak organeli geçici bir \"uyku\" durumuna sokar ve hücrenin **Warburg etkisi** olarak bilinen metabolik yeniden programlanma sürecine girmesini tetikler. [22]\n\n\nSDH enziminin itakonat tarafından bloke edilmesi, substratı olan suksinatın mitokondride birikmesine neden olurken, bu birikim alfa-ketoglutarat bağımlı dioksijenazları etkileyerek **hipoksiye indüklenebilir faktör 1-alfa (HIF-1α)** proteininin kararlı hale gelmesini ve proinflamatuar sitokin üretimini teşvik eder. [23]\n\n\nAynı zamanda, biriken itakonatın kendisi hücre içinde metabolize edilerek **mesakonat** gibi biyoaktif ara ürünlere dönüştürülür; mesakonat üretimi, *suksinil-CoA ligaz (SUCLG1)* ve *metilglutakonil-CoA hidrataz (AUH)* enzimleri aracılığıyla tek yönlü olarak gerçekleşir ve bu türev makrofajlarda glikolitik aktiviteyi azaltarak glikoz alımı ile laktat salgılanmasını düşürür. [24]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "The second law of thermodynamics states that in any isolated system, the amount of entropy (disorder) cannot decrease."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "The chemical reactions of metabolism are organized into metabolic pathways, in which one chemical is transformed through a series of steps into another chemical, each step being facilitated by a specific enzyme."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "As the environments of most organisms are constantly changing, the reactions of metabolism must be finely regulated to maintain a constant set of conditions within cells, a condition called homeostasis."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "Living organisms must obey the laws of thermodynamics, which describe the transfer of heat and work."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "Living systems are not in equilibrium, but instead are dissipative systems that maintain their state of high complexity by causing a larger increase in the entropy of their environments."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "Anabolism is the set of constructive metabolic processes where the energy released by catabolism is used to synthesize complex molecules."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "Catabolism is the set of metabolic processes that break down large molecules."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "Enzymes are crucial to metabolism because they allow organisms to drive reactions that require energy and will not occur by themselves, by coupling them to spontaneous reactions that release energy."
+   },
+   {
+    "n": 9,
+    "ad": "Shiny metal catalysts at the origin of metabolism.",
+    "u": "https://europepmc.org/article/PMC/PMC7619600",
+    "tur": "Kullanıldı",
+    "alinti": "Although all reactions can take place without catalysts, the uncatalyzed rate is usually too low to be relevant for metabolism or origins—some uncatalyzed reactions have a half-life of more than 2 billion years, with enz…"
+   },
+   {
+    "n": 10,
+    "ad": "Vikikitap (İngilizce): Metabolism",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "Metabolic reactions can also be controlled by reactions at the biochemical level. In this case, the binding of a molecule to an enzyme directly regulates its function."
+   },
+   {
+    "n": 11,
+    "ad": "Vikikitap (İngilizce): Metabolism",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "Cell-signaling pathways often lead to the activation of protein kinases that covalently attach phosphate groups to target proteins."
+   },
+   {
+    "n": 12,
+    "ad": "OpenStax Biology 2e: Metabolism without Oxygen (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "During glycolysis, glucose is oxidized to pyruvate while NAD+ is reduced to NADH."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Kullanıldı",
+    "alinti": "When oxygen is lacking, or when pyruvate is temporarily produced faster than it can be consumed by the citric acid cycle (as in intense muscular exertion), pyruvate is converted to lactate by the enzyme lactate dehydroge…"
+   },
+   {
+    "n": 14,
+    "ad": "OpenStax Biology 2e: Metabolism without Oxygen (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "In the absence of oxygen in some cell types, fermentation allows the reduction of pyruvate to lactate and the reoxidation of NADH to NAD+."
+   },
+   {
+    "n": 15,
+    "ad": "Advances in ethanol metabolism and regulation in fruit during postharvest storage.",
+    "u": "https://europepmc.org/article/PMC/PMC13871607",
+    "tur": "Kullanıldı",
+    "alinti": "Ethanol biosynthesis proceeds mainly through two sequential enzymatic steps (Figure 1)."
+   },
+   {
+    "n": 16,
+    "ad": "OpenStax Biology 2e: Prokaryotic Metabolism (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Prokaryotes are metabolically diverse organisms."
+   },
+   {
+    "n": 17,
+    "ad": "OpenStax Biology 2e: Prokaryotic Metabolism (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Phototrophs (or phototrophic organisms) obtain their energy from sunlight."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Metabolism",
+    "u": "https://en.wikipedia.org/wiki/Metabolism",
+    "tur": "Yorumlandı",
+    "alinti": "In photosynthetic prokaryotes the mechanisms of carbon fixation are more diverse."
+   },
+   {
+    "n": 19,
+    "ad": "OpenStax Biology 2e: Prokaryotic Metabolism (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Nitrogen is a very important element for life because it is a major constituent of proteins and nucleic acids."
+   },
+   {
+    "n": 20,
+    "ad": "OpenStax Biology 2e: Prokaryotic Metabolism (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "The ammonium ion is progressively oxidized by different species of bacteria in a process called nitrification."
+   },
+   {
+    "n": 21,
+    "ad": "Tracing itaconate metabolism and degradation in immunometabolism.",
+    "u": "https://europepmc.org/article/PMC/PMC13820961",
+    "tur": "Yorumlandı",
+    "alinti": "In 2013, stable isotope tracing studies identified the mammalian itaconate synthetic pathway as the decarboxylation of the tricarboxylic acid (TCA) cycle intermediate cis-aconitate catalyzed by cis-aconitate decarboxylas…"
+   },
+   {
+    "n": 22,
+    "ad": "Tracing itaconate metabolism and degradation in immunometabolism.",
+    "u": "https://europepmc.org/article/PMC/PMC13820961",
+    "tur": "Kullanıldı",
+    "alinti": "Proposed itaconate \"sleep-awakening\" model of mitochondrial metabolism: inflammation raises IRG1/ACOD1 and mitochondrial itaconate, which competitively inhibits succinate dehydrogenase (SDH) and puts mitochondria into a …"
+   },
+   {
+    "n": 23,
+    "ad": "Tracing itaconate metabolism and degradation in immunometabolism.",
+    "u": "https://europepmc.org/article/PMC/PMC13820961",
+    "tur": "Yorumlandı",
+    "alinti": "SDH inhibition and the resulting accumulation of succinate may also affect α-ketoglutarate-dependent dioxygenases, thereby stabilizing hypoxia-inducible factor 1α (HIF-1α) and promoting proinflammatory gene expression, i…"
+   },
+   {
+    "n": 24,
+    "ad": "Tracing itaconate metabolism and degradation in immunometabolism.",
+    "u": "https://europepmc.org/article/PMC/PMC13820961",
+    "tur": "Yorumlandı",
+    "alinti": "The unidirectional formation of mesaconate involves the enzymes succinyl-CoA ligase (SUCLG1) and methylglutaconyl-CoA hydratase (AUH)."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Metabolism",
+   "https://europepmc.org/article/PMC/PMC7619600",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Metabolism",
+   "https://openstax.org/details/books/biology-2e",
+   "https://europepmc.org/article/PMC/PMC13871607",
+   "https://europepmc.org/article/PMC/PMC13820961"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
