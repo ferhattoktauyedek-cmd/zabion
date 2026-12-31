@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-1169408
+Lisans: CC BY 4.0
+Üreten: Reactome: ISG15 antiviral mechanism
+Durum: otomatik yerleştirildi, henüz onaylanmadı
