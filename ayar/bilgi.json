@@ -2743,5 +2743,182 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "Canlılar AtlasıTaksonomik keşif": {
+  "baslik": "Taksonomik keşif",
+  "metin": "## Giriş ve Çözülen Sorun\nBiyolojik çeşitliliğin tespiti ve organizmaların düzenlenmesi, temelde **taxonomical discovery** (taksonomik keşif) ve revizyon süreçlerine dayanır. Bu disiplin, canlı gruplarının kavranmasını, adlandırılmasını ve sınıflandırılmasını hedefler; bu süreçte **nomenclature** (adlandırma) yapıların bilimsel kurallara göre isimlendirilmesini sağlar. Tarihsel süreçte bu alan, organizmaların tarım veya tıp gibi alanlardaki faydalarına odaklanan betimleyici yaklaşımlardan, evrimsel kökenleri yansıtan modern sistemlere evrilmiştir. [1]\n\nSınıflandırma çabalarının temelini oluşturan **taxonomy** (taksonomi), organizmaların ortak özelliklerine dayanarak tanımlanması ve hiyerarşik gruplara yerleştirilmesidir. Carl Linnaeus tarafından geliştirilen ve çiçeklerin küçük kısımlarının kullanımına dayanan sistem, karmaşık literatürü düzenlemiştir. Ancak erken dönem sistemleri pre-evrimsel nitelikte olup ampirik örüntülere dayanmaktaydı; Charles Darwin’in çalışmaları sonrasında sınıflandırmalar evrimsel ilişkileri yansıtacak şekilde değişmiştir. [2]\n\nKompleks tür sınırlarının belirlenmesinde ve biyolojik çeşitliliğin doğru tespit edilmesinde tarihsel olarak büyük güçlükler yaşanmıştır. Özellikle mantarlar gibi morfolojik karakterlerin yüksek değişkenlik gösterdiği gruplarda, morfolojik özellikler tür sınırlarını ayırmada yetersiz kalmaktadır. Bu durum, türler arası ortak özelliklerin örtüşmesine ve geçmişteki tanımların belirsizleşmesine yol açar; bu zorlukları aşmak için günümüzde çoklu gen bölgelerinin analizine dayanan moleküler yaklaşımlar kullanılmaktadır. [3]\n\nTarihsel tanımlardaki yetersizlikler, moleküler verilerin eksikliği ve devam eden taksonomik revizyonlar nedeniyle geçmişteki tür tanımlarını belirsiz kılmaktadır. Örneğin, *Fusarium proliferatum* türünün taksonomik statüsü revize edilmiş ve daha önce bu isimle anılan birçok izolat, morfolojik ve moleküler kanıtlarla *Fusarium annulatum* olarak yeniden sınıflandırılmıştır. Bu tür revizyonlar aksarsa, patojenik organizmaların ve tarımsal kayıplara sebep olan **mycotoxin** (mikotoksin - mantarların ürettiği ve insan/hayvan sağlığını tehdit eden ikincil metabolit zehirler) üreticisi türlerin yanlış yönetilmesine yol açar. [4]\n\nFilogenetik ağaç\n\nTaksonomik ağ\n\nCanlı karşılaştırma\n\n## Filogenetik Altyapı ve Veri Kaynakları\nCanlı gruplarının evrimsel kökenlerini ve akrabalık bağlarını çözmek amacıyla günümüzde **çoklu lokus dizi analizi** (birden fazla gen bölgesinin nükleotid dizilimlerinin birlikte incelenmesiyle yapılan evrimsel çözümleme yöntemi) temel bir yaklaşım olarak uygulanır. Tek bir genin taşıdığı evrimsel sinyal bazen yetersiz kaldığı veya yanıltıcı olduğu için, **genetik belirteç** (türlerin kimliğini ve akrabalığını ayırt etmeye yarayan, DNA üzerindeki özgül gen bölgeleri) olarak adlandırılan birden fazla moleküler hedef eşzamanlı olarak incelenir. Bu doğrultuda mantar taksonomiside en yüksek bilgi taşıyan ve en güvenilir çözünürlüğü sağlayan belirteçler arasında translasyon uzama faktörü 1-alfa (**tef1** - hücre içindeki protein sentezi sırasında ribozoma amino turşu taşıyan proteinin kodlandığı gen bölgesi), RNA polimeraz en büyük alt birimi (**rpb1** - hücresel transkripsiyon yani RNA sentezini gerçekleştiren ana enzimin en büyük bileşenini kodlayan gen) ve RNA polimeraz ikinci en büyük alt birimi (**rpb2** - aynı RNA sentez enziminin ikinci büyük katalitik alt birimini kodlayan gen) yer alır. [5]\n\n\nYukarıdaki ana genlere ek olarak, tür sınırlarını ve karmaşık akrabalık bağlarını netleştirmek amacıyla calmodulin (**CaM** - hücre içinde kalsiyum iyonlarına bağlanarak sinyal iletiminde rol oynayan düzenleyici proteini kodlayan gen) ve beta-tubulin (**tub2** - hücre içi iskelet elemanı olan mikrotübüllerin yapı taşı beta-tübülin proteinini kodlayan gen) gibi ek belirteçler de sisteme dahil edilir. Bu beş farklı gen bölgesine ait verilerin birleştirilmesiyle oluşturulan ortak veri seti, cins sınırlarının kesin olarak belirlenmesini ve tür kompleksleri içindeki **sınıflandırma** (organizmaları ortak özelliklerine ve evrimsel kökenlerine göre hiyerarşik kategorilere ayırma süreci) sınırlarının desteklenmesini sağlar. Eğer bu çoklu gen analizi süreci uygulanmaz veya eksik bırakılırsa, morfolojik olarak birbirine benzeyen ancak genetik olarak farklı olan türler ayırt edilemez; bu durum yanlış tür tanımlamalarına ve tarımsal veya tıbbi açıdan riskli organizmaların hatalı yönetilmesine yol açar. [6]\n\n\nAnaliz edilecek biyolojik materyali elde etmek için, dondurulmuş stoklardan çözülen mantar kültürleri sentetik besiyerlerinde çoğaltılır ve **mycelium** (mantarların toprak veya besiyeri içinde yayılan, ipliksi yapıdaki vejetatif ağı) örnekleri hasat edilerek **genomik DNA** (bir organizmanın hücre çekirdeğinde bulunan ve tüm kalıtsal genetik bilgisini barındıran nükleik asit zinciri) saflaştırma kiti yardımıyla hücre dışına çıkarılır. Elde edilen bu DNA şablonu üzerinde, hedeflenen gen bölgelerinin çoğaltılması için **PCR** (polimeraz zincir reaksiyonu - belirli bir DNA bölgesini laboratuvar ortamında milyonlarca kopya halinde çoğaltan enzymatik döngü) yöntemi uygulanır ve her iki yönde nükleotid dizileri okunur. Okunan ham veriler bilgisayar yazılımları aracılığıyla düzenlenip uç kısımları temizlendikten sonra, gen bölgelerinin uç uca eklenmesiyle devasa bir matris elde edilir ve bu matris üzerinden güvenilir evrimsel modellerle **maksimum olasılık** (verilen bir veri setinin gözlenme olasılığını en üst düzeye çıkaran istatistiksel ağaç oluşturma yöntemi) analizleri gerçekleştirilir. [7]\n\n\nFilogenetik ağaç\n\nTaksonomik ağ\n\nCanlı karşılaştırma\n\n## Karakter Analizi ve Morfolojik Kriterler\nTaksonomik keşif ve revizyon süreçlerinde, incelenen grubun evrimsel ilişkilerini ortaya çıkarmak için **taksonomik karakter** (taksaların birbirleriyle olan evrimsel bağlarını kurmada kanıt sağlayan ayırt edici özellikler) setleri kullanılır. Bu analizler morfolojik, anatomik, palinolojik, biyokimyasal ve genetik gibi çeşitli veri kombinasyonlarına dayanır ve belirli bir taksonun varyasyon kalıplarının yepyeni bir incelemesini oluşturur. [8]\n\nTarihsel süreçte bitki sınıflandırmasında habitus (bitkinin genel büyüme biçimi), çiçek dizilimi, meyve kaliksinin şekli ve tüy örtüsü gibi özellikler temel alınmıştır. Ancak bu klasik morfolojik kriterlerin güvenilirliği, kullanılan özelliklerin doğasına ve korunma biçimlerine bağlı olarak değişiklik gösterir. [9]\n\nBitki materyallerinin kurutulup preslenerek herbaryumlarda saklanması sürecinde, kaliks şekli ve anter rengi gibi taksonomik açıdan hayati önem taşıyan pek çok yapı kaybolur. Bu durum, iyi tutulmuş arazi notlarının yokluğunda herbaryum örneklerine doğru isimlerin atanmasını oldukça karmaşık hale getirir. [10]\n\nMorfolojik ve anatomik varyasyonların yanı sıra, bitki yüzeyindeki **trikom** (bitki epidermisinden dışarı doğru büyüyen tüy veya yapı) mikromorfolojisi gibi ince yapısal detaylar da taksonomik ayrımlarda kritik rol oynar. Örneğin, bazı yakın türler dış görünüşte benzerlik gösterse de, tüylerinin basit ya da dallanmış yapıda olması onların tür düzeyinde birbirinden ayrılmasını sağlar. [11]\n\nFilogenetik ağaç\n\nTaksonomik ağ\n\nCanlı karşılaştırma\n\n## Tür Kompleksleri ve Sınıflandırma Problemleri\nBiyolojik çeşitliliğin anlaşılmasında, belirli organizma gruplarında türlerin nasıl tanımlanacağı hem pratik hem de teorik düzeyde önemli sorunlar doğurur ve bu bilimsel çalışma alanı **mikrotaksonomi** olarak adlandırılır. Bu bağlamda, örneğin *Fusarium fujikuroi* tür kompleksini oluşturan **FFSC** (geniş bir çeşitliliğe sahip olan ve ekonomik öneme sahip bitkilerde patojenite gösteren mantar grubu) üyeleri, morfolojik özelliklerdeki yüksek değişkenlik ve karakter örtüşmeleri nedeniyle sınıflandırma problemlerine yol açar. Geçmişte tek bir tür olarak değerlendirilen bazı organizmalar, yeni moleküler ve morfolojik kanıtlar ışığında yeniden incelenir; nitekim *Fusarium proliferatum* ve *Fusarium annulatum* taksonomik statüleri ayrılarak yeniden tanımlanmıştır. Eğer bu tür sınırları moleküler verilerle titizlikle güncellenmezse, bitki patojenlerinin ve **mikotoksin** (hayvan ve insan sağlığı için ciddi riskler oluşturan, mantarlar tarafından üretilen ikincil metabolit zehirler) üreten suşların yanlış tanılanması kaçınılmaz hale gelir. [12]\n\n\nBenzer şekilde, *Physalis* cinsinde de tür sınırlarının belirlenmesi ve eş anlamlılık problemleri uzun süredir taksonomik tartışmaların merkezindedir. Tarihsel süreçte bitkinin büyüme biçimi, çiçek dizilimi, meyve kaliksinin şekli ve tüy örtüsü gibi morfolojik kriterlere dayanarak yapılan sınıflandırmalar, modern moleküler bulgularla desteklendiğinde cinsin bazı alt gruplarının **parafiletik** (ortak bir atanın tüm soy hatlarını değil, yalnızca bir kısmını içeren evrimsel grup) yapı sergilediğini ortaya koymuştur. Bu durum, herbaryum örneklerinde tüy şekli veya anter rengi gibi kritik yapıların kurutma sürecinde kaybolmasıyla birleştiğinde adlandırma karmaşasını artırır. Şayet bu morfolojik kayıplar iyi tutulmuş arazi notlarıyla desteklenmezse, yeni toplanan örneklerin hangi türe ait olduğu saptanamaz ve eş anlamlı türlerin (synonym) tespiti gecikir. [13]\n\n\nTaksonomik keşif süreçlerinde yeni türlerin tanımlanması, yakın akraba taksonlarla kapsamlı bir karşılaştırma yapılmasını zorunlu kılar. Karşılaştırma adımları atlandığında, bilimsel literatürde mükerrer (redundant) tür isimleri türetilir ve bu da taksonomik kargaşayı tetikler. Örneğin, yakın zamanda yayımlanan bazı yeni türlerin aslında daha önce tanımlanmış taksonlarla aynı olduğu, çoklu gen bölgesi dizilim analizi olan **çoklu lokus dizi analizi** (birden fazla gen bölgesinin nükleotit dizilerinin birlikte incelenmesiyle akrabalık bağlarını çözen yöntem) sayesinde anlaşılmıştır. Eğer kullanılan gen dizisi verilerinin güvenilirliği (örneğin hatalı *rpb2* dizileri) doğrulanmazsa, yapılan yeni tür keşifleri geçersiz olur ve ekosistemdeki gerçek tür çeşitliliği hatalı şekilde rapor edilir. [14]\n\n## Filogenetik ağaç\nÖrgüsel evrimsel ilişkileri gösteren diyagramlar, organizmaların ortak atalardan türeyiş süreçlerini ve bu süreçte kolların nasıl ayrıldığını ortaya koyan hiyerarşik yapılardır. Bu diyagramların oluşturulmasında, öncelikle genetik materyalden elde edilen ham dizilim verileri, ön ve arka primerler kullanılarak kırpılır ve toplanarak birleştirilir; böylece analiz edilebilir temiz veri setleri elde edilir. Elde edilen bu diziler, uluslararası veritabanlarına gönderilerek referans genetik materyallerle karşılaştırılır ve analizin doğruluğunu kontrol etmek amacıyla dış grup olarak adlandırılan uzak akraba bir referans organizma seçilir.  [15]\n\n\nFarklı gen bölgelerinden elde edilen nükleotit dizilerinin birbirine uyumlu şekilde hizalanması, homologous bölgelerin doğru karşılaştırılması için kritik bir adımdır; bu işlem aksarsa yanlış evrimsel çıkarımlar yapılır. Hizalanan gen bölgeleri uç uca eklenerek **birleştirilmiş veri seti** (birden fazla gen bölgesinin dizilerinin tek bir matriste birleştirilmesiyle oluşturulan ortak veri yapısı) oluşturulur. Bu veri seti üzerindeki nükleotit değişim modellerini belirlemek amacıyla **ModelFinder** (en uygun nükleotit ikame modelini istatistiksel kriterlere göre seçen yazılım aracı) gibi hesaplama araçları çalıştırılır ve Bayes Bilgi Kriteri göz önüne alınarak en uygun nükleotit ikame modeli saptanır.  [16]\n\n\nEn uygun model belirlendikten sonra, evrimsel ağaçları inşa etmek için **maksimum olabilirlik yöntemi** (verilen bir model altında gözlenen dizilim verilerinin olasılığını en üst düzeye çıkaran ağacı bulma istatistiksel yaklaşımı) ve **Bayes çıkarımı** (olasılık dağılımlarını kullanarak parametrelerin ve ağaç yapı اینکهlerin olasılığını hesaplayan istatistiksel yöntem) olmak üzere iki temel algoritma işletilir. Maksimum olabilirlik analizinde güvenilirliği test etmek için **bootstrap desteği** (ağacın dallarının istatistiksel güvenilirliğini, verilerin rastgele örneklenmesiyle ölçen tekrar testi) kullanılırken, Bayes çıkarımı Markov Zinciri Monte Carlo simülasyonlarıyla milyonlarca nesil boyunca çalıştırılır. Bu istatistiksel testler ve yinelemeler sayesinde dalların ve düğümlerin güvenilirliği matematiksel olarak doğrulanır; eğer bu adımlar atlanırsa, yanlış akrabalık bağları gerçekmiş gibi kabul edilir ve taksonomik sınıflandırmalar hatalı temellere oturur. [17]\n\n## Taksonomik ağ\nTaksonomiler, geleneksel olarak nesnelerin veya kavramların katı üst-alt ilişkileriyle düzenlendiği hiyerarşik ağaç yapısı şeklinde tasarlanır. Ancak daha geniş bir anlamda **taksonomik ağ** (ebeveyn-çocuk hiyerarşileri dışındaki ilişki şemalarını ifade eden esnek bağlantı şeması), katı dallanma kurallarına bağlı kalmayan ve karmaşık ilişkileri yansıtan bir yapı sunar. Bu tür ağlar, doğrusal olmayan bilgi organizasyonuna olanak tanır ve biyolojik sınıflandırma dışındaki bilgi yönetim sistemlerinde de yaygın olarak kullanılır. [18]\n\n\n\nHiyerarşik olmayan bu bağlantı şemalarında, geleneksel sistemlerin aksine tek bir çocuk düğüm birden fazla ebeveyne sahip olabilir. Bu durumun somut bir örneği olarak, bilgi yönetiminde \"Araba\" kavramı hem \"Araç\" hem de \"Çelik Mekanizmalar\" üst kategorileriyle aynı anda ilişkilendirilebilir. Bu esneklik, nesnelerin tek bir kategoriye hapsedilmesini önler; ancak bazı kuramsal yaklaşımlar bu durumu, söz konusu nesnenin aslında birden farklı taksonominin aynı anda parçası olduğu şeklinde yorumlar. [19]\n\n\n\nTaksonomik ağların bilgi yönetimindeki işlevsel konumu, daha kapsamlı yapılar olan **ontoloji** (çeşitli ve karmaşık ilişki türlerini uygulayan bilgi modelleri) kavramına kıyasla daha dar kapsamlıdır. Eğer bu ağ tabanlı yapılar kurulurken ilişkiler doğru tanımlanmazsa, veri tabanları ve arama motorları bilgi erişiminde çelişkiler üretir. Bu tür aksamalar, kullanıcıların aradıkları verileri kütüphane benzeri düzenlenmiş sistemlerde bulamamasına ve bilgi dizinlemesinin işlevselliğini yitirmesine neden olur. [20]\n\n## Canlı karşılaştırma\nOrganizmaların ortak ve farklı özelliklerinin analizi, taksonomik sınıflandırma süreçlerinin temelini oluşturur. Bu analiz, biyolojik çeşitliliğin anlaşılmasında ve canlı gruplarının birbirleriyle olan ilişkilerinin çözülmesinde hayati bir rol oynamaktadır. [21]\n\nOrtak ve farklı özelliklerin tespit edilmesi, taksonomik karakterlerin incelenmesiyle gerçekleştirilir. Bu karakterler, ilişkilerin çıkarılmasını sağlayan taksonomik niteliklerdir ve morfolojik, anatomik, palynolojik, biyokimyasal ile genetik gibi çeşitli kombinasyonlarla ele alınabilir. [22]\n\nYapılan bu analizler sonucunda elde edilen veriler, organizmaların mevcut sınıflandırmalarındaki ilişkilerini teyit eder veya yeni içgörüler kazandırır. Bu durum, alt taksonların sınıflandırmasında değişiklik yapılmasına, yeni alt taksonların tanımlanmasına ya da öncekilerin birleştirilmesine zemin hazırlayabilir. [23]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Taxonomic revision",
+    "u": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "The broadest meaning of \"taxonomy\" is used here."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Taxonomic revision",
+    "u": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Organisms are grouped into taxa (singular: taxon), and these groups are given a taxonomic rank; groups of a given rank can be aggregated to form a more inclusive group of higher rank, thus creating a taxonomic hierarchy."
+   },
+   {
+    "n": 3,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Kullanıldı",
+    "alinti": "Although morphological characteristics remain important for species identification, they are often insufficient due to high variability and overlap of traits among species."
+   },
+   {
+    "n": 4,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Kullanıldı",
+    "alinti": "However, many identifications from earlier studies remain uncertain due to limited molecular data and ongoing taxonomic revisions."
+   },
+   {
+    "n": 5,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Kullanıldı",
+    "alinti": "Among the genetic markers employed, the translation elongation factor 1-alpha (tef1), RNA polymerase largest subunit (rpb1), and RNA polymerase second largest subunit (rpb2) are the most informative for phylogenetic reso…"
+   },
+   {
+    "n": 6,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Kullanıldı",
+    "alinti": "Additional markers such as calmodulin (CaM), histone H3 (h3), and beta-tubulin (tub2) have also been used to resolve species boundaries within species complexes (Han et al., 2023; Zhang et al., 2024)."
+   },
+   {
+    "n": 7,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Yorumlandı",
+    "alinti": "Mycelia from 5-day-old colonies grown on potato dextrose agar (PDA; Difco Laboratories, Detroit, MI, USA) were harvested, and genomic DNA was extracted using the DNeasy Plant Mini Kit (Qiagen, Hilden, Germany) according …"
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Taxonomic revision",
+    "u": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "This analysis may be executed on the basis of any combination of the various available kinds of characters, such as morphological, anatomical, palynological, biochemical and genetic."
+   },
+   {
+    "n": 9,
+    "ad": "Taxonomic revision of <i>Physalis</i> in Mexico.",
+    "u": "https://europepmc.org/article/PMC/PMC10141326",
+    "tur": "Yorumlandı",
+    "alinti": "From Linnaeus (1753) to Rydberg (1896), the characters commonly used to subdivide the genus included habit, flower arrangement, shape of the fruiting calyx, and pubescence (Martínez 1998)."
+   },
+   {
+    "n": 10,
+    "ad": "Taxonomic revision of <i>Physalis</i> in Mexico.",
+    "u": "https://europepmc.org/article/PMC/PMC10141326",
+    "tur": "Kullanıldı",
+    "alinti": "However, assigning names to herbarium specimens remains complicated because many of the taxonomically important characters (e.g., calyx shape and anther color) are lost during herborization, and good field notes are usua…"
+   },
+   {
+    "n": 11,
+    "ad": "Taxonomic revision of <i>Physalis</i> in Mexico.",
+    "u": "https://europepmc.org/article/PMC/PMC10141326",
+    "tur": "Yorumlandı",
+    "alinti": "Along with P. melanocystis, it presents a shrubby habit and fascicled flowers, but P. melanocystis has simple trichomes while P. campechiana has branched ones."
+   },
+   {
+    "n": 12,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Kullanıldı",
+    "alinti": "The Fusarium fujikuroi species complex (FFSC) represents one of the most taxonomically diverse groups within the genus Fusarium, comprising over 90 described species, and this complex is phylogenetically structured into …"
+   },
+   {
+    "n": 13,
+    "ad": "Taxonomic revision of <i>Physalis</i> in Mexico.",
+    "u": "https://europepmc.org/article/PMC/PMC10141326",
+    "tur": "Kullanıldı",
+    "alinti": "As currently circumscribed, Physalis is an American genus, with its diversity centered on the United States (28 species; Pretz and Deanna, 2020), Mexico (61 species; this work), Central America [22 species, two of which …"
+   },
+   {
+    "n": 14,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Kullanıldı",
+    "alinti": "In this study, four recently described Fusarium species were identified as synonyms of previously accepted taxa based on molecular data."
+   },
+   {
+    "n": 15,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Kullanıldı",
+    "alinti": "Raw sequence data obtained from both forward and reverse primers were trimmed and assembled using MEGA v. 11 (Tamura et al., 2021)."
+   },
+   {
+    "n": 16,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Kullanıldı",
+    "alinti": "ModelFinder, implemented in IQ-TREE, identified TIM2e+I+G4 as the best-fit nucleotide substitution model for the ML analysis under the Bayesian Information Criterion."
+   },
+   {
+    "n": 17,
+    "ad": "The Fusarium fujikuroi Species Complex in Korea: Taxonomic Revision, New Records, and Description of Fusarium ipomoeicola sp. nov.",
+    "u": "https://europepmc.org/article/PMC/PMC12690265",
+    "tur": "Kullanıldı",
+    "alinti": "Phylogenetic trees based on both individual and concatenated datasets of the five loci were constructed using the maximum likelihood (ML) method in IQ-TREE Web Server (http://iqtree.cibiv.univie.ac.at/) (Trifinopoulos et…"
+   },
+   {
+    "n": 18,
+    "ad": "Vikipedi (Türkçe): Taksonomi (biyoloji)",
+    "u": "https://tr.wikipedia.org/wiki/Taksonomi",
+    "tur": "Yorumlandı",
+    "alinti": "Daha geniş bir anlamda taksonomi, ağ yapıları gibi ebeveyn-çocuk hiyerarşileri dışındaki ilişki şemaları için de geçerlidir."
+   },
+   {
+    "n": 19,
+    "ad": "Vikipedi (Türkçe): Taksonomi (biyoloji)",
+    "u": "https://tr.wikipedia.org/wiki/Taksonomi",
+    "tur": "Yorumlandı",
+    "alinti": "Bu durumda taksonomiler birden fazla ebeveyni olan tek bir çocuğu içerebilir, örneğin \"Araba\" hem \"Araç\" hem de \"Çelik Mekanizmalar\" ebeveynleriyle birlikte görünebilir; ancak bazılarına göre bu sadece \"araba \"nın birkaç…"
+   },
+   {
+    "n": 20,
+    "ad": "Vikipedi (Türkçe): Taksonomi (biyoloji)",
+    "u": "https://tr.wikipedia.org/wiki/Taksonomi",
+    "tur": "Yorumlandı",
+    "alinti": "Bilgi yönetimindeki mevcut kullanımda, taksonomiler ontolojilerden daha dar olarak kabul edilir çünkü ontolojiler daha çeşitli ilişki türlerini uygular."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Taxonomic revision",
+    "u": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Because taxonomy aims to describe and organize life, the work conducted by taxonomists is essential for the study of biodiversity and the resulting field of conservation biology."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Taxonomic revision",
+    "u": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Taxonomic characters are the taxonomic attributes that can be used to provide the evidence from which relationships (the phylogeny) between taxa are inferred."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Taxonomic revision",
+    "u": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "A revision results in a conformation of or new insights in the relationships between the subtaxa within the taxon under study, which may lead to a change in the classification of these subtaxa, the identification of new …"
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+   "https://europepmc.org/article/PMC/PMC12690265",
+   "https://europepmc.org/article/PMC/PMC10141326",
+   "https://tr.wikipedia.org/wiki/Taksonomi"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
