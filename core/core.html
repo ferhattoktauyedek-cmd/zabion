@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/core.html
 zb-ne: Zabion Core: şirket şeması ve Görsel bölümü
-zb-degisiklik: Kalan çerçeve türlerine puanlama ve beş çerçeveye elle seçilmiş görsel eklendi (telefonda denenmedi).
+zb-degisiklik: Soyu tükenmişlere Fosil, sistemlere Anatomi, beş organele Mikroskop ve mikroplara Yapı şeması çerçevesi eklendi (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabion Core</title><style>
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:14px}
 button,input,.b,summary{font:inherit;color:inherit;min-height:44px;box-sizing:border-box}button,.b{background:#12302d;border:1px solid #2b5c55;border-radius:10px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -460,7 +460,15 @@ const GRUPQ={"Canlılar Atlası|Kapak": "biodiversity", "Canlılar Atlası|Soy a
 const OZELQ={'Hayvan hücresi|Mikroskop':'cheek cells micrograph','Hayvan hücresi|Elektron mikroskobu':'animal cell TEM'};
 /* ÇERÇEVE KURALI: her başlığa düzeyine ve konusuna göre */
 const KURAL=new Map();
-function kural(n,P){const t=n.tur,ad=n.ad,g=n.alt.length>0,K=(...a)=>['Kapak',...a],graf=()=>UYGUN.Grafik?.has(ad)?['Grafik']:[];
+/* Onaylanan ek çerçeveler. Soyu tükenmişler ad listesinden tanınır. */
+ const SOYU=/(^|[^\p{L}])(mamut|mammuthus|mammut|tyrannosaurus|triceratops|dinozor\p{L}*|dinosauria|trilobit\p{L}*|ammonit\p{L}*|ammonoidea|smilodon|megalodon|otodus|archaeopteryx|pterosauria|ichthyosaur\p{L}*|plesiosaur\p{L}*|dodo|raphus|thylacinus|neanderthal\p{L}*|neanderthalensis|australopithecus|homo erectus)(?![\p{L}])/iu;
+ function kural(n,P){const r=kural0(n,P);if(!r)return r;const t=n.tur,ek=[];
+  if(t==='Canlı'&&SOYU.test(n.ad+' › '+P))ek.push('Fosil');
+  if(t==='Sistem')ek.push('Anatomi');
+  if(t==='Organel'&&/^(Çekirdek|Çekirdekçik|Kloroplast|Vakuol|Büyük vakuol|Mitokondri)$/i.test(n.ad))ek.push('Mikroskop');
+  if(t==='Canlı'&&r.includes('Mikroskop'))ek.push('Yapı şeması');
+  return[...new Set([...r,...ek])]}
+ function kural0(n,P){const t=n.tur,ad=n.ad,g=n.alt.length>0,K=(...a)=>['Kapak',...a],graf=()=>UYGUN.Grafik?.has(ad)?['Grafik']:[];
  if(t==='Canlı'){if(/virüs|virus|viridae|bakteriyofaj/i.test(P))return K('Elektron mikroskobu','Şema','Çoğalma döngüsü');
   const aile=/(idae|aceae)$/i.test(ad),tur_=/^[A-Z][a-z]+ [a-z-]+/.test(ad),cins=!tur_&&!aile&&/(idae|aceae)›[^›]+$/i.test(P),alt_=aile||cins||tur_||(!n.gbif&&!g);
   if(/bakteri|bacteria|arke|archaea|protozoa|chromista|saccharomyces|candida|aspergillus|penicillium|paramesyum|amip/i.test(P))return alt_?K('Mikroskop','Elektron mikroskobu'):/^(Bacteria|Archaea|Eukarya|Animalia|Plantae|Fungi|Protozoa|Chromista|Bakteriler|Arkeler|Ökaryotlar|Hayvanlar|Bitkiler|Mantarlar)$/.test(ad)?K('Soy ağacı'):K('Soy ağacı','Şema');
