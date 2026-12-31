@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-5357801
+Lisans: CC BY 4.0
+Üreten: Reactome: Programmed Cell Death
+Durum: otomatik yerleştirildi, henüz onaylanmadı
