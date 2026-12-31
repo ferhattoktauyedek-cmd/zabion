@@ -72,7 +72,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       bos = cikar(bos, b - (ek.hazirlik || 0) - mola, s + mola);
     };
     for (const x of rutin.sabit || []) {
-      if (x.atla?.includes(gun)) continue;
+      if (x.atla?.includes(gun) || x.bitis < gun || x.ayinGunu && t.getDate() !== x.ayinGunu) continue;
       if (!x.tarih && rutin.tatil?.includes(gun)) continue;
       if (x.tarih ? x.tarih !== gun : x.gunler && !x.gunler.includes(t.getDay())) continue;
       if (i || bit(x) > bas) ekle(x.ad, dk(x.bas), bit(x), 'sabit', { hazirlik: sayi(x.hazirlik) });
@@ -99,6 +99,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       // Zaten yerinde olan ya da bugün geçip giden rutin ikinci kez konmaz
       if (bloklar.some(k => k.tur === 'rutin' && k.ad === x.ad)) continue;
       if (!i && eski.some(k => k.tur === 'rutin' && k.ad === x.ad && eskiSon(k) <= bas)) continue;
+      if (x.atla?.includes(gun) || x.bitis < gun || x.gunler && !x.gunler.includes(t.getDay())) continue;
       if (!x.sonra && !i && dk(x.gec) < bas) continue;
       if (x.aralik > 1 && x.tbas && Math.round((t - new Date(x.tbas + 'T00:00')) / 864e5) % x.aralik !== 0) continue;
       const once = x.sonra && bloklar.find(k => k.ad.toLocaleLowerCase('tr').startsWith(x.sonra.toLocaleLowerCase('tr')));
@@ -117,7 +118,8 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       }
     }
     // Uyku koruması: yatıştan önceki 1 saate ders ve Ar-Ge konmaz
-    const cs = Math.min(dk(rutin.calSon || '22:00'), yat - 60);
+    const gs = rutin.gecSinir;
+    const cs = Math.min(dk(rutin.calSon || '22:00'), yat - 60, gs && gun <= gs.bitis && saatMi(gs.saat) ? dk(gs.saat) : 1e9);
     let argeDk = 0;
     // Ar-Ge: bölünmeyen tek blok
     const tatil = rutin.tatil?.includes(gun) || rutin.bosGun?.includes(t.getDay());
@@ -176,6 +178,9 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       const gun = d.t.toLocaleDateString('sv');
       if (g.yapildi === gun || g.ertelendi === gun || g.baslama > gun) return false;
       let kalan = gunluk ? (g.gunKalan ??= g.sure) : g.kalan;
+      const once = g.onkosul && isler.find(x => x.id === g.onkosul);
+      if (once && (once.kalan > 0 || once.sonraya > 0 || once.bitisGun > gun)) return false;
+      const enErken = once?.bitisGun === gun ? once.bitisDk + mola : 0;
       if (kalan <= 0) return false;
       // Sabitlenen parça o günün payından sayılır; tarihsiz işe aynı gün ikinci parça eklenmez
       if (g.tip === 'tek' && d.sabitDk(g.id)) { if (!g.son) return false; g.gunluk_dk[gun] ??= d.sabitDk(g.id) }
@@ -193,7 +198,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       // Artık birleştirme parçayı büyütmüş olabilir: sınır burada yeniden bakılır
       if (parca > sinirDk) return false;
       const h = g.hazirlik || 0;
-      const cb = dk(rutin.calBas || '09:00'), cs = d.cs;
+      const cb = Math.max(dk(rutin.calBas || '09:00'), enErken), cs = d.cs;
       if (parca + h > d.kota) return false;
       if (g.tip === 'haftalik' && d.bloklar.some(x => x.id === g.id)) return false;
       const sinir = g.son && g.son > simdi ? (g.son - d.t) / 60000 : 1e9;
@@ -205,6 +210,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       if (b === null) return false;
       d.ekle(g.ad, b + h, b + h + parca, 'gorev', { id: g.id, hazirlik: h });
       d.kota -= parca + h;
+      if (!(g.bitisGun > gun)) { g.bitisDk = g.bitisGun === gun ? Math.max(g.bitisDk, b + h + parca) : b + h + parca; g.bitisGun = gun }
       g.gunluk_dk[gun] = (g.gunluk_dk[gun] || 0) + parca;
       calisma[gun] = (calisma[gun] || 0) + parca;
       if (gunluk) g.gunKalan -= parca; else g.kalan -= parca;
