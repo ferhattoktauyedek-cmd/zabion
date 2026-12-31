@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9820460
+Lisans: CC BY 4.0
+Üreten: Reactome: Developmental Cell Lineages of the Endocrine Pancreas
+Durum: otomatik yerleştirildi, henüz onaylanmadı
