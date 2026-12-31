@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-71403
+Lisans: CC BY 4.0
+Üreten: Reactome: Citric acid cycle (TCA cycle)
+Durum: otomatik yerleştirildi, henüz onaylanmadı

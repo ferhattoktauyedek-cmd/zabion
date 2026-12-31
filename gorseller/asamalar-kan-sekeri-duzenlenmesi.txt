@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9033658
+Lisans: CC BY 4.0
+Üreten: Reactome: Blood group systems biosynthesis
+Durum: otomatik yerleştirildi, henüz onaylanmadı
