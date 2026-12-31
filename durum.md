@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 23:28:13 · eklendi: planlayici/arayuz.js · Tek giriş kutusu, sade ekran, görsel rutin ayarı
 - 31.12.2026 22:49:35 · güncellendi: index.html · 31.12.2026: core/muze.html’de Bağlantılı konular büyük sol kutudan sağ altta küçük, kapalı başlayan pencereye taşındı (kullanıcı isteği).
 - 31.12.2026 22:35:51 · güncellendi: index.html · 31.12.2026: core/muze.html’de Bağlantılı konular büyük sol kutudan sağ altta küçük, kapalı başlayan pencereye taşındı (kullanıcı isteği).
 - 31.12.2026 22:35:42 · güncellendi: core/muze.html · Bağlantılı konular sağ altta küçük, açılır kapanır pencere oldu.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 16:08:41 · güncellendi: core/core.html · Kapak çerçeveleri Wikipedia madde görselinden doğrudan doldurulabiliyor (telefonda denenmedi).
 - 30.12.2026 15:59:48 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
 - 30.12.2026 15:55:17 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
-- 30.12.2026 15:48:16 · güncellendi: core/muze.html · Boş görsel çerçeveleri gizlendi (telefonda ve tablette denenmedi).
