@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-5653890
+Lisans: CC BY 4.0
+Üreten: Reactome: Lactose synthesis
+Durum: otomatik yerleştirildi, henüz onaylanmadı

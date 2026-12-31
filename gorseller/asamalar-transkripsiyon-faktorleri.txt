@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-198725
+Lisans: CC BY 4.0
+Üreten: Reactome: Nuclear Events (kinase and transcription factor activation)
+Durum: otomatik yerleştirildi, henüz onaylanmadı
