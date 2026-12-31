@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 13:53:33 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller 200’lük toplu kaydediliyor (denenmedi).
 - 31.12.2026 13:53:21 · güncellendi: core/muze.html · Görsel klasörü artık 1000 dosya sınırı olmadan okunuyor (denenmedi).
 - 31.12.2026 13:37:55 · güncellendi: core/core.html · GitHub’da site kapalıyken de görsel toplayan robot eklendi (Başlat ve Durdur düğmeli; denenmedi).
 - 31.12.2026 13:26:42 · güncellendi: core/core.html · Müzede tıklanan başlığın görselleri kendiliğinden bulunup kaydediliyor; yerleşenlerde Canlılar Atlası ayrı bölüm oldu (telefonda denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 29.12.2026 21:34:59 · güncellendi: index.html · 29.12.2026: core/core.html’de Biyolojik Yapılar’a Organlar ve Sistemler eklendi; Sistemler seçimi hayvan dokularından kaldırıldı, Hayvanlar’da duruyor (telefonda denenmedi).
 - 29.12.2026 21:34:46 · güncellendi: core/core.html · Biyolojik Yapılar'a Organlar ve Sistemler eklendi; Sistemler seçimi hayvan dokularından kaldırıldı (telefonda denenmedi).
 - 29.12.2026 21:23:37 · güncellendi: index.html · 29.12.2026: Devir notu ve Core linki eklendi.
-- 29.12.2026 21:20:54 · güncellendi: core/core.html · Bir başlık açılınca aynı düzeydeki diğerleri kapanıyor; hayvanlar ve hayvan dokuları için Görsel Tasarımcıya seçilebilir Sistemler eklendi (telefonda denenmedi).
