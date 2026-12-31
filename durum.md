@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 31.12.2026 22:35:42 · güncellendi: core/muze.html · Bağlantılı konular sağ altta küçük, açılır kapanır pencere oldu.
 - 31.12.2026 22:20:09 · güncellendi: core/core.html · “Alt doldur” düğmesinin çalışmama hatası giderildi; durum yazısı üstte sabit duruyor.
 - 31.12.2026 22:18:16 · güncellendi: core/muze.html · Sol alta Bağlantılı konular kutusu eklendi; metinler onaysız, dipnotlu gösteriliyor (denenmedi).
 - 31.12.2026 22:11:36 · güncellendi: core/muze.html · Anlatım metinleri onaysız gösteriliyor; dipnot, kaynakça, rahat paragraf düzeni ve inceleme notu eklendi (denenmedi).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 30.12.2026 15:48:16 · güncellendi: core/muze.html · Boş görsel çerçeveleri gizlendi (telefonda ve tablette denenmedi).
 - 30.12.2026 15:42:10 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
 - 30.12.2026 15:31:22 · güncellendi: core/core.html · Görsel motoruna otomatik doldurma ve onaylanmayanı kaldırma eklendi (telefonda denenmedi).
-- 30.12.2026 15:12:09 · güncellendi: core/core.html · Yapay zekâ destekli görsel arama, çerçeve kuralları ve çerçeveye özel ret eklendi (telefonda denenmedi).
