@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-3642279
+Lisans: CC BY 4.0
+Üreten: Reactome: TGFBR2 MSI Frameshift Mutants in Cancer
+Durum: otomatik yerleştirildi, henüz onaylanmadı
