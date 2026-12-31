@@ -1,7 +1,7 @@
 <!doctype html><!--
 zb-yol: core/muze.html
 zb-ne: Yeni sade müze arayüzünün deneme sayfası; başlıkları ve onaylı görselleri Core'dan okur
-zb-degisiklik: Boş görsel çerçeveleri gizlendi (telefonda ve tablette denenmedi).
+zb-degisiklik: Tıklanan başlığın boş görselleri kendiliğinden bulunup gösteriliyor ve sahibin cihazında kaydediliyor (telefonda denenmedi).
 --><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Zabion</title><style>
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:#06121a;color:#eafff7;font:16px/1.5 system-ui,sans-serif}
@@ -115,7 +115,7 @@ function goster(){
  const L=C.eval('sekmeler')(n.ad,n.tur).filter(s=>s.acik).map(s=>{
   const k=C.eval('yuva')(n.ad,n.tur,s.ad).k,f=dosyalar.find(d=>d.replace(/\.(jpg|png|webp)$/,'')===k);
   return{ad:s.ad,k,yol:f?'../gorseller/'+f:s.ad==='Çizim'&&eski?'../'+eski.yol:''}}).filter(s=>s.yol);/* boş çerçeve gösterilmez */
- const bas=s=>{$('#bilgi').querySelectorAll('button').forEach(b=>b.classList.remove('s'));[...$('#sek').children].forEach(b=>b.classList.toggle('s',b.textContent===s.ad));$('#kay').textContent='Kaynak bilgisi yok.';
+ const bas=s=>{$('#bilgi').querySelectorAll('button').forEach(b=>b.classList.remove('s'));[...$('#sek').children].forEach(b=>b.classList.toggle('s',b.textContent===s.ad));$('#kay').textContent=s.not||'Kaynak bilgisi yok.';
   if(!s.yol){$('#cer').textContent='Bu görsel henüz eklenmedi.';return}
   const im=el('img',{src:s.yol,alt:gorunen(n)+' · '+s.ad});let den=0;
   /* yeni yüklenen görsel yayına çıkana kadar beklenir */
@@ -125,8 +125,19 @@ function goster(){
   if(s.yol.startsWith('../gorseller/'))fetch('../gorseller/'+s.k+'.txt',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{if(t&&sec===n){$('#kay').textContent=t;$('#kay').style.whiteSpace='pre-wrap'}})};
  for(const s of L)el('button',{textContent:s.ad,className:s.yol?'':'bos',onclick:()=>bas(s)},$('#sek'));
  bilgi(n);
- if(n.grup){grup(n,bas);return}
- const ilk=L.find(s=>s.yol)||L[0];if(ilk)bas(ilk);else $('#cer').textContent='Bu konunun görseli henüz eklenmedi.'}
+ if(n.grup){grup(n,bas);otomatik(n,L,bas);return}
+ const ilk=L.find(s=>s.yol)||L[0];if(ilk)bas(ilk);else $('#cer').textContent='Görsel aranıyor…';
+  otomatik(n,L,bas)}
+
+/* boş çerçeveler tıklanınca internetten gelir; arama ve kayıt Core'un kendi kodundadır */
+async function otomatik(n,L,bas){
+ if(!C.zbMuze)return;const var_=new Set(dosyalar.map(d=>d.replace(/\.(jpg|png|webp)$/,''))),burada=()=>sec?.id===n.id&&$('#ad').textContent===gorunen(n);
+ try{await C.zbMuze(n,ust===kok.find(k=>k.id==='Canlılar Atlası'||k.ad==='Canlılar Atlası')?.id,k=>var_.has(k),(ad,y,x)=>{
+  if(!burada())return false;if([...$('#sek').children].some(b=>b.textContent===ad))return true;
+  const s={ad,k:y.k,yol:x.u,not:'Kaynak: '+x.s+'\nLisans: '+x.l+'\nÜreten: '+x.a+'\nDurum: otomatik, henüz onaylanmadı'};
+  el('button',{textContent:ad,onclick:()=>bas(s)},$('#sek'));
+  if(!n.grup&&!$('#cer').querySelector('img,.yazi'))bas(s);return true},t=>{$('#durum').textContent=t})}catch(h){$('#durum').textContent='Görsel aranamadı: '+h.message}
+ if(burada()&&!n.grup&&!$('#cer').querySelector('img,.yazi'))$('#cer').textContent='Bu konu için uygun görsel bulunamadı.'}
 
 /* grup başlığı (ör. Bakteriler): alt başlıkları listeler, bilgi bölümleri de açılır */
 function grup(n){
@@ -171,6 +182,7 @@ $('#ara').oninput=()=>{clearTimeout(zaman);const q=kucult($('#ara').value.trim()
  C.eval('bsl='+JSON.stringify({ek:{},ad:{},sil:{},yol:{},...bsl})+';ayar='+JSON.stringify(ayar));
  try{const r=await fetch('https://api.github.com/repos/'+repo+'/contents/gorseller');if(r.ok)dosyalar=(await r.json()).map(f=>f.name);else throw 0}
  catch(h){el('div',{className:'k',textContent:'Onaylı görsel listesi alınamadı, biraz sonra yenile.'},$('main'))}
+   try{C.zbMuzede=true;await C.motorGorsel()}catch(h){console.warn(h)}
  agac();ust=kok.find(n=>n.id==='by')?.id||kok[0].id;sec=kok.find(n=>n.id===ust);ciz();goster();
 }catch(h){$('#durum').textContent='Müze açılamadı: '+(h.message||h)}})();
 </script></body></html>
