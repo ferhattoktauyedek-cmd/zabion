@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-5578768
+Lisans: CC BY 4.0
+Üreten: Reactome: Physiological factors
+Durum: otomatik yerleştirildi, henüz onaylanmadı
