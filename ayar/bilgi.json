@@ -2302,22 +2302,599 @@
  },
  "g7": {
   "baslik": "Protozoa",
-  "metin": "## Protozoa Tanımı ve Tarihsel Evrimi\n\nProtozoa, Yunancadaki \"protos\" (ilk) ve \"zoia\" (hayvanlar) sözcüklerinin birleşiminden türetilmiş olup, genellikle mikroskobik boyutlarda, tek hücreli ve **ökaryot** (çekirdeği ve zarlı organelleri bulunan hücre) yapıdaki canlıları kapsayan bir **Protista** (bitki, hayvan ve mantar krallıkları dışında kalan ökaryotik organizmaların oluşturduğu üst grup) alt âlemidir. Bu organizmalar tek hücreli düzeyde varlık sürdürmelerine rağmen, çok hücreli canlılarda gözlenen beslenme, hareket, uyarılabilme ve üreme gibi hayatsal işlevlerin birçoğunu eksiksiz bir şekilde yerine getirme kapasitesine sahiptir. \n\nTarihsel süreçte, bu canlıların hücresel düzeyde özelleşmiş doku ve organ sistemlerinden yoksun olmasına karşın karmaşık davranışlar sergilemesi, ilk bilim insanlarını yanıltmıştır. 19. yüzyılın başlarında vücut maddesi çok hücreli dokular gibi hücrelere ayrılmamış organizmalar olarak kabul edilen bu grup, \"hücresizler\" yaklaşımıyla ele alınmış ve hayvanlar âleminin en ilkel üyeleri olarak değerlendirilmiştir. Bu yaklaşımın temelini atan Alman zoolog Georg August Goldfuss, 1818 yılında **Protozoa** (ilk hayvanlar) taksonunu **Animalia** (hayvanlar âlemi) içinde bir sınıf olarak kurmuştur. Goldfuss'un bu sınıflandırmayı yapmasındaki temel tetikleyici neden, bu organizmaların avlanma ve aktif yer değiştirme gibi tipik hayvansal davranışlar sergilemesi ve bitkiler ile alglerde yaygın olarak bulunan rijit hücre duvarından yoksun olmasıdır. \n\n1848 yılında Theodor Schwann ve Matthias Schleiden'in geliştirdiği hücre teorisinin ve daha gelişmiş mikroskopların ortaya çıkmasıyla birlikte, zoolog C. T. von Siebold çığır açan bir yeniden tanımlama yapmıştır. Von Siebold, siliyatlar ve amipleyler gibi protozoanların vücutlarının, tıpkı bitki ve hayvan dokularını inşa eden birimler gibi tek bir hücreden oluştuğunu kanıtlamış ve Protozoa'yı çok hücreli tüm **Metazoa** (gerçek çok hücreli hayvanlar) formlarını dışarıda bırakacak şekilde yalnızca tek hücreli yapılarla sınırlamıştır. Aynı dönemde grubu bir şube seviyesine yükseltmiştir. Otto Bütschli ise bu birimi \"tek hücreli hayvanlar\" kompozisyonunda bir alt âlem veya şube olarak benimsemiş ve \"protozoolojinin mimarı\" olarak anılmaya başlanmıştır.\n\n19. yüzyılın sonlarına doğru, iki âlemlü (bitki ve hayvan) sistemin geçerliliği sarsılmaya başlamıştır. Birçok organizmanın hem bitki hem de hayvan kriterlerini aynı anda taşıdığı fark edilmiştir; örneğin, *Euglena* gibi kamçılı formlar bitkiler gibi fotosentez yaparken, hayvanlar gibi organik maddeyle beslenebilmekte ve aktif hareket edebilmektedir. Bu çelişkiyi çözmek amacıyla John Hogg, Protozoa terimine karşı çıkmış ve tek hücreli algler ile protozoanları içeren \"Primigenum\" (sonraları Protoctista) krallığını önermiştir. 1866 yılında Ernst Haeckel ise üçüncü bir yaşam krallığı olarak **Protista**'yı teklif etmiş, tek hücreli organizmaları veya farklılaşmamış basit kolonileri bu çatı altında toplamıştır.\n\n20. yüzyılın ortalarına kadar Protozoa, hayvanlar âleminin ilkel bir uzantısı veya tek hücreli hayvanlar olarak zooloji departmanlarında incelenmeye devam etmiştir. Ancak 1970'li yıllara gelindiğinde evrimsel biyolojide devrim niteliğinde bir ilke benimsenmiştir: Tüm taksonların **monofiletik** (aynı ortak atadan evrimleşmiş ve o atanın tüm soy kollarını eksiksiz içeren doğal grup) olması zorunluluğu getirilmiştir. Geleneksel Protozoa kavramı bu standartları karşılamamaktadır; çünkü bu grup içindeki organizmaların bir kısmı bitkilere veya mantarlara, hayvanlardan daha yakın akraba olup, grup üyeleri tek bir ortak atadan türese bile tüm torunlarını kapsamamaktadır (bazı gruplar dışarıda bırakıldığı için takson **parafiletik** özellik gösterir ya da farklı kökenlerden toplandığı için **polifiletik** yapıdadır). Bu evrimsel uyuşmazlık nedeniyle, protozoanların doğrudan hayvanlarla gruplandırılması ve onlara yakın akraba muamelesi yapılması bilimsel olarak sürdürülemez hale gelmiştir. \n\nGünümüzde \"Protozoa\" terimi katı bir kladistik kategori olarak değil, heterotrofi (hazır besin alma) yoluyla beslenen, hayvan, bitki veya mantar olmayan tek hücreli protistleri tanımlamak için gevşek bir terim veya gayriresmî bir grup olarak kullanılmaktadır. Taksonomik belirsizlikler, Uluslararası Protistologlar Derneği'nin (eski adıyla Protozoolohlar Derneği) 2005 yılında isim değiştirmesine ve 2012 yılındaki sınıflandırmasında eski Protozoa şubesine ait üyelerin çok farklı ökaryotik süper gruplara dağıtılmasına yol açmıştır.\n\nÖzetle: Protozoa, tarihsel süreçte \"hücresiz hayvanlar\" ve Goldfuss'un öncülüğünde Animalia içinde bir sınıf olarak tanımlanmışken, günümüzde modern moleküler ve filogenetik kriterler doğrultusunda bu yaklaşımın polifiletik/parafiletik doğası anlaşılmış ve canlılar sistemindeki yerleri heterotrofik tek hücreli ökaryotlar olarak yeniden düzenlenmiştir.\n\n## Sınıflandırma Sistemleri ve Geçmişten Günümüze Filogenetik Yaklaşımlar\n\nProtozoa grubunun sınıflandırılması, tarihsel süreçte morfolojik gözlemlerden moleküler genetik analizlere doğru evrilmiştir. On dokuzuncu yüzyılın başlarında Georg August Goldfuss tarafından ortaya atılan **Protozoa** sınıfı, bitki ve alglerde bulunan hücre duvarının eksikliği ile hareket ve avlanma gibi hayvansal davranışlar sergilemeleri nedeniyle başlangıçta Animalia âlemi içinde yer almıştır. Bu yaklaşım, canlıların bitkiler ve hayvanlar olmak üzere iki ana krallığa ayrıldığı ikili sınıflandırma sistemine dayanıyordu. Ancak on dokuzuncu yüzyılın ikinci yarısından itibaren hem bitki hem de hayvan özellikleri gösteren öglena gibi organizmaların keşfi, bu sistemin sınırlarını zorlamıştır. John Hogg ve Ernst Haeckel gibi doğa bilimciler, tek hücreli organizmaların bitki veya hayvan olarak sınıflandırılamayacağını savunarak Protista veya Protoctista gibi yeni krallık önerileri getirmişlerdir. Yirminci yüzyılın ortalarına gelineğinde, mantarların bitki olmadığının ve tek hücreli protozoaların hayvanlarla doğrudan bir akrabalığı bulunmadığının anlaşılmasıyla birlikte **Protista** alt âlemi veya krallık düzeyi genel kabul görmüştür.\n\nTarihsel sınıflandırma denemelerinde organizmalar öncelikli olarak morfolojik kriterlere ve hareket organellerine göre gruplandırılmıştır. Bu bağlamda, tartışmasız kabul edilen evrensel bir sistem kurulamamış olsa da, Protozoa geleneksel olarak dört ila beş ana sınıf altında incelenmiştir. Bunlar **Amoebozoa**, **Ciliata**, **Cnidosporidia**, **Flagellata** ve **Sporozoa** (Apicomplexa, Myxozoa, Microsporidia içeren grup) olarak sıralanmıştır. Örneğin, yalancıayaklarla hareket edenler Amoebozoa, sillerle hareket edenler Ciliata, kamçılarla hareket edenler ise Flagellata grubu içinde değerlendirilmiştir. Thomas Cavalier-Smith ve işbirlikçileri tarafından 1981'den itibaren önerilen sistemlerde ise Protozoa bazen bir krallık olarak ele alınmış, Ruggiero ve arkadaşlarının 2015 yılındaki şemasında ise Euglenozoa, Amoebozoa, Metamonada, Choanozoa sensu Cavalier-Smith, Loukozoa, Percolozoa, Microsporidia ve Sulcozoa olmak üzere sekiz phylum bu krallık altında toplanmıştır.\n\nOn dokuzuncu yüzyıldan itibaren taksonomik kriterlerde köklü değişimler yaşanmıştır. C. T. von Siebold, hücre teorisinin ışığında protozoaların tek hücreli yapısını kanıtlayarak grubu tüm çok hücreli hayvanlardan (Metazoa) ayırmış, protozoaları Infusoria ve kamçılılar olarak ikiye bölmüştür. Yirminci yüzyılın sonlarına, özellikle 1970'lere gelindiğinde, taksonomi anlayışında katı kurallar benimsenmiştir. Buna göre tüm taksonların **monofiletik** (tüm üyelerin kendisi de o taksonda yer alan ortak bir atadan türediği) ve **holofiletik** (ilgili ortak atanın bilinen tüm soyundan gelenleri içeren) olması zorunluluğu getirilmiştir. Geleneksel Protozoa grubu bu standartları karşılamamaktadır; çünkü bu grup içindeki organizmaların bir kısmı ortak bir atayı paylaşırken, diğer kısımlar farklı evrimsel kollardan türemiştir ve bu durum grubun **parafiletik** yapıda olmasına yol açmıştır. Bu nedenle protozoaların hayvanlarla doğrudan gruplandırılması ve yakın akraba kabul edilmesi gerekçelendirilemez hale gelmiştir.\n\nGünümüz sınıflandırma sistemlerinde morfolojik kriterlerin yerini moleküler genetik veriler, özellikle **18S rRNA** dizileme analizi almıştır. Uluslararası Protistologlar Derneği (International Society of Protistologists) tarafından 2012 yılında yayımlanan ökaryot sınıflandırma sisteminde, eski phylum Protozoa üyeleri morfolojik benzerliklerine göre değil, genetik akrabalıklarına dayanarak çeşitli **supergroup** (üst grup) yapıları içine dağıtılmıştır. Bu moleküler yaklaşım, geleneksel grupların aslında yapay olduğunu ve hareket organelleri benzerliğinin yakın akrabalık anlamına gelmediğini göstermiştir. Örneğin, sillerle hareket eden Ciliata ve parazit Apicomplexa grupları Alveolata üst grubu altında incelenirken, diğer protozoan formlar Discoba, Metamonada ve Amoebozoa gibi farklı evrimsel soy hatlarına yerleştirilmiştir. Bu bağlamda, Protozoa terimi günümüzde katı bir kladistik birimi ifade etmekten ziyade, heterotrof beslenen, hayvan, bitki veya mantar olmayan tek hücreli ökaryotik protistleri tanımlamak için gevşek bir terim olarak kullanılmaya devam etmektedir.\n\nÖzetle: Protozoa sınıflandırması, başlangıçtaki \"hücresiz hayvanlar\" ve hareket organellerine dayalı morfolojik yaklaşımlardan, 18S rRNA gibi moleküler genetik veriler kullanan modern filogenetik sistemlere evrilmiştir. Geleneksel grubun monofiletik standartları karşılamayan parafiletik bir yapı sergilemesi, üyelerinin günümüzde farklı üst gruplara dağıtılmasına neden olmuştur.\n\n## Hücresel Yapı ve Organeller\n\nProtozoa sitoplazmasında, çok hücreli ökaryotik organizmalarda olduğu gibi çeşitli yaşamsal faaliyetleri yürüten özelleşmiş yapılar olan **organel** bulunur. Bu canlıların çoğunun sitoplazmasında bir adet **çekirdek** bulunmasına **monoenergid** yapı adı verilir; bazı türler ise her zaman birden fazla çekirdek taşıyarak **polienergid** durum sergiler, nitekim bazı türler de yaşamlarının belirli evrelerinde çok çekirdekli bir form kazanır. Hücre içi sentez, taşıma, enerji üretimi ve madde paketleme gibi temel işlevler için çekirdeğin yanı sıra **endoplazmik retikulum**, **ribozom**, **golgi aygıtı** ve **mitokondri** gibi organeller görev yapar. Hücre içi sindirim süreçlerinden **lizozom** sorumluyken, oksidatif tepkimelerin ve metabolik atıkların yönetilmesinde **peroksizom** işlev görür. Hücrenin iç iskeletini ve şekil dayanıklılığını sağlayan, aynı zamanda organel ve moleküllerin hücre içinde taşınmasını organize eden **mikrotübüller** ve **filamentler** sitoplazmanın yapısal bütünlüğünü destekler.\n\nÖzetle: Protozoan hücreler, monoenergid veya polienergid çekirdek yapılarına ek olarak endoplazmik retikulum, ribozom, golgi aygıtı, mitokondri, lizozom, peroksizom ile mikrotübül ve filamentlerden oluşan kompleks bir organel sistemine sahiptir. Bu yapılar, tek hücreli organizmanın metabolik, sentetik ve yapısal gereksinimlerini eksiksiz biçimde karşılar.\n\n## Hücre Zar Çeşitleri ve Destek Yapıları\n\nBitki, mantar ve pek çok alg türünün aksine, protozoanların büyük çoğunluğunda katı ve rijit bir **hücre duvarı** bulunmaz; bunun yerine hücreler, hücre hareketine izin veren esnek zar yapılarıyla sarılmıştır. Bu esneklik ve yapısal organizasyon, hücrenin çevresiyle etkileşimini ve yer değiştirmesini doğrudan belirler. Bazı protozoalarda, örneğin siller ve öglena benzeri kamçılılarda (**euglenozoans**), hücrenin dış zarı sitoskeletal bir altyapı ile desteklenir; bu yapıya **pellicle** adı verilir. **Pellicle**, özellikle locomasyon (hareket) sırasında hücreye belirli bir şekil kazandırır ve yapısı esnek ve elastikten oldukça rijit formlara kadar çeşitlilik gösterebilir. \n\nCiliata ve Apicomplexa gruplarında **pellicle**, birbirine sıkıca tutunmuş **alveol** adı verilen zar altı veziküllerin oluşturduğu bir katmanı kapsar. Euglenidlerde ise **pellicle**, vücut uzunluğu boyunca spiral biçimde yerleşmiş protein şeritlerinden oluşur; bu durumun bilinen klasik örnekleri **euglenoids** ve Paramecium cinsidir. Bazı protozoan türlerinde **pellicle** yüzeyi, fimbri yapışma piliyle yüzeye tutunan epibiyotik bakterilere ev sahipliği yapar. Bunun yanı sıra, bazı protozoalar tam olarak kapanmayan, gevşek yapılı mahfazalar olan **lorika** içinde yaşar; örneğin kol Yakalı kamçılılar (**Choanoflagellates**) organik bir **lorika** ya da silisli salgılardan oluşan bir **lorika** taşır. **Lorika** yapıları ayrıca yeşil öglenidlerde, folikulinidler gibi çeşitli sillerde, testli amiplerde (**testate amoebae**) ve foraminiferlerde yaygın olarak görülür.\n\nÇeşitli protozoanların yüzeyi, koruyucu bir rol üstlendiği kabul edilen pul ve/veya **spikül** tabakasıyla kaplıdır; bu durum *Cochliopodium* amibi, pek çok merkez güneş heliozoyası (**centrohelid heliozoa**) ve sinurofitlerde (**synurophytes**) açıkça gözlenir. Aktinofriid heliozoyalarda (**actinophryid heliozoa**) ise bu pullar yalnızca organizma kist oluşturduğunda meydana gelir. Bazı protozoanların gövde yapıları ise hücresel düzeyde genellikle inorganik kökenli rijit elemanlar tarafından içten desteklenir; bu durum Akantarya (**Acantharea**), Pilosistinya (**Pylocystinea**), Feodarya (**Phaeodarea**)—topluca **Radiolaria** olarak adlandırılır—ve Ebriyida (**Ebriida**) gruplarında net olarak görülür.\n\nÖzetle: Protozoalar rijit hücre duvarından yoksun olup, hareket yeteneğini koruyan esnek zar yapılarına ve **pellicle**, **lorika**, pul veya **spikül** gibi iskelet elemanlarına sahiptir. Bu özelleşmiş destek sistemleri, hücreye şekil verirken aynı zamanda dış etkenlere karşı koruma ve mekanik bütünlük sağlar.\n\n## Hareket Sistemleri ve Mekanizmaları\n\nProtozoaların sucul ortamlarda ve toprakta hayatta kalabilmesi, besin kaynaklarına ulaşabilmesi ve uygun çevresel koşulları arayabilmesi için özelleşmiş **locomotion** (hareket) sistemleri hayati önem taşır. Bu canlılar, evrimsel süreçte farklı morfolojik yapılara dayanan çeşitli hareket mekanizmaları geliştirmiştir. Geleneksel sınıflandırmada bu yapılar temel alınmış olup, kamçılılar (undulating and beating flagella yardımıyla hareket edenler), silliler (**cilia** adı verilen kıl benzeri yapılar kullananlar) ve amoebalar (sitoplazmanın geçici uzantıları olan **pseudopodia** kullananlar) şeklinde kategorize edilmiştir; ayrıca amipli menenjit gibi pek çok protozoa hem pseudopodia hem de flagella yapılarını birlikte kullanabilmektedir.\n\nYalancıayaklar ile hareket eden organizmalarda, sitoplazmanın geçici uzantıları olan **pseudopodia** (yalancı ayaklar) hücrenin hareketini ve fagositoz yoluyla besin maddelerini sarmalamasını sağlar. Kamçılıların hareket organeli olan **flagella** (kamçılar), dalgalı ve vuruş hareketleri üreterek sıvının içerisinde ilerlemeyi sağlar; bazı türlerde ise daha kısa yapıdaki kıl benzeri **cilia** (siller) koordineli bir şekilde çırparak hücreyi iter. Bunun yanı sıra bazı protozoa türleri substrata tutunur veya kist oluşturur, bu nedenle etrafta hareket etmezler ve **sessil** (sabit) evrede kalırlar. \n\nSessil evredeki çoğu protozoa, hücre bölünmesinden sonraki dönem gibi yaşam döngülerinin belirli aşamalarında hareket etme yeteneğine kavuşur. Bu bağlamda, aktif olarak hareket eden evreler için **theront** terimi kullanılırken, beslenen evreleri ifade etmek için **trophont** (veya trophozoite) terimi benimsenmiştir. Bu evre değişimi, organizmanın hem besin arama stratejilerini hem de yayılma kapasitesini doğrudan belirler.\n\nÖzetle: Protozoalar, pseudopodia, flagella, cilia ve tentaküller gibi özelleşmiş yapılar ve bu yapıların motor proteinleri ile etkileşimi sayesinde locomotion gerçekleştirir; ayrıca yaşam döngülerine bağlı olarak theront ve trophont evreleri arasında geçiş yaparak hareketlilik durumlarını değiştirebilirler.\n\n## Beslenme Stratejileri ve Sindirim Mekanizmaları\n\nTüm protozoalar **heterotrofi** (besinlerini dış ortamdan hazır olarak alan organizma yapısı) metabolizmasına sahiptir; bu doğrultuda besin maddelerini diğer organizmalardan ya da organik artık suspensiónlarından türetirler. Serbest yaşama adapte olmuş protozoalar, bakterileri, tek hücreli veya filamentli algleri, mikro mantarları ve mikroskobik kadavraları avlayarak beslenirler; bu süreçte mikrobiyal besin ağının temel tüketicileri olarak görev yaparlar. Serbest yaşayanların yanı sıra birçok protozoa parazitik yaşam döngüsü sürdürür ve konak organizma içinde karmaşık beslenme stratejileri geliştirir. Beslenmenin temel mekanizması, büyük besin partiküllerinin hücre içine alınması veya çözünmüş maddelerin hücre zarı aracılığıyla transfer edilmesidir.\n\nPartiküllü besin alımı, **fagositoz** (hücrenin yalancıayaklar veya özelleşmiş yapılar yardımıyla katı besin partiküllerini zarla çevirerek içeri alması) mekanizmasıyla gerçekleşir. Bu süreçte amoebalar, besin partiküllerini **pseudopodia** (sitoplazmanın geçici uzantıları) adı verilen yapılarla sararak hücre içine alır. Alternatif olarak bazı protozoalar, besinleri doğrudan **cytostome** (hücre ağzı) adı verilen özelleşmiş ağız benzeri bir açıklıktan içeri alırken, bazıları ise sertleştirilmiş yutma organelleri kullanır. Katı maddelerin yanı sıra sıvıların ve çözünmüş moleküllerin alımı **pinositoz** (sıvı fazdaki çözünmüş organik maddelerin veya mikro partiküllerin zar çöküntüleriyle hücre içine alınması) yoluyla yürütülür. Buna ek olarak, hücre zarı üzerinden çözünmüş organik maddelerin doğrudan emilmesi **osmotrofi** (çözünmüş organik maddelerin osmotik yolla hücre yüzeyinden emilmesi) süreciyle sağlanır. Hücre içi sindirim ve besin maddelerinin işlenmesi tamamlandıktan sonra, artık maddelerin dışarı atılması genellikle özelleşmiş bir dışkılama deliği olan **cytoproct** (hücre anüsü) yapıları aracılığıyla gerçekleştirilir.\n\nParazitik formlar, yaşam döngülerinin farklı evrelerinde beslenme stratejilerini köklü biçimde değiştirebilirler. Örneğin sıtma etkeni olan *Plasmodium* cinsi parazit, konak kırmızı kan hücresi içinde olgunlaşırken ilk aşamada pinositoz yoluyla beslenirken, olgunlaşma sürecinde kırmızı kan hücresi içinde özel bir beslenme organeli olan cytostome geliştirir. Bu evre değişimi, parazitin konak içi metabolik gereksinimlerine uyum sağlamasını ve besin verimliliğini artırmasını tetikler.\n\nProtozoalar yalnızca heterotrof olmakla kalmayıp, bazı durumlarda **miksotrofi** (hem heterotrof hem de ototrof beslenme stratejilerini aynı anda veya koşula bağlı olarak bir arada yürütme yeteneği) sergileyebilirler. Miksotrof organizmalar, heterotrof beslenmeyi ototrofik süreçlerle birleştirirler. Bu bağlamda, bazı protozoalar **kleptoplasti** (av organizmalardan kloroplast çalma ve bunları kendi hücre gövdelerinde işlevsel tutarak fotosentez yapmaya devam etme süreci) uygular. Örneğin *Mesodinium rubrum* adlı silli protozoa, beslendiği kriptofit alglerden işlevsel plastidleri alarak kendi bünyesinde tutar ve bu sayede ototrofi yoluyla beslenmesini sürdürür. Bu çalınan plastidler, *Mesodinium rubrum* avlayan *Dinophysis* cinsine ait dinoflagellatlar tarafından dahi devralınabilir ve bu köleleştirilmiş plastidler *Dinophysis* içinde aylarca işlev görmeye devam eder.\n\nBir diğer gelişmiş beslenme ve hayatta kalma ortaklığı **zoochlorella endosimbiyozu** (büyük hücrenin membranları içinde yaşayan simbiyotik fotosentetik alglerin konakta sindirilmeden yaşayıp besin sağlaması) olgusudur. Bu ilişkide, algler konak hücre tarafından sindirilmez; aksine konak hücrenin zarları içinde yaşayıp çoğalır ve hücre bölünmesi ürünleri arasında dağıtılırlar. Konak organizma, bu algsel endosimbiyontlar sayesinde besinlerinin bir kısmını doğrudan temin eder ve alg fotosentezi sonucunda üretilen oksijen sayesinde anoksik (oksijensiz) koşullarda hayatta kalma avantajı kazanır.\n\nÖzetle: Protozoalar, heterotrof beslenme temelinde fagositoz, pinositoz ve osmotrofi mekanizmalarını kullanarak katı ve çözünmüş maddeleri alırken; cytostome ve cytoproct yapıları bu süreci yönlendirir; ayrıca kleptoplasti ve zoollorella endosimbiyozu gibi miksotrof stratejilerle metabolik esneklik kazanırlar.\n\n## Enerji, Metabolizma ve Osmoregülasyon\n\nProtozoalar, tek hücreli organizmalar olarak metabolik faaliyetlerini sürdürebilmek ve iç ortamlarının kararlılığını korumak için çeşitli fizyolojik mekanizmalar geliştirmiştir. Canlıların sitoplazmaları, çevrelerindeki su ortamına göre genellikle hipertonik (çözünmüş madde derişimi yüksek) bir yapı sergiler. Bu ozmotik fark, suyun osmoz kuralları gereği sürekli olarak hücre içine akmasına neden olur; bu durum kontrol edilmediğinde hücrenin şişerek turgor basıncı nedeniyle patlamasına yol açar. Bu ozmotik baskıyla başa çıkmak ve hücresel homeostazı sağlamak için tatlı su protozoalarında en belirgin özelliklerinden biri, ritmik olarak şişen ve küçülen **vurgan (kontraktil) koful** (su ve çözünmüş atıkları hücre dışına pompalayan özelleşmiş organel) varlığıdır. \n\nVurgan kofulun çalışması, enerji gerektiren dinamik bir döngüdür. Süreç adım adım şöyle işler: İlk olarak diastol evresinde, hücre içerisindeki fazla su ve metabolik faaliyetler sonucu oluşan azotlu atıklar, sitoplazmadan toplanarak kofulun içerisine pompalanır ve koful suyla dolarak ritmik olarak şişer. Bunu izleyen sistol evresinde ise koful aniden büzülür ve içeriğini hücre zarındaki bir por aracılığıyla dış ortama fırlatır. Bu ritmik şişme ve küçülme döngüsü, hücre içi su dengesinin (osmoregülasyon) korunmasını ve hücresel atıkların uzaklaştırılmasını kesintisiz olarak sağlar. Bu mekanizma aksarsa, hücre sürekli giren suyu dışarı atamayacağı için aşırı şişer ve nihayetinde plazma zarının gerilerek yırtılmasıyla inaktivasyona uğrar.\n\nBununla birlikte, her protozoada bu yapı bulunmaz; birçok denizel türde ve parazitlerde bu vurgan kofullar görülmez. Denizel protozoalar, yaşadıkları deniz suyunun osmotik dengesi hücre içi sıvılarıyla izotonik (eşdeğer yoğunlukta) olduğu için yoğun bir su giriş baskısı altında kalmazlar; bu yüzden vurgan koful gibi maliyetli bir sisteme ihtiyaç duymazlar. Parazit protozoalar ise genellikle konak organizmanın izotonik veya benzer dengedeki sıvıları içinde yaşadıklarından osmotik şoktan korunmuştur. \n\nEnerji metabolizması bağlamında protozoalar, karbonhidrat, lipit ve amino asitlerin oksidasyonu yoluyla ATP üretmek üzere mitokondri organellerini kullanır. Hücresel solunum süreçleri, glikoliz ile başlar ve oksijenli solunum yapan türlerde Krebs döngüsü ile oksidatif fosforilasyon evreleriyle mitokondri iç zarında devam eder; böylece hayatsal faaliyetler için gerekli enerji sağlanır.\n\nÖzetle: Protozoalar osmotik dengelerini ve atık uzaklaştırma işlemlerini vurgan kofulun ritmik diastol ve sistol döngüleriyle sağlarken, bu yapı denizel ve parazit türlerde bulunmaz; hücresel enerji üretimi ise mitokondriyal solunum süreçleriyle gerçekleştirilir.\n\n## Aşeysiz Üreme Çeşitleri\n\nProtozoalar, yaşam döngülerini sürdürmek ve popülasyonlarını artırmak amacıyla ağırlıklı olarak **aşeysiz üreme** (eşeysiz çoğalma) mekanizmalarını kullanır. Çoğu protozoan türü, genetik çeşitlilik yaratmaksızın ana hücrenin kalıtsal materyalini kopyalayarak doğrudan yeni bireyler oluşturur. Bu süreçler temel olarak hücre bölünmesi veya özelleşmiş tomurcuklanma modelleri üzerinden yürür ve her bir yöntemin kendine has sitokinez (sitoplazma bölünmesi) ve karyokinez (çekirdek bölünmesi) dinamikleri bulunur.\n\nAşeysiz üreme tiplerinin ilki olan **boyuna bölünme**, özellikle kamçılılarda (*Flagellata*) gözlenen bir **ikili bölünme** (binary fission) biçimidir. Bu süreçte hücre içi organeller ve çekirdek mitoz benzeri bir mekanizmayla ikiye kopyalanırken, sitoplazma uzunlamasına (boyuna eksen boyunca) iki eşit parçaya ayrılır; bu aksaklığa uğrarsa yeni oluşan yavrular eksik organel setleriyle kalarak canlılığını yitirir. Bir diğer ikili bölünme varyasyonu olan **enine bölünme** ise sillerde (*Ciliata*) görülür; burada sitokinez, hücrenin enine ekseni boyunca gerçekleşerek ön ve arka iki yavru hücrenin meydana gelmesini sağlar. \n\n**Çoğa bölünme** (multiple fission), tek bir ana hücrenin çekirdeğinin art arda ardışık mitoz bölünmeler geçirmesiyle çok sayıda çekirdek oluşturması ve ardından bu çekirdeklerin etrafında sitoplazma kümelenerek eş zamanlı şekilde çok sayıda yavru hücrenin (merozoit vb.) serbest kalması sürecidir. Bu yöntem, kısa sürede yüksek sayıda birey üretilmesini tetikler ve özellikle parazitik formlarda enfeksiyon yayılımını hızlandırır. Benzer şekilde, **zırh oluşturduktan sonra ikiye bölünme** (zırh oluşturarak ikiye bölünme) sürecinde hücre, bölünme öncesinde dış yüzeyini koruyucu sert bir tabaka veya kistle çevreler, bu korunaklı zarf içinde ikiye bölünür ve ardından zırhın açılmasıyla yavrular dış ortama salınır; bu mekanizma, hücreyi çevresel stres faktörlerinden korurken bölünmenin güvenli bir ortamda tamamlanmasını sağlar.\n\nTomurcuklanma süreçleri ise ana hücrenin bütünlüğünün bozulma biçimine göre ikiye ayrılır. **Hücre dışı tomurcuk oluşturma** (hücre dışı tomurcuklanma), ana hücrenin yüzeyinde dışa doğru küçük bir çıkıntının (tomurcuk) belirmesi, ana hücredeki çekirdeğin bir kopyasının bu çıkıntının içine göç etmesi ve ardından bu yapının ana hücreden boğumlanarak ayrılmasıyla gerçekleşir. Buna karşılık **hücre içi tomurcuk oluşturma** (hücre içi tomurcuklanma) sürecinde, yavru bireyler ana hücrenin içinde (sitoplazma matriksinde) şekillenir, büyür ve gelişir; olgunlaşma tamamlandığında ana hücrenin zırhı veya dış zar yapısı parçalanarak ya da açılarak yavrular dış ortama salınır. Bu aşamaların herhangi birinde genetik materyalin eşit dağılamaması veya sitokinez mekanizmasının kusurlu çalışması, yavru hücrelerin metabolik yetersizlik nedeniyle ölmesine yol açar.\n\nÖzetle: Protozoalar aşeysiz üremeyi boyuna, enine, çoğa bölünme, zırh oluşturarak ikiye bölünme ile hücre içi ve hücre dışı tomurcuklanma yollarıyla gerçekleştirerek hızlı popülasyon artışı sağlar. Bu süreçler çekirdek ve sitoplazmanın eşgüdümlü bölünmesine dayanır.\n\n## Bölüm adı\n\nProtozoalarda eşeyli üreme ve genetik materyal alışverişi, genellikle hücre bölünmesiyle doğrudan bir arada gerçekleşmeyen, çevresel stresin veya besin kıtlığının tetiklediği karmaşık bir süreçtir. Serbest yaşayan protozoalarda eşeyli üreme nadiren görülür ve çoğunlukla besinin azalması ya da çevrenin ani değişim göstermesi gibi zorlayıcı koşullarda devreye girer. Buna karşılık, birçok parazitik protozoa hem eşeysiz hem de eşeyli üreme evrelerini içeren iki fazlı yaşam döngülerine sahiptir. Bu süreçlerin temel amacı, popülasyonun genetik çeşitliliğini artırarak değişen çevre koşullarına uyum sağlamasını kolaylaştırmaktır.\n\nEşeyli üreme döngülerinin başında **hologami** (kaynaşma) süreci gelir; bu mekanizmada, iki ayrı protozoa hücresi bütün olarak gamet gibi davranarak birbirleriyle doğrudan birleşir ve tek bir zigot oluşturur. Bir diğer yaygın döngü olan **merogami** ise, hücre içi veya hücre dışı evrelerde farklılaşmış daha küçük gametlerin (merozoit kökenli veya özel gametositlerden türeyen) birleşmesiyle yürütülür. Canlılar arasında gözlenen **izogami** sürecinde birleşen gametler morfolojik olarak birbirinin aynısıdır, yani eş boyutta ve yapıdadır. Buna karşılık **anizogami** döngüsünde gametler yapısal olarak farklılaşmıştır; bunlardan biri daha küçük, hareketli ve sayıca fazla (mikrogamet), diğeri ise daha büyük, Hareketsiz ve besin deposu açısından zengin (makrogamet) olarak üretilir. Anizogami, Protozoa içinde en yaygın gözlenen eşeyli üreme biçimidir.\n\nÖzellikle siller (Ciliata) grubunda gözlenen **konjugasyon**, klasik bir üreme (birey sayısının artışı) olmaktan ziyade karşılıklı genetik materyal alışverişini sağlayan karmaşık bir süreçtir. Konjugasyon sırasında iki uyumlu Paramecium benzeri hücre yan yana gelerek membranları aracılığıyla geçici bir sitoplazmik köprü kurar. Bu süreçte mikronükleuslar mayotik bölünmeler geçirir, haploid çekirdek değişimi karşılıklı olarak tamamlanır ve hücreler ayrıldıktan sonra çekirdekler yeniden organizasyona uğrayarak yeni bir genetik kombinasyon (klon) meydana getirir. \n\nÖkaryotik evrimin erken aşamalarında ortaya çıktığı kanıtlanan **mayotik cinsiyet** (meiotic sex), erken evrilen birçok protozoan soyunda da saptanmıştır. Bu durum, mayoz ve genetik rekombinasyonun ökaryotların kökeninde yer aldığını ve DNA onarımı ile çeşitlilik sağlamada kilit bir evrimsel avantaj sunduğunu gösterir. Genetik çeşitliliğin tetikleyicileri arasında DNA hasarının onarılması, mutasyonların zararlı etkilerinin maskelenmesi ve dinamik ekolojik nişlerde hayatta kalma yeteneğinin artırılması yer alır.\n\nÖzetle: Protozoalarda eşeyli üreme ve genetik materyal alışverişi; hologami, merogami, konjugasyon, izogami ve anizogami gibi farklı mekanizmalarla yürütülür. Bu süreçler, mayotik cinsiyetin evrimsel kökenine dayanarak hücresel düzeyde genetik çeşitliliği tetikler ve organizmanın çevresel streslere karşı direncini artırır.\n\n## Yaşam Döngüsü ve Kist Oluşumu\n\nProtozoalar yaşam döngüleri boyunca çevresel koşulların dalgalanmalarına yanıt olarak farklı formlar arasında geçiş yapar. Bu döngünün merkezinde, aktif beslenme ve çoğalma evresini temsil eden **trophozoite** (beslenme formu) yer alır. Trophozoite aşamasındaki hücreler metabolik olarak aktiftir, besin maddelerini tüketir ve uygun çevresel koşullarda çoğalır. Ancak sıcaklık değişimleri, kuruluk veya besin kıtlığı gibi zorlu çevre koşulları ortaya çıktığında hücreler ölüm riskiyle karşı karşıya kalır. Bu durum, organizmanın metabolik faaliyetlerini en aza indirerek hayatta kalmasını sağlayan bir uyum zincirini tetikler.\n\nZorlu çevre koşullarına uyum zincirinin ilk adımı, aktif trophozoite formunun çevreden yalıtılmasını sağlayacak koruyucu kılıfların sentezlenmesidir. Bu süreç sonucunda hücre, metabolik olarak dormant (uyku halinde) olan **resting cyst** (dinlenme kisti) aşamasına geçer. Kistler, protozoaların elverişsiz koşullarda uzun süre canlı kalmasını sağlar; örneğin sucul alanların kuruması veya topraktaki nemin kaybolması gibi durumlarda hücrelerin desikasyondan (kurumadan) korunmasını garanti eder. Kistleşme yeteneği, özellikle parazitik protozoaların konaklar arasında geçiş yaparken dış ortamın kimyasal ve fiziksel streslerine direnç göstermesinde kritik bir rol oynamaktadır.\n\nÇevresel koşullar yeniden elverişli hale geldiğinde, kist formundaki organizma aktif hayata geri dönmek için **excystment** (kistten çıkış) mekanizmalarını devreye sokar. Uygun nem, sıcaklık ve besin sinyalleri kist duvarının bütünlüğünün bozulmasını tetikler; böylece hücre kist kabuğundan dışarı çıkarak yeniden trophozoite formuna dönüşür ve beslenme ile çoğalma döngüsünü sürdürür. Aksarsa, yani kist oluşturma kapasitesi bulunmayan veya kist evresine geçemeyen türler ani çevresel streslerle karşılaştığında osmotik dengesizlikler ve hücresel hasar nedeniyle hızla inaktive olur ve hayatta kalamaz.\n\nÖzetle: Protozoalar yaşam döngülerinde aktif beslenme formu olan trophozoite ile dormant dinlenme kisti arasında geçiş yapar. Kist oluşumu kuruluk ve besinsizlik gibi zorlu koşullara karşı uyum sağlayarak hayatta kalmayı tetiklerken, uygun koşullarda gerçekleşen kistten çıkış mekanizmaları hücrenin aktif yaşamına dönmesini sağlar.\n\n## Hücresel Yaşlanma ve Makronükleus Rolü\n\nİyi çalışılmış protozoon modeli olan **Paramecium tetraurelia** türünde eşeysiz üreme hattı, hücrelerin **autogamy** veya konjugasyon süreçlerinden geçmemesi durumunda **klonal yaşlanma** sürecine girer, canlılığını yitirir ve yaklaşık 200 bölünmenin ardından ölür. Bu klonal yaşlanmanın işlevsel temeli, 1986 yılında Aufderheide tarafından gerçekleştirilen çekirdek nakli (transplantasyon) deneyleriyle açıklanmıştır. Söz konusu deneyler, yaşlanmadan sitoplazmanın değil, doğrudan **makronükleus** yapısının sorumlu olduğunu kanıtlamıştır. \n\nMakronükleusun yaşlanma sürecindeki rolünü aydınlatan ek deneyler Smith-Sonneborn, Holmes ve Holmes ile Gilley ve Blackburn tarafından yürütülmüştür. Bu araştırmacılar, klonal yaşlanma ilerledikçe makronükleustaki **DNA hasarı** miktarının dramatik bir şekilde arttığını göstermiştir. Bu durum, tek hücreli bu protozonda yaşlanmanın, çok hücreli ökaryotlardakine benzer bir seyir izlediğini ortaya koymakta ve **DNA hasarı yaşlanma teorisi** ile birebir örtüşmektedir. Hücreler yaşlanma eşiğine ulaştığında, makronükleustaki bu kalıtsal yıpranma ve bozulmalar hücrenin metabolik çöküşünü tetikler; eğer hücreler bu süreçte nükleer yenilenme yollarını devreye sokamazsa ölüm kaçınılmaz olur.\n\nÖzetle: Paramecium tetraurelia modelinde klonal yaşlanma, yaklaşık 200 bölünme sonrasında makronükleusta biriken DNA hasarları sonucunda ortaya çıkar. Autogamy ve konjugasyon süreçleri bu hasarlı makronükleusu yenileyerek hücresel yaşlanmayı sıfırlar ve yaşamsal devamlılığı sağlar.\n\n## Ekolojik Rol ve Mikrobiyal Besin Ağı\n\nSerbest yaşayan protozoalar, serbest su barındıran hemen hemen tüm ekosistemlerde, kalıcı veya geçici olarak yaygın biçimde bulunur. Bu ekosistemlerde, besin maddelerinin mobilizasyonunda kritik bir rol üstlenirler. **Mikrobiyal besin ağı** içinde en önemli bakteri avcıları (**bacterivory**) arasında yer alırlar. Kısmen, bakteri ve alg üretiminin sonraki trofik seviyelere (besin basamaklarına) aktarımını kolaylaştırırken, aynı zamanda mikrobiyal biyokütle içindeki besin maddelerini çözündürerek (**solubilize**) mikrobiyal büyümenin uyarılmasını sağlarlar. Tüketiciler olarak protozoalar; tek hücreli veya ipliksi algleri, bakterileri, mikro mantarları ve mikroskobik leşleri avlarlar. Mikrofauna ve meiofaunaya yönelik daha eski ekolojik modeller bağlamında, protozoalar mikro omurgalılar için bir besin kaynağı oluşturabilir. Serbest yaşayan protozoa türlerinin çoğunluğu, dünyanın tüm bölgelerindeki benzer habitatlarda yaşar.\n\nÖzetle: Serbest yaşayan protozoalar, su ve toprak ekosistemlerinde bakterileri avlayarak besin döngüsünü harekete geçirir ve mikrobiyal biyokütleyi üst trofik seviyelere aktarır.\n\n## Simbiyotik İlişkiler (Kommensalizm ve Mutualizm)\n\nProtozoalar yalnızca serbest avcı veya patojen organizmalar olarak değil, diğer canlılarla kurdukları çeşitli ortak yaşam biçimleriyle de ekosistemlerde yer alır. İki farklı türün birlikte yaşadığı simbiyotik sistemlerde, taraflardan birinin fayda sağlarken diğerinin belirgin bir zarar veya doğrudan fayda görmediği ilişki türü **kommensalizm** olarak adlandırılır. Sığır ve koyun gibi geviş getiren (**rüminan**) hayvanların çok odacıklı mide sisteminin ilk ve en geniş bölmesini oluşturan işkembe (**rumen**), zengin ve özelleşmiş bir protozoa topluluğunun yaşam alanıdır.\n\nRumen mikrobiyomunda yaşayan kommensal organizmalar arasında kamçılı protozoalardan *Trichomonas* ile silli protozoalardan *Isotricha* ve *Entodinium* cinsleri geniş popülasyonlar oluşturur. Benzer bir iç simbiyotik adaptasyon, halkalı solucanların bağırsak kanalında yaşayan ve sindirim ağzı içermeyen bir silli grubu olan *Astomatia* alt sınıfı üyelerinde de gözlenir. Tür çeşitliliği bakımından rumen mikrobiyomunun küçük bir oranını temsil etmelerine karşın protozoalar, bu ortamdaki toplam mikrobiyal biyokütleye çok yüksek oranda katkıda bulunur.\n\nRumen içindeki protozoaların varlığı, yem sindiriminin temel basamaklarını doğrudan etkileyen biyokimyasal süreçleri yönetir. Bu tek hücreliler lif parçalanması, uçucu yağ asitlerinin sentezlenmesi, mikrobiyal protein döngüsü ve ortam pH dengesinin ayarlanması gibi yaşamsal işlevlerde rol alır. Ayrıca hidrojen aracılı metanogenez süreçlerine dahil olarak metan gazı çıkış dinamiklerini şekillendirirler. Bu mikroorganizmaların işlevselliği aksadığında, konak canlının lifli besinleri fermantasyon yoluyla sindirme verimi düşer ve rumen ekosistemindeki biyokütle dengesi bozulur.\n\nİki farklı organizmanın bir arada yaşayarak her iki tarafın da metabolik veya yaşamsal avantaj elde ettiği ortak yaşam biçimi ise **mutualizm** olarak tanımlanır. Bu iki yönlü fayda zincirinin en belirgin örneği, odun dokusuyla beslenen termitler ile onların sindirim sisteminde barınan kamçılı protozoalar arasındaki etkileşimdir. Odunun ana yapı taşını oluşturan selüloz gibi karmaşık polimerik şekerler, termitin kendi hücresel enzimleri tarafından parçalanamaz ve tek başına böcek tarafından besin olarak kullanılamaz.\n\nTermit bağırsağında yerleşmiş olan *Trichonympha* ve *Pyrsonympha* gibi kamçılı protozoalar, konağın çiğneyip yuttuğu odun parçalarındaki karmaşık şekerleri daha küçük ve sindirimi kolay moleküllere ayrıştırır. Bu süreç, dev kütükleri daha ufak parçalara ayıran bir endüstriyel öğütücüye benzetilebilir; ancak mekanik kırıcıların aksine bağırsaktaki protozoonlar polimerleri enzim temelli fermantasyonla parçalar ve kendileri için güvenli, besin dolu bir ortam sağlarken termite emilebilir besin sunar. Bu mutualist ilişkinin aksaması veya protozoaların yok olması durumunda, termit tükettiği odunu kimyasal olarak işleyemez ve besin yetersizliği nedeniyle canlılığını koruyamaz.\n\nÖzetle: Protozoalar, rüminanların işkembesinde *Isotricha*, *Entodinium* ve *Trichomonas* gibi türlerle kommensal yaşayarak lif parçalanması, pH dengesi ve mikrobiyal protein döngüsünde görev alır. Termit bağırsağında barınan *Trichonympha* ve *Pyrsonympha* gibi kamçılı mutualistler ise karmaşık odun şekerlerini küçük moleküllere ayrıştırarak konaklarının yaşamını sürdürmesini sağlar.\n\n## Parazitizm ve İnsan Sağlığı\n\nBirçok protozoon patojen, insanlarda **malarya** (*Plasmodium*), **giardiasis** (*Giardia*), **toxoplazmosis** (*Toxoplasma*) ve uyku hastalığı (*Trypanosoma*) gibi ciddi hastalıklar meydana getiren **parazit** formunda yaşam sürer. Bu parazitik protozoaların birçoğu, yaşam döngüleri boyunca iki farklı faz arasında geçiş yapar; bunlar çoğalma evreleri olan **trofozoit** aşamaları ile zorlu çevresel koşullara karşı direnç sağlayan dinlenme kistleridir. *Plasmodium* türleri, yaşam döngülerinin olgunlaşmamış trofozoit aşamasında, yani halka evresinde, besin maddelerini **pinositoz** yoluyla hücre içine alarak beslenirken, konak kırmızı kan hücresi içinde olgunlaştıkça özel bir beslenme organeli olan **cytostome** geliştirir. Bu iki fazlı yaşam döngüleri ve özelleşmiş beslenme mekanizmaları, parazitlerin hem konak içi savunmalardan kaçmasını hem de farklı doku ve hücre tiplerine uyum sağlamasını tetikler. Bu süreçler aksarsa, parazit hücre içi proliferasyonunu sürdüremez, konak dokularında besin ve enerji kısıtlılığı yaşar ve yaşam döngüsünü tamamlayamayarak elimine olur.\n\nÖzetle: Parazitik protozoalar *Plasmodium*, *Giardia*, *Toxoplasma* ve *Trypanosoma* örneklerinde görüldüğü gibi iki fazlı yaşam döngüleri geliştirerek insan sağlığını tehdit eden malarya, giardiasis, toxoplazmosis ve uyku hastalığı gibi ağır patolojilere yol açar.\n\n## Nöroinflamasyon ve Davranışsal Bozukluklar Ekseni\n\nParazitik protozoalar insanlarda ve deney modellerinde kalıcı nörolojik ve psikiyatrik sekeller ile ilişkilendirilmekte, bu bağlamda *Toxoplasma gondii*, *Plasmodium* türleri (*Plasmodium spp.*) ve *Trypanosoma* türleri (*Trypanosoma spp.*) gibi nörotropik parazitler merkezi sinir sistemini doğrudan etkileyebilmektedir. Parazitlerin beyin fonksiyonlarını değiştirmesi, ya bağırsak mikrobiyotasının bozulması ve kronik immün aktivasyon yoluyla dolaylı olarak ya da doğrudan nörotropizm sergileyerek gerçekleşmekte ve bu süreçlerin tümü nihayetinde **nöroinflamasyon** (sinir dokusu iltihaplanması) ile sonuçlanmaktadır. Bu parazit grupları, konak **mikrobiyota-bağışıklık-beyin ekseni** (bağırsak mikrobiyomu, bağışıklık sistemi ve merkezi sinir sistemi arasındaki çift yönlü iletişim ağı) bileşenlerini yeniden modelleyerek davranışsal bozukluklara zemin hazırlayan ortak mekanizmalar tetikler.\n\nBu süreçlerin ilk basamağını, kalıcı çevresel ve periferik enfeksiyonların tetiklediği (i) sürekli çevresel sitokin üretimi ve bağışıklık hücresi yeniden programlanması oluşturur. Bu bağışıklık tepkileri esnasında konak organizmada (ii) artmış mikrobiyal ürünler ve azalmış kısa zincirli yağ asitleri ile karakterize olan gut disbiyozu (bağırsak mikrobiyota dengesinin zararlı mikroorganizmalar lehine bozulması) meydana gelir. Mikrobiyota dengesinin bozulması (iii) artmış bağırsak geçirgenliği (bağırsak bariyerinin bütünlüğünü yitirerek moleküllerin sızmasına izin vermesi) ve gelişmiş bağışıklık-beyin sinyalleşmesini tetikler; bu durum bağışıklık sinyallerinin çevre dokulardan merkezi sinir sistemine iletimini hızlandırır. Periferden gelen bu inflamatuar sinyaller, (iv) **kan-beyin bariyeri** (kan ile beyin omurilik sıvısı arasında seçici bir geçiş engel oluşturan, zararlı maddelerin geçişini sınırlayan yapı) disfonksiyonuna yol açar ve beyindeki mikroglia (merkezi sinir sisteminin temel yerleşik makrofajları ve bağışıklık hücreleri) ile astrositlerin (nöronları destekleyen ve kan-beyin bariyerinin idamesine katılan yıldız biçimli glial hücreler) aktivasyonunu tetikler.\n\nAktivasyon süreçlerinin ardından merkezi sinir sisteminde (v) aşağı yönlü nörokimyasal ve transkripsiyonel yeniden modelleme gözlenir; bu kapsamda dopamin, serotonin ve gama-aminobütirik asit (GABA) ile ilişkili sinyalleşmelerde bozulmalar, indolamin 2,3-dioksijenaz (IDO) enziminin güdülediği triptofan katabolizması (triptofan amino asidinin yıkım süreçleri) ve enfeksiyonla ilişkili epigenetik ile mikroRNA değişiklikleri ortaya çıkar. Klinik olarak bu moleküler kaskadlar ve nöroinflamatuar süreçler; nöbetler, uyku bozuklukları, bilişsel bozulma (kognitif yetilerde gerileme), duygu durum ve anksiyete belirtileri, ayrıca belirli bağlamlarda psikoz benzeri fenotipler (gerçeği değerlendirme yetisinin bozulduğu klinik tablolar) ile karakterize olan nöropsikiyatrik riskleri doğurur.\n\nÖzetle: *Toxoplasma gondii*, *Plasmodium spp.* ve *Trypanosoma spp.* gibi parazitik protozoalar konak mikrobiyota-bağışıklık-beyin eksenini yeniden modelleyerek bağırsak disbiyozuna, kan-beyin bariyeri disfonksiyonuna ve kronik glia aktivasyonuna yol açmakta, bu durum nöroinflamasyonu tetikleyerek nörokimyasal ve davranışsal bozukluklara sebep olmaktadır.\n\n## Metakaspazların Yapısal ve İşlevsel Rolleri\n\nMantar, bitki ve protozoalarda bulunan **metakaspaz** proteinleri, yapısal olarak hayvansal hücrelerde apoptozu yöneten kaspaz enzimlerine uzaktan benzetilen ancak aktivasyon mekanizmaları, substrat özgüllükleri ve biyolojik işlevleri açısından belirgin biçimde ayrışan **sistein proteazı** (katalitik mekanizmasında sistein amino asidinin görev yaptığı protein yıkıcı enzim sınıfı) sınıfındaki enzimlerdir. Bu enzimler, monomerik yapıdadır ve temel olarak hücre döngüsü ilerlemesi, **programlı hücre ölümü** (PCD; hücrelerin genetik olarak programlanmış sinyallerle kontrollü ve düzenli bir şekilde ölmesi süreci), çevresel stres adaptasyonu ve **proteostaz** (hücre içindeki protein homeostazı, yani protein sentezi, katlanması ve yıkımının dengelenmesi) gibi hayatsal hücresel süreçleri düzenler.\n\nMetakaspazların işlevsellik kazanabilmesi ve katalitik aktivite gösterebilmesi için kalsiyum iyonlarına mutlak bir gereksinim vardır; bu doğrultuda **kalsiyum bağımlı aktivasyon** (hücre içi kalsiyum seviyelerinin artışının enzimi tetiklemesi süreci) ve ardından gerçekleşen **otokatalitik işlenme** (enzimin kendi kendini keserek veya kimyasal olarak düzenleyerek aktif forma dönüştürmesi süreci) hayati önem taşır. Kaspazlar proteinleri aspartat kalıntılarından sonra keserken, metakaspazlar substratlarını arginin veya lizin gibi temel (bazik) amino asit kalıntılarından sonra hidrolize eder ve bu durum onların özgül hedef molekül tayinini belirler. Model ökaryotlar olan *Saccharomyces cerevisiae*, *Candida albicans*, *Trypanosoma brucei* ve *Trypanosoma cruzi* gibi organizmalarda bu enzimlerin işlevleri detaylıca incelenmiştir.\n\nMetakaspazların hücre içi stres koşullarında ve proteostazın sürdürülmesinde üstlendiği roller, patojenik mikropların hayatta kalabilmesi için kritik bir eşik oluşturur. Hücre dışı veya içinden gelen çevresel baskılar, ozmotik şoklar veya besin yokluğu gibi durumlarda metakaspazlar devreye girerek hatalı katlanmış veya işlevini yitirmiş proteinlerin uzaklaştırılmasını veya hücrenin kriz anında kontrollü ortadan kalkışını koordine eder. Enzimlerin memeli hücrelerinde bulunmayıp, parazitik protozoa ve mantar gibi etkenlerde hayati ve vazgeçilmez roller üstlenmesi, bu proteinleri antifungal ve antiparaziter ilaç geliştirme çalışmalarında öncelikli birer terapötik hedef haline getirmektedir. Ancak bu alandaki araştırmalarda substrat kimliğinin kesin olarak saptanması, enzimatik karakterizasyonun tamamlanması ve seçici inhibitörlerin tasarlanması gibi teknik zorluklar sürmektedir.\n\nÖzetle: Metakaspazlar, mantar ve protozoalarda bulunan, kalsiyum bağımlı aktivasyon ve otokatalitik işlenme süreçleriyle çalışan monomerik sistein proteazlarıdır; programlı hücre ölümü, stres adaptasyonu ve proteostazı düzenleyerek hücresel dengeyi korurlar ve memelilerde bulunmamaları nedeniyle ilaç geliştirme hedefi taşırlar.",
-  "onay": false,
-  "denetim": [
-   "Protozoa Tanımı ve Tarihsel Evrimi: Aynı dönemde grubu bir şube seviyesine yükseltmiştir. – DAYANAKTA von Siebold’un grubu şube (subphylum) seviyesine yükselttiğine dair bir bilgi bulunmamaktadır.  \n\nOtto Bütschli ise bu birimi “tek hücreli hayvanlar” kompozisyonunda bir alt âlem veya şube olarak benimsemiş ve “protozoolojinin mimarı” olarak anılmaya başlanmıştır. – DAYANAKTA Bütschli’nin bu şekilde bir sınıflandırma yaptığı ya da “protozoolojinin mimarı” olarak anıldığına dair bir ifade yer almamaktadır.  \n\nJohn Hogg, Protozoa terimine karşı çıkmış ve tek hücreli algler ile protozoanları içeren “Primigenum” (sonraları Protoctista) krallığını önermiştir. – DAYANAKTA John Hogg ve “Primigenum” (Protoctista) önerisine dair bir bilgi bulunmamaktadır.  \n\n1866 yılında Ernst Haeckel ise üçüncü bir yaşam krallığı olarak **Protista**'yı teklif etmiş, tek hücreli organizmaları veya farklılaşmamış basit kolonileri bu çatı altında toplamıştır. – DAYANAKTA Ernst Haeckel’in 1866’da Protista’yı üçüncü bir krallık olarak önerdiğine dair bir kanıt yer almamaktadır.  \n\nUluslararası Protistologlar Derneği'nin (eski adıyla Protozoolohlar Derneği) 2005 yılında isim değiştirmesine ve 2012 yılındaki sınıflandırmasında eski Protozoa şubesine ait üyelerin çok farklı ökaryotik süper gruplara dağıtılmasına yol açmıştır. – DAYANAKTA 2005 yılına ait isim değişikliği ve 2012 sınıflandırmasıyla ilgili bilgiler bulunmakta, ancak 2005 tarihli isim değişikliği DAYANAKTA belirtilmemiştir.",
-   "Groq denetimi tamamlanamadı: Groq hatası 429"
+  "baglanti": [
+   "okaryot",
+   "Canlılar AtlasıCanlılık ve sınıflandırma",
+   "Canlılar AtlasıCanlılığın özellikleri",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Canlılar AtlasıSınıflandırma basamakları",
+   "Canlılar Atlasıİkili adlandırma",
+   "Canlılar AtlasıÜç üst âlem",
+   "Canlılar AtlasıTaksonomik keşif",
+   "Canlılar AtlasıFilogenetik ağaç",
+   "Canlılar AtlasıTaksonomik ağ",
+   "Canlılar AtlasıCanlı karşılaştırma",
+   "by",
+   "Organeller",
+   "OrganellerÇekirdek",
+   "OrganellerKloroplast",
+   "OrganellerGolgi aygıtı",
+   "OrganellerLizozom",
+   "OrganellerPeroksizom ve koful",
+   "OrganellerRibozom",
+   "OrganellerHücre iskeleti",
+   "OrganellerSiller ve kamçılar",
+   "OrganellerMitokondri",
+   "OrganellerHücre zarı",
+   "OrganellerSitoplazma",
+   "OrganellerVezikül",
+   "OrganellerKoful",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerProtist hücreleri",
+   "Hücreler ve virüslerParamesyum",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaMitoz",
+   "MekanizmaProfaz",
+   "MekanizmaMetafaz",
+   "MekanizmaAnafaz",
+   "MekanizmaTelofaz",
+   "MekanizmaMayoz",
+   "MekanizmaMayoz I",
+   "MekanizmaMayoz II",
+   "MekanizmaSitokinez",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaPasif taşıma",
+   "MekanizmaBasit difüzyon",
+   "MekanizmaKolaylaştırılmış difüzyon",
+   "MekanizmaOsmoz",
+   "MekanizmaAktif taşıma",
+   "MekanizmaEndositoz",
+   "MekanizmaFagositoz",
+   "MekanizmaPinositoz",
+   "MekanizmaEkzositoz",
+   "MekanizmaHücre sinyalleşmesi",
+   "MekanizmaReseptörler",
+   "MekanizmaHücre ölümü",
+   "MekanizmaProgramlı hücre ölümü",
+   "MekanizmaNekroz",
+   "MekanizmaOtofaji",
+   "MekanizmaMoleküler mekanizmalar",
+   "MekanizmaDNA replikasyonu",
+   "MekanizmaProtein sentezi",
+   "MekanizmaTranskripsiyon",
+   "MekanizmaTranslasyon",
+   "MekanizmaProtein katlanması",
+   "MekanizmaEnzimatik reaksiyonlar",
+   "MekanizmaEnzim-substrat etkileşimi",
+   "MekanizmaEnzim inhibisyonu",
+   "MekanizmaAllosterik düzenleme",
+   "MekanizmaKofaktör ve koenzimler",
+   "MekanizmaEnzim kinetiği",
+   "MekanizmaGenetik mekanizmalar",
+   "MekanizmaDNA onarımı",
+   "MekanizmaMutasyon",
+   "MekanizmaRekombinasyon",
+   "MekanizmaGen ifadesinin düzenlenmesi",
+   "MekanizmaHücresel solunum",
+   "MekanizmaGlikoliz",
+   "MekanizmaKrebs döngüsü",
+   "MekanizmaElektron taşıma zinciri",
+   "Evrim",
+   "EvrimEvrimsel temeller",
+   "EvrimDoğal seçilim",
+   "EvrimGenetik sürüklenme",
+   "EvrimEvrimde mutasyon",
+   "EvrimGen akışı",
+   "EvrimVaryasyon",
+   "EvrimUyum başarısı",
+   "EvrimAdaptasyon",
+   "EvrimTürleşme",
+   "EvrimBirlikte evrim",
+   "EvrimYakınsak evrim",
+   "EvrimIraksak evrim",
+   "EvrimHardy-Weinberg dengesi",
+   "EvrimPopülasyon genetiği",
+   "EvrimMikroevrim",
+   "EvrimMakroevrim",
+   "EvrimEvrimin kanıtları",
+   "EvrimMoleküler kanıtlar",
+   "EvrimEvrimsel tarih",
+   "EvrimEndosimbiyoz",
+   "Filogeni",
+   "FilogeniFilogeni",
+   "FilogeniFilogenetik ağaç",
+   "FilogeniKladistik",
+   "FilogeniOrtak atalar",
+   "FilogeniTüremiş ortak özellikler",
+   "FilogeniMonofiletik grup",
+   "FilogeniParafiletik grup",
+   "FilogeniPolifiletik grup",
+   "FilogeniYatay gen aktarımı",
+   "FilogeniKladogram",
+   "FilogeniYöntemler",
+   "FilogeniMoleküler filogeni",
+   "FilogeniYaşam ağacı",
+   "FilogeniÖkaryotlar üst âlemi",
+   "FilogeniProtistler",
+   "Ekoloji",
+   "EkolojiEkolojik organizasyon",
+   "EkolojiBirey",
+   "EkolojiEkolojik tolerans",
+   "EkolojiEkolojik niş",
+   "EkolojiHabitat",
+   "EkolojiPopülasyon",
+   "EkolojiKomünite",
+   "EkolojiTür zenginliği",
+   "EkolojiEkosistem",
+   "EkolojiBiyotik etmenler",
+   "EkolojiAbiyotik etmenler",
+   "EkolojiSucul ekosistemler",
+   "EkolojiBiyosfer",
+   "EkolojiEkolojik ilişkiler",
+   "EkolojiAv-avcı ilişkisi",
+   "EkolojiRekabet",
+   "EkolojiSimbiyoz",
+   "EkolojiMutualizm",
+   "EkolojiKommensalizm",
+   "EkolojiParazitizm",
+   "EkolojiBesin zincirleri",
+   "EkolojiBesin ağları",
+   "EkolojiTüketiciler",
+   "EkolojiAyrıştırıcılar",
+   "EkolojiEnerji akışı",
+   "EkolojiTrofik düzeyler",
+   "EkolojiEkolojik piramitler",
+   "EkolojiMadde döngüleri",
+   "EkolojiSu döngüsü",
+   "EkolojiKarbon döngüsü",
+   "EkolojiAzot döngüsü",
+   "EkolojiBiyoçeşitlilik ve koruma",
+   "EkolojiBiyoçeşitlilik",
+   "EkolojiGenetik çeşitlilik",
+   "EkolojiTür çeşitliliği"
+  ],
+  "metin": "## Protozoa Nedir ve Temel Tanımı\nProtozoa, genel tanımı itibarıyla genellikle mikroskobik boyutlarda olan, **tek hücreli** (tek bir hücreden oluşan) ve **ökaryotik** (belirgin bir çekirdeğe ve zarla çevrili organellere sahip) yapıdaki canlıları kapsayan bir **Protista** (bitki, hayvan ve mantar dışındaki ökaryotik organizmaları içeren grup) alt âlemidir. Bu canlılar, tek bir hücreden meydana gelmelerine karşın, solunum, sindirim, boşaltım ve üreme gibi çok hücreli organizmalarda görülen yaşamsal işlevlerin birçoğunu eksiksiz bir şekilde tek başına yürütebilirler. Tarihsel bağlamda, Georg August Goldfuss tarafından 1818 yılında ilk kez ortaya atıldığında bu takson, hareket kabiliyeti ve avlanma gibi hayvansal davranışlar sergilemeleri ve bitkiler ile alglerde bulunan sert hücre duvarından yoksun olmaları nedeniyle \"ilk hayvanlar\" anlamına gelen bir sınıf olarak hayvanlar âlemi içinde konumlandırılmıştır. [1]\n\n19. yüzyıl boyunca ve 20. yüzyılın başlarında bu sınıflandırma yaklaşımı yaygınlığını korumuş, hatta filum, alt âlem ve âlem gibi daha üst kategorilere kadar yükseltilmiştir; bu dönemde canlıların yalnızca bitkiler ve hayvanlar şeklinde iki büyük gruba ayrıldığı ikili sistem hâkim olduğundan protozoalar zooloji departmanlarında \"tek hücreli hayvanlar\" olarak incelenmiştir. Ancak 20. yüzyılın ortalarına doğru mikrobiyolojik ve evrimsel farkındalığın artmasıyla birlikte, mantarların bitkilere ait olmadığı ve tek hücreli protozoaların hayvanlara olduğundan daha yakın bir akrabalık bağının bitkilerle bulunmadığı anlaşıldı; bu nedenle Herbert Copeland, Robert H. Whittaker ve Lynn Margulis gibi biyologlar Protista veya Protoctista âleminin yeniden canlandırılmasını savundular. 1950'li yıllarda protozoalar fotosentetik tek hücreli algler olan \"Protophyta\"dan ayrı tutularak tek hücreli hayvanlar sınıflandırmasına tabi tutulurken, 1970'lerden itibaren tüm taksonların monofiletik (tek bir ortak atadan türeyen) ve holofiletik olması gerekliliği benimsendiğinde Protozoa grubunun hayvanlarla yakın ilişkili, tek bir ortak ata altında toplanan bir clade (doğal grup) oluşturmadığı bilimsel olarak kanıtlanmıştır. [2]\n\n## Sınıflandırma Tarihi ve Evrimsel Yaklaşım\nCanlıların doğasını açıklama çabasında başlangıçta tüm canlıları bitkiler veya hayvanlar olmak üzere iki büyük kategoriye ayıran ikili bir sistem hüküm sürmüştür. Bu sınıflandırma anlayışı içinde protozoalar, hareket etme ve avlanma gibi hayvansal özellikler göstermeleri, bitkilerde ve birçok algde bulunan hücre duvarından yoksun olmaları nedeniyle Georg Goldfuss tarafından 1818 yılında ilk hayvanlar anlamına gelen **Protozoa** sınıfı olarak hayvanlar âleminin içine yerleştirilmiştir. Bu yaklaşım 19. yüzyıl boyunca ve 20. yüzyılın başlarında yaygınlığını korumuş, protozoalar zooloji departmanlarında \"tek hücreli hayvanlar\" olarak incelenmiş ve hatta filum ile alt âlem gibi daha yüksek taksonomik basamaklara yükseltilmiştir. [3]\n\n\nAncak 19. yüzyılın ikinci yarısından itibaren mikroskopların gelişmesi, Matthias Schleiden ve Theodor Schwann tarafından hücre teorisinin ortaya konmasıyla birlikte, pek çok organizmanın hem bitki hem de hayvan kriterlerini aynı anda taşıdığı fark edilmiştir. Örneğin Euglena ve Dinobryon gibi algler, bitkiler gibi fotosentez yapmalarını sağlayan kloroplastlara sahipken, hayvanlar gibi hareket edebilmekte ve organik madde ile beslenebilmektedirler. Bu durum karşısında John Hogg, protozoaların hayvan mı yoksa bitki mi olduğu konusunda doğa bilimcilerin fikir ayrılığına düştüğünü belirterek bu grubun kullanımına karşı çıkmış; Ernst Haeckel ise üçüncü bir yaşam âlemi olan **Protista** âlemini teklif ederek bu karmaşaya çözüm aramıştır. [4]\n\n\nBu alternatif önerilere rağmen heterotrof mikroorganizmalar için Protozoa terimi tercih edilen taksonomik yerleşim olarak kalmaya devam etmiş ve 20. yüzyılın ortalarında mantarların bitkilere ait olmadığı anlaşılınca eski iki âlemli sistem zayıflamıştır. Herbert Copeland, Robert H. Whittaker ve Lynn Margulis gibi biyologların öncülüğünde Protista veya **Protoctista** âlemi yeniden canlandırılmış, böylece tek hücreli protozoaların hayvanlara olduğundan daha yakın bir akrabalık bağının bitkilerle bulunmadığı kabul edilmiştir. 1950'li yıllarda protozoalar fotosentetik alglerden ayrı tutulurken, 1964 yılında Honigsberg ve arkadaşları tarafından yayımlanan sistemde Protozoa filumu sil veya kamçı gibi hareket biçimlerine göre bölünmüştür. [5]\n\n\n20. yüzyılın sonlarına doğru modern taksonomide devrim niteliğinde bir standart benimsenmiş ve tüm taksonların **monofiletik** yani kendisi de o taksonda yer alan tek bir ortak atadan türeyen tüm üyeleri kapsaması ve **holofiletik** olması, yani o ortak atanın bilinen tüm soy kollarını içermesi zorunluluğu getirilmiştir. Geleneksel Protozoa grubu bu standartları karşılamaktan uzaktır; çünkü bu yapay gruplandırma, tek bir ortak ata altında toplanarak hayvanlarla yakın ilişkili doğal bir **clade** (doğal grup) oluşturmaz ve bazı soy kollarını dışarıda bıraktığı için **parafiletik** özellik gösterir.  [6]\n\n\nBu evrimsel uyumsuzluklara rağmen bazı araştırmacılar Protozoa terimini gevşek bir şekilde kullanmaya devam etmiş, hatta Thomas Cavalier-Smith gibi isimler bu adı bir âlem seviyesinde yeniden yapılandırmıştır. Günümüzde ise Uluslararası Protistologlar Derneği'nin sınıflandırma yaklaşımlarında görüldüğü üzere, eski Protozoa filumuna ait üyeler ökaryotların farklı **süpergrup** adı verilen üst kategorilerine dağıtılmış ve modern taksonomide bu terim artık evrimsel bir akrabalığı değil, yalnızca heterotrof beslenen tek hücreli ökaryotik protistleri tanımlamak için kullanılan geleneksel bir ifadeye dönüşmüştür. [7]\n\n## Hücre Yapısı ve Organeller\nProtozoa türlerinin sitoplazmalarında bulunan özelleşmiş yapılara **organel** denilmekte olup, canlılar hareket, sindirim ve boşaltım gibi hayatsal faaliyetlerini bu yapılar aracılığıyla sağlamaktadır. Bu tek hücreli organizmaların yapısal organizasyonunda en temel yönetim merkezi olan **çekirdek**, genetik materyali barındırarak hücresel süreçleri koordine eder; hücreler çoğunlukla tek bir çekirdek taşıdıkları için **monoenergid** olarak adlandırılırken, bir kısmı her zaman çok sayıda çekirdek barındırarak **polienergid** yapıda bulunur ve bazıları ise yaşam döngülerinin belirli evrelerinde çok çekirdekli bir form sergiler. Çekirdeğin yanı sıra sitoplazmada protein sentezinden sorumlu **ribozom**, sentezlenen moleküllerin işlenmesi ve dağıtılmasında görev yapan **golgi aygıtı**, hücresel solunum ve enerji üretimini gerçekleştiren **mitokondri**, makromoleküllerin hidrolizini ve hücre içi sindirimi sağlayan **lizozom**, oksidatif tepkimeleri yürüten **peroksizom**, hücre içi taşıma ve çatı desteği sağlayan **mikrotübüller**, ve yapısal bütünlüğü destekleyen **filamentler** yer alır.  [8]\n\nHücrenin iç metabolik ağını ve membran sentezini yöneten **endoplazmik retikulum**, yapısal olarak birbirine bağlı membran kanalları ve keseciklerden oluşur; bu ağ, ribozomlar tarafından üretilen proteinlerin katlanmasını, modifikasyonunu ve hücre içi farklı bölgelere ya da golgi aygıtına taşınmasını sağlar. Eğer bu endoplazmik retikulum ağı aksarsa, protein sentezi, lipid üretimi ve hücre içi madde taşınması kesintiye uğrar, bu da hücrenin yaşamsal fonksiyonlarının hızla çökmesine neden olur. Hücre içi enerji santrali olan mitokondri, çift katlı zar sistemine sahiptir ve besin monomerlerinden ATP (adenozin trifosfat) sentezleyerek protozoanın hareket, beslenme ve üreme gibi yüksek enerji gerektiren süreçlerini finanse eder. Mitokondriyal işlevlerin aksaması durumunda hücresel enerji üretimi durur ve hücre hızla nekroza veya apoptoza gider. [9]\n\nHücrenin geri dönüşüm merkezi ve sindirim organeli olan lizozom, içerdiği hidrolitik enzimleri sayesinde hücre içi partiküllerin, yaşlanmış organellerin ve yutulan besinlerin yıkımını gerçekleştirir; böylece hücre hem hammadde kazanır hem de zararlı birikimlerden arınır. Lizozom yapısının veya işlevinin aksaması, sindirilemeyen artıkların sitoplazmada birikmesine, hücresel toksisitenin artmasına ve otolitik süreçlerin kontrolden çıkmasına yol açar. Benzer şekilde, hücre içi protein sentez fabrikası olan serbest veba bağlı ribozomlar, amino asitleri mRNA talimatlarına göre birbirine bağlayarak polipeptid zincirleri üretir; ribozomal aktivitenin aksaması tüm yaşamsal enzimlerin ve yapısal proteinlerin sentezini durdurarak hücre ölümünü tetikler. Golgi aygıtı ise endoplazmik retikulumdan gelen maddeleri sonlandırıp paketleyerek hedef bölgelere (örneğin hücre zarına veya salgı kofullarına) yönlendirir; bu paketleme mekanizmasının bozulması hücresel atık yönetimini ve zar onarımını engeller. [10]\n\n## Hareket Sistemleri ve Organelleri\nProtozoa, besin maddelerini elde etmek, uygun çevresel koşullara ulaşmak veya tehlikelerden kaçınmak amacıyla özelleşmiş hareket sistemlerine ve bu sistemleri destekleyen organellere sahiptir. Canlıların hareket mekanizmaları temel olarak **yalancıayaklar**, kamçılar, siller ve tentaküller olmak üzere dört farklı yapısal grup altında incelenmektedir. Bu yapılar, hücrenin sitoplazmik dinamikleri veya mikrotübül tabanlı iskelet elemanları aracılığıyla çalışarak ortama uyum sağlamayı ve aktif yer değiştirmeyi mümkün kılmaktadır. [11]\n\n\nYalancıayaklar, sitoplazmanın geçici uzantıları olarak tanımlanan ve özellikle amiplerde görülen hareket organelleridir. Sitoplazmik akış ve aktin-miyozin filamentlerinin dinamik etkileşimleri sayesinde hücre zarı dışa doğru itilerek bu geçici çıkıntılar oluşturulur; bu süreç hücrenin akışkan bir zeminde ilerlemesini veya besin partiküllerini sarmalamasını sağlar. Yalancıayakların oluşum mekanizmasında meydana gelen herhangi bir aksama, hücrenin hem fagositoz yoluyla besin almasını engeller hem de amipsi hareket yeteneğini tamamen durdurur. [12]\n\n\nKamçılar, dalgalanan ve vuran yapılarıyla öne çıkan, hücrelerin sıvı ortamda ilerlemesini sağlayan kıl benzeri uzun uzantılardır. Temel yapısını oluşturan mikrotübül demetleri, ATP hidrolizi enerjisiyle birbirine göre kayarak kamçının kıvrılma hareketini tetikler ve bu hidrodinamik vuruşlar hücreyi ileriye doğru iter. Kamçı hareket sistemindeki bir bozulma, organizmanın yönelim (taksi) tepkilerini ve sıvıda yüzme verimliliğini düşürerek besin arama süreçlerini aksatır. [13]\n\n\nSiller, hücre yüzeyini kaplayan ve koordine vuruş hareketleriyle yer değiştirmeyi gerçekleştiren kısa kıl benzeri yapılardır. Bazal cisimciklerden köken alan siller, mikrotübül kayma mekanizması ve kalsiyum iyonlarının denetimindeki ritmik çırpma döngüleriyle çalışarak hem hücrenin yüzmesini sağlar hem de çevredeki besin akıntılarının yönlendirilmesinde rol oynar. Sillerin eş zamanlı çırpma ritminin aksaması, organizmanın ne aktif hareket edebilmesine ne de **sitostom** adı verilen özel ağız açıklığına yeterli besin akıntısı çekebilmesine izin verir. [14]\n\n\nTentaküller ve diğer özelleşmiş yapışma organelleri ise bazı protozoa türlerinin substrata tutunmasını ya da serbest hareket yerine belirli bir konuma sabitlenmesini sağlar. Bu yapılar genellikle hücresel iskeletin rijit elemanlarının ve mukozal salgıların eş güdümlü çalışmasıyla aktifleşir, böylece hücre çevresel akıntılara karşı direnç gösterir. Tutunma organellerinin işlev görememesi, organizmanın uygun nişlere tutunmasını engeller ve akıntılar sürüklenmesine yol açarak hayatta kalma şansını azaltır. [15]\n\n## Beslenme Çeşitliliği ve Metabolizma\nProtozoa türleri, yaşamlarını sürdürebilmek ve çoğalabilmek için enerji ve karbon kaynaklarını dış ortamdan sağlamak zorundadır. Bu bağlamda, protozoalarda beslenme biçimleri **ototrof**, çürükçül, parazit, kommensal, miksotrof ve **heterotrof** olarak çeşitlilik gösterir. Bu beslenme stratejilerinin her biri, organizmanın sahip olduğu metabolik enzim setine ve yaşadığı çevresel nişe göre evrimleşmiştir. [16]\n\n\n**Ototrof** beslenme, inorganik maddelerden güneş enerjisi yardımıyla organik molekül sentezlenmesi sürecidir. Kloroplast ve benzeri fotosentetik pigmentlere sahip olan protozoalar, bu yapılar vasıtasıyla ışık enerjisini **fotosentez** yoluyla kimyasal enerjiye dönüştürürler. Bu süreçte karbondioksit ve su, hücre içi organellerde işlenerek glikoz gibi temel besin monomerleri üretilir. Ototrof beslenmenin aksaması durumunda, hücre gerekli karbon iskeletini ve enerjiyi üretemez hale gelir ve fotosentetik pigmentler işlevini yitirir. [17]\n\n\nÇürükçül beslenen protozoalar, ölü organik kalıntıları ve atıkları dış ortama saldıkları enzimler aracılığıyla hücre dışında hidroliz ederler. Oluşan küçük organik moleküller, aktif taşıma veya difüzyonla hücre zarından içeri alınarak **saprofitik** metabolizma için hammadde olarak kullanılır. Bu süreç, karmaşık organik polimerlerin daha basit bileşiklere parçalanmasını tetikler ve hücreye hazır besin akışı sağlar. Çürükçül yolla beslenen organizmaların enzim salgılayamaması veya dış ortamdaki organik kalıntıların tükenmesi, besin alımının durmasına ve hücrenin açlıktan ölmesine yol açar. [18]\n\n\n**Parazit** beslenme biçiminde protozoa, canlı bir konak organizmanın doku veya sıvılarından beslenerek yaşar. Hücre içi veya hücre dışı konak kaynaklı besinlerin emilmesi, parazitin büyümesini tetiklerken konak hücrede metabolik yük oluşturur. Parazit türleri, konak hücrenin aminoasitlerini, lipidlerini ve enerji kaynaklarını doğrudan kullanarak kendi biyosentez süreçlerini sürdürürler. Bu beslenme tipinin engellenmesi veya konak savunma mekanizmalarının besin geçişini bloke etmesi, parazitin çoğalma hızını düşürür ve hücre içi yaşam döngüsünü sekteye uğratır. [19]\n\n\nKommensal beslenen protozoalar ise konak organizmaya zarar vermeksizin, onun sindirim ürünlerinden veya artıklarından yararlanırlar. Konak bağırsağı veya benzeri mikroçevrelerde bulunan serbest besin maddeleri, kommensal protozoanın **endositoz** veya yüzeyden emilim mekanizmalarıyla hücre içine alınır. Bu süreç, konak ile protozoa arasında tek taraflı bir yarar sağlarken konak için genellikle nötr bir durum yaratır. Kommensal organizmaların bu besin akışından mahrum kalması, populasyon yoğunluklarının düşmesine ve mikroçevredeki tutunma yeteneklerinin zayıflamasına neden olur. [20]\n\n\nMiksotrof beslenme, organizmanın hem ototrof hem de heterotrof beslenme yollarını çevresel koşullara bağlı olarak aynı anda veya alternatifli kullanabilmesidir. Işık varlığında fotosentez yaparak kendi besinini sentezleyen miksotrof protozoalar, karanlıkta veya besin kıtlığında dış ortamdan organik madde alarak heterotrof metabolizmaya geçerler. Bu ikili mekanizma, çevresel dalgalanmaların tetiklediği enerji krizlerinde hücrenin hayatta kalmasını sağlar ve metabolik esnekliği artırır. Miksotrof yolların herhangi birinin çalışmaması, organizmanın ani çevre değişimlerinde enerji dengesini koruyamamasına ve ölümüne yol açabilir. [21]\n\n\nHeterotrof beslenme, protozoanın kendi besinini sentezleyemeyip dışarıdan hazır organik maddeleri almasını zorunlu kılan genel metabolik stratejidir. **Fagositoz** veya pinositoz gibi yollarla büyük organik partiküller ya da sıvılar hücre içine alınarak kofullarda sindirilir. Bu sindirim ürünleri, hücresel solunum yollarına girerek ATP üretimini tetikler ve böylece tüm hayatsal faaliyetler için gerekli enerji sağlanmış olur. Heterotrof beslenmenin gerçekleşememesi, hücre içi enerji rezervlerinin tükenmesine, osmotik dengenin bozulmasına ve nihayetinde hücresel ölümün gerçekleşmesine neden olur. [22]\n\n## İç Denge ve Boşaltım\nProtozoalarda osmoregülasyon ve iç denge, dış ortamdaki su ve çözünmüş madde konsantrasyonlarının hücre içi basıncı tehdit ettiği durumlarda hayati önem taşır. Özellikle tatlı su ortamlarında yaşayan tek hücreli organizmalarda, hipotonik koşullar nedeniyle sürekli bir su giriş eğilimi mevcuttur; bu durum, hücre zarının gerilmesine ve nihayetinde lize (patlamaya) yol açabilecek osmotik basınç artışını tetikler. Bu fiziksel sorunu çözmek için hücreler, **vurgan koful** adı verilen özelleşmiş membranöz vezikül sistemlerini geliştirmiştir. Vurgan koful, sitoplazmadan aşırı suyu ve metabolik atıkları aktif veya pasif mekanizmalarla toplayarak dışarı atmakla görevli osmoregülatuar bir organeldir. Bu yapının ritmik faaliyetleri aksarsa, hücre içi su hacmi kontrolsüz biçimde artar, ozmotik denge geri döndürülemez şekilde bozulur ve hücre osmotik lizis nedeniyle parçalanarak ölür. [23]\n\n\n\nVurgan kofulların osmoregülasyon mekanizması, suyun hücre içine osmozla girişini sürekli olarak telafi eden iki aşamalı bir döngüyle işler. İlk aşama olan diatol (genişleme) evresinde, sitoplazmada biriken fazla su ve çözünenler, radyal kanallar aracılığıyla merkezi koful kesesine doğru taşınır ve bu süreç hücre içi hidrostatik basıncın dengelenmesini sağlar. İkinci aşama olan sistol (büzülme) evresinde ise koful zarı kasılarak içeriğini hücre dışına, genellikle plazma zarı üzerindeki geçici bir pore (açıklık) vasıtasıyla fırlatır; bu mekanizma enerjiyə bağımlı bir süreçtir. Ritmik faaliyetlerin düzenli yürümesi, iç ortamın iyonik ve su dengesini kararlı tutarken, denizel türlerde veya parazitlerde dış ortamın ozmotik baskısı düşük olduğundan bu vurgan kofulların genellikle bulunmamasını açıklar. [24]\n\n## Eşeysiz Üreme Yöntemleri\nProtozoa türlerinde eşeysiz üreme, çoğunlukla **ikiye bölünme** (**binary fission**) mekanizmasıyla gerçekleşir ve bu süreç ana hücrenin genetik materyalini eşledikten sonra ortadan iki yeni yavru hücreye ayrılmasını sağlar. Bölünme ekseninin geometrik doğrultusuna göre bu süreç **boyuna bölünme** ve **enine bölünme** olarak iki farklı morfolojik biçimde ortaya çıkar; bu durum hücrenin iskelet yapısına ve organellerinin yerleşim düzenine bağlı olarak belirlenir. [25]\n\n\nBoyuna bölünme sürecinde, hücre bölünme ekseni uzunlamasına bir hat izler ve bu durum özellikle kamçılılarda görülen sitoplazmik ve flagellar yapıların iki eşit yavruya düzenli bir şekilde paylaştırılmasını tetikler. Enine bölünme mekanizmasında ise bölünme ekseni hücrenin enine doğrultusunda gerçekleşir ve bu süreç silli organizmalarda kirpiksi yapıların ile çekirdek aparatının simetrik olarak ayrılmasını zorunlu kılar. [26]\n\n\nStandart ikiye bölünme biçimlerinden farklı olarak, **çoğa bölünme** (**multiple fission**) mekanizması, ana hücrenin çekirdeğinin ardışık olarak defalarca mitozla bölünmesi ve ardından bu çekirdeklerin etrafında eş zamanlı bir sitoplazma kümelenmesi gerçekleşerek tek bir ana hücreden aynı anda çok sayıda yavru hücrenin üretilmesini tetikler. Bu çoğalma biçimi, özellikle olumsuz çevresel koşullarda veya paraziter yaşam döngülerinin belirli evrelerinde kısa sürede yüksek birey sayısına ulaşılmasını sağlar. [27]\n\n\nBazı özel protozoan gruplarında ise hücre, dış ortamın zararlı etkilerinden korunmak amacıyla öncelikle sert bir **zırh** veya kist duvarı salgılar; bu koruyucu tabakanın içinde metabolik olarak yavaşlayan organizma daha sonra **zırhlı ikiye bölünme** sürecini gerçekleştirerek zırhın içinde iki yeni yavru hücre oluşturur. Bu mekanizma, hücrenin mekanik ve kimyasal stres faktörlerine karşı direncini artırırken, uygun koşullar sağlandığında zırhın çatlamasıyla yavruların serbest kalmasını tetikler. [28]\n\n\nBir diğer eşeysiz üreme yöntemi olan **tomurcuklanma** (**budding**), ana hücrenin yüzeyinde veya sitoplazmik iç bölgesinde yerel bir büyüme ve çekirdek göçü ile küçük bir çıkıntının belirmesini tetikler; bu süreç sonucunda ana hücreden daha küçük boyutlu yeni bir yavru hücre ya **hücre dışı tomurcuk** ya da **hücre içi tomurcuk** oluşturacak şekilde boğumlanarak ayrılır. Bu süreç, ana hücre bütünlüğünü büyük ölçüde korurken, yavru hücrenin bağımsız bir birey olarak metabolik faaliyetlerini sürdürmesine olanak tanır. [29]\n\n## Eşeyli Üreme Çeşitleri\nProtozoa, genetik materyallerini birleştirmek veya yeniden düzenlemek amacıyla eşeyli üreme süreçlerini tetikler; bu süreçler serbest yaşayan türlerde genellikle besin kıtlığı veya çevresel koşulların köklü biçimde değişmesi durumunda ortaya çıkar. Bu durum, organizmanın genetik çeşitliliğini artırarak stres faktörlerine direncini yükseltmesini sağlarken, aksi takdirde klonal yaşlanma ve canlılık kaybı gibi olumsuz sonuçların önlenmesinde kritik bir rol oynar. Protozoalarda eşeyli çoğalmada temel olarak **kaynaşma** (**hologami**), **merogami** ve **konjugasyon** görülür; bu mekanizmalar hücrelerin birleşmesi, gametlerin oluşumu veya nükleer materyal alışverişi yoluyla genetik çeşitliliği güvence altına alır. [30]\n\n\nEşeyli üreme çeşitlerinden biri olan kaynaşma sürecinde, iki birey doğrudan bir araya gelerek bütün hücre içerikleriyle birlikte birleşir ve tek bir **zigot** oluşturur. Bu birleşme, hücrelerin çevresel olumsuzluklara karşı genetik materyali harmanlamasını tetikler; ancak süreç aksarsa organizmalar genetik çeşitlilikten yoksun kalır ve değişen koşullara uyum sağlayamaz. Kaynaşma sırasında bireylerin kimlikleri ortadan kalkarak ortak bir çekirdek ve sitoplazma havuzu meydana gelir, bu da yeni bireyin köklü bir yeniden yapılanma geçirmesine neden olur. [31]\n\n\nBir diğer yöntem olan merogami sürecinde, ana hücreden mitoz veya benzeri bölünmeler sonucunda küçük ve özelleşmiş üreme hücreleri yani **gametler** meydana gelir ve bu gametlerin birbiriyle birleşmesiyle döllenme gerçekleşir. Gametlerin boyutları ve yapıları birbirine eşit olabilir veya farklılık gösterebilir; bu bağlamda protozoalarda isogami ve anizogami görülür, anizogami ise daha yaygın bir eşeyli üreme formu olarak öne çıkar. Merogami mekanizması aksadığı takdirde, parazit veya serbest yaşayan türlerin yaşam döngüsündeki kritik evreler tamamlanamaz ve popülasyonun üreme kapasitesi ciddi ölçüde düşer. [32]\n\n\nGelişmiş bir genetik alışveriş mekanizması olan konjugasyon sürecinde, iki protozoan geçici olarak yan yana gelip sitoplazmik köprü kurarak **makronükleus** ve **mikronükleus** yapıları arasında nükleer materyal değişimi gerçekleştirir. Parazitik ve serbest yaşayan türlerde görülen bu süreç doğrudan yeni birey sayısını artırmaz; aksine, üremeden bağımsız bir şekilde işlev görerek genetik çeşitliliğin taze otros ofrlarda aktarılmasını tetikler. Eğer konjugasyon gerçekleşmezse, özellikle *Paramecium tetraurelia* gibi iyi çalışılmış türlerde klonal yaşlanma başlar, hücreler canlılığını kaybeder ve yaklaşık iki yüz bölünme sonrasında ölür. [33]\n\n## Proteolitik Enzimler ve Subtilisin Benzeri Proteazlar\nProteazlar, peptidazlar veya proteinazlar olarak da adlandırılan, proteinleri daha küçük polipeptitlere veya bireysel amino asitlere parçalayan katalitik **proteoliz** sürecini yürüten kritik moleküler hedeflerdir. Bu enzimler katalitik mekanizmalarına göre serin, sistein, threonin, aspartik ve metalloproteazlar olarak sınıflandırılır ve insan sağlığında kanser, Alzheimer ve hipertansiyon gibi hastalıkların yanı sıra SARS-CoV-2, HIV-1 ve HCV gibi patojenlerin tedavisinde de hedef teşkil eder. [34]\n\nProtozoan parazitlerin hayatta kalması ve patojenitesinde kilit roller oynayan **serin proteazlar** evrimsel kökenlerine göre yaklaşık üç klana ayrılır; bunlar kimotripsin klanı, subtilisin klanı ve alfa/beta-hidrolaz katlanma klanıdır. Bu gruplar arasında yer alan subtilisin benzeri serin proteaz klanı, paraziter enfeksiyonlarda konak hücre istilası, besin alımı ve bağışıklık sisteminden kaçış stratejilerini kolaylaştırdığı için büyük ilgi görmektedir. [35]\n\n**Subtilisin benzeri proteazlar**, aktif merkezlerinde yer alan bir **serin kalıntısı**na dayanan katalitik aktiviteye sahip serin endopeptidazlardır ve yapısal olarak aspartat, histidin ve serin kalıntılarından oluşan **katalitik triad**ın korunmasıyla karakterize edilirler. Bu enzimatik süreçte histidin kalıntısı serin hidroksil grubunu aktive ederken, bu etkileşim aspartik asit tarafından stabilize edilir ve genel proteolitik mekanizma bu adım üzerinden işler. [36]\n\nEnzimin aktif döngüsü pH değişimlerine son derece duyarlıdır; öyle ki aspartat kalıntısının histidinin imidazol halkasını stabilize etmek için deprotone olması gerekirken, histidinin her iki azotunun protonlu olduğu HIP durumunda serin aktivasyonu gerçekleşmez ve aktif merkez inaktif hale gelir. Örneğin *Plasmodium falciparum* parazitinde pH çevresel bir düzenleyici faktör olarak görev yapar; asidik pH ortamı enzimi inaktif bir dimer formda stabilize ederken, nötral pH koşullarında monomerik ve aktif form baskın hale gelir. [37]\n\nMEROPS proteaz veritabanı verilerine göre subtilisin geni; *Plasmodium spp.*, *Toxoplasma spp.*, *Leishmania spp.*, *Trypanosoma spp.*, *Giardia spp.*, *Cryptosporidium spp.* ve *Acanthamoeba spp.* gibi insan patojeni protozoaların yanı sıra köpeklerde *Neospora caninum*, tavuklarda *Eimeria tenella* ve istiridyelerde *Perkinsus marinus* gibi hayvan hastalıklarına yol açan türlerde de tanımlanmıştır. [38]\n\nSıtma etkeni olan *Plasmodium spp.* türlerinde subtilisin benzeri proteaz araştırmaları en ileri düzeydedir; genomda öne çıkan **Subtilisin benzeri protein 1 (SUB1)**, **Subtilisin benzeri protein 2 (SUB2)** ve **Subtilisin benzeri protein 3 (SUB3)** parazitin hayatta kalması ve replikasyonu için zorunludur ve **mikronem** adı verilen organellerde depolanarak uygun zamanda salgılanır. Örneğin *Plasmodium berghei* türüne ait PbSUB1 karaciğer hücre içi gelişime katkı sağlarken, *Plasmodium falciparum* türüne ait PfSUB1 kan hücrelerinde etkilidir; PfSUB2 ve PfSUB3 ise eritrosit istilası sürecinden sorumlu yüzey proteinlerinin salınımını ve aktivasyonunu sağlar.\n\n*Anopheles stephensi* sivrisinek vektörünü enfekte eden ara formda bulunan subtilisin benzeri ookinete proteini (SPOT), parazitin insan konakta transmisyonu için kritik bir adım olan sivrisinek orta bağı epitelinin istila edilmesinde rol oynar. Katalitik mekanizmalar korunmuş olmasına rağmen türler arası farklılıklar görülür; örneğin *Plasmodium* türlerinde bu proteazlar salgı organellerinde lokalize olup eritrosit dışına çıkışı kolaylaştırırken, *Leishmania amazonensis* türünde sitoplazmada dağılmış ve flageller cep zarıyla ilişkilidir. [39]\n\n*Plasmodium* türlerinde SUB1 substratı ve aktif merkez ceplerine ilişkin ayrıntılı yapısal bilgi, alfa-ketoamid, borik asit ve difluorostaton gibi işlevsel grupları içeren akılcı ilaç tasarımı stratejilerinin formüle edilmesini sağlamıştır. Borik asit grubundaki bileşikler, proteinin aktif merkezi ile geri dönüşümlü kovalent bağlar oluşturarak nanomolar aralıkta güçlü inhibitör aktivite gösterir; örneğin MAM-117 inhibitörü, katalitik triadın SER549 kalıntısı ve alfa-asetamid grubu aracılığıyla kovalent bağ kurarak PfSUB1'i 225.5 ± 32.8 nM IC50 değeriyle inhibe eder. [40]\n\nÖzgün bir subtilisin inhibitörü olan PF-429242 bileşiği, insan sterol üretimini düzenleyen subtilisin site-1 proteaz (S1P) için geliştirilmiş olmasına rağmen, *L. amazonensis* ve *Leishmania infantum* parazitik formlarındaki subtilisinlere karşı da mikromolar aralıkta IC50 değerleriyle inhibitör etki göstermiştir. Ancak bu bileşiğin insan subtilisini ile etkileşime girmesi onu leishmaniasis tedavisi için spesifik olmayan bir aday yapar; hücre içi amastigotlara kıyasla hücre dışı promastigotlarda daha yüksek aktivite göstermesi, bileşiğin hidrofilik doğasının konak ve parazitofor kompartman zarlarını geçişini kısıtlamasından kaynaklanabilir. [41]\n\n*Toxoplasma gondii* türünün Microneme Protein 5 (MIC5) molekülü, bir subtilisin prodomainini taklit ederek TgSUB1 enzimini konak hücre istilası sırasında düzenleyen güçlü bir inhibitör olarak tanımlanmıştır. Yapısal çalışmalar MIC5'in esnek C-terminal peptidinin TgSUB1'in aktif merkezine yerleşerek substrat erişimini bloke ettiğini ve bu mekanizmanın micromolar aralıkta ALLN inhibitöründen daha yüksek etkinlik gösterdiğini kanıtlamıştır. Yapay zeka destekli yaklaşımlar ve makine öğrenimi tabanlı de novo tasarım yöntemleri, parazit ve insan proteazlarının bağlanma cepleri arasındaki fizikokimyasal farklardan yararlanarak daha seçici yeni bileşiklerin geliştirilmesine olanak tanımaktadır. [42]\n\n## Sıtma Parazitinde Proteazlar\nSıtma etkeni olan **Plasmodium** cinsine ait türlerde, **subtilisin benzeri proteaz** enzimleri parazitin enfeksiyon sürecinde kritik bir rol oynar; bu enzimler parazitin kırmızı kan hücrelerini ve hepatositleri istila etmesini ve bu hücrelerden kaçmasını kolaylaştırır. Parazitin genomunda özellikle öne çıkan bu subtilisinler; hayatta kalması ve çoğulabilmesi için esansiyel olan, **mikronem** adı verilen organellerde depolanan ve uygun zaman geldiğinde salgılanan Subtilisin benzeri protein 1 (SUB1), Subtilisin benzeri protein 2 (SUB2) ve Subtilisin benzeri protein 3 (SUB3) molekülleridir. Örneğin *Plasmodium berghei* türüne ait SUB1 (PbSUB1) karaciğer hücreleri içindeki parazit gelişimine katkıda bulunurken, *Plasmodium falciparum* türüne ait SUB1 (PfSUB1) ise enfekte konakçının kan hücrelerinde görev yapar. [43]\n\n\nBunun yanı sıra PfSUB2 ve PfSUB3 enzimleri, eritrosit istila sürecinden sorumlu olan yüzey proteinlerinin aktivasyonu ve salınımı ile doğrudan ilişkilidir. Parazitin ara formu olan ve vektör arthropod *Anopheles stephensi* sivrisineğini enfekte eden ookinet evresinde bulunan subtilisin benzeri ookinet protezi (SPOT), parazitin insan konakçıya bulaşmasında kritik bir basamak olan sivrisinek orta bağı epitelinin istila edilmesinde görev alır. Dolayısıyla bu enzimler, *Plasmodium* türlerinin üreme döngüsünün farklı evrelerine katıldıkları için çok yönlü terapotik moleküler hedefler olarak değerlendirilmektedir. [44]\n\n\nÇoğu mevcut protozoan subtilisin üç boyutlu yapısı, tipik katalitik üçlüye ek olarak kalsiyum iyonu bağlama sitelerine sahip olma ortak özelliğini paylaşır. Örneğin *Plasmodium vivax* türüne ait PvSUB1 yapısı (PDB kodu 4TR2) toplam 4 adet koruyucu kalsiyum bağlama sitesi sergilemiştir; araştırmalar, parazitin hücre içi ortamında bu kalsiyum iyonlarının şelatlanmasının, PfSUB1'in kalsiyuma bağımlı yapısını doğrudan etkileyerek parazitin kaçış sürecini sekteye uğrattığını göstermektedir. Bu yapısal veriler ve katalitik konumlandırma, aktif merkez cepleri ile esansiyel etkileşim kalıntıları temelinde rasyonel ilaç tasarımı stratejilerinin formüle edilmesine olanak tanımaktadır. [45]\n\n\n*Plasmodium* subtilisinlerinin serin zengin antijen (SERA) substratı üzerinde yapılan kimyasal modifikasyonlar; alfa-ketoamid, borik asit ve difluorostatone gibi fonksiyonel grupları içeren umut vadedici mimetik inhibitör bileşiklerinin geliştirilmesini sağlamıştır. Borik asit grubundan bazı bileşikler, öncelikle proteinin aktif merkezi ile reversibil kovalent bağlar oluşturmaları sayesinde nanomolar aralıkta güçlü inhibitör aktivite kanıtlamıştır. Bu strateji, tanıtılan moleküler kısımların katalitik üçlünün serin kalıntısı ile doğrudan etkileşime girerek katalitik süreç sırasında bilinen bir tetrahedral ara ürün oluşturduğu diğer çalışılan gruplara da başarıyla uygulanmıştır. [46]\n\n## Hücresel Otofaji Mekanizmaları\nHücreler açlık, hipoksi veya patojen enfeksiyonu gibi stres koşulları altında kaldığında, sitoplazmada çift zar yapısına sahip, çanak biçiminde bir **fagofor** oluşur ve bu yapı işlenecek materyali çevrelemek üzere genişleyerek kademeli olarak çift zar merkezli bir **otofagozom** yapısına evrilir. Klasik makrootofaji yolu; başlatım, otofagozom oluşumu, vezikül uzaması, füzyon ve bozunum olmak üzere beş temel aşamadan meydana gelir. [47]\n\nOtofagozom oluşumu, **Beclin1 kompleksi** tarafından düzenlenir; bu kompleks Beclin1, Vps34, Vps15 ve Atg14L olmak üzere dört bileşeni içerir. Otofajiyi tetikleyen koşullar altında ULK1 enzimi, Ambra1 proteinini fosforillendirerek mikrotübül iskeletinden endoplazmik retikuluma taşınmasını tetikler ve Beclin1, Vps34, Vps15 ile Atg14L bileşenleriyle birleşerek izolasyon membranını oluşturur. [48]\n\nVezikül uzaması ve membran genişlemesi sırasında, protein kümeleri ve organeller gibi hedeflerle seçici etkileşimler meydana gelir. Otofagozom üzerinde bir **reseptör** olarak görev yapan **LC3-II**, hedef üzerindeki adaptör molekülleriyle etkileşime girerek bu yapıların seçici olarak paketlenmesini ve bozunuma uğratılmasını kolaylaştırır. [49]\n\nFüzyon aşamasında, oluşan otofagozom lizozom ile birleşerek **otolizozom** yapısını meydana getirir. Lizozomun içindeki asidik fosfatazlar ve diğer maddeler, içine hapsedilmiş olan materyali bozunuma uğratır; bu süreç hücre içi dengenin sürdürülmesini sağlar. [50]\n\nBozunum evresinde, bozunan makromoleküller taşıyıcı proteinler aracılığıyla otofagozom dışına taşınarak sitoplazmaya salınır ve yeniden kullanım için sunulur. Otofajinin son aşamasında otolizozomlar tomurcuklanma benzeri bir mekanizmayla primer lizozomlar üretebilir ve **otofajik akım** adı verilen bu tam döngü hücre içi homeostazı korur. [51]\n\n## Otofaji Düzenleme Aşamaları\nOtofajinin düzenlenme aşamaları, hücre içi homeostazın korunması ve çevresel uyaranlara yanıt verilmesi açısından kritik öneme sahiptir. Bu süreçte **ULK kompleksi**, otofajinin başlatılmasında merkezi bir rol üstlenir; bu yapı ULK1/ULK2, Atg13, Atg101 ve RB1CC1/FIP200 protein alt birimlerinden meydana gelir. Normal beslenme koşullarında **mTOR inhibitörleri**, özellikle mTOR kompleksi 1, ULK1'in 757 numaralı serin kalıntısına bağlanarak ULK1 ile AMPK arasındaki etkileşimi engeller. Bu bağlanma, ULK1'in inaktif kalmasına ve dolayısıyla otofaji sinyallerinin baskılanarak sürecin durdurulmasına neden olur. [52]\n\nHücreler açlık veya stres gibi koşullarla karşılaştığında klasik yolağın işlemesi için **AMPK aktivasyonu** gerçekleşmelidir. AMPK, Thr172 kalıntısının fosforilasyonu ile aktive olur ve bu fosforilasyon kalsiyuma bağlı mekanizmalarla da tetiklenebilir; bu süreçte CaMKKβ enzimi AMPK'nın Thr172 kalıntısını fosforilasyon yoluyla aktive eder. Aktifleşen AMPK, ULK1 proteininin 317, 467, 555, 574, 637 ve 777 pozisyonlarındaki serin kalıntılarını katalitik olarak fosforilasyonla işaretler. Bu tetiklenme sonucunda mTOR baskılanır, ULK1 ve Atg13 üzerindeki fosforilasyon baskısı kalkar ve hücresel otofaji süreci teşvik edilir. [53]\n\nOtofajinin ilerleyen evresinde **Beclin1 kompleksi** devreye girer ve bu kompleks Beclin1, Vps34, Vps15 ile Atg14L olmak üzere dört temel bileşenden oluşur. Normal koşullarda Bcl-2 proteini Beclin1 ile fiziksel etkileşim kurarak VPS34 kompleksinin oluşumunu ve Beclin1'e bağlı PI3K III enzim aktivitesini engeller ve böylece otofajiyi bastırır. Ancak klasik olmayan yolağın devreye girmesiyle CD40 ile CD40L moleküllerinin bağlanması JNK sinyal yolağını uyarır. Bu uyarı, JNK1 aracılığıyla Bcl-2 proteininde post-translasyonel modifikasyon meydana gelmesini sağlar; bu değişim Bcl-2 ile Beclin1 arasındaki bağın kopmasına ve Beclin1'in serbest kalarak otofajiyi uyarmasına zemin hazırlar. [54]\n\nEk bir düzenleyici mekanizma olarak, CD40 ve CD40L etkileşimi TRAF6 proteininin de sisteme alınıp birikmesini sağlar. Alınan TRAF6, Beclin1 proteinini Lys117 kalıntısı üzerinden doğrudan ubikinasyon işlemine tabi tutar. Bu ubikinasyon modifikasyonu, Beclin1'in aktivitesini artırarak otofaji sürecini ileri düzeyde teşvik eder. Eğer bu düzenleyici basamaklar ve moleküler etkileşimler aksarsa, hücreler çevresel stres faktörlerine ve patojen istilalarına karşı yeterli yıkım yanıtını üretemez; bu durum homeostazın bozulmasına ve enfeksiyonların yayılmasına yol açar. [55]\n\n## Bilinmeyen Ateş Odakları ve Kan-Doku Parazitleri\nBilinmeyen ateş odakları (**fever of unknown origin** - FUO), hastada vücut sıcaklığının 38.3°C üzerinde seyretmesi ve bu durumun üç hafta veya daha uzun süre boyunca, yapılan ilk incelemelere rağmen konulamayan bir tanı nedeniyle tekrarlaması olarak tanımlanır. Bu klinik tablo, tıp dünyasında tanılanması son derece zor olan durumlar arasında yer alır çünkü ikiyüzden fazla hastalık bu bulguya sebep olabilir ve vakaların önemli bir kısmı tanı almadan kalır. Enfeksiyöz ve non-infeksiyöz inflamatuar süreçlerin neden olabildiği bu tablonun gerisinde, kan ve doku kaynaklı protozoan parazitler sıklıkla göz ardı edilmektedir.  [56]\n\n\nKronik ve düşük dereceli ateş tablolarına yol açabilen enfeksiyöz etkenler arasında **Leishmania**, **Babesia**, **Plasmodium**, **Trypanosoma** ve **Toxoplasma** gibi protozoan parazitler yer alır. Gelişen tanı teknolojileri doğru testlerin uygulanmasıyla bu etkenlerin bazılarını saptamayı kolaylaştırmış olsa da, paraziter enfeksiyonların yanlış tanı alması veya tanı sürecinin gecikmesi hastalar açısından olumsuz sonuçlar doğurabilir. Tanısal süreçte tam kan sayımı, dışkı ve idrar analizleri, çeşitli kültürler, deri testleri, akciğer grafisi ve karın ultrasonografisi gibi geniş bir test yelpazesi kullanılır; ayrıca bakteri ve mantar kültürleri, hepatit B serolojisi, karaciğer biyopsisi, ekokardiyografi, bilgisayarlı tomografi ve kolonografi gibi tamamlayıcı tetkiklerden yararlanılır. [57]\n\n\nParaziter kökenli FUO vakalarının klinik yönetiminde ve ayırıcı tanısında, hastanın ayrıntılı bir seyahat, göç ve maruziyet öyküsüne sahip olması en değerli tanı araçlarından birini oluşturur. Klinisyenler, özellikle sistemik belirtilerin eşlik ettiği uzun süreli açıklanamayan ateş vakalarında paraziter enfeksiyonları her zaman göz önünde bulundurmalıdır. Tam kan sayımı ve periferik yayma incelemesi gibi basit ama bilgilendirici laboratuvar testleri ilk değerlendirmeye mutlaka dahil edilmelidir; nitekim ilk testler negatif çıksa bile sıklıkla malaria (**malarya**) veya babesiosis şüphesi yüksek olduğunda kan yayması analizinin tekrarlanması gerekebilir. Kalıcı ve açıklanamayan zor vakalarda ise erken evrede moleküler tanı teknikleri ile gelişmiş etken tespit yöntemlerinin kullanılması erken teşhisi sağlayarak klinik sonuçları dramatik biçimde iyileştirir. [58]\n\n\nTanısal algoritmanın ilk adımında, üç hafta veya daha uzun süredir devam eden 38.3°C ve üzeri ateş kriteri doğrulanır ve tam kan sayımı, karaciğer fonksiyon testleri, C-reaktif protein (**CRP**), eritrosit sedimantasyon hızı (**ESR**), kan kültürü, idrar tahlili ile akciğer grafisi gibi başlangıç tetkikleri istenir. Bu aşamada tam kan sayımındaki hematolojik bulgular önemli ipuçları sunar; hemolitik anemi varlığında malaria veya babesiosis, pansitopeni varlığında leishmaniasis, eozinofili varlığında helminth enfeksiyonu, trombositopeni varlığında ise yine malaria veya babesiosis ihtimali değerlendirilir. İkinci adımda gerçekleştirilen epidemiyolojik risk değerlendirmesinde ise Afrika, Güney Asya, Güneydoğu Asya veya Güney Amerika seykahat öyküsü malaria veya leishmaniasis yönünden, kene maruziyeti babesiosis yönünden, çiğ et tüketimi veya kedilerle temas ise toxoplasmosis yönünden sorgulanır. [59]\n\n\nİncelenen vakalarda kullanılan tanı yöntemleri geleneksel ve modern yaklaşımların birleşimini yansıtmaktadır; özellikle kalın ve ince kan yaymalarının incelendiği mikroskopi, malaria ve babesiosis için en yaygın kullanılan ve erişilebilir yöntem olma özelliğini korumaktadır. Bununla birlikte, düşük parazitemi (**parazitemi**) veya atipik tabloların görüldüğü durumlarda tanıyı kesinleştirmek amacıyla **PCR** (polimeraz zincir reaksiyonu) gibi moleküler yöntemlere sıklıkla başvurulmuştur. Toxoplasmosis ve leishmaniasis gibi enfeksiyonların tanısında ise serolojik testler kritik bir rol oynamaktadır. Konvansiyonel yaklaşımların yetersiz kaldığı karmaşık veya açıklanamayan FUO vakalarında, patojenleri tanımlamak adına metagenomik yeni nesil dizileme (**mNGS**) gibi ileri teknolojiler değerli araçlar olarak ön plana çıkmaktadır. [60]\n\n\nYayınlanan vakalarda uygulanan başlıca tedaviler etken türe göre değişiklik göstermekte olup, malaria vakalarında kinin ve/veya klorokin, babesiosis vakalarında atovaquone, toxoplasmosis vakalarında klindamisin ve leishmaniasis vakalarında ise amfoterisin B tercih edilmiştir. Bu olgularda yüksek oranda iyileşme bildirilmiş olsa da, bu oranlar yalnızca incelenen olguların sonuçlarını yansıtmakta olup genel bir tedavi başarı oranı olarak yorumlanmamalıdır. Geniş ayırıcı tanı yelpazesi ve sıklıkla spesifik olmayan klinik belirtileri nedeniyle FUO, hekimler için en zorlu klinik sunumlar arasında yer almaya devam etmektedir. [61]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Protozoa (sing.: protozoan or protozoon; alternative plural: protozoans) are a polyphyletic group of single-celled eukaryotes, either free-living or parasitic, that feed on organic matter such as other microorganisms or …"
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Yorumlandı",
+    "alinti": "By the 1970s, it became usual to require that all taxa be monophyletic (all members being derived from one common ancestor that is itself regarded as belonging in the taxon), and holophyletic (containing all of the known…"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "When first introduced by Georg Goldfuss, in 1818, the taxon Protozoa was erected as a class within the Animalia, with the word 'protozoa' meaning \"first animals\", because they often possess animal-like behaviours, such a…"
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "In 1866, Ernst Haeckel proposed a third kingdom of life, which he named Protista."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "By mid-century, some biologists, such as Herbert Copeland, Robert H. Whittaker and Lynn Margulis, advocated the revival of Haeckel's Protista or Hogg's Protoctista as a kingdom-level eukaryotic group, alongside Plants, A…"
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "The taxon 'Protozoa' fails to meet these standards, so grouping protozoa with animals, and treating them as closely related, became no longer justifiable."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "In the system of eukaryote classification published by the International Society of Protistologists in 2012, members of the old phylum Protozoa have been distributed among a variety of supergroups."
+   },
+   {
+    "n": 8,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Sitoplazmalarında bulunan özelleşmiş yapılara \"organel\" denilmekte; hareket, sindirim, boşaltım gibi hayatsal faaliyetlerini bunlarla sağlamaktadırlar."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Yorumlandı",
+    "alinti": "Organel olarak çekirdek, endoplazmik retikulum, ribozom, golgi aygıtı, mitokondri, lizozom, peroksizom, mikrotübüller ve filamentler bulundurular."
+   },
+   {
+    "n": 10,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Yorumlandı",
+    "alinti": "Organel olarak çekirdek, endoplazmik retikulum, ribozom, golgi aygıtı, mitokondri, lizozom, peroksizom, mikrotübüller ve filamentler bulundurular."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "The group includes flagellates (which move with the help of undulating and beating flagella). Ciliates (which move by using hair-like structures called cilia) and amoebae (which move by the use of temporary extensions of…"
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "amoebae (which move by the use of temporary extensions of cytoplasm called pseudopodia)."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "flagellates (which move with the help of undulating and beating flagella)."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Ciliates (which move by using hair-like structures called cilia)"
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Some protozoa attach to the substrate or form cysts, so they do not move around (sessile)."
+   },
+   {
+    "n": 16,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Beslenme şekillerinde ototrof, çürükçül, parazit, kommensal, miksotrof ya da heterotrof beslenme görülür."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Yorumlandı",
+    "alinti": "lack a cell wall, as found in plants and many algae."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Yorumlandı",
+    "alinti": "feed on organic matter such as other microorganisms or organic debris."
+   },
+   {
+    "n": 19,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "Nutrient deficiency strongly induces autophagy activation, which not only maintains the survival of host cells but also provides amino acids, lipids, and energy for intracellular parasites."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Yorumlandı",
+    "alinti": "either free-living or parasitic, that feed on organic matter such as other microorganisms or organic debris."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Yorumlandı",
+    "alinti": "single-celled protists (that is, eukaryotes that are not animals, plants, or fungi) that feed by heterotrophy."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "The term continues to be used in a loose way to describe single-celled protists (that is, eukaryotes that are not animals, plants, or fungi) that feed by heterotrophy."
+   },
+   {
+    "n": 23,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Boşaltımda en belirgin özelliklerinden biri, ritmik olarak şişen ve küçülen vurgan (kontraktil) kofulların bulunmasıdır."
+   },
+   {
+    "n": 24,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Birçok denizel türde ve parazitlerde bu vurgan kofullar görülmez."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Most Protozoa reproduce asexually through binary fission."
+   },
+   {
+    "n": 26,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Çoğalmalarında, eşeysiz olarak; boyuna bölünme, çoğa bölünme, enine bölünme, zırh oluşturduktan sonra ikiye bölünme, hücre dışı tomurcuk oluşturma ve hücre içi tomurcuk oluşturma görülür."
+   },
+   {
+    "n": 27,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Protozoa mostly reproduce asexually by binary fission or multiple fission."
+   },
+   {
+    "n": 28,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Çoğalmalarında, eşeysiz olarak; boyuna bölünme, çoğa bölünme, enine bölünme, zırh oluşturduktan sonra ikiye bölünme, hücre dışı tomurcuk oluşturma ve hücre içi tomurcuk oluşturma görülür."
+   },
+   {
+    "n": 29,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Çoğalmalarında, eşeysiz olarak; boyuna bölünme, çoğa bölünme, enine bölünme, zırh oluşturduktan sonra ikiye bölünme, hücre dışı tomurcuk oluşturma ve hücre içi tomurcuk oluşturma görülür."
+   },
+   {
+    "n": 30,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Both isogamy and anisogamy occur in Protozoa, anisogamy being the more common form of sexual reproduction."
+   },
+   {
+    "n": 31,
+    "ad": "Vikipedi (Türkçe): Protozoa",
+    "u": "https://tr.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Eşeyli çoğalmalarında; kaynaşma (hologami), merogami ve konjugasyon görülür."
+   },
+   {
+    "n": 32,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Both isogamy and anisogamy occur in Protozoa, anisogamy being the more common form of sexual reproduction."
+   },
+   {
+    "n": 33,
+    "ad": "Wikipedia: Protozoan",
+    "u": "https://en.wikipedia.org/wiki/Protozoa",
+    "tur": "Kullanıldı",
+    "alinti": "Many protozoa also exchange genetic material by sexual means (typically, through conjugation), but this is generally decoupled from reproduction."
+   },
+   {
+    "n": 34,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Yorumlandı",
+    "alinti": "Proteases, also known as peptidases or proteinases, have become important molecular targets in the treatment of several diseases."
+   },
+   {
+    "n": 35,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Kullanıldı",
+    "alinti": "More specifically, serine proteases have been identified in several species of protozoa and play essential roles in their survival and pathogenicity, such as facilitating host cell invasion, nutrient acquisition, and imm…"
+   },
+   {
+    "n": 36,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Yorumlandı",
+    "alinti": "Subtilisin-like proteases are serine endopeptidases characterized by a catalytic activity that relies on a serine residue within the active site."
+   },
+   {
+    "n": 37,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Yorumlandı",
+    "alinti": "The aspartate residue needs to be predominantly deprotonated to stabilize the imidazole ring of the histidine."
+   },
+   {
+    "n": 38,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Kullanıldı",
+    "alinti": "The subtilisin gene has been identified in different species of protozoa, as shown by data extracted from the MEROPS protease database , (Figure )."
+   },
+   {
+    "n": 39,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Kullanıldı",
+    "alinti": "Although the catalytic mechanisms are conserved, the diverse functions of subtilisin-like enzymes across species suggest they may localize differently in the cell, thus interacting with distinct substrates."
+   },
+   {
+    "n": 40,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Yorumlandı",
+    "alinti": "The structural knowledge of PbSUB1 and its substrate provides a significant advantage in developing inhibitory drugs."
+   },
+   {
+    "n": 41,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Kullanıldı",
+    "alinti": "The compound PF-429242 (Figure ), a specific subtilisin inhibitor, was originally developed for the human subtilisin site-1 protease (S1P), which is involved in regulating sterol production."
+   },
+   {
+    "n": 42,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Yorumlandı",
+    "alinti": "The Microneme Protein 5 (MIC5) from T. gondii has been identified as a potent inhibitor of the subtilisin TgSUB1."
+   },
+   {
+    "n": 43,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Kullanıldı",
+    "alinti": "Among the protozoan pathogens, Plasmodium spp., the causative agent of malaria, is the most advanced in research on subtilisin-like proteases, which play a critical role in the parasite’s infectious process, facilitating…"
+   },
+   {
+    "n": 44,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Kullanıldı",
+    "alinti": "Furthermore, the subtilisin-like ookinete protein (SPOT), present in the intermediate form of the parasite that infects the arthropod vector Anopheles stephensi, is involved in the process of invasion of the midgut epith…"
+   },
+   {
+    "n": 45,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Kullanıldı",
+    "alinti": "The majority of existing 3D structures of protozoan subtilisins share the common feature of having calcium ion binding sites, in addition to the typical catalytic triad."
+   },
+   {
+    "n": 46,
+    "ad": "Protozoan Subtilisins: Emerging Targets for Drug Discovery",
+    "u": "https://europepmc.org/article/PMC/PMC13879153",
+    "tur": "Kullanıldı",
+    "alinti": "Some compounds from the boric acid group have demonstrated potent inhibitory activity in the nanomolar range, primarily due to the formation of reversible covalent bonds with the protein’s active site."
+   },
+   {
+    "n": 47,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "When cells are under stress conditions such as starvation, hypoxia, or pathogen infection, a double-membrane, cup-shaped phagophore forms in the cytoplasm and subsequently expands to engulf the material to be processed, …"
+   },
+   {
+    "n": 48,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "Autophagosome formation is regulated by the Beclin1 complex, which comprises four components: Beclin1, Vps34, Vps15, and Atg14L"
+   },
+   {
+    "n": 49,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "During the extension and expansion of the phagophore membrane, selective interactions with protein aggregates and organelles can occur."
+   },
+   {
+    "n": 50,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "The autolysosome is formed by the fusion of the autophagosome and lysosome, where acidic phosphatases and other substances within the lysosome degrade the encapsulated material."
+   },
+   {
+    "n": 51,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "The degraded macromolecules are then transported out of the autophagosome by transporter proteins and released into the cytoplasm for reuse by the cell"
+   },
+   {
+    "n": 52,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "1) Initiation: The ULK complex plays a crucial role in the initiation of autophagy (Tabata et al., 2024)."
+   },
+   {
+    "n": 53,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "CD40 activates AMPK via calcium/calmodulin-dependent kinase kinase-β (CaMKKβ) and regulates ULK1 phosphorylation levels under the influence of mTOR complex 1 (classical pathway) (Liu et al., 2016)."
+   },
+   {
+    "n": 54,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "CD40 induces autophagy through JNK activation and TRAF6 recruitment to regulate Beclin (Funderburk et al., 2010)."
+   },
+   {
+    "n": 55,
+    "ad": "The role of autophagy in protozoan infections.",
+    "u": "https://europepmc.org/article/PMC/PMC13381302",
+    "tur": "Kullanıldı",
+    "alinti": "Additionally, CD40-CD40L binding leads to the recruitment of TRAF6, which directly ubiquitinates Beclin 1 at Lys117, thereby promoting autophagy (nonclassical pathway) (Shi and Kehrl, 2010)."
+   },
+   {
+    "n": 56,
+    "ad": "Fever of Unknown Origin Associated With Blood and Tissue Protozoan Parasites: A Systematic Review of Case Reports.",
+    "u": "https://europepmc.org/article/PMC/PMC13900499",
+    "tur": "Kullanıldı",
+    "alinti": "In general, a fever of unknown origin (FUO) refers to cases with a fever above 38.3°C that occur several times for 3 weeks or more without an identifiable cause [1, 2]."
+   },
+   {
+    "n": 57,
+    "ad": "Fever of Unknown Origin Associated With Blood and Tissue Protozoan Parasites: A Systematic Review of Case Reports.",
+    "u": "https://europepmc.org/article/PMC/PMC13900499",
+    "tur": "Kullanıldı",
+    "alinti": "Many infectious agents, including protozoan parasites Leishmania [6], Babesia [7], Plasmodium [8], Trypanosoma [9], and Toxoplasma [10], can cause a chronic, low‐grade fever."
+   },
+   {
+    "n": 58,
+    "ad": "Fever of Unknown Origin Associated With Blood and Tissue Protozoan Parasites: A Systematic Review of Case Reports.",
+    "u": "https://europepmc.org/article/PMC/PMC13900499",
+    "tur": "Kullanıldı",
+    "alinti": "From a clinical perspective, the findings suggest several practical implications for general practitioners managing FUO [74]."
+   },
+   {
+    "n": 59,
+    "ad": "Fever of Unknown Origin Associated With Blood and Tissue Protozoan Parasites: A Systematic Review of Case Reports.",
+    "u": "https://europepmc.org/article/PMC/PMC13900499",
+    "tur": "Kullanıldı",
+    "alinti": "The diagnostic algorithm presented in this review is a proposed clinical framework informed by the findings of the included case reports and does not represent a direct outcome or formally validated diagnostic pathway de…"
+   },
+   {
+    "n": 60,
+    "ad": "Fever of Unknown Origin Associated With Blood and Tissue Protozoan Parasites: A Systematic Review of Case Reports.",
+    "u": "https://europepmc.org/article/PMC/PMC13900499",
+    "tur": "Kullanıldı",
+    "alinti": "The diagnostic methods reported in these reviewed cases reflect both traditional and modern approaches."
+   },
+   {
+    "n": 61,
+    "ad": "Fever of Unknown Origin Associated With Blood and Tissue Protozoan Parasites: A Systematic Review of Case Reports.",
+    "u": "https://europepmc.org/article/PMC/PMC13900499",
+    "tur": "Kullanıldı",
+    "alinti": "The main treatment for malaria cases was with quinine and/or chloroquine (n = 6, 17.6%), followed by babesiosis with atovaquone (n = 6, 17.6%), toxoplasmosis with clindamycin (n = 3, 8.8%), and leishmaniasis with amphote…"
+   }
   ],
   "kaynak": [
-   "https://tr.wikipedia.org/wiki/Protozoa",
    "https://en.wikipedia.org/wiki/Protozoa",
-   "https://en.wikibooks.org/wiki/General_Biology/Classification_of_Living_Things/Eukaryotes/Protists",
-   "https://europepmc.org/article/MED/42986679",
-   "https://europepmc.org/article/MED/41224730",
-   "https://europepmc.org/article/MED/41998715"
+   "https://tr.wikipedia.org/wiki/Protozoa",
+   "https://europepmc.org/article/PMC/PMC13381302",
+   "https://europepmc.org/article/PMC/PMC13879153",
+   "https://europepmc.org/article/PMC/PMC13900499"
   ],
-  "yontem": "otomatik, onaylanmadı",
-  "surum": 2,
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
   "tarih": "2026-12-31"
  },
  "OrganellerLizozom": {
