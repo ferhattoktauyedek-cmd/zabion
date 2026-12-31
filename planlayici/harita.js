@@ -47,5 +47,7 @@ window.haritaKomut=async c=>{const t=kucuk(c).trim().replace(/[.!?]+$/,'');let m
   if(basla&&/^(koşuyu )?(bitir|durdur)$/.test(t)){await ac();bitir();return true}
  }catch(e){yaz(e.message);return true}
  return false};
-const b=el('button','🗺',document.querySelector('.soyle'));b.type='button';b.setAttribute('aria-label','Haritayı aç');b.onclick=ac;
+const b=el('button','🗺',document.querySelector('.soyle'));b.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg>';b.type='button';b.setAttribute('aria-label','Haritayı aç');b.onclick=ac;
 })();
+
+
