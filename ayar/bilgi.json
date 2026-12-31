@@ -2920,5 +2920,252 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "Canlılar AtlasıFilogenetik ağaç": {
+  "baslik": "Filogenetik ağaç",
+  "metin": "## Filogenetik Ağacın Temelleri ve Evrimsel Bağlam\nBir **filogenetik ağaç**, farklı biyolojik türlerin veya ortak bir atası olan diğer varlıkların arasındaki evrimsel ilişkileri gösteren bir grafik ağaçtır. Bu grafiksel modelleme, biyolojik taksonların fiziksel veya genetik özelliklerine dayanarak aralarındaki evrimsel ve filogenetik bağları gözler önüne serer. Ağacın yapısı düğümlerden ve dallardan oluşur; bu bağlamda dallar birimler arasındaki tahmini zaman ilişkilerini betimler. Evrimsel biyolojide Dünya üzerindeki tüm yaşam teorik olarak ortak atayı işaret eden tek bir filogenetik ağacın parçasıdır. [1]\n\n\nTarihsel bağlamda evrimsel ağaç fikri, yaşamın alt formlarından üst formlarına doğru merdiven benzeri bir ilerleyiş barındıran eski düşüncelerden doğmuştur. Charles Darwin 1859 yılında yayımlanan Türlerin Kökeni adlı kitabında şematik bir evrimsel ağaca yer vermiştir. Bu diyagram, türleşmenin soy hatlarının uyarlamacı ve yarı rastgele bölünmesi yoluyla gerçekleştiği kavramını etkili bir şekilde aktardığı için evrim biyologları tarafından hâlâ kullanılmaktadır. [2]\n\n\nAğacın temel yapı taşını oluşturan **düğüm**, iki dalın ayrıldığı veya bir çizgilenişin dallandığı her bir noktayı ifade eder. Her düğüm bir taksonu, yani bir taksonomi birimini temsil eder. Ağacın uç kısımlarında yer alan ve tipik olarak türleri, soyu tükenmiş soy hatlarını veya fosil uç noktalarını belirten dış düğümlere **operasyonel taksonomik birim (OTU)** adı verilir. [3]\n\n\nAğacın iç kısımlarında yer alan ve doğrudan gözlemlenemeyen düğümler ise **hipotetik taksonomik birim (HTU)** olarak adlandırılır. İç düğümler, geçmişte var olmuş taksonlara ait oldukları için doğrudan incelenemez ve altsoyların çıkarımı yapılan en yakın ortak atasını temsil eder. Bu durum, soy hatlarının geçmişteki ortak noktalarını matematiksel ve biyolojik verilerle tahmin etme zorunluluğundan kaynaklanır. [4]\n\n\nHer bir iç düğümün altsoyları için simgelediği **ortak ata**, soy hatlarının geçmişte hangi noktada ayrıştığını gösteren odak noktasıdır. Bu bağlamda, filogenetik ağaçtaki evrimsel **klad**, bir düğüm ve o düğümden kaynaklanan tüm soy hatlarını kapsayan bir bütündür. Ortak ata kavramı, farklı canlı gruplarının genetik veya fiziksel benzerliklerinin kökenini açıklamak için temel bir referans noktası işlevi görür. [5]\n\n\nTopolojik yapılara göre ağaçlar köklü ve köksüz olarak ayrılır; köklü ağaçlarda evrimsel yönü belirten özel bir **kök düğüm** bulunur. En üstteki iç düğüm olan bu kök düğüm, tüm yaprak düğümlerinin en yakın ortak atasını simgeler ve evrimin başlangıç noktasını işaret eder. Kök düğümün ebeveyn bir düğümü yoktur, aksine ağaçtaki diğer tüm düğümlerin ebeveyni konumundadır. [6]\n\n## Ağaç Topolojileri: Kökler ve Yönelimler\nTopolojik yapılara göre filogenetik ağaçlar temel olarak **köklü ağaç** ve köksüz ağaç şeklinde iki kategoriye ayrılır. Köklü ağaç yapısında, evrimin başlangıç noktasını işaret eden ve tüm yaprak düğümlerin en yakın ortak atasını simgeleyen yönlendirici özel bir düğüm mevcuttur. Buna karşın köksüz ağaçlar, herhangi bir soygelişi veya evrimsel yön varsayımı barındırmaksızın, yalnızca yaprak düğümler arasındaki akrabalık ilişkilerini ortaya koyar. [7]\n\nKöksüz bir ağaç yapısından köklü bir ağaç elde etmek veya evrimsel yönü tayin etmek amacıyla çeşitli yöntemler devreye sokulur. Bu bağlamda, en yaygın tekniklerden biri, incelenen veri kümesine tartışmasız bir **outgroup** yani dış grup dahil etmektir. Bu dış grup, özellik verilerinden ya da moleküler dizilimlerden çıkarım yapmaya elverecek kadar yakın, ancak ağaçtaki diğer tüm taksonlardan net bir şekilde ayrı duracak kadar uzak bir soy hattını temsil eder. [8]\n\nDış grubun girdilere eklenmesi, ağacın kökünün zorunlu olarak dış grup ile ağaçtaki diğer tüm taksonlar arasında konumlanmasını tetikler. Programlama ortamlarında, örneğin R dilindeki ilgili paketlerde, bu işlem için köklendirme fonksiyonları kullanılır ve belirli bir organizma outgroup olarak atanarak kök tanımlanır. Bu sayede köksüz formdaki bir matristen türetilen ağaç özellikleri köklü bir yapıya dönüştürülür. [9]\n\nDış grup kullanımının yanı sıra, evrimsel yönü tayin etmek veya kök çıkarımı yapmak için farklı varsayımlar da uygulanabilir. Bunlar arasında ağacın dallarındaki göreceli mutasyon oranlarının sabit olduğunu varsayan **moleküler saat hipotezi** veya istasyoner olmayan ikame modellerinin işleme sokulması yer alır. Eğer bu tür varsayımlar veya dış grup verileri kullanılmazsa, köksüz ağaçlar yalnızca bağıntıları gösterir ve evrimsel yönü saptamak imkânsız hale gelir. [10]\n\n## Dallanma Biçimleri: Bifurkasyon ve Multifurkasyon\nHem köklü hem de köksüz filogenetik ağaçlar, yapısal organizasyonlarına bağlı olarak **bifurkasyon** veya **multifurkasyon** biçiminde düzenlenebilir. Kökü belirlenmiş ve ikili dallanma gösteren bir ağaç yapısında, her bir iç düğümden tam olarak iki alt soy kolu türetilir ve bu durum matematiksel olarak ikili bir ağaç yapısının oluşmasını tetikler. Eğer bu yapı köksüz bir formda ele alınırsa, köksüz ikili ağaç modeli ortaya çıkar ve bu model her iç düğümde tam olarak üç komşu dal barındıran serbest bir ağaç biçimini alır. Bu düzenleniş biçimi, evrimsel süreçte bir ata türün iki yeni soy hattına net bir şekilde ayrılmasını temsil eder. [11]\n\n\nBuna karşın, **multifurkasyon** yapısına sahip ağaçlarda bu kesin ikili kural esker ve ağacın mimarisi değişir. Kökü bulunan multifurkasyon gösteren bir ağaç modelinde, bazı iç düğümlerden ikiden fazla alt soy kolu çıkabilir; bu durum aynı düğümden aynı anda birden fazla soy hattının türediğini gösterir. Köksüz multifurkasyon içeren ağaç tiplerinde ise iç düğümlerin etrafında üçten fazla komşu dalın yer alması mümkündür. Bu tür çoklu dallanma yapıları, genellikle hızlı türleşme olaylarını ya da mevcut verilerin evrimsel ayrışma sırasını kesin olarak çözememesini ifade eder. [12]\n\n\nTopolojik çeşitlilik bağlamında, ağaçların sunduğu olası topoloji sayıları bu dallanma biçimlerine göre köklü veya köksüz olmasına kıyasla dramatik biçimde farklılık gösterir. Verilen bir yaprak düğüm sayısı için olası ağaç sayısı her zaman bifurkasyon sergileyen modellere kıyasla multifurkasyon barındıran modellerde daha fazladır; çünkü çoklu dallanma olasılıkları kombinatoryal uzayı genişletir. Örneğin, on uç noktaya sahip yapraklarda milyonlarca olası bifurkasyon ağacı bulunurken, multifurkasyon içeren ağaçların sayısı bu sayıdan katbekat daha hızlı bir şekilde artış gösterir. [13]\n\n\nBu durum, filogenetik analizlerde çözünürlük sorunlarının ortaya çıkmasını tetikler. Çözünürlük sorunları, moleküler veya morfolojik verilerin yetersiz kalması ya da evrimsel sinyallerin çelişmesi sonucunda algoritmanın ikişerli (bifurkasyon) bir ayrım yapamaması ve bunun sonucunda zorunlu olarak çoklu (multifurkasyon) bir düğüm üretmesiyle gerçekleşir. Eğer bu çözünürlük eksikliği giderilemezse, ağacın alt kolları arasındaki kronolojik ve akrabalık sırası belirsiz kalır. Bu aksama, evrimsel tarihin hatalı yorumlanmasına ve türleşme dinamiklerinin yanlış modellenmesine yol açar. [14]\n\n## Etiketli ve Etiketsiz Ağaç Ağları\nHem köklü hem de köksüz filogenetik ağaçlar, yapısal özelliklerine göre etiketli veya etiketsiz olarak sınıflandırılabilir. Bu sınıflandırma, ağacın uç noktalarına ve düğümlerine atanan bilgilerin niteliğini belirleyerek topolojik analizlerin çerçevesini çizer. Bir **etiketli ağaç**, yapraklarına spesifik değerler atanmış olan ağaç yapısıdır. [15]\n\nEtiketli ağaç yapılarında yaprak düğümleri genellikle belirli türleri, organizmaları veya operasyonel taksonomik birimleri temsil eden tanımlayıcı kimliklere sahiptir. Buna karşılık, **etiketsiz ağaç** (bazen ağaç şekli olarak adlandırılır), yalnızca topolojiyi tanımlayan ve uç değerleri barındırmayan bir yapı sunar. Bu durum, etiketli modellerin veri odaklı spesifikasyonlar sağladığını, etiketsiz modellerin ise soyut bağlantı biçimlerine odaklandığını tetikler. [16]\n\nTopoloji analizi, ağacın içerdiği kolların ve düğümlerin uzaysal düzenini inceleyerek evrimsel ilişkilerin matematiksel modellemesini sağlar. Bazı sekans tabanlı ağaçlarda, özellikle küçük genomik lokuslardan inşa edilen yapılarda, iç düğümler çıkarımsal atasal haplotipler ile etiketlenebilir. Bir **haplotip**, tek bir kromozom üzerinde birlikte kalıtılan genetik varyantlar grubunu ifade eder ve bu moleküler imza atasal kökenlerin izini sürmede kullanılır. [17]\n\nİç düğümlere atanan bu atasal haplotip etiketleri, mutasyon birikimlerinin ve genetik sapmaların hangi kollar üzerinden aktarıldığının izlenmesini kolaylaştırır. Eğer bu etiketleme süreci moleküler verilerin eksikliği veya yanlış sekans hizalaması nedeniyle aksarsa, iç düğümlerin atasal kimlikleri belirsizleşir. Bu belirsizlik, evrimsel hatların doğru takip edilmesini engeller ve topoloji analizinin çözünürlüğünü düşürür. [18]\n\n## Moleküler Veriler ve Sekyas Hizalaması\nEvrimsel ilişkilerin çözümlenmesinde, farklı organizmalara ait benzer genlerin moleküler yapıları üzerinden **sekans** verilerinin elde edilmesi temel bir yaklaşım oluşturur. Bir organizmanın kalıtsal materyali olan **DNA** (deoksir Nükleik Asit), protein sentezi için kalıplık eden **RNA** (ribonükleik asit) ve yaşamsal katalitik ile yapısal görevleri üstlenen **protein** dizilimleri karşılaştırılarak evrimsel yakınlık dereceleri hesaplanır. Bu karşılaştırma sürecinde, birbirine benzeyen dizilimlerin daha az evrimsel sapma süresi geçirdiği, daha az benzer dizilimlerin ise ayrışmak için daha uzun süre harcadığı varsayımı temel alınır. Eğer bu moleküler verilerin analizi hatalı yapılırsa organizmalar arası akrabalık bağları yanlış kurgulanır ve elde edilen evrimsel model gerçeği yansıtmaz. [19]\n\n\nFarklı organizmalardan toplanan bu moleküler dizilimlerin mantıksal bir düzleme oturtulabilmesi için **sekans hizalaması** algoritmaları kullanılır. Bu matematiksel işlemler, benzer nükleotid veya amino asit pozisyonlarını bir araya getirmek üzere dizilimler arasına boşluklar ekler ve her dal uzunluğunun dizilimler arasındaki amino asit farkı miktarıyla orantılı olmasını sağlar. Hizalama işlemi tamamlandıktan sonra, araştırmacılar evrimsel ağaç yapısını çıkarmadan önce hizalanmış dizilimleri hassas bir şekilde kırparak sonraki analizi etkileyebilecek güvenilmez bölgeleri uzaklaştırırlar. Bu kırpma adımı aksarsa, yani yetersiz yapılırsa analiz sürecine gürültü eklenir; aşırı yapılırsa da filogenetik analizine yardımcı olacak gerçek sinyaller ortadan kalkar. [20]\n\n\nMoleküler karşılaştırmaların doğru sonuç vermesi, incelenen biyolojik yapıların kökensel olarak **homolog** yapılar olmasına dayanır; yani bu yapılar, ortak bir atadan sapıtsal evrim süreciyle türemiş olmalıdır. Örneğin, insanlar ve fareler arasındaki hemoglobin beta genleri bu bağlamda homolog genlerdir çünkü benzer işlevler görürler ancak iki tür ortak atalarından ayrıldığından beri dizilimleri birbirinden bağımsız olarak değişmiştir. Buna karşın, evrimsel kökenleri ortak olmayan ancak benzer işlevleri bağımsız olarak geliştiren yapıların analize dahil edilmesi durumunda yakınsak evrim ürünleri olan analog karakterler sürece karışır. Bu durum, filogenetik ağacın kollarındaki evrimsel sinyalleri manipüle ederek hatalı topolojilerin türetilmesine yol açar. [21]\n\n## Uzaklık Temelli Ağaç Çıkarımı\nUzaklık temelli yöntemler, farklı türlere ait moleküler özellik matrislerini bir **mesafe matrisi**ne dönüştüren ve ardından bu matrisi kullanarak türleri sınıflandıran en basit filogenetik ağaç oluşturma yaklaşımıdır. Bu süreç tetiklenir çünkü dizilim verilerinin doğrudan karşılaştırılması karmaşıktır; bu nedenle veriler öncelikle çiftler arasındaki evrimsel mesafeleri sayısal olarak ifade eden bir matrise indirgenir. Adım adım ilerlendiğinde, kullanıcılar dizi verilerinin özelliklerine ve araştırma sorusuna uygun olarak Hamming mesafesi, Jaccard mesafesi, Öklid mesafesi veya Manhattan mesafesi gibi uygun mesafe ölçütlerini seçerler. Bu matris elde edildikten sonra, ilişkileri sınıflandırmak ve filogenetik ağacı çıkarmak için kümeleme algoritmaları devreye girer. Eğer bu dönüştürme ve matris oluşturma aşaması hatalı veya uyumsuz bir ölçütle yapılırsa, moleküler farklılıklar doğru yansıtılmaz ve sonraki adımlarda tamamen yanlış bir evrimsel topoloji üretilir. [22]\n\n\n\nBu kategorideki temsilci yaklaşımlar **UPGMA** (aritmetik ortalamalı ağırlıksız çift grup yöntemi) ve **Neighbor-Joining (NJ)** (komşu birleştirme) algoritmalarıdır. Bu algoritmalar, birden çok dizilim hizalamasından elde edilen genetik mesafeyi hesaplayarak en basit uygulama kolaylığını sunar ancak doğrudan bir evrim modeli çağırmazlar. Sürecin işleyişinde, UPGMA ve NJ yöntemleri karmaşık istatistiksel optimizasyonlar yerine doğrudan matris üzerindeki matematiksel kümeleme mantığına dayanır. Bu yöntemler her zaman tek bir evrimsel ağaç üretir; ancak açık bir evrim modeli içermedikleri için dizilim farklılıklarının büyük olduğu durumlarda bilgi kaybına uğrama riski taşırlar. Aksine, bu algoritmaların kullanılmadığı ve doğrudan karmaşık modellerin arandığı durumlarda ise hesaplama yükü katlanarak artar. [23]\n\n\n\nKomşu birleştirme yöntemi, 1987 yılında Naruya Saitou ve Masatoshi Nei tarafından geliştirilmiş yığmacı bir kümeleme algoritmasıdır ve ağaç oluşturmak için optimal ağacı aramak yerine adımsal bir yapı yaklaşımı kullanır. Bu algoritma, potansiyel topolojilerin sayısı üstel olarak arttığında en iyi ağacı bulma olasılığının hızla düştüğü durumlarda, maksimum parsimoni ve maksimum olabilirlik yöntemlerine kıyasla büyük veri setlerinin analizinde belirgin avantajlar sağlar. İlk adımda, dizilimler arasındaki benzerlik ölçülerine dayanarak başlangıçtaki mesafe matrisi kurulur ve bu matristen köksüz yıldız benzeri bir ağ ağı oluşturulur. Ardından, en küçük mesafeye sahip iki düğüm birleştirilerek mesafe matrisi güncellenir ve ağ topolojisinde bu iki küreyi birbirine bağlayan yeni bir düğüm yaratılır. Bu yeni düğüm merkezi düğüme bağlanarak ağ topolojisi güncellenir ve bu döngü geriye tek bir küme kalana kadar tekrarlanarak nihai NJ ağacı elde edilir. [24]\n\n## Karakter Temelli Ağaç Çıkarımı\nKarakter temelli yöntemler, türlerin moleküler veya fiziksel özellik matrislerini doğrudan kullanarak evrimsel geçmişi çıkaran ve bu doğrultuda çok sayıda **hipotetik ağaç** üreten yaklaşımlardır. Özellik matrislerinin doğrudan işlenmesi, verideki orijinal bilgilerin kaybolmasını engeller ancak bu yöntemlerin uygulanması sırasında binlerce olası ağaç topolojisinin taranması gerekir. Bu durum, veri setindeki takson sayısı arttıkça incelenmesi gereken ağaç uzayının üstel olarak büyümesine neden olur. Dolayısıyla, en uygun evrimsel senaryoyu belirlemek amacıyla **maksimum parsimoni** ve **maksimum olabilirlik** gibi optimize edilmiş kriterler kullanılır. [25]\n\n\nMaksimum parsimoni yöntemi, Occam'ın usturası ilkesine dayanarak veri setini açıklamak için gereken evrimsel adım sayısını en aza indiren en basit **en kısa yol** mantığını benimser. Bu yöntemin uygulanabilmesi için öncelikle DNA dizilimlerinde **bilgi verici siteler** (informative sites) tespit edilir; bir sitenin bilgi verici kabul edilmesi için en az iki farklı nükleotidin bulunması ve her bir nükleotidin incelenen dizilimlerin en az ikisinde yer alması şarttır. Algoritma, tüm olası ağaç topolojilerini tarayarak her bir topoloji için nükleotit ikamelerinin minimum sayısını sayar ve en az adımla değişimi açıklayan **en parsimonıksal ağaç** yapısını seçer. Takson sayısı arttıkça olası ağaç topolojisi sayısı katlanarak arttığı için az sayıda takson için tükenmez arama algoritmaları, çok sayıda taksa sahip setlerde ise dal-ve-sınır ile sezgisel arama algoritmaları kullanılır. [26]\n\n\nMaksimum olabilirlik yöntemi ise parsimoni yönteminden farklı olarak belirli bir evrimsel modele dayanan istatistiksel bir yaklaşım izler ve süreç **olabilirlik kriterleri** çerçevesinde yürütülür. İlk olarak incelenen dizilim verilerinin karakteristiğine uygun bir evrimsel model seçilir; nükleotit ikamelerinin eşit olasılıkla gerçekleştiğini varsayan JC69, transisyon ile transverziyon oranlarının farklı olduğunu kabul eden TN93 veya tüm nükleotitlerin farklı frekanslarda dönüştüğünü öngören GTR gibi modeller bu aşamada kullanılır. Bu modeller, gelecekteki durumun sadece o anki duruma bağlı olduğu ve geçmişten bağımsız olduğu **Markov özelliği** taşıyan sürekli zamanlı Markov süreçleri ile nükleotit ikamelerini modellenmesini sağlar. [27]\n\n\nEvrimsel model belirlendikten sonra ağaç uzayında arama yapılır ve her bir topoloji için en yüksek olabilirlik değerini elde etmek amacıyla standart sayısal optimizasyon ilkeleri uygulanarak en uygun ikame parametreleri ile dal uzunlukları optimize edilir. Nihayetinde, hesaplanan en yüksek olabilirlik değerine sahip olan topoloji **optimal evrimsel ağaç** olarak seçilir. Teorik olarak bu işlemin tüm olası ağaçlar için tekrarlanması gerekir; ancak takson sayısı arttıkça olası ağaç sayısı hızla yükseldiğinden, kapsamlı taramalar yerine sezgisel aramalar tercih edilir. Net model varsayımlarına sahip olmasından ötürü olabilirlik yöntemi, uzun dal çekimi gibi sistematik hata olasılıklarını düşürürken istatistiki tutarlılık sağlar. [28]\n\n## Yatay Gen Transferi (HGT) ve Ağaç Modellerinin Sınırları\nGenetik materyalin ebeveynden yavrulara dikey olarak aktarımı dışındaki mekanizmalarla bir türden diğerine geçişi **yatay gen transferi (HGT)** olarak adlandırılır. Bu aktarım süreci, evrimsel süreçte **doğal seçilim** mekanizmasının ham maddesi olan genetik çeşitliliğin artmasında önemli bir kaynak oluşturur. Uzak akraba olan türler bile bu transferler sayesinde gen paylaşarak fenotipik özelliklerini etkileyebilirler. Aktarımlar, aralarında yakın ilişki barındıran herhangi iki tür arasında gerçekleşebilir. [29]\n\n\nKlasik evrim modelinde prokaryot türlerinin yalnızca rastgele mutasyonlar ve dikey eşleşmeler yoluyla klonal olarak evrimleştiği kabul edilirdi. Ancak **yatay gen transferi** olgusu, aralarında akrabalık bulunmayan türler arasında genlerin geçişine olanak tanıyarak bu basit ağaç modelini karmaşıklaştırmaktadır. Prokaryotlar arasında yaygın olan bu mekanizma, bakterilerin antibiyotik direnci kazanmasında temel rol oynamaktadır. Ayrıca virüs benzeri parçacıklar olan gen transfer ajanları (GTA), prokaryotlar arasında rastgele genom segmentlerini taşıyarak yüksek sıklıkta genetik değişimlere yol açmaktadır. [30]\n\n\nEukaryotlarda bu sürecin prokaryotlara kıyasla daha nadir olduğu ve daha küçük bir evrimsel etki yarattığı düşünülmektedir. Buna rağmen, uzak akraba organizmalar arasında HGT örneklerine rastlanmaktadır. Örneğin, yaprak bitleri mantar genlerinin HGT ile aktarılması sayesinde kendi karotenoid pigmentlerini üretebilme yeteneği kazanmıştır. Bu durum, gen alışverişinin karmaşık ökaryotik organizmalarda bile fenotipik çeşitliliğe katkı sunabildiğini göstermektedir. [31]\n\n\nGen transferinin en uç biçimi, simbiyotik organizmaların endosimbiyoz yoluyla birleştiği **genom füzyonu** olaylarıdır. Bu süreçte bir tür diğerinin sitoplazması içine alınır ve sonuçta her iki organizmanın genlerini içeren tek bir birleşik genom ortaya çıkar. Örneğin, ökaryotik hücrelerin mitokondri ve kloroplastları bu mekanizma ile hücre içine yerleşen serbest yaşar prokaryotlardan köken almıştır. Benzer şekilde, gram-negatif bakterilerin çift lipid tabakalı zarsı yapısının arkeal ve bakteriyel türlerin endosimbiyotik füzyonundan kaynaklandığı öne sürülmüştür. [32]\n\n\nYoğun gen transferleri ve genom füzyonu olayları, Darwin'in orijinal **filogenetik ağaç** modelinin tek başına tüm evrimsel tarihi açıklamak için yetersiz kalmasına yol açmıştır. Bu sınırlamaları aşmak amacıyla, tüm yaşam domainsinin ortak bir gen alışverişi havuzundan evrimleştiğini savunan ağ veya halka biçimli alternatif modeller önerilmiştir. Bununla birlikte, tek bir gen veya karaktere dayanan analizler genetik rekombinasyon ve yatay gen transferi gibi faktörler nedeniyle yanıltıcı olabilmekte; bu nedenle güvenilir evrimsel çıkarımlar için farklı genomik kaynaklardan elde edilen çoklu genlerin birlikte analizi gerekmektedir. [33]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Yorumlandı",
+    "alinti": "A phylogenetic tree, also known as a cladogram, tree of life, or evolutionary tree, is a graphical representation resembling a tree that illustrates the evolutionary and phylogenetic relationships between biological taxa…"
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "Charles Darwin featured a diagrammatic evolutionary \"tree\" in his 1859 book On the Origin of Species."
+   },
+   {
+    "n": 3,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "As shown in Figure 1, there exist two types of nodes in a phylogenetic tree: internal nodes and external nodes (leaf nodes)."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Yorumlandı",
+    "alinti": "In a rooted phylogenetic tree, each node with descendants represents the inferred most recent common ancestor of those descendants, and the edge lengths in some trees may be interpreted as time estimates."
+   },
+   {
+    "n": 5,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "The evolutionary clade within the phylogenetic tree encompasses a node and all lineages stemming from it."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "A rooted phylogenetic tree (see two graphics at top) is a directed tree with a unique node — the root — corresponding to the (usually imputed) most recent common ancestor of all the entities at the leaves of the tree."
+   },
+   {
+    "n": 7,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "Depending on the different topological structures, phylogenetic trees can be categorized into rooted trees and unrooted trees: rooted trees have a root node from which the rest of the tree diverges, indicating an evoluti…"
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "The most common method for rooting trees is the use of an uncontroversial outgroup—close enough to allow inference from trait data or molecular sequencing, but far enough to be a clear outgroup."
+   },
+   {
+    "n": 9,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "The root() function is used to set Escherichia coli (ece) as an outgroup to define the root."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "Inferring the root of an unrooted tree requires some means of identifying ancestry."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "A rooted bifurcating tree has exactly two descendants arising from each interior node (that is, it forms a binary tree), and an unrooted bifurcating tree takes the form of an unrooted binary tree, a free tree with exactl…"
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "In contrast, a rooted multifurcating tree may have more than two children at some nodes and an unrooted multifurcating tree may have more than three neighbors at some nodes."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "The number of possible trees for a given number of leaf nodes depends on the specific type of tree, but there are always more labeled than unlabeled trees, more multifurcating than bifurcating trees, and more rooted than…"
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "Phylogenetic networks are used when bifurcating trees are not suitable, due to these complications which suggest a more reticulate evolutionary history of the organisms sampled."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "A labeled tree has specific values assigned to its leaves, while an unlabeled tree, sometimes called a tree shape, defines a topology only."
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Phylogenetic tree",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Bioinformatics/Evolution_Trees",
+    "tur": "Kullanıldı",
+    "alinti": "Furthermore a rooted tree that has been bifurcated has exactly two descendants arising from each interior node that typically forms a binary tree."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "Some sequence-based trees built from a small genomic locus, such as Phylotree, feature internal nodes labeled with inferred ancestral haplotypes."
+   },
+   {
+    "n": 18,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "Internal nodes are hypothetical taxonomic units (HTUs), with the topmost internal node called the root node, symbolizing the most recent common ancestor of all leaf nodes, marking the starting point of evolution."
+   },
+   {
+    "n": 19,
+    "ad": "Vikikitap (İngilizce): Phylogenetic tree",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Bioinformatics/Evolution_Trees",
+    "tur": "Kullanıldı",
+    "alinti": "Evolutionary pathways relating the members of a family of proteins may be deduced by examination of sequence similarity."
+   },
+   {
+    "n": 20,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Yorumlandı",
+    "alinti": "Typically, researchers first collect homologous DNA (or protein) sequences through experiments or public databases (such as GenBank, EMBL, DDBJ) and then perform sequence alignment."
+   },
+   {
+    "n": 21,
+    "ad": "Vikikitap (İngilizce): Phylogenetic tree",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Bioinformatics/Evolution_Trees",
+    "tur": "Yorumlandı",
+    "alinti": "Phylogenetic trees are most commonly used to depict the relationships that exist between species."
+   },
+   {
+    "n": 22,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "Distance-based methods are the simplest approach for constructing phylogenetic trees."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Phylogenetic tree",
+    "u": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+    "tur": "Kullanıldı",
+    "alinti": "Distance-matrix methods such as neighbor-joining or UPGMA, which calculate genetic distance from multiple sequence alignments, are simplest to implement, but do not invoke an evolutionary model."
+   },
+   {
+    "n": 24,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "The NJ method, created by Naruya Saitou and Masatoshi Nei in 1987, is an agglomerative clustering algorithm."
+   },
+   {
+    "n": 25,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "(2) Character-based methods (such as the parsimony method and the likelihood method) [25,26]."
+   },
+   {
+    "n": 26,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "Maximum parsimony (MP) is a phylogenetic tree reconstruction algorithm based on the principle of Occam’s razor, aiming to infer the evolutionary tree by minimizing the number of evolutionary steps required to explain the…"
+   },
+   {
+    "n": 27,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "Most phylogenetic models use continuous-time Markov processes (CTMPs) to model nucleotide substitution, which have an important property called the Markov property: the future state (remaining time before the next substi…"
+   },
+   {
+    "n": 28,
+    "ad": "Common Methods for Phylogenetic Tree Construction and Their Implementation in R.",
+    "u": "https://europepmc.org/article/PMC/PMC11117635",
+    "tur": "Kullanıldı",
+    "alinti": "Next, a tree space search is conducted, and optimal substitution parameters and branch lengths for each topology are optimized based on standard numerical optimization principles to maximize the likelihood value for each…"
+   },
+   {
+    "n": 29,
+    "ad": "OpenStax Biology 2e: Perspectives on the Phylogenetic Tree (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Horizontal gene transfer (HGT) is the introduction of genetic material from one species to another species by mechanisms other than the vertical transmission from parent(s) to offspring."
+   },
+   {
+    "n": 30,
+    "ad": "OpenStax Biology 2e: Perspectives on the Phylogenetic Tree (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Classical thinking about prokaryotic evolution, included in the classic tree model, is that species evolve clonally."
+   },
+   {
+    "n": 31,
+    "ad": "OpenStax Biology 2e: Perspectives on the Phylogenetic Tree (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Scientists believe this process is rarer in eukaryotes and has a much smaller evolutionary impact than in prokaryotes."
+   },
+   {
+    "n": 32,
+    "ad": "OpenStax Biology 2e: Perspectives on the Phylogenetic Tree (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Scientists believe the ultimate in HGT occurs through genome fusion between different prokaryote species when two symbiotic organisms become endosymbiotic."
+   },
+   {
+    "n": 33,
+    "ad": "OpenStax Biology 2e: Perspectives on the Phylogenetic Tree (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "New ideas about HGT and genome fusion have caused some to suggest revising the model to resemble webs or rings."
+   }
+  ],
+  "kaynak": [
+   "https://europepmc.org/article/PMC/PMC11117635",
+   "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Bioinformatics/Evolution_Trees",
+   "https://openstax.org/details/books/biology-2e"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2026-12-31"
  }
 }
