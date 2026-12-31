@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-110331
+Lisans: CC BY 4.0
+Üreten: Reactome: Cleavage of the damaged purine
+Durum: otomatik yerleştirildi, henüz onaylanmadı

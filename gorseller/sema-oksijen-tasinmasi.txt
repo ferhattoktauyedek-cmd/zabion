@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-8981607
+Lisans: CC BY 4.0
+Üreten: Reactome: Intracellular oxygen transport
+Durum: otomatik yerleştirildi, henüz onaylanmadı
