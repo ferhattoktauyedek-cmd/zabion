@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-68882
+Lisans: CC BY 4.0
+Üreten: Reactome: Mitotic Anaphase
+Durum: otomatik yerleştirildi, henüz onaylanmadı
