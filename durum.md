@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 01.01.2027 00:01:21 · güncellendi: planlayici/harita.js · Harita, rota, canlı koşu takibi
 - 31.12.2026 23:31:14 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 31.12.2026 23:28:13 · eklendi: planlayici/arayuz.js · Tek giriş kutusu, sade ekran, görsel rutin ayarı
 - 31.12.2026 22:49:35 · güncellendi: index.html · 31.12.2026: core/muze.html’de Bağlantılı konular büyük sol kutudan sağ altta küçük, kapalı başlayan pencereye taşındı (kullanıcı isteği).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 31.12.2026 11:45:51 · güncellendi: core/core.html · Şema çerçevesine yapay zekâsız puanlama eklendi: alt yazı, dosya adı, konu adı ve sayfadaki yere göre en iyi görsel seçiliyor (telefonda denenmedi).
 - 30.12.2026 16:41:16 · güncellendi: core/core.html · Görsel motoruna tek Otomatik düğmesi, sistem ve yapay zekâ bölümleri, tür seçimi ve canlı güncellenen gruplu yerleşenler listesi eklendi (telefonda denenmedi).
 - 30.12.2026 16:08:41 · güncellendi: core/core.html · Kapak çerçeveleri Wikipedia madde görselinden doğrudan doldurulabiliyor (telefonda denenmedi).
-- 30.12.2026 15:59:48 · güncellendi: core/core.html · Bütün başlıklara düzeyine ve konusuna göre çerçeve kuralı uygulandı (telefonda denenmedi).
