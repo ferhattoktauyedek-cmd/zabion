@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-68616
+Lisans: CC BY 4.0
+Üreten: Reactome: Assembly of the ORC complex at the origin of replication
+Durum: otomatik yerleştirildi, henüz onaylanmadı

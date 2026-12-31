@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-171319
+Lisans: CC BY 4.0
+Üreten: Reactome: Telomere Extension By Telomerase
+Durum: otomatik yerleştirildi, henüz onaylanmadı

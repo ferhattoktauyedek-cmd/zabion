@@ -1,0 +1,4 @@
+Kaynak: https://reactome.org/content/detail/R-HSA-9033500
+Lisans: CC BY 4.0
+Üreten: Reactome: TYSND1 cleaves peroxisomal proteins
+Durum: otomatik yerleştirildi, henüz onaylanmadı
