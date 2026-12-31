@@ -18,6 +18,7 @@ public class Zamanlayici {
 
     public static synchronized void kur(Context c) {
         AlarmManager am = c.getSystemService(AlarmManager.class);
+        sabahKur(c);
         for (int i = 0; i < AZAMI; i++) am.cancel(niyet(c, i, new Intent(c, Alarm.class)));
         try {
             JSONArray l = new JSONArray(c.getSharedPreferences("zb", 0).getString("liste", "[]"));
@@ -32,6 +33,20 @@ public class Zamanlayici {
                 catch (SecurityException e) { am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t, p); }
             }
         } catch (Exception e) { android.util.Log.w("zb", e); }
+    }
+
+    // Bir sonraki 05:00 incelemesini kurar
+    public static void sabahKur(Context c) {
+        AlarmManager am = c.getSystemService(AlarmManager.class);
+        java.util.Calendar g = java.util.Calendar.getInstance();
+        g.set(java.util.Calendar.HOUR_OF_DAY, 5);
+        g.set(java.util.Calendar.MINUTE, 0);
+        g.set(java.util.Calendar.SECOND, 0);
+        g.set(java.util.Calendar.MILLISECOND, 0);
+        if (g.getTimeInMillis() <= System.currentTimeMillis()) g.add(java.util.Calendar.DATE, 1);
+        PendingIntent p = niyet(c, 901, new Intent(c, Alarm.class).putExtra("sabah", true));
+        try { am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, g.getTimeInMillis(), p); }
+        catch (SecurityException e) { am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, g.getTimeInMillis(), p); }
     }
 
     private static PendingIntent niyet(Context c, int id, Intent n) {
