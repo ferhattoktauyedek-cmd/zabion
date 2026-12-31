@@ -60,6 +60,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
+        Zamanlayici.kur(getApplicationContext());
         if (Build.VERSION.SDK_INT >= 33)
             requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 1);
         final String host = BuildConfig.SAHIP + ".github.io";
@@ -75,6 +76,12 @@ public class MainActivity extends Activity {
             public void bildir(String baslik, String metin) {
                 new Alarm().onReceive(getApplicationContext(), new Intent().putExtra("t", baslik).putExtra("b", "").putExtra("m", metin).putExtra("id", 900));
             }
+            @JavascriptInterface
+            public void sabahKaydet(String j) { getSharedPreferences("zb", 0).edit().putString("sabah", j).apply(); }
+            @JavascriptInterface
+            public String sabahOku() { return getSharedPreferences("zb", 0).getString("oneri", ""); }
+            @JavascriptInterface
+            public void sabahSil() { getSharedPreferences("zb", 0).edit().remove("oneri").apply(); }
             @JavascriptInterface
             public void dinle() {
                 runOnUiThread(() -> {
@@ -122,6 +129,13 @@ public class MainActivity extends Activity {
             guncelle();
             runOnUiThread(() -> w.loadUrl("https://" + host + "/planlayici/panel.html"));
         }).start();
+    }
+
+    // Uygulama açıkken bildirime dokunulursa öneriyi gösterir
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (ekran != null) ekran.evaluateJavascript("window.zbSabah&&zbSabah()", null);
     }
 
     @Override
