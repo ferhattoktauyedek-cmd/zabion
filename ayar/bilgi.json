@@ -18961,5 +18961,99 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "n8": {
+  "baslik": "Çok katlı yassı keratinize olmayan epitel",
+  "baglanti": [
+   "g1",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "do",
+   "n0",
+   "n1",
+   "n2",
+   "or",
+   "orh",
+   "orhDeri",
+   "siÖrtü sistemi",
+   "siÖrtü sistemiDeri"
+  ],
+  "metin": "## Dokusal Temeller ve Epitel Sınıflandırması\nÇok katlı yassı epitel, bir **bazal membran** üzerinde çok sayıda katman halinde düzenlenmiş hücrelerden oluşan bir doku türüdür. Bu yapının temel işlevsel amacı, vücudun sürekli fiziksel aşınmaya maruz kalan iç yüzeylerini korumak ve yapısal bütünlüğü sağlamaktır.\nDİPNOT: P5 | KULLANILDI | Çok katlı yassı epitel, bir bazal membran üzerinde katmanlar halinde sıralanmış skuamöz (yassılaşmış) epitel hücrelerinden oluşur.\n\nDoku mimarisi incelendiğinde, bazal membran ile yalnızca en alttaki tek bir hücre katmanının temas halinde olduğu görülür. Diğer üst katmanlar, dokunun bütünlüğünü korumak amacıyla sıkıca birbirine yapışır ve hücreler arası boşluk içermez.\nDİPNOT: P1 | KULLANILDI | Bazal membran ile sadece bir katman temas halindedir; the other layers adhere to one another to maintain structural integrity.\n\nHer ne kadar bu doku \"yassı\" olarak adlandırılsa da, yüzeydeki hücre tipi esas alındığı için iç katmanlardaki hücrelerin şekli farklılık gösterebilir. Derin katmanlarda yer alan hücreler kübik veya kolumnar formda bulunabilirken, yüzeye doğru ilerledikçe **skuamöz** hücrelere dönüşürler.\nDİPNOT: P5 | KULLANILDI | Her ne kadar bu epitel yassı olarak adlandırılsa da, birçok hücre yassı olmayabilir; ki bu adlandırma epitellerin yüzeydeki hücre tipine göre adlandırılmasından kaynaklanmaktadır.\n\nBu özel epitel tipi, ağız boşluğu, farinks, konjonktiva, özofagusun üst kısımları, rektum, vajina ve kadın dış genital organının iç yüzeyini döşer. Sürekli mekanik sürtünmeye ve aşınmaya maruz kalan bu bölgelerde, en dıştaki katmanlar bazal membran zarar görmeden sırayla dökülür ve hızla yenilenir.\nDİPNOT: P6 | KULLANILDI | Non-keratinize çok katlı yassı epitel; ağız boşluğu, farinks, konjonktiva, özofagusun üst üçte biri, rektum, kadın dış genital organı ve vajina mukozasının yüzeyini oluşturur.\n\n## Bazal Membran ve Hücrelerarası Tutunma\nÇok katlı yassı epitel dokusunda, hücrelerin düzenli bir şekilde sıralanabilmesi ve mekanik bütünlüğün korunabilmesi için özel yapısal bağlantılara ihtiyaç duyulur; bu doğrultuda **bazal membran**, epitel tabakası ile altındaki dokular arasında temel bir sınır oluşturur ve sadece tek bir hücre katmanı bu yapı ile doğrudan temas halindedir. Diğer tüm üst katmanlar ise yapısal bütünlüğü korumak için doğrudan birbirine yapışıktır ve bu sayede doku genelinde hücreler arası boşluk içermeyen kompakt bir organizasyon sağlanır.\nDİPNOT: P2 | KULLANILDI | Çok katlı yassı epitel, bir bazal membran üzerinde katmanlar halinde sıralanmış skuamöz (yassılaşmış) epitel hücrelerinden oluşur.\n\nYapısal bütünlüğün sürdürülmesinde, hücrelerin birbirine ve bazal zemine tutunmasını sağlayan moleküler mekanizmalar kritik rol oynamaktadır; bu süreçte **integrin** molekülleri hücrelerin bazal membrana tutunmasında görev alırken, **desmozom** yapıları ise komşu hücrelerin birbirine sıkıca bağlanarak mekanik gerilmelere karşı direnç göstermesini sağlar. Epitel dokularının genel karakteristik özellikleri gereği bu tabakalar kan damarları tarafından doğrudan beslenmez, bu nedenle hücreler arası sıkı tutunma ve bazal membran ile kurulan ilişki hücresel organizasyonun ve maddenin metabolik devamlılığının sağlanması açısından zorunludur.\nDİPNOT: P3 | YORUMLANDI | Epithelial tissue is not penetrated by blood vessels.\n\n## Stratum Basale ve Hücre Proliferasyonu\nÇok katlı yassı epitelin en derin katmanını oluşturan **stratum basale**, doğrudan bazal membran üzerinde yer alır ve **kolumnar** ya da **kübik** şekilli hücrelerden meydana gelir. Bu derin yerleşimli tabaka, epitel dokusunun sürekli yenilenmesini sağlayan temel hücre kaynağıdır. Hücrelerin bu en alt seviyede yer almasının nedeni, alttaki bağ dokudan gelen besin kaynaklarına en yakın bölgede bulunma zorunluluğudur.\nDİPNOT: P2 | KULLANILDI | Bazal membran ile sadece bir katman temas halindedir; diğer katmanlar ise yapısal bütünlüğü korumak için birbirine yapışıktır.\n\nStratum basale tabakasındaki hücreler aktif bir şekilde bölünebilme yeteneğine sahiptir ve bu süreç **mitoz** ile gerçekleşir. Bölünme sonucunda üretilen yeni hücreler, mevcut hücreleri yukarı doğru iterek yüzeye doğru bir göç mekanizmasını tetikler. Bu dikey hareket, üst katmanlarda sürekli olarak dökülen hücrelerin yerini doldurmak ve doku bütünlüğünü korumak için zorunludur.\nDİPNOT: P1 | YORUMLANDI | Only one layer is in contact with the basement membrane; the other layers adhere to one another to maintain structural integrity.\n\nGöç eden hücreler yukarı çıktıkça şekil değiştirir ve orijinal kübik veya kolumnar formlarından uzaklaşarak yassılaşmaya başlar. Bu değişim, epitelin genel adlandırma kuralının aksine, derin katmanlardaki hücrelerin yüzeydekilerden farklı morfolojilere sahip olabileceğini gösterir. Eğer stratum basale düzeyindeki bu çoğalma ve göç süreci kesintiye uğrarsa, yüzeyden kaybolan hücrelerin yeri doldurulamaz ve epitel örtü zamanla incelerek bariyer fonksiyonunu yitirir.\nDİPNOT: P2 | YORUMLANDI | Her ne kadar bu epitel yassı olarak adlandırılsa da, birçok hücre yassı olmayabilir; ki bu adlandırma epitellerin yüzeydeki hücre tipine göre adlandırılması geleneğinden kaynaklanmaktadır.\n\n## Stratum Spinosum ve Hücrelerarası Köprüler\nBazal katmanın hemen üzerinde yer alan **stratum spinosum**, epitel dokusunun kalınlığını artıran ve mekanik direncini sağlayan çok katlı bir hücre tabakasıdır. Bu tabakadaki hücreler, yukarı doğru ilerledikçe orijinal kübik veya kolumnar formlarını kaybederek çok kenarlı bir **polihedral** yapı kazanırlar. Hücrelerin bu çok köşe yapısı, yoğun bir paketlenme düzeni oluşturarak dokunun gerilme kuvvetlerine karşı direnç göstermesini tetikler, çünkü hücreler birbirine sıkıca kilitlenir.\n\nDİPNOT: P1 | YORUMLANDI | In the deeper layers, the cells may be columnar or cuboidal.\n\nHücrelerin içerisinde yer alan ve **tonofilament** adı verilen sitoplazmik protein iplikçikleri, hücre içi iskeletin temel bileşeni olarak mekanik yükleri dağıtır. Bu iplikçikler hücre boyunca uzanarak mekanik stresi tek bir noktada toplamak yerine tüm hücre yüzeyine yayar, böylece sürtünme anında hücrelerin yırtılması engellenir. Tonofilamentler hücre zarındaki **desmozom** adı verilen özelleşmiş tutunma noktalarına bağlanarak komşu hücreler arasında güçlü bir mekanik köprü oluşturur.\n\nDİPNOT: P1 | YORUMLANDI | There are no intercellular spaces.\n\nEğer bu tonofilament-desmozom etkileşimi bir mutasyon veya yapısal kusur nedeniyle aksarsa, hücreler arası yapışma ortadan kalkar ve mekanik aşınma altında doku tabakaları birbirinden ayrılır. Desmozomların sağladığı bu güçlü adezyon sayesinde hücreler arasında boşluk kalmaz ve doku bütünlüğü en üst düzeyde korunur. Bu sıkı düzen, yüzeysel katmanlar dökülürken derin dokuların korunmasını ve bazal membranın açıkta kalmamasını doğrudan garanti eder.\n\nDİPNOT: P1 | YORUMLANDI | There are no intercellular spaces.\n\n## Stratum Superficialium ve Canlı Yassı Hücreler\nÇok katlı yassı keratinize olmayan epitel dokusunun en dış kısmını oluşturan **apikal** yüzey, vücut içi geçitleri çevreleyen lümen veya vücut boşluklarının dış yüzeyi ile doğrudan temas eder. Bu serbest yüzeyde bulunan **skuamöz** hücreler geniş ve yayvan bir yapı sergileyerek dokunun en üst sınırını belirler. Her ne kadar bu epitel bütünüyle yassı hücre adıyla anılsa da, yüzeydeki bu form derin katmanlardaki hücrelerin farklı geometrik şekillerinden bağımsız olarak isimlendirme geleneğinden kaynaklanır. [1]\n\nYüzeye doğru ilerledikçe kademeli olarak yassılaşan bu hücreler, keratinize dokuların aksine yaşam döngülerini sürdürürler ve **non-keratinize** özelliklerini korurlar. Bu tabakadaki hücreler keratin proteini ile dolup ölmek yerine canlı kalır ve metabolik faaliyetlerini devam ettirir. Bu durum, hücrelerin iç süreçlerini yönetmeye devam etmesini ve dış ortamdan gelebilecek ani değişikliklere karşı hücresel düzeyde tepki vermesini sağlar. [2]\n\nCanlı formun en temel göstergesi, hücrelerin çekirdeklerini ve organellerini muhafaza etmesidir. Hücre içi **metabolik fonksiyon** süreçlerinin aksamadan yürütülmesi, bu canlı yassı hücrelerin protein sentezi ve enerji üretimi gibi hayatsal işlevleri sürdürmesine olanak tanır. Eğer bu hücreler çekirdek ve organellerini kaybedip inaktif hale gelseydi, dokunun iç dengesi bozulur ve sürekli aşınan yüzeyin yenilenme kapasitesi sekteye uğrardı. [3]\n\n## Nemlendirme ve Salgısal Çevre\nNon-keratinize yüzeylerin işlevsel bütünlüğünü koruması için kurumasını önleyen özel bir sıvı ortama ihtiyacı vardır. Bu amaçla non-keratinize dokular, tükürük veya mukus gibi **bedensel salgılar** ile sürekli olarak nemli tutulur. Bu salgısal mekanizma tetiklenmediği ve yüzeyler nemlendirilmediği takdirde dokular kurur ve hücresel hasar meydana gelir.\n\nDİPNOT: P4 | KULLANILDI | Non-keratinized surfaces must be kept moist by bodily secretions to prevent them from drying out.\n\nAğız boşluğu, farinks, gözün konjunktivası, özofagus, rektum, vulva ve vajina gibi anatomik bölgeler bu **nemli çevre** yapısının sürekli var olmasını gerektiren alanlardır. Bu dokuların apikal yüzeyinde yer alan ve **keratinosit** olarak adlandırılan canlı hücreler, içerdikleri sitoplazmik yapılarla birlikte bu salgısal kuşatmanın içinde hayatta kalır. Eğer bu bölgeler sürekli salgılarla yıkanıp ıslatılmasaydı, doku yapısı bozulur ve hücreler canlılıklarını yitirirdi.\n\nDİPNOT: P4 | KULLANILDI | Examples of non-keratinized stratified squamous epithelium include some parts of the lining of oral cavity, pharynx, conjunctiva of eye, esophagus, rectum, vulva, and vagina.\n\nSöz konusu non-keratinize yüzeyler, temel olarak canlı hücrelerden oluşsa da epitelin yaşına ve maruz kaldığı fiziksel veya kimyasal hasarın derecesine bağlı olarak değişkenlik gösteren küçük bir **yüzeysel keratinize tabaka** barındırabilir. Bu durum, dokunun sürekli maruz kaldığı çevresel koşullara karşı geliştirdiği ikincil bir koruma yanıtıdır. Eğer bu uyum mekanizması aşırı hasar veya kronik etkenlerle tetiklenirse, doku yüzeyindeki koruyucu tabakanın kalınlığı ve yapısı patolojik olarak değişebilir.\n\nDİPNOT: P4 | YORUMLANDI | Even non-keratinized surfaces, consisting as they do of keratinocytes, have a minor superficial keratinized layer of varying thickness, depending on the age of the epithelium and the damage it has experienced.\n\n## Fiziksel Aşınma ve Yenilenme Süreci\nAğız boşluğu, özofagus ve vajina mukozası gibi alanlar sürekli olarak mekanik sürtünmeye maruz kalır; bu epitel türü, en kalın katmanları sırayla dökülüp yenilenebildiği ve böylece bazal membran açığa çıkmadığı için bu tür bölgeler için son derece uygundur. [4]\n\nSöz konusu non-keratinize yüzeyler, temel olarak canlı hücrelerden oluşsa da epitelin yaşına ve maruz kaldığı fiziksel veya kimyasal hasarın derecesine bağlı olarak değişkenlik gösteren küçük bir **yüzeysel keratinize tabaka** barındırabilir. [5]\n\nEğer bu uyum mekanizması aşırı hasar veya kronik etkenlerle tetiklenirse, doku yüzeyindeki koruyucu tabakanın kalınlığı ve yapısı patolojik olarak değişebilir; örneğin kronik sigara veya alkol kullanımı öyküsü olan bireylerde orofarinks ve üst sindirim sistemi epiteli atipik olarak keratinize olabilir. [6]\n\n## Patolojik Yanıtlar ve Metaplazi Riski\nNon-keratinize yüzeylerin maruz kaldığı kronik hasar ve irritasyon, hücrelerin normal fenotipik özelliklerini değiştirerek koruyucu bir yanıt mekanizmasını devreye sokabilir. Bu durum, özellikle orofarinks ve üst sindirim sistemi mukozasında, dokunun sürekli tahrişe karşı direncini artırmak amacıyla **atipik keratinizasyon** sürecini tetikler. [7]\n\n\nKronik sigara veya alkol kullanımı gibi zararlı etkenler, normal şartlarda canlı ve non-keratinize kalan epitel hücre tabakalarını sürekli bir kimyasal ve fiziksel strese maruz bırakır. Bu sürekli irritasyon, hücre içi sinyal yollarını etkileyerek normalde keratin üretmeyen bu bölgelerde **keratin** birikiminin önünü açar. [8]\n\n\nGerçekleşen bu yapısal değişim, epitelin orijinal özelliklerinden saparak farklı bir doku formuna yönelmesi riskini, yani **metaplazi** ihtimalini beraberinde getirir. Doku, zararlı dış etkenlere karşı anlık bir savunma hattı oluşturmaya çalışırken, bölgenin fizyolojik bütünlüğü ve normal işlevselliği kalıcı olarak bozulabilir. [9]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikikitap (İngilizce): Non-keratinized stratified squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "One side, called freesurface or Apical, is exposed to animal interior (forming the lumen) or exterior of its body cavity."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Çok katlı yassı epitel",
+    "u": "https://tr.wikipedia.org/wiki/%C3%87ok_katl%C4%B1_yass%C4%B1_epitel",
+    "tur": "Kullanıldı",
+    "alinti": "Apikal yüzeydekiler de dahil olmak üzere bu hücreler keratin içermezler ve canlıdırlar."
+   },
+   {
+    "n": 3,
+    "ad": "Vikipedi (Türkçe): Çok katlı yassı epitel",
+    "u": "https://tr.wikipedia.org/wiki/%C3%87ok_katl%C4%B1_yass%C4%B1_epitel",
+    "tur": "Kullanıldı",
+    "alinti": "Çekirdeklerini ve metabolik fonksiyonlarının çoğunu korurlar."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Non-keratinized stratified squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Stratified_squamous_epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "This type of epithelium is well suited to areas in the body subject to constant abrasion, as the thickest layers can be sequentially sloughed off and replaced before the basement membrane is exposed."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Non-keratinized stratified squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Stratified_squamous_epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "Even non-keratinized surfaces, consisting as they do of keratinocytes, have a minor superficial keratinized layer of varying thickness, depending on the age of the epithelium and the damage it has experienced."
+   },
+   {
+    "n": 6,
+    "ad": "Vikipedi (Türkçe): Çok katlı yassı epitel",
+    "u": "https://tr.wikipedia.org/wiki/%C3%87ok_katl%C4%B1_yass%C4%B1_epitel",
+    "tur": "Kullanıldı",
+    "alinti": "Örneğin, kronik sigara veya alkol kullanımı öyküsü olan bireylerde, orofarinks ve üst sindirim sistemi epiteli atipik olarak keratinize olabilir."
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Çok katlı yassı epitel",
+    "u": "https://tr.wikipedia.org/wiki/%C3%87ok_katl%C4%B1_yass%C4%B1_epitel",
+    "tur": "Kullanıldı",
+    "alinti": "Örneğin, kronik sigara veya alkol kullanımı öyküsü olan bireylerde, orofarinks ve üst sindirim sistemi epiteli atipik olarak keratinize olabilir."
+   },
+   {
+    "n": 8,
+    "ad": "Vikipedi (Türkçe): Çok katlı yassı epitel",
+    "u": "https://tr.wikipedia.org/wiki/%C3%87ok_katl%C4%B1_yass%C4%B1_epitel",
+    "tur": "Kullanıldı",
+    "alinti": "Örneğin, kronik sigara veya alkol kullanımı öyküsü olan bireylerde, orofarinks ve üst sindirim sistemi epiteli atipik olarak keratinize olabilir."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Çok katlı yassı epitel",
+    "u": "https://tr.wikipedia.org/wiki/%C3%87ok_katl%C4%B1_yass%C4%B1_epitel",
+    "tur": "Yorumlandı",
+    "alinti": "Örneğin, kronik sigara veya alkol kullanımı öyküsü olan bireylerde, orofarinks ve üst sindirim sistemi epiteli atipik olarak keratinize olabilir."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+   "https://tr.wikipedia.org/wiki/%C3%87ok_katl%C4%B1_yass%C4%B1_epitel",
+   "https://en.wikipedia.org/wiki/Stratified_squamous_epithelium"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
