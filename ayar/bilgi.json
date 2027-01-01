@@ -16150,5 +16150,168 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerKök hücre": {
+  "baslik": "Kök hücre",
+  "baglanti": [
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaEmbriyonik gelişim",
+   "MekanizmaHücre farklılaşması",
+   "MekanizmaYenilenme"
+  ],
+  "metin": "## Kök Hücre Biyolojisine Giriş ve Temel Problem\nÇok hücreli organizmalarda, doku **homeostazi** (yaşamın sürdürülmesi için iç dengenin kararlı biçimde korunması) sürecinin kesintisiz devam etmesi ve maruz kalınan hücre ölümü ile doku hasarlarının telafi edilebilmesi hayati bir zorunluluktur. Bu biyolojik gereksinimi karşılamak üzere, canlılar yaşam boyu bölünebilme ve farklılaşabilme yeteneğine sahip özel bir **hücresel havuz** (doku içi onarım ve yenilenme potansiyeli taşıyan hücre topluluğu) barındırır. Bu havuzun temel yapı taşları olan kök hücreler, uzun süreli **kendini yenileme** (kök hücrenin bölünerek kendi kimliğini ve potansiyelini koruyan özdeş kopyalarını üretmesi) kapasiteleri ile farklılaşmış soy hücreleri üretme yeteneklerini hassas bir dengede tutarak doku mimarisini ve bütünlüğünü korur. [1]\n\nKök hücre biyolojisinin tarihsel temelleri ve tanımlanması, 1960'ların başında Ernest McCulloch ve James Till'in fareler üzerinde gerçekleştirdikleri öncü deneylere dayanmaktadır. Araştırmacılar, ışınlanmış farelerin kemik iliğine normal kemik iliği hücreleri enjekte ettiklerinde, farelerin dalaklarında enjekte edilen hücre sayısıyla doğrusal orantılı **koloni** (tek bir kök hücrenin çoğalmasıyla oluşan, aynı kök hücre soyundan gelen özdeş hücre kümesi) oluşumları gözlemlemişlerdir. Bu kolonilerin her birinin tek bir kemik iliği hücresinden köken alan bir klon olduğunu kanıtlayan bu bulgular, daha sonra Siminovitch ve çalışma arkadaşlarının bu koloni oluşturan hücrelerin kendini yenileme yeteneğine sahip olduğunu doğrulamasıyla kök hücre tanımının temelini oluşturmuştur. [2]\n\nBu hücresel sistemlerin işleyişinde, dış ortamdan gelen uyarıların hücre içi gen ekspresyonuna dönüştürülmesinde evrimsel olarak korunmuş sinyal yolları merkezi bir rol oynamaktadır. Bunlar arasında yer alan **Janus kinaz–sinyal ileticisi ve transkripsiyon aktivatörü (JAK-STAT)** yolu (sitokin reseptör aktivasyonunu doğrudan çekirdekteki gen ifadesine bağlayan, hücrenin proliferasyon, farklılaşma ve hayatta kalma yanıtlarını yöneten hızlı sinyalizasyon kaskadı), ekstraselüler sinyalleri doğrudan transkripsiyonel yanıtlara çeviren temel mekanizmalardan biridir. Bu yol, sitokinlerin ilgili reseptörlere bağlanmasıyla başlar ve reseptörle ilişkili JAK kinazların aktifleşmesini tetikler. [3]\n\nAktivasyon sürecinin devamında, aktifleşen JAK kinazlar STAT transkripsiyon faktörlerini fosforüle eder. Fosforoforülasyon sonrasında **dimerizasyon** (iki özdeş veya benzer molekülün kimyasal olarak birleşerek çiftli yapı oluşturması) gerçekleşir ve oluşan dimer yapılar nükleer translokasyon ile hücre çekirdeğine geçerek proliferasyon, farklılaşma ve hayatta kalma süreçlerini kontrol eden genlerin ekspresyonunu düzenler. Bu nispeten basit mimari, hücrelerin çevresel değişikliklere son derece etkin bir şekilde yanıt vermesini sağlar; nitekim hematopoietik kök hücreler, JAK-STAT sinyalizasyonunun durulma (quiescence), proliferasyon ve soy spesifikasyonunu kontrol ettiği en iyi karakterize edilmiş sistemlerden biridir. [4]\n\n## Kök Hücrelerin Temel Özellikleri ve Kendini Yenileme Mekanizmaları\nCanlı organizmalarda doku içi kök hücre sayısının tükenmeden korunması, yaşam boyu doku homeostazının (kararlı durumun) sürdürülebilmesi için çözülmesi gereken temel biyolojik sorundur. Klasik tanımına göre bir kök hücrenin sürdürülebilirliğini ve doku devamlılığını sağlaması için iki temel özelliği barındırması zorunludur: Bunlardan birincisi, hücrenin farklılaşmamış (undifferentiated) durumunu koruyarak çok sayıda hücre büyümesi ve hücre bölünmesi döngüsünden, yani **hücre proliferasyonu** (hücrelerin çoğalması ve sayısının artması) sürecinden geçebilme yeteneği olan **kendini yenileme** (self-renewal) kapasitesidir. İkinci temel özellik ise özelleşmiş hücre tiplerine dönüşebilme kapasitesi olan **potens** (farklılaşma potansiyeli) kavramıdır. Bu iki özellik, kök hücre popülasyonlarının ne tükenmesini ne de kontrolsüz bir şekilde büyümesini engelleyen sıkı bir geri bildirim mekanizmasıyla denetlenir.\n\nDİPNOT: P1 | YORUMLANDI | The classical definition of a stem cell requires that it possesses two properties: Self-renewal: the ability to go through numerous cycles of cell growth and cell division, known as cell proliferation, while maintaining the undifferentiated state.\n\nKendini yenileme sürecinin gerçekleşmesi, hücrenin bölünürken aynı anda farklılaşmamış durumunu bozmasını ve bu esnada hücre döngüsü ile multipotens veya pluripotent durumun korunmasını zorunlu kılar. Kök hücreler bu süreçte DNA'larını korumak ve hücre bölünme sınırını (Hayflick limiti) uzatmak amacıyla **telomeraz** (kromozom uçlarındaki telomerleri onaran ve uzatan bir protein) enzimini kullanırlar. Bu enzimin aktif olması, hücrelerin bölünme kapasitesinin sınırlı kalmasını önler ve hücrenin bölünme döngüleri boyunca genetik bütünlüğünü koruyarak kendini yenilemesini güvence altına alır.\n\nDİPNOT: P2 | KULLANILDI | Stem cells use telomerase, a protein that restores telomeres, to protect their DNA and extend their cell division limit (the Hayflick limit).\n\nPopülasyon büyüklüğünün sabit tutulması ve doku içi kök hücre sayısının tükenmemesi, temelde iki farklı hücre bölünmesi tipine dayanır. Bunlardan ilki olan **simetrik bölünme** (her iki yavru hücrenin de özdeş kök hücre özelliklerine sahip olduğu bölünme tipi), ortaya çıkan her iki evlat hücrenin de kök hücre özellikleriyle donatıldığı iki özdeş hücre üretmesini sağlar ve rezervi büyütür. İkinci mekanizma olan **asimetrik hücre bölünmesi** ise bir kök hücrenin bölünerek orijinal kök hücreyle özdeş bir ana hücre ile kendini yenileme yeteneği kısıtlı olan farklılaşmış bir başka evlat hücre oluşturması sürecidir. Bu asimetrik dağılım, hücre zarındaki reseptörler gibi membran proteinlerinin kardeş hücreler arasında farklı segmente olmasından kaynaklanabilir; bu sayede bir hücre kök kimliğini korurken diğeri öncül hücre yoluna girer.\n\nDİPNOT: P3 | YORUMLANDI | To ensure self-renewal, stem cells undergo two types of cell division (see Stem cell division and differentiation diagram). Symmetric division gives rise to two identical daughter cells both endowed with stem cell properties. Asymmetric division, on the other hand, produces only one stem cell and a progenitor cell with limited self-renewal potential.\n\nSimetrik ve asimetrik bölünmelerin yanı sıra, hücrelerin farklılaşmadan kalmasını belirleyen bir diğer teori niş (niche) adı verilen çevresel sinyallerdir. Kök hücreler, kendi çevresel özgül nişlerinde bulundukları sürece bu mikroçevreden gelen sinyaller sayesinde farklılaşmadan kalırlar ve bu nişlerden ayrıldıklarında ya da sinyalleri kaybettiklerinde farklılaşma sürecine başlarlar. Örneğin, *Drosophila* sineğinin germaryum dokusunda yapılan araştırmalar, **dekapentaplejik sinyalleri** (hücrelerin farklılaşmasını engelleyen özel sinyaller) ile **yapışma noktaları** (adherens junctions; hücreleri birbirine ve matrikse bağlayan protein kompleksleri) moleküllerinin germaryum kök hücrelerini farklılaşmaktan koruduğunu kanıtlamıştır.\n\nDİPNOT: P3 | YORUMLANDI | An alternative theory is that stem cells remain undifferentiated due to environmental cues in their particular niche. Stem cells differentiate when they leave that niche or no longer receive those signals. Studies in Drosophila germarium have identified the signals decapentaplegic and adherens junctions that prevent germarium stem cells from differentiating.\n\n## Hücresel Yetkinlik Hiyerarşisi\nEmbriyonik gelişim sürecinde hücre kaderinin kademeli olarak kısıtlanması, erken dönemdeki yüksek gelişim potansiyeline sahip hücrelerin zamanla belirli doku ve organ soy hatlarına yönelmesi sorununu ortaya çıkarır. Bu kademeli kısıtlanma, entegre çok katmanlı bir kontrol sistemi olan çekirdek transkripsiyonel düzenleyici ağlar, dinamik epigenetik modifikasyonlar ve fizikokimyasal mikroçevresel sinyaller aracılığıyla hassas bir şekilde düzenlenir. Gelişim ilerledikçe hücrelerin farklılaşma kapasitesi daralır ve bu durum organizmanın karmaşık doku mimarisinin oluşmasını sağlar. Eğer bu kademeli kısıtlanma mekanizması aksarsa, hücreler uygun olmayan doku türlerine dönüşebilir veya kontrolsüz çoğalarak patolojik süreçlere yol açabilir.\nDİPNOT: P1 | YORUMLANDI | The differentiation potential of stem cells refers to their capacity to differentiate into distinct cell lineages, classically categorized by hierarchical potency levels: totipotency, pluripotency, multipotency, and unipotency.\n\nHücresel yetkinlik hiyerarşisinin en üst basamağını oluşturan **totipotent** (omnipodent) kök hücreler, hem embriyonik hem de embriyo dışı hücre tiplerine farklılaşabilme yetkisine sahip olan ve eksiksiz, yaşayabilir bir organizma inşa edebilen hücrelerdir. Bu hücreler, bir yumurta ve sperm hücresinin birleşmesiyle ya da dölşenmiş yumurtanın ilk birkaç bölünmesiyle oluşan **blastomer** (döllenmeden sonra zigotun bölünmesiyle oluşan hücre tipi) adı verilen yapılarla üretilir. Oosit (üreme sürecinde yer alan dişi germ hücresi, olgunlaşmamış yumurta) ve zigotun kendisi doğrudan totipotent potansiyele sahip değildir; ancak oosit içine alınan maternal proteinler ve RNA'lar, somatik kromatinin epigenetik durumunu sıfırlayarak döllenme sonrasında oositi totipotent blastomerlere dönüştürür. In vitro koşullarda totipotent hücre hatları elde etmek henüz başarılamamıştır; bunun nedeni canlı vücudundaki totipotent aşamanın geçici doğasının laboratuvar ortamından çok farklı olması ve pre-embriyonik aşamada blastomerlerin kendini yenilemek yerine sadece bölünmeyle üretilmesidir.\nDİPNOT: P16 | KULLANILDI | Totipotency is defined as a cell's ability to transform into all cell types of the organism.\n\nGelişimin ilerleyen aşamalarında, erken embriyonun 16 hücreli evresine yaklaşmasıyla birlikte gelişimsel yetkinlikte belirgin bir kısıtlanma görülür ve hücreler trofoblast soyu ile iç hücre kütlesi olmak üzere iki farklı soya ayrılır. Bu farklılaşmanın başlaması, blastomerlerin yassılaşması ve hücreler arası teması güçlendirmesiyle gerçekleşen **kompaktlaşma** adı verilen süreçle tetiklenir. Bu sürecin hemen ardından ortaya çıkan **pluripotent** kök hücreler, totipotent hücrelerin soyundan gelen ve üç germ tabakasından türeyen hücreler dahil olmak üzere hemen hemen tüm hücre tiplerine farklılaşabilen hücrelerdir. Embriyonik kök hücreler bu grupta yer alır ve uygun sinyaller almadıklarında veya doğrudan başka bir vücuda enjekte edildiklerinde düzensiz bölünüp teratoma oluşturma riski taşırlar.\nDİPNOT: P3 | YORUMLANDI | Pluripotent stem cells are the descendants of totipotent cells and can differentiate into nearly all cells, i.e. cells derived from any of the three germ layers.\n\nDaha da daraltılmış bir yetkinlik düzeyi olan **multipotent** kök hücreler, sınırlı sayıda hücre tipine farklılaşabilen ancak bu yeteneği yalnızca birbirleriyle yakından ilişkili bir hücre ailesiyle sınırlı olan öncül hücrelerdir. Çoğu yetişkin kök hücre bu sınıfa dâhildir ve genellikle doku kökenleriyle adlandırılır; örneğin mezenkimal kök hücre, adipoz kaynaklı kök hücre veya endotelyal kök hücre bu gruptadır. Bu hücreler, sıkı bir genetik ve moleküler denetim altında belirli doku onarım ve yenileme süreçlerine katılırlar. Eğer bu multipotent hücrelerin işleyişi bozulursa, dokuhomeostazı aksar ve yaşlanmayla birlikte DNA hasarı birikimi artarak hücresel işlev bozuklukları ortaya çıkar.\nDİPNOT: P3 | YORUMLANDI | Multipotent stem cells can differentiate into a number of cell types, but only those of a closely related family of cells.\n\nHiyerarşinin en kısıtlı basamaklarını oluşturan **oligopotent** hücreler yalnızca birkaç farklı hücre soyuna dönüşebilirken, **unipotent** kök hücreler yalnızca tek bir spesifik olgun hücre tipine farklılaşma kapasitesi barındırır. Bu en alt basamaktaki hücreler, dokuların kendi içindeki günlük yenilenme ve onarım döngülerini sürdürmesini sağlayan işlevsel birimler olarak görev yapar. Yetkinlik hiyerarşisinin totipotencyden unipotencye doğru daralan bu mimarisi, olgun bir organizmanın doku çeşitliliğini ve hücresel özelleşmesini kusursuz bir düzen içinde tutar. Bu hat boyunca herhangi bir basamaktaki moleküler denetim mekanizması aksarsa, ya hücreler farklılaşma yeteneğini tamamen kaybederek kanserleşir ya da erken tükenmeyle doku atrofileri baş gösterir.\nDİPNOT: P1 | YORUMLANDI | The differentiation potential of stem cells refers to their capacity to differentiate into distinct cell lineages, classically categorized by hierarchical potency levels: totipotency, pluripotency, multipotency, and unipotency.\n\n## Embriyonik Kök Hücreler ve Pluripotent Durum\nMemelilerde döllenmeyi takip eden embriyonik gelişim sürecinde, zigotun ardışık bölünmeleri sonucunda **blastokist** adı verilen, 3 ila 5 günlük yaşta içi boş bir hücre küresi evresine ulaşıldığında, embriyo yaklaşık 50 ila 150 hücreden oluşur. Bu evrede, blastokistin içinde yer alan ve **iç hücre kitlesi** olarak adlandırılan yapı, in vivo yani canlı vücudu içerisindeki normal gelişim seyrinde vücuttaki üç ana embriyonik germ yaprağına ve nihayetinde tüm somatik hücre tiplerine farklılaşma potansiyeli taşır. İç hücre kitlesi hücrelerinin bu özelliği, **pluripotent** olma durumunu, yani embriyonik ve ergin dokulardaki tüm hücre soy hatlarını üretebilme yeteneğini temsil eder. [5]\n\nBu biyolojik potansiyelin laboratuvar ortamına taşınması, genetik modelleme ve tıp bilimleri açısından devrim niteliğinde bir çözümü tetiklemiştir. Canlının tüm hücre soy hatlarının in vitro yani laboratuvar koşullarında üretilebilmesi, hastadan doku almaksızın özelleşmiş hücrelerin elde edilmesine ve yeni tedavilerin test edilmesine olanak tanır. Bu amaçla, iç hücre kitlesi hücreleri yapışmayı sağlayan bir besleyici yüzey üzerine ekilerek **hücre kültürü** hatları oluşturulur. Hücreler bu yüzeyde bölünerek bir koloni meydana getirir; koloni büyüdükçe yeni kaplara aktarılır ve en az altı ay boyunca uzmanlaşmadan kalabildiği takdirde başarılı bir kök hücre hattı elde edilmiş olur. [6]\n\nEmbriyonik dönemde bu hücreler sürekli bölünürken pluripotent durumu korumak zorundadır ve bunu özelleşmiş **hücre döngüsü kontrolü** mekanizmalarıyla başarırlar. Somatik hücrelere kıyasla çok daha hızlı bölünen bu hücreler, kısalmış G1 evresine, bulunmayan G0 evresine ve modifiye edilmiş kontrol noktalarına sahiptir; bu durum onların çoğunlukla S evresinde kalmasını sağlar ve ikiye katlanma süreleri 8 ila 10 saat arasında değişir. Hücreler farklılaştıkça G1 ve G2 evreleri uzar, bu da döngü yavaşlamasının pluripotencyi koruma mimarisinin ayrılmaz bir parçası olduğunu gösterir. [7]\n\nPluripotent durumun moleküler temelini, belirli **transkripsiyon faktörleri** ve hücre yüzeyi antijenleri oluşturur. Çekirdek düzenleyici ağ içinde yer alan Oct-4, Nanog ve Sox2 faktörleri, farklılaşmaya yol açan genlerin baskılanmasını ve pluripotencyin sürdürülmesini sağlar; hücre yüzeyi düzeyinde ise SSEA-3, SSEA-4, Tra-1-60 ve Tra-1-81 gibi glikolipit ve keratan sülfat antijenleri bu hücrelerin tanımlanmasında kullanılır. Bu genetik programın aksaması veya optimal olmayan kültür koşullarının uygulanması durumunda, embriyonik kök hücreler hızla farklılaşma eğilimi gösterir. [8]\n\n## Yetişkin Kök Hücreler ve Doku Nişleri\nErgin dokularda sürekli olarak gerçekleşen hücresel kayıpların telafi edilmesi ve organizma homeostazının sürdürülmesi, somatik kök hücrelerin varlığına ve aktivitesine dayanır. Bu süreçte çözülen temel biyolojik sorun, özelleşmiş hücrelerin yaşlanma, mekanik aşınma veya hasar nedeniyle tükenmesine karşın doku bütünlüğünün nasıl korunduğudur; bu soru, kök hücrelerin kendi kimliklerini koruyarak bölünmesi ve uygun sinyallerle farklılaşması mekanizmalarıyla yanıtlanır. Doku içinde bu hücreler, **kök hücre nişi** adı verilen özel ve dinamik mikroçevresel bölgelerde barınır. [9]\n\n\nBu mikroçevrenin işlevsel bütünlüğü, damarsal elemanlar, stromal yapılar, hücre dışı matriks bileşenleri, bağışıklık hücreleri ve sinirsel girdiler arasındaki karmaşık etkileşimler ağıyla sağlanır. Nişin temel görevi, kök hücrelerin sessizlik yani **uyku** (quiescence) durumunu, **kendini yenileme** kapasitesini ve **farklılaşma** süreçlerini dengede tutmaktır. Yaşlanma sürecinde bu nişlerin bütünlüğünün bozulması, kök hücrelerin çoğalma ve farklılaşma yeteneklerinde düşüşe yol açarak doku onarım kapasitesini zayıflatır. [10]\n\n\nErgin dokularda en kapsamlı şekilde incelenen nişlerden biri, kan ve bağışıklık hücrelerinin üretimini ve yenilenmesini sağlayan **kemik iliği** dokusudur. Bu bölgede yer alan **hematopoetik kök hücreler** (HSC), uzun süreli kendini yenileme yeteneğine sahip olan ve miyeloid ile lenfoid soy hatlarındaki çok sayıdaki olgun kan hücresine farklılaşabilen **multipotent** ergin kök hücrelerdir.\n\n\nKemik iliğindeki bu kök hücreler rastgele dağılmaz; genetik soy takibi ve üç boyutlu görüntüleme analizleri, fenotipik olarak tanımlanmış HSC'lerin öncelikli olarak **perisinüzoidal** bölgelerde, yani kemik iliğindeki sinüzoidal kan damarlarının etrafında yerleştiğini göstermiştir. Bu yerleşim, hücrelerin gereksinim duydukları moleküler sinyalleri doğrudan damarsal ve stromal komşulardan alabilmesini sağlar. [11]\n\n\nHSC'lerin bakımını ve uzun vadeli işlevsel yetkinliğini sağlayan moleküler sinyaller, hematopoetik hücrelerin kendisinden değil, ağırlıklı olarak çevrelerindeki perivasküler stromal ve endotel popülasyonlarından köken alır. Örneğin, **Leptin reseptörü** (Lepr) taşıyan perivasküler stromal hücreler, kök hücre faktörü üreten hücrelerle mekânsal bir örtüşme gösterir ve **mezenkimal kök hücreler** (MSC) ile ortak belirteçler taşır. [12]\n\n\nMezenkimal kök hücreler, ilk olarak yapışkan stromal progenitörler olarak karakterize edilen, hematopoetik olmayan ve osteoblastlar, adipositler ile kondrositler gibi çeşitli mezodermal soy hatlarına farklılaşma potansiyeli taşıyan multipotent hücrelerdir. Bu hücreler, miyotik ve trofik destek sağlamanın yanı sıra biyoaktif moleküller salgılayarak lokal hücresel ortamı modüle eder ve doku onarımını destekler. [13]\n\n\nKemik iliği nişinde, Lepr pozitif ve **PDGFRβ** (trombosit kaynaklı büyüme faktörü reseptörü beta) eksprese eden perivasküler stromal hücreler, vasküler bütünlüğün korunmasına ve kök hücre homeostazına katkıda bulunur. Bu bağlamda PDGFRβ, kök hücre kimliğini doğrudan belirleyen hücre-içi bir etmenden ziyade, nişin yapısal ve vasküler organizasyonunu düzenleyen kritik bir yüzey molekülü olarak işlev görür. [14]\n\n## Kök Hücre Mikroçevresi ve PDGFRβ Sinyallemesi\nKök hücrelerin uykuda kalması, yani **dormansi**, ile aktifleşerek bölünmesi arasındaki hassas denge, yerel doku faktörleri tarafından yönetilir. Bu düzenleyici birim olan kök hücre nişi; vasküler elemanlar, stromal bileşenler, **ekstraselüler matris** (kısaca ECM, hücrelerin etrafını saran ve onlara yapısal destek sağlayan makromoleküler ağ), bağışıklık bileşenleri ve nöral girdilerden oluşur. Nişin temel işlevi, kök hücrelerin sessizliği, kendini yenilemesi ve farklılaşması arasındaki dengeyi korumaktır. Bu mekanizmada perivasküler niş, damarların hemen çevresinde yer alarak kök hücrelere ev sahipliği yapar ve vasküler elemanlar ile çevre doku arasında köprü kurar. [15]\n\nPerivasküler nişin önemli bileşenlerinden biri olan perisitler, kılcal damarların duvarını saran ve damar bütünlüğünü koruyan hücrelerdir. Bu bağlamda, **reseptör tirozin kinazlar** (kısaca RTK, hücre dışından gelen sinyalleri hücre içine iletmek için kendi yapısındaki tirozin amino asitlerini fosforlayan enzim özellikli yüzey reseptörleri ailesi) grubuna ait olan **PDGFRβ** (trombosit kaynaklı büyüme faktörü reseptörü beta, hücre yüzeyinde belirli büyüme faktörlerini bağlayarak sinyal iletimini başlatan bir membran proteinidir), perisitlerde ve damar düz kas benzeri hücrelerde zengindir. Endotel hücreleri tarafından salgılanan PDGF-B ligandı, perisitler üzerindeki PDGFRβ'yi bağlayarak bu hücrelerin damara alımını ve idamesini destekler; böylece vasküler bütünlük ve perivasküler niş mimarisi korunur. [16]\n\nPDGFRβ pozitif stromal ve perivasküler hücreler, dolaylı mikroçevresel mekanizmalar aracılığıyla kök hücre homeostazına katkıda bulunur. İlk olarak, bu hücreler vasküler kararlılığı ve yerel kan akışını destekleyerek oksijen mevcudiyetini, besin tedarikini ve metabolik gradyanları etkiler; bu faktörler kök hücre dormansisi ve aktivasyonunun dışsal düzenleyicileridir. İkinci olarak, PDGFRβ ile ilişkili stromal yeniden şekillenme, ECM bileşimini, doku sertliğini ve adezyona bağlı sinyalleşmeyi değiştirerek mekanosensitif yolları etkiler. Üçüncü olarak, yaralanma veya iltihaplanma sonrasında artan PDGF ligand mevcudiyeti, vasküler onarım ve matris yeniden şekillenmesinde görev alan PDGFRβ eksprese eden stromal hücreleri aktive eder. [17]\n\nPDGFRβ sinyallemesi, hücreler arası adezyon molekülleri aracılığıyla mezenkimal kök hücrelerin yapışma özelliklerini de doğrudan etkiler. N-cadherin aracılı hücresel adezyon, PDGFRβ-Src sinyal eksenini aktive ederek vasküler hücre adezyon molekülü-1 (VCAM-1) ekspresyonunu indükler ve böylece mezenkimal kök hücreler ile komşu hücresel veya matris bileşenleri arasındaki etkileşimleri güçlendirir. Bu süreç, mezenkimal kök hücrelerin perivasküler alanlarda kararlı bir şekilde ikamet etmesine katkıda bulunur. Buna ek olarak, PDGFRβ sinyali bu hücrelerin çoğalma kapasitesini ve kök benzeri özelliklerini sürdürerek uzun vadeli kendini yenilemeyi ve niş bütünlüğünü destekler. [18]\n\nHiyerarşik çerçevede PDGFRβ, vasküler mimari ile progenitör hücre regülasyonu arasında yapısal ve sinyalsel bir bağlantı sağlar. Yetişkin nişinde, PDGFRβ pozitif perisitler kılcal damarları sararak Nestin pozitif kök hücreler ve immatür nöronlarla mekânsal bir ilişki oluşturan perivasküler bir çatı kurar. İskemik veya travmatik yaralanmaları takiben, PDGFRβ pozitif hücreler vasküler bazal membran boyunca yeni oluşan nöral progenitörlerle birlikte lokalize olur ve Nestin ekspresyonu kazanabilir; bu durum yaralanmanın tetiklediği fenotipik plastisiteye işaret eder. Öte yandan, perisitlerin tükenmesi veya PDGFRβ disfonksiyonu, vasküler bariyerin bozulmasına ve kalıcı inflamatuar yanıtların ortaya çıkmasına yol açarak perivasküler niş dengesini ikincil olarak istikrarsızlaştırır. [19]\n\nToplu kanıtlar, PDGFRβ'nin kök hücre kimliğini doğrudan belirleyen içsel bir etmenden ziyade, nişin yapısal ve vasküler organizasyonunu düzenleyen kritik bir yüzey molekülü olduğunu göstermektedir. Hematopoetik, mezenkimal, nöral ve limbal nişlerde bu reseptör; vasküler-stromal organizasyon, ekstraselüler matris yeniden şekillenmesi, parakrin sinyalleşme ve biyomekanik regülasyon yoluyla işlev görür. Bu bağlama bağımlı etki biçimi, PDGFRβ'nin kök hücre kaderinin evrensel veya doğrudan nedensel bir belirleyicisi değil, niş ile ilişkili bir vasküler-stromal düzenleyici bileşen olarak yorumlanmasını destekler. [20]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "JAK-STAT Signaling: Mechanisms and Therapeutics in Stem Cell Biology.",
+    "u": "https://europepmc.org/article/PMC/PMC13705232",
+    "tur": "Kullanıldı",
+    "alinti": "Adult stem cells maintain tissue homeostasis by balancing long-term self-renewal with production of differentiated progeny."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Stem cell",
+    "u": "https://en.wikipedia.org/wiki/Stem_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The key properties of a stem cell were first defined by Ernest McCulloch and James Till at the University of Toronto's Faculty of Medicine and the Ontario Cancer Institute in the early 1960s."
+   },
+   {
+    "n": 3,
+    "ad": "JAK-STAT Signaling: Mechanisms and Therapeutics in Stem Cell Biology.",
+    "u": "https://europepmc.org/article/PMC/PMC13705232",
+    "tur": "Kullanıldı",
+    "alinti": "Among these, the Janus kinase–signal transducer and activator of transcription (JAK-STAT) pathway represents a direct and evolutionarily conserved mechanism for translating extracellular signals into transcriptional resp…"
+   },
+   {
+    "n": 4,
+    "ad": "JAK-STAT Signaling: Mechanisms and Therapeutics in Stem Cell Biology.",
+    "u": "https://europepmc.org/article/PMC/PMC13705232",
+    "tur": "Kullanıldı",
+    "alinti": "Hematopoietic stem cells (HSCs) represent one of the best-characterized systems in which JAK-STAT signaling controls stem cell behavior, influencing quiescence, proliferation, and lineage specification."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Stem cell",
+    "u": "https://en.wikipedia.org/wiki/Stem_cell",
+    "tur": "Kullanıldı",
+    "alinti": "In mammals, roughly 50 to 150 cells make up the inner cell mass during the blastocyst stage of embryonic development, around days 5–14."
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Stem cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Stem_Cells",
+    "tur": "Kullanıldı",
+    "alinti": "The inner cell mass of human embryonic stem cells are placed onto a culture dish that has been coated with a medium that provides an adhesive surface to which the inner cell masses can stick."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Stem cell",
+    "u": "https://en.wikipedia.org/wiki/Stem_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Compared to proliferating somatic cells, ESCs have unique cell cycle characteristics—such as rapid cell division caused by shortened G1 phase, absent G0 phase, and modifications in cell cycle checkpoints—which leaves the…"
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Stem cell",
+    "u": "https://en.wikipedia.org/wiki/Stem_cell",
+    "tur": "Yorumlandı",
+    "alinti": "The transcription factors Oct-4, Nanog, and Sox2 form the core regulatory network that ensures the suppression of genes that lead to differentiation and the maintenance of pluripotency."
+   },
+   {
+    "n": 9,
+    "ad": "Stem cell dysfunction and rejuvenation strategies in ageing: emerging advances in regenerative medicine.",
+    "u": "https://europepmc.org/article/PMC/PMC13246724",
+    "tur": "Kullanıldı",
+    "alinti": "The adult stem cells localized in certain tissues play a significant role in maintaining and repairing by replacing the damaged or senescent cells."
+   },
+   {
+    "n": 10,
+    "ad": "Stem cell dysfunction and rejuvenation strategies in ageing: emerging advances in regenerative medicine.",
+    "u": "https://europepmc.org/article/PMC/PMC13246724",
+    "tur": "Kullanıldı",
+    "alinti": "Regenerative stem cells, frequently arranged in distinct niches, are found in the majority of adult organs."
+   },
+   {
+    "n": 11,
+    "ad": "PDGFRβ in Stem Cell Microenvironments: Cross-Tissue Evidence and Hypotheses for the Limbal Stem Cell Niche.",
+    "u": "https://europepmc.org/article/PMC/PMC13598441",
+    "tur": "Kullanıldı",
+    "alinti": "Genetic lineage tracing and three-dimensional imaging analyses have consistently demonstrated that phenotypically defined HSCs preferentially localize to perisinusoidal regions."
+   },
+   {
+    "n": 12,
+    "ad": "PDGFRβ in Stem Cell Microenvironments: Cross-Tissue Evidence and Hypotheses for the Limbal Stem Cell Niche.",
+    "u": "https://europepmc.org/article/PMC/PMC13598441",
+    "tur": "Kullanıldı",
+    "alinti": "Crucially, the molecular signals required for HSC maintenance originate predominantly from perivascular stromal and endothelial populations rather than from hematopoietic cells themselves."
+   },
+   {
+    "n": 13,
+    "ad": "Stem cell dysfunction and rejuvenation strategies in ageing: emerging advances in regenerative medicine.",
+    "u": "https://europepmc.org/article/PMC/PMC13246724",
+    "tur": "Kullanıldı",
+    "alinti": "Mesenchymal Stem Cells (MSCs) were first characterized as adherent stromal progenitors which are multipotent, non-hematopoietic stem cells and have the potential to differentiate into several mesodermal forms, including …"
+   },
+   {
+    "n": 14,
+    "ad": "PDGFRβ in Stem Cell Microenvironments: Cross-Tissue Evidence and Hypotheses for the Limbal Stem Cell Niche.",
+    "u": "https://europepmc.org/article/PMC/PMC13598441",
+    "tur": "Kullanıldı",
+    "alinti": "Rather than functioning as an intrinsic determinant of HSC stemness, PDGFRβ is mainly associated with perivascular stromal cells and MSCs that provide structural and trophic support within the bone marrow niche."
+   },
+   {
+    "n": 15,
+    "ad": "PDGFRβ in Stem Cell Microenvironments: Cross-Tissue Evidence and Hypotheses for the Limbal Stem Cell Niche.",
+    "u": "https://europepmc.org/article/PMC/PMC13598441",
+    "tur": "Kullanıldı",
+    "alinti": "The stem cell niche represents a dynamic regulatory unit composed of vascular elements, stromal constituents, ECM, immune components, and neural inputs."
+   },
+   {
+    "n": 16,
+    "ad": "PDGFRβ in Stem Cell Microenvironments: Cross-Tissue Evidence and Hypotheses for the Limbal Stem Cell Niche.",
+    "u": "https://europepmc.org/article/PMC/PMC13598441",
+    "tur": "Kullanıldı",
+    "alinti": "At the tissue level, PDGFRβ expression is enriched in pericytes, vascular smooth muscle‐like cells, and subsets of perivascular mesenchymal stromal cells, whereas most epithelial stem cell compartments appear to show a l…"
+   },
+   {
+    "n": 17,
+    "ad": "PDGFRβ in Stem Cell Microenvironments: Cross-Tissue Evidence and Hypotheses for the Limbal Stem Cell Niche.",
+    "u": "https://europepmc.org/article/PMC/PMC13598441",
+    "tur": "Kullanıldı",
+    "alinti": "Within this framework, PDGFRβ-positive stromal and perivascular cells may contribute to stem cell homeostasis through indirect microenvironmental mechanisms."
+   },
+   {
+    "n": 18,
+    "ad": "PDGFRβ in Stem Cell Microenvironments: Cross-Tissue Evidence and Hypotheses for the Limbal Stem Cell Niche.",
+    "u": "https://europepmc.org/article/PMC/PMC13598441",
+    "tur": "Kullanıldı",
+    "alinti": "PDGFRβ also influences the MSC adhesive properties."
+   },
+   {
+    "n": 19,
+    "ad": "PDGFRβ in Stem Cell Microenvironments: Cross-Tissue Evidence and Hypotheses for the Limbal Stem Cell Niche.",
+    "u": "https://europepmc.org/article/PMC/PMC13598441",
+    "tur": "Kullanıldı",
+    "alinti": "Within this hierarchical framework, PDGFRβ provides a potential structural and signaling link between the vascular architecture and progenitor cell regulation [67, 68]."
+   },
+   {
+    "n": 20,
+    "ad": "PDGFRβ in Stem Cell Microenvironments: Cross-Tissue Evidence and Hypotheses for the Limbal Stem Cell Niche.",
+    "u": "https://europepmc.org/article/PMC/PMC13598441",
+    "tur": "Kullanıldı",
+    "alinti": "The collective evidence reviewed here highlights PDGFRβ as a recurrent vascular–stromal component associated with stem cell niche organization across diverse biological systems."
+   }
+  ],
+  "kaynak": [
+   "https://europepmc.org/article/PMC/PMC13705232",
+   "https://en.wikipedia.org/wiki/Stem_cell",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Stem_Cells",
+   "https://europepmc.org/article/PMC/PMC13246724",
+   "https://europepmc.org/article/PMC/PMC13598441"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
