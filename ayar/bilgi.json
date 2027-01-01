@@ -9499,5 +9499,215 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerHücre iskeleti": {
+  "baslik": "Hücre iskeleti",
+  "baglanti": [
+   "OrganellerSentrozom ve sentriyoller",
+   "OrganellerSiller ve kamçılar",
+   "OrganellerSitoplazma",
+   "MekanizmaKayan filament modeli"
+  ],
+  "metin": "## Hücre İskeletinin Genel Mimarisi ve Çözülen Sorun\nÖkaryotik hücreler, yapısal bütünlüklerini korumak, mekanik gerilmelere direnmek ve hücre içi organizasyonu sağlamak üzere özelleşmiş dinamik bir protein ağına ihtiyaç duyar. Bu temel biyolojik sorun, hücre içi ve hücre dışı kuvvetleri dengeleyen ve çeşitli protein alt birimlerinin polimerleşmesiyle oluşan karmaşık bir iskelet sistemi aracılığıyla çözülür. Söz konusu sistem, yalnızca hücrenin pasif bir taslağı olmayıp, dış çevreden gelen fiziksel sinyalleri algılayan ve bunlara yanıt veren aktif bir düzenleyici mekanizmadır. [1]\n\n\nHücrenin mekanik desteği, hacim ve şekil korunumu ile doku bütünlüğü, ökaryotik hücrelerde yer alan üç temel filament tipi olan **mikrofilament** (aktin polimerleri), **mikrotübül** (tubulin dimerleri) ve **ara filament** (çeşitli proteinlerden oluşan yapılar) ağları tarafından sağlanır. Bu yapısal elemanlar sitoplazmada homojen olmayan bir dağılım göstererek makromoleküler kalabalıklaşmayı artırır ve hücre zarları ile yoğun bir etkileşim kurar. Hücreler komşu hücrelerle ve hücre dışı matrisle bağlantı kurduğunda, bu iskelet ağları tüm dokuların mekanik kararlılığına doğrudan katkıda bulunur. [2]\n\n\nHücre iskeletinin en önemli özelliklerinden biri, dış ortamın fiziksel özelliklerini algılayan bir **moleküler algılama** (molecular sensing) merkezi olarak işlev görmesidir. Hücre dışı matrisin sertliğindeki artış, transmembran reseptörler olan **integrin** proteinleri ile algılanır ve bu mekanik sinyaller hücre içinde biyokimyasal yanıtlara dönüştürülür. Çekirdek zarında yer alan LINC (nükleoskeleton ve sitoskeleton bağlayıcı) kompleksleri aracılığıyla hücre iskeleti, doğrudan nükleer lamina ile fiziksel bir süreklilik oluşturur. Böylece hücre dışı matristen çekirdeğe kadar uzanan kesintisiz bir mekanik iletim hattı kurulmuş olur. [3]\n\n## Mikrofilamentlerin Yapısı ve Dinamiği\nHücre iskeletinin en dar üyeleri olan **mikrofilament** yapıları, 7 nm çapında olup küresel şekilli **aktin** monomerlerinin oluşturduğu iki ipliğin sarmal biçimde sarılmasıyla meydana gelir ve aynı zamanda **aktin filamenti** olarak adlandırılır. Bu polimerler, hücreye mekanik kararlılık sağlamanın yanı sıra hücre hareketini ve şekil değişikliklerini doğrudan yöneten dinamik ağlar kurar. [4]\n\nMikrofilamentlerin oluşumu, serbest monomerlerin yoğunluğuna bağlı olarak **nükleasyon** süreciyle tetiklenir ve bu ilk aşamada üç adet **G-aktin** monomeri kararlı bir çekirdek oluşturmak üzere bir araya gelir. Bu çekirdeklenme adımını takip eden uzama evresinde, adenozin trifosfat bağlı **ATP-G-aktin** monomerleri filamentin büyümesini hızlandırmak ve serbest monomer havuzunu daraltmak üzere filamentin eklenmeye uygun ucuna katılır. [5]\n\nUzama evresi boyunca monomer eklenme hızı, filamentin diğer ucundan kopma hızından yüksek olduğu sürece filament boyu artmaya devam eder ve bu dinamik denge **profilin** gibi aktin bağlayıcı proteinler tarafından sıkı bir şekilde denetlenir. Profilin, monomerik aktinle bağlanarak onun aktin-aktin etkileşim yüzeylerinden birini maskeler ve böylece serbest monomerleri havuzda tutarak kendiliğinden polimerizasyonu engeller. [6]\n\nFilament yapısına yeni katılan monomerlerin taşıdığı ATP, yapının kendisinde bulunan **adenozin trifosfataz** (ATPase) etkinliği nedeniyle polimerizasyon sonrasında hidrolize uğrar ve bu durum yapının ADP açısından zenginleşmesine yol açar. Bu kimyasal dönüşüm sonucunda ATP-aktin yapıya öncelikli olarak **artı uç** (barbed end) üzerinden katılırken, ADP açısından zengin birimler **eksi uç** (pointed end) üzerinden daha kolay uzaklaşır ve bu durum hücre içinde sürekli bir döngüyü tetikler. [7]\n\nArtı uçtaki hızlı polimerleşme ile eksi uçtaki depolimerleşme hızlarının dengelenmesiyle ortaya çıkan ve **treadmilling** olarak adlandırılan bu süreçte filamentin boyu net olarak sabit kalırken, yapısal birimler sürekli olarak eksi uçtan artı uca doğru akar. Eğer bu dinamik denge aksar ve aktin polimerizasyonu engellenirse, hücreler mekanik direncini kaybeder, şekil değişiklikleri durur ve hücre içi taşıma ile bölünme süreçleri geri dönüşsüz şekilde sekteye uğrar.\n\n## Mikrotübüllerin Yapısı ve Kutupluluğu\n**Mikrotübül**, tüm ökaryotik hücrelerde bulunan, ortası boş silindir biçiminde ve yaklaşık 25 nanometre çapında en geniş hücre iskeleti bileşenidir. Bu yapının duvarları, alfa-tubulin ve beta-tubulin olmak üzere iki globüler protein alt biriminin polimerizasyonuyla oluşan **heterodimer** birimlerinden meydana gelir. Çoğu ökaryotik hücre, birden fazla tubulin izoformu içerir; örneğin gama-tubulin, mikrotübül nükleasyonu için kritik önem taşırken, delta, epsilon ve zeta-tubulin izoformları tipik olarak sillerde, kamçılarda veya bazal cisimciklerde bulunur.\n\nHücre içindeki bu boş silindirler, en yaygın olarak 13 adet **protofilament** adı verilen doğrusal dizilimlerin yan yana gelmesiyle inşa edilir. Yapının inşası ve sürekliliği, guanozin trifosfat (**GTP**) moleküllerinin bağlanması ve hidrolizine dayanan **dinamik instabilite** davranışı ile yönetilir. Polimerizasyon sürecini tetikleyen GTP, yapıya katıldıktan sonra hidrolize uğrar ve bu kimyasal dönüşüm mikrotübüllerin sürekli olarak büyüme ve hızla küçülme evreleri arasında gidip gelmesine neden olur.\n\nMikrotübüllerin organizasyonu ve uzama yönü, hücre içerisinde **sentrozom** gibi özel **MTOC (mikrotübül organize edici merkez)** yapıları tarafından kontrol edilir. Bu merkezler, eksi uçları sabitleyip artı uçların hücre çevresine doğru büyümesini sağlayarak mikrotübüllerin **kutupluluğunu** belirler. Eğer bu dinamik denge aksar veya mikrotübül düzeni bozulursa, hücre içi taşıma yolları sekteye uğrar, kromozomların bölünme sırasındaki ayrılması engellenir ve hücre içi organizasyon geri dönüşsüz biçimde zarar görür. [8] [9] [10] [11]\n\n## Ara Filamentlerin Yapısı ve Çeşitliliği\n**Ara filament** bileşenleri, ortalama 10 nanometre çapında olan ve hücre iskeletinin diğer elemanlarına kıyasla mekanik gerilmelere karşı daha kararlı ve güçlü bir şekilde bağlanan heterojen yapılardır. Hücre iskeletinin bu bileşenleri hücre hareketinde hiçbir rol oynamaz; işlevleri saf bir şekilde yapısal olup, gerilimi taşıyarak hücrenin şeklini korur ve hücre çekirdeği ile diğer organelleri yerlerinde sabitler. Canlılarda farklı hücre tiplerine özgü olarak bulunan bu lifler, çekirdeğin iç zarını destekleyen **nükleer lamin** ağını oluşturan nükleer filamentler ile sitoplazma içerisinde yapısal destek sağlayan sitoplazmik ara filamentler olmak üzere iki ana tipe ayrılır.\n\nSitoplazmik ara filamentler, hücre tiplerine ve gelişim aşamalarına göre değişiklik gösteren farklı proteinlerden oluşur ve hücre zarından çekirdeğe kadar uzanan dirençli bir ağ meydana getirir. Bu filamentlerin yapı taşını oluşturan **desmin**, kas hücrelerinde başlıca ara filament proteini olup, striye kaslarda baskın olarak ifade edilir. Desmin monomerlerinin ipe benzer hiyerarşik bir montaj süreciyle birleşmesi, sarmal (**coiled-coil**) dimerler oluşturması ve bu dimerlerin antiparalel tetramerler ile birim uzunluktaki filamentler (**ULF**) halinde ilişki kurmasıyla başlar. Bu birim uzunluktaki filamentler, boyuna birleşme ve radyal sıkışma süreçlerinden geçerek sitoplazmik ağa entegre olan olgun ara filamentleri üretir. [12]\n\nHücre iskeletinin en çeşitli grubunu oluşturan ara filamentler arasında, epitel hücrelerinde genel olarak bulunan ve saç, tırnak ile derinin epidermisini güçlendiren lifli bir protein olan **keratin** yer alır. Keratin ara filamentleri, derinin maruz kalabileceği farklı mekanik streslere karşı koruma sağlarken, organları da metabolik, oksidatif ve kimyasal streslere karşı korur. Epitel hücrelerinin bu ara filamentlerle güçlendirilmesi, stres olasılığını azaltarak hücre ölümünü yani **apoptoz** sürecinin başlamasını önleyebilir. [13]\n\nVimentin ara filamentleri genel olarak mezenkimal hücrelerde bulunurken, sinir hücrelerinde bulunan ara filamentler ise **nörofilament** olarak adlandırılır. Nükleer zara yapısal destek veren nükleer laminler ise tüm hayvanlarda ve tüm dokularda varlığını sürdürürken, bazı hayvanlarda sitoplazmik ara filamentler bulunmaz. Bu lif sistemleri, diğer hücrelerle olan bağlantılara katılarak hücrelerin mekanik bütünlüğünü ve doku kararlılığını doğrudan destekler. [14]\n\n## Motor Proteinler ve Hücre İçi Taşıma\nHücre içindeki bu dinamik ağ üzerinde yüklerin ve organellerin taşınmasını, kimyasal enerjiyi mekanik işe çeviren **motor protein** yapıları sağlar. Bu motor moleküller, özgül filament yolları boyunca ilerleyerek mitokondri, vezikül, iyon kanalları ve sinaptik vezikül öncüllerini hücre gövdesinden uç noktalara ya da tam tersi yönde nakleder. Bu taşıma düzeni, hücrenin enerji gereksinimini karşılamak ve hücresel sinyalleşmeyi sürdürmek adına zorunludur.\n\n\nMikrotübül ağları üzerinde anterograt taşımayı (hücre gövdesinden sinaptik uçlara doğru) yürüten temel motor proteinler **kinezin** molekülleridir. Kinezinler, mikrotübülün artı ucuna doğru ilerleme eğilimindedir ve mitokondri, nörotrofik faktörler ile çeşitli reseptörlerin doğru bölgelere ulaştırılmasında görev alır. Kif17 gibi belirli kinezin alt tipleri, akarsu taşıma modellerine benzer şekilde özgül kargo moleküllerini tanıyarak sinir sistemindeki spesifik iletileri yönlendirir. [15]\n\n\nMikrotübül hatları üzerinde eksi uca doğru, yani sinaptik uçlardan hücre gövdesine (somaya) yönelik retrograd taşımayı ise **dinein** motor proteinleri gerçekleştirir. Dineinlerin bu işlevi yerine getirebilmesi için **dynactin** adı verilen bir protein kompleksine ve bu kompleksin yapı taşlarından biri olan p150Glued proteinine gereksinim vardır. Dinein işlevinin bozulması veya dynactin yapısının zarar görmesi, retrograd taşımanın başlamasını engeller ve zamanla toksik protein kümeleşmelerine yol açarak nörodejenerasyonu tetikler. [16]\n\n\nMikrofilamentler (aktin filamentleri) üzerinde hareket eden motor protein ise **miyozin** molekülüdür. Miyozin başlıkları, **ATP hidrolizi** enerjisini kullanarak aktin filamentlerine bağlanır ve bu filamentler boyunca \"yürüyerek\" kasılma kuvvetleri üretir. Aktin filamentleri ile miyozin motorlarının bu eş güdümlü kayma hareketi, hem kas hücrelerinde miyozitlerin kısalmasını sağlayarak kas kasılmasını gerçekleştirir hem de bitki hücrelerinde sitoplazmik akış (sikloz) gibi hücresel hareketleri tetikler. [17]\n\n## Hücre Hareketi ve Kas Kasılması\nKas kasılması, hücre iskeleti tarafından gerçekleştirilen büyük ölçekli bir eylem örneğidir ve birlikte çalışan çok özelleşmiş hücre grupları tarafından gerçekleştirilir. Hücre iskeletinde bu kas kasılmasının gerçek işlevini göstermeye yardımcı olan ana bileşen **mikrofilament**tir. Kas hücrelerinin (myocyte) kasılmasını (kısalmasını) sağlamak için birlikte çalışan, **miyofibril** olarak bilinen son derece özelleşmiş hücre iskeleti yapıları grupları bu süreci gerçekleştirir. [18]\n\nMiyofibril içindeki ana işlevsel bileşenler, hücre iskeleti aktininden oluşan **ince filament**ler; miyozinden oluşan **kalın filament**ler; ve ikisi arasında aracılık eden yay sönümleyici görevi yapan titinden oluşan **elastik filament**ler olmak üzere üç tür miyofilamendir. Bir kasın kasılması sırasında sinir uyarıları, nörotransmitterlerin nöromüsküler kavşak boyunca salınmasına neden olur; bu durum, miyositin sarkoplazmik retikulumundan sitozole salınan kalsiyum iyonu miktarının artmasına yol açar. Sitoplazmik kalsiyumdaki artış, **tropomiyozin** ve **troponin** adlı iki proteinin yardımıyla kas kasılmasının başlamasına izin verir.\n\nTropomiyozin, aktin ile miyozin arasındaki etkileşimi engeller; troponin ise kalsiyumdaki artışı algılar ve bu engellemeyi ortadan kaldırır. Miyozin başlıkları daha sonra paralel aktin filamentlerine bağlanan ve ardından bükülen **ATP bağımlı moleküler motor**lar olarak işlev görür. Kalın filamentler yanlarından kayarken, toplu olarak ince filamentler üzerinde kuvvetler uygularlar.\n\nBu süreç hücreyi kısaltır ve birçok kas hücresindeki eş zamanlı süreç yoluyla tüm kasın kısalmasını sağlar. Çizgili kaslarda miyofilamentler, doğrusal (eşyönlü) kuvvet üretimi için optimize edilmiş, seri ve paralel çalışma birimleri olarak düzenli bir şekilde yerleştirilmiş **sarkomer**lerde organize olur. Düz kaslarda ise miyofilamentler daha dağınık organize olur ve kuvvet üretimi daha az yönlüdür.\n\nHücre göçü sırasında ön uçta, **Cdc42** proteini N-WASP'ı ve **Rac1** proteini WAVE kompleksini aktive eder; her ikisi de dallanmış aktin çekirdeklenmesini teşvik etmek ve sırasıyla filopodi ve lamellipodi oluşumunu desteklemek için **Arp2/3 kompleksi** üzerinde birleşir. Cdc42 ve Rac1 ayrıca **PAK kinaz**ları aktive eder; bu kinazlar **LIMK**'yi fosforillendirerek **kofilin** inhisarına ve aktin filament stabilizasyonuna yol açar. Arka uçta ise RhoA, arka geri çekilmeyi teşvik etmek ve aktin miyozin kontraktilitesini artırmak için hafif miyozin zincirini fosforillendirirken, kofilini inha edip aktin filamentlerini stabilize eden LIMK'yi aktive etmek üzere **ROCK** aracılığıyla sinyal iletir.\n\n## Özel Hücre İskeleti Yapıları\nHücre iskeleti, temel filament ağlarının ötesinde, hücrelerin çevresel uyaranları algılaması, hareket etmesi veya madde iletmesi için özelleşmiş karmaşık yapılar oluşturur. Bu bağlamda, sil ve kamçılar hücre yüzeyinde yer alan ve mikrotübüllerin düzenli bir mimarisiyle kurulan hareket veya duyu organelleridir. Uzunluk ve sayıları farklılık gösterse de, sil ve kamçılar **aksonem** adı verilen ortak bir mikrotübül düzenlemesine sahiptir. Bu aksonem yapısı, merkezde yer alan tek bir mikrotübül çiftini çevreleyen dokuz adet mikrotübül ikilisinden oluşan ve literatürde **9+2 dizilimi** olarak adlandırılan karakteristik bir çembersel simetri sergiler. [19]\n\n\nAksonemdeki bu dokuz çevresel mikrotübül ikilisi, **bazal cisimcik** (kinetozom) adı verilen ve hücre tabanında bulunan yapulardan köken alır. Bazal cisimcik, tübülin içeren dokuz mikrotübül üçlüsünden oluşur ve her bir üçlü, aksonemdeki bir ikilinin oluşmasını sağlar. Geçiş bölgesinde merkezi çift bulunmazken, tam aksonemde bulunan merkezi çiftin çevresindeki dokuz ikilinin her biri iki adet **dynein kolu** (dış ve iç dynein kolları) taşır. Bu dynein kolları bitişik mikrotübül ikililerini birbirine bağlar ve ATP harcanarak mikrotübüllerin birbiri üzerinden kaymasını sağlayarak hareket dalgasını üretir. Ayrıca çevresel mikrotübülleri merkezi çift ile nexin-dynein düzenleyici kompleksine bağlayan **radyal kollar** da yapının işleyişinde rol oynar. [20]\n\n\nBazal cisimcikler sadece sil ve kamçıların çıkış noktası olmakla kalmaz, aynı zamanda hücre içi organizasyonda ve özel protistlerde karmaşık lifli ağların merkezini oluşturur. Örneğin parazit protistlerde bazal cisimcik bölgesinden sigmoid filament, supra-kinetosomal gövde ve infra-kinetosomal gövde gibi çeşitli fibröz proteinler köken alır. Bazı organizmalarda bu bazal cisimciksi kökenli yapılar, aksoneme mekanik destek sağlayan **costa** ve **parabasal filamentler** gibi periyodik bantlı lif sistemleriyle birleşerek dalgalı zar gibi hareket eklentilerini destekler. Bu ağların aksaması veya bu yapılarda görevli **centrin** gibi kalsiyuma duyarlı kontraktil proteinlerin işlev görememesi, organel montajının bozulmasına ve hücre şeklinin kaybolmasına yol açar. [21]\n\n\nSil ve kamçıların yanı sıra, hücrelerin çevresel sinyalleri algılamasını sağlayan **mekanoreseptör** benzeri özelleşmiş yapılar da hücre iskeleti dinamiklerine dayanır. Bu tür duyusal yapılarda mikrotübüller, hücre zarından gelen mekanik veya kimyasal uyarıları hücre içine ileten iskelet rayları ve iskelet iskeleleri görevi görür. Hareketsiz sil türleri, hücre dışındaki sıvılardan veya diğer hücrelerden gelen sinyalleri işleyerek duyu bilgisi alırken, bu süreçteki mikrotübül tabanlı iskelet mimarisinin bozulması hücrenin çevresini algılama yeteneğini tamamen ortadan kaldırır. Bu mekanik direnç ve sinyal iletim işlevi aksadığında, hücre dışı uyarıların transdüksiyonu durur ve hücreler çevrelerindeki mikro çevresel değişikliklere adapte olamaz. [22]\n\n## Hücre İskeleti Patolojileri ve Hastalıklar\nNöronal sitoplazmada mikrotübüller, mikrofilamentler ve **nörofilament** adı verilen ara filamentlerin oluşturduğu karmaşık ağ, embriyogenez sırasında aksonların gelişimini, nöronların düzgün işlev görmesini, nöroplastisitenin indüksiyonunu ve sinir rejenerasyonunu doğrudan destekler. Hücre iskeletini kodlayan genlerde meydana gelen mutasyonlar, bu yapısal ağın bütünlüğünü bozarak nörodejenerasyon süreçlerini tetikler ve Parkinson hastalığı, Alzheimer hastalığı, Huntington hastalığı ile amiyotrofik lateral skleroz gibi ciddi patolojilere zemin hazırlar. Parkinson hastalığında mikrotübül montajı ve kararlılığının tehlikeye girmesi, nöronların zamanla bozulmasına ve yıkımına neden olurken, bu tür hücresel iskelet kusurları hücrenin mekanik strese karşı dayanıklılığını önemli ölçüde azaltır. [23]\n\nAlzheimer hastalığının ilerleyişinde, normal koşullarda mikrotübülleri stabilize eden **tau proteini** işlevini yitirerek hücre iskeletinin patolojisine yol açar. Huntington hastalığında ise vezikülleri hücre iskeletine bağlamakla görevli olan **huntingtin** proteinindeki aşırı glutamin birikimi, hastalık gelişiminde rol oynayan kritik bir faktör olarak öne çıkar; amiyotrofik lateral sklerozda ise motor nöronların dejenerasyonuna bağlı hareket kaybı yine hücre iskeleti kusurlarını içerir. Mikrotübüllerin aksaması, hücre bölünmesini, göçünü ve aksonal taşımayı doğrudan etkilerken, mikrofilamentlerin organizasyon bozukluğu kusurlu hücre yapısına ve etkilenen dokuların bütünlüğünü kaybetmesine neden olur. [24]\n\nHücre iskeletinin en bol ancak yeterince incelenmemiş bileşenlerinden biri olan **ara filamentler**, plazma zarından çekirdeğe kadar uzanan dirençli bir ağ oluşturarak mekanik kararlılık sağlar ve hücresel mimariyi korur. Kas hücrelerinde bulunan ana ara filament proteini **desmin** (DES), desmozomal komplekslere bağlanarak komşu hücreleri birbirine bağlar ve miyokard içinde mekanik sürekliliği temin eder. Bu proteinin yapısındaki bozulmalar **desminopati** tablosuna yol açarak kardiyomiyopatilere, diastolojik işlev bozukluğuna, iletim sistem hastalıklarına ve aritmilere neden olur. [25]\n\nHücreler, dış ortamdan gelen fiziksel sinyalleri algılayıp iç süreçlere dönüştüren **mekanoreseptör** yapıları aracılığıyla mekanik mikroçevre değişikliklerine dinamik olarak yanıt verir. Matris sertliği arttığında transmembran integrinler kümelenerek odaksal adezyonları kurar, FAK ve RhoA/ROCK yolakları üzerinden aktin miyozin kasılmasını tetikler ve hücre iskeleti gerilimini artırır; artan bu gerilim LINC kompleksleri aracılığıyla nükleer laminaya aktarılarak çekirdek deformasyonuna ve kromatin yeniden şekillenmesine yol açar. [26]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Kullanıldı",
+    "alinti": "The cytoskeleton can perform many functions."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Kullanıldı",
+    "alinti": "Eukaryotic cells contain three main kinds of cytoskeletal filaments: microfilaments, microtubules, and intermediate filaments."
+   },
+   {
+    "n": 3,
+    "ad": "Biomechanical mechanisms of tumor progression: From cytoskeleton to molecular sensing (Review).",
+    "u": "https://europepmc.org/article/PMC/PMC13871418",
+    "tur": "Kullanıldı",
+    "alinti": "The mechanoreceptors (such as integrins and Piezo1) are primarily activated by ECM stiffness and remodeling, converting these mechanical cues into intracellular biochemical signals."
+   },
+   {
+    "n": 4,
+    "ad": "OpenStax Biology 2e: The Cytoskeleton (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Of the three types of protein fibers in the cytoskeleton, microfilaments are the narrowest."
+   },
+   {
+    "n": 5,
+    "ad": "Targeting Cytoskeleton and Cell Motility: Past and Novel Strategies for Cancer Therapy.",
+    "u": "https://europepmc.org/article/PMC/PMC13494506",
+    "tur": "Kullanıldı",
+    "alinti": "The first step in filament formation is nucleation, during which three G-actin monomers assemble into a stable nucleus [16]."
+   },
+   {
+    "n": 6,
+    "ad": "Targeting Cytoskeleton and Cell Motility: Past and Novel Strategies for Cancer Therapy.",
+    "u": "https://europepmc.org/article/PMC/PMC13494506",
+    "tur": "Kullanıldı",
+    "alinti": "Profilin is an actin-binding protein that regulates actin polymerization by binding monomeric actin and masking one of its actin–actin interaction interfaces."
+   },
+   {
+    "n": 7,
+    "ad": "Targeting Cytoskeleton and Cell Motility: Past and Novel Strategies for Cancer Therapy.",
+    "u": "https://europepmc.org/article/PMC/PMC13494506",
+    "tur": "Kullanıldı",
+    "alinti": "Because F-actin exhibits ATPase activity, ATP bound to newly incorporated monomers is hydrolyzed after polymerization, resulting in an ADP-rich filament."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Yorumlandı",
+    "alinti": "Microtubules are hollow cylinders about 23 nm in diameter (lumen diameter of approximately 15 nm), most commonly comprising 13 protofilaments that, in turn, are polymers of alpha and beta tubulin."
+   },
+   {
+    "n": 9,
+    "ad": "Cytoskeleton-mediated autophagy regulation in neuroimmune contexts: molecular mechanisms and functional perspectives.",
+    "u": "https://europepmc.org/article/PMC/PMC13138973",
+    "tur": "Kullanıldı",
+    "alinti": "Microtubules are essential cellular components present in all eukaryotes, composed of heterodimers formed by the polymerization of α- and β-tubulin subunits (63)."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Yorumlandı",
+    "alinti": "They have a very dynamic behavior, binding GTP for polymerization."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Kullanıldı",
+    "alinti": "They are commonly organized by the centrosome."
+   },
+   {
+    "n": 12,
+    "ad": "When the Cytoskeleton Fails: Modelling Desmin Cardiomyopathies in a Dish.",
+    "u": "https://europepmc.org/article/PMC/PMC13771196",
+    "tur": "Kullanıldı",
+    "alinti": "DES intermediate filaments are assembled through a hierarchical process in which desmin monomers form coiled‐coil dimers, which associate into antiparallel tetramers and then into unit‐length filaments (ULFs)."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Kullanıldı",
+    "alinti": "Keratin intermediate filaments in epithelial cells provide protection for different mechanical stresses the skin may endure."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Yorumlandı",
+    "alinti": "Different intermediate filaments are: made of vimentins. Vimentin intermediate filaments are in general present in mesenchymal cells."
+   },
+   {
+    "n": 15,
+    "ad": "Microtubule Cytoskeleton Dysfunction in Chronic Pain: Mechanisms of Transport Failure and Emerging Therapeutic Targets.",
+    "u": "https://europepmc.org/article/PMC/PMC13607021",
+    "tur": "Kullanıldı",
+    "alinti": "Kinesins are microtubule-dependent molecular motors primarily responsible for the anterograde transport (from the cell body to the synapse) of essential cargo, including mitochondria, ion channels, synaptic vesicle precu…"
+   },
+   {
+    "n": 16,
+    "ad": "When the Cytoskeleton Fails: Primary Structural Defects Underlying Disorders with Neurological Involvement.",
+    "u": "https://europepmc.org/article/PMC/PMC13664756",
+    "tur": "Kullanıldı",
+    "alinti": "These mutations reduce microtubule binding, thus hindering the initiation of retrograde transport at distal neurite tips."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Kullanıldı",
+    "alinti": "They also act as tracks for the movement of myosin molecules that affix to the microfilament and \"walk\" along them."
+   },
+   {
+    "n": 18,
+    "ad": "Vikipedi (Türkçe): Hücre iskeleti",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre_iskeleti",
+    "tur": "Kullanıldı",
+    "alinti": "Kas kasılması, hücre iskeleti tarafından gerçekleştirilen büyük ölçekli bir eylem örneğidir."
+   },
+   {
+    "n": 19,
+    "ad": "OpenStax Biology 2e: The Cytoskeleton (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Despite their differences in length and number, flagella and cilia share a common structural arrangement of microtubules called a “9 + 2 array."
+   },
+   {
+    "n": 20,
+    "ad": "The cytoskeleton of pathogenic protists.",
+    "u": "https://europepmc.org/article/PMC/PMC13071381",
+    "tur": "Kullanıldı",
+    "alinti": "The axoneme originates from the basal body that is located at the base of the flagellum and close to the kinetoplast."
+   },
+   {
+    "n": 21,
+    "ad": "The cytoskeleton of pathogenic protists.",
+    "u": "https://europepmc.org/article/PMC/PMC13071381",
+    "tur": "Kullanıldı",
+    "alinti": "Structures such as parabasal filaments and the costa exhibit periodicity, forming a protein framework that supports the recurrent flagellum and creates the undulating membrane."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Kullanıldı",
+    "alinti": "The motile cilia have a rhythmic waving or beating motion compared to the non-motile cilia which receive sensory information for the cell; processing signals from the other cells or the fluids surrounding it."
+   },
+   {
+    "n": 23,
+    "ad": "When the Cytoskeleton Fails: Primary Structural Defects Underlying Disorders with Neurological Involvement.",
+    "u": "https://europepmc.org/article/PMC/PMC13664756",
+    "tur": "Kullanıldı",
+    "alinti": "Regarding neurofilaments, potential defects can hinder the cellular architecture and significantly reduce cells’ durability under mechanical stress [17]."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Cytoskeleton",
+    "u": "https://en.wikipedia.org/wiki/Cytoskeleton",
+    "tur": "Yorumlandı",
+    "alinti": "In Alzheimer's disease, tau proteins which stabilize microtubules malfunction in the progression of the illness causing pathology of the cytoskeleton."
+   },
+   {
+    "n": 25,
+    "ad": "When the Cytoskeleton Fails: Modelling Desmin Cardiomyopathies in a Dish.",
+    "u": "https://europepmc.org/article/PMC/PMC13771196",
+    "tur": "Kullanıldı",
+    "alinti": "Desmin (DES) is the major IF protein in muscle cells [3]."
+   },
+   {
+    "n": 26,
+    "ad": "Biomechanical mechanisms of tumor progression: From cytoskeleton to molecular sensing (Review).",
+    "u": "https://europepmc.org/article/PMC/PMC13871418",
+    "tur": "Yorumlandı",
+    "alinti": "Through these intracellular linker proteins, integrins mechanically couple the extracellular matrix to the actin cytoskeleton (64)."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Cytoskeleton",
+   "https://europepmc.org/article/PMC/PMC13871418",
+   "https://openstax.org/details/books/biology-2e",
+   "https://europepmc.org/article/PMC/PMC13494506",
+   "https://europepmc.org/article/PMC/PMC13138973",
+   "https://europepmc.org/article/PMC/PMC13771196",
+   "https://europepmc.org/article/PMC/PMC13607021",
+   "https://europepmc.org/article/PMC/PMC13664756",
+   "https://tr.wikipedia.org/wiki/H%C3%BCcre_iskeleti",
+   "https://europepmc.org/article/PMC/PMC13071381"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
