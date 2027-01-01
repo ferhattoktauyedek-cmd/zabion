@@ -83,6 +83,23 @@ public class MainActivity extends Activity {
             @JavascriptInterface
             public void sabahSil() { getSharedPreferences("zb", 0).edit().remove("oneri").apply(); }
             @JavascriptInterface
+            public boolean takipBasla() {
+                if (checkSelfPermission("android.permission.ACCESS_FINE_LOCATION") != 0) {
+                    requestPermissions(new String[]{"android.permission.ACCESS_FINE_LOCATION", "android.permission.ACCESS_COARSE_LOCATION"}, 4);
+                    return false;
+                }
+                new File(getFilesDir(), "iz.txt").delete();
+                startForegroundService(new Intent(MainActivity.this, Takip.class));
+                return true;
+            }
+            @JavascriptInterface
+            public void takipDur() { stopService(new Intent(MainActivity.this, Takip.class)); }
+            @JavascriptInterface
+            public String takipOku() {
+                try { return new String(java.nio.file.Files.readAllBytes(new File(getFilesDir(), "iz.txt").toPath()), "UTF-8"); }
+                catch (IOException e) { return ""; }
+            }
+            @JavascriptInterface
             public void dinle() {
                 runOnUiThread(() -> {
                     Intent i = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
@@ -114,6 +131,12 @@ public class MainActivity extends Activity {
             }
         });
         w.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public void onGeolocationPermissionsShowPrompt(String o, GeolocationPermissions.Callback c) {
+                boolean izin = checkSelfPermission("android.permission.ACCESS_FINE_LOCATION") == 0;
+                if (!izin) requestPermissions(new String[]{"android.permission.ACCESS_FINE_LOCATION", "android.permission.ACCESS_COARSE_LOCATION"}, 4);
+                c.invoke(o, izin, false);
+            }
             @Override
             public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> c, FileChooserParams p) {
                 if (dosya != null) dosya.onReceiveValue(null);
