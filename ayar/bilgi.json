@@ -9709,5 +9709,203 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerSiller ve kamçılar": {
+  "baslik": "Siller ve kamçılar",
+  "baglanti": [
+   "okaryot",
+   "g7",
+   "by",
+   "Organeller",
+   "OrganellerHücre iskeleti",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerProkaryot hücreler",
+   "Hücreler ve virüslerArkeler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerSperm hücresi",
+   "Hücreler ve virüslerProtist hücreleri",
+   "Hücreler ve virüslerParamesyum",
+   "n6"
+  ],
+  "metin": "## Siller ve kamçıların genel yapısı ve sınıflandırılması\nSiller ve kamçılar, hemen hemen tüm memeli hücrelerinde ve ökaryotik organizmalarda bulunan, hücre yüzeyinden dışarıya doğru uzanan parmak benzeri mikrotübül esaslı hücresel uzantılardır. Bu yapılar, evrimsel açıdan son derece korunmuş olup hücre döngüsü, sinyal iletimi ve enerji metabolizması gibi kritik süreçlerde hayati birer **sinyal merkezi** olarak işlev görür. Hücre gövdesinden türeyen bu organeller, özelleşmiş bir plazma zar sistemiyle kaplıdır ve kök kısımlarında yer alan bazal cisimcik veya sentriyol tarafından hücre yüzeyine sağlam bir şekilde sabitlenir. [1]\n\n\nSiller ve kamçıların sınıflandırılması, temel olarak içerdikleri mikrotübül konfigürasyonlarına ve buna bağlı olarak gelişen hareketlilik farklılıklarına dayanmaktadır. Organelin çekirdeğini oluşturan **aksonem**, dokuz dış mikrotübül çifti ile merkezde yer alabilen yapıların oluşturduğu mimari plana göre iki ana sınıfa ayrılır: motil siller ve hareketsiz siller. Bu dichotomik (ikili) sınıflandırma, organelin sadece mekanik hareket üretme kapasitesini değil, aynı zamanda hücre dışı çevreyi algılama ve sinyal işleme yeteneğini de doğrudan belirler. [2]\n\n\nMotil siller ve kamçılar, çoğunlukla dokuz dış mikrotübül çiftinin çevrelediği iki merkezi tekil mikrotübülden oluşan **9+2 aksonem** mimarisine sahiptir. Solunum epiteli, beyin ventrikülleri ve dişi üreme kanallarındaki epitel hücrelerinde yüzlerce adet bulunabilen bu motil yapılar; mukus temizliği, beyin omurilik sıvısının dolaşımı ve yumurta hücrelerinin iletimi gibi ekstraselüler sıvı akışlarını koordine bir şekilde sağlar. Aksonem yapısındaki dynein motor proteinleri, bu sillerin bükülme hareketi oluşturmasını tetiklerken, aynı zamanda bazı ökaryotik mikroorganizmaların yüzme ve beslenme faaliyetlerini de destekler. [3]\n\n\nBuna karşın, hareketsiz siller genellikle **9+0 aksonem** yapısı sergiler; bu yapıda motiliteyi sağlayan merkezi mikrotübül çifti ile dış ve iç dynein kolları ile radyal kollar bulunmaz. Genellikle omurgalı hücrelerinde tek bir kopya halinde yer alan bu hareketsiz yapılar, **primer sil** veya duyusal sil olarak adlandırılır ve hücrenin yüzey anteni gibi görev yaparak çeşitli hücresel sinyal yollarını koordine eder. Olfaktör nöronlarda yoğun olarak bulunan veya omurgalı embriyolarının ilk gelişim evrelerinde rol oynayan bu özelleşmiş alt tipler, Hedgehog sinyal transdüksiyonu ve G protein kenetli reseptörler aracılığıyla çevresel uyarıları algılayan kritik duyusal organellerdir. [4]\n\n## Bazal cisimcik ve kökçülük sistemi\nSil ve kamçıların hücre yüzeyinde tutunmasını, organize olmasını ve yapısal bütünlüğünü korumasını sağlayan temel odak noktası **bazal cisimcik**tir. Ana sentriyolden türeyen bu modifiye yapı, hücre yüzeyinde **ciliary axoneme** (sil aksonemi) için hem bir yapısal kalıp hem de sabitleme merkezi görevi görür. Memeli hücrelerinde bazal cisimcik, dokuz adet üçlü mikrotübül varilinden oluşur ve bu yapının etrafında distal uzantılar ile subdistal uzantılar yer alır.\n\nBazal cisimciğin hücre zarındaki konumunu ve işlevsel kararlılığını sağlamak üzere çeşitli yapısal proteinler görev yapar; örneğin CEP164, ODF2 ve CEP170 proteinleri silin oluşumu ve stabilitesi için mutlak gereklidir. Distal uzantılar, bazal cisimciği silin tabanındaki membrana bağlayan payanda benzeri dokuz yapı olarak işlev görür. Silin uzama süreci başladığında, bazal cisimciğin dokuz üçlü mikrotübülünden ikisi uzayarak silin gövdesini oluşturan mikrotübül ikililerine dönüşür.\n\nBazal cisimciğin hemen proksimal ucundan köken alan ve sitoskeletal ağlarla bağlantı kuran bir diğer yapı ise **ciliary rootlet** (sil kökçüğü) olarak adlandırılır. Tipik olarak 80-100 nanometre çapında olan bu kökçükler, yaklaşık 55-70 nanometrelik düzenli aralıklarla dağılmış enine çizgilenmeler içerir. Kökçüğün en belirgin bileşeni, CROCC geni tarafından kodlanan sarmal sarmal yapısındaki **rootletin** proteinidir. Bu sitoskeletal yapı, bazal cisimciği hücre içi iskelete sabitleyerek mekanik stres altında silin stabilitesine katkıda bulunur. [5]\n\n## Geçiş bölgesi ve çizelgeleme kapısı\nHücrenin geri kalanından farklı bir kimyasal ve işlevsel bileşime sahip olabilmek için sil, kendine özgü bir kapı mekanizmasına gereksinim duyar. Bu amaçla, silin en proksimal ucunda yer alan ve **ciliary gate** olarak da bilinen **geçiş bölgesi**, sitoplazma ile sil kompartmanı arasındaki protein ve molekül alışverişini denetler. Bu seçici kapı mekanizması, hücre içinden sil içine veya sil içinden hücre içine taşınacak olan kargoların giriş ve çıkışını sıkı bir şekilde kontrol eder. [6]\n\n\nGeçiş bölgesinde, sil zarını altta yatan aksoneme bağlayan **Y-şekilli köprüler** adı verilen yapılar bulunur. Bu mimari düzenleme, geçiş bölgesinin elek benzeri bir işlev (sieve-like function) görmesini sağlayarak moleküllerin sil zarından içeriye veya dışarıya geçişinde seçici bir süzgeç görevi üstlenir. Bu seçici engeller sayesinde sil, plazma zarıyla süreklilik göstermesine rağmen kendine has bir zar ve lipid bileşimini korumayı başarır. [7]\n\n\nGeçiş bölgesindeki yapısal bileşenleri kodlayan genlerde meydana gelen kalıtsal kusurlar, **ciliopathyler** adı verilen sistemik bozukluklara yol açar. Bu duruma somut bir örnek, Joubert sendromu gibi genetik hastalıkların ortaya çıkmasıdır; bu sendrom, kapı işlevinin bozulmasıyla birlikte sil bileşenlerinin doğru toplanamamasından kaynaklanır. [8]\n\n\nGeçiş bölgesinin yapısı ve işlevi omurgalılarda, *Caenorhabditis elegans*, *Drosophila melanogaster* ve *Chlamydomonas reinhardtii* gibi farklı organizmalar arasında evrimsel olarak korunmuştur. Memelilerde bu bölgenin işlevsiz hale gelmesi, örneğin Hedgehog sinyal iletiminde görev yapanlar gibi zarla ilişkili sil proteinlerinin sil içindeki miktarını azaltır. Bu durum, parmak sayısının belirlenmesini ve merkezi sinir sisteminin düzenlenmesini denetleyen Hedgehog bağımlı embriyonik gelişimi doğrudan sekteye uğratır. [9]\n\n## Aksonem mimarisi ve mikrotübül düzeni\nSil ve kamçıların merkezinde, hücre iskeleti esaslı sitoplazmik bir çekirdek olan **aksonem** bulunur; bu yapı silin temel iskeletini oluşturur. Tipik olarak hareketli sil ve kamçılarda aksonem, dokuz dış çevre mikrotübül dubleti ile merkezin iki mikrotübül singletinden oluşan **9+2 aksonem** mimarisine sahiptir. Buna karşın, hareket etmeyen pek çok primer sil, merkezdeki bu ikiliyi barındırmayan ve **9+0 aksonem** adı verilen yapıyı sergiler.\nDİPNOT: P4 | KULLANILDI | The axoneme of a primary cilium typically has a ring of nine outer microtubule doublets (called a 9+0 axoneme), and the axoneme of a motile cilium has, in addition to the nine outer doublets, two central microtubule singlets (called a 9+2 axoneme).\n\n9+2 mimarisine sahip hareketli sil veya kamçılarda, merkezdeki iki merkezi mikrotübül singletini çevreleyen dokuz adet dış mikrotübül **dublet** bulunur. Hareketsiz primer sillerin büyük çoğunluğunda ise merkezdeki bu çift yer almaz; bu nedenle bu tip siller 9+0 düzenlemesiyle karakterize edilir. Bununla birlikte, bazı özel hareketli sil alt tiplerinde merkezi çift bulunmazken, bazı hareketsiz sillerde bu çift istisnai olarak yer alabilir.\nDİPNOT: P1 | KULLANILDI | Most motile cilia have a central pair of single microtubules surrounded by nine pairs of double microtubules called a 9+2 axoneme.\n\nAksonemin içinde yer alan mikrotübül dubletleri ve singletleri, silin bükülme hareketini ve yapısal bütünlüğünü sağlamak üzere hassas bir geometrik düzende konumlanır. Kriyojenik elektron tomografisi ve tek tanecik analizi gibi yüksek çözünürlüklü yöntemler, bu mikrotübül duvarlarının içinde **mikrotübül iç proteini (MIP)** moleküllerinin bulunduğunu ve bu proteinlerin mikrotübül protofilamentlerine periyodik olarak bağlandığını ortaya koymuştur. Bu düzenleme, silin mekanik bükülme sırasındaki dayanıklılığını artırırken, bazı canlılarda memelilere özgü lüminal tektin protein kompleksleri gibi ek stabilizatörlerin de sisteme katılmasına olanak tanır.\nDİPNOT: KULLANILDI | YORUMLANDI | Bu yapı, silin mekanik bükülme sırasındaki dayanıklılığını artırırken, bazı canlılarda memelilere özgü lüminal tektin protein kompleksleri gibi ek stabilizatörlerin de sisteme katılmasına olanak tanır.\n\nMerkezi çiftin etrafındaki yapısal düzeni tamamlayan unsurlardan biri, mikrotübül dubletlerinden merkeze doğru uzanan **radyal kol** yapılarıdır; bu kollar merkezi kılıf ile dış kollar arasında bilgi ve güçtimalini sağlar. Radyal kollar, merkezi yapıyı çevreleyen **merkezi kılıf** ile etkileşime girerek merkezi aparat ile aksonemal dynein motor proteinleri arasındaki iletişimi düzenler. Bu mekanik ve kimyasal koordinasyonun aksaması veya radyal kolların distal baş bölgelerinin (örneğin RS1 ve RS2 bileşenleri) eksik olması, dynein kaynaklı kayma hareketinin bükülmeye dönüşmesini engeller ve silyer motilite kaybına yol açar.\nDİPNOT: P14 | KULLANILDI | Indeed, calmodulin and calmodulin-associated complexes localize to the radial spokes, where they regulate communication between the central apparatus and axonemal dyneins\n\n## Hücre içi taşıma sistemi olarak intraflagellar transport (IFT)\nSil ve kamçıların yapısında yer alan yapısal, sinyalsel ve membran bileşenleri, bu organellerin kendi protein sentez mekanizmalarına sahip olmaması nedeniyle hücre gövdesinden karşılanmak zorundadır. Bu gereksinimi karşılamak üzere, silin inşası ve sürekliliği hücre tabanına ve tabanından gerçekleşen zar trafiği ile birlikte aksonem içerisinde işleyen **intraflagellar transport** (IFT) sistemi ile koordine edilir. IFT makineleşmesi, IFT-A ve IFT-B kompleksleri ile birlikte kinesin-2 ve sitoplazmik dynein-2 motor proteinlerinden oluşur ve bu bileşenler aksonemal mikrotübüller boyunca protein komplekslerinin çift yönlü taşınmasını sağlar.\n\nKargo moleküllerinin aksonem boyunca ilerleyebilmesi için iki zıt yönde çalışan motor proteinleri görev yapar. Kinesin motor proteinleri kargoları sil ucuna doğru **anterograd** hareketle taşırken, dynein motor proteinleri ise hücre gövdesine doğru **retrograd** hareketle geri taşınmasını gerçekleştirir. Bu çift yönlü taşıma süreci, sinir liflerindeki aksonal taşımaya benzer bir mekanizma izleyerek cilyer bileşenlerin aksonem boyunca ve uçlarına ulaştırılmasını hatasız şekilde tetikler.\n\nTaşıma sisteminin iskeletini oluşturan **IFT-A** ve **IFT-B** kompleksleri, kargoların bağlanmasını ve motor proteinleri ile eşgüdümlü çalışmasını sağlayan çok alt birimli ana protein platformlarıdır. Bu kompleksler, aksonemal mikrotübül rayları üzerinde yüklerin düzenli bir şekilde hem anterograd hem de retrograd yönlerde taşınmasında adaptör ve taşıyıcı olarak kilit rol oynar. Sistemde yaşanabilecek herhangi bir aksama veya bu komplekslerin işlev kaybı, membran ve yapısal proteinlerin sil içine girişini ve geri dönüşümünü imkansız kılarak organel bütünlüğünün bozulmasına yol açar.\n\n## Motil siller ve kamçıların mekanik hareket döngüsü\nMotil siller ve kamçıların mekanik hareket döngüsü, **aksonem** adı verilen mikrotübül esaslı iskelet yapısının içinde gerçekleşen organize güç üretim mekanizmalarıyla yürütülür. Bu mekanizmanın temelini, **dynein** motor proteinlerinin ATP hidrolizi enerjisini kullanarak komşu mikrotübül çiftleri arasında oluşturduğu kayma kuvveti ve bu kuvvetin bükülmeye dönüştürülmesi süreci oluşturur. [10]\n\nGüç üretim döngüsünün ilk adımı, dış ve iç **dynein kolları**nın hidroliz ettiği adenozin trifosfat (ATP) moleküllerinden elde ettiği enerjiyi mekanik işe çevirmesidir. Dynein ağır zincirlerinin motor domainleri, komşu mikrotübül çiftlerinden birine bağlanarak adenozin trifosfatı hidrolize eder; bu hidroliz tepkimesi, motor proteinin konformasyonel (şekilsel) olarak değişmesini ve bağlı olduğu mikrotübül boyunca adım atmasını tetikler. [11]\n\nSerbest haldeyken bu motor aktivitesi, mikrotübül çiftlerinin birbirine göre doğrusal olarak kaymasına (sliding) neden olur. Ancak normal bir aksonemde bu serbest kayma, yapısal **nexin** köprüleri ve radyal kollar gibi esnek bağlayıcı proteinler tarafından kısıtlanır. Bu mekanik direnç, doğrusal kayma eğiliminin **central pair** (merkezi mikrotübül ikilisi) etrafında koordine edilmiş bir bükülme (bending) hareketine dönüşmesini zorunlu kılar. [12]\n\nMerkezi çift ile dış çeperdeki mikrotübül ikilileri arasındaki iletişim, **radial spoke** yapıları aracılığıyla koordine edilir. Radyal kollar, merkezi aparat ile axonemal dyneinler arasındaki sinyal iletimini düzenleyerek hangi taraftaki dynein kollarının aktifleşeceğini ve hangilerinin inaktif kalacağını belirler. Bu hassas denetim ağı aksarsa, sillerin eşzamanlı ve yönlü bükülme dalgaları oluşturması engellenir, bu da mekanik hareketin durmasına veya düzensizleşmesine yol açar. [13]\n\nBükülme döngüsünün zamansal ve mekânsal kontrolü, aksonem içine dağılmış kalsiyum duyarlı proteinler ve **calmodulin** gibi ikincil haberci mekanizmaları tarafından yönetilir. Hücre içi kalsiyum iyon derişimindeki değişimler, dynein aktivitesini doğrudan modüle ederek silin **çırpış frekansı**nı (beat frequency) ve dalga biçimini (waveform) anlık olarak ayarlar. Bu sayede hücre, değişen fizyolojik gereksinimlere yanıt vererek sillerin mekanik vurum hızını ve koordinasyonunu hassasiyetle kontrol eder. [14]\n\n## Nitrik oksit sinyalleşmesi ve sil hareketliliğinin düzenlenmesi\nEndojen nitrik oksit sentezi, memeli silli hücrelerinde öncelikli olarak **nitrik oksit sentaz** (**NOS**) enzimleri aracılığıyla gerçekleştirilir. Bu enzimatik kaynağın üyeleri olan nöronal NOS (nNOS/NOS1), indüklenebilir NOS (iNOS/NOS2) ve endotelyal NOS (eNOS/NOS3), silli hücrelerde farklı hücresel lokasyonlarda bulunur. nNOS ve eNOS yapısal olarak sürekli ifade edilir ve kalsiyum/kalmodulin aracılığıyla aktive edilirken, iNOS hücre içinde sürekli olarak calmodulin bağlar ve esas olarak transkripsiyon düzeyinde düzenlenir.  [15]\n\n\nHücre içi mekanizmada eNOS enzimi solunum yolları epitel hücrelerinin sil bölmesinde, ovidukt, ependima ve testis silli epitellerinde apikal kısımda tespit edilirken, bazal cisimcikler üzerinde de yerleştiği gösterilmiştir. Nöronal NOS ise insan ve fare soluk borusu sillerinde, ayrıca fare trakea çok silli hücrelerinde bazal cisimcikler, bazal ayaklar ve apikal aktin ile mikrotübül ağlarında konumlanır. Bu lokalizasyon, nNOS kaybının hücre düzlemsel polaritesini, sil organizasyonunu ve yönlü sıvı akışını bozmasına neden olan yapısal bağı kurar. [16]\n\n\nİndüklenebilir NOS ise ağırlıklı olarak enflamatuar uyaranlar tarafından düzenlenir ve enflamasyon sırasında solunum yolları nitrik oksit üretiminde kritik bir kaynak oluşturur. Örneğin astım durumunda bronchial epitelde iNOS uyarılır ve sağlıklı kontrollere kıyasla artmış iNOS ekspresyonu ile solunum yolu enflamasyonunun klinik biyobelirteçi olan fraksiyone exhale edilmiş nitrik oksit seviyeleri yükselir. Ancak mukosiliyer klirensin bozulduğu durumlarda bu öngörülebilir ilişki ortadan kalkar ve mevcut veriler çelişkili sonuçlar doğurur. [17]\n\n\nKanonik nitrik oksit sinyalleşmesinin merkezinde yer alan **çözünür guanilat siklaz** (**sGC**), nitrik oksitin birincil reseptörü olarak görev yapar. Bu enzimatik reseptör, beta alt biriminde nitrik oksit bağlayan bir hem prostetik grubu içeren bir alfa/beta heterodimeridir ve bağlanma sonucunda katalitik alanını aktive ederek guanozin trifosfat molekülünü siklik guanozin monofosfata dönüştürür. Oluşan bu **siklik guanozin monofosfat** (**cGMP**), nitrik oksit-sGC sinyalleşmesinin en büyük aşağı akış efektörü olan **cGMP bağımlı protein kinaz** (**PKG**) enzimini aktive eder. [18]\n\n\nSolunum yolları silli epitelinde hem sGC hem de PKG tespit edilmiş olup, nitrik oksit bağımlı silli çırpış frekansı artışının artmış cGMP ve PKG aktivitesiyle ilişkili olduğu ve PKG inhibisyonunun bu yanıtı engellediği kanıtlanmıştır. Kalsiyum bağımlı aksonemal protein fosforilasyon durumundaki değişikliklerin NOS, sGC ve PKG aktivitesi gerektirdiği gösterilmiş, bu sayede nitrik oksit üretimi ile aksonemal makinenin modifikasyonu arasında mekanistik bir bağlantı kurulmuştur. [19]\n\n\nKanonik yolun yanı sıra, nitrik oksit protein işlevini sistein kalıntılarının geri dönüşümlü **S-nitrosilasyon** süreciyle doğrudan düzenler. Bu post-translasyonel modifikasyon, bir sistein tiolüne bir nitrik oksit grubunun eklenerek **S-nitrosotiol** (**SNO**) oluşturulmasını kapsar ve hücre içi redoks ortamının protein aktivitesini hızlı biçimde değiştirmesini sağlar. S-nitrosilasyon ve sGC aktivasyonu birbirini dışlayan süreçler değil, tamamlayıcı nitrik oksit sinyal yolları olarak işlev görür. [20]\n\n\nS-nitrosilasyon için gereken nitrik oksit; NOS bağımlı sentezden, protein tiolleri arasında nitrik oksit gruplarının transnitrosilasyon yoluyla transferinden veya globin aracılı nitrit indirgenmesi gibi alternatif kaynaklardan sağlanabilir. Solunum yolları aksonemlerinde çok sayıda aday S-nitrosillenmiş protein proteomik çalışmalarla tanımlanmış olsa da, dyneinler dahil ana motor makinelerinin bu yolla doğrudan düzenlenip düzenlenmediği henüz tam olarak bilinmemektedir.\n\n## Hareketsiz primer siller ve hücresel duyu organelleri\n\n\n## Ciliopathyler ve sistemik hastalık ağları\nSillerin genetik veya yapısal olarak bozulması, embriyonik gelişimden ergin fizyolojisine kadar pek çok kritik sinyal yolunu olumsuz etkiler ve bu durum **ciliopathy** (siler ile ilişkili hastalıklar grubu) adı verilen çok bulgulu hastalıkların ortaya çıkmasına neden olur. Bu hastalıklar grubunda, genetik mutasyonlar sillerin düzgün işlev görmesini engeller ve primer siller ile hareketli sillerin işlev bozuklukları sistemik düzeyde ağır patolojilere yol açar. Örneğin, böbrek tübül hücrelerinde primer silin kusurlu olması, **polycystic kidney disease** (polikistik böbrek hastalığı) tablosuna sebep olurken; Bardet-Biedl sendromu gibi bozukluklarda mutant gen ürünleri doğrudan bazal cisimcik ve sillerin yapısal bileşenlerini etkiler. [21]\n\n\nMetabolik disfonksiyon ile ilişkili steatohepatit yani **MASH**, dünya çapında kronik karaciğer hastalığı tablosunu hızla değiştiren ve birden fazla organı etkileyen karmaşık bir patolojik ağ oluşturur. Bu sürecin erken uyarı işareti olarak MASH, primer sil yapısı ve işlevindeki anormallikler ile ilişkilendirilmiştir; öyle ki hepatik stellat hücreler üzerindeki sillerin kaybolması, fibrozis ilerlemesini tetiklerken bağırsak sistemindeki sil disfonksiyonu metabolik bozuklukları şiddetlendirir ve beyin işlevlerinde düşüşe yol açar. Karaciğer içi hücrelerde, özellikle kolanjiyositlerde, MASH ve diğer kronik karaciğer hastalıklarında sıkça görülen hipoksik mikroçevre (örneğin %0.5 oksijen koşulları), hipoksi ile indüklenebilir faktör 1-alfa aktivasyonu yoluyla primer sil sayısının azalmasına ve boylarının kısalmasına neden olur. [22]\n\n\nSolunum sistemi düzeyinde, **primary ciliary dyskinesia** (primer siliyer diskinezi veya PCD) sillerin yapısal veya işlevsel kusurlarından kaynaklanan ve düşük nazal nitrik oksit düzeyiyle karakterize kronik bir bozukluktur. Hastalarda havayolu iltihabına ve iNOS (indüklenebilir nitrik oksit sentaz) enzim ifadesinin korunmasına rağmen nazal nitrik oksit düzeylerinin belirgin şekilde düşük kalması, bu biyobelirtecin PCD teşhisinde hassas bir tarama testi olarak kullanılmasını sağlar. American Thoracic Society ve European Respiratory Society tarafından standartlaştırılan bu nazal nitrik oksit ölçüm prosedürleri, genetik testler ile siliyer yapısal analizlerle birlikte uluslararası kılavuzlara dahil edilmiştir. [23]\n\n\nPCD hastalarında hücresel düzeyde iNOS immunoreaktivitesinin silli epitel hücrelerinin apikal kutbunda sağlıklı bireylere kıyasla korunmuş olması ve hücrelerin nitrik oksit üretebilme kapasitesini yitirmemesi, düşük gaz fazı nitrik oksit düzeylerinin her zaman hücresel üretim eksikliğinden kaynaklanmadığını gösterir. Havayollarında üretilen nitrik oksit gaz fazına ulaşamayarak yerel olarak nitrit, nitrat ve S-nitrosotiyoller gibi kararlı metabolitlere okside olur veya süperoksit dismutaz ile NADPH oksidaz inhibisyonuyla ortadan kaldırılan oksidatif reaksiyonlara uğrar. Ayrıca, PCD hastalarında frontal ve sfenoidal sinüslerin aplazi veya hipoplazisi oldukça sıktır; bu durum nitrik oksit üreten ve depolayan yüzey alanını daraltarak hava yollarındaki hücre içi iNOS aktivitesinde hiçbir değişiklik olmasa bile ölçülen nazal nitrik oksit seviyesini doğrudan düşürür. [24]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Primary cilia orchestrate the multi-organ network in metabolic dysfunction-associated steatohepatitis.",
+    "u": "https://europepmc.org/article/PMC/PMC13772172",
+    "tur": "Kullanıldı",
+    "alinti": "Cilia are microtubule-based structures, evolutionarily highly conserved, present on nearly all mammalian cells."
+   },
+   {
+    "n": 2,
+    "ad": "Primary cilia orchestrate the multi-organ network in metabolic dysfunction-associated steatohepatitis.",
+    "u": "https://europepmc.org/article/PMC/PMC13772172",
+    "tur": "Kullanıldı",
+    "alinti": "A dichotomous classification of cilia is based on motility differences arising from “9+2” to “9+0” microtubule configurations: motile cilia and non-motile cilia, the latter also termed PC."
+   },
+   {
+    "n": 3,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Kullanıldı",
+    "alinti": "Motile cilia are specialized cellular projections consisting of a 9 + 2 microtubule-based axoneme anchored to a basal body, which serves as the structural template for ciliary assembly, orientation, and protein entry."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Kullanıldı",
+    "alinti": "Most non-motile cilia, termed primary cilia or sensory cilia, serve solely as sensory organelles."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Kullanıldı",
+    "alinti": "The foundation of the cilium is the basal body, a modified mother centriole on the cell surface."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Kullanıldı",
+    "alinti": "To achieve its distinct composition, the proximal-most region of the cilium consists of a transition zone, also known as the ciliary gate, that controls the entry and exit of proteins to and from the cilium."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Kullanıldı",
+    "alinti": "At the transition zone, Y-shaped structures connect the ciliary membrane to the underlying axoneme."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Kullanıldı",
+    "alinti": "Inherited defects in components of the transition zone cause ciliopathies, such as Joubert syndrome."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Kullanıldı",
+    "alinti": "Transition zone structure and function is conserved across diverse organisms, including vertebrates, Caenorhabditis elegans, Drosophila melanogaster and Chlamydomonas reinhardtii."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Yorumlandı",
+    "alinti": "Inside a cilium is a microtubule-based cytoskeletal core called the axoneme."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Yorumlandı",
+    "alinti": "The axoneme in a motile cilium acts as a scaffold for the inner and outer dynein arms that move the cilium"
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Yorumlandı",
+    "alinti": "Most motile cilia have a central pair of single microtubules surrounded by nine pairs of double microtubules called a 9+2 axoneme."
+   },
+   {
+    "n": 13,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Yorumlandı",
+    "alinti": "Indeed, calmodulin and calmodulin-associated complexes localize to the radial spokes, where they regulate communication between the central apparatus and axonemal dyneins"
+   },
+   {
+    "n": 14,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Yorumlandı",
+    "alinti": "One of the best-established intracellular regulators of cilia motility is calcium, which modulates both cilia beat frequency and waveform through calcium-sensitive proteins distributed throughout the axoneme."
+   },
+   {
+    "n": 15,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Kullanıldı",
+    "alinti": "The three mammalian NOS isoforms, neuronal (nNOS/NOS1), inducible (iNOS/NOS2), and endothelial (eNOS/NOS3), have all been reported in motile ciliated cells, although their relative contribution to local NO production rem…"
+   },
+   {
+    "n": 16,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Kullanıldı",
+    "alinti": "eNOS has been detected in the apical portion of the ciliary compartment in airway epithelial cells, ciliated epithelia of the oviduct, ependyma and testis, with localization also reported at basal bodies."
+   },
+   {
+    "n": 17,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Kullanıldı",
+    "alinti": "iNOS is predominantly regulated by inflammatory stimuli and represents an important source of airway NO during inflammation."
+   },
+   {
+    "n": 18,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Kullanıldı",
+    "alinti": "sGC is an α/β heterodimer containing a heme prosthetic group in the β subunit that binds NO and activates the catalytic domain, resulting in conversion of GTP to cGMP."
+   },
+   {
+    "n": 19,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Kullanıldı",
+    "alinti": "Mechanistically, NO-dependent increase in ciliary beat frequency is associated with increased cGMP and PKG activity, and inhibition of PKG prevents this response."
+   },
+   {
+    "n": 20,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Kullanıldı",
+    "alinti": "However, NO can also regulate protein function directly through S-nitrosylation, a reversible post-translational modification involving the addition of an NO group to a cysteine thiol to form an S-nitrosothiol (SNO)."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Cilia",
+    "u": "https://en.wikipedia.org/wiki/Cilium",
+    "tur": "Kullanıldı",
+    "alinti": "Genetic mutations compromising the proper functioning of cilia, ciliopathies, may cause chronic disorders such as primary ciliary dyskinesia (PCD), nephronophthisis, and Senior–Løken syndrome."
+   },
+   {
+    "n": 22,
+    "ad": "Primary cilia orchestrate the multi-organ network in metabolic dysfunction-associated steatohepatitis.",
+    "u": "https://europepmc.org/article/PMC/PMC13772172",
+    "tur": "Kullanıldı",
+    "alinti": "Existing studies have observed an association between hypoxia-inducible factor 1-alpha (HIF-1α) activation and ciliary loss in cholangiocytes."
+   },
+   {
+    "n": 23,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Kullanıldı",
+    "alinti": "Following the initial observation that patients with PCD exhibit markedly reduced nasal NO levels [14], subsequent studies established nasal NO as a sensitive screening marker for PCD [15]."
+   },
+   {
+    "n": 24,
+    "ad": "Nitric Oxide Production and Signaling in Motile Cilia.",
+    "u": "https://europepmc.org/article/PMC/PMC13800209",
+    "tur": "Kullanıldı",
+    "alinti": "Airway anatomy contributes independently: aplasia or hypoplasia of the frontal and sphenoidal sinuses is considerably more frequent in PCD than in secondary ciliary dyskinesia and correlates inversely with nasal NO [64],…"
+   }
+  ],
+  "kaynak": [
+   "https://europepmc.org/article/PMC/PMC13772172",
+   "https://europepmc.org/article/PMC/PMC13800209",
+   "https://en.wikipedia.org/wiki/Cilium"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
