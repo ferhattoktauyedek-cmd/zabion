@@ -9172,5 +9172,332 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerSentrozom ve sentriyoller": {
+  "baslik": "Sentrozom ve sentriyoller",
+  "baglanti": [
+   "okaryot",
+   "by",
+   "Organeller",
+   "OrganellerHücre iskeleti",
+   "OrganellerSiller ve kamçılar",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler"
+  ],
+  "metin": "## Sentrozomun Tanımı ve Hücresel Mimarideki Yeri\nHayvansal hücrelerde **sentrozom**, mikrotübül iskeletinin uzaysal düzenlenmesinde ana merkez görevi üstlenen, zarsız temel bir hücresel organdır. Bu yapı, birbirine dik konumlanmış bir çift sentriyol ile bunları kuşatan amorf proteinden oluşan ve **perisentriolar materyal (PCM)** adı verilen yoğun bir matriks bileşiminden meydana gelir. Perisentriolar materyali oluşturan protein bileşenleri düzenli bir dağılım sergileyerek ağsı mimariye sahip silindirik bir iskele şeklinde kendi kendine birleşir. [1]\n\nHücrenin ana **mikrotübül organize edici merkez (MTOC)** konumundaki bu organel, mikrotübülleri çekirdekleyip demirleyerek sitoplazmik mikrotübül ağının düzenlenmesini doğrudan sağlar. İnfaz evresinde mikrotübüllerin hücresel içindeki uzaysal dağılımını organize eden bu yapılar, hücre bölünmesi sırasında iki kutuplu mitoz ipliğinin oluşumuna yön verir. Bölünme anında kusursuz kromozom ayrışması ve genomik kararlılığın korunması bu mekanizmanın hatasız işlemesine bağlıdır. [2]\n\nHücre içi taşınma ve hücre göçü gibi süreçlerin hayati bir gereksinimi olan kutuplanmış mikrotübül dizisinin devamlılığı, sentrozomun mikrotübülleri çekirdekleyip sabitleme faaliyetiyle güvence altına alınır. Hayvansal hücrelerin büyük çoğunluğunda dinamik bir organel olarak işlev gören bu merkez, hücre mimarisinin korunmasında temel bir rol oynar. Bu düzenin aksaması, hatalı iğ ipliği formasyonuna yol açarak kromozomal kararsızlığa ve birçok kanser türünün temel belirteci olan anöploidiye neden olur. [3]\n\nHücresel homeostazinin korunmasındaki kritik rolleri nedeniyle sentriyoller ve sentrozomlar sıkı bir düzenlemeye tabidir. Bu yapıların işlevlerinde veya kopyalanma süreçlerinde meydana gelen kusurlar, kanser ve nörogelişimsel bozukluklar dahil olmak üzere çeşitli patolojik durumlarla doğrudan ilişkilendirilmiştir. Bu bağlamda, sentrozom bileşenlerinin hücresel mimarideki yeri ve hassas kontrolü organizmanın hayatta kalması açısından zorunludur. [4]\n\n## Sentriyollerin Temel Yapısı ve Boyutları\n**Sentriyol**, ökaryotik hücrelerin büyük çoğunluğunda bulunan, yaklaşık 200-250 nm çapında ve 500 nm uzunluğunda varil veya silindir biçimli bir hücre **organel**idir. Bu yapılar, nükleer gözeneklerden veya ribozomlardan daha büyük, gigadalton ölçeğinde devasa makromoleküler çatılardır. Hücre mimarisinde merkezi bir konuma sahip olan bu yapılar, genellikle damarlı bitkilerde ve mantarlarda bulunmazken, hayvan hücrelerinin çoğunda ikişerli çiftler halinde **sentrozom** merkezinde yer alır. [5] [6] [7]\n\n\n\n\nSentriyol duvarı temel olarak **tübülin** proteininden ve bu proteinin yapısına katılan **delta-tübülin** ile **epsilon-tübülin** gibi ek bileşenlerden oluşan özelleşmiş mikrotübüllerden meydana gelir. Bu mikrotübüller, değiştirilmemiş sitoplazmik tübüline kıyasla çok daha kararlı ve dirençli yapılar oluşturmak üzere bir araya gelir. Yapının inşasında ve kararlılığında **centrin**, cenexin ve tektin gibi ilave yapısal proteinler de görev almaktadır. [8] [9] [10]\n\n\n\n\nBu varil biçimli silindirik yapının en belirgin mimari özelliği, enine kesitte görülen **dokuzlu radyal simetri** düzenidir. Yapı, özdeş birimlerin dairesel bir eksen etrafında dokuz kez tekrarlanmasıyla kurulur ve bu simetri hücre içi organizasyonun temelini oluşturur. Bu geometrik düzen, organelin hücre bölünmesi sırasında iğ ipliği organizasyonunu kusursuz bir şekilde yerine getirmesini sağlar. [11] [12]\n\n## Mikrotübül Üçlüleri ve Yapısal Kompozisyon\nSentriyol duvarının proksimal ucunda, birbirine bağlı özel **kompleks mikrotübül** grupları bulunur ve bu yapılar enine kesitte dokuzlu simetri ekseni etrafında **mikrotübül üçlüleri** olarak düzenlenmiştir. Bu üçlü grupların her biri harflendirilmiş **A-tübülü**, **B-tübülü** ve **C-tübülü** olmak üzere üç alt üniteden meydana gelir; bu düzenlenme organelin mimari bütünlüğünün temelini oluşturur. A-tübülü tam bir mikrotübül olup **13 protofilament** içerirken, B-tübülü ve C-tübülü komşu tübüllerle duvar paylaşan ve her biri **10 protofilament** içeren eksik tübül yapısındadır. Bu özgün kompozisyon, sentriyol duvarının mekanik direncini artırarak hücre içi organizasyondaki görevlerini kesintisiz yerine getirmesini sağlar.\n\n\nProksimal uçta bulunan bu yapıların bir arada kalmasını ve mimari bütünlüğün korunmasını **A-C bağlayıcıları** sağlar; bu yapılar bir üçlü mikrotübülün A-tübülünü, hemen yanındaki komşu üçlünün C-tübülüne fiziksel olarak bağlar. CCDC77, WDR67 ve MIIP gibi **yapısal protein** bileşenlerinden oluşan bu bağlayıcıların tükenmesi veya işlevini yitirmesi durumunda sentriyol duvarında parçalanma başlar ve komşu üçlüler birbirinden ayrılıp dışa doğru açılır. Bu nedenle A-C bağlayıcıları, mikrotübül üçlülerinin arasını sabitleyerek organelin bütünlüğünü korumada doğrudan görev alır ve bu bağın aksaması yapısal bütünlüğün bozulmasına yol açar. [13]\n\n## Proksimal ve Distal Uçların Alt Yapıları\nSentriyoller, proksimal ve distal eksen boyunca belirgin bir **proksimal-distal kutupluluk** sergiler; bu organizasyon, organelin uç bölgelerinde mikrotübül duvarıyla etkileşime giren kendine özgü mikrotübül dışı alt yapıların bulunmasını sağlar. Bu alt yapılardan en önemlisi, sentriyolün proksimal ucunda yer alan ve temel olarak **SASS6** proteini tarafından oluşturulan **karteker (cartwheel)** yapısıdır. SASS6 proteini hücre içinde kendi kendine bir göbek ve bu göbekten yayılan kollar biçiminde kümelenerek, sentriyole yaklaşık 250 nanometrelik karakteristik genişliğini ve dokuz katlı simetriyi kazandırır. [14]\n\n\nKarteker yapısı, henüz tam olarak moleküler bileşimi bilinmeyen **iğne başı (pinhead)** adı verilen köprü yapılar aracılığıyla mikrotübül duvarlarına fiziksel olarak bağlanır. Proksimal bölgedeki dokuz katlı simetriyi ve yapısal bütünlüğü organize eden bu iğne başı yapıları, kartekerin kollarını üçlü mikrotübüllerle buluşturan kritik bir bağlantı noktası işlevi görür. Bu temel çerçevenin hemen içinde, komşu mikrotübül üçlülerini birbirine bağlayan sarmal yapıda bir **iç iskele** alt yapısı uzanır. [15]\n\n\nDistal uç bölgesine gelindiğinde ise sentriyol uzunluğunun düzenlenmesi, siliogenez sürecinin başlatılması ve organel yapısının sürdürülmesi görevlerini üstlenen çeşitli protein kompleksleri devreye girer. Olgunlaşma sürecinde ana sentriyolün distal ucuna eklenen **distal uzantılar** zar bağlanmasını sağlayarak siliogenezi tetiklerken, **subdistal uzantılar** mikrotübülleri sentrozoma demirler. Bu alt yapıların ve uç bölgelerin kusursuz organizasyonu, hücrenin mimari dengesinin ve mikrotübül organize edici merkez işlevinin eksiksiz yürütülmesini güvence altına alır. [16]\n\n## Anne ve Kız Sentriyol Asimetrisi\nHayvansal hücrelerin büyük çoğunluğunda sentriyoller, **linker** adı verilen lifli bir köprü yapısıyla birbirine bağlı çiftler halinde bulunur ve birbirlerine göre **ortogonal** (dik açılı) bir düzizmle konumlanırlar. Bu ikili yapıyı oluşturan birimler yapısal olarak özdeş değildir; bunlardan biri **ana sentriyol** (mother centriole), diğeri ise **genç kız sentriyol** (daughter centriole) olarak adlandırılır. Genel bir kural olarak ana sentriyol, kız sentriyolden daha yaşlı ve yapısal açıdan daha olgundur. [17]\n\n\nAna sentriyolün uzak ucu, mikrotübülleri demirleme ve organize etme işlevine sahip özel uzantılar barındırır. Buna karşılık, genç kız sentriyol bu tür uzantılardan yoksundur ve tam işlevsellik kazanabilmek için olgunlaşmak zorundadır. Örneğin G1 evresindeki bir **sentrozom**, uzak ve altuzak uzantılara sahip bir ana sentriyol ile uzantıları bulunmayan bir kız sentriyolden meydana gelir; her iki yapı da bir linker ile birbirine bağlıdır ve **perisentriolar materyal (PCM)** ile kuşatılmıştır. [18]\n\n## Perisentriolar Materyal (PCM) ve Sentratel Uydular\nHayvansal hücrelerde **sentrozom**, iki sentriyol ile bunları kuşatan **perisentriolar materyal (PCM)** adlı amorf bir protein matrisinden meydana gelir. PCM bileşenleri düzenli bir dağılım sergiler ve kendiliğinden birleşerek örgü benzeri bir mimariye sahip silindirik bir iskele oluşturur. Bu dinamik protein matrisi, hücre döngüsü boyunca yapısal değişimlere uğrar ve proteinleri ile ribonükleik asitleri yoğunlaştırarak mikrotübül çekirdeklenmesini sağlar. [19]\n\nPCM, hücreler arası evrede mikrotübüllerin uzaysal düzenini organize ederken, hücre bölünmesi sırasında iki kutuplu mitotik iğ ipliğinin oluşumunu doğrudan yönetir. Özellikle mikrotübül çekirdeklenmesinin doruk noktasına ulaştığı mitoz evresinde, mikrotübül çekirdekleşmesinde görev alan proteinlerin PCM içerisindeki derişimi belirgin biçimde artar. Bu işlevsel yoğunlaşma, doğru kromozom ayrışmasını ve genomik kararlılığı güvence altına alır. [20]\n\nSentrozomun çevresinde, **sentratel uydu** (centriolar satellite) adı verilen ve zarla çevrili olmayan organeller bulunur. Bu membransız yapılar, sentrozomları ve silleri düzenlemek üzere belirli proteinleri ve ribonükleik asitleri kendi bünyelerinde toplar. Ayrıca sentratel uydular; ATG8 protein ailesi üyelerinden GABARAP ile MIB1 ve UBR5 gibi E3 ubikitin ligazları dahil olmak üzere otofaji ve proteazomal yıkım faktörlerini barındırır. [21]\n\n## Hücre Döngüsüne Bağlı Sentriyol Eşleşmesi\nHücrenin yaşam döngüsü boyunca sentriyol sayısı, kalıtımın ve hücre bölünmesinin kusursuz gerçekleşmesi için sıkı bir kontrol altında tutulur. Hücre döngüsünün G1 evresinde hücreler iki sentriyole sahipken, bu sayı S evresinde her bir ebeveyn sentriyolün yeni bir yapı oluşturmasıyla iki katına çıkar. Bu süreç, yarı korunumlu eşleşme mekanizmasıyla yürütülür ve hücrenin mitoza tam olarak iki centrosomla girmesini güvence altına alır. [22]\n\n\nEşleşmenin ilk adımı, **PLK4** (Polo-like kinase 4) adı verilen serin/threonine kinazın faaliyete geçmesiyle tetiklenir. G1 evresinin sonuna doğru sentriyollere yerleşen bu ana düzenleyici, **STIL** ve **SAS-6** gibi hedef proteinleri fosforilasyon yoluyla aktifleştirir. PLK4 aracılığıyla fosforşillenen STIL, SAS-6 molekülü ile etkileşime girerek yeni sentriyolün temel iskeleti olan **karteker** (cartwheel) yapısının kurulmasını başlatır. [23]\n\n\nBaşlangıç evresinden sonra yeni oluşan **prosentriyol**, büyüyen mikrotübül üçlülerine tubulin alt birimlerinin eklenmesiyle uzamaya başlar. Bu uzama süreci, tubulin polimerizasyonunu denetleyen **CPAP** (Centrosomal P4.1-associated protein) ve mikrotübül üçlülerini stabilize eden **CEP135** proteinlerinin eşgüdümlü çalışmasıyla G2 evresi boyunca devam eder. Böylece yavru sentriyol, mitoz evresine girmeden önce ana sentriyolle kıyaslanabilir bir boyuta ulaşır. [24]\n\n\nEşleşme mekanizmasının en kritik kuralı, bu olayın hücre döngüsü başına yalnızca bir kez gerçekleşmesidir; aksi takdirde sayısal dengesizlikler ortaya çıkar. Bu denetim, PLK4 miktarının ubikitinleşme ve yıkım süreçleriyle azaltılması ve interfaz boyunca anne ile kız sentriyolleri birbirine bağlayan kohezin yapıların korunması sayesinde sağlanır. [25]\n\n## Mitozda Sentrozom Ayrılması ve İğ İpliği Kuruluşu\nHücre mitoza girdiğinde, her biri bir ana sentriyol ve bir kız sentriyolden oluşan iki kopyalanmış **sentrozom** (merkezi organel), bir mikrotübül ve aktin bağımlı mekanizma aracılığıyla birbirlerinden uzaklaşır ve hücrenin zıt kutuplarına doğru göç eder. Bu göç süreci, hücrenin iki kutuplu yapısının organize edilmesi için zorunludur. Kutuplara varan bu yapılar, mitoz sırasında **bipolar iğ ipliği** (iki kutuplu iğ ipliği) sisteminin kurulmasını doğrudan yönetir. [26]\n\nMitoz çıkışında, ana ve kız sentriyollar **separase** (ayrıştırıcı) enzimi adı verilen özel bir protein sindirici enzim aracılığıyla birbirlerinden ayrılır (disengage). Bu ayrışma olayı, ana ve kız sentriyolların bir sonraki hücre döngüsünde yeniden kopyalanabilmesi için gerekli olan temel hazırlık evresidir. Eğer bu enzimatik ayrışma aksarsa, sentriyollar normal döngüsel işlevlerini yitirir ve sonraki döngülerde doğru kopya oluşumu engellenir. [27]\n\nHer mitoz evresindeki hücrede tam olarak iki sentrozomun bulunması, iki ayrı kutup için iki sentrozom kuralına dayanan **bipolar iğ ipliği** oluşumu açısından hayati önem taşır. Bu iki kutuplu iplik sistemi, kopyalanmış kromozomların hata olmadan iki özdeş sete ayrılmasını ve hücre bölünmesi tamamlandığında her bir yavru hücrenin eksiksiz bir kromozom seti ile bir sentrozom devralmasını garanti eder. Bu hassas düzenlemenin bozulması, kromozomal kararsızlığa ve kanser hücrelerinde yaygın olarak görülen **aneuplodi** (anormal kromozom sayısı) durumuna yol açar. [28]\n\n## Sil ve Kamçı Oluşumu (Siliogenez)\nHücre döngüsünün G0 evresine geçilmesiyle birlikte, iki sentriyolden daha yaşlı olan ana sentriyol yapısal bir dönüşüm geçirerek **bazal gövde**ye (basal body) dönüşür; bu dönüşüm, hücre yüzeyinden dışarı doğru uzanan ve hücre dışı sıvı hareketi ile sinyalleşmeyi sağlayacak olan yapıların inşasını tetikler. Bu süreçte ana sentriyolün distal ucundaki kapak yapısı kaybolur ve mikrotübül çiftleri uzayarak siliyer **aksonem** (axoneme) yapısını oluşturur, çünkü ana sentriyolün distal uç ekleri plazma zarının tutunmasını ve ciliogenezi doğrudan yönlendirir. [29]\n\n\nSiliogenez sırasında ana sentriyolün plazma zarına tutunması ve bazal gövde haline gelmesi, hücrenin çevresel sinyalleri algılaması ve sıvıyı epitel yüzeyler üzerinden hareket ettirmesi için hayati bir mekanizma kurar. Eğer bu dönüşüm veya ana sentriyolün göçü kusurlu olursa, Hedgehog ve Wnt sinyal yolları kesintiye uğrar ve polikistik böbrek hastalığı ya da Bardet-Biedl sendromu gibi gelişimsel anormalliklerle karakterize **siliyopati** (ciliopathy) tablolari ortaya çıkar. [30]\n\n\nMemeli gelişimi sırasında siliaların embriyonik düğüm hücrelerinin arka kısmına doğru konumlanarak düzgün yönlenmesi, sol-sağ asimetrisinin kurulması açısından kritik bir rol oynar; bu polarite bozulduğunda yapısal ve sayısal kusurlar kaçınılmaz olur. Hücre dışı sıvının akışını ve hücresel motiliteyi yöneten bu organeller, flagella ve siliaların işlevsel olabilmesi için ana sentriyol tarafından organize edilen şablonlama sürecine tam olarak bağımlıdır. [31]\n\n## Döllenme ve Erken Embriyonik Gelişim\nEşeysel üreme döngüsünde, memelilerde oosit (**oocyte**) doğal olarak sentrozomdan yoksun (acentriolar) bir yapı sergiler ve bu nedenle embriyonun ilk sentrozomunu oluşturmak üzere gerekli olan yapısal birimleri dışarıdan alması gerekir. Bu bağlamda insan spermi, dölleme sırasında zigota yapısal olarak birbirinden farklı iki sentriyol bağışlar; bunlardan biri **proksimal sentriyol** (PC) ve diğeri **distal sentriyol** (DC) olarak adlandırılır. Spermin taşıdığı bu iki yapı, dölleme sonrasında zigot içerisinde ilk sentrozomun kuruluşunu doğrudan tetikler. [32]\n\nKurulan bu sperm kökenli **zigotik sentrozom** (zygotic centrosome), erken embriyonik bölünmelerin kusursuz gerçekleşebilmesi için mutlak suretle gerekli olan mikrotübül ağını organize eder. Oluşan bu mikrotübül ağı, çekirdeklerin birbirine yaklaşmasını sağlayan **pronükleer göç** sürecini ve mitoz iğ ipliğinin kurulumunu yöneterek embriyo gelişiminin ilk evrelerini güvence altına alır. [33]\n\n## Evrimsel Köken ve Atipik Sentriyoller\nÖkaryotların son ortak atası (**LECA** - last common ancestor) incelendiğinde, bu hipotetik organizmanın sentriyollere sahip silli bir hücre olduğu anlaşılır. Evrimsel süreçte bazı ökaryot soy hatlarında bu yapılar korunurken, bazı gruplarda sentriyol kaybı yaşanmıştır. Örneğin kara bitkileri gibi belirli soy hatlarında sentriyoller yalnızca hareketli erkek gametlerde bulunur. [34]\n\nBununla birlikte, çam ağaçları gibi kozalaklı bitkiler (**conifers**) ve çiçekli bitkiler (**flowering plants**) incelendiğinde sentriyollerin hiçbir hücrelerinde bulunmadığı görülür; çünkü bu bitkiler silli veya kamçılı gametlere sahip değildir. Mantarlar da dahil olmak üzere birçok organizma bu organelden yoksunken, sentriyoller yalnızca karsal alglerin (**charophytes**), karayosunlarının (**bryophytes**), tohumsuz damarlı bitkilerin (**seedless vascular plants**), sikaadların (**cycads**) ve Ginkgo'nun erkek gametlerinde mevcuttur. [35]\n\nEvrimsel köken bağlamında, atasal ökaryotların bir mi yoksa iki mi silli yapıya sahip olduğu konusu belirsizliğini korumaktadır. Öte yandan, sentriyol büyümesi için mutlak suretle gerekli olan **centrin** gibi kritik genler yalnızca ökaryotlarda bulunur ve bakteri ya da arkelerde yer almaz. [36]\n\n## Sentrozom Kusurlarının Patolojisi\nSentrozom sayısının veya sentriyol kopya kontrolünün dengesinin bozulması, hücre döngüsünün işleyişinde telafisi imkansız hatalara yol açarak çeşitli patolojik durumları tetikler. Bu süreçlerin başında, bir hücrede ikiden fazla sentrozomun bulunması durumunu ifade eden **sentrozom amplifikasyonu** gelir. Bu aşırı çoğalma, mitoz evresinde **çok kutuplu iğ ipliği** (**multipolar spindle**) oluşumuna ve kromozomların hücrelere hatalı dağılmasına neden olur. [37]\n\nKromozomların eşit ve düzgün ayrılamaması sonucu ortaya çıkan anormal kromozom sayısı durumu yani **anöploidi**, kanser hücrelerinin en temel belirteçlerinden biridir ve kromozomal kararsızlığı doğrudan körükler. Anormal kromozom sayısına sahip bu hücreler yüksek mutasyon oranları sergileyerek tümörün ilerlemesini ve metastaz yapmasını hızlandırır. Oluşan bu genomik kararsızlık, kanser hücrelerinin tümör mikroçevresinde hayatta kalma avantajı sağlamasına yarayan ek mutasyonlar edinmesine zemin hazırlar. [38]\n\nSentrozom amplifikasyonu, hücrelerin kontrolsüz bir şekilde çoğalmasını sağlayarak tümör gelişimine doğrudan katkıda bulunur. Sadece sentrozomun aşırı çoğalması değil, ters yönde işleyen yetersiz sentriyol kopyalanması da kutuplu iğ ipliği oluşumunu engeller. Bu durum, **tek kutuplu iğ ipliği** (**monopolar spindle**) toplanmasına, anormal hücre bölünmesine ve yine anöploidi tablosuna yol açar. [39]\n\nHücre bölünmesindeki bu yapısal hatalar, moleküler düzeyde belirli kontrol noktalarının ve genlerin düzgün çalışmamasına dayanır. Örneğin **p53** proteini, stres yanıtları bağlamında poli-like kinaz 4 ekspresyonunu aşağı regüle ederek sentrozom amplifikasyonunu engeller. p53 geninin kaybı veya mutasyonu ise hücre proliferasyonunun kontrolsüz kalmasına ve sentrozom hiperamplifikasyonuna neden olur; ayrıca p53, sentriyol çoğalma kusurlarının varlığında hücre büyümesini durdurarak genom kararsızlığını önler. [40]\n\nKanser patolojisinin yanı sıra, sentriyol kopyalanmasındaki sapmalar gelişimsel bozukluklarla da yakından ilişkilidir. Özellikle STIL ve CPAP gibi sentriyol üretiminde görev alan genlerdeki mutasyonlar, normal sentriyol oluşumunu ve işlevini bozarak primer mikrosefaliye yol açar. **Mikrosefali**, beyin boyutunun belirgin şekilde küçük olması ve buna eşlik eden bilişsel yetersizlikler ile karakterize bir gelişimsel bozukluktur. [41]\n\nBu genetik bozukluklar, nöronal progenitör hücre bölünmesinde kusurlar yaratarak beyin gelişimini ve nörogenez sürecini sekteye uğratır. Nöral progenitör hücre sayısındaki azalma doğrudan beyin hacminin küçülmesine sebep olur. Tam işlevsel anne sentriyoller ayrıca primer sil oluşumunda kritik rol oynadığı için, bu mekanizmalardaki aksamalar **siliyopatiler** adı verilen ve sil işlev bozukluğundan kaynaklanan sendromları tetikler. [42]\n\nSiliyopatiler; gelişimsel gecikmeler ve organ malformasyonları dahil olmak üzere çok geniş bir yelpazede klinik sağlık sorununa neden olur. Örneğin, sentriyol uzunluğunu ve sil gelişimini düzenleyen OFD1 genindeki mutasyonlar otizm spektrum bozuklukları ile ilişkilendirilmiştir. Tüm bu patolojik tablo, sentrozom ve sentriyol döngüsünün kusursuz işlemesinin organizma sağlığı ve hücresel homeostazi için ne denli hayati olduğunu gösterir. [43]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "In animal cells, the centrosome is often referred to as the major microtubule organising centre (MTOC) and comprises a pair of centrioles surrounded by an amorphous matrix of proteins known as the pericentriolar material…"
+   },
+   {
+    "n": 2,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "It is important to understand that these structures work together to organise the spatial arrangement of microtubules during interphase, as well as directing the formation of the bipolar mitotic spindle during cell divis…"
+   },
+   {
+    "n": 3,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "It nucleates and anchors microtubules, thereby ensuring that the cell maintains a polarised microtubule array essential for processes such as intracellular transport and cell migration [12]."
+   },
+   {
+    "n": 4,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "Centrioles and centrosomes are subject to stringent regulation due to their pivotal role in preserving cellular homeostasis."
+   },
+   {
+    "n": 5,
+    "ad": "Vikipedi (Türkçe): Sentriyol",
+    "u": "https://tr.wikipedia.org/wiki/Sentriyol",
+    "tur": "Kullanıldı",
+    "alinti": "Sentriyol, varil biçimindeki hücre organelleridir."
+   },
+   {
+    "n": 6,
+    "ad": "Mechanisms underlying centriole stability.",
+    "u": "https://europepmc.org/article/PMC/PMC12704290",
+    "tur": "Kullanıldı",
+    "alinti": "At ∼250 nm in width and ∼500 nm in length, these conserved gigadalton-sized organelles are larger than nuclear pores (120 nm in diameter) (1, 2) or ribosomes (∼25 nm in each direction) (3)."
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Sentriyol",
+    "u": "https://tr.wikipedia.org/wiki/Sentriyol",
+    "tur": "Kullanıldı",
+    "alinti": "Hayvan hücrelerinde bir çifti sentrozomun merkezinde bulunur."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Centriole",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Centrioles",
+    "tur": "Kullanıldı",
+    "alinti": "Centrioles contain delta-tubulin, a protein which is part of the structure of tubulin."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Sentriyol",
+    "u": "https://tr.wikipedia.org/wiki/Sentriyol",
+    "tur": "Kullanıldı",
+    "alinti": "Bunlar değiştirilmemiş tubulinden daha kararlı yapılar meydana getirmek için oluşturulmuşlardır."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Centriole",
+    "u": "https://en.wikipedia.org/wiki/Centriole",
+    "tur": "Kullanıldı",
+    "alinti": "Additional proteins include centrin, cenexin and tektin."
+   },
+   {
+    "n": 11,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "Centrioles are barrel-shaped organelles composed of microtubule singlets, doublets or triplets arranged in characteristic nine-fold radial symmetry."
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Sentriyol",
+    "u": "https://tr.wikipedia.org/wiki/Sentriyol",
+    "tur": "Kullanıldı",
+    "alinti": "Her sentriyol enine kesitte dairesel olarak dizilmiş 9 fibrilden oluşur."
+   },
+   {
+    "n": 13,
+    "ad": "Mechanisms underlying centriole stability.",
+    "u": "https://europepmc.org/article/PMC/PMC12704290",
+    "tur": "Kullanıldı",
+    "alinti": "At the proximal end of centrioles, A-C linkers connect the A-tubule of one triplet to the C-tubule of the adjacent triplet (Fig. 1)."
+   },
+   {
+    "n": 14,
+    "ad": "Mechanisms underlying centriole stability.",
+    "u": "https://europepmc.org/article/PMC/PMC12704290",
+    "tur": "Yorumlandı",
+    "alinti": "These include the cartwheel at the proximal end of the centriole, primarily formed by the protein SASS6, which self-assembles into a hub and spokes that imparts ninefold symmetry and the stereotypical ∼250 nm width upon …"
+   },
+   {
+    "n": 15,
+    "ad": "Mechanisms underlying centriole stability.",
+    "u": "https://europepmc.org/article/PMC/PMC12704290",
+    "tur": "Yorumlandı",
+    "alinti": "The cartwheel is attached to the microtubule walls through the pinhead, whose composition is unknown."
+   },
+   {
+    "n": 16,
+    "ad": "Mechanisms underlying centriole stability.",
+    "u": "https://europepmc.org/article/PMC/PMC12704290",
+    "tur": "Yorumlandı",
+    "alinti": "As the younger centriole matures in the subsequent cell cycle, it acquires appendages at its distal end (36, 37): the distal appendages that attach to membranes for ciliogenesis and the subdistal appendages that anchor m…"
+   },
+   {
+    "n": 17,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Yorumlandı",
+    "alinti": "In most animal cells, centrioles occur in pairs associated by a structure called a linker."
+   },
+   {
+    "n": 18,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Yorumlandı",
+    "alinti": "As a general rule, the mother centriole is older and more structurally mature than the daughter centriole."
+   },
+   {
+    "n": 19,
+    "ad": "Mechanisms underlying centriole stability.",
+    "u": "https://europepmc.org/article/PMC/PMC12704290",
+    "tur": "Yorumlandı",
+    "alinti": "Two centrioles, along with the pericentriolar material (PCM), a protein matrix that concentrates proteins and nucleates microtubules, form a centrosome."
+   },
+   {
+    "n": 20,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "It is important to understand that these structures work together to organise the spatial arrangement of microtubules during interphase, as well as directing the formation of the bipolar mitotic spindle during cell divis…"
+   },
+   {
+    "n": 21,
+    "ad": "Mechanisms underlying centriole stability.",
+    "u": "https://europepmc.org/article/PMC/PMC12704290",
+    "tur": "Kullanıldı",
+    "alinti": "Surrounding the centrosome, membrane-less organelles known as centriolar satellites concentrate proteins and RNAs to regulate centrosomes and cilia."
+   },
+   {
+    "n": 22,
+    "ad": "Mechanisms underlying centriole stability.",
+    "u": "https://europepmc.org/article/PMC/PMC12704290",
+    "tur": "Kullanıldı",
+    "alinti": "In G1 phase, cells have two centrioles."
+   },
+   {
+    "n": 23,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "PLK4 is widely recognised as the master regulator of centriole duplication."
+   },
+   {
+    "n": 24,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "Following initiation, the procentriole elongates by incorporating tubulin subunits into the growing microtubule triplets, driven by proteins that regulate tubulin polymerization:"
+   },
+   {
+    "n": 25,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "Once centriole duplication has been initiated, there are mechanisms in place to prevent reduplication until the next cell cycle begins."
+   },
+   {
+    "n": 26,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "When the cell enters mitosis, the two duplicated centrosomes (each containing a mother centriole and a daughter centriole) move away from each other and travel towards opposite poles of the cell via a microtubule- and ac…"
+   },
+   {
+    "n": 27,
+    "ad": "Wikipedia: Centriole",
+    "u": "https://en.wikipedia.org/wiki/Centriole",
+    "tur": "Yorumlandı",
+    "alinti": "At mitotic exit, the mother and daughter centrioles disengage during a process dependent on the separase enzyme."
+   },
+   {
+    "n": 28,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Yorumlandı",
+    "alinti": "The presence of TWO centrosomes in a mitotic cell is essential for the formation of a BIPOLAR spindle (TWO centrosomes for TWO poles)."
+   },
+   {
+    "n": 29,
+    "ad": "Mechanisms underlying centriole stability.",
+    "u": "https://europepmc.org/article/PMC/PMC12704290",
+    "tur": "Kullanıldı",
+    "alinti": "When cells enter G0 phase, the maturation of the older of the two centrioles into a basal body allows the generation of a cilium through a complex process that involves membrane attachment to the distal appendages, loss …"
+   },
+   {
+    "n": 30,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "Impaired ciliogenesis due to defects in centriole duplication can affect pathways such as Hedgehog and Wnt signalling, leading to a wide range of developmental and physiological abnormalities [161,162]."
+   },
+   {
+    "n": 31,
+    "ad": "Wikipedia: Centriole",
+    "u": "https://en.wikipedia.org/wiki/Centriole",
+    "tur": "Kullanıldı",
+    "alinti": "Proper orientation of cilia via centriole positioning toward the posterior of embryonic node cells is critical for establishing left-right asymmetry, during mammalian development."
+   },
+   {
+    "n": 32,
+    "ad": "Wikipedia: Centriole",
+    "u": "https://en.wikipedia.org/wiki/Centriole",
+    "tur": "Kullanıldı",
+    "alinti": "In many organisms, the sperm contributes one or more centriole-like structures to the zygote that participate in the formation of the centrosome during early embryonic development."
+   },
+   {
+    "n": 33,
+    "ad": "Wikipedia: Centriole",
+    "u": "https://en.wikipedia.org/wiki/Centriole",
+    "tur": "Kullanıldı",
+    "alinti": "The centrosome formed from these sperm-derived centrioles organizes the microtubule network required for pronuclear migration and mitotic spindle assembly during early embryonic divisions."
+   },
+   {
+    "n": 34,
+    "ad": "Wikipedia: Centriole",
+    "u": "https://en.wikipedia.org/wiki/Centriole",
+    "tur": "Kullanıldı",
+    "alinti": "LECA, the last common ancestor of all eukaryotes was a ciliated cell with centrioles."
+   },
+   {
+    "n": 35,
+    "ad": "Wikipedia: Centriole",
+    "u": "https://en.wikipedia.org/wiki/Centriole",
+    "tur": "Kullanıldı",
+    "alinti": "Centrioles are found in most eukaryotic cells, but are not present in conifers (Pinophyta), flowering plants (angiosperms) and most fungi, and are only present in the male gametes of charophytes, bryophytes, seedless vas…"
+   },
+   {
+    "n": 36,
+    "ad": "Wikipedia: Centriole",
+    "u": "https://en.wikipedia.org/wiki/Centriole",
+    "tur": "Kullanıldı",
+    "alinti": "It is unclear if the last common ancestor had one or two cilia. Important genes such as those coding for centrins, required for centriole growth, are only found in eukaryotes, and not in bacteria or archaea."
+   },
+   {
+    "n": 37,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "Centrosome amplification can lead to severe cellular consequences, including the formation of multipolar spindles and chromosome mis-segregation."
+   },
+   {
+    "n": 38,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "This aneuploidy, which results from centrosome amplification, is a hallmark of cancer cells and contributes to chromosomal instability."
+   },
+   {
+    "n": 39,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "Conversely, insufficient centriole duplication can hinder the formation of a bipolar spindle, resulting in monopolar spindle assembly, abnormal cell division and aneuploidy."
+   },
+   {
+    "n": 40,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "In the context of stress responses, p53 has been reported to downregulate PKL4 expression, thereby preventing centrosome amplification [117]."
+   },
+   {
+    "n": 41,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "Mutations in genes involved in centriole duplication, such as STIL and CPAP, are directly linked to primary microcephaly."
+   },
+   {
+    "n": 42,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "Fully functional centrioles (also known as ‘mother centrioles’) play a crucial role in ciliogenesis, particularly in the formation of primary cilia."
+   },
+   {
+    "n": 43,
+    "ad": "Centriole Duplication at the Crossroads of Cell Cycle Control and Oncogenesis.",
+    "u": "https://europepmc.org/article/PMC/PMC12294002",
+    "tur": "Kullanıldı",
+    "alinti": "The OFD1 gene codes for a protein that plays a crucial role in regulating centriole length and cilium formation."
+   }
+  ],
+  "kaynak": [
+   "https://europepmc.org/article/PMC/PMC12294002",
+   "https://tr.wikipedia.org/wiki/Sentriyol",
+   "https://europepmc.org/article/PMC/PMC12704290",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Centrioles",
+   "https://en.wikipedia.org/wiki/Centriole"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
