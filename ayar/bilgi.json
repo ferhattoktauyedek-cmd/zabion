@@ -13114,5 +13114,246 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerSiyanobakteri": {
+  "baslik": "Siyanobakteri",
+  "baglanti": [
+   "g3",
+   "Canlılar AtlasıCanlılık ve sınıflandırma",
+   "Canlılar AtlasıCanlılığın özellikleri",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Canlılar AtlasıÜç üst âlem",
+   "Canlılar AtlasıFilogenetik ağaç",
+   "Canlılar AtlasıCanlı karşılaştırma",
+   "by",
+   "OrganellerRibozom",
+   "OrganellerHücre zarı",
+   "OrganellerHücre duvarı",
+   "OrganellerSitoplazma",
+   "OrganellerPlazmit",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerProkaryot hücreler",
+   "Hücreler ve virüslerBakteriler",
+   "MekanizmaElektron taşıma zinciri",
+   "MekanizmaFotosentez",
+   "MekanizmaIşığa bağımlı tepkimeler",
+   "MekanizmaCalvin döngüsü",
+   "EvrimYaşamın kökeni",
+   "Evrimİlk hücreler",
+   "EvrimEndosimbiyoz",
+   "Filogeni",
+   "FilogeniFilogenetik ağaç",
+   "FilogeniOrtak atalar",
+   "FilogeniMonofiletik grup",
+   "FilogeniYaşam ağacı",
+   "FilogeniBakteriler üst âlemi",
+   "EkolojiEkolojik organizasyon",
+   "EkolojiEkosistem",
+   "EkolojiBiyotik etmenler",
+   "EkolojiAbiyotik etmenler",
+   "EkolojiSucul ekosistemler",
+   "EkolojiBiyosfer",
+   "EkolojiSimbiyoz",
+   "EkolojiMutualizm",
+   "EkolojiBesin zincirleri",
+   "EkolojiBesin ağları",
+   "EkolojiÜreticiler",
+   "EkolojiTrofik düzeyler",
+   "EkolojiMadde döngüleri",
+   "EkolojiKarbon döngüsü",
+   "EkolojiAzot döngüsü",
+   "EkolojiBiyoçeşitlilik"
+  ],
+  "metin": "## Siyanobakterilerin Genel Tanımı ve Büyük Resim\nSiyanobakteriler, **oksijenik fotosentez** (su moleküllerinin ışık yardımıyla parçalanarak elektron ve proton sağlanması ve yan ürün olarak gaz halindeki moleküler oksijenin serbest bırakılması) gerçekleştirme kapasitesine sahip, **prokaryotik** (çekirdeksiz ve zarla çevrili organelleri bulunmayan hücresel yapı) organizmalar grubudur. Taksonomik olarak Cyanobacteriota filumuna ait olan bu ototrofik (kendi organik besinini inorganik maddelerden üretebilen) canlılar, aynı zamanda **gram-negatif bakteri** (hücre duvarında ince bir peptidoglikan tabakası ve dış zar bulunduran yapısal sınıf) dalı içerisinde yer alırlar. Evrimsel kökenleri Arkeen (Archean) eonunun ortalarına kadar uzanan bu mikroorganizmalar, Dünya üzerinde yaşamış en kalabalık taksonlardan biri olma özelliği taşır ve günümüzdeki tüm ökaryotik fotosentetik organizmaların temelini oluşturur. [1]\n\n\nDünya jeolojik ve atmosferik tarihi incelendiğinde, siyanobakterilerin biyosferin dönüşümündeki rolü belirleyici olmuştur. Bu canlılar, Dünya tarihindeki ilk oksijen üreten organizmalar olarak, gezegenin başlangıçta anoksik (serbest oksijenden yoksun), zayıf indirgeyici özellik gösteren ilkel atmosferini oksitleyici bir ortama dönüştürmüşlerdir. Milyarlarca yıl boyunca kesintisiz oksijen salınımı yapmaları, **Büyük Oksidasyon Olayı (GOE)** (atmosferdeki serbest oksijen seviyelerinin jeolojik tarihte ilk kez kalıcı olarak yükseldiği evresel dönüm noktası) sürecini tetiklemiştir. Bu süreç, önceden yüzey indirgeyicileri tarafından hızla uzaklaştırılan serbest gaz halindeki oksijenin birikmesine yol açmış ve jeolojik kayıtlarda \"Dünya'nın paslanması\" olarak bilinen Proterozoik dönemin başındaki tabakalaşmaları meydana getirmiştir. [2]\n\n\nBu devasa atmosferik değişim, siyanobakterilerin evrimsel başarısını ve diğer canlı gruplarının kaderini doğrudan şekillendirmiştir. Atmosferde biriken serbest oksijen, o dönemde var olan anaerobik (oksijensiz solunum yapan) organizmaların çoğunun yok olmasına veya derin habitatlara çekilmesine neden olurken, erken dönem tek hücreli organizmaların bu yeni oksijenli ortamlara uyum sağlamasına öncülük etmiştir. Bu uyum yeteneği, anaerobik ve aerobik hücreler arasında **endosimbiyoz** (bir organizmanın diğerini hücre içinde barındırarak ortak yaşam kurması) ilişkilerinin kurulmasını tetiklemiştir. Sonuç olarak, bu evrimsel ortaklıklar ökaryotik hücrelerin ve bitkiler ile alglerdeki fotosentetik organellerin (plastitlerin) ortaya çıkışını sağlamıştır. [3]\n\n## Hücre Zar ve Çeper Mimarisi\nSiyanobakteriler, morfolojik ve fizyolojik bütünlüklerini korumak ve dış çevrenin mekanik streslerine direnmek üzere özelleşmiş çok katmanlı bir zar ve çeper mimarisine sahiptir [62]. Bu mimarinin en dış sınırında, hücrelerin yüzeye tutunmasını, kümelenmesini ve süspansiyon halinde kalmasını sağlayan, hücre dışı polisakkaritlerden oluşan bir **ekstraselüler polisakkarit (EPS)** matrisi yer alır [16, 62]. EPS katmanı, nanoteknolojik materyallerin veya çevresel etkenlerin hücre içine geçişinde ilk fiziksel engeli oluşturur [62].\n\nEPS tabakasının hemen altında, hücreye şekil veren ve mekanik dayanıklılık kazandıran çapraz bağlı **peptidoglikan katman** bulunur [62]. Peptidoglikan katman, gram-negatif karakterli diğer bakterilerde olduğu gibi, hücre içi basıncı dengeleyen sert bir iskelet görevi üstlenir [10, 62]. Bu katmanın geçirgenliği, belirli nano-boyutlu partiküllerin veya moleküllerin hücre zarına ulaşmasını doğrudan sınırlandıran bir filtre işlevi görür [62].\n\nPeptidoglikan ağın dışında, lipid yapılı ve seçici geçirgen özellik gösteren bir **dış zar** yer alır [62]. Dış zar yapısı, hücrenin iç ortamını dış koşullardan izole ederken, polar olmayan moleküllerin kontrolsüz geçişini engeller. Dış zarda bulunan ve su ile küçük hidrofilik moleküllerin pasif geçişine izin veren **porinler**, hücre ile dış çevre arasındaki madde alışverişini düzenleyen su kanalları olarak görev yapar [62].\n\nBazı türlerde dış zarın işlevsel bütünlüğünü ve yüzey özelliklerini belirleyen **S-tabakası**, proteinli alt birimlerden oluşan kristal yapıdaki en dış protein örtüsüdür [72]. S-tabakası, hücrenin dış yüzey yükünü ve çevresel adezyon yeteneğini doğrudan şekillendirir [72]. Bu katmanın genetik olarak uzaklaştırılması, dış yüzeyin geçirgenliğini artırarak biyofotovoltaik uygulamalarda dış kaynaklı iletken moleküllerin veya peptitlerin hücre yüzeyine entegrasyonuna olanak tanır [72].\n\nHücre zar sisteminin en iç kısmında, metabolik reaksiyonların gerçekleştiği sitoplazmik zar yer alır; ancak siyanobakterileri diğer prokaryotlardan ayıran temel özellik, bu zardan bağımsız olarak gelişen **tilakoid** adı verilen iç katlanmış zar sistemleridir [11, 14]. Tilakoidler, plazma zarından ayrı olarak sitoplazma içerisinde özelleşmiş yassı kesecikler veya katlantılar şeklinde organize olur [14]. Bu iç zar sistemi, fotosentetik pigmentleri, elektron taşıma zinciri proteinlerini ve foton yakalama komplekslerini barındırarak oksijenli fotosentezin ana merkezini oluşturur [11, 14]. Tilakoid zarların yassı ve katlanmış mimarisi, birim alanda ışık yakalama kapasitesini maksimize eden geniş bir membran yüzey alanı sağlar [11, 14].\n\n## Işık Hasadı ve Fikosilozom Kompleksleri\nFotosentezin ilk adımı, güneş enerjisini kimyasal enerjiye dönüştürmek için fotonların yakalanmasıdır; bu süreç, fotonları yakalayan yapıların reaksiyon merkezlerine enerji aktarmasıyla başlar. Işık doğası gereği seyrektir ve klorofil molekülleri tek başına yeterli fotonu yakalayamaz, bu yüzden hücreler **ışık hasadı kompleksi** adı verilen pigment-protein düzeneklerini evrimleştirmiştir. Bu kompleksler, reaksiyon merkezlerinin etkin absorpsiyon kesitini genişleterek derin okyanuslar gibi zayıf ışık koşullarında bile hayati enerjinin toplanmasını sağlar. Siyanobakterilerde bu görevi **fikobilisom** (PBS) adı verilen dev su-çözünür supramoleküler yapılar üstlenir. [4]\n\n\nFikobilisomlar, tilakoid zarın stromal yüzeyine bağlı olarak çalışan modüler anten sistemleridir ve mavi-yeşil rengi veren **fikobiliprotein** moleküllerini barındırır. Bu protein yapıları klorofillerin zayıf soğurduğu spektral aralıklardaki dalga boylarını yakalayarak fotosist II ve fotosist I komplekslerine aktarır. Fikobiliproteinlerin yapısındaki çeşitlilik, hücrelere mavi-yeşil renkten kırmızı-kahverengiye kadar farklı tonlar kazandırır. Bu durum, su kolonundaki ışık kalitesine uyum sağlamak için hayati bir avantaj oluşturur. [5]\n\n\nFikobilisomların mimarisi, merkezde yer alan ve kararlı bir çatı oluşturan **allofikosiyanin** (APC) çekirdeği ile bu çekirdeğe dışarıdan radyasyon gibi yayılan çevre çubuklarından meydana gelir. Bu çubuk yapılar, bilin liyaz enzimleri ve modüler **bağlayıcı protein** (linker proteini) bileşenleri tarafından kararlaştırılır, stabilize edilir ve enerji iletim yönlülüğü kazanır. Çubukların bileşimindeki pigment çeşitliliği, organizmanın spektral aralığını genişleterek farklı derinliklerdeki ışık filtrelemesine uyum sağlamasını tetikler. Çekirdek ve çubuk düzenlemesi, enerjinin reaksiyon merkezlerine kayıpsız bir şekilde aktarılmasını sağlayan hiyerarşik bir akış yolu kurar. [6]\n\n\nIşık enerjisinin yakalanması ve yönetilmesi yüksek düzeyde risk barındırır; anlık ışık dalgalanmaları fotosentetik makinelerde aşırı uyarılmaya yol açarak fotohaside neden olur ve hücre ölümünü tetikleyen reaktif oksijen türlerinin (ROS) oluşumunu hızlandırır. Bu tehlikeyi bertaraf etmek için siyanobakteriler, **fotokoruma** mekanizmalarını devreye sokarak fazla enerjiyi güvenli bir şekilde dağıtır. Fikobilisom mimarisi, anten düzeyinde ışık hasadını hızla kapatma yeteneği sayesinde aşırı enerjinin zararlı etkilerini en aza indiren dinamik bir yol sunar. Ayrıca, değişen çevre koşullarında hücreler **tamamlayıcı kromatik adaptasyon** süreciyle fikobilisom bileşimini değiştirir; yeşil ışık altında fiziko-kimyasal olarak yeşil ışığı emen fikoeritrin biriktirirken, kırmızı ışıkta kırmızı emen fikosiyanin üretir. [7]\n\n## Fotosentetik Elektron Taşıma Zinciri ve Su Oksidasyonu\nSiyanobakterilerde fotosentetik süreç, su moleküllerinin foton enerjisiyle parçalanarak elektron salınımını sağlaması ve bu elektronların iki ayrı fotosistemin birleşik faaliyetiyle taşınması temeline dayanır. Bu doğrultuda su oksidasyonu ve elektron taşınımı, **Z-şeması** adı verilen ve iki farklı fotosistemin seri olarak bağlandığı enerji akış modeliyle gerçekleştirilir. Bu sistemde elektronlar su molekülünden başlar ve nihai olarak karbon dioksiti indirgemek veya alternatif metabolik yolları beslemek üzere hareket eder. Su molekülünün elektron donörü olarak kullanılması son derece yüksek bir enerji maliyeti doğurduğu için, siyanobakteriler tek fotosistem kullanan diğer bazı bakteriyel gruplardan farklı olarak iki fotosistemi aynı anda devreye sokar. [8]\n\n\nOksijenik fotosentezin ilk adımı, **fotosistem II (PSII)** kompleksinin ışık enerjisini soğurması ve **P680** reaksiyon merkezini uyararak birincil yük ayrımını gerçekleştirmesiyle başlar. Uyarılmış haldeki P680, bir elektronunu kaybederek güçlü bir oksidant haline gelir ve bu açık pozisyonu doldurmak için **oksijen çıkaran kompleks (OEC)** devreye girer. OEC, suyu katalitik olarak parçalayarak moleküler oksijen, protonlar ve elektronlar üretir; bu süreç suyun fotolizi olarak adlandırılır. Açığa çıkan bu elektronlar, PSII içerisindeki birincil kinon alıcısı olan **QA** molekülüne, buradan da ikincil hareketli kinon bağlama bölgesinde yer alan **QB** molekülüne aktarılır. Bu basamakta **plastoquinon havuzu**, iki elektron ve iki proton alarak plastokinolden plastokinona dönüşüm sürecini başlatır ve elektronları bir sonraki taşıyıcıya ulaştırır. [9]\n\n\nPlastokinon havuzundan hareket eden elektronlar, **sitokrom b6f** kompleksine ulaşarak burada bir indirgenme-yükseltgenme değişimine uğrar. Bu kompleks, elektronları çözünür bir bakır protein olan plastosiyanine veya doğrudan intersystem taşıyıcılarına aktarırken, aynı zamanda stromadan lümene proton pompalanmasını sağlayarak hücre zarları arasında bir proton motifi oluşturur. Bu aşamadan geçen elektronlar daha sonra **fotosistem I (PSI)** kompleksine yönlendirilir ve burada ikinci bir foton yardımıyla **P700** reaksiyon merkezi tarafından yeniden yüksek enerji seviyesine uyarılır. PSI tarafından fırlatılan yüksek enerjili elektronlar, stromada yer alan demir-kükürt küme yapılarından geçerek çözünür bir taşıyıcı olan **ferredoksin** molekülüne teslim edilir. [10]\n\n\nFerredoksin molekülüne ulaşan elektronlar, siyanobakteriyel hücrelerin metabolik gereksinimlerine göre farklı yönlere dağılabilen bir kavşak oluşturur. Bu elektronların büyük bir kısmı ferredoksin-NADP+ redüktaz enzimi aracılığıyla **NADP+** molekülünü NADPH'a dönüştürmekte kullanılırken, bir kısmı da Calvin döngüsüne veya alternatif indirgeme yollarına aktarılır. Siyanobakterilerde tilakoit membran hem solunum hem de fotosentez zincirlerinin ortak bileşenlerini barındırdığı için, bu elektron akış yolu hücresel enerji dengesini ve indirgeyici eşdeğerlerin dağılımını doğrudan denetler. [11]\n\n## Karbon Fiksasyonu ve Calvin-Benson-Bassham Döngüsü\nİnorganik karbonun organik bileşiklere dönüştürülmesi, fotosentetik organizmaların güneş enerjisini kimyasal bağ enerjisine sabitlediği temel biyokimyasal süreçtir. Siyanobakteriler, bu dönüşümü gerçekleştirmek için **Calvin-Benson-Bassham döngüsü (CBB döngüsü)** adı verilen dairesel bir enzim dizisini kullanır ve bu döngü doğrudan ışık reaksiyonlarında üretilen enerji taşıyıcılarına bağımlıdır. [12]\n\nDöngünün merkezinde, **ribuloz-1,5-bisfosfat karboksilaz/oksijenaz (RuBisCO)** adı verilen kritik bir **enzim** yer alır. RuBisCO, sitoplazmada serbest hâlde bulunmak yerine, **karboksizom** adı verilen özelleşmiş protein mikrokompartmanlarının içine hapsedilir. Bu mikrokompartmanlar, altıgen kabuk proteinlerinden oluşan kafes benzeri yapılardır ve karbondioksit ile bikarbonatı hücre içine taşıyan aktif taşıyıcılarla koordine bir şekilde çalışır. [13]\n\nKarboksizomların temel işlevi, RuBisCO enziminin etrafındaki yerel karbondioksit konsantrasyonunu yapay olarak artırarak bir **karbon konsantrasyon mekanizması** oluşturmaktır. Bu mekanizma, enzimin oksijenle tepkimeye girerek fotosentetik verimi düşüren **fotorespirasyon** yan reaksiyonunu bastırır ve inorganik karbonun verimli bir şekilde bağlanmasını sağlar. Eğer bu mikrokompartman sistemi aksarsa, RuBisCO oksijeni bağlar ve bitki ya da bakterinin enerji kaybına yol açan yıkımsal süreçler tetiklenir. [14]\n\nDöngünün ilk adımında, RuBisCO enzimi karbondioksit molekülünü beş karbonlu bir şeker olan ribuloz-1,5-bisfosfata bağlar ve bu karboksilasyon tepkimesi sonucunda kararsız altı karbonlu ara bileşik hızla iki molekül 3-fosfogliserata ayrılır. Bu basamak, inorganik gaz hâlindeki karbonun biyolojik olarak kullanılabilir ilk organik karboksilik aside dönüşümünü temsil eder ve bu süreç için gereken kimyasal enerji fotosentetik elektron taşıma zincirinde üretilen **ATP** ile **NADPH** moleküllerinden sağlanır. Bu indirgeyici eşdeğerlerin sisteme sürekli akışı sağlanamazsa, karbon fiksasyonu durur ve hücrenin karbon iskeleti sentezi sekteye uğrar. [15]\n\n## Azot Fiksasyonu ve Heterosist Farklılaşması\nAtmosferde bol miktarda bulunan ancak kararsız üçlü kovalent bağ yapısı nedeniyle çoğu canlı tarafından doğrudan kullanılamayan diazot gazının, hücreler tarafından biyolojik olarak erişilebilir amonyuma dönüştürülmesi sürecine **diazotrofi** adı verilir. Bu biyokimyasal dönüşüm, azot döngüsünün sürekliliği için kritik öneme sahiptir çünkü ekosistemlerdeki birincil üretkenliği kısıtlayan en temel besin elementlerinin başında azot gelir. Siyanobakteriler arasında bazı filamentli türler, birleştirilmiş azot kaynaklarının tükenmesi ve uygun çevresel koşulların oluşması durumunda, normal fotosentetik hücrelerinden farklılaşarak özel yapılar kazanır. [16]\n\n\nBu dönüşümün baş aktörü olan **nitrojenaz enzimi**, atmosferik diazotu amonyuma indirgeyen, molibden ve demir içeren oldukça karmaşık bir multienzim kompleksidir. Enzimin katalitik döngüsü, güçlü indirgeyici eşdeğerlere ve yüksek miktarda kimyasal enerjiye ihtiyaç duyar; bu nedenle süreç hücre için yüksek maliyetlidir. Ancak bu enzimi kodlayan genler ve kompleksin kendisi, moleküler oksijene karşı son derece hassastır. Oksijen molekülleri, nitrojenazın metal kofaktörlerine geri dönüşümsüz olarak bağlanarak yapısını bozar ve katalitik aktivitesini tamamen durdurur. [17]\n\n\nOksijen duyarlılığı sorununun aşılması için bazı siyanobakteri hatları fotosentez ile azot fiksasyonunu zamansal olarak ayırırken, filamentli formlar kalıtsal bir adaptasyonla **heterosist** adı verilen kalın duvarlı, özelleşmiş hücreler oluşturur. Vegetatif hücrelerin aksine bu yapılarda fotosistem II kompleksi devre dışı bırakılmıştır; böylece suyun fotolizi ile moleküler oksijen üretimi ortadan kaldırılır. Buna ek olarak heterosistler, hücre içi solunum hızını artırarak içeriye sızabilecek her türlü serbest oksijeni tüketir ve enzimin çalışması için gereken mikrooksisjik iç ortamı sürekli olarak muhafaza eder. [18]\n\n\nHeterosistlerde üretilen amonyum ve türevleri zehirli birikimi engellemek ve metabolik olarak kullanılabilmek için derhal organik moleküllere dönüştürülmelidir. Bu amaçla devreye giren **glutamin sentetaz yolu**, serbest amonyumun glutamik asit ile birleştirilerek glutamin amino asidine dönüştürülmesini katalize eder. Bu anahtar sentez basamağı, her bir molekül başına birerim ATP hidrolizi ve NADPH indirgeyici eşdeğeri tüketir. Eğer bu enerji akışı veya ara ürün transferi kesintiye uğrasa, fiksasyon ürünü hücrede birikir ve azot metabolizmasının tüm akış zinciri geri dönüşsüz olarak kilitlenir. [19]\n\n## Hücre Dışı Elektron Aktarımı (EET) ve Biyofotovoltaikler\nBütünsel bir organizma olarak işlev gören tüm **siyanobakteri** sistemleri, metabolik faaliyetleri neticesinde fotosentetik olarak ürettikleri elektronları hücre zarının dışına ihraç etme kapasitesine sahiptir. Bu elektron ihraç süreci, literatürde **hücre dışı elektron aktarımı** olarak adlandırılan ve biyosentetik enerji dönüşüm sistemlerinin temelini oluşturan fizyolojik bir yoldur. Geobacter sulfurreducens veya Shewanella oneidensis MR-1 gibi elektroaktif bakteriler ile Rhodopseudomonas palustris TIE-1 gibi mor bakteriler, elektron transferini kolaylaştırmak amacıyla iletken piluslar üretirken, siyanobakteriler oksijenik fotosentez yoluyla suyu elektron kaynağı olarak kullanabilen ve daha az tanımlanmış mekanizmalara sahip elektron aktarım yolları sergiler. [20]\n\nSiyanobakterilerin bu kapasitesi, ışık enerjisini elektrik enerjisine dönüştüren **biyofotovoltaik** sistemlerinin geliştirilmesinde kritik bir rol oynamaktadır. Bu düzeneklerde, hücreler içi **fotosentetik elektron taşıma zinciri** üzerinden elde edilen elektronları, endojen olarak salgılanan ve mikroplar tarafından indirgenip anot yüzeyinde yükseltgenen **redoks mediatörü** molekülleri aracılığıyla dış elektrotlara aktarır. Hücre dışı elektron aktarımı verimliliği, sisteme dışarıdan eklenen redoks değiştiricilerin varlığı ile artırılabilmektedir; ancak mekanizmanın tam olarak aydınlatılamamış olması araştırmalarda bilgi boşluklarına yol açmaktadır. [21]\n\nHücre dışı elektron aktarımını optimize etmek ve akım ekstraksiyonunu en üst düzeye çıkarmak amacıyla elektrot mühendisliği ve **suş mühendisliği** stratejileri sıklıkla birlikte uygulanmaktadır. Siyanobakteriyel hücrelerin dış zarında yer alan engeller ve yalıtkan hücre zarları, yük ekstraksiyonunu sınırlayan temel performans darboğazları arasında yer alır; çünkü bu yalıtım, hücre ile anot arasındaki yük transfer verimliliğini düşürür. Bu sorunu aşmak için model organizmalar olan Synechocystis sp. PCC 6803 ve Synechococcus elongatus PCC 7942 gibi suşlar, genetik modifikasyonlarla etkin elektron mediatörleri üretecek şekilde dönüştürülmekte veya dış zar proteinleri ile çoklu hem içeren sitokromlar heterolog olarak ifade edilmektedir.\n\n## Endosimbiyoz ve Plastitlerin Evrimi\nFotosentetik ökaryotik organizmaların kökeni, serbest yaşantı süren prokaryotik bir siyanobakterinin heterotrof bir protist konak tarafından **endosimbiyoz** (hücre içi ortak yaşam) süreciyle yutulması olayına dayanmaktadır. Bu evrimsel dönüşümün ilk adımı, siyanobakteriyel ataların konak hücre tarafından endositoz yoluyla içeri alınmasıyla başlamış ve zamanla sindirilmek yerine hücresel bir organele evrilmesiyle sonuçlanmıştır. Bu süreç sonucunda ortaya çıkan ve klorofil taşıyan bu özelleşmiş **plastid** yapıları, bitkilerde ve alglerde fotosentezin gerçekleşmesini sağlayan temel merkezler haline gelmiştir. [22]\n\n\nMorfolojik ve biyokimyasal düzeyde kloroplastlar ile siyanobakteriler arasındaki benzerlikler ilk kez 19. yüzyılda Andreas Franz Wilhelm Schimper tarafından rapor edilmiş, bu gözlem 1905 yılında Konstantin Mereschkowski'nin plastidlerin simbiyojenik kökenine dair teoriyi öne sürmesini tetiklemiştir. Uzun süre teorik düzeyde kalan bu **simbiyogenez** hipotezi, Lynn Margulis tarafından onlarca yıl sonra yeniden gündeme getirilmiş; ancak günümüzde filogenetik, genomik, biyokimyasal ve yapısal kanıtların birikmesiyle kesin bir kabul görmüştür. Özellikle *Paulinella chromatophora* adı verilen ayrı bir ökaryotik soy ile bir siyanobakteri arasında gerçekleşen daha yakın tarihli bağımsız bir primer endosimbiyoz olgusunun keşfi, bu köken hipotezine güçlü bir geçerlilik kazandırmıştır. [23]\n\n\nPrimer (birincil) endosimbiyotik olay neticesinde yeşil bitkiler, kırmızı algler ve glokofitler olmak üzere üç ana grubu içeren ve **Archaeplastida** adı verilen büyük monofiletik clade (ortak atadan gelen soy grubu) evrimleşmiştir. Bu primer olay haricinde, pek çok ökaryotik soy hattı sekonder (ikincil) veya tersiyer (üçüncül) endosimbiyotik olaylara maruz kalmış; bu durum, plastid taşıyan bir ökaryotun bir başka ökaryot tarafından matruşka benzeri bir biçimde yutulmasıyla sonuçlanmıştır. Örneğin, *Mesodinium rubrum* adlı silli organizma, içinde siyanobakteriyel kökenli kloroplast barındıran kırmızı algleri endosimbiyont olarak içeren kriptofitlerden **kleptoplasti** (yabancı plastid çalma/kullanma) yoluyla fotosentez yapabilmektedir. [24]\n\n\nEndosimbiyotik süreç boyunca, konak hücre ile yutulan siyanobakteri arasında yoğun bir genetik alışveriş ve **gen transferi** gerçekleşmiştir. Siyanobakteriyel atanın orijinal genomunda yer alan pek çok gen, konak hücrenin çekirdeğine nükleer transfere uğramış; bu durum, endosimbiyontun zamanla bağımsız bir organizma olma özelliğini yitirip kalıcı bir organele (kloroplast) dönüşmesini zorunlu kılmıştır. Nitekim kloroplastlar hâlâ konak hücrenin çekirdek DNA'sından bağımsız, dairesel yapıda kendine ait bir kromozoma, prokaryotik tipte ribozomlara ve fotosentetik reaksiyon merkezlerini kodlayan genlere sahiptir. **CoRR hipotezi**, kloroplastlarda bazı redoks proteinlerini kodlayan DNA'nın organel içinde kalmasının, redoks regülasyonunun sağlıklı yürütülebilmesi için zorunlu olduğunu öne sürmektedir. [25]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Kullanıldı",
+    "alinti": "Cyanobacteria ( sy-AN-oh-bak-TEER-ee-ə) are a group of autotrophic gram-negative bacteria of the phylum Cyanobacteriota that can obtain biological energy via oxygenic photosynthesis."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Kullanıldı",
+    "alinti": "By continuously producing and releasing oxygen over billions of years, cyanobacteria are thought to have converted the early Earth's anoxic, weakly reducing prebiotic atmosphere, into an oxidizing one with free gaseous o…"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Kullanıldı",
+    "alinti": "The subsequent adaptation of early single-celled organisms to survive in oxygenous environments likely led to endosymbiosis between anaerobes and aerobes, and hence the evolution of eukaryotes during the Paleoproterozoic…"
+   },
+   {
+    "n": 4,
+    "ad": "Phycobilisomes: modular light-harvesting systems of cyanobacteria and red algae.",
+    "u": "https://europepmc.org/article/PMC/PMC13436157",
+    "tur": "Kullanıldı",
+    "alinti": "The harvesting of photons is the first step in photosynthesis, the biological process that converts solar energy into chemical energy (Croce & van Amerongen, 2014)."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Yorumlandı",
+    "alinti": "Attached to the thylakoid membrane, phycobilisomes act as light-harvesting antennae for the photosystems."
+   },
+   {
+    "n": 6,
+    "ad": "Phycobilisomes: modular light-harvesting systems of cyanobacteria and red algae.",
+    "u": "https://europepmc.org/article/PMC/PMC13436157",
+    "tur": "Yorumlandı",
+    "alinti": "Comparative genomics and pigment biosynthesis pathways suggest that the earliest PBSs were compact hemidiscoidal assemblies composed primarily of APC cores with short PC rods, enabling early phototrophs to capture wavele…"
+   },
+   {
+    "n": 7,
+    "ad": "Phycobilisomes: modular light-harvesting systems of cyanobacteria and red algae.",
+    "u": "https://europepmc.org/article/PMC/PMC13436157",
+    "tur": "Yorumlandı",
+    "alinti": "Rapid fluctuations in light intensity, occurring on timescales of seconds, can lead to overexcitation of the photosynthetic machinery, causing photodamage and driving the formation of reactive oxygen species (ROS) that c…"
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Kullanıldı",
+    "alinti": "The water-oxidizing photosynthesis is accomplished by coupling the activity of photosystem (PS) II and I (Z-scheme)."
+   },
+   {
+    "n": 9,
+    "ad": "Toward standard testing methods in biophotovoltaics based on cyanobacteria.",
+    "u": "https://europepmc.org/article/PMC/PMC13781845",
+    "tur": "Kullanıldı",
+    "alinti": "P680 and P700, chlorophyll reaction centers from PSII and PSI, respectively, in their ground and excited (*) states; QA, primary tightly bound quinone; QB, secondary loosely bound quinone."
+   },
+   {
+    "n": 10,
+    "ad": "Effects of Photosynthesis Inhibitors on H&lt;sub&gt;2&lt;/sub&gt; Production in Microalgae and Cyanobacteria.",
+    "u": "https://europepmc.org/article/PMC/PMC13363978",
+    "tur": "Kullanıldı",
+    "alinti": "Its classical and primary target is the quinol oxidation site, Qo, of the cytochrome b6f complex, where it inhibits plastoquinol (PQH2) oxidation and thereby restricts electron transfer from the PQ/PQH2 pool to the Riesk…"
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Kullanıldı",
+    "alinti": "Cyanobacteria appear to separate these two processes with their plasma membrane containing only components of the respiratory chain, while the thylakoid membrane hosts an interlinked respiratory and photosynthetic electr…"
+   },
+   {
+    "n": 12,
+    "ad": "Cyanobacteria as a Photosynthetic Chassis for Metabolic Pathway Engineering with Heterologous Gene Expression",
+    "u": "https://europepmc.org/article/PMC/PMC13298321",
+    "tur": "Yorumlandı",
+    "alinti": "In contrast, cyanobacteria possess the unique ability to grow photo-autotrophically by utilising light as their primary energy source while assimilating CO2 through the Calvin–Benson–Bassham cycle [1,8]."
+   },
+   {
+    "n": 13,
+    "ad": "Cyanobacteria as a Photosynthetic Chassis for Metabolic Pathway Engineering with Heterologous Gene Expression",
+    "u": "https://europepmc.org/article/PMC/PMC13298321",
+    "tur": "Kullanıldı",
+    "alinti": "In cyanobacteria, the fixation of inorganic carbon is further supported by specialised protein microcompartments known as carboxysomes, which encapsulate key enzymes involved in carbon assimilation, most notably ribulose…"
+   },
+   {
+    "n": 14,
+    "ad": "Cyanobacteria as a Photosynthetic Chassis for Metabolic Pathway Engineering with Heterologous Gene Expression",
+    "u": "https://europepmc.org/article/PMC/PMC13298321",
+    "tur": "Kullanıldı",
+    "alinti": "Carboxysomes serve as part of the cyanobacterial carbon-concentrating mechanism, enhancing the efficiency of carbon fixation by increasing the local concentration of CO2 around RuBisCO and thereby reducing oxygenation re…"
+   },
+   {
+    "n": 15,
+    "ad": "Cyanobacteria as a Photosynthetic Chassis for Metabolic Pathway Engineering with Heterologous Gene Expression",
+    "u": "https://europepmc.org/article/PMC/PMC13298321",
+    "tur": "Kullanıldı",
+    "alinti": "These photosystems work in sequence to absorb light energy, drive photosynthetic electron transport [PET], and produce ATP and NADPH, which are then utilised for carbon fixation via the Calvin–Benson–Bassham cycle [37]."
+   },
+   {
+    "n": 16,
+    "ad": "Cyanobacteria in sustainable agriculture: from bioactive metabolites toward mechanistically validated biostimulants.",
+    "u": "https://europepmc.org/article/PMC/PMC13672469",
+    "tur": "Kullanıldı",
+    "alinti": "Under low combined-N availability, the oxygen-sensitive nitrogenase complex reduces atmospheric N₂ to ammonium (Mishra et al. 2019)."
+   },
+   {
+    "n": 17,
+    "ad": "Cyanobacteria in sustainable agriculture: from bioactive metabolites toward mechanistically validated biostimulants.",
+    "u": "https://europepmc.org/article/PMC/PMC13672469",
+    "tur": "Kullanıldı",
+    "alinti": "Cyanobacteria protect nitrogenase by temporally separating fixation from oxygenic photosynthesis or by compartmentalizing it within heterocysts, where photosystem II is suppressed, and respiratory O₂ consumption helps ma…"
+   },
+   {
+    "n": 18,
+    "ad": "Cyanobacteria in sustainable agriculture: from bioactive metabolites toward mechanistically validated biostimulants.",
+    "u": "https://europepmc.org/article/PMC/PMC13672469",
+    "tur": "Kullanıldı",
+    "alinti": "Cyanobacteria protect nitrogenase by temporally separating fixation from oxygenic photosynthesis or by compartmentalizing it within heterocysts, where photosystem II is suppressed, and respiratory O₂ consumption helps ma…"
+   },
+   {
+    "n": 19,
+    "ad": "Review of Marine Cyanobacteria and the Aspects Related to Their Roles: Chemical, Biological Properties, Nitrogen Fixation and Climate Change.",
+    "u": "https://europepmc.org/article/PMC/PMC10456358",
+    "tur": "Kullanıldı",
+    "alinti": "The following synthesis of glutamine and glutamate by a glutamine synthetase/glutamine oxoglutarate aminotransferase (GS/GOGAT) reaction also requires energy in the form of 1 ATP and 1 NADPH + H+."
+   },
+   {
+    "n": 20,
+    "ad": "Toward standard testing methods in biophotovoltaics based on cyanobacteria.",
+    "u": "https://europepmc.org/article/PMC/PMC13781845",
+    "tur": "Kullanıldı",
+    "alinti": "They include photosynthetic microbes such as algae, cyanobacteria, and purple bacteria capable of exporting photosynthetically produced electrons outside their cellular membrane."
+   },
+   {
+    "n": 21,
+    "ad": "Toward standard testing methods in biophotovoltaics based on cyanobacteria.",
+    "u": "https://europepmc.org/article/PMC/PMC13781845",
+    "tur": "Yorumlandı",
+    "alinti": "The EET is attributed to endogenously excreted redox mediators that are reduced by the microbes and oxidized at the anode."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Kullanıldı",
+    "alinti": "The endosymbiotic theory suggests that photosynthetic bacteria were acquired (by endocytosis) by early eukaryotic cells to form the first plant cells."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Kullanıldı",
+    "alinti": "The cyanobacterial origin of plastids is now supported by various pieces of phylogenetic, genomic, biochemical and structural evidence."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Yorumlandı",
+    "alinti": "In addition to this primary endosymbiosis, many eukaryotic lineages have been subject to secondary or even tertiary endosymbiotic events, that is the \"Matryoshka-like\" engulfment by a eukaryote of another plastid-bearing…"
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Cyanobacteria",
+    "u": "https://en.wikipedia.org/wiki/Cyanobacteria",
+    "tur": "Kullanıldı",
+    "alinti": "Like mitochondria, chloroplasts still possess their own DNA, separate from the nuclear DNA of their plant host cells and the genes in this chloroplast DNA resemble those in cyanobacteria."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Cyanobacteria",
+   "https://europepmc.org/article/PMC/PMC13436157",
+   "https://europepmc.org/article/PMC/PMC13781845",
+   "https://europepmc.org/article/PMC/PMC13363978",
+   "https://europepmc.org/article/PMC/PMC13298321",
+   "https://europepmc.org/article/PMC/PMC13672469",
+   "https://europepmc.org/article/PMC/PMC10456358"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
