@@ -8023,5 +8023,263 @@
   "surum": 3,
   "onay": true,
   "tarih": "2026-12-31"
+ },
+ "OrganellerGolgi aygıtı": {
+  "baslik": "Golgi aygıtı",
+  "baglanti": [
+   "Organeller",
+   "OrganellerGranüllü ER",
+   "OrganellerDüz ER",
+   "OrganellerLizozom",
+   "OrganellerHücre zarı",
+   "OrganellerVezikül",
+   "OrganellerKoful",
+   "n12",
+   "n18",
+   "n75",
+   "MekanizmaSitokinez",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaEkzositoz",
+   "MekanizmaProtein hedeflenmesi"
+  ],
+  "metin": "## Giriş ve Büyük Resim\nHücre içi **endomembran sistemi** (sitoplazmada yer alan ve zarla çevrili yapılardan oluşan ağ sistemi), karmaşık moleküllerin sentez, taşınma ve paketlenme süreçlerini koordine eden dinamik bir organizasyona sahiptir. Bu sistemin merkezinde yer alan **Golgi aygıtı** (aynı zamanda Golgi kompleksi veya Golgi cisimciği olarak da adlandırılır), ökaryotik hücrelerin çoğunda bulunan ve endoplazmik retikulumdan (ER) gelen ürünlerin toplandığı ve dağıtıldığı temel bir istasyondur. Bu organelin çözdüğü temel biyolojik sorun, hücre içinde üretilen ham protein ve lipitlerin rastgele birikmesini engellemek ve onları kimyasal olarak düzenleyerek doğru hücresel adreslerine hatasız bir şekilde ulaştırmaktır. [1]\n\nBu moleküler yönlendirme süreci, salgılama, lizozomal yıkım ve endositoz yollarının kesişim noktasında gerçekleşir. Golgi aygıtı, özellikle hücre dışına salgılanacak proteinlerin işlenmesinde hayati bir önem taşır; çünkü yapısında, proteinler organel boyunca ilerlerken onlara çeşitli şeker monomerleri bağlayan bir **glikolizasyon enzimleri** (karbonhidrat zincirlerini moleküllere ekleyen katalitik proteinler) seti barındırır. Bu enzimler sayesinde gerçekleştirilen protein glikolizasyonu, proteinlerin hücre içinde nereye seyahat etmesi gerektiğini belirleyen moleküler etiketleme görevini üstlenir. [2]\n\nProteinler ER'de sentezlendikten sonra zarla çevrili kesecikler olan veziküller içine paketlenir ve Golgi aygıtına gönderilir. Bu aşamada Golgi, hücrenin ana sıralama merkezi olarak tanınır; çünkü gelen kargoları modifiye eder ve protein dizisinde kodlanmış sinyallere bağlı olarak onları lizozomlara, salgı granüllerine veya plazma zarına yönlendirir. [3]\n\n## Keşif Tarihi\nGolgi aygıtı, büyük boyutları ve ayırt edici morfolojik özellikleri sayesinde hücre biyolojisinde ayrıntılı olarak gözlemlenen ilk **organel** (hücre içinde belirli işlevleri yerine getiren özelleşmiş alt yapı) gruplarından biridir. Bu yapı, 1897 yılında İtalyan tabip ve sinir bilzeci **Camillo Golgi** tarafından, merkezi sinir sistemi üzerinde yürüttüğü incelemeler sırasında keşfedilmiştir. Sınırları belirli hücre içi boyama yöntemlerini kullanan bu araştırmacı, sinir hücrelerinin sitoplazmasında birbirine bağlı zar keseciklerinden oluşan karmaşık bir ağ gözlemlemiştir.\n\nKeşfedilen bu ağsı yapı, ilk olarak **apparato reticolare interno** yani dahili ağsı aygıt olarak adlandırılmıştır; ancak kısa süre sonra bilime katkılarından ötürü keşfeden kişinin soyadıyla anılmaya başlanmıştır. O dönemde kullanılan gözlem tekniklerinin kusurlu veya yetersiz olduğu gerekçesiyle, bilim çevrelerinin bir kısmı bu keşfe şüpheyle yaklaşmıştır. Bu çevreler, gözlemlenen yapının gerçek bir hücresel bileşen olmadığını, aksine kullanılan mikroskobik inceleme tekniklerinin yarattığı bir **optik yanılsama** (gerçekte var olmayan ancak gözlem teknikleri yüzünden varmış gibi görünen görüntü) olduğunu savunmuştur.\n\nYirminci yüzyılda **modern mikroskopi** (görüntü çözünürlüğü ve netliği açısından gelişmiş optik ve elektron tabanlı gözlem sistemleri) teknolojilerinin hızla gelişmesi, bu tartışmaları kökten sonlandırmıştır. Gelişen yeni nesil mikroskoplar sayesinde söz konusu ağsı yapının gözlem tekniklerinden bağımsız, gerçek ve kalıcı bir hücresel bileşen olduğu kesin olarak doğrulanmıştır. Bu doğrulamanın ardından bilimsel literatürde organeli tanımlamak için Golgi-Holmgren aygıtı veya Golgi-Kopsch gibi çeşitli terimler kullanılsa da, zamanla bu isimler sadeleştirilerek günümüzdeki standart adlandırmalara ulaşılmıştır. [4] [5] [6] [7]\n\n## Subselüler Yerleşim ve Organizasyon\nGolgi aygıtının hücresel konumu ökaryotik organizmalar arasında belirgin farklılıklar gösterir. Memelilerde tipik olarak hücre çekirdeğinin hemen yakınında ve sentrozom bölgesinde tek bir **Golgi aygıtı** bulunur. Bu organeli oluşturan yassı keseler birbirine tübüler bağlantılar aracılığıyla bağlanır. [8]\n\n\nSöz konusu yerleşimin ve yassı keseler arasındaki tübüler bağlantıların sürekliliği **mikrotübül** adı verilen protein iplikçiklerine bağımlıdır. Deneysel olarak mikrotübüllerin depolimerize edilmesi (yapı taşlarına ayrılarak çözünmesi) durumunda, Golgi aygıtları birbirleriyle olan karşılıklı bağlantılarını kaybeder ve sitoplazma boyunca dağılmış bireysel kesecikler halini alır. [9]\n\n\nMemelilerden farklı olarak maya hücrelerinde, örneğin *Saccharomyces cerevisiae* türünde, birden fazla Golgi aygıtı sitoplazma genelinde dağınık olarak yer alır. Bitki hücrelerinde ise Golgi yassı keseleri sentrozomal bölgede yoğunlaşmaz ve birleşerek **Golgi kurdelesi** (sitoplazmada kesintisiz bir şerit oluşturan yapı) formunu oluşturmaz. [10]\n\n\nBitki hücrelerindeki bu özgül organizasyon mikrotübüllere değil, sitoplazmik **aktin kabloları** adı verilen protein filament ağlarına bağımlıdır. Bununla birlikte, farklı canlı gruplarındaki tüm Golgi yapılarının ortak özelliği, endoplazmik retikulum çıkış bölgelerine komşu konumlanmalarıdır. [11]\n\n## Zar Mimarisi ve Kompartmanlaşma\nGolgi aygıtının evrensel ve temel yapı taşı, **sisterna** adı verilen yassılaşmış zarla çevrili kesecik yapılarıdır. Çoğu ökaryotik hücrede, bu yassı kesecikler birbirine paralel ve hizalanmış bir şekilde üst üste yığılarak **Golgi yığını** (diktiyozom olarak da bilinir) formunu oluşturur. Tipik bir memeli hücresinde 40 ila 100 arasında değişen yığın bulunur ve her bir yığın genellikle dört ile sekiz arasında değişen sisterna barındırır. Bu yapısal organizasyon, hücrenin salgı yüküne bağlı olarak dinamik bir çeşitlilik sergiler; örneğin yoğun miktarda antikor salgılayan plazma B hücreleri gibi maddeleri çok miktarda sentezleyen hücrelerde Golgi kompleksleri daha büyük ve sayıca fazladır. [12]\n\nSisternaların bu şekilde istiflenmesi, organelin içindeki biyokimyasal süreçlerin ardışık ve seçici bir biçimde yürütülmesini sağlayan kompartmanlaşmayı olanaklı kılar. Bu düzenleme sayesinde, protein modifikasyonlarını katalize eden enzimler belirli bölgelerde toplanır; erken evre modifikasyonlarını gerçekleştiren enzimler giriş yüzeyindeki sisternalarda yer alırken, daha geç evre modifikasyonlarından sorumlu enzimler çıkış yüzeyindeki sisternalarda bulunur. Sisternaların etrafı, organelin yapısını destekleyen ve organel içi taşınmayı düzenleyen proteinleri içeren **Golgi matriksi** ile kuşatılmıştır. Hücrelerde bu yığınlar, yapısal bütünlüğü ve işlevsel sürekliliği sağlamak üzere birbirine yandaki bölgelerinden bağlanabilir. [13]\n\nHer bir Golgi yığını, kendine özgü morfolojiye ve biyokimyasal özelliklere sahip iki kutuplu bir eksen üzerinde organize olur; bu yapı endoplazmik retikulumdan kargo alımı yapan giriş yüzeyi ile son ürünlerin dağıtıldığı çıkış yüzeyini barındırır. Giriş yüzeyi olan **cis-Golgi** yüzü doğrudan endoplazmik retikulum yönüne bakar ve bu iki yapı arasında ara bir geçit görevi gören tübüloveziküler yapıdaki ER-Golgi ara kompartmanı aracılığıyla bir bağlantı kurulur. Kargo molekülleri bu giriş yüzeyinden ilerleyerek sırasıyla orta bölgedeki **medial-Golgi** katmanlarından geçer ve en nihayetinde çıkış yüzeyi olan trans bölgesine ulaşır. [14]\n\nSisternalar boyunca ilerleyen proteinler son durak olarak **trans-Golgi ağı** (TGN) adı verilen karmaşık yapıya varır ve bu ağ, trans yüzeyine en yakın sisternadan çıkan dallanan tübüller ile bunları çevreleyen tomurcuklanan keseciklerden oluşur. Trans-Golgi ağı, proteinlerin ve lipidlerin son sınıflandırmasının yapılarak lizozomlara, salgı keseciklerine veya hücre yüzeyine gönderilmek üzere farklı taşıyıcı kargo birimlerine paketlendiği ana merkezdir. Kargo tasnifinin kusursuz gerçekleşmesi için, özgül **tasnif reseptörleri** (kargo proteinlerinin amino asit motiflerini veya post-translasyonel modifikasyonlarını tanıyan moleküller) ve **kılıf proteinleri** bu ağ üzerinde görev alarak hedef molekülleri belirli taşıyıcı taşıyıcılara yönlendirir. [15]\n\n## ER ile İlişki ve Kargo Alımı\nProteinlerin sentezi, endoplazmik retikulum üzerinde yerleşik ribozomlar tarafından gerçekleştirilir veya proteinler sitozolde sentezlendikten sonra bu yapıya transloke edilir. Sentezlenen bu salgısal kargolar, pürüzlü endoplazmik retikulumdan çıkış bölgeleri aracılığıyla paketlenir ve Golgi aygıtının giriş yüzeyi olan **cis-Golgi** katarına doğru yola çıkar. ER ve cis-Golgi arasında, morfolojik olarak Golgi'ye benzeyen ancak kendine özgü bir moleküler bileşime sahip olan **endoplazmik retikulum-Golgi ara kompartmanı** (ERGIC) adı verilen tübüler veziküler bir yapı bulunur. [16]\n\nPürüzlü endoplazmik retikulumdan ayrılan bu veziküller, kargoları **COPII** kılıflı taşıyıcı taşıyıcılar içerisinde ERGIC üzerinden geçirerek Golgi aygıtının cis yüzeyine taşır. ER ve Golgi arasındaki bu sistemde bazı kargoların ayrıştırılması süreci henüz ER aşamasında başlasa da, kargoların çok büyük bir kısmı bu taşıyıcılarla cis-Golgi sisternasına ulaştırılır ve içerikleri lümene boşaltılır. [17]\n\n## Enzimatik İşleme ve Modifikasyonlar\nGolgi aygıtının farklı keseciklerinde bulunan enzim dağılımı, kargo proteinlerin giriş yüzeyinden çıkış yüzeyine doğru ilerlerken aşamalı olarak işlenmesini sağlar. Bu keseciklerdeki enzimatik tepkimeler, ER'nin lümeninde serbest halde bulunan enzimlerden farklı olarak, doğrudan zar yüzeylerine yakın bölgelerde ve bu zarlara tutunmuş **enzim** yapıları aracılığıyla gerçekleştirilir. Bu kompartmanlaşma düzeni, erken evre modifikasyonlarını katalize eden enzimlerin cis yüzeyindeki keseciklerde, geç evre modifikasyonlarını katalize eden enzimlerin ise trans yüzeyindeki keseciklerde toplanmasını mümkün kılar. [18]\n\n\nGolgi aygıtı içerisinde gerçekleşen işlemlerin temelini, proteinlerin translasyon sonrasında yapısal değişikliklere uğratılması süreci olan **post-translasyonel modifikasyon** oluşturur. Bu modifikasyonlar arasında proteinlere karbonhidrat eklenmesi **glikozilasyon** ve fosfat gruplarının bağlanması **fosforilasyon** yer alır. Örneğin lizozom organeline yönlendirilecek olan proteinlerin oligosakkarit zincirlerinin fosforilasyonu erken cis-Golgi ağında gerçekleştirilirken, bu süreç sonucunda moleküler bir etiket olan mannoz-6-fosfat yapısı proteinlere eklenir. [19]\n\n\nKarbonhidrat birimlerinin eklenmesi ve çıkarılması basamakları Golgi'nin farklı bölgelerinde sırayla ilerler; cis sisternalarında mannoz kalıntılarının uzaklaştırılması sağlanır. Medial yani orta keseciklerde mannoz kalıntılarının uzaklaştırılmasına devam edilir ve ortama N-asetilglukozamin eklenir. Trans keseciklerinde ise galaktoz ve sialik asit ekleme reaksiyonları gerçekleşirken, en son istasyon olan **trans-Golgi ağı** (TGN) içerisinde tirozin ve karbonhidrat moleküllerinin sülfatlanması tamamlanır. [20]\n\n\nEnzimlerin bu ardışık görevlerini sürdürebilmesi ve biyokimyasal ortamın sürekliliği, sitozolde üretilen nükleotid şekerlerin organel içine taşınmasına bağlıdır. Bu madde alışverişi, SLC35 ailesi gibi özel taşıyıcı protein sınıfları olan **nükleotid-sugar taşıyıcıları** vasıtasıyla sağlanır. Taşınan bu moleküller ve iyon düzenleyiciler sayesinde, glikan ve lipit olgunlaşması için gereken uygun kimyasal çevre korunmuş olur. [21]\n\n## Kargo İlerleme Modelleri\nSekresyon yolundaki proteinlerin ve lipitlerin Golgi cisverikleri boyunca nasıl ilerlediği sorusu uzun süredir araştırılmaktadır ve bu süreci açıklamak üzere birden fazla hipotez öne sürülmüştür. Bu modellerin hiçbiri tüm hücre tiplerindeki gözlemleri tek başına eksiksiz açıklayamasa da, bilim insanları arasında en kabul göreni **sisternal olgunlaşma modeli** olmuştur. Bu model, endoplazmik retikulumdan (ER) gelen taşıyıcıların birleşmesiyle ilk cis-keseciğin oluştuğunu, bu yapının zamanla yığın boyunca ilerleyerek olgunlaştığını ve en sonunda trans-Golgi ağı seviyesinde tübüloveziküler taşıyıcıların tomurcuklanmasıyla çözündüğünü savunur.\n\nOlgunlaşma süreci boyunca, yapısal ve işlevsel sürekliliği sağlamak amacıyla yerli Golgi proteinlerinin daha yaşlı keseciklerden daha genç keseciklere doğru geri taşınması gerekir; bu retrograd hareket **COPI vezikülleri** tarafından gerçekleştirilir. Sisternal olgunlaşma modeli, Golgi kompartmanlarının varlığını, kesecikler arasındaki farklı biyokimyasal özellikleri, büyük proteinlerin taşınmasını ve yerli Golgi proteinlerinin geriye doğru hareket edebilme yeteneğini başarılı bir şekilde açıklar. Buna karşın, kesecikler arasındaki tübüler bağlantıları ve salgı kargolarının çıkışındaki farklı kinetik oranlarını tek başına kolayca açıklayamaz.\n\nBu modelin bir uzantısı olan **sisternal olgunlaşma ve heterotipik tübüler taşıma modeli**, Golgi şeridini oluşturan keseciklerin birbirine tübüler köprülerle bağlandığını öne sürer. Bu tübüler bağlantılar, ER-Golgi sistemi içindeki çift yönlü trafiği hızlandırır; böylece küçük kargoların hızlı bir şekilde anterograt yönde ilerlemesi veya yerli Golgi proteinlerinin retrograd olarak geri dönmesi sağlanır. Ancak bu model, kolajen gibi büyük protein kargolarının taşıma kinetiğini açıklayamamaktadır ve tübüler bağlantıların bitki hücrelerinde yaygın olmaması bu yapının evrensel bir özellikten ziyade hücreye özgü bir özelleşme olabileceğini düşündürür.\n\nTarihsel olarak uzun süre kabul gören bir diğer yaklaşım olan **veziküler taşıma modeli**, Golgi aygıtını kompartmanlara bölünmüş kararlı bir organel olarak ele alır. Bu modelde, ER'den COPII vezikülleriyle taşınan kargolar cis yüzüne bırakılır ve trans yüzüne doğru ilerlerken COPI kaplı veziküller aracılığıyla taşınır; bu süreçte anterograt veziküller salgı proteinlerini taşırken retrograd veziküller Golgi'ye özgü proteinleri geri dönüştürür. Keseciklerin ve enzimlerin kutupsal dağılımını açıklamasına rağmen, hücre tipleri arasındaki COPI vezikül miktarındaki büyük değişimler ve veziküllerin her iki yöne hareket ettiğine dair ikna edici kanıtların bulunmayışı bu modelin geçerliliğini zayıflatmıştır.\n\nEn yeni yaklaşımlardan biri olan **hızlı bölümlenme modeli**, Golgi'yi ayrı ayrı işlev gören kararlı kompartmanlar koleksiyonu yerine tek bir bütün olarak değerlendirir. Bu hipoteze göre kargolar, protein işleme ve dışa aktarımında ayrı ayrı işlev gören alanlar arasında hareket eder ve herhangi bir düzeyden rastgele çıkış yapar; bu durum büyük ve küçük proteinlerin çıkışındaki üstel kinetik gözlemleriyle uyumludur. Buna karşın model, kolajen gibi büyük kargoların taşıma kinetiğini, ayrık kompartmanların varlığını ve COPI veziküllerinin rolünü açıklamakta yetersiz kalmaktadır. [22] [23] [24] [25] [26]\n\n## Paketleme ve Dağıtım Süreçleri\nHücre biyolojisinde **Golgi aygıtı**, tıpkı karmaşık bir lojistik ağın merkezindeki bir postane gibi çalışarak endoplazmik retikulumdan (ER) gelen protein ve lipit ürünlerini işler, etiketler ve son varış noktalarına sevk eder. Bu **paketleme ve dağıtım merkezi** işlevi, trans-Golgi ağı (**TGN**) bölgesinde en üst düzeye çıkar; çünkü modifikasyonları tamamlanan moleküller burada, hücresel adres kodlarına göre sınıflandırılıp özel taşıyıcı taşıtlara yüklenir. Postane analojisinde posta kutularına atılan paketlerin üzerine yazılan adres etiketleri gibi, protein diziliminde saklı sinyaller de bu aşamada molekülün lizozoma, sekretuar veziküllere mi yoksa plazma zarına mı gideceğini kesin olarak belirler.\n\nLizozomal kargonun sevkiyatında postane işleyişine benzer şekilde özgül etiketleme sistemleri devreye girer ve bu süreçte **katyon bağımlı mannoz-6-fosfat reseptörü** (CD-M6PR) ile katyon bağımsız mannoz-6-fosfat reseptörü (**CI-M6PR**) olmak üzere iki temel mannoz-6-fosfat reseptörü görev alır. Yeni sentezlenen lizozomal hidrolazlar TGN'ye ulaştığında, bu enzimlerin üzerindeki glikanlara mannoz-6-fosfat (**M6P**) etiketleri eklenir; CI-M6PR molekülü bu M6P glikanlarını tanıyarak bağlar ve kargoyu erken endozomlara yönlendirilecek **klatin kaplı taşıma vezikülleri** içine paketler. Bu paketleme adımını fiziksel olarak gerçekleştirmek için, sitozolik adaptör proteinleri (başlıca Golgi lokalizasyonlu gama-kulak içeren ARF bağlayıcı proteinler olan **GGA**'lar ile **adaptör protein kompleksi 1** - AP-1), CI-M6PR'nin sitozolik kuyruğundaki sıralama motiflerini tanır ve klatin proteinlerini işe çağırarak zarın bükülmesini sağlar. Oluşan erken endozomların daha asidik ortamına varıldığında, içerideki düşük pH lizozomal hidrolazların CI-M6PR'den ayrılmasını tetikler; böylece serbest kalan enzimler lizozomlara doğru yolculuğuna devam ederken, boşta kalan reseptör **retromer kompleksi** aracılığıyla TGN'ye geri dönüştürülür. [27]\n\nSekretuar veziküller ve plazma zarına yönelik kargo sevkiyatı ise hücre tipine özgü farklı paketleme mekanizmalarıyla yürütülür; örneğin nöronlar ve endokrin hücrelerde, transmembran sinaptik proteinlerin sitoplazmik kuyruklarındaki tirozin veya dileysin motifleri özel kat proteinleri tarafından tanınarak **yoğun salgı granülleri** (DCV) içinde paketlenir. Çözünür kargolar ise bazen transmembran sıralama reseptörleri aracılığıyla bu süreçlere katılırken, bazı luminal DCV kargoları (örneğin kromograninler) kendi kendine kümelenme eğiliminde olan intrinsik düzensiz bölgeleri sayesinde yoğunlaşarak doğrudan DCV'ler içine seçilir. Bu tür özgül sıralama mekanizmalarının eksik olduğu durumlarda, proteinler varsayılan bir yol izleyerek **konstitüktif sekretuar veziküller** ile plazma zarına taşınır ve ekzositoz yoluyla hücre dışı ortama salgılanır. [28]\n\nTüm bu dağıtım süreçlerinin kusursuz işleyebilmesi için TGN'den başlayan sevkiyatın yönü, reseptör ile kargo arasındaki bağın stabilitesine ve hücresel içi pH gradyanına doğrudan bağlıdır. Sekretuar yol boyunca luminal pH kademeli olarak düşer; Golgi aygıtında yaklaşık 6.5–6.7 olan pH, erken endozomlarda 6.0–6.5'e, geç endozomlarda 5.0–6.0'a ve nihayet lizozomlarda 4.5–5.0 değerine geriler. Bu pH düşüşü, reseptör-kargo etkileşimlerinin ne zaman sonlandırılacağını belirleyen fiziksel tetikleyici görevi görür. Eğer bu dağıtım mekanizmalarında veya retromer tabanlı geri dönüşüm döngülerinde bir aksama olursa, kargolar yanlış adreslere yönlendirilir, hücresel homeostazi bozulur ve moleküller fizyolojik varış noktaları yerine anormal yıkım yollarına sapabilir. [29]\n\n## Mitoz Evresinde Golgi Dinamiği\nHücre bölünmesi sürecinde Golgi aygıtı, yapısal esnekliğinin bir gereği olarak karakteristik şerit organizasyonunu kaybeder. Bölünme evresindeki mitotik hücrelerde organel, **Golgi parçalanması** veya dağılması adı verilen süreçle sökülerek küçük sarnıç yığınlarına ve vezikül kümelerine ayrışır. Bu sökülme mekanizması mitoza hazırlık evresinde gerçekleşirken, bölünme döngüsünden çıkmış postmitotik hücrelerde mitoza bağlı Golgi dağılması yaşanmaz. Yapısal bütünlüğün bu şekilde parçalanması, hücre bölünmesi sırasında organel materyalinin düzenli bir biçimde ayrılmasına olanak tanır. [30]\n\nGolgi aygıtı yalnızca diğer zarlardan türeyen pasif bir eklenti olmayıp, kendi büyüme ve bölünme süreçlerini denetleyebilen özerk bir organel niteliği taşır. Hücresel iskelet yapısını oluşturan **matriks proteinleri**, organelin büyümesi, bölünmesi ve yavru hücreler arasında paylaştırılmasından doğrudan sorumludur. Salgı proteinlerinin geçtiği membranöz sarnıç yığınları geçici olarak bulunmadığında dahi organel varlığını sürdürebilmekte; **GRASP65** gibi matriks bileşenlerinin sağladığı yapısal çatı sayesinde ana Golgi aygıtı yavru hücrelerde yeniden organize edilebilmektedir. Böylece hayvan hücrelerinde organel, hücre bölünmesinin tamamlanmasıyla birlikte matriks proteinlerinin rehberliğinde yeniden kurularak nesiller boyu kalıtılır. [31]\n\nOrganelin bu dinamik yapısını bir arada tutan unsurlar incelendiğinde, hayvan ve bitki hücreleri arasında belirgin mimari farklılıklar göze çarpar. Hayvan hücrelerinde sarnıçları birbirine bağlayarak kesintisiz bir **Golgi şeridi** oluşturan tübüler yapılar, kompartmanlar arası çift yönlü hızlı trafiğe ve yerleşik proteinlerin geri kazanımına olanak tanır. Buna karşılık, söz konusu **tübüler bağlantılar** bitki hücrelerinde yaygın olarak bulunmaz. Dolayısıyla zarlar arası tübüler süreklilik ve buna bağlı şerit mimarisi evrensel bir özellik olmayıp, bitkilerin aksine hayvan hücrelerinin organizasyonuna özgü bir yapısal uzmanlaşmadır. [32]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "Part of the endomembrane system in the cytoplasm, it packages proteins into membrane-bound vesicles inside the cell before the vesicles are sent to their destination."
+   },
+   {
+    "n": 2,
+    "ad": "Vikikitap (İngilizce): Golgi apparatus",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Golgi_Apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "The Golgi apparatus is responsible for the processing and packaging of protein and lipids, as well as processing proteins for secretion."
+   },
+   {
+    "n": 3,
+    "ad": "Vikikitap (İngilizce): Golgi apparatus",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Golgi_Apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "After proteins have been modified in the golgi apparatus, they are usually sent to either the lysosomes, secretory granules, or plasma membrane depending on the signals encoded within the protein sequence and structure."
+   },
+   {
+    "n": 4,
+    "ad": "Vikipedi (Türkçe): Golgi aygıtı",
+    "u": "https://tr.wikipedia.org/wiki/Golgi_ayg%C4%B1t%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "1897'de, Golgi aygıtı isminin kaynağı olan, İtalyan tabip Camillo Golgi tarafından keşfedilmiştir."
+   },
+   {
+    "n": 5,
+    "ad": "Exploring the Implications of Golgi Apparatus Dysfunction in Bone Diseases.",
+    "u": "https://europepmc.org/article/PMC/PMC11045246",
+    "tur": "Kullanıldı",
+    "alinti": "While studying them he noticed an intricate network of interconnected membrane-bound sacs interspersed among their cytoplasm; later becoming known as the Golgi apparatus and thus forever immortalizing Golgi in scientific…"
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Yorumlandı",
+    "alinti": "Some doubted the discovery at first, arguing that the appearance of the structure was merely an optical illusion created by Golgi's observation technique."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "With the development of modern microscopes in the twentieth century, the discovery was confirmed."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "In mammals, a single Golgi apparatus is usually located near the cell nucleus, close to the centrosome."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "Localization and tubular connections of the Golgi apparatus are dependent on microtubules."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "In yeast, multiple Golgi apparatuses are scattered throughout the cytoplasm (as observed in Saccharomyces cerevisiae)."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "Organization of the plant Golgi depends on actin cables and not microtubules."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Yorumlandı",
+    "alinti": "In most eukaryotes, the Golgi apparatus is made up of a series of compartments and is a collection of fused, flattened membrane-enclosed disks known as cisternae (singular: cisterna, also called \"dictyosomes\"), originati…"
+   },
+   {
+    "n": 13,
+    "ad": "The Golgi apparatus: adaptations to neuronal shape and functions.",
+    "u": "https://europepmc.org/article/PMC/PMC12811389",
+    "tur": "Kullanıldı",
+    "alinti": "The universal building block of the Golgi is a flattened tubular structure termed a cisterna."
+   },
+   {
+    "n": 14,
+    "ad": "The Golgi apparatus: adaptations to neuronal shape and functions.",
+    "u": "https://europepmc.org/article/PMC/PMC12811389",
+    "tur": "Kullanıldı",
+    "alinti": "The cis-cisterna of the Golgi is its entrance side, which faces the ER."
+   },
+   {
+    "n": 15,
+    "ad": "The Golgi apparatus: adaptations to neuronal shape and functions.",
+    "u": "https://europepmc.org/article/PMC/PMC12811389",
+    "tur": "Yorumlandı",
+    "alinti": "During the transport across the Golgi stack, cargos are subjected to sequential processing until reaching the trans-Golgi network (TGN), the Golgi exit side."
+   },
+   {
+    "n": 16,
+    "ad": "The Golgi apparatus: adaptations to neuronal shape and functions.",
+    "u": "https://europepmc.org/article/PMC/PMC12811389",
+    "tur": "Kullanıldı",
+    "alinti": "The Golgi receives secretory cargos from the rough endoplasmic reticulum (ER), where proteins are synthesized by ER-localized ribosomes or translocated after translation in the cytosol."
+   },
+   {
+    "n": 17,
+    "ad": "The Golgi apparatus: adaptations to neuronal shape and functions.",
+    "u": "https://europepmc.org/article/PMC/PMC12811389",
+    "tur": "Yorumlandı",
+    "alinti": "Most of these cargos are synthesized at the rough ER and delivered to the Golgi via the ERGIC in COPII-coated transport carriers."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "The structure and function of the Golgi apparatus are intimately linked. Individual stacks have different assortments of enzymes, allowing for progressive processing of cargo proteins as they travel from the cisternae to…"
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "For example, phosphorylation of oligosaccharides on lysosomal proteins occurs in the early CGN."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "Cis cisterna are associated with the removal of mannose residues. Removal of mannose residues and addition of N-acetylglucosamine occur in medial cisternae. Addition of galactose and sialic acid occurs in the trans ciste…"
+   },
+   {
+    "n": 21,
+    "ad": "Expanding the Reach of Targeted Protein Degradation: The Golgi Apparatus as a New Frontier.",
+    "u": "https://europepmc.org/article/PMC/PMC13769034",
+    "tur": "Kullanıldı",
+    "alinti": "Additional biosynthetic components, including sulfotransferases [24, 25], lipid-modifying enzymes [26], nucleotide-sugar transporters (e.g., members of the SLC35 family) and ion transporters that regulate Golgi homeostas…"
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Yorumlandı",
+    "alinti": "In this model, the fusion of COPII vesicles from the ER begins the formation of the first cis-cisterna of the Golgi stack, which progresses later to become mature TGN cisternae."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Yorumlandı",
+    "alinti": "While this progression occurs, COPI vesicles continually recycle Golgi-specific proteins by delivery from older to younger cisternae."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Yorumlandı",
+    "alinti": "This model is an extension of the cisternal progression/maturation model. It incorporates the existence of tubular connections among the cisternae that form the Golgi ribbon, in which cisternae within a stack are linked."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Yorumlandı",
+    "alinti": "Proteins are delivered from the ER to the cis face using COPII-coated vesicles. Cargo then progress toward the trans face in COPI-coated vesicles."
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Yorumlandı",
+    "alinti": "Proponents of this model hypothesize that the Golgi works as a single unit, containing domains that function separately in the processing and export of protein cargo."
+   },
+   {
+    "n": 27,
+    "ad": "Expanding the Reach of Targeted Protein Degradation: The Golgi Apparatus as a New Frontier.",
+    "u": "https://europepmc.org/article/PMC/PMC13769034",
+    "tur": "Yorumlandı",
+    "alinti": "Two M6P receptors mediate the intracellular sorting of lysosomal enzymes at the Golgi apparatus: the cation‐independent (CI‐M6PR) and the cation‐dependent mannose‐6-phosphate receptor (CD‐M6PR)."
+   },
+   {
+    "n": 28,
+    "ad": "The Golgi apparatus: adaptations to neuronal shape and functions.",
+    "u": "https://europepmc.org/article/PMC/PMC12811389",
+    "tur": "Yorumlandı",
+    "alinti": "Many transmembrane synaptic proteins, for example, glutamate transporters and voltage-gated calcium channels, contain tyrosine and/or dileucine sorting motifs in their cytoplasmic tails."
+   },
+   {
+    "n": 29,
+    "ad": "Expanding the Reach of Targeted Protein Degradation: The Golgi Apparatus as a New Frontier.",
+    "u": "https://europepmc.org/article/PMC/PMC13769034",
+    "tur": "Kullanıldı",
+    "alinti": "Receptor‐mediated sorting depends on binding affinity but also on where and when receptor binding and dissociation occur during intracellular transport."
+   },
+   {
+    "n": 30,
+    "ad": "The Golgi apparatus: adaptations to neuronal shape and functions.",
+    "u": "https://europepmc.org/article/PMC/PMC12811389",
+    "tur": "Kullanıldı",
+    "alinti": "This process, known as Golgi fragmentation or dispersion, is observed during cell division in mitotic cells (Wei and Seemann, 2017)."
+   },
+   {
+    "n": 31,
+    "ad": "Vikikitap (İngilizce): Golgi apparatus",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Golgi_Apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "The Golgi Apparatus has been observed to grow, divide and be inherited like other organelles as has been observed in the regrowth of the mother Golgi Apparatus in daughter cells with the use of matrix proteins."
+   },
+   {
+    "n": 32,
+    "ad": "Wikipedia: Golgi apparatus",
+    "u": "https://en.wikipedia.org/wiki/Golgi_apparatus",
+    "tur": "Kullanıldı",
+    "alinti": "Additionally, tubular connections are not prevalent in plant cells."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Golgi_apparatus",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Golgi_Apparatus",
+   "https://tr.wikipedia.org/wiki/Golgi_ayg%C4%B1t%C4%B1",
+   "https://europepmc.org/article/PMC/PMC11045246",
+   "https://europepmc.org/article/PMC/PMC12811389",
+   "https://europepmc.org/article/PMC/PMC13769034"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
