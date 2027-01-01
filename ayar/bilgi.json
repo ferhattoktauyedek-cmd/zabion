@@ -11222,5 +11222,123 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerVezikül": {
+  "baslik": "Vezikül",
+  "baglanti": [
+   "by",
+   "Organeller",
+   "OrganellerGolgi aygıtı",
+   "OrganellerLizozom",
+   "OrganellerHücre zarı",
+   "OrganellerKoful",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaEndositoz",
+   "MekanizmaFagositoz",
+   "MekanizmaPinositoz",
+   "MekanizmaEkzositoz"
+  ],
+  "metin": "## Vezikülün Fiziksel ve Kimyasal Temelleri\nHücre biyolojisinde **vezikül**, maddeleri depolayan veya taşıyan, kapalı zardan oluşan, görece küçük hücre içi bir kesedir. Bu yapının temel işlevi, hücre içerisindeki maddeleri organize etmek ve hücrenin iç ortamını sitozolden ayırarak farklılaştırmaktır. [1]\n\n\nVesikülü kuşatan zar, hücre zarında olduğu gibi **lipit çift katmanı** yapısındadır ve aynı zamanda **lameller yapı** gösterir. Bu yapısal özellik sayesinde, hücre içi veziküller plazma zarı ile füzyona uğrayarak içeriklerini hücre dışına salabilir ya da hücre içindeki diğer organellerle birleşebilir. [2]\n\n\nBiyolojik membranların ana yapısal bileşeni olan **gliserofosfolipit** molekülleri, gliserol çekirdeğine bağlı üç yağ asidi türevi kuyruk ve fosfat ester bağıyla bağlı bir baş grubundan oluşan **amfipatik** yapılardır. Sulu bir ortamda, bu lipitlerin polar başları sulu çevreye yönelirken hidrofobik kuyruklar suyla temasını en aza indirmek için kümelenir; bu biyofiziksel etkileşim, **hidrofobik etki** süreciyle vezikül oluşumunu tetikler. [3]\n\n\nVezikülü çevreleyen zar en az bir adet çift katlı lipit katmanından oluşur; eğer yapıda tek bir çift katlı lipit katmanı bulunuyorsa yapı **unilamel** vezikül, birden fazla katman bulunuyorsa **multilamel** vezikül olarak adlandırılır. Bu izolasyon mimarisi aksarsa, vezikülün içi ile sitozol ortamı arasındaki kimyasal ve fiziksel ayrım ortadan kalkar, bu da hücre içi madde organizasyonunun ve madde taşınmasının işlevsizleşmesine yol açar. [4]\n\n## Hücre İçi Madde Taşınması ve Akış\nHücre içindeki organize moleküler akış ve dinamik dağılım, büyük ölçüde kargo moleküllerinin bir donör membrandan ayrılarak hedef organellere aktarılmasını sağlayan mekanizmalara dayanır. Bu süreçte zar yapısından ayrışan yapılar **taşıyıcı vezikül** olarak adlandırılır ve bu kesecikler, hücre içi bölgeler arasında moleküllerin transferini gerçekleştirir. Örneğin, hücrenin zar yapılı ve salgılanacak proteinleri pürüzlü endoplazmik retikulum üzerindeki ribozomlarda sentezlenir; bu proteinlerin büyük kısmı nihai hedeflerine ulaşmadan önce Golgi aygıtında olgunlaşır. Bu doğrultuda, endoplazmik retikulumdan Golgi aygıtına doğru gerçekleşen kargo transferi hücre içi trafiğin temel basamaklarından birini oluşturur. [5]\n\n\nBelirli kargo moleküllerini seçmek ve hedeflemek amacıyla, vezikül oluşumu sırasında zar yüzeyinde bir **vezikül kılıfı** adı verilen protein topluluğu birleşir. Kılıf proteinleri, donör membranın kavislenmesini sağlayarak yuvarlak vezikül biçiminin oluşmasını tetikler ve aynı zamanda kargo reseptörleri olarak bilinen transmembran reseptör proteinlerine bağlanarak taşınacak materyali seçer. Bu kılıf yapıları üç farklı tipe ayrılır; bunlar clathrin, COPI ve COPII kılıflarıdır. COPII kaplı veziküller endoplazmik retikulumdan Golgi aygıtına doğru gerçekleşen **anterograd taşınma** sürecinden sorumlu iken, COPI kaplı veziküller Golgi aygıtından endoplazmik returukuma doğru olan **retrograd taşınma** sürecini yürütür. [6]\n\n\nKılıf proteinlerinin organizasyonunu ve dinamik döngüsünü kontrol eden moleküler mekanizmalar, hücre içi taşınmanın yönünü ve zamanlamasını belirler. Örneğin clathrin kılıfının birleşmesi, düzenleyici bir G proteininin yarattığı sinyale yanıt olarak gerçekleşirken, bu protein kılıfının birleşip dağılması bir ADP ribozilasyon faktörü (ARF) proteini aracılığıyla yürütülür. Bu düzenleyici adımlar aksarsa, kılıf proteinleri doğru zamanda polimerize veya depolimerize olamaz, bu da vezikülün şekillenmesini ve spesifik kargoların doğru donör membrandan ayrılıp hedef kompartımana yönlendirilmesini engeller. [7]\n\n\nTaşıyıcı veziküller donör membrandan ayrıldıktan sonra hedef zara doğru ilerler ve moleküler düzeyde tanınma ve kenetlenme evresine girer. Vezikül zarında bulunan v-SNARE proteinleri, hedef membrandaki komplementer t-SNARE proteinleriyle eşleşerek vezikülün kargosunu tanımlar ve iki zarın birleşmesini sağlar; ayrıca bu SNARE proteinleri Qa, Qb, Qc veya R-SNARE şeklinde alt sınıflara da ayrılır. Bu SNARE komplekslerinin birleşme süreci, düzenleyici bir GTP bağlayıcı protein olan **Rab proteini** tarafından denetlenir ve bu düzenleyici protein bağlı olduğu GTP molekülünü hidroliz edene kadar komplementer SNARE'lerin bağlanmasını kontrol altında tutarak vezikülü hedeflenen memnana kilitler. [8]\n\n\nZarların birleşmesi ve kargonun aktarılması, iki membran yüzeyinin birbirine 1.5 nanometreden daha yakın bir mesafeye getirilmesini gerektiren enerji bağımlı bir süreçtir. Bu fiziksel yaklaşmanın gerçekleşebilmesi için vezikül zarı yüzeyinden su moleküllerinin uzaklaştırılması zorunludur; termodinamik olarak elverişsiz olan bu durum ATP, GTP ve açil-koA varlığını gerektirir. Membranlar arası bu birleşme tam füzyon veya kiss-and-run füzyonu olmak üzere iki farklı yolla gerçekleşebilir ve bu mekanizma genellikle tomurcuklanma süreciyle doğrudan ilişkilidir. [9]\n\n## Salgılama ve Hücre Dışı İletişim\nHücrelerin iç ortamlarında sentezledikleri maddeleri dış ortama aktarması ve çevresel sinyallere yanıt vermesi, canlı organizmaların sürekliliği için zorunludur. Bu taşıma ve salım işlemleri, özelleşmiş keselerin plazma zarıyla bütünleşmesi sayesinde gerçekleşir. Hücre içi dinamiklerin dış dünya ile iletişim kurmasını sağlayan bu süreç, karmaşık moleküler düzeneklerin eşgüdümlü çalışmasını gerektirir.\n\nBiyolojik sistemlerde bu aktarımın temel yollarından biri **ekzositoz** mekanizmasıdır; bu süreç, hücre içinde üretilen maddelerin zarla çevrili keseler aracılığıyla hücre dışına verilmesini sağlar. İçeriğinde taşınan maddeler arasında atık ürünlerin yanı sıra, organizmanın işleyişi için hayati önem taşıyan özel kimyasallar da bulunur. Bazı hücreler, belirli kimyasalları sentezlemek üzere özelleşmiştir ve bu moleküller **sekresyon vezikülü** adı verilen yapılarda depolanır. [10]\n\n\nDepolanan bu maddelerin başında sinirsel iletimi sağlayan moleküller gelir; bunlar özellikle nöronların akson uçlarında yer alan **sinaptik vezikül** yapıları tarafından kuanta adı verilen paketler halinde saklanır. Akson boyunca bir sinyal iletildiğinde, bu keseler hücre zarıyla birleşerek içeriklerini dışarı salar ve böylece komşu sinir hücresindeki reseptör moleküller tarafından algılanmalarını sağlar. Sinir sistemi dışındaki dokularda da benzer salınım mekanizmaları mevcuttur; örneğin pankreastaki Langerhans adacıkları gibi endokrin dokular, hormonları kan dolaşımına vermek üzere bu keselerde muhafaza eder. [11]\n\n\nHücre dışı iletişimin yanı sıra maddelerin yapısal bileşen olarak salgılanması da bu keselerle gerçekleşir; bitki, protist, mantar, bakteri ve arkelerin hücre duvarlarını oluşturan enzimler ile hayvanların **hücre dışı matriks** yapıları bu yolla dışarı aktarılır. Bu süreçlerin aksaması veya kesintiye uğraması durumunda, hücreler arası kimyasal iletişim bozulur, hedef dokularda madde birikimi veya eksikliği yaşanır ve metabolik dengesizlikler ortaya çıkarak çeşitli patolojik tablolara zemin hazırlanır. [12]\n\n## Hücre İçi Sindirim ve Temizlik\nHücre içi sindirim, hücresel metabolizmanın sürekliliği için hayati bir öneme sahiptir ve bu süreç temel olarak özelleşmiş zar yapıları aracılığıyla yürütülür. Hücre dışından besin maddelerinin alınması veya hücre içindeki işlevini yitirmiş yapıların ortadan kaldırılması, katı ve sıvı maddelerin zar kesecikleri içine alınarak parçalanmasını gerektirir. Bu mekanizmalar sayesinde hücre hem besin ihtiyacını karşılar hem de iç temizliğini yaparak homeostasisini korur; bu süreçlerin aksaması durumunda ise hücre içi madde birikimi, organel disfonksiyonu ve çeşitli patolojik tablolar ortaya çıkar.\n\nLizozomlar, hücre içi sindirim faaliyetlerinden doğrudan sorumlu olan temel organellerdir ve bu yapılar, **lizozom** adı verilen hidrolitik enzim taşıyan kesecikler olarak görev yapar. Bu enzimler, hücre içinde madde taşınmasından sorumlu olan **taşıma vezikülü** yapıları aracılığıyla işlevsel konuma getirilir. Ribozomlarda sentezlenen ve endoplazmik retikulum ile Golgi aygıtından geçen sindirim enzimleri, bu taşıma kesecikleri vasıtasıyla hedef bölgelere sevk edilir. Böylece hücre, zarla çevrili bu özel odacıklar sayesinde kendi yapısal bütünlüğünü sindirim enzimlerinin zararlı etkilerinden korumuş olur.\n\nHücre dışından büyük besin partiküllerinin hücre içine alınması süreci **fagositoz** mekanizmasıyla gerçekleştirilir ve bu olay bir tür hücre içi yeme biçimidir. Dışarıdaki besinler hücre zarı tarafından sarılarak koful yapısına dönüştürülür ve **besin kofulu** adını alan bu yapılar hücre içine aktarılır. Hücre içine giren bu kesecikler daha sonra lizozomlarla birleşir ve lizozomal enzimler besin bileşenlerini hücrede kullanılabilecek küçük yapı taşlarına parçalar. Bu sistemin aksaması, hücrenin dış kaynaklı besinleri sindirememesine ve enerji metabolizmasının çökmesine neden olur.\n\nHücre içi temizlik ve kusurlu yapıların bertaraf edilmesi ise **otofaji** süreci ile sağlanır; bu mekanizmada hücre, işlevini yitirmiş ya da hasar görmüş organellerini imha eder. Lizozomlar, hasarlı organelin zarıyla birleşerek içeriğini sindirir ve böylece hücresel atıkların geri dönüşümünü sağlar. Bu temizlik mekanizmasının başarısız olması, hasarlı bileşenlerin birikmesine yol açarak nörodejeneratif hastalıklar ve hücresel yaşlanma gibi istenmeyen sonuçları tetikler.\n\nHücre içi sıvı ve madde dengesinin korunmasında ve sindirim faaliyetlerinde çeşitli **koful çeşitleri** kritik roller üstlenir. Örneğin bitki hücrelerinde bulunan büyük merkezi koful, **tonoplast** adı verilen özel bir zarla çevrelenmiştir ve atık proteinler ile organellerin sindirilmesinde görev alır. Tatlı su protistlerinde bulunan **kontraktil koful** ise sitoplazmadan aldığı fazla suyu hücre dışına atarak osmotik basınç dengesini korur ve hücrenin patlamasını engeller. Bu koful çeşitlerinin işlevini yitirmesi osmotik dengesizliklere, tazyik kaybına ve hücresel osmotik patlamalara sebep olur. [13]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "In cell biology, a vesicle is an organelle within or outside a cell, consisting of liquid or cytoplasm enclosed by a lipid bilayer."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "The membrane enclosing the vesicle is also a lamellar phase, similar to that of the plasma membrane, and intracellular vesicles can fuse with the plasma membrane to release their contents outside the cell."
+   },
+   {
+    "n": 3,
+    "ad": "Vikikitap (İngilizce): Vesicle (biology and chemistry)",
+    "u": "https://en.wikibooks.org/wiki/An_Introduction_to_Molecular_Biology/Macromolecules_and_Cells",
+    "tur": "Yorumlandı",
+    "alinti": "In an aqueous system, the polar heads of lipids align towards the polar, aqueous environment, while the hydrophobic tails minimize their contact with water and tend to cluster together, forming a vesicle; depending on th…"
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "Because it is separated from the cytosol, the inside of the vesicle can be made to be different from the cytosolic environment."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "Transport vesicles can move molecules between locations inside the cell, e.g., proteins from the rough endoplasmic reticulum to the Golgi apparatus."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "The vesicle \"coat\" is a collection of proteins that serve to shape the curvature of a donor membrane, forming the rounded vesicle shape."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "The clathrin coat is thought to assemble in response to regulatory G protein."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "Regulatory Rab proteins are thought to inspect the joining of the SNAREs."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "Vesicle fusion can occur in one of two ways: full fusion or kiss-and-run fusion."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "Within a larger organism, some cells are specialized to produce certain chemicals."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "Synaptic vesicles are located at presynaptic terminals in neurons and store neurotransmitters called quanta."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "Secretory vesicles hold the enzymes that are used to make the cell walls of plants, protists, fungi, bacteria and archaea cells, as well as the extracellular matrix of animal cells."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Vesicle (biology and chemistry)",
+    "u": "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+    "tur": "Kullanıldı",
+    "alinti": "Lysosomes are involved in cellular digestion."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Vesicle_(biology_and_chemistry)",
+   "https://en.wikibooks.org/wiki/An_Introduction_to_Molecular_Biology/Macromolecules_and_Cells"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
