@@ -27,7 +27,7 @@ public class Zamanlayici {
                 JSONObject o = l.getJSONObject(i);
                 long t = o.getLong("t");
                 if (t <= simdi) continue;
-                Intent n = new Intent(c, Alarm.class).putExtra("b", o.getString("b")).putExtra("m", o.getString("m")).putExtra("id", i);
+                Intent n = new Intent(c, Alarm.class).putExtra("b", o.getString("b")).putExtra("t", o.has("baslik") ? o.optString("baslik") : null).putExtra("m", o.getString("m")).putExtra("id", i);
                 PendingIntent p = niyet(c, i, n);
                 try { am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t, p); }
                 catch (SecurityException e) { am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t, p); }
