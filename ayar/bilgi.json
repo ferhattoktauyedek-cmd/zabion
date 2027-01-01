@@ -8495,5 +8495,353 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerPeroksizom ve koful": {
+  "baslik": "Peroksizom",
+  "baglanti": [
+   "okaryot",
+   "by",
+   "Organeller",
+   "OrganellerVezikül",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler"
+  ],
+  "metin": "## Büyük Resim: Hücresel Oksidasyon ve Bölümlenmenin Mantığı\n**Peroksizom**, neredeyse tüm ökaryotik hücrelerin sitoplazmasında yer alan, ince tanecikli bir matrikse ve tek bir biyolojik zara sahip, **mikrocisimcik** sınıfına ait oksidatif bir organeldir. İlk olarak 1954 yılında J. Rhodin tarafından morfolojik olarak tanımlanan bu yapılar, 1966 yılında Christian de Duve ve Pierre Baudhuin tarafından metabolik işlevleri aydınlatılarak bağımsız birer organel şeklinde nitelendirilmiştir. Organel, adını biyokimyasal tepkimeler sırasında hem **hidrojen peroksit** üreten hem de bu molekülü parçalayan enzim etkinliklerini barındırmasından alır. Çapları genellikle 0,1 ile 1 mikrometre arasında değişen peroksizomlar, hücresel lipid metabolizmasında ve reaktif moleküllerin dengelenmesinde temel bir merkez olarak işlev görür. [1]\n\nHücrenin peroksizoma gereksinim duymasının başlıca nedeni, moleküler oksijen tüketen yüksek enerjili ve reaktif oksidasyon süreçlerinin sitoplazmadan yalıtılması zorunluluğudur. Peroksizom içindeki oksidaz enzimleri organik substratlardan hidrojen atomlarını uzaklaştırırken açığa hücre için oldukça toksik olan hidrojen peroksit çıkar. Oluşan bu zararlı molekül, organel matriksinde yoğun olarak bulunan **katalaz** enzimi aracılığıyla suya ve oksijene dönüştürülerek sitozole sızmadan bertaraf edilir. Buradaki **bölümlenme**, tehlikeli kimyasal tepkimelerin laboratuvarda kontrollü bir çeker ocak içinde tutulmasına benzer; ancak bu benzetmenin aksine peroksizom zarı pasif ve geçirimsiz bir cam bölme olmayıp diğer organellerle dinamik temas bölgeleri kurarak moleküler alışverişi sürdüren canlı bir sınırdır. Bu yalıtım ve temizleme sistemi aksadığında, kontrolsüz biçimde biriken **reaktif oksijen türleri** hücresel bileşenlerde yaygın hasara yol açar. [2]\n\nPeroksizomlar, substrat oksidasyonunu doğrudan ATP üretimine bağlamadıkları için mitokondri gibi klasik bir enerji santrali olarak değerlendirilmez. Organel daha ziyade mitokondrinin doğrudan işleyemediği çok uzun zincirli ve dallı yağ asitlerinin parçalanarak kısaltıldığı bir **ön işleme** ve taşma metabolizması sahasıdır. Bununla birlikte alkol, fenol ve formaldehit gibi kana karışan zararlı bileşiklerin yükseltgenmesini sağlayarak hayati bir hücresel **detoksifikasyon** yürütür. Peroksizomal faaliyetlerin duraklaması veya enzimlerin yetersiz kalması durumunda, işlenemeyen yağ asitleri ve toksik metabolitler birikerek doku hasarına, nörolojik anormalliklere ve metabolik bozukluklara zemin hazırlar. [3]\n\nOrganelin evrimsel kökenine ilişkin ilk varsayımlar, peroksizomların bölünerek çoğalabilmesi ve proteinleri translasyon sonrasında bünyesine alması sebebiyle mitokondri benzeri bir **endosimbiyotik köken** modelini öne sürmüştür. Bu klasik hipoteze göre peroksizomların, konak hücreyi işgal eden parazit bakterilerin zamanla simbiyotik bir ortaklığa evrilmesiyle oluştuğu ileri sürülmüştür. Ancak modern bulgular peroksizomal proteinlerin yaklaşık %39-58'inin ökaryotik kökenli, %13-18'inin ise mitokondri kaynaklı olduğunu kanıtlayarak bu görüşü sarsmıştır. Dahası, peroksizomdan yoksun mutant hücrelere ilgili yabanıl gen verildiğinde organelin sıfırdan yeniden oluşturulabilmesi, peroksizomların bağımsız bir bakteriyel kökenden ziyade endoplazmik retikulum ve mitokondri kaynaklı öncül veziküllerden türeyen ökaryotik bir organizasyona sahip olduğunu doğrulamaktadır. [4]\n\n## Morfolojik Özellikler ve Zar Mimarisi\nPeroksizomlar, ökaryotik hücre sitoplazmasında yer alan ve çapları genellikle 0,1 ile 1 mikrometre arasında değişen küresel **mikrocisimcik** türü organellerdir. Organelin dış sınırını, iç kısımdaki lümene madde giriş ve çıkışını denetleyen tek bir **lipid çift tabakası** biyozar çevreler. Mitokondri veya kloroplastın aksine çift zar içermeyen bu tek katmanlı zar mimarisi, matriks ortamını sitozolden yalıtarak hücresel oksidasyon tepkimeleri için optimize edilmiş bağımsız bir metabolik bölümlenme alanı yaratır. [5]\n\nZarın çevrelediği ince granüler matriksin merkezinde, birçok canlı türünde elektron mikroskobu altında yoğunluğuyla ayırt edilen bir **kristaloit çekirdek** bulunur. Bu kristalize yapı, pürin katabolizmasında ürik asidin parçalanmasını katalizleyen **ürat oksidaz** gibi enzimlerin matriks içerisinde yüksek derişimlerde toplanmasıyla meydana gelir. Ancak insanlarda ürat oksidaz enzimi genetik olarak bulunmadığından insan peroksizomlarında bu kristaloit çekirdek oluşmaz ve bu enzimatik eksiklik, kanda biriken ürik asidin gut hastalığına yol açmasının biyokimyasal temelini oluşturur. [6]\n\nPeroksizomlar statik yapılar olmayıp, bulundukları hücre tipine ve ortamın metabolik koşullarına bağlı olarak boyut, sayı ve enzim içeriği açısından yüksek bir dinamizm sergiler. Örneğin ekmek mayası bol glukozlu bir ortamda tutulduğunda yalnızca birkaç adet küçük peroksizoma sahipken, tek karbon kaynağı olarak uzun zincirli yağ asitleri verildiğinde organel sayısı 20 ila 25 adede çıkabilmekte ve boyutları belirgin şekilde büyümektedir. Metabolik uyarılara göre hızla çoğalabilen peroksizomlar, hücresel ihtiyaç azaldığında veya organel hasar gördüğünde ise **peksofaji** adı verilen lizozomal bir yıkım mekanizmasıyla ortadan kaldırılarak sayısal dengeleri korunur. [7]\n\nMemeli organizmasında peroksizomlar hemen hemen tüm ökaryotik hücrelerde bulunmakla birlikte, metabolik iş yükünün ve detoksifikasyon ihtiyacının yoğun olduğu karaciğer ve böbrek dokularında belirgin bir yoğunluk gösterir. Bu organlardaki peroksizomlar, kana karışan çeşitli zararlı moleküllerin, fenollerin, formaldehitin ve formik asidin peroksidasyon yoluyla oksitlenip etkisiz hale getirilmesinde kritik roller üstlenir. İnsan vücuduna alınan etanolün yaklaşık yüzde 25'inin karaciğer ve böbrek peroksizomlarındaki oksidasyon basamaklarıyla asetaldehite dönüştürülmesi, bu dokulardaki zengin peroksizom varlığının fizyolojik gerekçesini oluşturur. [8]\n\n## Peroksizom Biyogenezi ve Matriks Proteinlerinin İthalat Döngüsü\nPeroksizomlar, içerdikleri proteinleri hücre içi sıvıda yer alan sitozoldeki serbest ribozomlarda sentezledikten sonra organel içerisine taşımak zorundadır; çünkü yapılağında herhangi bir DNA veya ribozom barındırmaz. Organelin yapı taşlarını ve matriks içerisindeki enzimleri kodlayan **PEX genleri**, peroksizomların kusursuz bir şekilde toplanmasını sağlayan **peroksinler** adı verilen protein makinelerini üretir. Farklı organizmalarda peroksizom oluşumu ve bakımına katılan 36 civarında peroksin bilinirken, memeli hücrelerinde bu süreçte görev alan 13 karakterize peroksin bulunmaktadır. Matriks proteinlerinin peroksizoma nakledilmesi, diğer organellerden farklı olarak, proteinlerin taşınma esnasında yapılarının açılmasını (unfolding) gerektirmez; proteinler katlanmış formda lümene aktarılır.\n\nMatriks proteinlerinin hedef alınması, bu moleküllerin uç kısımlarında bulunan spesifik amino asit dizilimleri olan **hedefleme sinyalleri** aracılığıyla gerçekleşir. Proteinlerin C-terminalinde yer alan **PTS1** veya N-terminalinde bulunan **PTS2**, ilgili matriks enzimlerini işaretleyerek bunların uygun **sitozolik reseptörler** tarafından tanınmasını sağlar. Bu doğrultuda sitozolik reseptörler olan **PEX5** ve **PEX7**, sırasıyla PTS1 veya PTS2 sinyal dizilerini taşıyan kargo proteinlerine bağlanarak onlara organelin zarımına kadar eşlik ederler. Bunun yanı sıra, kanonik bir PTS sinyaline sahip olmayıp bir PTS proteinine bağlanarak kompleks halinde taşınan bazı özel proteinler **piggybacking** adı verilen eşlikli özel bir yöntemle peroksizoma nakledilir. [9]\n\nKargo proteinleri organelin zarına ulaştığında, **zardan translokasyon mekanizması** devreye girer ve yükler peroksizom matriksine salınır. Kargosunu bırakan sitozolik reseptörlerin tekrar sitozole dönmesi süreci olan **reseptör döngüsü**, genişletilmiş mekik mekanizması olarak adlandırılan bir döngü modeliyle yürütülür. Reseptörlerin sitozole geri ihraç edilebilmesi için **ügüntülenme** adımı kritik bir rol oynarken, bu geri dönüşüm sürecinin gerçekleşmesi mutlak surette **ATP hidrolizi** gerektirir. Bu enerji bağımlı taşıma ve geri dönüşüm döngüsünde, **AAA-ATPazlar** sınıfından olan **PEX1** ve **PEX6** proteinleri motor işlevi görerek mekanizmanın sürekliliğini sağlar. [10]\n\nMembran yapısının inşası ve **peroksizomal membran proteinleri**nin (PMP) zara entegrasyonu, matriks ithalatından bağımsız olarak yürüyen ve **PEX19, PEX3 ve PEX16** peroksinlerini zorunlu kılan ayrı bir rota ile gerçekleşir. Bir PMP reseptörü ve şaperonu olan **PEX19**, yeni sentezlenen membran proteinlerini bağlayarak onları peroksizomal zara yönlendirir ve integral bir membran protein olan **PEX3** ile etkileşime girmelerini sağlar. Bu etkileşim sonucunda PMP'ler organel zarına başarılı bir şekilde yerleştirilir; ayrıca organelin zarının uzaması ve nihai **fisyon** (bölünme) basamağı **PEX11** tarafından düzenlenir. Tüm bu protein nakil ve membran büyüme olaylarının yanı sıra, peroksizomlar bazı deneysel koşullar altında düz endoplazmik retikulumdan **de novo** olarak da oluşturulabilmektedir.\n\n## Oksidaz ve Katalaz Tepkimeleri: Hidrojen Peroksit Döngüsü\nPeroksizomlar, metabolik adlarını bünyelerinde gerçekleşen hidrojen peroksit üretimi ve yıkımı tepkimelerinden alırlar. Organel lümeninde yer alan **D-amino asit oksidaz** ve insanlarda bulunmadığı için ürik asit birikimiyle gut hastalığına yol açan **ürik asit oksidaz** gibi enzimler, moleküler oksijeni eş-substrat olarak kullanır. Bu oksidatif basamakta enzimler belirli organik substratlardan hidrojen atomlarını uzaklaştırarak moleküler oksijene aktarır ve $RH_2 + O_2 \\rightarrow R + H_2O_2$ tepkimesi aracılığıyla hücre için zararlı olan **hidrojen peroksit** bileşiğini üretir. [11]\n\nPeroksizomal yağ asidi oksidasyonunda görev alan ACOX enzimleri gibi moleküllerin faaliyeti sonucu oluşan hidrojen peroksit, yeterince temizlenemediği takdirde hücresel yapılarda **oksidatif hasar** riskini artırır. Organeldeki bu peroksit seviyesi metabolik akı ile antioksidan kapasite arasındaki dengeye bağlı olarak değiştiğinden, peroksizomlar hücresel duruma göre bir oksidan kaynağı veya bir **oksidan yutağı** gibi davranır. Hatta memeli hücrelerinde ACBD5-PTPIP51 temas noktaları aracılığıyla mitokondri kökenli oksidanlar da detoksifiye edilmek üzere peroksizomlara yönlendirilebilmektedir. [12]\n\nAçığa çıkan hidrojen peroksitin hücresel toksisitesini gidermek üzere peroksizom matriksinde bol miktarda bulunan **katalaz** enzimi devreye girer. Katalaz, uygun bir organik donör varlığında **peroksidatif aktivite** göstererek $H_2O_2 + R'H_2 \\rightarrow R' + 2H_2O$ tepkimesini yürütür ve peroksiti indirgerken diğer bileşikleri oksitler. Özellikle karaciğer ve böbrek hücrelerinde kana karışan toksik bileşiklerin arındırılmasında görev alan bu peroksidatif yolakla; fenoller, formik asit, formaldehit ve alınan alkol metabolize edilir, nitekim insanlarda tüketilen etanolün yaklaşık %25'i bu mekanizmayla asetaldehite dönüştürülür. [13]\n\nHücre içerisinde aşırı miktarda hidrojen peroksit biriktiğinde ise katalaz enzimi, ortamda başka bir organik indirgeyiciye ihtiyaç duymaksızın doğrudan **katalitik reaksiyon** basamağını çalıştırır. Enzim bu süreçte $2H_2O_2 \\rightarrow 2H_2O + O_2$ denklemi uyarınca hidrojen peroksiti doğrudan su ve moleküler oksijene ayrıştırır. Böylece peroksizom, moleküler oksijen kullanan oksidazların ürettiği zehirli peroksit moleküllerini hızla bertaraf ederek hem kendi matriksini hem de sitoplazmayı koruma altına alır. [14]\n\n## Lipid Katabolizması: Çok Uzun Zincirli ve Dallı Yağ Asitlerinin Oksidasyonu\nYirmi veya daha fazla karbon atomuna sahip olan **çok uzun zincirli yağ asitleri**, mitokondriyal yolak yerine öncelikli olarak peroksizom matriksinde katabolize edilir. Bu yağ asitlerinin koenzim A türevleri, peroksizom zarına yerleşik olan **ABCD1** taşıyıcısı vasıtasıyla organel içine aktarılır. Hayvan hücrelerindeki katabolizma sürecinde uzun yağ asidi zincirleri tamamen parçalanmaz; zincir boyu kısaltılarak **orta zincirli yağ asitleri** basamağına indirgenir ve nihai oksidasyonun tamamlanması için mitokondriye sevk edilir; buna karşın maya ve bitki hücrelerinde yağ asidi zincirlerinin yıkımı mitokondri dahil olmaksızın bütünüyle peroksizomlarda yürütülür. [15]\n\nPeroksizom matriksinde yürütülen **beta-oksidasyon** döngüsünün ilk tepkimesinde çok uzun zincirli açil-KoA, kofaktör olarak FAD gerektiren **ACOX1** (açil-KoA oksidaz 1) enzimi tarafından enoil-KoA'ya dönüştürülür. Devam eden basamaklarda NAD⁺ bağımlı D-bifonksiyonel protein ikinci dehidrojenasyonu katalizler ve ardından SCP-X aracılı tiyoliz tepkimesinde serbest KoA kullanılarak zincirden iki karbon ayrılır. Peroksizomlar kendi içlerinde ATP sentezleme mekanizmasından yoksun oldukları için, yağ asidi oksidasyonunun devamlılığında zorunlu olan ATP ve serbest KoA havuzunu sitozolden karşılamak durumundadır; bu moleküler akış peroksizom zarında bulunan **SLC25A17** taşıyıcısı tarafından dengelenir. [16]\n\nÜçüncü karbon atomunda metil grubu barındıran dallı zincirli yağ asitleri, bu kimyasal konumlanmanın yarattığı engel nedeniyle doğrudan beta-oksidasyon enzimleriyle işlenemez ve bu yapının en belirgin örneği **fitanik asit** molekülüdür. Söz konusu engelin kaldırılması amacıyla peroksizomlara özgü bir yolak olan **alfa-oksidasyon** işletilir ve molekülün alfa karbonu uzaklaştırılır. Bir dizi enzimatik reaksiyon sonucunda fitanik asit, dallı yapısı beta-oksidasyona uygun konuma getirilen **pristanik asit** molekülüne dönüştürülür. [17]\n\nDönüşümle elde edilen pristanil-KoA, peroksizomal beta-oksidasyon basamaklarına girerek propiyonil-KoA, asetil-KoA ve 4,8-dimetilnonanoil-KoA metabolitlerine parçalanır. Oluşan bu açil-KoA türevleri, ileri düzeyde oksitlenmek üzere peroksizomdan çıkarılarak mitokondriye taşınır ve organeller arası bu aktarım hücresel koordinasyonla sürdürülür. Bu metabolik basamakların bozulması durumunda fitanik asit ve pristanik asit dokularda birikerek **Refsum sendromu** ve **Zellweger sendromu** gibi peroksizomal hastalıklara yol açar. [18]\n\n## Biyosentetik İşlevler: Plazmalojen ve Safra Asidi Üretimi\nHayvan hücrelerinde **plazmalojen** adı verilen eter fosfolipidlerinin oluşumundaki ilk reaksiyonlar peroksizomlarda gerçekleşmektedir. Bu özelleşmiş lipidler, normal bir işleyiş için memelilerin beyin ve akciğerlerinde kritik önem taşımaktadır. Peroksizom, bu süreç için gerekli olan **dihidroksiaseton fosfat** (**DHAP**) ara maddesini kullanarak sentez döngüsünü başlatır. DHAP molekülü, peroksizomal enzimlerin katalje ettiği ardışık basamaklarla değiştirilir ve sentez süreci daha sonra endoplazmik retikulumda tamamlanır.  [19]\n\nSentezlenen bu eter lipidleri hücresel zarların yapısal bileşenlerini oluşturur ve membran trafiğini düzenler. Plazmalojenler aynı zamanda sinir hücrelerinin aksonlarını saran **miyelin kılıf** için en bol bulunan fosfolipittir. Plazmalojen eksikliği, sinir hücrelerinin miyelinleşmesinde derin bozukluklara yol açar ve bu durum birçok peroksizomal bozukluğun neden sinir sistemini etkilediğini açıklar.  [20]\n\nMemeli peroksizomları ayrıca yağların ve A ve K vitaminleri gibi yağda çözünen vitaminlerin emilimi için hayati olan safra asitlerinin üretiminde rol oynar. Karaciğerde gerçekleşen bu süreçte, C27 ara maddelerinden tam gelişmiş C24 safra asitlerinin üretilmesi için peroksizomal **beta-oksidasyon** süreci zorunludur. Üretilen bu ara ürünler, peroksizomal bir enzim olan **bile asidi-CoA:amino asit N-açiltransferaz** (**BAAT**) yardımıyla glisin veya taurin ile konjuge edilir. \n\nBu konjugasyon basamağı, safra asitlerinin çözünürlüğünü ve işlevselliğini artırarak sindirim kanalındaki yağ emilimini optimize eder. Peroksizomlardaki bu biyosentetik ve konjugasyon süreçlerinin aksaması, safra asidi anormalliklerine yol açarak büyüme geriliğine ve karaciğer hastalıklarına zemin hazırlar.\n\n## Bitkiler ve Mikroorganizmalardaki Özelleşmiş Formlar: Glioksizomlar ve Glikozomlar\nMikro cisimcik ailesinin bir üyesi olan peroksizomlar, bitkilerde ve ipliksi mantarlarda **glioksizom** olarak adlandırılan özelleşmiş organel formları halinde bulunurlar. Hayvan hücrelerinde yağ asitlerinin katabolizması mitokondri ile paylaşılırken, bitki ve maya hücrelerinde yağ asidi zincirlerinin beta-oksidasyonu yalnızca peroksizom bünyesinde gerçekleşir ve mitokondri bu yıkıma katılmaz. Bu hücresel uzmanlaşma, özellikle filizlenen tohumlarda lipidlerin metabolize edilerek enerjiye ve ara ürünlere dönüştürülmesini sağlayan **glioksilat döngüsü** sürecinde merkezi bir rol oynar. [21]\n\nBitki yapraklarında yer alan peroksizomlar, fotosentezin yanı sıra metabolik olarak kloroplast ve mitokondri ile eşgüdümlü ilerleyen **fotosolunum** sürecinin yürütülmesinde işlev görür. Yüksek yapılı bitkilerin peroksizomları; süperoksit dismutaz, askorbat-glutatyon döngüsü unsurları ve pentoz-fosfat yolunun NADP-dehidrojenazları gibi geniş bir antioksidan enzim sistemiyle donatılmıştır. Süperoksit ve nitrik oksit radikalleri üretebilen bu organeller, mantar penetrasyonuna karşı PEN2 ve PEN3 proteinleri aracılığıyla antifungal etkili glukozinolat molekülünü hücre dışına yönlendirerek hücresel savunmada da kutuplaşmış bir görev üstlenir. [22]\n\nMikroorganizmalardan mayalarda peroksizomlar, metanol ve amin bileşiklerinin oksidasyonu ile asimilasyon basamaklarının yürütülmesinden sorumludur. Ekmek mayasında (*S. cerevisiae*) organelin sayısı, boyutu ve protein bileşimi çevresel besin şartlarına göre düzenlenir; ortamda bol glukoz varlığında az sayıda ve küçük peroksizomlar gözlenir. Buna karşılık, hücreye tek karbon kaynağı olarak uzun zincirli yağ asitleri sağlandığında metabolik gereksinimi karşılamak adına 20 ila 25 adede ulaşan büyük peroksizomlar meydana getirilir. [23]\n\nParazitik tek hücrelilerden kinetoplastidlerde ve tripanozomlarda peroksizom soyu, metabolik olarak yeniden programlanarak **glikozom** adı verilen yapılara dönüşmüştür. Normalde sitozolde gerçekleşen hücresel glikoliz tepkimeleri, tripanozomlarda bu özelleşmiş glikozom kompartımanlarının içine hapsedilmiş bir biçimde yürütülür. Ayrıca ipliksi mantarlarda mikro cisimcik ailesine mensup Woronin cisimcikleri bulunur ve peroksizomal yapılar mikrotübüller üzerinde erken endozomlarla fiziksel temas kurarak hücre içinde yer değiştirir. [24]\n\n## Peroksizomal Hastalıklar ve Klinik Yansımaları\nPeroksisomal bozukluklar, organelin normal işlevini sürdürmesi için gereken tekil enzimlerin veya protein gruplarının anomalilerinden kaynaklanan kalıtsal metabolik hastalıklar sınıfını oluşturur [P2]. Bu patolojiler geniş bir organ sistemleri yelpazesini etkileyebilir, ancak sinir sistemindeki bozukluklar en yaygın gözlenen bulgulardır [P2]. Peroksizom biyogenez bozuklukları (**PBD**), organelin kusurlu montajı ve buna bağlı işlev bozukluğu ile karakterize heterojen kalıtsal metabolik hastalıklar grubunu temsil eder [P1].\n\nBu spektrumun en şiddetli formu, işlevsel peroksizomların yokluğundan kaynaklanan nadir bir serebrohepatorenal sendrom olan Zellweger sendromu spektrumu (**ZSD**) iken; neonatal adrenolökodistrofi, infantil Refsum hastalığı ve kondrodisplazi punktata gibi daha hafif seyirli tablolar da bu grupta yer alır [P1, P2]. PBD vakalarının önemli bir kısmında, peroksizomal beta oksidasyonunun bozulması neticesinde vücut sıvılarında ve dokularda **VLCFA** (çok uzun zincirli yağ asitleri) birikimi gözlenir [P1, P15]. Bu birikim tipik olarak hastalık şiddeti ile korelasyon gösterir; ancak bazı atipik vakalarda PBD kanıtına rağmen VLCFA düzeylerinin normal bulunması, bu molekülün tek başına tanı kriteri olarak güvenilirliğini kısıtlar [P1, P16].\n\nZSD ve ilişkili PBD'lerin ortaya çıkmasında, peroksizom montaj faktörü 2'yi kodlayan **PEX6** genindeki mutasyonlar kritik bir rol oynar [P1, P4]. PEX6 proteinindeki mutasyonlar, tam işlevsel peroksizomların tamamen yok olduğu Zellweger sendromu gibi şiddetli fenotiplerden, hafif neonatal adrenolökodistrofi veya infantil Refsum hastalığı tablolarına kadar geniş bir klinik değişkenliğe yol açar [P4]. Bu klinik heterojenlik yalnızca etkilenen genden değil, aynı zamanda PEX6 içindeki mutasyonun özel doğası ve konumundan kaynaklanır [P4]. PEX6 protein işlevini kısmen koruyabilen missense (yanlış anlamlı) mutasyonlar daha hafif klinik görünümlere sebep olurken, proteinin erken sonlanmasına neden olan nonsense (anlamsız) mutasyonlar genellikle daha ağır tablolara yol açar [P4]. \n\nPeroksizom biyogenez bozukluklarının patogenezinde, peroksizomların seçici otofajik yıkımı olarak tanımlanan **peksofaji** süreci de büyük bir önem taşır [P17]. PEX1, PEX6 ve PEX26 proteinlerini kapsayan peroksizomal AAA-ATPaz kompleksi, peksofajiyi baskılamakla görevlidir; bu kompleksteki aksaklıklar artmış peksofajiye ve organellerin hızlandırılmış yıkımına neden olur [P17]. Öte yandan, X kromozomuna bağlı geçiş gösteren ölümcül bir kalıtsal hastalık olan **adrenolökodistrofi** (ALD), geniş beyin hasarına ve böbrek üstü bezi yetmezliğine yol açar [P2]. Dallı zincirli yağ asitlerinden fitanik asidin alfa oksidasyon kusuruyla beliren Refsum hastalığı gibi tek enzim eksiklikleri de bu grupta yer alır [P10].\n\nBeyindeki peroksizomların temel rollerinden biri, miyelinde zengin olarak bulunan doymuş çok uzun zincirli yağ asitlerini parçalamaktır [P6]. Hayvan hücrelerinde peroksizomlarda üretilen eterfosfolipid yapısındaki **plazmalojenler**, miyelinin en bol fosfolipididir ve sinir hücrelerinin normal miyelinizasyonu için kritik önem taşır [P2, P10]. Plazmalojen eksikliği, sinir hücrelerinin miyelinizasyonunda derin bozukluklara yol açarak birçok peroksizomal bozukluğun neden sinir sistemini etkilediğini açıklar [P2, P10].\n\nBiriken VLCFA toksisitesi ve plazmalojen yetmezliği sonucunda şiddetli nörolojik semptomlar, beyin hasarı, ilerleyici duyusal-nöral işitme kaybı ve retinopati ortaya çıkar [P2, P6]. Nörolojik bulguların yanı sıra iskelet ve kraniyofasiyal dizimorfizm, karaciğer disfonksiyonu, böbrek üstü bezi yetmezliği ve ikincil deri bozuklukları gibi sistemik patolojiler de sıklıkla gözlenir [P2, P10, P14]. [25] [26] [27] [28] [29] [30] [31] [32] [33] [34] [35] [36] [37] [38] [39] [40] [41] [42] [43] [44] [45] [46]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Peroxisomes are small (0.1–1 μm diameter) organelles with a fine, granular matrix, surrounded by a single biomembrane located in the cytoplasm of a cell."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Certain enzymes within the peroxisome, by using molecular oxygen, remove hydrogen atoms from specific organic substrates (labeled as R), in an oxidative reaction, producing hydrogen peroxide (H2O2, itself toxic):"
+   },
+   {
+    "n": 3,
+    "ad": "The mitochondrion as a mechanometabolic conductor of cancer metastasis: pharmacological insights from the mitochondria-peroxisome interface.",
+    "u": "https://europepmc.org/article/PMC/PMC13747743",
+    "tur": "Kullanıldı",
+    "alinti": "Because the peroxisomal pathway does not couple its first dehydrogenation step to ATP generation, it is better understood as preprocessing, overflow metabolism and detoxification than as a second mitochondrial power plan…"
+   },
+   {
+    "n": 4,
+    "ad": "Vikikitap (İngilizce): Peroxisome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "This lead to the conclusion that it did not have a endosymbiotic origin, but rather it used proteins from other eukaryotic cells."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Peroxisomes are small (0.1–1 μm diameter) organelles with a fine, granular matrix, surrounded by a single biomembrane located in the cytoplasm of a cell."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "However the last enzyme is absent in humans, explaining the disease known as gout, caused by the accumulation of uric acid."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "The number, size, and protein composition of peroxisomes are variable and depend on cell type and environmental conditions."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "This reaction is important in liver and kidney cells, where the peroxisomes detoxify various toxic substances that enter the blood."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Specific amino acid sequences (PTS or peroxisomal targeting signal) at the C-terminus (PTS1) or N-terminus (PTS2) of peroxisomal matrix proteins signal them to be imported into the organelle by a targeting factor."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "The matrix protein import receptors, the peroxins PEX5 and PEX7, accompany their cargoes (containing a PTS1 or a PTS2 amino acid sequence, respectively) all the way to the peroxisome where they release the cargo into the…"
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Certain enzymes within the peroxisome, by using molecular oxygen, remove hydrogen atoms from specific organic substrates (labeled as R), in an oxidative reaction, producing hydrogen peroxide (H2O2, itself toxic):"
+   },
+   {
+    "n": 12,
+    "ad": "The mitochondrion as a mechanometabolic conductor of cancer metastasis: pharmacological insights from the mitochondria-peroxisome interface.",
+    "u": "https://europepmc.org/article/PMC/PMC13747743",
+    "tur": "Kullanıldı",
+    "alinti": "ACOX enzymes generate H2O2 during peroxisomal β-oxidation, whereas catalase removes it; peroxisomes can therefore act as oxidant sources or sinks depending on flux and antioxidant reserve."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "About 25% of the ethanol that humans consume by drinking alcoholic beverages is oxidized to acetaldehyde in this way."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "In addition, when excess H2O2 accumulates in the cell, catalase converts it to H2O through this reaction:"
+   },
+   {
+    "n": 15,
+    "ad": "Vikikitap (İngilizce): Peroxisome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "During catabolism of fatty acid chains in animal cells, peroxisomes break down long fatty acids into medium fatty acids which are then transported to mitochondria where the majority of catabolism happens."
+   },
+   {
+    "n": 16,
+    "ad": "Peroxisome Carrier SLC25A17: Potential Biomarker for Peroxisome Dysfunction and Human Disease",
+    "u": "https://europepmc.org/article/PMC/PMC13299602",
+    "tur": "Kullanıldı",
+    "alinti": "Peroxisomes lack the machinery to produce ATP and depend on import from cytosol, and ATP within peroxisomes is essential for peroxisomal β-oxidation of fatty acid [26]."
+   },
+   {
+    "n": 17,
+    "ad": "Peroxisome Carrier SLC25A17: Potential Biomarker for Peroxisome Dysfunction and Human Disease",
+    "u": "https://europepmc.org/article/PMC/PMC13299602",
+    "tur": "Kullanıldı",
+    "alinti": "BCFAs, such as phytanic acid, cannot be directly oxidized by β-oxidation, because a methyl group is present on the third carbon atom [31]."
+   },
+   {
+    "n": 18,
+    "ad": "Peroxisome Carrier SLC25A17: Potential Biomarker for Peroxisome Dysfunction and Human Disease",
+    "u": "https://europepmc.org/article/PMC/PMC13299602",
+    "tur": "Kullanıldı",
+    "alinti": "These findings highlight the importance of SLC25A17 in BCFA metabolism and suggest a potential link to human peroxisomal disorders, such as Refsum syndrome and Zellweger syndrome, which are characterized by the accumulat…"
+   },
+   {
+    "n": 19,
+    "ad": "Peroxisome Dysfunction and Steatotic Liver Disease.",
+    "u": "https://europepmc.org/article/PMC/PMC12427983",
+    "tur": "Kullanıldı",
+    "alinti": "Ether lipid synthesis is initiated in the peroxisome and completed in the ER [23]."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Plasmalogen is the most abundant phospholipid in myelin."
+   },
+   {
+    "n": 21,
+    "ad": "Vikikitap (İngilizce): Peroxisome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "However, in yeast and plant cells, catabolism of fatty acid chains happens only in the peroxisome and the mitochondria is not involved."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "In higher plants, peroxisomes contain also a complex battery of antioxidative enzymes such as superoxide dismutase, the components of the ascorbate-glutathione cycle, and the NADP-dehydrogenases of the pentose-phosphate …"
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "In contrast, when the yeasts were supplied with long-chain fatty acids as sole carbon source up to 20 to 25 large peroxisomes can be formed."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Other peroxisomal functions include the glyoxylate cycle in germinating seeds (\"glyoxysomes\"), photorespiration in leaves, glycolysis in trypanosomes (\"glycosomes\"), and methanol and amine oxidation and assimilation in s…"
+   },
+   {
+    "n": 25,
+    "ad": "Vikikitap (İngilizce): Peroxisome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Peroxisomal disorders may result due to abnormalities in single enzymes or groups of proteins that are necessary for normal peroxisome function."
+   },
+   {
+    "n": 26,
+    "ad": "Vikikitap (İngilizce): Peroxisome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "These disorders can affect a range of organ systems, but problems with the nervous system are the most commonly observed."
+   },
+   {
+    "n": 27,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "Peroxisome biogenesis disorders (PBDs) represent a heterogeneous group of inherited metabolic diseases characterized by impaired assembly of peroxisome and subsequent dysfunction [1,2]."
+   },
+   {
+    "n": 28,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "These disorders present with a wide spectrum of clinical severity, ranging from the most severe form, Zellweger syndrome (ZS), to milder presentations such as neonatal adrenoleukodystrophy (NALD) and infantile Refsum dis…"
+   },
+   {
+    "n": 29,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "A hallmark of many PBDs is the accumulation of very-long-chain fatty acids (VLCFAs) in body fluids and tissues due to impaired peroxisomal β-oxidation [4]."
+   },
+   {
+    "n": 30,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "However, atypical cases exhibiting normal VLCFA levels despite clear evidence of PBD have been reported [5,6], challenging the reliance on VLCFA levels as a sole diagnostic criterion."
+   },
+   {
+    "n": 31,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "The PEX6 gene, encoding peroxisome assembly factor 2, is pivotal in peroxisome biogenesis and is implicated in a significant subset of PBD cases [7-9]."
+   },
+   {
+    "n": 32,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "Mutations in PEX6 are linked to a broad spectrum of PBD phenotypes [1,7-9]."
+   },
+   {
+    "n": 33,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "While many mutations result in severe PBDs, such as ZS, marked by the complete absence of functional peroxisomes [7,11], others can manifest as milder phenotypes like NALD or Infantile Refsum disease [1,8,16]."
+   },
+   {
+    "n": 34,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "This significant clinical heterogeneity arises not only from the affected gene but also from the specific nature and location of the mutation within PEX6 [1,9,16]."
+   },
+   {
+    "n": 35,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "Missense mutations, which may retain residual PEX6 protein function, often lead to milder clinical presentations [2,7,8], whereas nonsense mutations causing premature truncation of the PEX6 protein typically result in mo…"
+   },
+   {
+    "n": 36,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "As shown in Fig. 1, The peroxisomal AAA–ATPase complex, encompassing PEX1, PEX6, and PEX26, is essential for suppressing pexophagy [14,35]."
+   },
+   {
+    "n": 37,
+    "ad": "Unraveling PEX6: insights into very-long-chain fatty acid levels and peroxisome biogenesis disorders in pediatric populations.",
+    "u": "https://europepmc.org/article/PMC/PMC12963734",
+    "tur": "Kullanıldı",
+    "alinti": "Disruptions in this complex, commonly observed in PBDs, lead to increased pexophagy, resulting in the accelerated degradation of peroxisomes and contributing substantially to the disease phenotype [13,14]."
+   },
+   {
+    "n": 38,
+    "ad": "Vikikitap (İngilizce): Peroxisome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Adrenoleukodystrophy: a fatal inherited X-linked disorder that leads to extensive brain damage and adrenal gland failure."
+   },
+   {
+    "n": 39,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "α-oxidation of phytanic acid"
+   },
+   {
+    "n": 40,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "One of the roles of peroxisomes in the brain is degrading saturated very long-chain fatty acids, which are enriched in myelin."
+   },
+   {
+    "n": 41,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Plasmalogen is the most abundant phospholipid in myelin."
+   },
+   {
+    "n": 42,
+    "ad": "Vikikitap (İngilizce): Peroxisome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "a lack of plasmalogens causes abnormalities in the myelination of nerve cells"
+   },
+   {
+    "n": 43,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Deficiency of plasmalogens causes profound abnormalities in the myelination of nerve cells, which is one reason why many peroxisomal disorders affect the nervous system."
+   },
+   {
+    "n": 44,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Many inherited peroxisomal disorders manifest with severe neurological symptoms."
+   },
+   {
+    "n": 45,
+    "ad": "Vikikitap (İngilizce): Peroxisome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Along with brain damage, many of these disorders also lead to skeletal and craniofacial dysmorphism, liver dysfunction, progressive sensorineural hearing loss, and retinopathy."
+   },
+   {
+    "n": 46,
+    "ad": "Wikipedia: Peroxisome",
+    "u": "https://en.wikipedia.org/wiki/Peroxisome",
+    "tur": "Kullanıldı",
+    "alinti": "Skin disorders are features of genetic disorders affecting peroxisome function as a result."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Peroxisome",
+   "https://europepmc.org/article/PMC/PMC13747743",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Peroxisome",
+   "https://europepmc.org/article/PMC/PMC13299602",
+   "https://europepmc.org/article/PMC/PMC12427983",
+   "https://europepmc.org/article/PMC/PMC12963734"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
