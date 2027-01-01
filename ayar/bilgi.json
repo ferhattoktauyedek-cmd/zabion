@@ -17978,5 +17978,130 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "n1": {
+  "baslik": "Epitel doku",
+  "baglanti": [
+   "g1",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "do",
+   "n0",
+   "n2",
+   "n3",
+   "n4",
+   "n5",
+   "n6",
+   "n7",
+   "n8",
+   "n9",
+   "n10",
+   "n11",
+   "n12",
+   "n13",
+   "n14",
+   "n15",
+   "n16",
+   "n17",
+   "n18",
+   "n19",
+   "n20",
+   "n21",
+   "or",
+   "orh",
+   "orhDeri",
+   "siÖrtü sistemi",
+   "siÖrtü sistemiDeri",
+   "siDuyu sistemiDeri"
+  ],
+  "metin": "## Epitel Dokunun Temel Tanımı ve Genel Özellikleri\nEpitel doku; vücudun iç ve dış yüzeyini örten, hücreleri birbirine çok sıkı tutunan ve aralarında çok az ekstraselüler matriks bulunan özelleşmiş bir temel hayvansal doku tipidir. Bu doku, organizmanın sınırlarını oluşturarak dış çevre ile iç ortam arasındaki fiziksel ve kimyasal ayrımı sağlar ve vücudun tüm yüzeylerinin içini ve dışını döşer. [1]\n\nEmbriyolojik köken açısından epitel hücreleri, gelişmekte olan embriyonun ektoderm, endoderm ve mezoderm olmak üzere üç germinatif tabakasının tümünden köken alır. Bu köken çeşitliliği sayesinde ektoderm derinin epidermisini, endoderm sindirim kanalının iç yüzeyini, mezoderm ise vücut boşluklarının iç örtülerini oluşturur. [2]\n\nEpitel dokunun en belirgin fiziksel özelliklerinden biri **avasküler** (kan damarı içermeyen) yapıda olmasıdır. Bu doku içinde kan veya lenf damarları bulunmadığı için hücreler gereksinim duydukları besin maddelerini ve oksijeni doğrudan alamazlar. Beslenme mekanizması, altlarında yer alan bağ dokusundaki kan damarlarından gelen maddelerin bazal membran üzerinden **difüzyon** (maddelerin yoğunluk farkıyla geçişi) yoluyla taşınmasıyla gerçekleşir. [3]\n\n## Epitel Hücrelerinin Polaritesi ve Yüzey Özellikleri\nEpitel hücrelerinin **apikal yüzey** (hücrenin vücut sıvısına veya dış ortama bakan serbest yüzeyi), **bazal yüzey** (hücrenin altındaki tabakaya oturan yüzeyi) ve **lateral yüzey** (komşu hücrelerle temas eden yan yüzeyleri) arasında yapısal ve işlevsel bakımdan belirgin farklılıklar bulunur; bu durum hücrenin **polarite** (hücre içi yapıların ve işlevlerin belirli bir kutba doğru organize olması durumu) özelliği kazanmasını sağlar. Apikal yüzey serbest bir biçimde vücut sıvısına veya dış ortama bakarken, bazal yüzey epitel dokunun büyümesi ve yaralanma sonrası yenilenmesi için üzerinde büyüdüğü bir iskele görevi gören bazal membran üzerine oturur. [4]\n\n\nApikal yüzeylerde bazı özel yapılar yer alabilir; örneğin solunum epitelinde yoğun olarak bulunan silialar (silli uzantılar), hücrelerin bir tüp veya tübül oluşturacak şekilde kutuplaşmış bir tabaka hâlinde dizilmesiyle lümene doğru uzanır. Birincil silialar, hücre dışı çevrenin kimyasal uyaranlarını (**kemosepsiyon**), sıcaklık değişimlerini (**termosepsiyon**) ve mekanik duyularını (**mekanosepsiyon**) algılayarak hücre dışı ortamdaki çözünebilir faktörler dahil olmak üzere spesifik sinyalleşme ipuçlarını aracı eden duyusal bir rol oynar. Bu silialar ayrıca çözünebilir bir protein salgılayarak sıvı akışının aşağı yönde bir etki yaratmasını sağlayan salgısal bir işleve de sahiptir ve eğer hareketli iseler sıvı akışına aracılık eder. [5]\n\n\nLateral ve diğer yüzeylerde epitel dokularında sayıca çok bol bulunan hücrelerarası bağlantılar (**cell junctions**), komşu hücreler arasındaki veya bir hücre ile ekstraselüler matriks arasındaki etkileşimleri düzenler ve böylece epitelin paraselüler bariyerine katkı sağlayarak paraselüler taşınımı denetler. Bu polarize yapı ve yüzey özellikleri organizmanın sınırlarını koruma, seçici madde alışverişi yapma ve dış çevreyi algılama gibi temel fizyolojik süreçlerin eksiksiz yürütülmesini tetikler; aksaması durumunda ise doku bütünlüğü ve bariyer işlevleri bozulur. [6]\n\n## Hücrelerarası Bağlantılar ve Sıkı Tutunma Kompleksleri\nHücrelerarası bağlantılar (**cell junctions**), epitel dokularında sayıca çok bol bulunan ve komşu hücreler arasındaki ya da bir hücre ile ekstraselüler matriks arasındaki etkileşimleri düzenleyen özel yapılardır. Bu yapılar, epitel dokusunun seçici bariyer özelliklerini korumasını ve maddelerin hücreler arasından geçişini (paraselüler taşınım) denetlemesini sağlar; aksaması durumunda doku bütünlüğü ve seçici bariyer işlevleri ortadan kalkar. Beş temel tip hücrelerarası bağlantı bulunur ve her biri farklı protein komplekslerinden oluşarak dokunun mekanik ve fizyolojik dayanıklılığını tetikler.\nDİPNOT: P1 | KULLANILDI | Cell junctions are especially abundant in epithelial tissues.\n\nKomşu hücreler arasında su ve çözünen maddelerin sızmasını önleyen bir mühür oluşturan yapılara **tight junction** (sıkı bağlantı) adı verilir. Bu yapılar, transmembran protein çiftlerinden oluşur ve hücreler arasında sıvı veya çözünmüş moleküllerin sızmasını engellemek amacıyla bir bariyer meydana getirir. Bu mekanizma sayesinde epitel, iki farklı komşu ortam arasındaki sıvı içeriğinin karışmasını önler; aksaması halinde moleküller kontrolsüz bir şekilde sızarak dokular arası dengeyi bozar.\nDİPNOT: P1 | KULLANILDI | Tight junctions are a formed by pairs of trans-membrane proteins that form a seal to prevent water or solutes from leaking between cells.\n\nKomşu hücrelerin sitoskeletal mikrofilamentlerinin (hücre iskeletinin mikrofilamentlerinin) birbirleriyle etkileşime girmesini sağlayan yapılara **adherens junction** denir. Bu bağlantılar, hücrelerin birbirine tutunmasını kolaylaştıran mekanik bir ağ oluşturur ve komşu hücreler arasında yapısal bir iletişim kurar. Bu etkileşim zinciri, epitel hücre tabakasının mekanik gerilimlere karşı ortak bir direnç göstermesini tetikler; bu bağlantının başarısız olması durumunda hücre tabakası mekanik bütünlüğünü yitirir ve birbirinden ayrılır.\nDİPNOT: P1 | KULLANILDI | Adherens junctions allow the cytoskeletal microfilaments of adjacent cells to interact with one another.\n\nHücrelerin birbirine güçlü bir şekilde bağlanmasını sağlayan komplekslere **desmozom** adı verilir. Bu yapılar, hücreler arası yapışmayı sağlayan cadherin (**cadherin**) proteinlerini ara filamentlerle (**intermediate filaments**) birbirine bağlayarak sağlam bir tutunma yüzeyi oluşturur. Bu moleküler köprüleme, epitel hücrelerinin mekanik stres altında bile kopmamasını tetikler; aksaması halinde doku gerilime karşı dayanıksız hâle gelir ve hücreler arası bağlantılar kopar.\nDİPNOT: P1 | KULLANILDI | Desmosomes allow cells to form strong attachments to one another by connecting cadherins and intermediate filaments.\n\nDesmozomlara benzeyen ancak hücrelerin ekstraselüler matriks ile bağlantı kurmasını sağlayan yapılara **hemidesmozom** denir. Bu yapılar, hücre yüzeyindeki cadherin proteinleri yerine integrin (**integrin**) adı verilen proteinleri kullanarak hücreyi alttaki matrikse bağlar. Bu mekanizma, epitel hücre tabakasının temel yapısına sağlam bir şekilde demirlenmesini tetikler; aksaması durumunda epitel tabakası alttaki dokudan ayrılarak yerini kaybeder.\nDİPNOT: P1 | KULLANILDI | Hemidesmozomlar desmozomlara benzetilir ancak hücresel bağlanmayı ekstraselüler matrikse aracı ederler ve cadherinler yerine integrinleri kullanırlar.\n\nKomşu hücrelerin sitoplazmalarını birbirine doğrudan bağlayan yapılara **gap junction** adı verilir. Bu yapılar, altı adet connexin (**connexin**) proteininin bir araya gelerek bir connexon (**connexon**) oluşturduğu özel kanallar aracılığıyla çalışır. Bu kanallar, hücreler arasında küçük moleküllerin ve iyonların doğrudan geçişini sağlayarak hücresel iletişim ağını tetikler; aksaması durumunda hücreler arası eşgüdüm ve metabolik sinyal alışverişi kesintiye uğrar.\nDİPNOT: P1 | KULLANILDI | Gap junctions connect the cytoplasm of adjacent cells and are made up of proteins called connexins (six of which come together to make a connexion).\n\n## Bazal Lamina ve Ekstraselüler Matriks Etkileşimi\nEpitel hücrelerinin bazal yüzeyi, alttaki dokudan ayıran ve epitelin büyümesini ve yaralanmalardan sonra yenilenmesini tetikleyen bir iskele görevi gören bazal membran üzerine oturur. Bu bazal membran, epitel hücreleri tarafından salgılanan glikoprotein yapısındaki **laminin** moleküllerinden oluşan bazal lamina ile bağ dokusu tarafından salgılanan kolajen proteinlerinden oluşan ve bazal laminanın hemen altında yer alan retiküler laminadan meydana gelir. Bu iki katmanın birleşimi, epitel dokunun alttaki dokularla yapısal bütünlüğünü sağlamasını tetikler; aksaması durumunda epitel tabakası mekanik ve yapısal desteğini kaybederek alt dokudan ayrılma riskiyle karşı karşıya kalır.\nDİPNOT: P1 | KULLANILDI | The basal lamina is made up of laminin (glycoproteins) secreted by epithelial cells. The reticular lamina beneath the basal lamina is made up of collagen proteins secreted by connective tissue.\n\n## Epitel Dokunun Sınıflandırılması ve Kat Mimarisi\nEpitel dokunun organizasyonunu ve hücre katmanlarının düzenlenmesini anlamak için iki temel kriter kullanılır: hücrelerin kat sayısı ve bu katları oluşturan hücrelerin geometrik şekilleri. Epitel tabakası sadece bir hücre kalınlığında ise bu yapı **tek katlı epitel** olarak adlandırılır ve her bir hücre alttaki bağ dokusundan ayıran bazal membran ile doğrudan temas kurar. Buna karşın, iki veya daha fazla hücre katmanından oluşan yapılar **çok katlı epitel** sınıfına girer ve bu mekanik direnç gerektiren dokularda aşınan üst katmanların alt katmanları açığa çıkarmadan dökülmesini sağlar. Bu sınıflandırma sürecini tetikleyen temel faktör, dokunun bulunduğu bölgenin maruz kaldığı fiziksel veya kimyasal baskının derecesidir; aksaması durumunda epital tabakası yıpranarak altındaki dokuları koruma işlevini yitirir. [7]\n\nHücrelerin kat mimarisini belirleyen temel şekil çeşitleri yassı, kübik ve prizmatiktir ve bu geometrik formlar hem tek katlı hem de çok katlı dokularda temel birim olarak yer alır. **Yassı epitel** hücreleri geniş ve düzleşmiş eliptik çekirdeklere sahip olup ince bir bariyer oluştururken, **kübik epitel** hücreleri eşit boyutlarda ve yuvarlak çekirdeklere sahip küp benzeri yapılar sergiler. Yüksek prizmatik formdaki **prizmatik epitel** hücreleri ise uzun eksene paralel yerleşmiş çekirdeklerle karakterizedir ve bu temel şekiller emilim, filtrasyon ya da koruma gibi fizyolojik rolleri doğrudan belirler. [8]\n\nÇok katlı epitel dokularında hücre şekilleri apikal yüzeye doğru gittikçe yassılaşır ancak en tabarktaki bazal hücreler yassı, kübik veya prizmatik formda kalabilir. Bu katmanlaşma dinamikleri, özellikle sindirim veya üreme kanallarının iç yüzeylerinde hücrelerin sürekli yenilenmesini ve mekanik hasara karşı direnç kazanmasını tetikler. Hücre şekillerinin ve katman sayısının doğru belirlenmesi, patolojik incelemelerde doku kökeninin ve olası kanser türlerinin teşhis edilmesinde kritik bir rol oynar. [9]\n\n## Tek Katlı Epitel Çeşitleri ve Fizyolojik Rolleri\nTek katlı epitel doku, her hücresi altındaki bağ dokudan ayıran **bazal lamina** ile doğrudan temas eden, sadece tek bir hücre kalınlığındaki unilayered yapıdır. Bu mimari düzen, tüm hücrelerin alt tabakayla kurduğu kesintisiz ilişki sayesinde madde alışverişini hızlandırır ve moleküllerin katmanlar arasında uzun mesafeler kat etmesini engeller. Bu kategoride yer alan **tek katlı yassı epitel**, geniş ve düzleşmiş eliptik çekirdeklere sahip hücrelerden oluşur ve ince yapısı sayesinde difüzyon ile filtrasyon süreçlerini doğrudan kolaylaştırır.\n\nDİPNOT: P2 | KULLANILDI | Simple epithelium is a single layer of cells with every cell in direct contact with the basement membrane that separates it from the underlying connective tissue.\n\nBuna karşın eşit boyutlarda ve yuvarlak çekirdeklere sahip küp benzeri hücrelerden oluşan **tek katlı kübik epitel**, salgı ve seçici emilim gibi metabolik süreçlerin yoğun olduğu bölgelerde yer alır. Yüksek eksene sahip uzun hücrelerden kurulan **tek katlı prizmatik epitel** ise sindirim kanalında sindirilmiş besinlerin ve suyun emilimini optimize etmek amacıyla geniş bir yüzey alanı sunar. Bu temel tiplerin ince hücre bariyeri; difüzyon, filtrasyon, salgı ve seçici **absorpsiyon** (emilim) gibi fizyolojik işlevlerin aksamadan yürütülmesini tetikler.\n\nDİPNOT: P1 | YORUMLANDI | Functions of epithelial cells include diffusion, filtration, secretion, selective absorption, germination, and transcellular transport.\n\n## Çok Katlı Epitel Çeşitleri ve Mekanik Direnç\n**Çok katlı epitel** (compound epithelium), tek katlı epitel dokudan farklı olarak birden fazla hücre katmanından meydana gelir ve bu çok katmanlı mimari yapı, özellikle mekanik veya kimyasal zararlara maruz kalan vücut yüzeylerinin korunmasını tetikler. Bu doku tipi, en üst katmandaki hücrelerin aşınarak dökülmesine olanak tanır; bu kayıp gerçekleştiğinde bile alt katmanlardaki epitel hücreleri korunmaya devam eder ve böylece alt dokuların dış etkenlere açık hale gelmesi engellenir.\n\nÇok katlı epitel hücrelerinin morfolojik özellikleri katmanların konumuna göre değişir; en dıştaki (apikal) katmanlara doğru ilerledikçe hücreler yassılaşırken, en derindeki (bazal) katmanlarda hücreler yassı, kübik veya prizmatik formlarda bulunabilir. Hücre katmanlarının bu şekilde istiflenmesi, dokunun mekanik streslere karşı direnç göstermesini sağlayan fiziksel bir bariyer oluşturur ve bu süreç, dokunun bütünlüğünün korunmasında kritik bir rol oynar.\n\nVücutta mekanik koruma sağlayan bu yapıların en belirgin örneklerinden biri, insan derisinin en dış tabakasını oluşturan ve ölü, yassı, katmanlar halindeki hücrelerden kurulan **keratinli çok katlı yassı epitel** dokusudur. Buna karşın ağzın iç yüzeyini, yemek borusunu, vajinayı ve rektumun bir bölümünü döşeyen dokular ise canlı hücrelerden oluşan **keratinsiz çok katlı yassı epitel** ile kaplanmıştır; bu farklılık, ilgili bölgelerin maruz kaldığı sürtünme ve mekanik zorlanma derecelerine göre şekillenir. [10]\n\nÇok katlı epitel türleri arasında yer alan ve gerilim miktarına bağlı olarak hücreleri yassı ile kübik arasında şekil değiştirebilen **değişici epitel** (transitional epithelium), özellikle idrar kesesi gibi hacmi sürekli değişen organların iç yüzeyinde mekanik esneklik ve koruma sağlar. Organ gerildiğinde hücreler yassılaşarak yüzey alanını genişletirken, gerilim azaldığında kübik forma geri döner; bu mekanik uyum yeteneği, epitel tabakasının yırtılmasını önleyerek organ bütünlüğünün aksamadan sürmesini tetikler. [11]\n\n## Yalancı Çok Katlı Epitel ve Özel Varyasyonlar\n**Yalancı çok katlı prizmatik epitel** dokusunda, daha uzun olan prizmatik epitel hücrelerinin kesitlerinde nükleusların farklı yüksekliklerde yer alması, dokunun sanki birden çok katmandan oluştuğu izlenimini uyandırır. Bu yapısal illüzyon, gerçekte tüm hücrelerin tabandaki zar ile doğrudan temas kurmasına rağmen, mikroskop altında katlı bir görünüm sergilemesine yol açar.\nDİPNOT: P2 | KULLANILDI | However, when taller simple columnar epithelial cells are viewed in cross section showing several nuclei appearing at different heights, they can be confused with stratified epithelia.\n\nBu özel nükleus dizilimi ve hücre yerleşimi sayesinde doku, tek katlı yapısını korurken katlı epitel taklidi yapar ve bu durum histolojik olarak **yalancı çok katlı epitel** şeklinde tanımlanır. Dokuyu oluşturan tüm hücreler bazal lamina ile doğrudan temas halinde bulunduğundan, besin maddeleri alt dokudan difüzyonla kesintisiz bir şekilde aktarılır.\nDİPNOT: P1 | KULLANILDI | In some tissues, a layer of columnar cells may appear to be stratified due to the placement of the nuclei.\n\nBu özel doku mimarisinin fizyolojik açıdan en belirgin örneklerinden biri, solunum sisteminin iç yüzeyini döşeyen **solunum epiteli** yapılarıdır. Solunum yollarında bulunan bu epitel hücreleri, dış ortamdan gelen yabancı partiküllerin tutulması ve uzaklaştırılmasında kritik roller üstlenir.\nDİPNOT: P9 | KULLANILDI | Some epithelial cells are ciliated, especially in respiratory epithelium, and they commonly exist as a sheet of polarised cells forming a tube or tubule with cilia projecting into the lumen.\n\n## Temel Epitel Tiplerinin Genel Tanıtımı\nEpitel doku organizmada işlevlerine ve yapılarına göre çeşitlenir, bunlar arasında örtü epiteli, salgı epiteli ve duyu epitelleri temel kategorileri oluşturur. Örtü epiteli, vücudun iç ve dış yüzeyini örten hücre tabakalarıdır. Salgı epiteli, salgı bezlerinin büyük çoğunluğunu oluşturan özelleşmiş yapıları kapsar. Duyu epiteli ise dış çevreden gelen uyarıları almakla görevli özelleşmiş epitel hücre gruplarını ifade eder.",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikipedi (Türkçe): Epitel doku",
+    "u": "https://tr.wikipedia.org/wiki/Epitel_doku",
+    "tur": "Kullanıldı",
+    "alinti": "Epitel doku, Epitelyum ya da Örtü doku, vücudun iç ve dış yüzeyini örten, araları çok sıkı olan epitel hücrelerinden oluşmuş, altlarında bazal lamina denilen bir tabaka bulunduran, özelleşmiş bir dokudur."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Epitel doku",
+    "u": "https://tr.wikipedia.org/wiki/Epitel_doku",
+    "tur": "Kullanıldı",
+    "alinti": "Epitel hücreleri, gelişmekte olan embriyonun üç germinatif tabakası olan ektoderm, endoderm ve mezodermden köken alır ve epitel hücrelerde mitoz bölünme görülür."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Glandular epithelium",
+    "u": "https://en.wikipedia.org/wiki/Epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "Epithelial tissue has a nerve supply, but no blood supply and must be nourished by substances diffusing from the blood vessels in the underlying tissue."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Glandular epithelium",
+    "u": "https://en.wikipedia.org/wiki/Epithelium",
+    "tur": "Yorumlandı",
+    "alinti": "The basal surface of epithelial tissue rests on a basement membrane and the free/apical surface faces body fluid or outside."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Glandular epithelium",
+    "u": "https://en.wikipedia.org/wiki/Epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "Some epithelial cells are ciliated, especially in respiratory epithelium, and they commonly exist as a sheet of polarised cells forming a tube or tubule with cilia projecting into the lumen."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Glandular epithelium",
+    "u": "https://en.wikipedia.org/wiki/Epithelium",
+    "tur": "Yorumlandı",
+    "alinti": "Cell junctions are especially abundant in epithelial tissues."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Glandular epithelium",
+    "u": "https://en.wikipedia.org/wiki/Epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "These can be arranged in a singular layer of cells, which is known as simple epithelium, as either simple squamous, simple columnar, or simple cuboidal. They can also have layers of two or more cells, known as stratified…"
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Glandular epithelium",
+    "u": "https://en.wikipedia.org/wiki/Epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "In general, epithelial tissues are classified by the number of their layers and by the shape and function of the cells. The basic cell types are squamous, cuboidal, and columnar, classed by their shape."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Glandular epithelium",
+    "u": "https://en.wikipedia.org/wiki/Epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "Cells flatten as the layers become more apical, though in their most basal layers, the cells can be squamous, cuboidal, or columnar."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Glandular epithelium",
+    "u": "https://en.wikipedia.org/wiki/Epithelium",
+    "tur": "Yorumlandı",
+    "alinti": "The outermost layer of human skin is composed of dead stratified squamous, keratinized epithelial cells."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Glandular epithelium",
+    "u": "https://en.wikipedia.org/wiki/Epithelium",
+    "tur": "Yorumlandı",
+    "alinti": "Transitional epithelium has cells that can change from squamous to cuboidal, depending on the amount of tension on the epithelium."
+   }
+  ],
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/Epitel_doku",
+   "https://en.wikipedia.org/wiki/Epithelium"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
