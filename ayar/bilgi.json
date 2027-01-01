@@ -10164,5 +10164,152 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerHücre zarı": {
+  "baslik": "Hücre zarı",
+  "baglanti": [
+   "OrganellerHücre duvarı",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerProkaryot hücreler",
+   "Hücreler ve virüslerBakteriler",
+   "Hücreler ve virüslerE. coli",
+   "Hücreler ve virüslerSiyanobakteri",
+   "Hücreler ve virüslerArkeler",
+   "Hücreler ve virüslerHalobacterium",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerNöron",
+   "Hücreler ve virüslerBitki hücresi",
+   "Hücreler ve virüslerMantar hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "Hücreler ve virüslerSperm hücresi",
+   "Hücreler ve virüslerYumurta hücresi",
+   "Hücreler ve virüslerProtist hücreleri",
+   "Hücreler ve virüslerParamesyum",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaPasif taşıma",
+   "MekanizmaBasit difüzyon",
+   "MekanizmaKolaylaştırılmış difüzyon",
+   "MekanizmaOsmoz",
+   "MekanizmaAktif taşıma",
+   "MekanizmaSodyum-potasyum pompası",
+   "MekanizmaEndositoz",
+   "MekanizmaFagositoz",
+   "MekanizmaPinositoz",
+   "MekanizmaEkzositoz",
+   "MekanizmaHücre sinyalleşmesi",
+   "MekanizmaReseptörler",
+   "Mekanizmaİkincil haberciler"
+  ],
+  "metin": "## Zar yapısı ve akışkan-mozaik model\nHücre zarı, hücreyi dış ortamdan ayıran ve hücre içi kararlılığı koruyan dinamik bir sınırdır. Tarihsel süreçte zarın yapısını açıklamak amacıyla çeşitli modeller öne sürülmüştür; günümüzde geçerliliğini koruyan temel yaklaşım 1972 yılında S. J. Singer ve G. L. Nicolson tarafından geliştirilen **akışkan-mozaik model**dir. Bu modelden önce Danielli ve Davson ile Robertson tarafından önerilen modeller, zarın üç tabakalı yapısını ve pasif geçirgenliğini kısmen açıklasa da, proteinlerin zar içerisindeki dinamik dağılımını ve aktif taşıma mekanizmalarını göstermekte yetersiz kalmıştır. Akışkan-mozaik modele göre biyolojik zarlar, lipit ve protein moleküllerinin serbestçe yayılabildiği iki boyutlu sıvılar olarak kabul edilir. [1]\n\nBu mimarinin temelini oluşturan **fosfolipit çift katmanı**, hidrofobik (suyu sevmeyen) yağ asidi kuyruklarının iç kısımda birbirine bakması ve hidrofilik (suyu seven) başların dış tarafta sulu ortama dönük sıralanmasıyla oluşur. Bu özel düzenlenme, amino asitler, nükleik asitler, karbonhidratlar ve iyonlar gibi polar çözünen maddelerin zardan serbestçe geçişini engellerken, hidrofobik moleküllerin pasif difüzyonuna olanak tanır. Böylece hücre, zar yapısı aracılığıyla madde alışverişini denetleme yeteneği kazanır. [2]\n\nModelin mozaik yönünü ise zar proteinleri belirler; bu proteinler sürekli bir tabaka oluşturmak yerine, lipit denizi içerisinde mozaik bir biçimde dağılırlar. Lipit tabakasının içine gömülü olan **intrinsik protein**ler ile yağ tabakasının her iki yüzeyinde yer alan **ekstrinsik protein**ler, zarın yapısına katılır ve dışarıya almaç denilen özel bölgelerle açılır. Zardaki protein elemanları şekillerine göre kabaca çubuk ve küre şeklinde ikiye ayrılırken, lipit yapraklarını baştan başa kat eden transmembran proteinler polar olmayan lipit iç kısımlarla etkileşime girer. [3]\n\nZarın akışkan yapısı, moleküllerin sabit olmadığını, birbirine zayıf bağlarla bağlı bireysel lipitlerin ve proteinlerin lateral (yansal) olarak hareket edebildiğini gösterir. Lipitlerin bu yansal hareketi en fazla kolesterol içermeyen zarlarda görülürken, proteinler de belirli sınırlar içinde ancak lipitlerden daha az bir hareketlilik sergiler. Bu akışkanlık ve dinamik organizasyon, hücrenin madde taşınması, reseptör kontrolü ve hücresel sinyalleşme gibi hayatsal işlevlerini kesintisiz sürdürmesini sağlar. [4]\n\n## Lipit çeşitliliği ve asimetri\nFosfolipit çeşitleri, hücre zarının temel iskeletini oluşturan amfipatik lipitlerin yapısal çeşitliliğini belirler. Zar yapısında en bol bulunan ve toplam lipitlerin çoğunluğunu oluşturan **fosfolipit** molekülleri, suyu seven **hidrofilik** baş bölgeleri ile suyu sevmeyen **hidrofobik** kuyruk kısımlarından meydana gelir. Bu kuyrukları oluşturan yağ asidi zincirlerinin uzunluğu genellikle 16 ile 20 karbon atomu arasında değişir ve doymuş ya da doymamış yapıda olabilir. Çift bağ içeren doymامış yağ asitleri zarda kıvrımlara neden olarak moleküllerin sıkıca paketlenmesini engeller ve zarın akışkanlığını artırır. [5]\n\nKolesterolün akışkanlığa etkisi, sıcaklık değişimlerine karşı hücre zarının kararlılığını korumasını sağlayan kritik bir süreçtir. Ökaryot hücrelerde fosfolipitlerin hidrofobik kuyrukları arasındaki düzensiz boşluklara yerleşen **kolesterol**, zara sertlik ve direnç kazandırır. Yüksek sıcaklıklarda kolesterol, fosfolipit yağ asidi zincirlerinin hareketini engelleyerek zar akışkanlığını azaltır ve küçük moleküllere karşı geçirgenliği düşürür. Soğuk sıcaklıklarda ise tam tersi bir mekanizma devreye girer; kolesterol molekülleri yağ asidi zincirlerinin sıkıca paketlenmesini ve aralarındaki etkileşimi engeller. Bu durum, donmayı önleyen bir antifriz gibi işlev görerek zarın katılaşmasını engeller ve uygun akışkanlık düzeyini korur. [6]\n\nZar asimetrisi, plazma zarını oluşturan iki ayrı tabakanın, yani iç ve dış yaprakların kimyasal bileşimleri ve yapısal özellikleri açısından birbirinin aynısı olmama durumunu ifade eder. Fosfolipit molekülleri ve zar bileşenleri her iki yaprak arasında eşit olarak dağılmaz; örneğin glikolipitler ve glikoproteinlerin karbonhidrat kısımları ile bazı özel lipit türleri hücre dışı yüzeyde yoğunlaşır. Bu durum, zarın iç yüzeyinin sitoplazma ile etkileşime girmesini ve iskelet elemanlarıyla bağlanmasını sağlarken, dış yüzeyinin hücreler arası tanıma ve sinyal alma gibi çevresel görevleri yerine getirmesine olanak tanır. [7]\n\n## Zar proteinleri ve lateral hareket\n\n\n## Seçici geçirgenlik ve pasif taşıma\nHücre zarı, hücrenin iç kısmını dış ortamdan fiziksel olarak ayırırken, besinlerin içeri alınmasını ve atıkların dışarı verilmesini düzenleyen **seçici geçirgen** (semipermeabl) bir katmandır. Bu seçici geçirgenlik özelliği sayesinde zar, küçük moleküllerin ve iyonların geçişini denetleyerek hücre içi ortamın özgün yapısının korunmasına yardımcı olur. Madde taşınması iki temel yolla gerçekleşir; bunlardan ilki hücrenin metabolik enerji harcamadığı **pasif taşıma** (passive transport) sürecidir.\n\nKüçük moleküllerin ve iyonların, zarın iki tarafındaki derişim farkına bağlı olarak zardan geçişi pasif taşıma ile sağlanır. Karbondioksit ve oksijen gibi bazı maddeler, hücre zarından doğrudan **difüzyon** (diffusion) yoluyla geçebilir. Derişim farkı nedeniyle zarın iki tarafında farklı yoğunluklar oluşur ve bu durum bir derişim gradyanı meydana getirir. Küçük moleküller ve iyonlar, zarı dengelemek amacıyla yoğun oldukları yüksek derişim bölgesinden az oldukları düşük derişim bölgesine doğru serbestçe hareket eder. Bu süreç hücre enerjisi gerektirmez ve tamamen her iki taraftaki derişim gradyanı tarafından itici bir güçle tetiklenir.\n\nDerişim gradyanı, yarı geçirgen bir zar boyunca suyun ozmotik akışını da belirler; biyolojik sistemlerde çözücü olan su, tıpkı pasif difüzyonda olduğu gibi enerji harcanmadan derişim gradyanı yönünde hareket eder. Su en yaygın çözücü olmakla birlikte, bu akış kuralı diğer sıvılar, süperkritik sıvılar ve gazlar için de geçerlidir. Hücre zarı bazı moleküller ve iyonlar için bir bariyer görevi gördüğünden, bu maddeler zarın iki yanında farklı konsantrasyonlarda bulunabilir ve difüzyon bu eşitsizliği gidermeyi tetikler. [8]\n\n\nŞekerler veya amino asitler gibi besin maddeleri ile metabolizma ürünleri, lipit tabakasının hidrofobik yapısından dolayı doğrudan geçemez ve **transmembran protein** (transmembrane protein) kanalları ile taşıyıcılar aracılığıyla zarı aşar. Bu moleküller, akvakorinler gibi protein kanalları üzerinden **kolaylaştırılmış difüzyon** (facilitated diffusion) ile pasif olarak yayılabilir veya transmembran taşıyıcılar tarafından pompalanabilir. Genellikle permeaz olarak da adlandırılan bu protein kanal proteinleri oldukça özgündür; yalnızca sınırlı çeşitlilikteki kimyasal maddeleri, hatta çoğunlukla tek bir maddeyi tanır ve taşır. [9]\n\n## Aktif taşıma ve taşıyıcı sistemler\nHücre zarının iç ve dış yüzeyleri arasındaki kimyasal dengeyi korumak veya maddeleri **konsantrasyon gradyanı**na (concentration gradient) karşı taşımak için **aktif taşıma** (active transport) mekanizmaları devreye girer. Pasif taşımadan farklı olarak bu süreç, maddelerin doğal yayılım eğiliminin aksine, düşük derişimli bir ortamdan yüksek derişimli bir ortama doğru gerçekleşmesini sağlar ve bu nedenle hücrenin enerji harcamasını zorunlu kılar. Zarların iç kısmının hidrofobik yapısı polar moleküllerin ve yüklü iyonların serbest geçişini engellediğinden, bu enerji bağımlı süreç özgül taşıyıcı proteinler aracılığıyla yürütülür. Eğer bu mekanizmalar aksarsa, hücre içi ve dışı iyon dengesi bozulur, hayati metabolik gradyanlar çöker ve hücre osmotik dengesini kaybederek zarar görür. [10]\n\nHücre zarında madde iletimini sağlayan bu sistemler temel olarak **uniport** (uniport) ve **kotransport** (cotransport) olmak üzere ikiye ayrılır. Uniport sistemleri, tek bir çözünen maddeyi zarın bir tarafından diğer tarafına taşırken proteinin konumunda değişiklik meydana getirir. Kotransport sistemleri ise aynı anda iki farklı çözünen maddeyi lipid tabakasından geçirir; bu taşıma sırasında maddeler ya aynı yönde ya da zıt yönlerde hareket ettirilir. Bu taşıyıcılar sayesinde hücre, dış ortamdaki değişimlerden bağımsız olarak iç kompozisyonunu aktif bir şekilde düzenleyebilir ve gerekli molekülleri en az kayıpla bünyesine alabilir.\n\n## Makromolekül taşınması ve veziküler süreçler\nHücre zarının hidrofobik yapısı ve seçici geçirgenliği, büyük moleküllerin ve partiküllerin protein kanalları veya taşıyıcı sistemler aracılığıyla geçişine izin vermez. Bu durum, katı parçacıkların, büyük moleküllerin ve sıvı damlacıklarının hücre içine alınması veya hücre içindeki maddelerin dışarıya verilmesi için enerji tüketimi gerektiren **veziküler süreçler** (vesicular processes) adı verilen özgül mekanizmaların kullanılmasını zorunlu kılar. Bu süreçler, zarın dinamik yapısı sayesinde hücre içi ve dışı maddelerin kütlesel olarak transferini sağlar. Eğer bu mekanizmalar aksarsa, hücre besin maddelerini alamaz, metabolik atıklarını ve salgılanması gereken ürünleri dışarıya atamaz; bu durum hücresel homeostazın tamamen bozulmasına yol açar. [11]\n\n\nHücre dışındaki büyük moleküllerin veya partiküllerin hücre içine alınması **endositoz** (endocytosis) süreciyle gerçekleştirilir. Bu olayda hücre zarı, içeri alınacak maddenin çevresinde küçük bir içe doğru deformasyon veya **invaginasyon** (invagination) oluşturarak maddeyi yakalar. Bu invaginasyon, hücre zarı dışındaki proteinlerin reseptör olarak görev yapıp çöküntüler halinde kümelenmesi ve ardından zarın sitoplazmik yüzeyinde daha fazla protein ile lipit birikimini teşvik etmesiyle tetiklenir. Oluşan bu deformasyon daha sonra hücre içinde zardan koparak yakalanan maddeyi içeren bir **vezikül** (vesicle) meydana getirir. Endositoz, hücrenin katı parçacıkları yutmasını (\"hücre yemeği\" veya **fagositoz** [phagocytosis]), küçük molekül ve iyonları veya sıvıları almasını (\"hücre içkisi\" veya **pinositoz** [pinocytosis]) ve makromolekülleri içselleştirmesini sağlayan bir yoldur; enerji gerektirdiği için bir aktif taşıma biçimidir. [12]\n\n\nHücre içinde üretilen salgı maddelerinin, hormonların, enzimlerin veya endositozla içeri alınan maddelerin sindirilmeyen artıkları ile gıda kofulunun hücre dışına atılması süreci **ekzositoz** (exocytosis) olarak adlandırılır. Bu süreçte, Golgi aygıtından tomurcuklanan salgı vezikülü veya atık içeren koful, sitoskeletal elemanlar aracılığıyla hücrenin iç kısmından yüzeye doğru hareket ettirilir. Vezikül zarı plazma zarıyla temas ettiğinde, iki çift tabakanın lipit molekülleri kendilerini yeniden düzenler ve böylece iki membran birbiriyle füzyona uğrar. Birleşen zar üzerinde bir geçit açılır ve vezikül içerdiği maddeleri hücre dışına boşaltır; ayrıca bu birleşme sayesinde vezikül zarının bileşenleri hücre zarına katılır. [13]\n\n\nÖzgül moleküllerin hücreye yüksek bir seçicilikle alınması ise **reseptör aracılı endositoz** (receptor-mediated endocytosis) mekanizmasıyla yürütülür. Hücre zarında bulunan özgül almaçlar (reseptörler) hedef ligand moleküllerini tanıyıp bağlar ve bu etkileşim zarın ilgili bölgesinde bir protein kümelenmesi tetikler. Tetiklenen bu alan içeriye doğru çökerek çukur oluşturur ve nihayetinde sitoplazma tarafına doğru pinse olarak hedeflenen molekülleri içeren kaplı bir vezikül meydana getirir. Bu özel yol, hücrenin dış ortamdaki çok düşük derişimlerdeki hayati makromolekülleri bile seçici ve verimli bir şekilde hücre içine alabilmesini sağlar. [14]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikipedi (Türkçe): Hücre zarı",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre_zar%C4%B1",
+    "tur": "Yorumlandı",
+    "alinti": "1972 yılında Singer ve Nicolson tarafından hücre zarının tüm özelliklerin açıklayan bir model ileri sürülmüştür."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Cell membrane",
+    "u": "https://en.wikipedia.org/wiki/Cell_membrane",
+    "tur": "Yorumlandı",
+    "alinti": "Lipid bilayers are generally impermeable to ions and polar molecules."
+   },
+   {
+    "n": 3,
+    "ad": "Vikipedi (Türkçe): Hücre zarı",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre_zar%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Bu modelde proteinler zarın hem iç, hem dış yüzeyinde mozaik şekilde dağılırlar ve devamlı bir tabaka meydana getirmezler."
+   },
+   {
+    "n": 4,
+    "ad": "Vikipedi (Türkçe): Hücre zarı",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre_zar%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Akışkan zar modelinde zar hareketsiz değildir, birbirine zayıf bağlarla bağlı olan bireysel lipit molekülleri lateral olarak hareket edebilirler."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Cell membrane",
+    "u": "https://en.wikipedia.org/wiki/Cell_membrane",
+    "tur": "Kullanıldı",
+    "alinti": "in the majority of cases phospholipids are the most abundant, often contributing for over 50% of all lipids in plasma membranes."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Cell membrane",
+    "u": "https://en.wikipedia.org/wiki/Cell_membrane",
+    "tur": "Kullanıldı",
+    "alinti": "Cholesterol is normally found dispersed in varying degrees throughout cell membranes, in the irregular spaces between the hydrophobic tails of the membrane lipids, where it confers a stiffening and strengthening effect o…"
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Hücre zarı",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre_zar%C4%B1",
+    "tur": "Yorumlandı",
+    "alinti": "kendisine eklenen yeni elementlerden dolayı sitoplazma tarafındaki protein tabakasının dıştaki protein tabakasından belli kimyasal farklar göstermesi, yani asimetrik oluşudur."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Cell membrane",
+    "u": "https://en.wikipedia.org/wiki/Cell_membrane",
+    "tur": "Kullanıldı",
+    "alinti": "Some substances (small molecules, ions) such as carbon dioxide (CO2) and oxygen (O2), can move across the plasma membrane by diffusion, which is a passive transport process."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Cell membrane",
+    "u": "https://en.wikipedia.org/wiki/Cell_membrane",
+    "tur": "Kullanıldı",
+    "alinti": "Such molecules can diffuse passively through protein channels such as aquaporins in facilitated diffusion or are pumped across the membrane by transmembrane transporters."
+   },
+   {
+    "n": 10,
+    "ad": "Vikikitap (İngilizce): Cell membrane",
+    "u": "https://en.wikibooks.org/wiki/Cell_Biology/Membranes",
+    "tur": "Yorumlandı",
+    "alinti": "Transport proteins does not need to be acts natural direction."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Cell membrane",
+    "u": "https://en.wikipedia.org/wiki/Cell_membrane",
+    "tur": "Kullanıldı",
+    "alinti": "The movement of substances across the membrane can be achieved by either passive transport, occurring without the input of cellular energy, or by active transport, requiring the cell to expend energy in transporting it."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Cell membrane",
+    "u": "https://en.wikipedia.org/wiki/Cell_membrane",
+    "tur": "Kullanıldı",
+    "alinti": "Endocytosis requires energy and is thus a form of active transport."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Cell membrane",
+    "u": "https://en.wikipedia.org/wiki/Cell_membrane",
+    "tur": "Yorumlandı",
+    "alinti": "In the process of exocytosis, the undigested waste-containing food vacuole or the secretory vesicle budded from Golgi apparatus, is first moved by cytoskeleton from the interior of the cell to the surface."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Cell membrane",
+    "u": "https://en.wikipedia.org/wiki/Cell_membrane",
+    "tur": "Yorumlandı",
+    "alinti": "This invagination is caused by proteins on the outside on the cell membrane, acting as receptors and clustering into depressions that eventually promote accumulation of more proteins and lipids on the cytosolic side of t…"
+   }
+  ],
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/H%C3%BCcre_zar%C4%B1",
+   "https://en.wikipedia.org/wiki/Cell_membrane",
+   "https://en.wikibooks.org/wiki/Cell_Biology/Membranes"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
