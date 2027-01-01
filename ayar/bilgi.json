@@ -16782,5 +16782,331 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerProtist hücreleri": {
+  "baslik": "Protist hücreleri",
+  "baglanti": [
+   "okaryot",
+   "g7",
+   "g4",
+   "Canlılar AtlasıCanlılık ve sınıflandırma",
+   "Canlılar AtlasıÜç üst âlem",
+   "Canlılar AtlasıFilogenetik ağaç",
+   "Canlılar AtlasıCanlı karşılaştırma",
+   "by",
+   "Organeller",
+   "OrganellerÇekirdek",
+   "OrganellerKloroplast",
+   "OrganellerGranüllü ER",
+   "OrganellerDüz ER",
+   "OrganellerGolgi aygıtı",
+   "OrganellerLizozom",
+   "OrganellerPeroksizom ve koful",
+   "OrganellerRibozom",
+   "OrganellerSentrozom ve sentriyoller",
+   "OrganellerHücre iskeleti",
+   "OrganellerSiller ve kamçılar",
+   "OrganellerMitokondri",
+   "OrganellerHücre zarı",
+   "OrganellerHücre duvarı",
+   "OrganellerÇekirdekçik",
+   "OrganellerSitoplazma",
+   "OrganellerVezikül",
+   "OrganellerKoful",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerParamesyum",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaMitoz",
+   "MekanizmaProfaz",
+   "MekanizmaMetafaz",
+   "MekanizmaAnafaz",
+   "MekanizmaTelofaz",
+   "MekanizmaMayoz",
+   "MekanizmaMayoz I",
+   "MekanizmaMayoz II",
+   "MekanizmaSitokinez",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaPasif taşıma",
+   "MekanizmaBasit difüzyon",
+   "MekanizmaKolaylaştırılmış difüzyon",
+   "MekanizmaOsmoz",
+   "MekanizmaAktif taşıma",
+   "MekanizmaSodyum-potasyum pompası",
+   "MekanizmaEndositoz",
+   "MekanizmaFagositoz",
+   "MekanizmaPinositoz",
+   "MekanizmaEkzositoz",
+   "MekanizmaHücre sinyalleşmesi",
+   "MekanizmaReseptörler",
+   "Mekanizmaİkincil haberciler",
+   "MekanizmaHücre ölümü",
+   "MekanizmaProgramlı hücre ölümü",
+   "MekanizmaNekroz",
+   "MekanizmaOtofaji",
+   "MekanizmaMoleküler mekanizmalar",
+   "MekanizmaDNA replikasyonu",
+   "MekanizmaProtein sentezi",
+   "MekanizmaEnzimatik reaksiyonlar",
+   "MekanizmaGenetik mekanizmalar",
+   "MekanizmaHücresel solunum",
+   "MekanizmaGlikoliz",
+   "MekanizmaKrebs döngüsü",
+   "MekanizmaElektron taşıma zinciri",
+   "MekanizmaFermantasyon",
+   "MekanizmaFotosentez",
+   "MekanizmaIşığa bağımlı tepkimeler",
+   "MekanizmaCalvin döngüsü",
+   "Evrim",
+   "EvrimEvrimsel temeller",
+   "EvrimDoğal seçilim",
+   "EvrimAdaptasyon",
+   "EvrimBirlikte evrim",
+   "EvrimYakınsak evrim",
+   "EvrimIraksak evrim",
+   "EvrimEvrimin kanıtları",
+   "EvrimEvrimsel tarih",
+   "EvrimYaşamın kökeni",
+   "EvrimEndosimbiyoz",
+   "Filogeni",
+   "FilogeniFilogenetik ağaç",
+   "FilogeniOrtak atalar",
+   "FilogeniMonofiletik grup",
+   "FilogeniParafiletik grup",
+   "FilogeniYaşam ağacı",
+   "FilogeniÖkaryotlar üst âlemi",
+   "FilogeniProtistler",
+   "Ekoloji",
+   "EkolojiHabitat",
+   "EkolojiKomünite",
+   "EkolojiEkosistem",
+   "EkolojiSucul ekosistemler",
+   "EkolojiSimbiyoz",
+   "EkolojiMutualizm",
+   "EkolojiKommensalizm",
+   "EkolojiParazitizm",
+   "EkolojiBesin ağları",
+   "EkolojiÜreticiler",
+   "EkolojiAyrıştırıcılar",
+   "EkolojiEnerji akışı",
+   "EkolojiTrofik düzeyler",
+   "EkolojiBiyoçeşitlilik"
+  ],
+  "metin": "## Giriş ve Evrimsel Çerçeve\nProtistler, hayvan, bitki ya da mantar olarak değerlendirilmeyen tüm ökaryot canlıları kapsayan heterojen ve ayrışık bir gruptur. Bu dışlama yoluyla tanım, protistlerin ortak bir benzersiz karaktere sahip olmadığını, aksine hayvanların, bitkilerin ve mantarların atasını barındıran geniş bir biyolojik yelpazeyi oluşturduğunu gösterir.\n\nEvrimsel süreçte protistler, arkea domaininden yaklaşık üç milyar yıl önce ayrılan soy hatlarının, mitokondri ve karmaşık bir endomembran sistem gibi temel özelliklere sahip son ökaryotik ortak ata (**LECA**) dönüşmesiyle şekillenmiştir. LECA sonrasında gerçekleşen hızlı radyasyon, modern ökaryotik üst grupların (**supergroups**) ortaya çıkmasını tetiklemiş; bu durum protistlerin tüm ökaryot ağacına yayılan **parapletik** (tek bir ortak atanın tüm torunlarını içermeyen) bir yapı sergilemesine yol açmıştır. [1]\n\nMoleküler filogenetik analizler ve çevresel DNA çalışmaları, protistlerin geleneksel taksonomik sınırlara sığmadığını ve bu canlıların ökaryotik çeşitliliğin çok büyük bir kısmını domine ettiğini kanıtlamıştır. Sınırlı sayıda kültüre alınabilmiş türe rağmen, bu gruptaki organizmalar yaşam döngüleri, trofik düzeyler ve hücresel yapılardaki devasa çeşitlilikle \"yüksek\" ökaryotları geride bırakmaktadır. [2]\n\n## Hücre Zari ve Yüzey Yapıları\nProtist hücreleri, boyutları bir mikrometreden küçük değerlerden üç metreye ve hatta hektarlara kadar uzanan devasa bir aralıkta çeşitlilik gösterir. Bu geniş boyut ve form yelpazesi, hücrelerin dış ortamla olan ilişkisini düzenleyen yüzey yapılarının evrimleşmesini zorunlu kılmıştır. Temelde protist hücreleri, hayvan hücrelerini andıran esnek plazma zarlarına sahip olabileceği gibi, bitki hücrelerindekine benzer sert hücre duvarlarıyla da çevrelenebilir. [3]\n\nHücrenin dış etkenlere karşı direncini artırmak amacıyla bazı protistler silis esaslı camsı kabuklar geliştirmiştir. Örneğin diatomlar, silikon dioksitin organik parçacıklardan oluşan bir matris içine yerleşmesiyle meydana gelen, girift desenli camsı hücre duvarlarıyla kendilerini çevreler. Bu sert yapı, hücreyi mekanik streslerden korurken, bazı diatom türlerinde kabuk üzerinde yer alan ve **raphe** adı verilen yarık sayesinde hareket kabiliyeti de sağlanır. Diatomlar bu yarıktan dışarıya bir mukopolisakkarit akıntısı püskürterek yüzeylere tutunabilir veya tek bir yönde ilerleyebilir.\n\nSert kabukların aksine, bazı protist hücreleri birbiri üzerine kilitlenen protein şeritlerinden oluşan ve **pellikül** adı verilen esnek bir örtüyle sarılmıştır. Pellikül, esnek bir zırh katmanı gibi işlev görerek protistin hareket yeteneğinden ödün vermeden yırtılmasını veya delinmesini engeller. Örneğin *Euglena* cinsinde, sitoskelete bağlı protein bantlarının oluşturduğu bu sert pellikül sarmal bir yapı sergiler ve hücreye olağanüstü bir esneklik kazandırır. [4]\n\n## Beslenme Mekanizmaları\nProtist hücreleri besin gereksinimlerini karşılamak için **ototrof** (ışık enerjisiyle organik molekül üretebilen) veya **heterotrof** (çevreden organik madde alan) olmak üzere geniş bir yelpazede beslenme stratejileri geliştirmiştir; bazı türler ise hem fotosentez yapıp hem de dışarıdan besin alarak **miksotrofi** sergiler. Heterotrof beslenmenin temel biçimlerinden biri olan **fagositoz**, hücre zarının katlanarak bir katı maddeyi veya hücreyi içeri alması ve ardından bir iç membran kesesi olan **besin kofulu** oluşturması sürecidir. Bu süreçte hücre zarı dışarıdan gelen partikülü sarar ve içe doğru boğumlanarak sitoplazma içinde serbest kalan vezikülü meydana getirir; aksarsa hücre katı besinleri alamaz ve metabolizması durur. [5]\n\nOluşan bu ilk vezikül olan **fagozom**, hücre içindeki hidrolitik enzimler içeren **lizozom** organeliyle birleşerek **fagolizozom** yapısını oluşturur. Lizozomun içindeki hidrolitik enzimler, besin partikülünü sitoplazmaya yayılabilecek küçük moleküllere kadar parça parça hidroliz eder; bu birleşme gerçekleşmezse besinler sindirilemez ve hücre açlıktan ölür. Sindirim ürünleri olan küçük moleküller fagolizozom membranından sitoplazmaya difüzyonla geçerek hücresel metabolizmada kullanılır. Sindirilemeyen atık artıkları ise hücreden dışarıya **ekzositoz** mekanizmasıyla atılır; bu aşamada atık kesesi hücre zarına katılır ve içeriğini dış ortama boşaltır. [6]\n\nBazı protistler yalnızca fagositozla değil, aynı zamanda fotosentez yeteneklerini heterotrof beslenmeyle birleştiren miksotrofi yoluyla da beslenebilirler. Birçok fotosentetik protist, halihazırda kloroplastlara sahip olmalarına rağmen prey (av) organizmaları fagositozla yutabilir veya **kleptoplasti** süreciyle avlarından çaldıkları kloroplastları kendi bünyelerinde kullanabilirler. Bu miksotrofik adaptasyon, besin kaynaklarının sınırlı olduğu ortamlarda hücreye hayatta kalma avantajı sağlar; aksi takdirde hücre dalgalanan çevresel koşullarda enerji açığı yaşayarak ölür. [7]\n\n## Hareket Sistemleri\nPrototistlerin büyük çoğunluğu hareketlidir ve bu hareketliliği sağlamak için evrimsel süreçte farklı mekanizmalar geliştirmiştir; hücreler bu yetenekten yoksun kalırsa besin bulamaz veya elverişsiz koşullardan kaçamayarak ölür. Çoğu protist, hücre yüzeyinde yer alan ve bir kamçı (**flagellum**) ya da siller (**cilium**) yardımıyla dönme veya kırbaçlama hareketi yaparak yüzerken, bazıları ise sitoplazmik uzantılar oluşturarak yer değiştirir. Bu yapısal çeşitlilik, hücrenin iç iskeletinin düzenlenmesi ve motor proteinlerin enerjiyi mekanik işe dönüştürmesiyle başlar, aksi takdirde protistler çevresel gradyanlara uyum sağlayamaz. [8]\n\n\nKamçı ve sillerin iç yapısını oluşturan **aksonem**, dokuz çift mikrotübülün iki merkezî mikrotübülü çevrelediği **9+2 yapı** düzenine sahiptir; bu mimari, mikrotübüllerin birbiri üzerinden kaymasını sağlayan motor proteinler aracılığıyla bükülme hareketini tetikler. Aksonemin tabanında, sentriyolleri oluşturan ve mikrotübül organize edici merkez olarak işlev gören karmaşık bir protein yapısındaki **bazal cisimcik** (veya kinetozom) yer alır. Her bazal cisimcikten mikrotübüller \"kök\" adı verilen yapılar şeklinde çıkarak kamçı aparatını sabitler; bu düzenek bozulursa mikrotübül desteği kalkar ve hücreler yönlü yüzme yeteneğini tamamen yitirir. [9]\n\n\nSilli protistler olan sillerini koordine bir şekilde çırparak yüzerken, amip benzeri protistler hücrenin esnek yapısı sayesinde sitoplazmanın dışa doğru akmasıyla **yalancı ayak** (pseudopodium) oluşturur. Bu uzantılar, amip benzeri künt loboz, ince ipliksi filoz, dallanan retiküloz veya mikrotübüllerle desteklenen ışınsal akzopod şekillerinde ortaya çıkabilir; hücre bu uzantıları bir substrata çapalar ve sitoplazmik akışı yönlendirerek kendini ileriye doğru çeker. Bu mekanizma aksarsa hücre yüzeye tutunamaz ve ameboid hareket durur. [10]\n\n\nBazı protistler, çevresel uyaranlara doğru veya bu uyaranlardan uzaklaşacak şekilde yönelim hareketi gösterir ki bu durum **taksi hareketi** (taxis) olarak adlandırılır. Örneğin ışığa yönelme olan **fototaksi**, hücrenin hareket stratejisini ışık algılayan bir organelle (göz lekesi veya fotoreseptör) eşleştirmesiyle gerçekleşir; aksi takdirde hücre optimum ışık koşullarını bulamayarak metabolik çöküş yaşar. Benzer şekilde bazı siller yerçekimi alanına göre jeotaksi veya çözünmüş oksijen konsantrasyonuna göre hareket eder; bu yönelimler aksarsa hücreler hayatta kalabilecekleri mikrohabitatlara ulaşamaz. [11]\n\n\nParamesyum, hücre yüzeyini kaplayan çok sayıda kısa sili koordine bir şekilde çırparak sulak ortamlarda aktif bir şekilde hareket eden tek hücreli bir protisttir. [12]\n\n## Genomik Organizasyon ve Çekirdek Yapısı\nÖkaryotik hücrelerin kalıtsal materyali, zarla çevrili tipik bir **ökaryotik çekirdek** içinde organize edilir. Bu yapı, genetik bilginin transkripsiyon süreçlerini sitoplazmadan izole ederek korur; bu izolasyon aksarsa hücresel regülasyon bozulur ve gen ekspresyonu zarar görür. Protistlerin genomik organizasyonu, ökaryotik alanın kökenindeki çeşitliliği yansıtır. [13]\n\n\nBazı protist grupları, sıra dışı nükleer mimarilere sahiptir; örneğin dinoflagellatlarda kromozomların hücre döngüsü boyunca yoğunlaşmış olarak kaldığı ve tipik histon proteinlerinden yoksun olduğu **dinokaryon** adı verilen özel bir nükleer varyant bulunur. Bu organizmalarda mitoz bölünme kapalı gerçekleşir; yani iğ iplikleri, nükleer zar erimeden kromozomları çekirdeğin dışından ayırır ve bu mekanizma aksarsa nükleer bütünlük tehlikeye girer. [14]\n\n\nÖkaryotik yapının ötesinde, bazı protistler tek bir hücre içinde birden fazla çekirdek barındıran **çoklu çekirdekli yapı** sergilerler. Örneğin Paramesyum hücresinde, eşeysiz bölünmeyi ve metabolik işlevleri yöneten **makronükleus** ile eşeyli üremedeki genetik değişimi sağlayan **mikronükleus** olmak üzere farklı boyut ve rollere sahip iki çekirdek bir arada bulunur. Bu çekirdek tipi işlevsel olarak farklılaşmamış olsaydı, hücre hem genetik aktarımı hem de günlük hayatsal faaliyetleri aynı mekanizmayla yürütmek zorunda kalır ve hücresel adaptasyon yeteneği çökerdi. [15]\n\n\nBu özgün genomik ve hücresel özellikler, moleküler filogenetik analizler temelinde ökaryotik alanın **süper grup** adı verilen büyük kladlara sınıflandırılmasına temel oluşturur. Süper grup sınıflandırmaları, morfolojik benzerliklerin ortak atadan ziyade seçilim basınçlarıyla oluşabileceği (yakınsak evrim) gerçeğini aşarak, genetik verilere dayanan monofiletik kümeler kurmayı amaçlar; aksi takdirde evrimsel akrabalıklar yanlış yorumlanır ve hücresel yapı çeşitliliği anlaşılamaz. [16]\n\n## Enerji Metabolizması ve Organeller\nÖkaryotik hücrelerin kökeninde yer alan ortak atanın aerobik metabolizmaya sahip olduğu ve oksijen kullanarak oksidatif solunum yoluyla **ATP** (adenozin trifosfat: hücre içi enerji taşıyan temel molekül) sentezleyen tipik mitokondrilere sahip olduğu kabul edilir. Ancak serbest yaşama veya parazitliğe adapte olan pek çok protist soyu, oksijensiz ya da düşük oksijenli ortamlarda yaşayabilmek amacıyla mitokondrilerini evrimsel süreçte yapısal ve işlevsel olarak indirgeyerek **mitokondri ile ilişkili organeller** (MRO) adı verilen yapılara dönüştürmüştür. Bu modifikasyonlar, klasik mitokondrinin elektron taşıma zinciri, Krebs döngüsü veya mitokondriyal DNA gibi ayırt edici özelliklerinin kısmen ya da tamamen kaybolduğu bir redüksiyon sürekliliği gösterir.\n\nBu redüksiyon sürecinin en somut örneklerinden biri, oksijensiz ortamlarda yaşayan bazı parazitlerde görülen **hidrojenozom** organelidir. Hidrojenozomlar, klasik mitokondrinin solunum zincirini ve DNA'sını kaybetmesine rağmen, pirüvat fermantasyonu yoluyla anaerobik koşullarda ATP üretmeye devam eder ve bu süreçte yan ürün olarak hidrojen gazı salgılar. Daha ileri düzeyde bir indirgenme yaşayan **mitozom** ise hem solunum zincirini hem de ATP üretim yeteneğini tamamen yitirmiştir; örneğin diplomonadlarda bulunan bu yapılar enerji üretmese de demir ve kükürt metabolizmasında hayati işlevler üstlenir. Bazı protist türleri ise evrimsel süreçte bu organelleri tamamen kaybetmiştir. Örneğin *Monocercomonoides* cinsine ait türler mitokondrilerini tamamen yitirmiştir; Pelomyxa cinsi amip ise mitokondrilerini kaybederek onların yerine hücre içi bakteriyel simbiyontlar yerleştirmiştir. Bu mitokondriyal kayıplar veya köklü dönüşümler gerçekleşmeseydi, hücreler oksijensiz ortamlarda toksik stres altında kalır ve anaerobik ekosistemleri kolonize edemezdi. [17]\n\n\n\nÖkaryotik evrimde metabolik çeşitliliği ve enerji üretim biçimlerini kökten değiştiren en büyük olaylardan biri, fotosentetik organeller olan plastidlerin endosimbiyoz yoluyla kazanılmasıdır. **Birincil endosimbiyoz** olayları sonucunda ortaya çıkan tipik kloroplastlar; nükleus, mitokondri ve klasik kloroplast yapılarıyla ilk nesil ökaryotik hatları şekillendirmiştir. Bunun yanı sıra, **ikincil endosimbiyoz** adı verilen ve bir ökaryotik hücrenin halihazırda fotosentetik olan başka bir ökaryotik hücreyi (örneğin kırmızı veya yeşil algleri) yutup içselleştirmesiyle gerçekleşen daha karmaşık olaylar, yeni nesil protist gruplarında farklı kloroplast kökenlerinin evrimleşmesini tetiklemiştir.\n\nBu süreçte, ikincil endosimbiyozla kloroplast edinen bazı gruplarda, yutulan alg hücresinin çekirdeğine ait kalıntılar bile korunmuştur; örneğin *Chlorarachniophytes* türlerinde kloroplast zarları arasında klorofit endosimbiyont nükleusunun kalıntısı net olarak yer alır. Benzer şekilde Euglena cinsindeki kloroplastlar, yeşil alglerin ikincil endosimbiyozuyla türetilmiştir ve bu organizmalar karanlıkta kaldıklarında kloroplastları küçülüp işlevini geçici olarak durdurur, hücreler bunun yerine çevreden organik besin alır. Bu endosimbiyotik mekanizmalar aksasaydı, heterotrof beslenmenin tek seçenek olduğu durumlarda protistler fotosentez enerjisinden mahrum kalır ve küresel karbon döngüsündeki üretici rolleri ortadan kalkardı. [18]\n\n\n\nTatlı su ortamlarında yaşayan protistler, hücre içi iyon derişimlerini dengelemek ve çevreden sürekli olarak hücre içine giren aşırı su hacmini dışarı atmak zorundadır; bu osmoregülasyon süreci hücre zarındaki iyon taşıyıcıları ve özel **kontraktil koful** organelleri aracılığıyla yürütülür. Kontraktil kofullar, sitoplazmadan yavaşça sıvı toplayan vezikül ve tüp sistemi olan **spongiome** yapısından su alarak dolan ve periyodik olarak kasılıp potasyum ile sodyumca zengin sıvıyı bir por aracılığıyla dışarı atan osmoregülatör keseciklerdir. Bu mekanik kasılma süreci her grupta farklı cytoskeletal elemanlarla sağlanır; örneğin siliatlar kofulları aktin ve mikrotübül filamentleri yardımıyla kasarken, dinoflagellatlar kamçı kökçüklerinin oluşturduğu kılıf yapısı olan **pusule** sistemini kullanır.\n\nBu homeostatik denetim mekanizması çalışmasındaki aksaklıklar, hücrenin aşırı su alarak şişmesine, iç ozmotik dengenin bozulmasına ve nihayetinde osmotik lizis (hücre zarının patlaması) nedeniyle hücre ölümüne yol açar. Nitekim denizel, parazit veya kalın çeperli protist yapılarına sahip organizmalar aşırı su stresiyle karşılaşmadıkları için bu kofullardan yoksundur. Benzer bir hücresel homeostazi işlevini destekleyen bir diğer özel yapı ise fosfor, kalsiyum ve metabolik enzimlerce zengin olan ve osmoregülasyon ile pH homeostazını koruyan asidik karakterli **asidokalsizom** organelleridir. Bu yapılar sayesinde protistler, dalgalanan çevresel koşullara rağmen hücre içi içsel kararlılıklarını (homeostazi) başarılı bir şekilde sürdürür. [19]\n\n## Üreme Stratejileri ve Yaşam Döngüleri\nProtistler, elverişli çevresel koşullar altında minimum genetik çeşitlilikle hızlı üstel popülarite artışı sağlamak amacıyla tipik olarak **eşeysiz üreme** gerçekleştirir. Bu süreç mitoz bölünmeye dayanır ve protistlerde temel üreme modu olarak kabul edilir; tek hücreli formlar bakterilere benzer şekilde ikiye bölünür, mayalara benzer şekilde tomurcuklanma yoluyla çoğalabilir veya şizogoni olarak bilinen çoklu bölünme süreçlerinden geçer. Çok hücreli protistlerde bu üreme biçimi genellikle vejetatif üreme olarak adlandırılır ve yalnızca birey ya da vejetatif evre tarafından gerçekleştirilir; bu süreç vücut parçalarının fragmentasyonu veya çok sayıda hücreden oluşan özelleşmiş propagüller yoluyla gerçekleşebilir. [20]\n\n\nBuna karşın **eşeyli üreme**, genetik rekombinasyonu mümkün kılan özelleşmiş bir nükleer bölünme olan mayoz ile iki ebeveynden gelen çekirdeklerin kaynaşması olan singamiyi içerir ve bu iki sürecin son ökaryot ortak atada da bulunduğu düşünülmektedir. Özgür yaşam süren protistler açlık veya ısı şoku gibi stresli koşullar altında eşeyli üreme eğilimi gösterirken, DNA hasarına yol açan oksidatif stres de protistlerde eşeyin indüklenmesinde önemli bir faktördür. Eşeyli üremenin gerçekleştirilebilmesi, protistlerin genlerini yeniden kombinlemesine ve değişen bir ortamda hayatta kalmaya daha uygun olabilecek yeni döl varyasyonları üretmesine olanak tanır. [21]\n\n\nEşeyli üreme döngüleri, bireyin veya vejetatif evrenin ploidi durumuna göre farklılık gösterir; örneğin haploid döngüde birey haploid olup mitozla haploid gametler üretir ve bu gametler hemen mayoz geçirerek yeni haploid bireyler oluşturacak bir zigotta birleşir. Diploid döngüde ise birey diploid olup haploid gametler üretmek üzere mayoz geçirir ve bu gametler yeni bir birey olarak gelişen bir zigot oluşturmak üzere kaynaşır; diploid döngünün bir varyasyonu olan haplo-diploid döngüde ise sporofit adı verilen diploid agamont mayozla spor üretir, bu sporlar gametofit adı verilen haploid gamontu oluşturur ve gamontların mitozla ürettiği gametler birleşerek yeni diploid agamontu meydana getirir. [22]\n\n\nProtistlerde eşeyli üreme stratejilerinin en karmaşık örneklerinden biri, iki farklı eşleşme tipinin sitoplazmik köprü ile bir araya gelmesiyle başlayan **konjugasyon** sürecidir. Bu süreçte her hücredeki diploid mikronükleus mayozla dört haploid mikronükleus üretir, bunlardan üçü erir ve kalan bir tanesi mitoz geçirerek iki haploid mikronükleus oluşturur; hücreler bu haploid çekirdeklerden birini karşılıklı olarak değiştirip ayrılır ve çekirdeklerin füzyonu tamamen yeni bir diploid ön-mikronükleus meydana getirir. Bu ön-mikronükleus üç tur mitozla sekiz kopya üretirken orijinal makronükleus parçalanır; sekiz kopyadan dördü tam teşekküllü mikronükleus olurken diğer dördü DNA replikasyonu geçirerek protein kodlayan genleri içeren yüzlerce küçük kromozoma düzenlenir ve nihayetinde hücre bölünmeleri sonucunda dört yeni birey elde edilir. [23]\n\n\nOlumsuz çevresel koşullar ve besin tükenmesi gibi stres faktörleriyle karşılaşıldığında, protistler eşeyli üreme stratejilerine ek olarak hücre içi metabolizmanın neredeyse tamamen durduğu, aşırı sıcaklık, kuruma veya düşük pH gibi ekstrem koşullara karşı olağanüstü direnç gösteren koruyucu bir dinlenme evresi olan **kist** oluşumunu tetikler. Bu dirençli yapılar sayesinde organizmalar, çevresel koşullar yeniden elverişli hale gelene kadar veya rüzgar, su ya da daha büyük bir organizma aracılığıyla farklı bir ortama taşınana kadar stres faktörlerini güvenle atlatabilir. Patojen protist türleri ise yaşam döngülerini tamamlayabilmek için hem eşeysiz hem de eşeyli üreme evrelerini farklı konak organizmalar arasında ardışık olarak gerçekleştirmek zorundadır. [24]\n\n## Ekolojik ve Patojenik Etkileşimler\nFototrofik protistler, tatlı su ve deniz ortamlarında **fitoplankton** adı verilen toplulukların ana bileşeni olarak küresel **primer prodüksiyon** yani karbon fiksasyonu ve biyokütle oluşumunun yaklaşık yarısından sorumludur; bu süreç güneş enerjisini ve inorganik karbonu organik bileşiklere dönüştürerek diğer trofik seviyelere temel enerji kaynağı sağlar. Makroalgler ve fotosimbiyontlar, besin ağlarının temelini oluştururken; bazı protistler, örneğin foraminiferler ve radyolaryalar, bünyelerinde barındırdıkları fotosentetik mikroalgler aracılığıyla bölgedeki toplam birincil verimliliği %20'ye varan oranlarda artırır ve azot sabitleyen simbiyontlar (diazoplastlar) vasıtasıyla azot sınırlı ekosistemlerde biyojeokimyasal döngüleri doğrudan yönlendirir. [25]\n\n\nHeterotrofik protistler, tüketiciler ve ayrıştırıcılar olarak bakteriyel ve mantar popülasyonlarını düzenler, inorganik besin maddelerini suya ve toprağa salarak sonraki trofik basamaklara aktarır ve ölü biyokütleyi sindiren özelleşmiş litik enzimler sayesinde besin ağlarında kritik bir rol oynar. Özgül olarak ölü hücre içeriklerini tüketen amip türleri veya zorunlu nekrofaj cerkozoanlar, çevre temizliğini sağlarken, su küre ve toprak ekosistemlerinde önemli oranda bulunan parazitik protistler bitki, mantar ve hayvan popülasyonlarını etkileyerek ekolojik dinamikleri şekillendirir. [26]\n\n\nPatojen protistler, yaşam döngülerini sürdürebilmek için konak organizmaları enfekte etmeye mecbur olan ve apikompleksanlar gibi gruplarda konak hücrelerine giriş için özelleşmiş **apikal kompleks** adı verilen bir yapı kullanan organizmalardır. Bu parazitler, *Plasmodium falciparum* örneğinde olduğu gibi, omurgalıların karaciğer hücreleri ile kırmızı kan hücreleri arasında ardışık evreler geçirerek konak hücrelerini parçalar; bu sırada ortaya çıkan parazit atıkları, konak bağışıklık sisteminin aşırı enflamatuar yanıt vermesine ve şiddetli ateş krizleri ile ölümlere yol açar. [27]\n\n\nParazitik protistler, konak bağışıklık sisteminden kaçmak veya konak savunmasını bastırmak için her nesilde yüzey proteinlerini (glikoprotein kılıf) değiştirmek ya da salgıladıkları E3 ubikuitin ligazlar ile cystatin benzeri efektörler aracılığıyla bağışıklık proteinlerinin yıkımını tetiklemek gibi karmaşık adaptasyon mekanizmaları geliştirmiştir. Bu adaptif süreçler, parazitlerin bağışıklık yanıtından kaçarak enfeksiyonu kalıcı kılmasını sağlarken, bazı patojenlerin ise yaşam döngüsünü tamamlamak için eşeyli üremeyi mutlaka birincil konakta (örneğin *Toxoplasma gondii* için kedigillerde) gerçekleştirmesini zorunlu kılar. [28]\n\n\nTek hücreli yapısına rağmen karmaşık ekolojik ve biyolojik özellikler sergileyen parazitik ve serbest yaşar formları barındıran **Paramesyum**, iki farklı çekirdek tipine ve eşeyli üreme evrelerine sahip model bir protisttir. [29]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "Since the 1990s, molecular phylogenetic analyses based primarily on the SSU rRNA gene demonstrated that protists were a paraphyletic assemblage of clades spanning the entire eukaryotic tree of life, from which the other …"
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "Still, together they exhibit a remarkable diversity of life cycles, trophic levels, modes of locomotion, and cellular structures that dwarfs those seen in \"higher\" eukaryotes."
+   },
+   {
+    "n": 3,
+    "ad": "OpenStax Biology 2e: Characteristics of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Single protist cells range in size from less than a micrometer to three meters in length to hectares! Protist cells may be enveloped by animal-like cell membranes or plant-like cell walls."
+   },
+   {
+    "n": 4,
+    "ad": "OpenStax Biology 2e: Groups of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Euglena has a tough pellicle composed of bands of protein attached to the cytoskeleton."
+   },
+   {
+    "n": 5,
+    "ad": "OpenStax Biology 2e: Characteristics of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Amoebas and some other heterotrophic protist species ingest particles by a process called phagocytosis, in which the cell membrane engulfs a food particle and brings it inward, pinching off an intracellular membranous sa…"
+   },
+   {
+    "n": 6,
+    "ad": "OpenStax Biology 2e: Characteristics of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The vesicle containing the ingested particle, the phagosome, then fuses with a lysosome containing hydrolytic enzymes to produce a phagolysosome, and the food particle is broken down into small molecules that can diffuse…"
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "Most photosynthetic protists are mixotrophs, as they combine photosynthesis with phagocytosis."
+   },
+   {
+    "n": 8,
+    "ad": "OpenStax Biology 2e: Characteristics of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The majority of protists are motile, but different types of protists have evolved varied modes of movement ()."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "The interior of the flagellum, the axoneme, consists of a common structure of nine pairs of microtubules surrounding two central microtubules, known as the 9+2 structure."
+   },
+   {
+    "n": 10,
+    "ad": "OpenStax Biology 2e: Characteristics of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Still others form cytoplasmic extensions called pseudopodia anywhere on the cell, anchor the pseudopodia to a substrate, and pull themselves forward."
+   },
+   {
+    "n": 11,
+    "ad": "OpenStax Biology 2e: Characteristics of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Some protists can move toward or away from a stimulus, a movement referred to as taxis."
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Protistler",
+    "u": "https://tr.wikipedia.org/wiki/Protistler",
+    "tur": "Yorumlandı",
+    "alinti": "Çoklu, kısa silleri olan Ciliophora (silliler): örneğin, Paramesyum"
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "From the mid-20th century, eukaryotes were firmly split from bacteria (prokaryotes) due to the presence of the cell nucleus, and protists (or protoctists) were more popularly accepted as a separate kingdom of eukaryotes."
+   },
+   {
+    "n": 14,
+    "ad": "OpenStax Biology 2e: Groups of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Dinoflagellates have a nuclear variant called a dinokaryon."
+   },
+   {
+    "n": 15,
+    "ad": "OpenStax Biology 2e: Groups of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Paramecium has two nuclei, a macronucleus and a micronucleus, in each cell."
+   },
+   {
+    "n": 16,
+    "ad": "OpenStax Biology 2e: Groups of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The emerging classification scheme groups the entire domain Eukarya into six “supergroups” that contain all of the protists as well as animals, plants, and fungi that evolved from a common ancestor: Archaeplastida, Amoeb…"
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "Most protists are aerobes, but many lineages of free-living and parasitic protists have independently adapted to inhabit anaerobic or microaerophilic (low-oxygen) habitats by modifying their mitochondria into organelles …"
+   },
+   {
+    "n": 18,
+    "ad": "OpenStax Biology 2e: Groups of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The previous supergroups are all the products of primary endosymbiontic events and their organelles—nucleus, mitochondria, and chloroplasts—are what would be considered \"typical,\" i.e., matching the diagrams you would fi…"
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "Many freshwater protists need to osmoregulate (i.e., remove excess water volume to adjust the ion concentrations) because non-saline water enters in excess from the environment."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "Protists typically reproduce asexually under favorable environmental conditions, allowing for rapid exponential population growth with minimal genetic variation."
+   },
+   {
+    "n": 21,
+    "ad": "OpenStax Biology 2e: Characteristics of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Sexual reproduction is often associated with periods when nutrients are depleted or environmental changes occur."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "Haplo-diploid cycle (as in land plants): there are two alternating generations of individuals."
+   },
+   {
+    "n": 23,
+    "ad": "OpenStax Biology 2e: Groups of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The diploid micronucleus in each cell then undergoes meiosis to produce four haploid micronuclei."
+   },
+   {
+    "n": 24,
+    "ad": "OpenStax Biology 2e: Characteristics of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "However, sexual reproduction is often associated with resistant cysts that are a protective, resting stage."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "Phototrophic protists are the main contributors to the biomass and primary production in nearly all aquatic environments, as part of the phytoplankton."
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: Protist",
+    "u": "https://en.wikipedia.org/wiki/Protist",
+    "tur": "Kullanıldı",
+    "alinti": "Necrophagy (the degradation of dead biomass) among microbes is mainly attributed to bacteria and fungi, but protists have a still poorly recognized role as decomposers with specialized lytic enzymes."
+   },
+   {
+    "n": 27,
+    "ad": "OpenStax Biology 2e: Ecology of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Members of Plasmodium must sequentially require both a mosquito and a vertebrate to complete their life cycle."
+   },
+   {
+    "n": 28,
+    "ad": "OpenStax Biology 2e: Ecology of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The trypanosomes that cause this disease are capable of expressing a glycoprotein coat with a different molecular structure with each generation."
+   },
+   {
+    "n": 29,
+    "ad": "OpenStax Biology 2e: Groups of Protists (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Paramecium has two nuclei, a macronucleus and a micronucleus, in each cell."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Protist",
+   "https://openstax.org/details/books/biology-2e",
+   "https://tr.wikipedia.org/wiki/Protistler"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
