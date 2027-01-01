@@ -13674,5 +13674,374 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerHalobacterium": {
+  "baslik": "Halobacterium",
+  "baglanti": [
+   "g2",
+   "Canlılar AtlasıCanlılık ve sınıflandırma",
+   "Canlılar AtlasıCanlılığın özellikleri",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Canlılar AtlasıSınıflandırma basamakları",
+   "Canlılar AtlasıÜç üst âlem",
+   "Canlılar AtlasıFilogenetik ağaç",
+   "Canlılar AtlasıCanlı karşılaştırma",
+   "by",
+   "OrganellerRibozom",
+   "OrganellerHücre zarı",
+   "OrganellerHücre duvarı",
+   "OrganellerSitoplazma",
+   "OrganellerPlazmit",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerProkaryot hücreler",
+   "Hücreler ve virüslerArkeler",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaPasif taşıma",
+   "MekanizmaAktif taşıma",
+   "MekanizmaMoleküler mekanizmalar",
+   "MekanizmaDNA replikasyonu",
+   "MekanizmaProtein sentezi",
+   "MekanizmaTranskripsiyon",
+   "MekanizmaTranslasyon",
+   "MekanizmaEnzimatik reaksiyonlar",
+   "MekanizmaGenetik mekanizmalar",
+   "MekanizmaMutasyon",
+   "MekanizmaGen ifadesinin düzenlenmesi",
+   "MekanizmaHücresel solunum",
+   "MekanizmaGlikoliz",
+   "Evrim",
+   "EvrimEvrimsel temeller",
+   "EvrimAdaptasyon",
+   "EvrimPopülasyon genetiği",
+   "EvrimMoleküler kanıtlar",
+   "EvrimEvrimsel tarih",
+   "EvrimYaşamın kökeni",
+   "Evrimİlk hücreler",
+   "Filogeni",
+   "FilogeniFilogeni",
+   "FilogeniFilogenetik ağaç",
+   "FilogeniKladistik",
+   "FilogeniOrtak atalar",
+   "FilogeniTüremiş ortak özellikler",
+   "FilogeniMonofiletik grup",
+   "FilogeniYatay gen aktarımı",
+   "FilogeniKladogram",
+   "FilogeniMoleküler filogeni",
+   "FilogeniYaşam ağacı",
+   "FilogeniArkeler üst âlemi",
+   "Ekoloji",
+   "EkolojiEkolojik organizasyon",
+   "EkolojiEkolojik niş",
+   "EkolojiHabitat",
+   "EkolojiPopülasyon",
+   "EkolojiKomünite",
+   "EkolojiEkosistem",
+   "EkolojiBiyotik etmenler",
+   "EkolojiAbiyotik etmenler",
+   "EkolojiSucul ekosistemler",
+   "EkolojiDeniz biyomları",
+   "EkolojiBiyosfer",
+   "EkolojiBiyoçeşitlilik"
+  ],
+  "metin": "## Genel Bakış ve Çözülen Temel Sorun\nHalobacterium, aşırı tuzlu ortamlarda optimal düzeyde büyüme gösteren **ekstremofil** (aşırı koşullarda yaşayan organizma) karakterli arkelerin oluşturduğu bir cinstir. Bu mikroorganizmalar, deniz suyunun tuzluluk oranının beş ila on katına ulaşabildiği solar tuzlalar ve Büyük Tuz Gölü gibi hipersalin ekosistemlerde varlık sürdürürler. Çözülen temel sorun, yüksek tuz konsantrasyonlarının normal biyolojik moleküllerde yarattığı yıkıcı ozmotik stres ve protein çökelmesidir; çünkü sıradan hücresel yapılar bu derecede yoğun tuzlu sularda işlev göremez. Bu ekolojik baskının üstesinden gelmek için **Halobacterium**, hücre içinde yüksek miktarda potasyum iyonu biriktirerek dış ortamın ozmotik basıncını dengeler ve proteomunu bu koşullara uyumlu hale getirir. Evrimsel konumları incelendiğinde, bu cinsin hem arkelerin kökenini ve evrimini anlamada hem de evrensel biyolojik özellikleri kavramada kritik bir model organizma olduğu görülür. [1]\n\nHücresel düzeyde bu organizmalar, çubuk veya küre biçiminde morfolojik özellikler sergiler ve hücre zarını çevreleyen, glikoprotein yapılı özel bir **S-tabakası** ile kuşatılmıştır. Hücre zarında bulunan bileşenler ve metabolik süreçler, doymuş tuzluluk seviyelerinde dahi kusursuz bir biçimde çalışmaya devam edecek şekilde evrimleşmiştir. Aerobik koşullarda amino asitler üzerinden beslenerek heterotrof bir yaşam sürdüren bu arkeler, aynı zamanda gerek duyulduğunda anaerobik solunum veya fotosentez gibi alternatif yolları devreye sokabilen metabolik esnekliğe sahiptir. Bu kapsamlı metabolik ve moleküler adaptasyonlar, onların aşırı çevresel dalgalanmalara karşı direnç göstermesini ve bilimsel araştırmalarda öncü bir model sistem olarak kullanılmasını sağlamıştır. [2]\n\n## Hücre Zarının Kimyasal Yapısı\nArke hücre zarının yapısı, standart bakteri ve ökaryot zarlarından temel kimyasal özellikleriyle ayrılır ve bu canlıların doymuş tuz ortamlarında hayatta kalmasını sağlar. Arke plazma zarını oluşturan özgün bileşenler arasında, eter bağlarıyla birbirine tutunan **izoprenoid** yapılı fosfolipitler ilk olarak *Halobacterium salinarum* organizmasında tanımlanmıştır. Bu moleküler mimari, yüksek tuzluluk koşullarında zarın bütünlüğünü ve akışkanlığını korumak üzere özel birimler halinde organize olur.\nDİPNOT: P1 | KULLANILDI | The unique ether-linked isoprenoid-based phospholipids that comprise the archaeal plasma membrane were first described in Hbt. salinarum.\n\nKlasik hücre zarındaki ester bağları yerine bu zarlarda **eter bağı** bulunur, ki bu bağlar kimyasal olarak daha dirençlidir ve yüksek tuz konsantrasyonlarında hidrolize karşı dayanıklılık sağlar. Yağ asitleri yerine dallanmış **izoprenoid yapılar** (uzun karbon zincirleri) kullanılması, zarın iç kısmında son derece sıkı ve **polar olmayan lipid tabakası** oluşturur. Bu sıkı ve hidrofobik bölge, aşırı sodyum ve klorür iyonlarının kontrolsüz bir şekilde hücre içine sızmasını engeller.\nDİPNOT: P4 | YORUMLANDI | Notable discoveries originally made using haloarchaea include the S-layer glycoprotein cell wall [3], branched-chain ether lipids [4] and light-driven proton pump, bacteriorhodopsin [5], in the cell membrane, and metabolic and biosynthetic processes operating intracellularly at saturating salinity [6].\n\nBu kararlı zar yapısının aksaması durumunda, aşırı tuzlu dış ortamın osmotik ve kimyasal baskısı altında sıradan lipoprotein zarlar işlevini yitirir ve parçalanır. Ancak *Halobacterium* türlerinin sahip olduğu bu özgün kimyasal bileşim, yüksek tuz konsantrasyonlarında dahi zarın erimesini veya aşırı akışkan hale gelmesini önleyen bir **kararlılık** mekanizması sunar. Dolayısıyla, eter bağlı izoprenoid lipidler sayesinde zar, doymuş tuz çözeltilerindeki zorlayıcı koşullara karşı tam bir bariyer görevi görür.\nDİPNOT: P10 | YORUMLANDI | Their cell walls are also quite different from those of bacteria, as ordinary lipoprotein membranes fail in high salt concentrations.\n\n## Hücre Duvarı ve S-Tabakası\n*Halobacterium* hücrelerinin etrafını saran protein kabuğunu oluşturan yüzey tabakası proteini, Ökarya domaini dışında protein N- ve O-glikozilasyonunun ilk örneğini sağlamıştır. Bu bağlamda, hücre duvarını oluşturan **S-tabakası glikoproteinleri**, yüksek tuz koşullarında sıradan zar yapıları işlev göremezken hücreye yapısal bütünlük kazandırır. [3]\n\nBu glikoprotein yapıları, hücre yüzeyini kaplayan koruyucu bir kılıf işlevi görerek mekanik dayanıklılık sağlar. S-tabakasının aksaması durumunda, doymuş tuz çözeltilerinin osmotik ve kimyasal stresine karşı hücre dışı koruma ortadan kalkar ve hücre bütünlüğü bozulur.\n\n## Aşırı Tuz Adaptasyonu ve Proteom\n*Halobacterium* proteomunda bulunan proteinlerin yüzeyleri, pozitif yüklü kalıntılara (yani lizin ve arginin) kıyasla aşırı derecede negatif yüklü kalıntılar (yani aspartat ve glutamat) sunar; bu adaptasyon, söz konusu proteinlerin aşırı tuzlu koşullarda çözünür ve esnek kalmasını sağlamak amacıyla gelişmiştir. Bu durum, *Halobacterium* proteomunun oldukça asidik (ortalama pI yaklaşık 5) olmasına yol açar ve bu özellik, haloarkebakteriyel proteinlerin yüksek tuzlu çevrelerinde katlanabilmesini sağlayan kritik bir adaptasyondur. Proteinlerin asidik karakteri, pI değerinin dramatik biçimde düşük (~4.9) olmasıyla doğrulanmıştır ve bu durum, diğer tuzcul olmayan proteomların genellikle nötre yakın median pI değerlerine sahip olmasıyla tezat oluşturur. Hücre içi ortamdaki su aktivitesinin belirgin şekilde azalması, normal koşullarda proteinlerin işlevini tehlikeye atarken; proteinlerdeki bu asidite, artan solvatasyon sayesinde işlevlerin korunmasına yardımcı olur. [4]\n\nProtein yüzeyindeki bu negatif yük artışı ve düşük izoelektrik nokta, modellenmiş yapılarda yüksek konsantrasyonda yüzey negatif yükü ile ilişkilendirilmiştir. Transkripsiyon faktörü (TbpE) ve topoizomeraz alt birimi (GyrA) gibi moleküller, tuzcul olmayan organizmalardaki homologlarıyla karşılaştırıldığında Coulomb yük hesaplamalarına göre belirgin derecede daha yüksek yüzey negatif yükleri sergiler. 5 M NaCl konsantrasyonunda dielektrik sabitindeki düşüşün bir sonucu olarak protein yüzeyindeki asidik kalıntıların deprotonasyonunda genel bir azalma görülse bile, çoğu proteinin yüzey yükleri hâlâ oldukça negatiftir. Bu durum, hücre içi koşulları yansıtan bir dielektrik sabiti kullanılarak Tbp-Tfb-DNA kompleksi modellendiğinde, insan kompleksine kıyasla gözlenen dramatik yüzey yükü farkıyla açıkça kanıtlanmıştır. [5]\n\nAşırı tuzlu koşullarda protein kararlılığını sağlamak için hücre içi katlanmanın zorunlu hale gelmesi, *Halobacterium* organizmasında tam katlanmış konformasyonda proteinlerin transmembran taşınmasını sağlayan Tat protein dışa aktarım yolağının yaygın olarak kullanılmasıyla sonuçlanır. Bakterilerde bu yolak yalnızca demir-kükürt kümeleri gibi kofaktörleri bağlayan sınırlı sayıda protein için kullanılırken, *Halobacterium* türlerinde dışarı aktarılan proteinlerin çoğunluğu Tat yolağına bağımlıdır. Yüksek tuz konsantrasyonlarının neden olduğu bu katlanma zorunluluğu, proteinlerin hücre içinde katlanıp ardından zar dışına taşınmasını tetikler; bu mekanizma aksarsa hücresel proteomun kararlılığı ve işlevselliği kalıcı olarak bozulur. [6]\n\n## İntraselüler İyon Dengesi ve Pompalar\n*Halobacterium* türleri, yaşamlarını sürdürebilmek için dış ortamdaki yüksek sodyum klorür derişimine hücre içinde uyum sağlamak zorundadır. Bu uyumun temelini, sitoplazmanın dış ortamla ozmotik dengeyi koruması oluşturur. Hücre içi sitoplazma, dış ortamın yüksek tuz basıncını dengelemek amacıyla çok yüksek konsantrasyonda potasyum klorür içerir. Bu durum, organizmanın dış ortamdaki suya karşı büzüşmesini engeller ve hücre içi su dengesini korur. [7]\n\nHücrenin bu ozmotik homeostazı sağlayabilmesi için, dış ortamda yoğun olarak bulunan sodyum iyonlarının hücre içine girişini sınırlaması ve bunun yerine potasyum iyonlarını aktif olarak içeri alması gereklidir. Hücre bu süreci gerçekleştirmek için özel olarak **aktif taşıyıcı** proteinler kullanır. Bu taşıyıcılar sayesinde, dış ortamdaki potasyum iyonları hücre zarına karşı harcanan enerji eşliğinde sitoplazmaya pompalanır ve yaklaşık 4 molar gibi yüksek bir hücre içi potasyum derişimi elde edilir. [8]\n\nPotasyumun bu denli yüksek oranlarda hücre içinde biriktirilmesi ve korunması, hücrenin tuzlu ortamlarda radyasyona karşı direnç kazanmasını da dolaylı olarak destekler. Hücre içi yüksek potasyum klorür konsantrasyonu, makromoleküllerin kararlılığını artırarak zorlu çevresel koşullarda hücresel bütünlüğün korunmasına katkı sağlar. Bu iyonik dengenin temel amacı, dış ortamın yıkıcı ozmotik etkilerini nötralize ederek hücresel hayatta kalmayı güvence altına almaktır. [9]\n\nBu karmaşık iyonik dengenin kurulması ve sürdürülmesi, hücre için önemli bir **enerji maliyeti** doğurur. Aktif taşıyıcıların sürekli olarak potasyum pompalaması ve sodyum iyonlarını dışarıda tutması, hücrenin metabolik kaynaklarından harcama yapmasını zorunlu kılar. Eğer bu pompaların işleyişinde bir aksama meydana gelirse, hücre içi iyon dengesi bozulur; bunun sonucunda ozmotik homeostaz çöker ve hücre içi proteinlerin katlanması ile işlevselliği kalıcı olarak zarar görür. [10]\n\n## Genom Mimarisi ve Plazmitler\nHalobacterium sp. NRC-1 genomunun mimarisi, toplam 2.571.010 baz çiftinden (**bp**) oluşan ve üç dairesel replikona bölünen karmaşık bir yapı sergiler. Bu genetik materyal, bir büyük kromozom ile iki küçük ekstrachromosomaldan oluşur; böylece hücre, genetik yükünü tek bir molekülde toplamak yerine böler. Bu mimari organizasyon, hücrenin hem hayatta kalmasını sağlayan temel genleri barındırmasına hem de çevresel baskılara karşı hızlı bir genetik uyum geliştirmesine olanak tanır. [11]\n\nGenomun merkezi olan büyük kromozom, 2.014.239 bp uzunluğundadır ve yüksek bir guanin-sitozin oranına (**GC içeriği**) sahiptir; bu oran yüzde 67.9 düzeyindedir. Kromozomun nükleotid dizilimindeki bu yüksek GC zenginliği, DNA'nın iki ipliğini bir arada tutan hidrojen bağlarının sayısını artırarak nükleik asit zincirinin kararlılığını yükseltir. Aksarsa, yani bu oran düşük olsaydı, aşırı tuzlu ve sıcak ekstremofilik koşullarda DNA çift sarmalı termal ve kimyasal olarak erken denatüre olurdu. [12]\n\nBüyük kromozomun yanı sıra sistemde **pNRC100** (191.346 bp) ve **pNRC200** (365.425 bp) adı verilen iki küçük replikon yer alır. Bu yapılar geleneksel plazmitlerden farklı olarak hücre canlılığı için hayati önem taşıyan genler barındırdığından, moleküler biyolojide genellikle mega plazmit veya minikromozom olarak adlandırılırlar. Bu minikromozomlar; bir DNA polimeraz, yedi transkripsiyon faktörü, hücre bölünmesi genleri ile potasyum ve fosfat alımında görevli kritik genleri kodlar. [13]\n\nMinikromozomların nükleotid kompozisyonu, büyük kromozoma kıyasla daha düşük bir GC içeriğine sahiptir; pNRC100 için bu oran yüzde 57.9, pNRC200 için ise yüzde 59.2 olarak ölçülmüştür. Bu iki küçük replikon, aralarında yaklaşık 145.428 bp uzunluğunda özdeş DNA dizileri ile ters dönmüş tekrar dizilimleri (**inverted repeat**) barındırır. Bu özdeş bölgeler ve ters tekrar dizileri, hücre içinde genomik düzeyde rekombinasyonları tetikleyerek inversion izomerlerinin oluşmasına neden olur. [14]\n\nGenomun genelinde dağılmış halde bulunan 91 adet **insersiyon dizisi** (**IS elementi**), tam 12 farklı aileye ayrılır ve genetik yapının biçimlenmesinde kilit rol oynar. Bu transpoze olabilen elemanlar büyük kromozomda 22 adet, pNRC100 üzerinde 29 adet ve pNRC200 üzerinde 40 adet olacak şekilde konumlanmıştır. IS elementlerinin bu yüksek sayısı, genom içinde sürekli bir hareketliliği ve yeniden düzenlenmeyi tetikleyerek **genetik esneklik** kazandırır; böylece organizma, dalgalanan tuz ve besin koşullarında gen ekspresyonunu hızla değiştirebilir. [15]\n\n## İnsersiyon Dizileri ve Genetik Çeşitlilik\nHalobacterium genomunda bulunan 91 adet **insersiyon dizisi**, hücrenin genetik yapısını biçimlendiren ve 12 farklı aileye ayrılan transpoze olabilen hareketli genetik elemanlardır. Bu IS elementleri, büyük kromozom üzerinde 22 adet, pNRC100 üzerinde 29 adet ve pNRC200 üzerinde ise 40 adet olacak şekilde dağılmıştır; bu yüksek sayı organizmada gözlenen genetik esnekliği açıklar. Bu elemanların sürekli hareketliliği ve genom içindeki konum değişiklikleri, hücrenin dalgalanan tuz ve besin koşullarında gen ekspresyonunu hızla değiştirmesini tetikler. Eğer bu IS elementlerinin yayılımı ve hareketliliği kontrol altında tutulamazsa, hayati genlerin kesintiye uğraması hücre ölümüne yol açabilir. [16]\n\npNRC100 ve pNRC200 adı verilen iki küçük replikon, aralarında yaklaşık 145.428 bp uzunluğunda özdeş DNA dizileri ile ters dönmüş tekrar dizilimleri barındırır. Bu özdeş bölgeler ve ters tekrar dizileri, hücre içinde genomik düzeyde rekombinasyonları tetikleyerek inversion izomerlerinin oluşmasına neden olur. Bu rekombinasyon süreci, moleküler düzeyde DNA iplikçiklerinin kırılıp yeniden birleşmesiyle gerçekleşir ve genetik çeşitliliği artırır. Bu mekanizma aksarsa, organizma çevresel stres faktörlerine karşı gerekli genomik yeniden düzenlenmeleri yapamaz. [17]\n\nHalobacterium genomunda UV ışınlanması, homolog rekombinasyonda görev alan gen ürünlerinin üretimini doğrudan tetikler; örneğin rekombinasyonda kilit rol oynayan rad51/recA geninin homologı UV etkisiyle 7 kat artış gösterir. Bu homolog rekombinasyon süreci, durmuş replikasyon çatallarını kurtarmak ve DNA hasarlarını rekombinasyon yoluyla onarmak amacıyla devreye girer. Bu onarım mekanizması çalışmazsa, güneş ışığındaki UV radyasyonunun neden olduğu DNA kırıkları birikerek hücrenin canlılığını sonlandırır. [18]\n\nArchaea alanındaki organizmalar arasında halobakteriler, alanlar arası gen transferi yani yatay gen transferi süreçlerine en çok dahil olanlar olarak görülür. Öngörülen proteinlerin önemli bir kısmının bakteriyel homologlara sahip olması, bu genlerin yatay gen transferi yoluyla kazanılmış olabileceğini gösterir. Bu transfer süreci, farklı organizmalar arasında genetik materyal alışverişini sağlayarak metabolik çeşitliliği artırır; aksi takdirde, organizmalar yeni çevresel nişlere uyum sağlama yeteneklerini kaybedebilir. [19]\n\n## Aerobik Solunum ve Enerji Üretimi\nHalobacterium türleri, ideal koşullarda aerobik solunum yaparak zengin organik ortamlarda **heterotrofik** beslenirler ve temel enerji ihtiyaçlarını amino asitleri kullanarak karşılarlar. Bu organizmalar, glikoz yıkımı veya yağ asidi oksidasyonu için gerekli genetik ekipmana sahip olmalarına rağmen bu molekülleri doğrudan enerji kaynağı olarak kullanamazlar; dolayısıyla hücresel solunumun merkezinde amino asit katabolizması yer alır. [20]\n\n\nAmino asitlerin yıkımıyla elde edilen karbon iskeletleri ve ara ürünler, hücrenin enerji üretim merkezinde işlenir. Bu süreçte işlev gören **trikarboksilik asit döngüsü** (TCA döngüsü), hücresel solunumun karbon akışını ve elektron transfer moleküllerinin indirgenmesini sağlayan dairesel bir reaksiyonlar dizisidir. [21]\n\n\nTCA döngüsünün ilerleyişi sırasında açığa çıkan yüksek enerjili elektronlar, solunum zincirinin başlangıç bileşeni olan **NADH oksidoredüktaz** (Nuo kompleksi) tarafından yakalanır. Bu enzim kompleksi, NADH moleküllerinden elektronları alarak solunum zincirine aktarır; bu aktarım gerçekleşmezse hücre redoks dengesini kaybeder ve elektron akışı durur.\n\n\nNADH oksidoredüktaz tarafından taşınan elektronlar, zarda bulunan **menaquinone** (MK) moleküllerine aktarılarak bunların indirgenmesini (MKH2 formuna dönüşmesini) sağlar. Bu ara taşıyıcı, elektronları bir sonraki basamağa iletmekle görevlidir; eğer bu taşıyıcı havuzu tükenirse elektron taşıma zinciri boyunca akış kesintiye uğrar. [22]\n\n\nElektronlar menaquinone üzerinden, solunum zincirinin terminal oksidaz komplekslerine doğru ilerler. Bu aşamada görev yapan **sitokrom c oksidaz** (Cox kompleksi), elektronları son alıcı olan moleküler oksijene aktararak su oluşumunu katalize eder ve bu sırada protonları zar dışına pompalayarak proton gradyanı oluşturur. [23]\n\n\nHücrenin genom analizleri, elektron taşıma zincirini oluşturan bazı temel bileşenlerin ve biyosentetik proteinlerin gen organizasyonunun Escherichia coli ile özdeş olduğunu ortaya koymuştur. Bu durum, solunum zincirine ait genlerin **yatay gen transferi** (LGT) olayları aracılığıyla bakterilerden köken almış olabileceğini ve organizmanın oksijenli atmosfere bu yolla adapte olduğunu gösterir. [24]\n\n\nOluşan proton gradyanının kinetik enerjisi, zar üzerindeki **ATP sentaz** kompleksi tarafından kullanılarak adenosin difosfattan adenosin trifosfat (**ATP**) sentezlenmesini sağlar. Bu oksidatif fosforilasyon süreci, hücrenin aerobik koşullarda yüksek miktarda kimyasal enerji üretmesinin temel mekanizmasını oluşturur; mekanizma aksarsa hücre hayatta kalmak için gerekli olan ATP'yi üretemez.\n\n## Anaerobik Solunum Seçenekleri\nHalobacterium, oksijenin azaldığı veya bulunmadığı ortamlarda hayatta kalabilmek için **anaerobik solunum** ve fermantasyon yollarını devreye sokan metabolik esnekliğe sahiptir. Bu metabolik çeşitlilik, doğal ekosistemlerdeki yüksek tuz konsantrasyonları ve artan sıcaklıkların yanı sıra yoğun hücre popülasyonlarının moleküler oksijen mevcudiyetini drastik ölçüde azaltması nedeniyle organizma için hayati bir avantaj sağlar; bu durum aksarsa hücre oksijenli solunumun durduğu koşullarda enerji üretimini sürdüremez.\n\nBu solunum yollarından ilki, dimetil sülfoksit (DMSO) ve trimetilamin N-oksit (**TMAO**) moleküllerinin **elektron alıcısı** olarak kullanıldığı anaerobik solunum mekanizmasıdır. Hücre bu süreçte, **dmsREABCD operonu** tarafından kodlanan ve her iki molekülde de işlev görebilen **bifonsiyonel DMSO/TMAO redüktaz** enzim kompleksini kullanır; bu enzim evrimsel köken olarak bakteriyel benzerlerinden ziyade NarG tipi nitrat redüktazlara daha yakın akrabalık sergiler. Anaerobik koşulların tetiklemesiyle birlikte, **DmsR** adlı düzenleyici proteinin pozitif transkripsiyonel kontrolü altında dms operonunun transkript düzeyleri güçlü bir şekilde artırılır ve DmsR'nin C-terminal bölgesinde yer alan **HTH DNA-bağlanma motifi** bu sürecin genetik kontrolünü sağlar.\nDİPNOT: P4 | KULLANILDI | In a recent study of anaerobic respiration in Halobacterium sp. NRC-1 [25], bioinformatic and transcriptional analyses, and gene knockouts showed it to harbor a bifunctional DMSO/TMAO reductase that is encoded by the dmsREABCD operon.\n\nOrganizma oksijensiz ortamlarda bu redüktaz sistemini çalıştırırken, aynı zamanda aerobik solunuma hızlı bir metabolik yanıt verebilmek için gerekli genetik hazırlığı da sürdürür; nitekim DNA mikro dizi analizleri, hücrenin anaerobik koşullarda dahi aerobik solunum için hazır (primed) durumda kaldığını göstermektedir. Bu düzenleyici şema, oksijen yeniden mevcut olduğunda hücrenin anında son elektron alıcısı olarak oksijene geçiş yapmasını sağlar ve bu metabolik esneklik ayrıca **gaz vezikülleri**nin miktarındaki artışla desteklenerek hücrenin su kolonunda daha aerobik bölgelere yüzmesini kolaylaştırır.\nDİPNOT: P4 | KULLANILDI | DNA microarray analysis also indicated that Halobacterium stays primed for aerobic respiration even under anaerobic conditions.\n\nOksijensiz koşullardaki alternatif enerji yollarından diğeri ise **arginin deiminaz yolağı** aracılığıyla gerçekleştirilen arginin fermantasyonudur. Hücre, bu fermantasyon sürecini anaerobik enerji üretimi için kullanırken, retinoprotein yapısındaki **bakteriyoropsin** aracılığıyla fototrofi (ışık enerjisiyle beslenme) gerçekleştirdiği durumlarda ise arginin fermantasyonu için gerekli genler baskılanır; yani fototrofik aktivite ile fermantasyon genlerinin ekspresyonu birbirini denetleyen bir regülasyon altındadır.\nDİPNOT: P4 | KULLANILDI | The metabolic capability of Halobacterium sp. NRC-1 includes anaerobic respiration using DMSO and TMAO as electron acceptors and fermentation with arginine via the arginine deiminase pathway (Fig. 1) [62,63].\n\n## Mor Renkli Membran ve Bakteriyoropsin\nBakteriyoropsin sentezi, hücre oksijensiz kaldığında ve ultraviyole ışığa maruz kaldığında tetiklenir. Bu süreçte **bop** geni (bakterio-opsin gen kümesi içinde yer alan yapısal gen) aktive olur ve **bakterio-opsin** adı verilen proteini kodlar. Aynı gen kümesi içinde bulunan **crtB1** ve **brp** genleri beta-karotenden retinal sentezinin ilk ve son basamaklarını yönetirken, **blh** ve **crtY** (likopen siklaz kodlayan) genleri de retinal biyosentezine katkı sağlar. Hücre, bu genlerin ortak kontrolü sayesinde kofaktör olarak kullanılan **retinal** kromoforunu üretir; üretilen bakterio-opsin ve retinal molekülleri birleşerek **bakteriyoropsin** kompleksini oluşturur. Bu sentez aksarsa, hücre oksijensiz ve stresli koşullarda fototrofik enerji üretim mekanizmasından mahrum kalır. [25]\n\nOksijen kıtlığı ve ışık stresinin varlığında hücre içinde yaklaşık 300.000 kopya bakteriyoropsin eksprese edilir ve bu durum hücre membranının kuru kütlesinin %75'ini oluşturur. Bu yoğun birikim sonucunda proteinler, hücrenin **mor membran** olarak adlandırılan bölgesinde **iki boyutlu kristal kafes** yapısı (trimer kümelerinden oluşan iki boyutlu kafes) halinde organize olur. Bu düzenli kristal yapı, bakteriyoropsinin membran içinde kararlı bir şekilde kümelenmesini sağlar; bu sayede protein, yapısal bilgisi çözülen ilk membran proteinlerinden biri olmuştur. Eğer bu iki boyutlu düzenlenme ve kristal kafes oluşumu gerçekleşemezse, proteinler membran içinde homojen dağılır ve ışık yakalama verimliliği ile proton pompalama kapasitesi kritik ölçüde düşer. [26]\n\nMor membran yapısı içinde organize olan bakteriyoropsin, ışık enerjisini soğurduğunda **ışık uyarımlı proton pompası** olarak işlev görür. Retinal kromoforu ışık fotonunu soğurarak bir konformasyonel değişim geçirir ve bu durum proteinin yapısında protonların sitoplazmadan hücre dışına taşınmasını tetikleyen bir dizi mekanik adımı başlatır. Hücre dışına pompalanan her bir proton, plazma zarının iki yakası arasında bir proton gradienti (elektrokimyasal proton gradyanı) oluşturur. Oluşan bu kimyasal ve elektriksel potansiyel enerji, **ATP sentaz** enzimini çalıştırarak adenozin trifosfat (ATP) sentezini (\"kemiozmotik kenetlenme hipotezi\") sürükler ve hücreye fototrofik yoldan kimyasal enerji sağlar. Bu pompa mekanizması herhangi bir basamakta aksarsa, hücre solunum için oksijen bulamadığı durumlarda ışık enerjisini ATP'ye dönüştüremez ve enerji krizi yaşayarak canlılığını sürdüremez. [27]\n\n## Fotofosforilasyon ve ATP Sentezi\n**Mor membran** (bakteriyoropsin proteinlerinin iki boyutlu kristal yapıda organize olduğu özel hücre zarı bölgesi) içinde yer alan **bakteriyoropsin** (ışık enerjisini kullanarak proton taşıyan **ışık uyarımlı proton pompası** proteini), güneş ışığını soğurarak sitoplazmadaki protonları hücre dışına doğru hareket ettirir. Bu taşıma süreci sonucunda plazma zarının iç ve dış yüzeyleri arasında bir konsantrasyon ve yük farkı meydana gelir; bu durum **proton gradienti** (hücre zarının iki yakası arasında oluşan elektrokimyasal potansiyel farkı) oluşumunu tetikler. Oluşan bu elektrokimyasal potansiyel enerji, hücrenin Adenozin Trifosfat sentezlemesi için gerekli olan itici gücü sağlar ve böylece ışık enerjisi kimyasal enerjiye dönüştürülür. [28]\n\nHücre zarında biriken protonlar, potansiyel enerjilerini serbest bırakmak üzere elektrokimyasal gradyan boyunca zardan sitoplazmaya doğru geri akmak isterler ancak zarlar lipit yapılarından ötürü protonlara karşı geçirgersizdir. Bu protonlar hücre içine yalnızca **ATP sintaz** (**kemiozmotik kenetlenme hipotezi** temelinde proton akışını kullanarak adenozin trifosfat üreten membran protein kompleksi) adı verilen özel katalitik kanal kompleksleri üzerinden geçebilirler. Protonların ATP sintaz kanalından aşağı yönde akışı, enzimin mekanik olarak dönmesini ve ADP (adenozin difosfat) ile inorganik fosfatın birbirine bağlanarak hücresel enerji birimi olan ATP'yi sentezlemesini sağlar. Bu süreç, mitoz ve solunum çalışmalarında kullanılan **kemiozmotik kuplaj hipotezi** (elektron taşıma veya ışık pompaları ile kurulan proton gradyanının ATP sentezini enerjisel olarak desteklediğini savunan biyolojik ilke) mekanizmasının mikrobiyal dünyadaki somut kanıtını oluşturur. [29]\n\nAksama durumunda, yani bakteriyoropsin yeterli ışık alamazsa veya proton gradyanı herhangi bir nedenle bozulursa, ATP sintaz motorunu döndürecek elektrokimyasal itici güç ortadan kalkar. Bu aksama, hücrenin fototrofik yoldan adenozin trifosfat üretimini tamamen durdurur ve enerji metabolizmasının çökmesine neden olur. [30]\n\n## Duyusal Rodopsinler ve Taktik Davranışlar\nHücrelerin çevresel ışık uyaranlarını algılayarak yönlenmesi, **fototaksi** (organizmaların ışık kaynağına doğru ya da ışık kaynağından uzaklaşacak şekilde hareket etmesi süreci) mekanizmalarıyla gerçekleşir. Bu yönelim süreçleri, arke domaininde ilk kez bu canlılarda keşfedilen **iki bileşenli sistemler** (sinyal iletimini fosforilasyon reaksiyonlarıyla sağlayan, bir histidine kinaz ve bir yanıt düzenleyiciden oluşan düzenleyici devreler) aracılığıyla yürütülür. [31]\n\n\nIşık algılama işlevini, hücre zarında konumlanan özel pigment-protein kompleksleri olan **sensory rhodopsins I and II** (**duyusal rodopsinler I ve II**; sırasıyla turuncu ve mavi ışığı algılayarak olumlu ve olumsuz fototaktik tepkileri aracılayan transmembran proteinleri) üstlenir. Bu duyusal proteinler, sinyali hücre içine iletmek üzere sırasıyla **HtrI/HtrII transdüserleri** (**HtrI ve HtrII**; duyusal rodopsinler ile doğrudan etkileşime girerek fotoreseptör uyarısını hücre içi sinyal yollarına aktaran zar kenarlı adaptör proteinleri) adı verilen eşlikçi transdüser moleküllerle birlikte çalışır. [32]\n\n\nÇevredeki dalga boyuna bağlı olarak, duyusal rodopsin I turuncu ışıkla uyarldığında pozitif fototaksi tetiklenir ve hücre uygun ışık kaynağına doğru hareket eder. Buna karşın, yüksek enerjili ve zararlı olabilen mavi ışık duyusal rodopsin II tarafından algılandığında ise negatif fototaksi tetiklenir ve hücre zarar görebileceği bu alanlardan uzaklaşır. [33]\n\n## Gaz Veziküllerinin Yapısı ve İşlevi\nHalobacterium hücreleri, su kolonunda dikey konumlanmayı sağlamak amacıyla hücre içinde **gaz vezikülleri** (**gas vesicles**; su içinde kaldırma kuvveti oluşturan, hücrenin ışık ve oksijene erişimini artıran içi boş protein yapılı organeller) sentezler. Bu yapılar, katı zarlara sahip olmayan, protein bileşenlerinden oluşan içi boş silindirik veya iğ şeklinde yapılardır ve doğrudan kaldırma kuvveti (**buoyancy**) sağlayarak hücrenin su içinde batmasını engeller. Bu sayede hücre, fotosentez ve solunum için optimum koşulların bulunduğu daha üst katmanlara yüzebilir. Eğer bu gaz vezikülleri sentezlenemezse veya işlev göremezse, hücre su kolonunda aşağıda kalarak yeterli ışık ve oksijene erişemez; bu durum metabolik kapasitenin düşmesine neden olur. [34]\n\nGaz veziküllerinin inşası, plazmit üzerinde bulunan pNRC100 kümelenmiş **gvp gen kümesi** (**gvp gene cluster**; gaz vezikülü proteinlerini kodlayan geniş gen kümesi) tarafından yönetilir ve bu küme vezikül üretimi için hem gerekli hem de yeterlidir. Bu gen kümesinden kodlanan proteinler arasında en bol bulunanlar **GvpA** ve **GvpC** proteinleridir; GvpA ana kaburga yapısını oluştururken, GvpC bu yapıya dışarıdan bağlanarak sağlamlığı artırır. Ayrıca yapıda **GvpJ** ve **GvpM** gibi küçük asidik polipeptitler ile **GvpF**, **GvpG** ve **GvpL** gibi kendi kendine birleşme eğiliminde koilli-sarmal (**coiled-coil**) alanlar içeren proteinler de yer alarak vezikül zarının konformasyonunu belirler. Bu genlerin transkripsiyonu mikroaerobik, anaerobik ve stres koşullarında indüklenir; örneğin oksijen azaldığında gaz vezikülü bolluğu artırılarak hücrelerin sudaki daha aerobik zonlara yüzmesi sağlanır. [35]\n\n## Ultraviyole ve DNA Hasar Onarımı\nGüneş radyasyonu, ekstremofil organizmaların yaşam alanlarında DNA molekülü üzerinde yıkıcı bir etki yaratır; özellikle ultraviyole (UV) ışınları, nükleik asitlerde kimyasal bağları bozarak birincil fotoadüktlerin oluşmasına yol açar. Bu tür fotokimyasal hasarlar, doğru onarılmadığı takdirde replikasyon çatalının durmasına ve nihayetinde hücre ölümüne neden olur. Halobacterium türleri, doğal habitatlarında maruz kaldıkları yoğun güneş ışığı ve kuruma gibi olumsuz koşullara karşı çeşitli **DNA onarım sistemi** mekanizmaları geliştirmiştir. Bu sistemlerin varlığı, organizmanın yüksek radyasyon direncini açıklayan temel biyokimyasal özellikler arasında yer alır. [36]\n\n\nHücrenin ultraviyole kaynaklı DNA hasarlarıyla başa çıkmasında kullanılan en kritik mekanizmalardan biri, fotoreaktifleştirici ışığın bulunmadığı durumlarda devreye giren **nükleotit kesip çıkarma onarımı** (**NER**; DNA zincirindeki hasarlı nükleotit segmentinin enzimler aracılığıyla kesilip çıkarılması ve boşluğun doldurulması süreci) mekanizmasıdır. Bu yolağın işleyebilmesi için hücrede, Escherichia coli gibi organizmalardakilere benzer **uvrA**, **uvrB** ve **uvrC** genleri (hasarlı DNA dizilerini tanıyıp kesen nükleotit kesip çıkarma onarımı genleri) homolog olarak bulunur ve aktif bir şekilde görev yapar. Eğer bu genlerin kodladığı proteinler işlev göremezse veya sistem aksarsa, UV kaynaklı lezyonlar hücrede birikir ve genomik bütünlük kalıcı olarak zedelenir. Bu arkeal halobakterideki DNA onarım süreçlerinin incelenmesi, genel olarak genomik DNA onarım sistemlerinin evrimsel çeşitliliğini anlamamıza katkı sağlamıştır. [37]\n\n\nBu enzimatik onarım yollarının yanı sıra, Halobacterium hücrelerinin UV radyasyonuna karşı olağanüstü direnç göstermesinin yapısal nedenlerinden biri de hücrenin **poliploit** (hücre başına birden fazla özdeş genom kopyası düşme durumu) yapısıdır. Hbt. salinarum, eksponansiyel büyüme evresinde hücre başına yaklaşık 25 genom kopyası barındırırken, duran evrede bu sayı 15 kopyaya düşer. Bu çoklu genom kopyası varlığı, bir zincirdeki UV hasarlı bölgeler onarılırken diğer bozulmamış kopyaların kalıp olarak kullanılmasına olanak tanır ve böylece radyasyon direncini artıran koruyucu bir avantaj sağlar. [38]\n\n## Çevresel Ekoloji ve Mars Yaşam Potansiyeli\nHalobacterium türleri, Büyük Tuz Gölü, Ölü Deniz ve Lake Magadi gibi son derece yüksek tuzluluğa sahip göllerde ve bu ortamlardaki tuz kabukları üzerinde yayılım gösterir. Bu olağanüstü ekosistemlerde, mikroorganizmaların hayatta kalmasını kısıtlayan en büyük çevresel engellerden biri yıkıcı ultraviyole radyasyondur ve bu nedenle canlılar çeşitli koruyucu stratejiler geliştirir.\n\nBu bağlamda Halobacterium hücreleri, ortamdaki sodyum klorürün oluşturduğu ince bir tuz kabuğu tabakası yardımıyla ultraviyole ışığın bir kısmını dengeleyebilir veya süzebilir. Yaygın olarak bulunan sodyum klorür ve özellikle klorür tuzları, kısa dalga boylu ultraviyole ışığa karşı opaktır ve bu sayede hücreleri zararlı ışınlardan koruyan fiziksel bir bariyer oluşturur. [39]\n\nFiziksel tuz bariyerinin yanı sıra, hücrenin fotosentetik pigmenti olan **bakteriyoropsin**, kendine has kırmızı rengi sayesinde daha uzun dalga boylu ultraviyole ışığa karşı da opaktır ve bu durum ek bir koruma sağlar. Ayrıca Halobacterium, hücreleri ultraviyole ışığın neden olduğu hasardan koruduğu düşünülen **bakteriyoruberin** adı verilen ek pigmentler üretir; bu karotenoid pigmentler hidrojen peroksit gibi reaktif oksijen türlerinin oluşumunu engelleyerek oksidatif kapasiteyi düşürür. [40]\n\nTüm bu çevresel ve yapısal direnç mekanizmaları bir araya geldiğinde, Halobacterium potansiyel olarak Mars'ta bulunabilecek bir yaşam formu adayı olarak öne çıkar. Ancak bu organizmaların Mars benzeri zorlu ortamlarda karşılaşabileceği temel engellerden biri, sıvı su havuzlarının muhtemelen çok kısa süreli var olduğu dönemlerde düşük sıcaklıklarda büyüme yeteneğini gösterebilmektir. [41]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "Halophilic archaea (haloarchaea) are extremophiles that grow optimally under conditions of extremely high salinity, 5–10 times that of seawater [1]."
+   },
+   {
+    "n": 2,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "Notable discoveries originally made using haloarchaea include the S-layer glycoprotein cell wall [3], branched-chain ether lipids [4] and light-driven proton pump, bacteriorhodopsin [5], in the cell membrane, and metabol…"
+   },
+   {
+    "n": 3,
+    "ad": "<i>Halobacterium salinarum</i>: Life with more than a grain of salt.",
+    "u": "https://europepmc.org/article/PMC/PMC10202317",
+    "tur": "Kullanıldı",
+    "alinti": "The surface (S)-layer protein comprising the protein shell surrounding Hbt. salinarum cells provided the first example of protein N- and O-glycosylation outside the Eukarya [6]."
+   },
+   {
+    "n": 4,
+    "ad": "<i>Halobacterium salinarum</i>: Life with more than a grain of salt.",
+    "u": "https://europepmc.org/article/PMC/PMC10202317",
+    "tur": "Kullanıldı",
+    "alinti": "The Hbt. salinarum proteome is highly acidic (average pI ~5), an adaptation that allows haloarchaeal proteins to fold in their hypersaline surroundings [3]."
+   },
+   {
+    "n": 5,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "The acidic pI of Halobacterium proteins was correlated to a high concentration of surface negative charge in modeled structures [28]."
+   },
+   {
+    "n": 6,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "This pathway allows transmembrane transport of proteins in a fully folded conformation and is used for export of a moderate number of proteins in bacteria, e.g. those binding cofactors such as iron-sulfur clusters and mo…"
+   },
+   {
+    "n": 7,
+    "ad": "<i>Halobacterium salinarum</i>: Life with more than a grain of salt.",
+    "u": "https://europepmc.org/article/PMC/PMC10202317",
+    "tur": "Kullanıldı",
+    "alinti": "Halobacterium salinarum grows at NaCl concentrations approaching saturation, with high cytosolic K+ levels (~4 M) balancing the external Na+ concentration [2]."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "Though the cytoplasm retains an osmotic equilibrium with the hypersaline environment, the cell maintains a high potassium concentration using many active transporters."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "H. salinarum also exhibits high intracellular concentrations of potassium chloride which has also been shown to confer radiation resistance."
+   },
+   {
+    "n": 10,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Yorumlandı",
+    "alinti": "metabolic and biosynthetic processes operating intracellularly at saturating salinity [6]."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "The Halobacterium NRC-1 genome is 2,571,010 bp compiled into three circular replicons."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "More specifically, it is divided into one large chromosome with 2,014,239 bp and two small replicons pNRC100 (191,346 bp) and pNRC200 (365,425 bp)."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "The genome was discovered to contain a high G+C content at 67.9% on the large chromosome and 57.9% and 59.2% on the two plasmids."
+   },
+   {
+    "n": 14,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "The two smaller replicons contain 145,428 bp of identical DNA and 33–39 kb inverted repeats catalyzing inversion isomers [27], and the majority of the 91 IS elements, representing 12 families, found in the genome [10,11]…"
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "The genome also contained 91 insertion sequence elements constituting 12 families, including 29 on pNRC100, 40 on pNRC200, and 22 on the large chromosome."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "The genome also contained 91 insertion sequence elements constituting 12 families, including 29 on pNRC100, 40 on pNRC200, and 22 on the large chromosome."
+   },
+   {
+    "n": 17,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "The two smaller replicons contain 145,428 bp of identical DNA and 33–39 kb inverted repeats catalyzing inversion isomers [27], and the majority of the 91 IS elements, representing 12 families, found in the genome [10,11]…"
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "UV irradiation of Halobacterium sp. strain NRC-1 induces several gene products employed in homologous recombination."
+   },
+   {
+    "n": 19,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "Halobacterium predicted proteins were found to be highly acidic [27] and a substantial number had bacterial homologs as their closest relatives, suggesting that they might have been acquired through lateral gene transfer…"
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "They grow on amino acids in aerobic conditions."
+   },
+   {
+    "n": 21,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Yorumlandı",
+    "alinti": "TCA: tricarboxylic acid cycle"
+   },
+   {
+    "n": 22,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Yorumlandı",
+    "alinti": "MK/MKH2: oxidized/reduced menaquinone"
+   },
+   {
+    "n": 23,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Yorumlandı",
+    "alinti": "Cox: aa3-type cytochrome oxidase"
+   },
+   {
+    "n": 24,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "Some components of the electron transport chain and biosynthetic proteins were found to have gene organization identical to homologous E. coli operons (nuo genes, coding subunits of NADH dehydrogenase; cox genes, coding …"
+   },
+   {
+    "n": 25,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "The purple membrane of Halobacterium sp. NRC-1 contains the light-driven proton pump, bacteriorhodopsin, a complex of a protein, bacterio-opsin (bop gene product), and a retinal chromophore (Fig. 1)."
+   },
+   {
+    "n": 26,
+    "ad": "<i>Halobacterium salinarum</i>: Life with more than a grain of salt.",
+    "u": "https://europepmc.org/article/PMC/PMC10202317",
+    "tur": "Kullanıldı",
+    "alinti": "Upon oxygen starvation in the presence of UV light, patches comprising clusters of bacteriorhodopsin trimers organized as a two-dimensional lattice termed purple membrane appear."
+   },
+   {
+    "n": 27,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "Demonstration of light-driven ATP synthesis by reconstituted lipid vesicles containing bacteriorhodopsin and mitochondrial ATPase provided proof of Mitchell's chemiosmotic coupling hypothesis [7]."
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Yorumlandı",
+    "alinti": "Purple Halobacterium species owe their color to bacteriorhodopsin, a light-sensitive membrane protein which acts as a proton pump, providing chemical energy with the proton gradient for the cell using light energy."
+   },
+   {
+    "n": 29,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Yorumlandı",
+    "alinti": "Demonstration of light-driven ATP synthesis by reconstituted lipid vesicles containing bacteriorhodopsin and mitochondrial ATPase provided proof of Mitchell's chemiosmotic coupling hypothesis [7]."
+   },
+   {
+    "n": 30,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Yorumlandı",
+    "alinti": "The resulting proton gradient across the cell membrane is used to drive ATP synthase to generate adenosine triphosphate (ATP)."
+   },
+   {
+    "n": 31,
+    "ad": "<i>Halobacterium salinarum</i>: Life with more than a grain of salt.",
+    "u": "https://europepmc.org/article/PMC/PMC10202317",
+    "tur": "Kullanıldı",
+    "alinti": "Hbt. salinarum, moreover, provided the first example of a two-component regulatory system in Archaea."
+   },
+   {
+    "n": 32,
+    "ad": "<i>Halobacterium salinarum</i>: Life with more than a grain of salt.",
+    "u": "https://europepmc.org/article/PMC/PMC10202317",
+    "tur": "Kullanıldı",
+    "alinti": "Sensory rhodopsins I and II, together with the transducers HtrI and HtrII, mediate positive and negative phototactic responses to orange and blue light, respectively."
+   },
+   {
+    "n": 33,
+    "ad": "<i>Halobacterium salinarum</i>: Life with more than a grain of salt.",
+    "u": "https://europepmc.org/article/PMC/PMC10202317",
+    "tur": "Kullanıldı",
+    "alinti": "Sensory rhodopsins I and II, together with the transducers HtrI and HtrII, mediate positive and negative phototactic responses to orange and blue light, respectively."
+   },
+   {
+    "n": 34,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "Halobacterium sp. NRC-1 cells are highly motile, synthesizing gas vesicles, which are hollow protein structures, intracellularly for buoyancy and flotation, and sensory rhodopsins for phototaxis."
+   },
+   {
+    "n": 35,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "It is complemented by the increased abundance of gas vesicles (see below) under anaerobic conditions, allowing the cells to float to more aerobic zones in the water column."
+   },
+   {
+    "n": 36,
+    "ad": "Post-genomics of the model haloarchaeon Halobacterium sp. NRC-1.",
+    "u": "https://europepmc.org/article/PMC/PMC1447603",
+    "tur": "Kullanıldı",
+    "alinti": "Repair of DNA damage has been investigated in Halobacterium sp. NRC-1 because of the observed high levels of radiation resistance and the presence of homologs of both bacterial and eukaryotic-type repair genes [50]."
+   },
+   {
+    "n": 37,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "In Halobacterium sp. NRC-1, homologs of the E. coli nucleotide excision repair genes uvrA, uvrB and uvrC are required tor the removal of UV induced DNA damages (in the absence of photoreactivating light)."
+   },
+   {
+    "n": 38,
+    "ad": "<i>Halobacterium salinarum</i>: Life with more than a grain of salt.",
+    "u": "https://europepmc.org/article/PMC/PMC10202317",
+    "tur": "Kullanıldı",
+    "alinti": "Likewise, mini-chromosome copy numbers are also growth phase-regulated."
+   },
+   {
+    "n": 39,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "These microorganisms develop a thin crust of salt that can moderate some of the ultraviolet light."
+   },
+   {
+    "n": 40,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Yorumlandı",
+    "alinti": "Their photosynthetic pigment, bacteriorhodopsin, is actually opaque to the longer-wavelength ultraviolet (its red color)."
+   },
+   {
+    "n": 41,
+    "ad": "Wikipedia: Halobacterium",
+    "u": "https://en.wikipedia.org/wiki/Halobacterium",
+    "tur": "Kullanıldı",
+    "alinti": "Halobacterium may be a candidate for a life form present on Mars."
+   }
+  ],
+  "kaynak": [
+   "https://europepmc.org/article/PMC/PMC1447603",
+   "https://europepmc.org/article/PMC/PMC10202317",
+   "https://en.wikipedia.org/wiki/Halobacterium"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
