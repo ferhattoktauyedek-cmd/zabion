@@ -1,13 +1,270 @@
 {
  "OrganellerMitokondri": {
   "baslik": "Mitokondri",
-  "metin": "## Mitokondri Tanımı ve Genel Özellikleri\n\nMitokondri, Yunanca iplik anlamına gelen mitos ve tane anlamına gelen khondrion sözcüklerinden türetilmiş olan hücre organellerinden biridir. Boyları 0,2 ile 5 mikron arasında değişir. Şekilleri ovalden çubuğa kadar değişkenlik gösterir ve büyüklük ile şekilleri bakterilerinkiyle benzerlik gösterir. Bazı hücreler tek bir büyük mitokondri içerebilse de, mitokondriler hücrelerde çoğunlukla fazla sayılardadır. Sayıları hücrenin enerji ihtiyacına göre değişir. Özellikle kas ve sinir hücreleri gibi enerji ihtiyacı fazla olan hücrelerde çok sayıda mitokondri bulunur ve bir karaciğer hücresinde sayıları 2500 civarına ulaşabilir. Mitokondriler bölünüp çoğalma özelliğine sahiptir. \n\nMitokondri, oksijenli solunum yapan ökaryotik hücrelerde bulunur. Prokaryotik hücrelerde ve memelilerin alyuvarlarında bulunmaz. Ana görevi oksijenli solunum ile ATP sentezini gerçekleştirmektir. Solunum sırasında monomer organik besinler, inorganik besinlere dönüşür. Mitokondri hücrede enerji üreten organeldir ve popüler olarak hücrenin güçevi olarak adlandırılır. Kendilerine ait ribozom, DNA ve RNA'ları vardır. Mitokondriyal DNA daireseldir ve 16.569 baz çiftinden oluşur. Mitokondri ribozomları yaklaşık olarak bakteri ribozomlarının büyüklüğündedir.\n\n## Endosimbiyoz Kuramı\n\nEndosimbiyoz Kuramına göre mitokondri, uzun zaman önce büyük hücrelere geçebilen tek canlı organizmalardan olan bir aerob prokaryotun ökaryotik hücre içine girerek simbiyotik olarak yaşamaya başlaması sonucu gelişmiş bir organeldir. İçine geçtikleri hücrelere enerjiyi diğerlerine göre daha verimli ayrıştırabildikleri için çok fayda sağlamışlar ve zamanla hücrelerin kalıcı birer parçası haline dönmüşlerdir. Tüm bu bulgular Endosimbiyoz Kuramını desteklemektedir. Mitokondriler kendi genetik bilgilerini taşır ve içinde bulundukları hücrelerden bağımsız bir şekilde, çekirdek bilgisi dahilinde kendilerini eşleyebilirler.\n\n## Mitokondrinin Yapısı\n\nMitokondriler kloroplastlar gibi çift zara sahip organellerdir. Mitokondride dış zar, iç zar, zarlararası periferal bölge ve matriks olmak üzere 4 kısım bulunur. Dış zar, iç zara göre daha kalındır ve porin denilen taşıyıcı proteinler barındırır. Mitokondri içerisine girecek maddeler porinlerle alınır. Dış zarda ayrıca monoamine oksidaz, rotenone-insensitive NADH-cytochrome c-reductase, kynurenine hydroxylase ve fatty acid-CoA ligase gibi enzimler bulunur. Dış zarın bozulması, zarlararası bölgedeki proteinlerin sitozole sızmasına ve hücre ölümüne yol açabilir. Dış zarın dışında Parson alt birimleri adı verilen küçük parçacıklar vardır. Dış zar, endoplazmik retikulum zarı ile ilişki kurarak MAM adı verilen yapıyı oluşturur.\n\nİç zar dış zara göre daha seçici geçirgen yapıdadır ve porin içermez. İç zar üzerinde solunumda görev alan ETS proteinleri, matrikse ATP sentezleyen ATP sentaz ve spesifik taşıyıcı proteinler bulunur. İç zar mitokondri matriksine doğru girintiler yaparak krista adı verilen yapıları oluşturur. Kristalar kese, boru, tüpçük ve zigzag gibi çeşitli şekillerde olabilir ve eksene genellikle enine, boyuna ya da çapraz uzanabilir. Enerji ihtiyacı fazla olan hücrelerin mitokondrilerindeki krista sayısı daha fazladır. İç zar üzerinde elementer partikül ya da F1 partikülleri denilen yapılar vardır. Bu yapıların iç zarla bağlantılı sap bölgesi ve baş bölgesi bulunur. Baş bölgesinde kimyasal enerjiden ATP sentezi gerçekleştiği için bu bölgeye ATPozom ismi verilir.\n\nDış ve iç zar arasındaki bölgeye periferal bölge veya zarlararası bölge adı verilir. Küçük moleküller dış zardan serbestçe geçebildiği için buradaki konsantrasyon sitozolle aynıdır, ancak sitokrom c gibi büyük proteinler özel sinyal dizileriyle taşındığı için protein kompozisyonu sitozolden farklıdır. \n\nİç zarın kuşattığı alan matriksdir. Matrikste organel proteinlerinin üçte ikisi bulunur. Matriks, yüzlerce enzim, özel mitokondri ribozomları, tRNA ve mitokondriyal DNA genomunun birkaç kopyasını içeren yüksek konsantrasyonlu bir karışımdır. Matriksteki enzimlerin başlıca işlevleri pirüvat ile yağ asitlerinin oksidasyonu ve sitrik asit döngüsüdür. DNA molekülleri proteinler tarafından nükleoidler halinde paketlenmiştir.\n\n## Mitokondrinin İşlevleri ve Enerji Dönüşümü\n\nMitokondrinin en belirgin rolleri hücresel metabolizmayı düzenlemek ve glikozun ana ürünleri olan pirüvat ve NADH'ın okside edilmesiyle solunum yoluyla ATP üretmektir. Oksijenli solunum adı verilen bu süreç oksijen varlığına bağımlıdır. Oksijen sınırlı olduğunda glikolitik ürünler mitokondriden bağımsız olarak anaerobik fermantasyonla metabolize edilir. Aerobik solunumun ATP verimi fermantasyona göre yaklaşık 13 kat daha yüksektir. \n\nGlikoliz ile üretilen pirüvat molekülleri iç zardan matriks içine taşınır. Burada ya okside edilerek koenzim A ile birleşip CO2, asetil-CoA ve NADH oluşturur ya da pirüvat karboksilaz ile karboksile edilerek oksaloasetat oluşturur. Sitrik asit döngüsünde tüm ara maddeler her turda yenilenir. Asetil-CoA sitrik asit döngüsüne giren tek yakıttır ve döngünün her turunda bir molekül asetil-CoA tüketilir. Döngü enzimlerinden süksinat dehidrojenaz hariç diğerleri mitokondri matriksinde yer alır. Sitrik asit döngüsü asetil-CoA'yı karbondioksite okside eder ve elektron taşıma zinciri için kaynak olan indirgenmiş kofaktörler ile bir GTP molekülü üretir.\n\nNADH ve FADH2 moleküllerinden gelen elektronlar elektron taşıma zinciri aracılığıyla birden fazla koenzim arasında ve nihayetinde oksijene aktarılır. İç mitokondriyal zardaki protein komplekslerinde gerçekleşen enerji salıcı reaksiyonlar sonucunda açığa çıkan serbest enerji, protonların zarlararası bölgeye pompalanmasında kullanılır. Zarlararası bölgede proton konsantrasyonu arttıkça elektrokimyasal bir gradyan kurulur. Protonlar ATP sentaz kompleksi üzerinden matrikse dönebilir ve potansiyel enerjileri ADP ile inorganik fosfattan ATP sentezlenmesinde kullanılır.\n\n## Kalıtım ve Hastalıklar\n\nMitokondriler kalıtımsal olarak yavruya annesinden geçer; babadan az sayıda sperm çocuklara geçebilse de genel kabul anneden aktarım olduğudur. Mitokondri DNA'sında meydana gelen ve mitokondri fonksiyonunu etkileyen, kas ve sinir sistemi üzerinde tutulum sergileyen mitokondriyal sitopatiler olarak adlandırılan birçok hastalık bulunmaktadır. Avrupa'da görülme sıklığının 2000'de 1 olduğu bilinmektedir; bu oran yaklaşık 400.000 insanın mitokondriyal sitopati ile yaşadığını gösterir. Mitokondriler ayrıca kardiyak disfonksiyon, kalp yetmezliği ve otizm gibi insan bozuklukları ve durumları ile de ilişkilidir.",
-  "kaynak": [
-   "https://tr.wikipedia.org/wiki/Mitokondri",
-   "https://en.wikipedia.org/wiki/Mitochondria"
+  "baglanti": [
+   "okaryot",
+   "g5",
+   "g6",
+   "g1",
+   "by",
+   "Organeller",
+   "OrganellerSitoplazma",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerNöron",
+   "Hücreler ve virüslerBitki hücresi",
+   "Hücreler ve virüslerMantar hücresi",
+   "Hücreler ve virüslerSperm hücresi",
+   "Hücreler ve virüslerYumurta hücresi",
+   "Hücreler ve virüslerProtist hücreleri",
+   "Hücreler ve virüslerParamesyum",
+   "MekanizmaHücre ölümü",
+   "MekanizmaProgramlı hücre ölümü",
+   "MekanizmaOtofaji",
+   "MekanizmaHücresel solunum",
+   "MekanizmaKrebs döngüsü",
+   "MekanizmaElektron taşıma zinciri",
+   "EvrimEndosimbiyoz",
+   "FilogeniÖkaryotlar üst âlemi"
   ],
-  "yontem": "otomatik, onaylanmadı",
-  "tarih": "2026-12-31"
+  "metin": "## Mitokondriyal Mimarlık ve Bölgesel Organizasyon\nMitokondri, ökaryotik hücrelerin sitoplazmasında bulunan ve hücresel solunum yoluyla kimyasal enerji kaynağı olan **adenozin trifosfat** (ATP) üretimini gerçekleştiren çift zar yapısına sahip bir organeldir. Boyutları genellikle 0.75 ile 3 mikrometrekare arasında değişiklik gösterse de yapısal olarak oldukça çeşitlilik arz eder ve özel işlevleri yerine getiren kompartmanlara ayrılır. Bu çift zarlı organizasyon, organelin içinin dış ortamdan ve diğer hücresel yapılardan yalıtılarak kendine özgü biyokimyasal reaksiyonları yürütmesini sağlar. [1]\n\n\nMitokondriyi çevreleyen en dıştaki katman olan **dış mitokondriyal zar** (OMM), tüm organeli sınırlayan, 60 ila 75 angström kalınlığında yapısal bir sınırdır. Hücre zarına benzer şekilde yaklaşık 1:1 oranında ağırlıkça protein-fosfolipid içeriğine sahiptir ve zar boyunca uzanan çok sayıda **porin** adı verilen integral membran proteinleri barındırır. Bu zarda bulunan temel taşıma proteini, beta-namlu yapısında şekillenen ve sitozol ile zarlararası alan arasında nükleotidlerin, iyonların ve metabolitlerin geçişine aracılık eden voltaj bağımlıanyon kanalıdır (**VDAC**). Dış zar ayrıca yağ asitlerinin uzatılması, epinefrin oksidasyonu ve triptofan yıkımı gibi metabolik faaliyetlerde görev alan monoamin oksidaz gibi enzimler içerir. [2]\n\n\nDış zarın hemen altında yer alan ve dış zar ile iç zar arasında kalan boşluğa **zarlararası alan** denir. Dış zar küçük moleküllerin geçişine serbestçe izin verdiği için, bu alandaki iyon ve şeker gibi küçük moleküllerin derişimi sitozol ile aynı düzeydedir. Bununla birlikte, büyük proteinlerin dış zardan geçebilmesi için özgül bir sinyal dizisine sahip olması gerekir; bu durum zarlararası alanın protein bileşimini sitozolden farklı kılar ve bu alanda lokalize olan moleküllere örnek olarak **sitokrom c** verilebilir. [3]\n\n\nDış zarın kesintiye uğraması veya yapısının bozulması, zarlararası alanda bulunan proteinlerin sitozole sızmasına neden olarak hücre ölümünü tetikler. Ayrıca dış mitokondriyal zar, endoplazmik retikulum (ER) zarı ile fiziksel olarak ilişki kurarak mitokondri ilişkili ER zarı (**MAM**) adı verilen yapıyı oluşturur. Bu temas noktaları, ER ile mitokondri arasındaki kalsiyum sinyalleşmesinde ve lipid transferinde hayati bir rol oynamaktadır.\n\n\nDış zarın içerisinde yer alan ve organelin en seçici engeli olan **iç mitokondriyal zar**, mitokondrinin kimyasal bütünlüğünü koruyan ve porin içermeyen oldukça geçirmez bir yapıdır. Bu zar, ağırlıkça 3:1'den fazla protein-fosfolipid oranına sahip olup, mitokondrideki toplam proteinin yaklaşık beşte birini barındırır ve kendine özgü olarak yüksek miktarda **kardiyolipin** içerir. Dört yağ asidi zincirine sahip olan bu fosfolipid, iç zarın geçirmezliğini artırmaya yardımcı olur ve yapısının bozulması nörolojik bozukluklar ile kanser dahil çeşitli klinik durumlara yol açabilir.  [4]\n\n\nİç zarın bu yüksek geçirmezliği nedeniyle, demir ve diğer neredeyse tüm iyon ve moleküllerin matrikse girip çıkabilmesi için özel membran taşıyıcılarına veya transleks komplekslerine gereksinimi vardır. İç mitokondriyal zarda bulunan proteinler üç temel işlevi yerine getirir: elektron taşıma zinciri redoks tepkimelerini gerçekleştiren kompleksler, matriks içinde ATP üreten **ATP sentaz** ve metabolitlerin matriks geçişini düzenleyen özgül taşıyıcı proteinler. Bu enzimlerin ortak faaliyeti, iç zar boyunca bir zar potansiyelinin oluşmasını sağlar. [5]\n\n\nİç mitokondriyal zarın yüzey alanını artırmak ve ATP üretim kapasitesini maksimum seviyeye çıkarmak amacıyla oluşturduğu sayısız içe doğru kıvrımlara **kristalar** adı verilir. Enerji talebi yüksek olan kas hücrelerinde bu kıvrımların yoğunluğu çok daha fazladır ve bu membran yüzeyi hücrenin metabolik ihtiyacına göre değişkenlik gösterir. İç zarın bu kıvrımlı mimarisi, solunumsal yetkinliği ve oksidatif fosforilasyon verimliliğini doğrudan destekler. [6]\n\n\nİç mitokondriyal zarın çevrelediği iç sıvı dolgulu bölgeye **matriks** adı verilir ve bu alan bir mitokondrideki toplam proteinlerin yaklaşık üçte ikisini barındırır. Matriks, sitrik asit döngüsü enzimleri, özel mitokondriyal ribozomlar, transfer RNA molekülleri ve TFAM gibi proteinler tarafından nükleoidler halinde paketlenmiş mitokondriyal DNA genom kopmalarını içeren yüksek oranda konsantre bir karışımdır. Bu bölme, pirüvat ile yağ asitlerinin oksidasyonunu ve sitrik asit döngüsünü gerçekleştirerek ATP üretimi için gerekli indirgeyici koenzimleri sağlayan temel biyokimyasal merkezdir. [7]\n\n## Hücresel Solunum ve Oksidatif Fosforilasyon\nMitokondri, hücresel solunum süreçlerini yürüterek hücrenin birincil enerji para birimi olan adenozin trifosfat molekülünü sentezler ve hücresel metabolizmayı düzenler. Bu mekanizmanın merkezi, iç mitokondriyal zar üzerine yerleşmiş olan ve **elektron taşıma sistemi** (ETS) adıyla bilinen çoklu protein kompleksleridir. Matrikste gerçekleşen sitrik asit döngüsü ürünleri, bu sisteme yüksek enerjili elektronlar sağlayarak hücresel solunumun enerji dönüşüm basamaklarını tetikler. [8]\n\n\nNikotinamid adenin dinükleotit (NADH) ve flavin adenin dinükleotit (FADH2) molekülleri, sitrik asit döngüsü ve glikoliz yoluyla matrikste ve sitoplazmada üretilen temel indirgeyici koenzimlerdir. Bu koenzimler, Brown hareketleriyle solunumsal komplekslere ulaşır ve yüksek afiniteli redoks merkezlerine bağlanarak elektronlarını serbest bırakır. Elektronların redoks potansiyelleri boyunca aşağı yönlü kendiliğinden akışı, Gibbs serbest enerjisini serbest bırakır ve bu enerji kompleksler tarafından protonları matrikstenlerarası alana pompalamak için kullanılır. [9]\n\n\nElektron taşıma zincirindeki redoks tepkimelerini kontrol eden bu akış sırasında serbest elektronlar reaksiyonların ara ya da son ürünü olarak açığa çıkmaz; serbest kalan enerji doğrudan protonların zarlar arası aralığa pompalanmasını sağlar. Bu süreç oldukça verimlidir, ancak elektronların küçük bir yüzdesi oksijeni erken indirgeyerek süperoksit gibi reaktif oksijen türlerini oluşturabilir. Oluşan bu moleküller mitokondride oksidatif strese yol açarak yaşlanmayla ilişkili mitokondriyal işlev kaybına katkıda bulunabilir. [10]\n\n\nZarlar arası alanda proton konsantrasyonu arttıkça iç zar boyunca güçlü bir elektrokimyasal gradyan kurulur. Biriken protonlar, iç mitokondriyal zar üzerindeki **ATP sentaz** kompleksi aracılığıyla matrize geri dönebilir ve bu geçiş sırasındaki potansiyel enerjileri ADP ile inorganik fosfattan ATP sentezlemek için kullanılır. Peter Mitchell tarafından ilk kez tanımlanan ve kimyasmoza dayalı ATP üretimini açıklayan bu süreç **kimyozmoz** olarak adlandırılır. [11]\n\n## Mitokondriyal Genetik ve Endosimbiyoz Teorisi\nMitokondri, ökaryotik hücrelerin enerji üretim merkezleri olmanın ötesinde, yapısal ve evrimsel kökeni bakımından da hücre içinde ayrıcalıklı bir konuma sahiptir. Bu organelin varlığı ve işleyişi, milyarlarca yıl önce serbest yaşantı süren prokaryotik ataların daha büyük hücreler tarafından yutulmasıyla başlayan tarihi bir ortaklığa dayanır. Ökaryotik hücrelerin çekirdeğinde paketlenmiş devasa bir genom bulunurken, mitokondri kendi genetik materyalini barındırır ve bu durum onun yarı bağımsız bir organel olarak işlev görmesini sağlar. [12]\n\n\nEvrimsel süreçte bu köken birliği, **endosimbiyoz teorisi** (endosimbiyotik kuram) ile açıklanmaktadır; bu teoriye göre modern mitokondrinin serbest yaşayan prokaryotik ataları, uzak geçmişte ökaryotik hücrelerle kalıcı olarak birleşmiştir. Aerobik bakterilerin endositoz yoluyla başka bir hücre tarafından yutulup sitoplazmada hayatta kalmasıyla popülerleşen bu ilişki, glikoliz ve fermantasyona güvenen hücrelere büyük bir avantaj sağlamıştır. Enerjiyi oksijen solunumu ile çok daha verimli bir şekilde ayrıştıran bu kadim organizmalar, içine girdikleri konukçu hücrelere sağladıkları bu büyük fayda sayesinde zamanla hücrenin kalıcı bir parçası haline dönüşmüştür. [13]\n\n\nBu evrimsel geçmişin en somut kanıtı, organelin içinde barındırdığı genetik materyalin yapısıdır; mitokondri, genellikle dairesel tek bir kromozomun birden fazla kopyası şeklinde organize olmuş kendine ait bir DNA molekülüne sahiptir. İnsan mitokondriyal genomu, yaklaşık 16 kilobaz uzunluğunda dairesel çift sarmallı bir **mitokondriyal DNA (mtDNA)** molekülüdür ve toplam 37 gen kodlar. Bu genlerin 13 tanesi solunum zinciri komplekslerinin alt birimlerini, 22 tanesi mitokondriyal transfer RNA'ları (tRNA) ve 2 tanesi de ribosomal RNA'ları (rRNA) şifrelemektedir. Dairesel yapı ve kodlayıcı DNA oranının yüksek olması, sitoplazmik çekirdek genetiğinden ziyade prokaryotik genoma olan yapısal benzerliği açıkça ortaya koyar. [14]\n\n\nMitokondriyal DNA'nın replikasyonu ve transkripsiyonu hücre döngüsünden bağımsız olarak yürütülebilir ve moleküller, matriks içerisinde **nükleoid** adı verilen yapılar halinde proteinlerle paketlenir. Bu paketlemede görev alan proteinlerden biri, DNA'nın düzenlenmesini sağlayan TFAM proteinidir. Genomun replikasyonu sırasında ağır zincir ve hafif zincir adı verilen iki farklı iplikçik kullanılır; ağır iplikçik üzerinde RNA transkripsiyonu için gerekli ağır zincir promotörü ve ağır iplikçik replikasyon orijini yer alırken, hafif iplikçik üzerinde ise hafif zincir promotörü ve hafif iplikçik replikasyon orijini bulunmaktadır. [15]\n\n\nMitokondriyal genetik malzemenin döllere aktarımı, çekirdek DNA'sının aksine eşeysiz bir **maternâl kalıtım** (annesel aktarım) mekanizmasıyla gerçekleşir. Yumurta hücreleri döllendiğinde sperm hücreleri de mitokondrilerini içeri sokar; ancak babadan gelen bu mitokondriler embriyo içinde yok edilmek üzere ubiquitin ile işaretlenir ve genetik bilgiye katkı sağlamaz. Dolayısıyla yetişkin organizmanın hücrelerini popüle eden mitokondriler yalnızca yumurta hücresinden, yani anneden gelen organellerin bölünmesiyle çoğalır. Bu uniparental (tek ebeveynli) kalıtım biçimi, farklı mitokondri soy hatları arasında genetik rekombinasyon fırsatını en aza indirerek zararlı mutasyonların birikmesini önlemeye yardımcı olur. [16]\n\n## Dinamik Süreçler: Fisyon, Füzyon ve Kalite Kontrol\nMitokondriyal ağın bölünme ve birleşme mekanizmaları\n\nMitokondri, hücre içerisinde sabit ve yalıtılmış birimler olarak kalmaz; aksine sürekli olarak **fisyon** (bölünme) ve **füzyon** (birleşme) süreçlerinden oluşan dinamik bir döngü içindedir. Hücrenin enerji ihtiyacı, mekânsal gereksinimleri veya karşılaştığı stres koşulları, bu iki zıt sürecin dengesini belirleyerek organelin morfolojisini ve işlevsel bütünlüğünü şekillendirir. Bu **mitokondriyal dinamikler**, mitokondrinin hücre içi dağılımını, hücresel solunum kapasitesini ve yaşamsal uyum yeteneğini doğrudan kontrol eder. Ağın dengesini koruyamaması, hücresel hasarlara ve çeşitli patolojik süreçlerin tetiklenmesine yol açar. [17]\n\nMitokondriyal fission, temelde ikiye bölünme biçimi olan ve ana hücrenin kontrolünde sıkı bir şekilde düzenlenen bir süreçtir. Bu bölünme, hücre bölünmesi sırasında eşit dağılımı sağlamak veya hasarlı bileşenlerin **mitofaji** ile uzaklaştırılması için asimetrik bir şekilde gerçekleşmek üzere iki farklı amaca hizmet edebilir. Bölünmenin merkezindeki ana aktör, **dynamin-related protein 1 (Drp1)** adlı büyük bir GTPaz molekülüdür. Normalde sitozolde (hücre sıvısı) çözünür halde bulunan Drp1, bölünme sinyali aldığında dış mitokondri zarındaki reseptör proteinlerine tutunarak organelin dış zarını çepeçevre sarar. [18]\n\nDrp1 proteininin işlev görebilmesi için dört temel yapısal bölgesi kritik rol oynar: N-terminal GTPase domain (GTP hidrolizini sağlayarak enerji üreten bölge), middle helical domain (ortak sarmal yapı oluşturarak oligomerleşmeyi sağlayan bölge), variable insert B domain ve C-terminal GTPase effector domain (GED). Bu bölgelerden GTPaz, orta domain veya GED alanlarında meydana gelen herhangi bir yapısal eksiklik Drp1 işlevini tamamen felç eder. Özellikle orta domain, Drp1 moleküllerinin bir araya gelerek zar üzerinde spiral halka yapıları (oligomer) oluşturmasında hayati önem taşır; bu sarmal halkalar daralarak dış zarı mekanik olarak boğar ve bölünmeyi tamamlar. [19]\n\nFisyonun zıttı olan füzyon süreci, dış ve iç zarların bağımsız olarak birleşmesini içeren ardışık iki aşamalı bir mekanizmadır. Dış zarın birleşmesinden dış mitokondri zarında yer alan **mitofusin-1 (MFN1)** ve **mitofusin-2 (MFN2)** proteinleri sorumluyken, iç zarın ve mitokondri arayerinin birleşmesini **optic atrophy protein 1 (OPA1)** yönetir. Transmembran ve C-terminal dizileriyle zara demirlemiş olan Mitofusinler, komşu mitokondrileri aralarında antiparalel homo- veya heterodimerik sarmal etkileşimler kurarak birbirine bağlar ve böylece füzyonu başlatır. MFN2 ayrıca endoplazmik retikulum (ER) zarlarında da bulunarak ER morfolojisini düzenler, ER-mitokondri temas noktalarını (MAM) artırır ve mitokondrinin kalsiyum alımını kolaylaştırır. [20]\n\nİç zar füzyonundan ve krizta mimarisinin korunmasından sorumlu olan OPA1, farklı füzyon etkinliklerine ve proteolitik duyarlılığa sahip en az sekiz farklı splice varyantı (alternatif kırpılma ürünü) şeklinde bulunur. Füzyon ve fisyon dengesini fiziksel olarak ayarlayan bir diğer unsur ise biyoaktif lipitlerdir. Mitokondriyal fosfolipaz D tarafından üretilen fosfatidik asit, membran kıvrımlanmasını indükleyip adaptör proteinleri toplayarak füzyonu destekler; buna karşın lipin-1 enzimi bu molekülü hidrolize ederek fisyonu teşvik eden diasilgliserol lipid türünü oluşturur. Bu mekanizmaların aksaması ve fisyon lehine aşırı kayma, mitokondriyal bütünlüğün bozulmasına ve hücre ölüm sinyallerinin tetiklenmesine neden olur. [21]\n\nMitofaji ve kalite kontrol döngüleri\n\nMitokondriyal ağın sürekli maruz kaldığı oksidatif stres ve metabolik yük, zamanla organelde yapısal hasarların ve işlev bozukluklarının birikmesine yol açar; bu durumun önüne geçmek için hücre içi **organel kalite kontrolü** devreye girer. Bu kalite kontrolünün en önemli basamağını, hasarlı veya depolarize olmuş (zar potansiyeli düşmüş) mitokondrilerin seçici bir şekilde otofaji yoluyla ortadan kaldırılması süreci olan **mitofaji** oluşturur. Mitofaji, hem ubiquitin bağımlı yollarla hem de ubiquitin bağımsız mekanizmalarla yürütülerek hücrenin sağlıklı mitokondri havuzunu korumasını sağlar. Bu süreç aksadığında, işlevsiz organeller hücre içinde birikerek kronik iltihaplanma ve oksidatif stres döngüsünü tetikler. [22] [23]\n\nUbiquitin bağımlı mitofaji süreçlerinin en bilinen örneği, PTEN-induced putative kinase 1 (PINK1) ve Parkin RBR E3 ubiquitin ligase (Parkin) sinyalizasyon aksı üzerinden yürütülür. Sağlıklı mitokondrilerde sürekli olarak iç zara taşınan PINK1 proteini burada yıkıma uğratılırken, hasar görüp membran potansiyelini yitiren mitokondrilerde PINK1 dış zarda birikir. Dış zarda biriken PINK1, sitozoldeki Parkin enzimini mitokondri yüzeyine çeker ve aktive eder; aktive olan Parkin, dış mitokondri zarındaki proteinleri ubiquitin ile işaretleyerek otolizomal (yıkım) sistemin bu organeli tanımasını sağlar. Bu sinyal yolağının bozulması, bozuk mitokondrilerin temizlenememesine ve hücre içi toksik atıkların birikmesine zemin hazırlar. [24]\n\nUbiquitin bağımsız mekanizmalarda ise dış mitokondri zarında yer alan özel reseptör proteinleri doğrudan otofaji proteinlerine bağlanarak organelin yıkımını yönlendirir. Örneğin **BNIP3** (ve bununla yakından ilişkili olan ve HIF tarafından düzenlenen **BNIP3L / NIX** proteini), dış mitokondri zarında yer alan ve otofaji proteinleri olan LC3/GABARAP aile üyelerine doğrudan bağlanabilen bir mitofaji reseptörüdür. Bu reseptörler dimerleşme eğilimindedir ve depolarize olmuş mitokondrilerin seçilerek ortadan kaldırılmasında kritik görev üstlenir; bu sayede hücre içi oksidatif yük ve oksijen tüketimi düşürülür. [25]\n\nMitofaji, mitokondriyal kalite kontrolünün yanı sıra hücresel demir dengesini ve hipoksiye uyum süreçlerini de doğrudan etkiler. Melanositlerde veya belirli kanser modellerinde BNIP3, NCOA4 proteinine bağlı ferritinofajiyi (ferritinin yıkımını) baskılar; BNIP3 kaybı serbest demir miktarını artırarak PHD2 enzimini etkiler ve HIF-1α'nın yıkımını teşvik eder. Öte yandan, SCF-FBXL4 gibi protein kompleksleri de mitofaji reseptörlerinin bolluğunu ve yıkım hızını düzenleyerek kalite kontrol döngüsünün hassasiyetini belirler. Kalite kontrol mekanizmalarının ve mitokondriyal dinamiklerin uyum içinde çalışması, hücrenin metabolik stresle başa çıkabilmesi ve doku homeostazını koruyabilmesi için zorunludur. [26] [27]\n\n## Sinyalizasyon ve Patolojik Süreçler\nHücre içi serbest kalsiyum iyonları ($\\text{Ca}^{2+}$) pek çok tepkimeyi düzenler ve hücre içi sinyal iletiminde kritik bir rol oynar. Mitokondriler, kalsiyum iyonlarını geçici olarak depolayarak hücrenin **kalsiyum homeostazı** sürecine katkıda bulunur. Endoplazmik retikulum (ER) ile dış mitokondriyal zarın temas ettiği **MAM (mitochondria-associated ER-membrane)** bölgesi, bu iletimin merkezindedir; çünkü bu bölgedeki yakın fiziksel ilişki, ER'den mitokondriye verimli $\\text{Ca}^{2+}$ geçişini sağlayan kalsiyum mikrodonemleri oluşturur. Bu geçiş, ER zarı kalsiyum kanalı olan **IP3R (Inositol 1,4,5-trisphosphate receptor)** proteininin kendiliğinden kümelenmesi ve etkinleşmesiyle oluşan $\\text{Ca}^{2+}$ \"puff\" adı verilen dalgalara yanıt olarak gerçekleşir. [28]\n\n\nMitokondriyal matrikse $\\text{Ca}^{2+}$ girişi, membran potansiyelinin $\\Delta\\Psi$ baskın durumdan pH baskın duruma geçici olarak \"atım\" yapmasını sağlayarak solunumsal biyenerjetiği düzenler ve oksidatif stresi azaltır. Matriksteki kalsiyum düzeyleri onlarca mikromolar seviyeye ulaşabilir; bu durum, sitrik asit döngüsünün kilit düzenleyici enzimlerinden biri olan **izositrat dehidrogenaz** enziminin etkinleşmesi için zorunludur. Yeterli iç organel $\\text{Ca}^{2+}$ sinyali metabolizmayı uyarmak için gereklidir, ancak bu sinyal belirli bir eşiği aştığında mitokondriyal zar potansiyelini çökerterek **intrensek apoptoz** (içsel programlı hücre ölümünün) yolunu tetikler. Bu hassas denge bozulduğunda, düzensiz mitokondriyal kalsiyum sinyalleri birçok nörodejeneratif hastalığa katkıda bulunur ve MAM bölgesinde yer alan bazı proteinler tümör baskılayıcı olarak işlev görür. [29]\n\n\nAterojenik uyaranlar altında mitokondriyal elektron taşıma zinciri (ETZ), özellikle kompleks I ve III, yüksek miktarda **mROS (mitokondriyal reaktif oksijen türleri)** üretiminin baskın kaynağı haline gelir. Aşırı mROS üretimi, nitrik asit ($\\text{NO}$) sinyalini azaltırken nitrozatif strese yol açarak lipitlerin, proteinlerin ve mitokondriyal DNA'nın ($\\text{mtDNA}$) oksidatif modifikasyonuna neden olur. Sınırlı onarım kapasitesi nedeniyle hasar gören mtDNA sitoplazmaya veya hücre dışına salındığında güçlü bir **DAMP (hasar ilişkili moleküler örüntü)** olarak işlev görür ve hücre dışı DNA sensörleri olan **TLR9 (Toll-like receptor 9)** ile **cGAS-STING (cyclic GMP-AMP synthase-stimulator of interferon genes)** yolağını tetikler. Bu durum **NF-$\\kappa$B** sinyalleşmesini ve **inflamazom** montajını uyararak vasküler inflamasyonu küresel boyutta artırır ve aterosklerotik lezyonların kararsızlaşmasına yol açar. [30]\n\n\nMitokondriler, hücre gelişimini ve doku homeostazını koruyan **apoptoz** (programlı hücre ölümü) sürecinin içsel yolunda merkezi bir role sahiptir. Dış mitokondriyal zarda bulunan en bol kanal olan **VDAC1 (voltage-dependent anion channel 1)**, sitozol ile intermembran aralık arasında iyonların ve suda çözünen metabolitlerin geçişini sağlarken, aynı zamanda apoptozla ilişkili pro-apoptotik proteinlerle etkileşimleri düzenler. Dış zarın bütünlüğü bozulduğunda, intermembran aralıkta bulunan proteinler sitozole sızarak hücre ölümünü tetikler; bu süreç, mitokondriyal elemanların sitozole maruz kalmasıyla antiviral savunma ve proinflamatuar gen indüksiyonu gibi innat bağışıklık yollarını da aktive eden bir sinyal hub'ı oluşturur. [31]\n\n\nMitokondriyal bozuklukların ve dinamik dengesizliklerin neden olduğu patolojik süreçler, kalp yetmezliği, nörodejeneratif bozukluklar ve mitokondriyal sitopatiler gibi geniş bir hastalık yelpazesini kapsar. Örneğin tip 2 diyabetiklerde artan yağ asidi oksidasyonu, ETZ'ye çok fazla indirgeyici eşdeğer aktararak ROS üretimini tetikler ve bu durum **adenin nükleotid translokatörü (ANT)** ile **ayrıştırıcı proteinlerin (UCP)** proton sızıntısını artırmasıyla mitokondrinin ayrışmasına (uncoupling) neden olur. Ayrışma, oksijen tüketimini artırırken ATP sentezini aynı oranda artırmadığı için kardiyak enerjide açık yaratır; bu mekanik ve metabolik bozukluklar, kalsiyum sinyal bozukluklarıyla birleşerek miyokardiyal kontraktil disfonksiyona ve patolojik sitopatilere zemin hazırlar. [32]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "Mitochondria have a double membrane structure and use aerobic respiration to generate adenosine triphosphate (ATP), which is used throughout the cell as a source of chemical energy."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "The outer mitochondrial membrane, which encloses the entire organelle, is 60 to 75 angstroms (Å) thick."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "The mitochondrial intermembrane space is the space between the outer membrane and the inner membrane."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "The inner membrane is home to around 1/5 of the total protein in a mitochondrion."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "Unlike the outer membrane, the inner membrane does not contain porins, and is highly impermeable to all molecules."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "The inner mitochondrial membrane is compartmentalized into numerous folds called cristae, which expand the surface area of the inner mitochondrial membrane, enhancing its ability to produce ATP."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "The matrix is the space enclosed by the inner membrane."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Yorumlandı",
+    "alinti": "The most prominent roles of mitochondria are to produce the energy currency of the cell, ATP (i.e., phosphorylation of ADP), through respiration and to regulate cellular metabolism."
+   },
+   {
+    "n": 9,
+    "ad": "Decoding the Hot-Mitochondrion Paradox.",
+    "u": "https://europepmc.org/article/PMC/PMC13347768",
+    "tur": "Yorumlandı",
+    "alinti": "For instance, because of the large redox potential drop along the electron transport chain, NADH and FADH2 reach their respective respiratory complexes by Brownian diffusion and bind to high-affinity redox centers."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "While the reactions are controlled by an electron transport chain, free electrons are not amongst the reactants or products in the three reactions shown and therefore do not affect the free energy released, which is used…"
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Yorumlandı",
+    "alinti": "As the proton concentration increases in the intermembrane space, a strong electrochemical gradient is established across the inner membrane."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Yorumlandı",
+    "alinti": "Although most of a eukaryotic cell's DNA is contained in the cell nucleus, the mitochondrion has its own genome (\"mitogenome\") that is similar to bacterial genomes."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Yorumlandı",
+    "alinti": "The endosymbiotic theory suggests that mitochondria descended from aerobic bacteria that somehow survived endocytosis by another cell, and became incorporated into the cytoplasm."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "The human mitochondrial genome is a circular double-stranded DNA molecule of about 16 kilobases."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "The DNA molecules are packaged into nucleoids by proteins, one of which is TFAM."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Yorumlandı",
+    "alinti": "In humans, when an egg cell is fertilized by a sperm, the mitochondria, and therefore the mitochondrial DNA, usually come from the egg only."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "Although commonly depicted as bean-like structures they form a highly dynamic network in the majority of cells where they constantly undergo fission and fusion."
+   },
+   {
+    "n": 18,
+    "ad": "Reprogramming the Mitochondrion in Atherosclerosis: Targets for Vascular Protection.",
+    "u": "https://europepmc.org/article/PMC/PMC12729673",
+    "tur": "Kullanıldı",
+    "alinti": "Mitochondrial fission is essential for fundamental cellular processes, including cell division. Symmetrical (replicative) fission produces two functional daughter mitochondria and is tightly coupled with the cell cycle, …"
+   },
+   {
+    "n": 19,
+    "ad": "Reprogramming the Mitochondrion in Atherosclerosis: Targets for Vascular Protection.",
+    "u": "https://europepmc.org/article/PMC/PMC12729673",
+    "tur": "Kullanıldı",
+    "alinti": "While predominantly cytosolic, a substantial fraction of Drp1 localizes to mitochondria, where its activity depends on four structural domains: the N-terminal GTPase domain, the middle helical domain, the variable insert…"
+   },
+   {
+    "n": 20,
+    "ad": "Reprogramming the Mitochondrion in Atherosclerosis: Targets for Vascular Protection.",
+    "u": "https://europepmc.org/article/PMC/PMC12729673",
+    "tur": "Kullanıldı",
+    "alinti": "Conversely, mitochondrial fusion proceeds as a sequential two-step process involving independent merging of the outer and inner membranes. This is mediated by MFN1 and MFN2 on the outer mitochondrial membrane, and by opt…"
+   },
+   {
+    "n": 21,
+    "ad": "Reprogramming the Mitochondrion in Atherosclerosis: Targets for Vascular Protection.",
+    "u": "https://europepmc.org/article/PMC/PMC12729673",
+    "tur": "Kullanıldı",
+    "alinti": "OPA1, existing in at least eight splice variants with distinct fusion efficacy and proteolytic sensitivity, is critical for inner membrane fusion and cristae maintenance [60]. Fusion–fission balance is also modulated by …"
+   },
+   {
+    "n": 22,
+    "ad": "Reprogramming the Mitochondrion in Atherosclerosis: Targets for Vascular Protection.",
+    "u": "https://europepmc.org/article/PMC/PMC12729673",
+    "tur": "Kullanıldı",
+    "alinti": "Interventions aimed at enhancing mitochondrial biogenesis, notably via peroxisome proliferator-activated receptor-γ coactivator-1α (PGC-1α), restoring quality-control mechanisms such as mitophagy, and rebalancing mitocho…"
+   },
+   {
+    "n": 23,
+    "ad": "Reprogramming the Mitochondrion in Atherosclerosis: Targets for Vascular Protection.",
+    "u": "https://europepmc.org/article/PMC/PMC12729673",
+    "tur": "Kullanıldı",
+    "alinti": "Mitophagy, the selective autophagic elimination of mitochondria, is a fundamental process for maintaining mitochondrial fitness across cell types and represents a cornerstone of organelle quality control [64]. This pathw…"
+   },
+   {
+    "n": 24,
+    "ad": "Reprogramming the Mitochondrion in Atherosclerosis: Targets for Vascular Protection.",
+    "u": "https://europepmc.org/article/PMC/PMC12729673",
+    "tur": "Kullanıldı",
+    "alinti": "At the same time, defective mitophagy—often due to impaired PTEN-induced putative kinase 1 (PINK1) and Parkin RBR E3 ubiquitin ligase (Parkin) signaling—prevents clearance of damaged organelles, perpetuating a self-susta…"
+   },
+   {
+    "n": 25,
+    "ad": "The mitochondrion as a mechanometabolic conductor of cancer metastasis: pharmacological insights from the mitochondria-peroxisome interface.",
+    "u": "https://europepmc.org/article/PMC/PMC13747743",
+    "tur": "Kullanıldı",
+    "alinti": "BNIP3 is an OMM-localised mitophagy receptor that binds LC3/GABARAP; BNIP3L/NIX is a related HIF-regulated receptor, and dimerisation contributes to receptor activity (Gao et al., 2020; Li et al., 2022; 2026; Marinkovic …"
+   },
+   {
+    "n": 26,
+    "ad": "The mitochondrion as a mechanometabolic conductor of cancer metastasis: pharmacological insights from the mitochondria-peroxisome interface.",
+    "u": "https://europepmc.org/article/PMC/PMC13747743",
+    "tur": "Kullanıldı",
+    "alinti": "In melanoma, BNIP3 also restrains NCOA4-dependent ferritinophagy: BNIP3 loss increases labile iron, promotes PHD2-dependent HIF-1α degradation and reduces tumour growth, with HIF-1α re-expression rescuing the phenotype (…"
+   },
+   {
+    "n": 27,
+    "ad": "The mitochondrion as a mechanometabolic conductor of cancer metastasis: pharmacological insights from the mitochondria-peroxisome interface.",
+    "u": "https://europepmc.org/article/PMC/PMC13747743",
+    "tur": "Kullanıldı",
+    "alinti": "BNIP3/NIX abundance is itself regulated by quality-control pathways, including SCF-FBXL4, while CDK9 inhibition can reduce BNIP3 expression through the SIRT1-FOXO3-BNIP3 axis (Cao et al., 2023; Yao et al., 2022)."
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Yorumlandı",
+    "alinti": "Mitochondria can transiently store calcium, a contributing process for the cell's homeostasis of calcium."
+   },
+   {
+    "n": 29,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Kullanıldı",
+    "alinti": "However, once Ca2+ signaling in the mitochondria passes a certain threshold, it stimulates the intrinsic pathway of apoptosis in part by collapsing the mitochondrial membrane potential required for metabolism."
+   },
+   {
+    "n": 30,
+    "ad": "Reprogramming the Mitochondrion in Atherosclerosis: Targets for Vascular Protection.",
+    "u": "https://europepmc.org/article/PMC/PMC12729673",
+    "tur": "Yorumlandı",
+    "alinti": "Excessive mROS not only diminishes NO signaling through peroxynitrite formation but also promotes nitrosative stress and oxidative modification of lipids, proteins, and mtDNA."
+   },
+   {
+    "n": 31,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Yorumlandı",
+    "alinti": "Mitochondria have long been recognized for their central role in the intrinsic pathway of apoptosis, a form of PCD."
+   },
+   {
+    "n": 32,
+    "ad": "Wikipedia: Mitochondrion",
+    "u": "https://en.wikipedia.org/wiki/Mitochondria",
+    "tur": "Yorumlandı",
+    "alinti": "This process increases the reducing equivalents available to the electron transport chain of the mitochondria, ultimately increasing reactive oxygen species (ROS) production."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Mitochondria",
+   "https://europepmc.org/article/PMC/PMC13347768",
+   "https://europepmc.org/article/PMC/PMC12729673",
+   "https://europepmc.org/article/PMC/PMC13747743"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  },
  "OrganellerKloroplast": {
   "baslik": "Kloroplast",
