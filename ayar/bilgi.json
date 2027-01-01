@@ -19746,5 +19746,113 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "n18": {
+  "baslik": "Merokrin salgı",
+  "baglanti": [
+   "OrganellerGolgi aygıtı",
+   "OrganellerVezikül",
+   "n12",
+   "n13",
+   "n16",
+   "n17",
+   "MekanizmaEkzositoz"
+  ],
+  "metin": "## Merokrin Salgının Tanımı ve Genel Çerçevesi\n**Merokrin** salgı, histoloji çalışmalarında dış salgı bezlerini ve bunların salgılarını sınıflandırmak için kullanılan bir terimdir. Bu mekanizmada bir hücre, salgılarını **egzositoz** (hücre dışına salgı maddesi salma süreci) yoluyla salgı hücrelerinden epitelle çevrili bir kanala veya kanallara, ardından da bir vücut yüzeyine ya da lümene boşaltıyorsa o hücre merokrin olarak sınıflandırılır. Bu salgılama biçimi, doğada en yaygın görülen salgılama yöntemidir; bez ürününü serbest bırakırken bezin hiçbir kısmı kaybolmaz veya zarar görmez. Bu özellik, apokrin ve holokrin gibi hücre kaybına veya yıkımına yol açan diğer salgı türlerinden ayrılmasını sağlar.\n\n**Ekrin** terimi ise, ter bezlerinden (ekrin ter bezleri) yapılan merokrin salgıları belirtmek için özel olarak kullanılır, ancak merokrin terimi genellikle bu terimle birbirinin yerine geçecek şekilde kullanılır. Merokrin bezler, sitoplazmalarından kayıp vermeden ya da çok az miktarda kayıpla salgı yapan hücrelerin oluşturduğu bezlerdir. Bu tip bezlerin salgılandıkları organın yüzeyini nemli ve kaygan tutma, ayrıca terlemeyi sağlama gibi temel fizyolojik görevleri bulunur. Tükürük bezleri, ter bezleri, pankreasın bir kısmı, sindirim, solunum ve ürogenital yollardaki bezler bu gruba girer. [1]\n\nMerokrin salgılama mekanizmasının evrimsel ve fizyolojik önemi, hücre bütünlüğünü bozmadan dış salgı yapabilme yeteneğinde yatar. Hücre membranının ve sitoplazmik yapıların sürekli olarak yıkıma uğramadan korunması, çok hücreli organizmaların enerji ekonomisini ve hücresel devamlılığını doğrudan destekler. Salgı üretiminin hücreye zarar vermemesi, epitelyal dokuların sürekliliğini ve işlevsel kapasitesini kalıcı olarak muhafaza etmesini sağlar. Bu durum, organizmanın dış çevre ile olan sınırlarında güvenli bir bariyer oluştururken aynı zamanda salgı akışının kesintisiz sürmesini garanti eder.\n\n## Hücresel Sentez ve Organel Zinciri\nMerokrin salgının üretim fazında, hücresel makinelerin kusursuz bir uyum içinde çalışması hayati bir zorunluluktur. Bu süreç, **granüllü endoplazmik retikulum** adı verilen, dış yüzeyi ribozomlarla kaplı zar yapıdaki ağsı organelde başlar ve salgı proteinlerinin sentezlenmesini sağlar. Sentezlenen bu moleküller, daha ileri işlemler için bir sonraki durak olan **Golgi aygıtı** adı verilen yassı kesecikler sistemine aktarılır. Bu aktarım zinciri, proteinlerin hücre içinde rastgele dağılmasını engeller ve her salgı maddesinin hedefine ulaşmasını garantiler.\n\nDİPNOT: P1 | YORUMLANDI | Bu tip hücrelerde granüllü endoplazmik retikulumda oluşan salgı, Golgi aygıtına aktarılır.\n\nGranüllü endoplazmik retikulumda ilk formunu alan salgı maddeleri, Golgi aygıtına ulaştıktan sonra burada kimyasal modifikasyonlara uğrar ve son şeklini alır. Bu son şekillendirme basamağının ardından salgılar, **granül** adı verilen özelleşmiş membranlı kesecikler halinde paketlenir. Bu paketleme mekanizması, hücrenin ürettiği moleküllerin sitoplazmaya dağılarak hücre içi enzimleri tahrip etmesini önler.\n\nDİPNOT: P1 | KULLANILDI | Burada son şeklini alıp, kesecikler (granüller) halinde hücrenin apikal kısmından dışarı verilir.\n\nPaketlenen bu granüller, hücrenin dış salgı yapacağı bölgeye doğru yönlendirilir ve **apikal kısım** adı verilen hücrenin dış ortama veya kanal lumenine bakan üst bölgesine taşınır. Bu taşıma ve yerleşim düzeni, salgının sızma yoluyla değil, kontrollü ve yönlü bir biçimde dışarı verilmesini sağlar. Organeller arası bu ardışık görev dağılımı aksarsa, hücre doğru yapıda salgı üretemez ve dış salgı bezlerinin temel görevleri kesintiye uğrar.\n\nDİPNOT: P1 | YORUMLANDI | Burada son şeklini alıp, kesecikler (granüller) halinde hücrenin apikal kısmından dışarı verilir.\n\n## Vezikül Taşınması ve Membrana Ulaşım\nGolgi aygıtında son şeklini alarak membranlı kesecikler içinde paketlenen salgılar, hücre içi hedef noktalarına ulaştırılmak zorundadır. Bu aşamada salgı keseciklerinin sitoplazma boyunca rastgele yayılarak kaybolmaması için **mikrotübül** adı verilen, tübülin protein alt birimlerinden oluşan içi boş silindirik protein iplikçikleri üzerindeki aktif bir taşıma ağı devreye girer. Golgi bölgesinden ayrılan veziküller, hücrenin salgıyı dış ortama vereceği **apikal kısım** yönündeki bu mikrotübül rayları üzerine oturur.\n\nBu yönlü ve hedef odaklı hareketin gerçekleşmesi için **motor protein** adı verilen, kimyasal enerji (ATP) harcayarak sitoskeletal yapılar üzerinde yürüyen özelleşmiş ATPaz enzim motorları kullanılır. Merokrin salgılama yapan hücrelerde veziküllerin eksi uçtan artı uca (hücre merkezinden hücre zarının apikal yüzeyine doğru) taşınmasını çoğunlukla **kinezin** adı verilen, mikrotübüllerin artı ucuna doğru ilerleme yeteneğine sahip olan motor protein ailesi sağlar. Kinezin molekülü vezikül membranına bağlanır ve ATP hidrolizi ile elde ettiği mekanik enerjiyi kullanarak keseciği adım adım apikal zara doğru çeker; bu süreç aksarsa salgılar doğru bölgeye ulaşamaz ve hücre içi birikimler yaşanır.\n\n## Egzositoz ve Membran Füzyonu\nVeziküllerin apikal zara taşınmasının ardından, salgının hücre dışına aktarılması için **egzositoz** adı verilen, hücre içi membran bağlı veziküllerin içeriklerini hücre zarından dışarı salma süreci gerçekleşir. Bu aşamada, vezikül zarı ile hücrenin plazma zarı birbirine yaklaşır ve kimyasal olarak **membran füzyonu** adı verilen iki lipid çift katmanının tek bir sürekli yapı oluşturacak şekilde birleşmesi olayı meydana gelir. Bu füzyonun kusursuz ve hedefe yönelik olmasını sağlayan temel moleküler aracılar, hedef zarlarda ve vezikül zarlarında bulunan **SNARE proteinleri** adı verilen, vezikül taşınması ve zar birleşmesinde görev alan özel protein aileleridir.\nDİPNOT: P2 | KULLANILDI | A cell is classified as merocrine if the secretions of that cell are excreted via exocytosis from secretory cells into an epithelial-walled duct or ducts and then onto a bodily surface or into the lumen.\n\nSNARE proteinleri, vezikül üzerindeki yapısal belirteç olan v-SNARE ile hedef hücre zarındaki t-SNARE moleküllerinin birbirini tanıyıp kilitlenmesiyle işlev görür; bu etkileşim iki zarı birbirine fiziksel olarak yaklaştırarak aralarındaki suyu uzaklaştırır ve füzyon için gereken mekanik baskıyı oluşturur. Bu SNARE kompleksinin sıkıca sarılması, hidrofobik zar bileşenlerinin karışmasını tetikler ve lipid çift katmanının bütünlüğünü yerel olarak bozarak bir füzyon gözeneginin açılmasını sağlar. Aksarsa, veziküller hücre zarına tutunamaz, içerik dışarı aktarılamaz ve salgı maddeleri hücre içinde birikerek hücresel işlevleri bozar.\nDİPNOT: P2 | YORUMLANDI | A cell is classified as merocrine if the secretions of that cell are excreted via exocytosis from secretory cells into an epithelial-walled duct or ducts and then onto a bodily surface or into the lumen.\n\nAçılan füzyon gözenegi hızla genişler ve vezikülün içinde hapsolmuş olan sentezlenmiş salgı ürünü, hücrenin dış ortamına veya epitel döşeli bir kanala doğru boşaltılır. Bu moleküler fırlatılma olayı tamamlandıktan sonra, hücre zarının yüzey alanının kalıcı olarak büyümesini engellemek ve zar dengesini korumak amacıyla boşalan vezikül membranları **endositoz** adı verilen süreçlerle hücre içine geri alınarak geri dönüştürülür. Merokrin salgılama mekanizmasının bu son basamağı sayesinde, bezin kendisi hiçbir fiziksel kayba uğramaz veya hasar görmez; bu özellik merokrin salgıyı apokrin ve holokrin salgı tiplerinden kesin olarak ayırır. [2]\n\n## İyon Kanalları ve Sıvı Dengesi\nMerokrin bezlerinde **ENaC** adı verilen sodyum kanalları bulunur. Bu iyon kanalları, hücre zarından sodyum iyonlarının geçişini düzenleyerek salgı bezlerinin çalışmasında ve sıvı dengesinin kurulmasında doğrudan görev yapar.\n\nDİPNOT: P3 | KULLANILDI | Merokrin bezlerinde ENaC adlı Na+ kanalları vardır.\n\nSöz konusu sodyum kanallarının faaliyeti sonucunda hücre dışı ortam ile hücre içi ortam arasında bir konsantrasyon farkı oluşur. Bu kimyasal ve elektriksel fark, **osmotik gradyan** adı verilen ve su moleküllerinin az yoğun ortamdan çok yoğun ortama doğru hareket etmesini tetikleyen fiziksel kuvveti yaratır.\n\nDİPNOT: P11 | YORUMLANDI | Vasopressin released by the pituitary binds to a receptor on the basolateral membrane and activates adenyl cyclase which increases cyclic AMP levels in the kidney.\n\nOluşan bu osmotik gradyan, suyun hücrelerden dışarıya ve salgı kanallarının lümenine doğru çekilmesini sağlar. Böylece hücreler tarafından üretilen maddeler saf birer katı olarak kalmaz; suyun da eklenmesiyle akışkan, işlevsel bir sıvı salgı haline dönüşerek vücut yüzeyine veya ilgili kanallara boşaltılır.\n\nDİPNOT: P3 | YORUMLANDI | Bu tip hücrelerde granüllü endoplazmik retikulumda oluşan salgı, Golgi aygıtına aktarılır.\n\n## Başlıca Merokrin Organlar ve Fizyolojik Örnekler\nMerokrin bezler, sitoplazmalarından kayıp vermeden ya da çok az miktarda kayıpla salgı yapan hücrelerin oluşturduğu bezlerdir. Bu tip hücrelerde granüllü endoplazmik retikulumda oluşan salgı, Golgi aygıtına aktarılır; burada son şeklini alıp, kesecikler halinde hücrenin apikal kısmından dışarı verilir ve salgılandıkları organın yüzeyini nemli ve kaygan tutarak terlemeyi sağlarlar.\n\nTükürük bezleri, ter bezleri, pankreasın bir kısmı, sindirim, solunum ve ürogenital yollardaki bezler merokrin salgı tipine sahiptir. Bu organlar temel mekanizmalarını paylaşsa da salgıların kimyasal içerikleri ve kanal içi sıvı düzenlemeleri açısından işlevsel farklılıklar gösterirler. [3]\n\nMerokrin bezlerinde ENaC adlı sodyum kanalları bulunur ve bu kanalların faaliyeti hücre dışı ile hücre içi arasında osmotik gradyan yaratarak suyun salgı kanalına geçişini tetikler. Bu sayede üretilen maddeler katı birikintiler olarak kalmaz, akışkan ve işlevsel bir sıvı salgı haline dönüşerek vücut yüzeyine veya ilgili kanallara boşaltılır. [4]\n\n## Homeostatik Kontrol ve Negatif Geri Bildirim\nCanlı organizma, milyonlarca hücrenin tüm organizmanın sürdürülebilirliği için uyum içinde çalışmasıyla var olur. Hücreler çok farklı işlevler üstlense de, tüm hücrelerin metabolik gereksinimleri oldukça benzerdir. Hücrelerin hayatta kalması için ihtiyaç duyduğu oksijen, glikoz, mineral iyonlar ve atıkların uzaklaştırılması gibi unsurları içeren kararlı bir iç ortamın korunması, hem bireysel hücrelerin hem de tüm vücudun refahı için zorunludur. Vücudun iç ortamını düzenlediği bu çeşitli süreçlerin tümü topluca **homeostazi** olarak adlandırılır. [5]\n\nHomeostazi genel anlamda bir sistemdeki kararlılık veya dengeyi ifade eder. Bu, vücudun sabit bir iç ortam koruma girişimidir ve kararlı bir iç ortamın sürdürülmesi, koşullar değiştikçe sürekli izleme ve ayarlamalar yapılmasını gerektirir. Vücut içindeki bu fizyolojik sistemlerin ayarlanmasına **homeostatik düzenleme** denir ve bu düzenleme üç temel parçayı içerir: alıcı konumundaki **reseptör**, bilgiyi alan **kontrol merkezi** ve komutları yerine getiren **efektör**. [6]\n\nReseptör çevredeki bir şeyin değiştiğini bildiren bilgiyi alır, kontrol veya entegrasyon merkezi bu bilgiyi alıp işler ve son olarak efektör, kontrol merkezinin komutlarına uyaranı karşılayarak ya da artırarak yanıt verir. İç ve dış ortamlar sürekli değiştiği ve hedef değerde kalmak için kesintisiz ayarlamalar yapılması gerektiği için homeostazi, sentetik bir denge olarak düşünülebilir. İç koşulları dalgalanmaları sınırlandırarak koruma girişimi olduğundan, homeostazi bir dizi **negatif geri bildirim** döngüsünü içermek zorundadır. [7]\n\nSistemdeki bir değişkende değişim meydana geldiğinde, sistemin tepki verdiği iki ana geri bildirim türü vardır; bunlardan biri olan negatif geri bildirim, sistemin değişim yönünü tersine çevirecek şekilde tepki verdiği bir reaksiyondur. Bu mekanizma işleri sabit tutma eğiliminde olduğundan homeostazinin sürdürülmesini sağlar. Örneğin kükürt dioksit veya karbondioksit konsantrasyonu arttığında akciğerler faaliyetlerini artırıp daha fazla gaz atması için sinyallenir ve vücut sıcaklığındaki değişimler de bu döngüyle denetlenir. [8]\n\nSürdürülebilir sistemler her iki geri bildirim türünün kombinasyonlarını gerektirir. Genellikle homeostatik koşuldan sapma tanındığında pozitif geri bildirimler devreye sokulurken, homeostatik koşula yaklaşıldığında tepkileri ince ayarlamak için negatif geri bildirim kullanılır. Bu durum, homeostatik koşulların sabit sınırlar içinde korunduğu, ancak bu sınırlar aşılırsa sistemin tamamen yeni bir denge durumuna çılgınca kayabileceği bir metastabilite durumu yaratır. [9]\n\n## Patofizyoloji ve Salgı Bozuklukları\nMerokrin salgı mekanizmasının veya bu süreçte görev alan kanal proteinlerinin işlevsiz hâle gelmesi, hücresel düzeyde madde dengesini bozarak şiddetli homeostatik sapmalara ve buna bağlı patolojik tablolara yol açar. Hücrelerin hayatta kalabilmesi için gerekli olan besinlerin alınamaması veya zararlı maddelerin uzaklaştırılamaması durumunda **eksiklik** (deficiency) ortaya çıkar; aksi yönde, maddelerin hücre içinde aşırı birikmesi veya zararlı ajanların varlığı ise **toksisite** (toxicity) tablosunu tetikler. Bu iki temel bozulma mekanizması, merokrin bezlerin ve bu bezlerin işlev gösterdiği dokuların yapısını bozarak nihayetinde hücre hasarına ve organ yetmezliklerine neden olur. [10]\n\n\nHücresel düzeydeki bozulmaların en somut örneklerinden biri, merokrin ter bezlerinde ve epitel yüzeylerde sodyum iyonlarının taşınmasından sorumlu olan **ENaC** (epitelyal sodyum kanalı) yapısının veya ilgili iyon dengesi süreçlerinin aksamasıdır. Tükürük bezleri, ter bezleri ve pankreas gibi merokrin salgı yapan organlarda iyon kanallarının düzensiz çalışması, sıvı ve elektrolit homeostazini doğrudan tehdit eder. Bu durum, salgıların içeriğindeki su ve tuz oranının bozulmasına, dolayısıyla organ yüzeylerinin yeterince nemlenememesine ya da hücre içi osmotik dengenin altüst olmasına zemin hazırlar. [11]\n\n\nHomeostazi bozulduğunda sistemler bunu düzeltmek için geri bildirim mekanizmalarını devreye sokar ancak aşırı sapmalarda bu durum zararlı bir döngüye dönüşebilir. Örneğin, aşırı yüksek ateş gibi durumlarda metabolik değişiklikler tetiklenir ve bu durum vücut sıcaklığını daha da yukarı iter; sıcaklık kritik bir eşik olan 45 derece Celsius değerine ulaştığında hücresel proteinler çalışmayı durdurur, metabolizma tamamen durur ve sonuç ölüm olur. Merokrin salgı yapan hücrelerdeki proteinlerin ve enzimlerin yapısının bu şekilde bozulması, salgı sentez zincirini tamamen sekteye uğratarak hücresel ölümü kaçınılmaz kılar. [12]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikipedi (Türkçe): Merokrin salgı",
+    "u": "https://tr.wikipedia.org/wiki/Merokrin_bezler",
+    "tur": "Kullanıldı",
+    "alinti": "Merokrin bezler; sitoplazmalarından kayıp vermeden ya da çok az miktarda kayıpla salgı yapan hücrelerin oluşturduğu bezlerdir."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Merocrine secretion",
+    "u": "https://en.wikipedia.org/wiki/Merocrine",
+    "tur": "Kullanıldı",
+    "alinti": "The gland releases its product and no part of the gland is lost or damaged (compare holocrine and apocrine)."
+   },
+   {
+    "n": 3,
+    "ad": "Vikipedi (Türkçe): Merokrin salgı",
+    "u": "https://tr.wikipedia.org/wiki/Merokrin_bezler",
+    "tur": "Yorumlandı",
+    "alinti": "Tükürük bezleri, ter bezleri, pankreasın bir kısmı, sindirim, solunum ve ürogenital yollardaki bezler bu tiptir."
+   },
+   {
+    "n": 4,
+    "ad": "Vikipedi (Türkçe): Merokrin salgı",
+    "u": "https://tr.wikipedia.org/wiki/Merokrin_bezler",
+    "tur": "Yorumlandı",
+    "alinti": "Merokrin bezlerinde ENaC adlı Na+ kanalları vardır."
+   },
+   {
+    "n": 5,
+    "ad": "Vikikitap (İngilizce): Merocrine secretion",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/Print_Version",
+    "tur": "Kullanıldı",
+    "alinti": "The human organism consists of trillions of cells all working together for the maintenance of the entire organism."
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Merocrine secretion",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/Print_Version",
+    "tur": "Kullanıldı",
+    "alinti": "Homeostasis in a general sense refers to stability or balance in a system."
+   },
+   {
+    "n": 7,
+    "ad": "Vikikitap (İngilizce): Merocrine secretion",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/Print_Version",
+    "tur": "Kullanıldı",
+    "alinti": "The receptor receives information that something in the environment is changing."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Merocrine secretion",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/Print_Version",
+    "tur": "Kullanıldı",
+    "alinti": "Negative feedback: a reaction in which the system responds in such a way as to reverse the direction of change."
+   },
+   {
+    "n": 9,
+    "ad": "Vikikitap (İngilizce): Merocrine secretion",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/Print_Version",
+    "tur": "Kullanıldı",
+    "alinti": "Sustainable systems require combinations of both kinds of feedback."
+   },
+   {
+    "n": 10,
+    "ad": "Vikikitap (İngilizce): Merocrine secretion",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/Print_Version",
+    "tur": "Kullanıldı",
+    "alinti": "Disease and cellular malfunction can be caused in two basic ways: either, deficiency (cells not getting all they need) or toxicity (cells being poisoned by too much of the things they need, or by things they do not need)…"
+   },
+   {
+    "n": 11,
+    "ad": "Vikipedi (Türkçe): Merokrin salgı",
+    "u": "https://tr.wikipedia.org/wiki/Merokrin_bezler",
+    "tur": "Yorumlandı",
+    "alinti": "Merokrin bezlerinde ENaC adlı Na+ kanalları vardır."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Merocrine secretion",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/Print_Version",
+    "tur": "Yorumlandı",
+    "alinti": "When you have a high fever it causes a metabolic change that can push the fever higher and higher."
+   }
+  ],
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/Merokrin_bezler",
+   "https://en.wikipedia.org/wiki/Merocrine",
+   "https://en.wikibooks.org/wiki/Human_Physiology/Print_Version"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
