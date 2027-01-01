@@ -8843,5 +8843,334 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerRibozom": {
+  "baslik": "Ribozom",
+  "baglanti": [
+   "Organeller",
+   "OrganellerGranüllü ER",
+   "OrganellerÇekirdekçik",
+   "OrganellerSitoplazma",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerProkaryot hücreler",
+   "Hücreler ve virüslerBakteriler",
+   "Hücreler ve virüslerE. coli",
+   "Hücreler ve virüslerSiyanobakteri",
+   "Hücreler ve virüslerArkeler",
+   "Hücreler ve virüslerHalobacterium",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerNöron",
+   "Hücreler ve virüslerBitki hücresi",
+   "Hücreler ve virüslerMantar hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "Hücreler ve virüslerSperm hücresi",
+   "Hücreler ve virüslerYumurta hücresi",
+   "Hücreler ve virüslerProtist hücreleri",
+   "Hücreler ve virüslerParamesyum",
+   "MekanizmaProtein sentezi",
+   "MekanizmaTranslasyon",
+   "MekanizmaTranslasyonun başlaması",
+   "MekanizmaPolipeptit uzaması",
+   "MekanizmaTranslasyonun sonlanması",
+   "MekanizmaProtein katlanması",
+   "MekanizmaProtein hedeflenmesi",
+   "EvrimRNA dünyası"
+  ],
+  "metin": "## Ribozomun Biyolojik Rolü ve Evrimsel Mantığı\nHücre içerisindeki genetik bilginin işlevsel bir polipeptit dizisine dönüştürülmesi, biyolojik sistemlerin temel ve karmaşık sorunlarından biridir. Nükleotit dizilimleri biçiminde depolanan kalıtsal talimatların, amino asitlerin zincir oluşturduğu protein yapısına çevrilmesi, yüksek hassasiyet ve özel katalitik mekanizmalar gerektirir. Bu dönüşüm sorununu çözen temel yapı, **ribozom** olarak adlandırılan karmaşık moleküler makinedir. [1]\n\nBu moleküler makine, yapısal olarak **ribonükleoprotein** kompleksleri sınıfına girer ve hem katalitik RNA moleküllerini hem de çeşitli proteinleri barındırır. Hücre içindeki bu karmaşık yapı, genetik şifreyi okuyarak ardışık kodonları çözer ve taşıyıcı RNA yardımıyla amino asitleri birbirine bağlar. Bu eşsiz organizasyon, biyosentetik süreçlerin hatasız yürütülmesini sağlayan dinamik bir sistem ortaya çıkarır. [2]\n\nRibozomların kalbinde yer alan katalitik çekirdeğin RNA'dan oluşması, bu yapıların **ribozim** olarak sınıflandırılmasına yol açar. Tarihsel evrimsel süreçte, amino asitlerin henüz yeni ortaya çıktığı dönemde katalitik RNA'ların işlevselliğini artırdığı ve bu durumun ribozomun gelişiminde itici bir güç oluşturduğu düşünülmektedir. Bu bağlamda, ribozomların **RNA dünyası hipotezi** içinde merkezi bir konuma sahip olduğu ve antik kendi kendine kopyalanabilen makinelerin günümüzdeki kalıntıları olduğu kabul edilir. [3]\n\nTüm bu moleküler faaliyetler, hücrenin enerji ekonomisi üzerinde muazzam bir yük oluşturur. Protein sentezi, canlı organizmalarda su hariç en yüksek kütleyi oluşturan proteinleri üretmek amacıyla, hücrenin enerji bütçesinden herhangi bir metabolik süreçten çok daha fazlasını tüketir. Bu durum, ribozomların işleyişinin ve inşasının hücresel enerji kaynaklarını doğrudan yönlendirdiğini ve organizmanın hayatta kalmasında kritik bir eşik oluşturduğunu gösterir. [4]\n\n## Ribozomun Moleküler Mimarisi ve Alt Birim Örgütlenmesi\nRibozomlar, her hücrede bulunan ve haberci RNA (mRNA) molekülündeki genetik bilgiyi çevirerek protein sentezleyen **ribonükleoprotein parçacığı** yapısına sahip moleküler makinelerdir. Her ribozom, biri büyük diğeri küçük olmak üzere iki ayrı alt birimden oluşur ve bu iki alt birim bir araya gelerek işlevsel bir bütün oluşturur. Bu iki alt birimli asimetrik tasarımın işlevsel gerekçesi, translasyon sürecinin iki temel ana aşamasının mekanik olarak ayrıştırılmasını sağlamaktır; küçük alt birim genetik kodu çözerken büyük alt birim katalitik görevi üstlenir. [5]\n\n\nRibozomal alt birimlerin ve ribonükleik asit (rRNA) parçalarının boyutunu tanımlamakta kullanılan ölçü birimi, fiziksel boyuttan ziyade santrifügasyon sırasındaki sedimantasyon hızının bir ölçüsü olan **Svedberg birimi (S)**dir. Bu sedimantasyon dinamiği mantığı, alt birimlerin bir araya geldiğinde oluşturdukları değerlerin basit bir toplama işlemine uymamasını açıklar; örneğin, bakteriyel 70S ribozomları 50S ve 30S alt birimlerinden meydana gelir. Svedberg değerleri kütle ile hacmin karmaşık hidrodinamik etkileşimine bağlı olduğundan, bileşenlerin sedimantasyon katsayıları doğrudan matematiksel olarak toplanamaz. [6]\n\n\nHer iki ribozomal alt birim de özelleşmiş kodlanmayan **ribozomal RNA (rRNA)** molekülleri ile çok sayıda farklı **ribozomal protein (r-protein)** komplekslerinin bir araya gelmesiyle organize olur. Bakteriyel ribozomlar yaklaşık %65 oranında rRNA ve %35 oranında protein içerirken, ökaryotik ribozomlarda bu oran bire bire yakındır. Bu moleküler mimaride, ribozomal proteinler katalitik reaksiyon bölgesine yakın konumlanmaz; bunun yerine protein bileşenleri, rRNA'nın protein sentezleme yeteneğini artıran yapısal bir iskele görevi görür. [7]\n\n\nYapısal organizasyonun merkezinde yer alan rRNA, ribozomun hem fiziksel çatısını oluşturan bir iskelet hem de peptit bağı oluşumunu katalize eden katalitik çekirdek rolünü üstlenir. Kristalografi çalışmaları, polipeptit sentez reaksiyon bölgesinin yakınında hiçbir protein bulunmadığını gösterdiği için, ribozomal proteinler doğrudan katalize katılmazlar ve rRNA'nın işlevini destekleyen bir çatı işlevi görürler. Bu durum, ribozomun kalbindeki katalitik etkinliğin tamamen nükleik asit temelli olduğunu ve rRNA'nın yapısal çatı olmanın ötesinde doğrudan katalizör olarak çalıştığını kanıtlar. [8]\n\n## Âlemler Arası Yapısal Çeşitlilik ve Organel Ribozomları\nHücresel organizasyonun temel yapı taşlarından biri olan **ribozom**, tüm canlılık âlemlerinde ortak bir çekirdek yapı paylaşmasına rağmen boyut, bileşim ve organizasyon açısından belirgin farklılıklar gösterir. Prokaryotik bir hücre tipi olan bakterilerde ve arkelerde, **70S ribozom** adı verilen ve Svedberg çökeltme katsayısıyla ifade edilen yapılar bulunur. Bu bakteriyel sistemler, 30S küçük alt birim ile 50S büyük alt birimin birleşmesiyle organize olur. Bakteriyel 30S alt birimi, yaklaşık 1540 nükleotitten oluşan **16S rRNA** (ribozomal RNA) molekülünü ve 21 farklı ribozomal proteini barındırır. Buna karşılık, daha büyük olan 50S alt birimi; 120 nükleotit uzunluğunda bir **5S rRNA**, 2900 nükleotit uzunluğunda bir **23S rRNA** ve 34 ribozomal proteini içerir. Ökaryotik organizmaların sitoplazmasında ise daha büyük boyutlu **80S ribozom** kompleksleri yer alır; bu sistemler 40S küçük alt birim ve 60S büyük alt birimden meydana gelir. Ökaryotik 40S alt birimi yaklaşık 1900 nükleotit içeren **18S rRNA** ile 32 veya 33 ribozomal proteini kapsarken, 60S büyük alt birimi 5S rRNA, 160 nükleotitlik **5.8S rRNA** ve yaklaşık 4700 nükleotit uzunluğundaki **28S rRNA** (veya benzeri büyük r-RNA) ile 46 ilâ 49 ribozomal proteini bir araya getirir. Arkeler her ne kadar 70S büyüklüğünde bakteriyel benzeri ribozomlara sahip gibi görünse de, sekans ve yapısal düzeyde ökaryotik sistemlere çok daha yakın özellikler sergiler.\nDİPNOT: P19 | KULLANILDI | Archaeal ribosomes are conventionally quoted as having similar sizes as the bacterial ribosome, being a 70S ribosome made up from a 50S large subunit and a 30S small subunit.\n\nÖkaryotik hücrelerin sitoplazmik 80S sistemlerinin yanı sıra, mitokondri ve kloroplast gibi enerji dönüştürücü organellerin de kendilerine ait özgün ribozomları bulunmaktadır. Mitokondrilerde yer alan ve **mitoribozom** olarak adlandırılan bu organel ribozomları, fonksiyonel ve yapısal olarak bakteriyel 70S sistemlerine benzerlik gösterir. Bununla birlikte, evrimsel süreçte mitokondriyal rRNA moleküllerinin birçoğu kısalmıştır; örneğin hayvanlar ve mantarlarda 5S rRNA tamamen kaybolmuş veya başka yapılarla yer değiştirmiştir. Öyle ki, bazı organizmalarda, örneğin *Leishmania tarentolae* türünde, mitokondriyal rRNA seti son derece indirgenmiş minimal bir yapı kazanmıştır. Buna karşılık bitki mitoribozomları, bakterilerle kıyaslandığında hem genişletilmiş rRNA moleküllerine hem de ek protein bileşenlerine, özellikle de pentatrikopeptit tekrar proteinlerine (PPR proteinleri) sahiptir. Bitki ve alglerdeki plastitlerde bulunan **plastoribozom** adı verilen kloroplast ribozomları ise mitoribozomlara kıyasla bakteriyel atalarına yapısal olarak çok daha yakın kalmıştır.\nDİPNOT: P1 | KULLANILDI | In eukaryotes, ribosomes are present in mitochondria (sometimes called mitoribosomes) and in plastids such as chloroplasts (also called plastoribosomes).\n\nTüm bu organel ribozomlarının varlığı ve yapısal özellikleri, hücresel evrimin temel taşlarından biri olan **endosimbiyotik teori** ile doğrudan açıklanır. Bu teoriye göre mitokondri ve kloroplastlar, geçmişte serbest yaşantı sürdüren prokaryotik (bakteriyel) organizmaların ökaryotik atat hücreler tarafından yutulması ve hücre içi ortak yaşam (endosimbiyoz) kurmasıyla evrimleşmiştir. Mitokondri ve kloroplastların kendi içlerinde bakteriyellere benzeyen 70S tipinde ribozomlar barındırması, bu organellerin atasal bakteriyel kökenine işaret eden en somut moleküler izlerden biridir. Bu evrimsel akrabalık, organellerin protein sentez makinelerinin bakteriyel sistemlerle ortak katalitik ve yapısal mekanizmaları paylaşmasını zorunlu kılmıştır.\nDİPNOT: P4 | KULLANILDI | The mitochondrial ribosomes (mitoribosomes) of eukaryotic cells are distinct from the other ribosomes.\n\nBakteriyel 70S ribozomlar ile ökaryotik 80S ribozomlar arasındaki bu temel yapısal ve moleküler farklılıklar, farmakolojik açıdan büyük bir seçicilik avantajı sunar. Farmasötik kimyagerler, bakteriyel ve ökaryotik ribozomlar arasındaki söz konusu mimari farklılıkları hedef alarak, insan hücrelerine zarar vermeden bakteriyel enfeksiyonları yok edebilen **antibiyotikler** geliştirmiştir. Bakteriyel 70S ribozomlar bu ilaçlara karşı duyarlıyken, ökaryotik 80S sistemler yapısal uyumsuzluk nedeniyle etkilenmez. Mitokondriler yapısal olarak bakteriyel ribozomlara benzeyen mitoribozomlar taşısa da, hücre içi çift zar sistemiyle çevrili oldukları ve bu zarlar antibiyotiklerin organel içine geçişine kolayca izin vermediği için sitoplazmik kökenli bu ilaç toksisitesinden genellikle korunurlar. Ancak kloroplast ribozomları bu kuralın dışındadır; kloroplastlarda antibiyotik direnci çoğunlukla genetik mühendisliği yöntemleriyle dışarıdan bir belirteç olarak hücreye kazandırılması gereken bir özelliktir.\nDİPNOT: P2 | KULLANILDI | The differences between the bacterial and eukaryotic ribosomes are exploited by pharmaceutical chemists to create antibiotics that can destroy a bacterial infection without harming the cells of the infected person.\n\n## Fonksiyonel Merkezler ve tRNA Bağlanma Bölgeleri\nKüçük alt birim, taşıyıcı RNA üzerindeki antikodon ile mesajcı RNA üzerindeki kodonu eşleştiren **kod çözme merkezi** (decoding center) yapısını barındırır. Bu merkez, hızlı ve hatasız tanıma sağlamak için büyük yapısal değişiklikler kullanır ki bu duruma konformasyonel doğrulama denir. Küçük alt birimin boyun bölgesi boyunca yer alan mRNA bağlanma sitesi, okunacak şablonu kararlı bir şekilde tutarak üçlü nükleotit adımlarıyla ilerlemeyi sağlar [P1, P2, P13]. [9]\n\n\nBüyük alt birim, aminoasil ve peptidil taşıyıcı RNA'ların bağlandığı **peptidil transferaz merkezi** (**PTC**) bölgesini içerir. Bu merkez, amino asitler arasındaki peptit bağının oluşumunu katalize eden ribonükleik asit tabanlı bir enzim görevi görür. Tepkime sırasında, A bölgesindeki amino asidin alfa amino grubu bir nükleofil gibi davranarak P bölgesindeki peptidil taşıyıcı RNA'nın ester bağının karbonil karbonuna saldırır [P2, P16, P22]. [10]\n\n\nRibozom içerisinde taşıyıcı RNA'ların konumlandığı üç temel koordineli cep bulunur: A (aminoasil), P (peptidil) ve E (çıkış) bölgeleri alt birim arayüzünde yan yana yerleşir. **A bölgesi** yeni gelen yüklü aminoasil taşıyıcı RNA'ları veya sonlanma faktörlerini çekerken, **P bölgesi** polipeptit zincirine bağlı olan peptidil taşıyıcı RNA'yı bağlar. **E bölgesi** ise amino asidini bırakmış deaçile taşıyıcı RNA'nın hücreye geri dönmek üzere ayrılmadan önce uğradığı çıkış istasyonudur [P1, P2, P13]. [11]\n\n\nAntikodon kök halkası küçük alt birimin mesajcı RNA bağlanma bölgesindeki tamamlayıcı kodona tutunurken, taşıyıcı RNA'nın amino asit ucu büyük alt birimdeki PTC içinde yer alan A ve P bölgelerine bağlanır. Uzama faktörleri aracılığıyla hidrolize edilen GTP enerjisi, yeni gelen aminoasil taşıyıcı RNA'nın A bölgesine bağlanmasını ve ardından P bölgesine translokasyonunu sağlar [P2, P16]. [12]\n\n\nSentezlenen yeni polipeptit zinciri, büyük alt birimin içinden uzanarak dışarı açılan **polipeptit çıkış tüneli** mimarisinden ilerler. Bu tünel, yerel kalıntıları ve olası inhibitör dizilimleri PTC'ye ileterek çeviri durumunun algılanmasını ve gerektiğinde sonlandırılmasını sağlayan dinamik bir arayüz sunar [P1, P8]. [13]\n\n## Ribozom Biyogenezi ve Hücresel Montaj Fabrikası\nÖkaryotik hücrelerde **ribozom** sentezi, **çekirdekçik** adı verilen ve zarla çevrili olmayan dinamik bir alt nükleer kompartmanda gerçekleştirilir. Bu biyojenetik süreç, hücrenin büyümesi ve çoğalması için gereken enerji maliyeti en yüksek ve en karmaşık operasyonlardan biridir. Çekirdekçik, yapısal olarak üç ana bölgeden oluşur: fibriler merkez (FC), yoğun fibriler bileşen (DFC) ve granüler bileşen (GC). Bu kompartmanlaşma, sıvı-sıvı faz ayrımı (LLPS) ilkeleriyle yönetilir ve sürecin verimliliğini maksimize etmek için gerekli molekülleri aynı alanda yoğunlaştırır. [14]\n\n\nÖkaryotlarda **ribozomal DNA (rDNA)** genleri, kromozomların kısa kolları üzerinde ardışık tekrarlar (tandem repeats) halinde kümelenmiştir; insanda bu bölgeler beş akrosentrik kromozom üzerinde yer alır ve nükleolar düzenleyici bölgeler (NOR) olarak adlandırılır. Bu rDNA dizilimlerinin transkripsiyonu, **RNA Polimeraz I (Pol I)** enzimi tarafından gerçekleştirilir. Pol I, bu genlerin promotoruna bağlanarak uzun bir 47S öncül rRNA (pre-rRNA) molekülü sentezler. Bu inisiasyon adımı, hücre büyümesi ve stres sinyallerine yanıt veren UBF ve SL-1 kompleksi gibi transkripsiyon faktörleri tarafından sıkı bir şekilde denetlenir. [15]\n\n\nSentezlenen 47S pre-rRNA, olgun 18S, 5.8S ve 28S rRNA moleküllerini elde etmek üzere bir dizi kesim (cleavage) ve kimyasal modifikasyon aşamasından geçer. Bu karmaşık adımlar, **küçük nükleolar RNA (snoRNA)** molekülleri ve çok sayıda işleme enzimi tarafından rehberlik edilerek yürütülür. snoRNA’lar, hedef pre-rRNA üzerindeki doğru bölgeleri tanıyarak baz modifikasyonlarını ve kesim yerlerini yönlendirir. Bu süreçte aksaklıklar meydana gelirse, hatalı moleküller nükleer gözetim mekanizmaları tarafından ortadan kaldırılır. [16]\n\n\nEş zamanlı olarak, nükleoplazmada RNA Pol II tarafından transkribe edilip sitoplazmada sentezlenen **ribozomal proteinler**, nükleoplazmadan çekirdekçiğe ithal edilir. Çekirdekçiğin granüler bileşen (GC) bölgesine giren bu proteinler, olgunlaşmakta olan rRNA molekülleriyle hiyerarşik ve hassas bir düzen içinde birleşir. Ayrıca, çekirdekçiğin dışında Pol III tarafından transkribe edilen 5S rRNA da bu aşamada büyük ribozomal alt birime dahil edilir. Yüzden fazla protein ve çok sayıda montaj faktörünün eşgüdümlü çalışması, alt birimlerin hatasız katlanmasını sağlar. [17]\n\n\nAşamalı montaj süreci sonucunda öncül küçük alt birim (pre-40S) ve öncül büyük alt birim (pre-60S) parçacıkları oluşturulur. Başarılı bir montajın ardından bu olgunlaşmakta olan alt birimler nükleer zar üzerindeki nükleer gözeneklerden sitoplazmaya ihraç edilir. Sitoplazmada son olgunlaşma adımlarından geçen bu yapılar, translasyona yetkin 80S ribozomlarını meydana getirir. Hatalı montaj veya eksik faktör birleşimi hücre canlılığını tehdit edebileceğinden, bu süreç hücre içi kalite kontrol mekanizmalarıyla sürekli denetlenir. [18]\n\n## Translasyon Döngüsü: Başlama (İnisiasyon) Mekanizması\nTranslasyon döngüsünün başlama evresindeki temel biyolojik sorun, hücresel şablon olan mRNA üzerindeki doğru okuma çerçevesinin hatasız saptanmasıdır; başlangıç noktasındaki tek bir nükleotitlik sapma dahi tüm kodon dizilimini kaydırarak işlevsiz proteinlerin sentezlenmesine yol açar. Bu sorunun çözümü, küçük ribozomal alt birimin mRNA ile bir araya geldiği organize bir **başlama kompleksi** oluşumuyla tetiklenir. Protein sentezini başlatan ana sinyal mRNA üzerindeki **başlangıç kodonu** olan AUG dizilimidir ve bu kodon metiyonin amino asidini belirler. Bu ilk kodon, amino asidini doğrudan ribozomun P (peptidil) bölgesine yerleştirecek biçimde yapılandırılmış özelleşmiş bir **başlatıcı tRNA** tarafından tanınır. [19]\n\nBakterilerde küçük alt birimin mRNA üzerindeki başlangıç kodonunu doğru konumlaması, özgül RNA-RNA baz eşleşmesi mekanizmasıyla yönetilir. *Escherichia coli* gibi bakterilerde başlangıç kodonunun 4 ila 8 baz yukarısında yer alan pürin zengini **Shine-Dalgarno dizisi** (genellikle 5'-AGGAGGU-3'), küçük 30S alt birimindeki **16S rRNA** molekülünün 3' ucundaki tamamlayıcı 5'-ACCUCCU-3' dizisiyle doğrudan eşleşir. Bu baz eşleşmesi, 30S alt birimini mRNA şablonuna doğru noktadan fiziksel olarak demirler. Bu etkileşim bir geminin limandaki sabit bir iskeleye çıpa atmasına benzetilebilir; ancak mekanik bir çıpadan farklı olarak bu kenetlenme yalnızca nükleotitler arası tersinir hidrojen bağlarına dayanır. [20]\n\nBakteriyel başlama kompleksinin hatasız montajı ve kinetiği, üç temel protein olan **inisiasyon faktörleri** (IF-1, IF-2 ve IF-3) aracılığıyla yürütülür. Bu süreçte IF-3 faktörü, mRNA şablonunun küçük 30S alt birimine bağlanması için kesin bir gerekliliktir. Bakterilerdeki başlatıcı molekül olan **fMet-tRNAfMet**, formil grubu ile metiyoninin amino grubu arasında yapay bir peptit bağı benzeri yapı barındıran formillenmiş metiyonin taşır. Bu özel başlatıcı tRNA'nın 30S kompleksine yerleştirilmesi IF-2 faktörü tarafından yönlendirilir ve bu adımda bir pürin nükleotit trifosfat olan GTP enerji kaynağı olarak işlev görür. [21]\n\nÖkaryotik hücrelerde Shine-Dalgarno dizisi yer almaz; bu nedenle başlama mekanizması mRNA'nın 5' ucundan başlayan farklı bir rota izler. Süreç, mRNA'nın en ucundaki 7-metilguanozin yapısının bir **kep bağlayan protein** (CBP) ve ilişkili ökaryotik inisiasyon faktörleri tarafından tanınmasıyla başlar. Küçük 40S alt birimi bu faktörlerin yardımıyla 5' kep bölgesine yerleştikten sonra, en az dokuz inisiasyon faktörünün yanı sıra ATP ve GTP enerjisini kullanarak 5' yönünden 3' yönüne doğru ilerleyen bir **tarama mekanizması** yürütür. Bu tarama esnasında 40S kompleksi mRNA zincirini fiziksel olarak adım adım inceleyerek doğru AUG başlangıç kodonunu arar. [22]\n\nÖkaryotlarda translasyon çoğu zaman karşılaşılan ilk AUG kodonundan başlasa da başlangıç noktasının kesin olarak belirlenmesi kodonun çevresindeki nükleotit mimarisine bağlıdır. Omurgalı genlerinde başlangıç kodonunun bağlamını belirleyen 5'-gccRccAUGG-3' konsensus dizilimi **Kozak kuralları** olarak adlandırılır; buradaki 'R' simgesi adenin (A) veya guanin (G) pürin bazlarını temsil eder. mRNA dizisi bu konsensusa ne kadar yakınsa, translasyonun başlama verimliliği o kadar yüksek olur. Ökaryotik başlatıcı molekül olan **Met-tRNAi** formillenmemiş metiyonin taşır, ancak uzama aşamasında görev alan standart metiyonin tRNA'larından farklı olarak inisiasyon faktörlerini doğrudan bağlayabilme niteliğine sahiptir. [23]\n\nUygun başlangıç kodonunun seçilmesi ve başlatıcı tRNA antikodonunun bu kodonla baz eşleşmesi yapması sonucunda başlama faktörleri ve CBP kompleksten ayrılır. Faktörlerin ayrılmasını takiben büyük ribozomal alt birim (bakterilerde 50S, ökaryotlarda 60S), mRNA ve başlatıcı tRNA'yı taşıyan küçük alt birimin üzerine kenetlenir. Bu kenetlenmeyle bakterilerde **70S ribozomu**, ökaryotlarda ise **80S ribozomu** eksiksiz olarak kurulur ve başlama evresi tamamlanır. Meydana gelen aktif ribozomda başlatıcı tRNA doğrudan P bölgesine yerleşmiş durumdadır; bir sonraki kodona karşılık gelecek aminoasil-tRNA molekülünün kabulü için A (aminoasil) bölgesi boş bırakılarak uzama evresine geçiş sağlanır. [24]\n\n## Translasyon Döngüsü: Uzama (Elongasyon) ve Peptit Bağı Katalizi\nUzama (**elongation**) aşaması, ribozomun başlatıcı kompleksin kurulmasından hemen sonra mRNA üzerindeki nükleotit dizilerini üçerli nükleotitler (**kodon**) halinde okuyarak büyüme halindeki polipeptit zincirine yeni amino asitler eklemesiyle sürer. Bu süreçte ribozom üzerinde üç temel bölge görev yapar; bunlar gelen yüklü aminoasil-tRNA moleküllerini bağlayan **A bölgesi**, büyüyen polipeptit zincirini taşıyan tRNA'nın konumlandığı **P bölgesi** ve işlevi biten deasillenmiş tRNA'ların ribozomu terk etmek üzere ayrıldığı **E bölgesi** olarak adlandırılır. Başlangıç evresinin sonunda başlatıcı tRNA doğrudan P bölgesinde yerleşmiş durumda bulunduğundan, ilk uzama adımı için A bölgesi tamamen boş bir şekilde bir sonraki kodonun okunmasını bekler. [25]\n\n\nYeni bir amino asidin zincire eklenmesi, uygun aminoasil-tRNA molekülünün A bölgesine sevk edilmesiyle başlar ve bu süreç **uzama faktörü** (**EF-Tu** prokaryotlarda, **eEF1A** ökaryotlarda) tarafından katabolik bir nükleotit olan **GTP** molekülünün hidroliziyle tetiklenir. Serbest haldeki aminoasil-tRNA molekülleri rastgele ve spesifik olmayan bağlar kurma eğilimindeyken, kalıp mRNA üzerindeki kodon eşleşmesi doğru aminoasil-tRNA'nın seçilmesini zorunlu kılar; nitekim mRNA kalıbı olmasaydı ribozom tRNA'ları rasgele bağlardı. Doğru kodon-antikodon eşleşmesi sağlandığında, EF-Tu/eEF1A kompleksi GTP'yi hidrolize ederek yapısal bir değişim geçirir ve ribozomdan ayrılır; bu ayrılma, aminoasil-tRNA'nın ucunun katalitik merkeze doğru tam olarak oturmasını sağlayan **akomodasyon** adımını tetikler. [26]\n\n\nAkomodasyon adımının tamamlanmasıyla birlikte, büyük ribozomal alt birimde yer alan ve RNA tabanlı bir enzim olan **peptidyl transferase** (peptidil transferaz) merkezi aktif hale gelir ve yeni peptit bağının kurulmasını katalize eder. Bu kimyasal basamakta, A bölgesindeki aminoasil-tRNA'nın alfa amino grubu bir nükleofil gibi davranarak P bölgesindeki peptidil-tRNA'nın ester bağının karbonil karbonuna saldırır; böylece ester bağı **amit** (peptit) bağışına dönüşür. Peptidil transferaz merkezinde gerçekleşen bu aminoliz tepkimesi, reaksiyon oranını milyonlarca kat artırır ve bu sırada harcanan enerji dışsal bir ATP kaynağına değil, her amino asidi kendi tRNA'sına bağlayan yüksek enerjili ester bağının potansiyeline dayanır. [27]\n\n\nPeptit bağının kurulması sonrasında ribozomun ilerlemesini sağlayan **translokasyon** süreci devreye girer ve bu mekanizma prokaryotlarda **EF-G**, ökaryotlarda ise **eEF2** adı verilen diğer bir uzama faktörünün GTP hidroliziyle gerçekleştirdiği büyük konformasyonel değişimlere dayanır. Translokasyon adımı, büyüyen peptid zincirini artık üzerinde taşıyan A bölgesindeki tRNA'nın P bölgesine, P bölgesindeki boş kalan tRNA'nın ise E bölgesine doğru tam üç bazlık bir kayma ile ilerlemesini tetikler. Bu eşzamanlı hareket sırasında mRNA da tRNA'lar ile birlikte üç nükleotitlik bir mesafede 3' yönüne doğru ilerletilir; böylece E bölgesine ulaşan boş tRNA ribozomu tamamen terk ederken, bir sonraki kodon A bölgesinde yeni bir aminoasil-tRNA'yı kabul etmek üzere açık hâle gelir. [28]\n\n## Translasyon Döngüsü: Sonlanma (Terminasyon) ve Ribozom Geri Dönüşümü\nTranslasyonun sonlanma aşaması, mRNA molekülü üzerindeki protein sentezinin tamamlandığını belirten anlamsız kodonların (**stop kodonu** UAA, UAG veya UGA) okunmasıyla tetiklenir; bu kodonlar, standart bir amino asit taşıyan tRNA molekülleri tarafından tanınmaz ve ribozom bu sayede sentezin bittiğini algılar [P2, P3]. Sentez kompleksinin A bölgesine (aminoasil bölgesi) ulaşıp bu nonsense (anlamsız) kodonlarla hizalanan stop kodonları, tRNA moleküllerine yapısal ve moleküler olarak benzeyen **salınım faktörleri** (**release factor** / RF veya eRF) tarafından tanınır [P3, P5]. Salınım faktörlerinin bu moleküler taklit yeteneği, ribozomun kodon-antikodon etkileşim mekanizmasını yanıltarak onları A bölgesine kabul etmesini sağlar [P3]. [29]\n\n\nA bölgesine yerleşen salınım faktörleri, P bölgesinde (peptidil bölgesi) konumlanmış olan ve büyüyen polipeptit zincirini taşıyan peptidil-tRNA kompleksine talimat vererek peptidil transferaz merkezinde katalitik bir değişimi tetikler [P3]. Bu talimat doğrultusunda, P bölgesindeki amino asidin karboksil ucuna bir su molekülünün eklenmesiyle ester bağının hidrolizi gerçekleştirilir [P3]. Bu hidroliz reaksiyonu, P bölgesindeki amino asidin kendi tRNA'sından zorla ayrılmasını tetikler ve yeni sentezlenen tam fonksiyonel protein zincirinin serbest kalmasını sağlar [P3]. [30]\n\n\nPolipeptit zincirinin serbest bırakılmasının ardından, translasyon makinesinin bileşenlerinin birbirinden ayrılması gereken **ribozom geri dönüşüm** süreci başlar [P2]. Bu aşamada, küçük ve büyük ribozomal alt birimler mRNA kalıbından ve birbirlerinden ayrılarak dissosiye olur [P3]. Bu ayrışmayı ve geri dönüşümü koordine etmek üzere prokaryotlarda ribozom geri dönüşüm faktörleri (**RRF**) ve uzama faktörleri, ökaryotlarda ise **ABCE1** gibi ATPaz tabanlı faktörler görev yapar [P2]. Serbest kalan küçük ve büyük alt birimler, hücresel havuzda hızla yeni bir translasyon inisiasyon kompleksine katılmak üzere yeniden taranır [P3]. [31]\n\n## Hücresel Konumlanma, Poliribozomlar ve Kotranslasyonel Hedefleme\nHücre içerisindeki ribozomlar yapısal olarak özdeş olmalarına rağmen, gerçekleştirdikleri protein sentezinin nihai hedefine bağlı olarak hücresel uzayda farklı konumlar alırlar. Ökaryotik hücrelerde sitoplazmada serbest halde bulunan **serbest ribozomlar**, zarsız sitozolde serbestçe hareket eder ve sentezledikleri hidrofobik olmayan proteinleri doğrudan sitozole salarak hücre içinde kullanılmalarını sağlarlar. Buna karşılık, hücre içindeki belirli organellere veya hücre dışına gönderilecek proteinleri üretecek ribozomlar, pürüzlü endoplazmik retikulum (ER) bölgesine tutunarak **membrana bağlı ribozomlar** haline gelirler; bu durum, ER zarına karakteristik pürüzlü görünümünü kazandırır. Bu iki popülasyon arasındaki temel fark, sentezledikleri proteinlerin hedef profili ve bu profili belirleyen mekanizmalardır [P6, P28, P29]. [32]\n\n\nBir ribozomun membrana bağlanmasını tetikleyen süreç, sentezlenmekte olan polipeptit zincirinin amino (N) ucunda beliren özel bir amin asit dizisi olan **sinyal dizisi** tarafından başlatılır. Proteinlerin nihai hücresel kompartımanına ulaşmasını sağlayan bir tren bileti gibi işlev gören bu sinyal dizisi, sitoplazmadaki **sinyal tanıma parçacığı (SRP)** proteinleri tarafından tanınarak bağlanılır. Sinyal tanıma parçacığı, ribozom-mRNA kompleksini ER zarına yönlendirir ve burada **translokon (Sec61)** adı verilen protein iletim kanalına oturmasını sağlar; bu sırada yeni üretilen polipeptit zinciri vektörel sentez ile doğrudan ER lümenine veya zarına aktarılır [P6, P10, P17]. [33]\n\n\nProtein sentezi verimliliğini maksimize etmek amacıyla, tek bir haberci RNA molekülü üzerinde aynı anda birden fazla ribozom ilerleyerek **polizom (poliribozom)** mimarisini oluşturur. Prokaryotik ve ökaryotik hücrelerde gözlenen bu organizasyonda, ribozomlar mRNA'nın 5' ucundan 3' ucuna doğru aynı yönde hareket ederek her bir kodonu eşzamanlı olarak okur ve çok sayıda özdeş polipeptit zincirini paralel olarak üretir. Bu eşzamanlı ve çoklu çevirim mimarisi, genetik bilginin protein ürünlerine dönüştürülme hızını ve toplam **translasyon verimi**ni katlanarak artırır [P2, P3, P5]. [34]\n\n## Ribozomal Kalite Kontrolü, Antibiyotikler ve Ribotoksik Stres\nTranslasyon sürecinde ribozomun ilerleyemeyerek duraksaması durumunda hücresel işleyişi korumak adına kalite kontrol mekanizmaları devreye girer. Bu kurtarma ve denetim sürecinde görev alan **Rqc2** proteini, haberci RNA kalıbından bağımsız bir polipeptit uzamasını yöneterek duraklamış proteinlerin C-terminal ucuna alanin ve treonin amino asitlerinin eklenmesini sağlar. Gerçekleşen bu translasyondan bağımsız ekleme sonucunda oluşan **CAT kuyrukları**, hatalı veya takılmış sentez ürünlerinin işaretlenmesinde rol oynayarak translasyon sonrası protein dengesinin korunmasına aracılık eder. [35]\n\nRibozomların yapısal bileşeni olan rRNA molekülleri, ultraviyole ışınımı veya reaktif oksijen türlerinin yol açtığı oksidasyon gibi etkenlerle kimyasal modifikasyonlara ve baz hasarlarına uğrayabilir. Bu tür hasarlar olgun rRNA moleküllerinin parçalanmasına ve ribozom bütünlüğünün bozularak yıkılmasına neden olurken nörodejeneratif süreçlerin gelişimine de zemin hazırlayabilir. Hücre içerisinde hasarlı öncül rRNA'ların veya hatalı işlenmiş transkriptlerin birikmesi durumunda ise eksozom kompleksleri ve nükleolar denetim mekanizmaları bu molekülleri hedefleyerek parçalar. [36]\n\nRibozom montajının veya biyogenezinin aksaması durumunda hücre, çekirdekçik kaynaklı bir denetim devresini harekete geçirir. Yeni ribozomlara katılamayan serbest **5S RNP kompleksi** (RPL5, RPL11 ve 5S rRNA'dan oluşan yapı), çekirdekçikten nükleoplazmaya geçerek normal koşullarda p53 yıkımını sağlayan E3 ubikitin ligazı MDM2'ye bağlanır. MDM2'nin bu şekilde engellenmesi, bir tümör baskılayıcı olan **p53** proteininin hızla kararlı hale gelmesine ve birikmesine yol açarak hücre döngüsünün durdurulmasını veya hücrenin apoptoza yönlendirilmesini tetikler. [37]\n\nBakteriyel ve ökaryotik ribozomlar arasındaki yapısal mimari farklılıkları, patojenleri seçici olarak hedefleyen antibiyotiklerin temel etki dayanağını oluşturur. Bakterilere özgü **70S ribozom** mimarisi klinikte kullanılan antibiyotikler tarafından engellenebilirken, ökaryotik hücrelerin sitoplazmasında bulunan **80S ribozom** yapısı bu moleküllere karşı direnç gösterir. Ancak kloramfenikol gibi bazı bileşikler bakteriyel 50S alt biriminin yanı sıra ökaryotik mitokondriyal ribozomların 50S alt birimini de engelleyebilmekte ve aminoglikozit sınıfı bileşikler gibi ribozom işlevini baskılayabilmektedir. [38]\n\nDoğada yaygın bulunan **ribozom inaktive edici proteinler (RIP)**, translasyon mekanizmasını doğrudan hedef alarak durduran son derece güçlü biyolojik toksinlerdir. Risin ve Shiga toksini gibi etkenler, ökaryotik 28S rRNA üzerinde yer alan ve **sarcin-ricin ilmeği** olarak adlandırılan bölgedeki korunmuş tek bir adenin bazını RNA N-glikozidaz aktivitesiyle kopararak depürinasyona uğratır. Bu spesifik depürinasyon, uzama faktörlerinin ribozoma bağlanmasını engelleyerek translasyonel uzama aşamasını ve protein sentezini bütünüyle devre dışı bırakır. [39]\n\nSarcin-ricin ilmeğinin hasar görmesi sonucu ribozomların duraklaması, hücrede **ribotoksik stres yanıtı (RSR)** adı verilen özel bir sinyal yolağını harekete geçirir. Ribozomla doğrudan etkileşim kuran **ZAKα** isimli MAP3 kinaz, meydana gelen ribozomal duraklamayı algılayarak kendi kendini fosforiller ve ardından p38 ile JNK sinyal kaskatlarını tetikler. Toksin maruziyetinin büyüklüğüne ve süresine bağlı olarak gelişen bu ribotoksik stres iletimi, hücresel adaptasyon kapasitesinin aşılmasıyla programlı hücre ölümü ve doku hasarıyla sonuçlanır. [40]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "A ribosome () is a ribonucleoprotein particle found in most cells that synthesizes proteins by translating genetic information encoded in messenger RNA (mRNA)."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "During translation, the ribosome decodes successive codons in an mRNA molecule and, with the aid of transfer RNA (tRNA), links amino acids into a polypeptide chain."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "Since their catalytic core is made of RNA, ribosomes are classified as \"ribozymes,\" and it is thought that they might be remnants of the RNA world."
+   },
+   {
+    "n": 4,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The synthesis of proteins consumes more of a cell’s energy than any other metabolic process."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "Each ribosome comprises a small and a large subunit, each composed of one or more ribosomal RNA (rRNA) molecules and many ribosomal proteins."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "The unit of measurement used to describe the ribosomal subunits and the rRNA fragments is the Svedberg unit, a measure of the rate of sedimentation in centrifugation rather than size."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "Crystallographic work has shown that there are no ribosomal proteins close to the reaction site for polypeptide synthesis."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "This suggests that the protein components of ribosomes do not directly participate in peptide bond formation catalysis, but rather that these proteins act as a scaffold that may enhance the ability of rRNA to synthesize …"
+   },
+   {
+    "n": 9,
+    "ad": "Vikikitap (İngilizce): Ribosome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "The mRNA binding site is located along the neck of the small subunit while the large subunit contains the peptidyl transferase center (PTC) where aminoacyl and peptidyl-tRNA attach."
+   },
+   {
+    "n": 10,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The formation of each peptide bond is catalyzed by peptidyl transferase, an RNA-based enzyme that is integrated into the 50S ribosomal subunit."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "The ribosome contains three RNA binding sites, designated A, P, and E."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Ribosome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "The anticodon stem loop is attached to its complementary codon on the mRNA binding site of the small subunit while the amino acid end of the tRNA attaches to A and P sites both located in the PTC."
+   },
+   {
+    "n": 13,
+    "ad": "Viral control of translation: rise of the ribosome.",
+    "u": "https://europepmc.org/article/PMC/PMC13712778",
+    "tur": "Kullanıldı",
+    "alinti": "The nascent polypeptide emerges through the exit tunnel of the 60S subunit."
+   },
+   {
+    "n": 14,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "This non-membrane-bound subnuclear compartment orchestrates the synthesis and processing of ribosomal RNA (rRNA) and its assembly with ribosomal proteins to form the subunits of the ribosome, the cell’s protein-synthesis…"
+   },
+   {
+    "n": 15,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "RNA polymerase I (Pol I) binds to the rDNA promoter to transcribe a long 47S precursor rRNA (pre-rRNA)."
+   },
+   {
+    "n": 16,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "The 47S pre-rRNA undergoes a series of cleavages and modifications, mediated by small nucleolar RNAs (snoRNAs) and numerous processing enzymes, to yield the mature 18S, 5.8S, and 28S rRNAs."
+   },
+   {
+    "n": 17,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "Concurrently, ribosomal proteins, whose messenger RNAs (mRNAs) are transcribed by Pol II in the nucleoplasm and translated in the cytoplasm, are imported into the nucleolus."
+   },
+   {
+    "n": 18,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "Once assembled into pre-40S and pre-60S subunits, these particles are exported to the cytoplasm, where they undergo final maturation steps to become translationally competent 80S ribosomes."
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Yorumlandı",
+    "alinti": "The small ribosomal subunit, typically bound to an aminoacyl-tRNA containing the first amino acid methionine, binds to an AUG codon on the mRNA and recruits the large ribosomal subunit."
+   },
+   {
+    "n": 20,
+    "ad": "Vikikitap (İngilizce): Ribosome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Ribosome",
+    "tur": "Yorumlandı",
+    "alinti": "This Shine-Dalgarno sequence is complementary to the sequence 5’ ACCUCCU 3’ on the 16S rRNA, which is found in the 30S subunit of the ribosome."
+   },
+   {
+    "n": 21,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Binding of the fMet-tRNAfMet is mediated by the initiation factor IF-2."
+   },
+   {
+    "n": 22,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Once at the cap, the initiation complex tracks along the mRNA in the 5' to 3' direction, searching for the AUG start codon."
+   },
+   {
+    "n": 23,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "According to Kozak’s rules, the nucleotides around the AUG indicate whether it is the correct start codon."
+   },
+   {
+    "n": 24,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Once the appropriate AUG is identified, the other proteins and CBP dissociate, and the 60S subunit binds to the complex of Met-tRNAi, mRNA, and the 40S subunit."
+   },
+   {
+    "n": 25,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "During translation elongation, the mRNA template provides tRNA binding specificity."
+   },
+   {
+    "n": 26,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Movement of a tRNA from A to P to E site is induced by conformational changes that advance the ribosome by three bases in the 3' direction."
+   },
+   {
+    "n": 27,
+    "ad": "Vikikitap (İngilizce): Ribosome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "In the elongation process, the ribosome PTC catalyzes the aminolysis of the ester bond: the alpha amino group of the A-site aminoacul tRNA acts as nucleophile and attacks the P-site peptidyl tRNA at the carbonyl carbon o…"
+   },
+   {
+    "n": 28,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Movement of a tRNA from A to P to E site is induced by conformational changes that advance the ribosome by three bases in the 3' direction."
+   },
+   {
+    "n": 29,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Upon aligning with the A site, these nonsense codons are recognized by protein release factors that resemble tRNAs."
+   },
+   {
+    "n": 30,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The releasing factors in both prokaryotes and eukaryotes instruct peptidyl transferase to add a water molecule to the carboxyl end of the P-site amino acid."
+   },
+   {
+    "n": 31,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The small and large ribosomal subunits dissociate from the mRNA and from each other; they are recruited almost immediately into another translation initiation complex."
+   },
+   {
+    "n": 32,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "Free and membrane-bound ribosomes differ only in their spatial distribution; they are identical in structure."
+   },
+   {
+    "n": 33,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "When a ribosome begins to synthesize proteins needed in certain organelles, the ribosome making this protein can become \"membrane-bound\"."
+   },
+   {
+    "n": 34,
+    "ad": "OpenStax Biology 2e: Ribosomes and Protein Synthesis (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Each mRNA molecule is simultaneously translated by many ribosomes, all synthesizing protein in the same direction: reading the mRNA from 5' to 3' and synthesizing the polypeptide from the N terminus to the C terminus."
+   },
+   {
+    "n": 35,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "Presence of a ribosome quality control protein Rqc2 is associated with mRNA-independent protein elongation."
+   },
+   {
+    "n": 36,
+    "ad": "Vikikitap (İngilizce): Ribosome",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "Yeast cells that are exposed to high levels of ROS fragment Mature 5.8S and 25S rRNA considerably."
+   },
+   {
+    "n": 37,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "Unassembled ribosomal components, specifically the free 5S RNP complex (composed of RPL5, RPL11, and 5S rRNA), escape into the nucleoplasm, where they target and bind the hydrophobic pocket of MDM2."
+   },
+   {
+    "n": 38,
+    "ad": "Wikipedia: Ribosome",
+    "u": "https://en.wikipedia.org/wiki/Ribosome",
+    "tur": "Kullanıldı",
+    "alinti": "Due to the differences in their structures, the bacterial 70S ribosomes are vulnerable to these antibiotics while the eukaryotic 80S ribosomes are not."
+   },
+   {
+    "n": 39,
+    "ad": "Ribosome-inactivating proteins in bacteria.",
+    "u": "https://europepmc.org/article/PMC/PMC13592729",
+    "tur": "Kullanıldı",
+    "alinti": "The depurination of this residue, A4324 in rat liver rRNA, potently inactivates ribosomal function due to the essential role that this region, known as the sarcin–ricin loop, plays in recruiting translation elongation fa…"
+   },
+   {
+    "n": 40,
+    "ad": "Ribosome-inactivating proteins in bacteria.",
+    "u": "https://europepmc.org/article/PMC/PMC13592729",
+    "tur": "Kullanıldı",
+    "alinti": "The RSR is initiated by a MAP3 kinase known as ZAKα, which interacts with ribosomes and senses the ribosome stalling that occurs in response to RIP activity [20, 21]."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Ribosome",
+   "https://openstax.org/details/books/biology-2e",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Ribosome",
+   "https://europepmc.org/article/PMC/PMC13712778",
+   "https://europepmc.org/article/PMC/PMC13506573",
+   "https://europepmc.org/article/PMC/PMC13592729"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
