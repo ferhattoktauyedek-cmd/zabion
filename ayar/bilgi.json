@@ -11911,5 +11911,345 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüsler": {
+  "baslik": "Hücreler",
+  "baglanti": [
+   "Organeller",
+   "OrganellerÇekirdek",
+   "OrganellerKloroplast",
+   "OrganellerGranüllü ER",
+   "OrganellerDüz ER",
+   "OrganellerGolgi aygıtı",
+   "OrganellerLizozom",
+   "OrganellerPeroksizom ve koful",
+   "OrganellerRibozom",
+   "OrganellerSentrozom ve sentriyoller",
+   "OrganellerHücre iskeleti",
+   "OrganellerSiller ve kamçılar",
+   "OrganellerMitokondri",
+   "OrganellerHücre zarı",
+   "OrganellerHücre duvarı",
+   "OrganellerÇekirdekçik",
+   "OrganellerSitoplazma",
+   "OrganellerVezikül",
+   "OrganellerKoful",
+   "OrganellerPlazmit",
+   "Hücreler ve virüslerProkaryot hücreler",
+   "Hücreler ve virüslerBakteriler",
+   "Hücreler ve virüslerE. coli",
+   "Hücreler ve virüslerSiyanobakteri",
+   "Hücreler ve virüslerArkeler",
+   "Hücreler ve virüslerHalobacterium",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerNöron",
+   "Hücreler ve virüslerBitki hücresi",
+   "Hücreler ve virüslerMantar hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "Hücreler ve virüslerSperm hücresi",
+   "Hücreler ve virüslerYumurta hücresi",
+   "Hücreler ve virüslerProtist hücreleri",
+   "Hücreler ve virüslerParamesyum",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaMitoz",
+   "MekanizmaProfaz",
+   "MekanizmaMetafaz",
+   "MekanizmaAnafaz",
+   "MekanizmaTelofaz",
+   "MekanizmaMayoz",
+   "MekanizmaMayoz I",
+   "MekanizmaMayoz II",
+   "MekanizmaSitokinez",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaPasif taşıma",
+   "MekanizmaBasit difüzyon",
+   "MekanizmaKolaylaştırılmış difüzyon",
+   "MekanizmaOsmoz",
+   "MekanizmaAktif taşıma",
+   "MekanizmaSodyum-potasyum pompası",
+   "MekanizmaEndositoz",
+   "MekanizmaFagositoz",
+   "MekanizmaPinositoz",
+   "MekanizmaEkzositoz",
+   "MekanizmaHücre sinyalleşmesi",
+   "MekanizmaReseptörler",
+   "Mekanizmaİkincil haberciler",
+   "MekanizmaHormonal sinyalleşme",
+   "MekanizmaHücre ölümü",
+   "MekanizmaProgramlı hücre ölümü",
+   "MekanizmaNekroz",
+   "MekanizmaOtofaji",
+   "MekanizmaHücre farklılaşması",
+   "Evrimİlk hücreler",
+   "EvrimEndosimbiyoz"
+  ],
+  "metin": "## Hücre Kuramı ve Ölçütler\nHücre, bir canlının yapısal ve işlevsel özellikler gösterebilen en küçük birimidir. Bu yapının içerisinde solunum, boşaltım, beslenme ve sindirim gibi yaşamsal faaliyetler kesintisiz olarak gerçekleşir. Canlılığın sürdürülebilmesi için madde alışverişi ve enerji üretimi bu en küçük birim içinde organize edilir; aksi takdirde metabolik süreçler durur ve organizma canlılığını yitirir. [1]\n\n\nHücre kavramı ilk olarak 1665 yılında deneysel bilim insanı Robert Hooke tarafından, şişe mantar parçasını bir mercek aracılığıyla incelediği sırada türetilmiştir. Hooke, şişe mantarının yan yana dizili bitişik, etrafları çevrili ve içleri boş kutu benzeri bölümlerden oluştuğunu görmüş ve Latince küçük odacık anlamına gelen \"cellula\" kelimesinden esinlenerek bu yapılara **hücre** adını vermiştir. Bu keşif, doğanın gözle görülemeyen yapısal birimlerinin varlığını ortaya koymuş, bitkilerde de benzer birimlerin bulunduğu 1671 yılında Grew ve 1672 yılında Malpighi tarafından doğrulanmıştır. [2]\n\n\n19. yüzyılın ortalarında botanikçi Matthias Schleiden ve zoolog Theodor Schwann, dokular üzerinde yaptıkları incelemeler sonucunda günümüz biyolojisinin temel taşlarından biri olan **birleşik hücre kuramı**nı öne sürmüşlerdir; bu kuram daha sonra Rudolf Virchow'un önemli katkılarıyla geliştirilmiştir. Bu kuramın temel ilkeleri üç ana esasa dayanır: Bütün organizmalar bir veya daha fazla hücreden oluşur, hücre canlılığın temel birimidir ve yeni hücreler kendinden önceki mevcut hücrelerin bölünmesiyle var olur. Bir insan organizmasının gelişimi bu kuramı doğrular; süreç, erkek ve dişi gamet hücrelerinin birleşerek tek bir döllenmiş yumurta oluşturmasıyla başlar ve bu hücrenin defalarca bölünmesiyle tüm embriyo ve nihayetinde erişkin insan meydana gelir. [3]\n\n\nÇoğu hücre çıplak gözle görülemeyecek kadar küçük olduğundan, bu yapıları incelemek için **mikroskop** adı verilen büyütme araçları kullanılır. Mikroskopi analizlerinde görüntü kalitesini belirleyen iki temel parametre bulunmaktadır; bunlardan **büyütme**, bir nesnenin görünüşte daha büyük hale getirilmesi sürecini ifade ederken, **ayırma gücü** ise mikroskobun birbirine komit iki yapıyı ayrı bireyler olarak ayırt edebilme yeteneğidir. Ayırma gücü ne kadar yüksek olursa, elde edilen görüntünün netliği ve ayrıntı düzeyi o kadar artar; bu sayede standart öğrenci laboratuvarlarında kullanılan ışık mikroskopları binlerce kat büyütme sağlasa dahi, hücre içi zar sistemlerinin incelenmesi için daha gelişmiş teknolojilere ihtiyaç duyulur. [4]\n\n\nHücreleri incelemek için kullanılan iki temel mikroskop türü, ışık ve elektron mikroskoplarıdır; **ışık mikroskobu**, görünür ışığın bir mercek sisteminden geçip bükülmesiyle çalışır ve canlı organizmaların incelenmesi için idealdir çünkü ışık demeti hücreleri öldürmez. Ancak hücreler genel olarak saydam olduğundan, bileşenlerinin ayırt edilebilmesi için özel boyalarla boyanmaları gerekir; bu boyama işlemi genellikle hücrelerin ölümüne yol açar. Buna karşılık, **elektron mikroskobu** ışık yerine kısa dalga boyuna sahip bir elektron demeti kullanır ve bu demet en iyi vakum altında hareket ettiğinden canlı hücrelerin incelenmesine izin vermez, ayrıca hazırlık aşaması ve elektron ışını numuneyi öldürür. [5]\n\n\nElektron mikroskopları kendi içinde iki farklı amaca hizmet eden alt tiplere ayrılır; **taramalı elektron mikroskobu**, bir elektron demetinin hücre yüzeyi üzerinde ileri geri hareket etmesiyle çalışarak hücre yüzeyi karakteristiklerinin ayrıntılarını vermesi açısından idealdir. Buna karşılık **geçirimli elektron mikroskobu**, elektron demetinin hücrenin içine nüfuz etmesini sağlayarak hücre içi yapıların detaylarını ortaya koyar; çünkü ışık mikroskobuyla görünmeyen pek çok iç yapının zarları bu cihaz sayesinde ayrıntılı olarak gözlemlenebilir. [6]\n\n## Hücre Tipleri ve Boyut Sınırları\nTüm hücresel yaşam formları, yapısal ve organizasyonel düzeyde iki temel kategoriye ayrılır: **prokaryotik hücreler**, çekirdeği ve zarlı organelleri bulunmayan basit yapılı canlıları oluştururken; **ökaryotik hücreler**, zarla çevrili bir çekirdeğe ve özelleşmiş iç kompartmanlara sahip daha gelişmiş yapıyı temsil eder. Prokaryotik organizmalar esas olarak Bakteriler ve Arkebakteriler domainlerinde incelenir; bu hücrelerin çapları genel olarak 0,1 ila 5,0 mikrometre arasında değiştiği için ökaryotik hücrelere kıyasla çok daha küçüktür. Hücrelerin boyut sınırlarını belirleyen temel fiziksel kural, geometrik olarak hacim artışının yüzey alanına kıyasla çok daha hızlı gerçekleşmesidir. [7]\n\n\nBir küre veya küp biçimindeki hücrenin yarıçapı ya da boyutu arttığında, yüzey alanı yarıçapın karesiyle orantılı olarak büyürken, **hacim** ise yarıçapın küpüyle çok daha hızlı bir şekilde artış gösterir. Bu matematiksel gerçek sonucunda, hücre büyüdükçe **yüzey-hacim oranı** kaçınılmaz olarak azalır; yani artan hücre hacmini destekleyecek dış sınır alanı oransal olarak küçülür. Hücre hacmi büyüdükçe **hücre zarı**, artan hacmin gerektirdiği madde alışverişi hızını karşılayacak yeterli yüzey alanına sahip olamaz duruma gelir. Eğer hücre bu sınırları aşacak kadar büyürse, madde alışverişini sağlayan **difüzyon** süreci tüm iç hacme yetemeyecek kadar yavaşlar ve hücre ya bölünmek ya da ölmek zorunda kalır. [8]\n\n\nKüçük boyut, metabolik verimliliğin sürdürülebilmesi için prokaryotlar ve ökaryotlar dahil tüm hücreler açısından zorunludur. Prokaryotların küçük boyutlara sahip olması, dış ortamdan içeri giren iyonların ve organik moleküllerin **difüzyon verimliliği** sayesinde hücrenin diğer kısımlarına son derece hızlı bir şekilde yayılmasını sağlar. Benzer şekilde, metabolizma sonucu hücre içinde üretilen atık maddeler de küçük hacim sayesinde hızla dışarı difüze olabilir. Bu durum, prokaryotların karmaşık iç taşıma sistemlerine ihtiyaç duymadan hayatta kalmasını mümkün kılar. [9]\n\n\nBuna karşın, büyük hacimli hücreler bu basit difüzyon hızıyla hayatta kalamayacağı için **organeller** adı verilen özelleşmiş iç yapıları geliştirerek hücresel süreçleri ayrı kompartmanlara ayırmıştır. Hücreler bu verimsizlik sorununu aşmak için ya bölünür ya da hücre zarını katlayarak yüzey alanını büyütür, yassılaşır ya da özelleşmiş yapılar geliştirir. Bu evrimsel ve yapısal uyarlamalar, daha karmaşık işlevleri yerine getirebilen ökaryotik hücrelerin ortaya çıkmasını tetiklemiştir. [10]\n\n## Hücre Zarı ve Taşınma Mekanizmaları\nProkaryot hücreler, çekirdek zarı ve zarlı organelleri bulunmayan, kalıtım maddesi sitoplazmaya dağılmış basit yapılı organizmalardır. Ökaryot hücreler ise çekirdek zarı ile çevrili gerçek bir çekirdeğe ve karmaşık iç organellere sahip gelişmiş hücrelerdir. Hücreyi dış ortamdan ayıran **plazma zarı** (hücre zarı), hücrenin iç içeriğini çevreleyen ve ortalama 75 Angström kalınlığında olan seçici geçirgen canlı bir yapıdır. Bu zar, içte ve dışta birer protein tabakası ile ortada bir lipid katından meydana gelir; daha güncel electron mikroskobu çalışmaları ise zarların lipoproteinlerden yapılmış mozaik şeklindeki fonksiyonel birimler olduğunu göstermektedir. Plazma zarı, sitoplazmayı çevreleyerek hücreye şekil verir, dağılmasını engeller ve aynı zamanda hücrenin koruyucusudur. [11]\n\n\nHücre zarının yapısını açıklamak üzere 1972 yılında Singer ve Nicolson tarafından **akıcı-mozaik model** ortaya konmuştur. Bu modele göre zarın yapısında %65 protein, %33 lipit ve %3 karbonhidrat bulunmaktadır. Zarın temel iskeletini oluşturan lipidler **fosfolipid** (iki yağ asidi zinciri ve fosfat içeren bir grup taşıyan lipid molekülü) yapısındadır ve amfifiliktir; yani suyu seven hidrofilik baş kısımları ile suyu sevmeyen hidrofobik kuyruk kısımları vardır. Fosfolipitler tek tabaka halinde dizilirse hidrofobik kuyruklar sitoplazmadaki suyla doğrudan temas eder ve bu kararsız durum zarı bozar; bu nedenle fosfolipitler **fosfolipid çift tabakası** (hidrofilik başların dışarıda, hidrofobik kuyrukların ortada yer aldığı çift katlı lipid tabakası) biçiminde düzenlenir. Zar yapısında ayrıca **membran proteinleri** (zar boyunca uzanan integral proteinler ile zarın dış kısmında uzantı şeklindeki periferal proteinler) bulunur; bu proteinler hücre içine madde alınmasında ve hücrelerin birbirini tanımasında yardımcı olur. [12]\n\n\nHücre zarı gözenekli ve yarı geçirgen bir yapıya sahip olup **seçici geçirgen** (bazı maddelerin geçişine izin verip bazılarının geçişini engelleyen) özellik gösterir. Plazma zarı; organik moleküllerin, iyonların, suyun ve oksijenin hücre içine ve dışına geçişini kontrol ederken karbondioksit ve amonyak gibi atıkların da hücreden uzaklaşmasını sağlar. Hücreye gelen bütün kimyasal maddeler ve elektriksel iletiler hücre zarı ile alınır; ayrıca zar, ozmotik dengenin düzenlenmesinde görev alır, enzim taşır, uyarı iletimi yapar, salgı yapar ve hücrelerin birbirlerini tanımalarını sağlar. Her hücrenin protein, yağ ve karbonhidrat oranları birbirinden farklı olduğu için her hücre zarı o hücreye özgüdür.\n\n## Sitoplazma ve Sitoskeleton\nHücre zarı ile çekirdek zarı arasında kalan bölgeyi kaplayan, homojen nitelikte, **sitozol** (hücre sıvısı) ve çeşitli yapıları barındıran **sitoplazma**, hücrenin ana iç ortamını oluşturur. Hücre zarı ile çekirdek zarı arasında kalan hücre bölümünü kaplayan, homojen nitelikte, kolloidal ve devamlı değişim halinde bulunan bir eriyiktir. Bu yapı inorganik maddeler, organik maddeler ve sudan ibaret olup, protein sentezi dahil birçok metabolik reaksiyonun gerçekleştiği alandır. [13]\n\n\nBüyük oranda sudan ibaret olmasına rağmen ne tam sıvı ne de tam katı özellik gösteren **kolloidal yapı**, çözünmüş ve dağılmış tanecikler içeren yarı katı bir kıvama sahiptir. Sitoplazmanın bu yarı katı kıvamı, içeriğinde bulunan proteinler ile inorganik iyonlar ve organik moleküllerin oluşturduğu etkileşimler sonucunda ortaya çıkar. Bu durum aksarsa, hücre içi madde taşınması ve organellerin konumlanması fiziksel olarak desteklenemez. [14]\n\n\nSitozol içerisinde ve sitoplazma genelinde hücreye şekil ve rijitlik kazandıran **sitoskeleton** (hücre iskeleti), filamentli bir ağ yapısı oluşturarak organelleri plazma zarına ve birbirine bağlar. Hücre iskeletinin temel bileşenlerinden biri olan **aktin filamentleri** (mikrofilamentler), hücrenin hareketini, zar çıkıntılarını ve kasılma süreçlerini yönlendiren dinamik yapılar olarak görev yapar. Bu filamentlerin büyüme ve küçülme dengesi bozulursa, hücre zarı deformasyonları ve hücre bölünmesi sırasında gerekli olan mekanik kuvvetler üretilemez. [15]\n\n\nSitoskeletonun tübüler bileşenleri olan **mikrotübüller**, hücre içi madde taşınmasını sağlayan yollar oluşturmanın yanı sıra hücre bölünmesi sırasında kromozomların ayrılmasında kilit rol oynar. Mikrotübül dinamikleri aksadığında, hücresel kargo taşınması durur ve genetik materyalin yeni hücrelere doğru şekilde dağılması engellenir. [16]\n\n\nSitoskeleton ağının dayanıklılığını ve mekanik bütünlüğünü sağlayan **ara filamentler**, diğer iskelet elemanlarıyla etkileşime girerek hücrenin yapısal bütünlüğünü korumasına yardımcı olur. Bu ara filamentlerin organizasyonu mikrotübüllere ve aktin filamentlerine bağımlı olarak gerçekleştiği için, bu yapıların uyumlu çalışması hücre içi stabilitenin sürekliliği açısından zorunludur. [17]\n\n## Çekirdek ve Genetik Saklama\nÖkaryotik hücrelerin en belirgin ve en büyük organeli olan nükleus yapısı, kalıtsal materyali barındırmasının yanı sıra gen ifadesini düzenleyen ve mekanik sinyalleri işleyen merkezi bir merkez olarak işlev görür. Bu organel, DNA'yı saklayarak hücrenin tüm yaşamsal faaliyetlerini yönetir ve sitoplazmadan ayrı bir bölme oluşturarak biyokimyasal süreçlerin denetlenmesini sağlar. Eğer bu merkezi yapı zarar görürse veya bütünlüğü bozulursa, hücresel homeostazi aksar ve genomik kararsızlık tetiklenir. [18]\n\nHücrenin genetik deposunu çevreleyen nüklear zar, nükleoplazma ile sitoplazma arasındaki iyon, molekül ve RNA geçişini seçici olarak denetleyen karmaşık bir yapıdır. Bu zar, her biri birer fosfolipid çift tabakasından oluşan iç ve dış nükleer membranlardan meydana gelen çift katmanlı bir sistemdir; bu özellikleriyle nükleer içeriği sitoplazmadan fiziksel olarak ayırır. Zarın sürekliliği aksarsa, nükleer ve sitoplazmik moleküler trafik bozulur ve hücre içi düzen tamamen sekteye uğrar. [19]\n\nNüklear zarın içine hapsolduğu yarı katı akışkan ortam olan nükleoplazma, kromatinin ve çekirdekçiğin bulunduğu temel iç sıvıyı oluşturur. Bu jel benzeri matris, yüksek su içeriği ve çözünmüş proteinler sayesinde nükleer bileşenlerin serbestçe organize olmasını ve metabolik süreçlerin yürütülmesini sağlar. Nükleoplazmanın viskozitesi veya fiziksel özellikleri değişirse, nükleer içerisindeki moleküler diffüzyon ve taşıma süreçleri doğrudan engellenir. [20]\n\nHerediter materyal olan DNA'nın hücre bölünmesi dışındaki evrelerde proteinlerle birlikte oluşturduğu unwound protein-chromosome kompleksine **kromatin** adı verilir. Kromatin, DNA'nın histon octamer'ları etrafına sarılarak nükleozomları oluşturduğu ve bu yapıların katlanarak hiyerarşik lifler meydana getirdiği dinamik bir polimer iskelettir. Bu yapısal esneklik sayesinde hücre, gen transkripsiyonunu ve DNA onarımını düzenler; ancak kromatinin paketlenme dengesi bozulursa, genomik DNA fiziksel ve kimyasal zararlara karşı açık hale gelir. [21]\n\nNükleus içinde yer alan ve koyu boyanan bir bölge olan **çekirdekçik**, ribozomal RNA (rRNA) moleküllerini ilişkili proteinlerle bir araya getirerek ribozom alt birimlerini monte eder. Bu organelde üretilen ribozom alt birimleri, nüklear zar üzerindeki gözenekler aracılığıyla sitoplazmaya taşınarak protein sentezinde görev alır. Çekirdekçik işlevini yitirirse, hücre yeterli miktarda ribozom üretemez ve bunun sonucunda hayati önem taşıyan protein sentezi durur. [22]\n\n## Protein Sentezi ve Endomembran Sistemi\nHücrenin genetik şifresine uygun olarak işlevsel moleküller üretmesi, yapısal ve katalitik bileşenlerin eksiksiz çalışmasını sağlayan ardışık bir üretim ve paketleme hattına dayanır. Bu süreç, çekirdekteki talimatların okunmasıyla başlar ve sitoplazmadaki karmaşık zar sistemleri aracılığıyla son ürünün hedefine ulaştırılmasıyla tamamlanır. Hücre içi bu organize ağın aksaması, protein kalitesinin düşmesine ve hücresel stres yanıtlarının tetiklenmesine yol açar. [23]\n\n\nProtein sentezinin temel birimleri olan **ribozom**lar, büyük ve küçük olmak üzere iki alt birimden oluşan karmaşık protein ve RNA kompleksleridir. Elektron mikroskobunda sitoplazmada serbest halde yüzen tekli noktalar veya kümeler (poliribozomlar) halinde görünen bu yapılar, nüklear zarın dış membranına, plazma zarının sitoplazmik yüzüne veya endoplazmik retikulumun sitoplazmik tarafına bağlı olarak bulunur. Çekirdekte transkribe edilen mesajcı RNA (mRNA) molekülündeki azotlu baz dizilerinin sağladığı kodu alan bu yapılar, amino asitleri belirli bir sırayla birbirine bağlayarak proteinleri sentezler; bu süreç aksarsa hücre hayati enzim ve hormonları üretemez hale gelir. [24]\n\n\nNükleer zar, düz tüpler ve ham lameller yapılardan oluşan **endoplazmik retikulum** (ER), ökaryotik hücrelerin protein ve lipid sentezinde görev alan hayati bir organelidir. Sitoplazmik yüzünde ribozom barındıran **tanecikli (granüllü) endoplazmik retikulum** (RER), özellikle hücre dışına salgılanacak veya membranlara katılacak proteinlerin sentezlenmesi ve modifiye edilmesinden sorumludur. Üzerinde ribozom bulundurmayan **taneciksiz (granülsüz) endoplazmik retikulum** (SER) ise lipid biyosentezi, ilaçların ve toksinlerin detoksifikasyonu ile kalsiyum iyonu depolanması ve salıverilmesini gerçekleştirir; ER lumen adı verilen iç bölme ise protein katlanması ve post-translasyonel modifikasyonlara ev sahipliği yapar. [25]\n\n\nEndoplazmik retikulum lumeninde katlanmamış veya hatalı katlanmış proteinlerin birikmesi, **katlanmamış protein yanıtı** (**UPR**) adı verilen hücresel stres sinyalizasyonunu tetikler. Bu adaptif yanıtı başlatmak için ER membranına bağlı **PERK**, **ATF6** ve **IRE1α** sensörleri devreye girer; normal koşullarda bu sensörleri inaktif tutan **GRP78** şaperonu hatalı proteinlere bağlanmak için sensörlerden ayrılır. UPR orta düzey stres altında koruyucu bir işlev görürken, kalıcı ve aşırı stres durumunda hücreyi ölüm sinyallerine yönlendirir. [26]\n\n\nZarımsı tüp ve keseciklerin bir araya gelmesiyle oluşan **Golgi aygıtı**, genellikle çekirdeğe yakın konumlanır ve salgı yapan bez hücrelerinde sayıca fazladır. ER ile Golgi arasındaki iletişim, protein ve lipid trafiğini koordine ederken, Golgi disfonksiyonu inflamatuar aracıların işlenmesini, glikozilasyonunu, sıralanmasını ve salgılanmasını bozarak inflamatuar yanıtları şiddetlendirebilir. Hücre bu tür krizlerle başa çıkmak için **Golgi stres yanıtı**nı aktive eder; bu süreçte deaktive olarak nükleusa giren **TFE3** transkripsiyon faktörü, **GASE** elemanlarına bağlanarak adaptif genlerin transkripsiyonunu teşvik eder ve veziküler trafiği onarır. [27]\n\n\nSentezlenen moleküllerin hücre içi ve dışındaki hedeflerine hatasız ulaştırılması, organeller arası **vezikül trafiği** ve doğrudan fiziksel temaslar sağlayan karmaşık bir ağa bağlıdır. ER-Golgi ekseni boyunca protein katlanmasına yardımcı olan HSP47 gibi moleküler şaperonlar bu akışı desteklerken, organeller arası iletimin bozulması protein kümelerinin birikmesine ve otofajik akışın aksamasına neden olur. Bu entegre sistemin kalıcı olarak zarar görmesi, hücre içi dengeyi bozarak apoptoz ve nekroptoz gibi programlanmış hücre ölüm yollarını tetikler. [28]\n\n## Enerji Dönüşümü ve Organeller\nHücrenin metabolik faaliyetleri için gerekli enerjinin büyük bölümü, çift katlı zar sistemine sahip olan ve kendine ait DNA ile ribozomlar barındıran **mitokondri** organelinde üretilir. Bu organelin iç zarının kıvrılmasıyla oluşan **cristae**, yüzey alanını artırarak enerji üretim kapasitesini maksimize ederken, iç zarın çevrelediği sıvı dolu iç bölgeye ise **matrix** adı verilir. Mitokondri, yalnızca bir enerji santrali olmakla kalmayıp, aynı zamanda hücre kaderini belirleyen programlanmış hücre ölüm yollarını ve iltihapsal sinyalleri koordine eden dinamik bir merkez olarak görev yapar. [29]\n\n\nBu enerji üretiminin temel mekanizması, elektron taşıma zinciri bileşenlerinin katılımıyla gerçekleşen **oksidatif fosforilasyon** sürecidir. Bu süreçte komplekslerin işlev bozukluğu veya elektron sızıntısı, hücreye zarar veren reaktif oksijen türlerinin oluşumunu tetikler; ancak normal koşullarda mitokondri, adenozin trifosfat sentezleyerek hücresel canlılığı sürdürür. [30]\n\n\n\nBitkiler ve fotosentetik protistler gibi otozotrof canlılarda güneş enerjisini kimyasal enerjiye dönüştüren özelleşmiş plastitler **kloroplast** olarak adlandırılır. Kloroplastlar, iç zarının içinde **thylakoids** adı verilen birbirine bağlı, sıvı dolu yassı zar kesecikleri barındırır ve bu keseciklerin üst üste istiflenmesiyle **granum** yapıları oluşur; bu yapıları çevreleyen sıvı boşluğa ise **stroma** denir. Kloroplastın yapısında bulunan yeşil renkli **chlorophyll** pigmenti, ışık enerjisini yakalayarak enerji dönüşüm reaksiyonlarını başlatır. [31]\n\n\nBu pigmentin yakaladığı ışık enerjisi, karbondioksit ve suyun kullanılarak glikoz ile oksijen üretilmesini sağlayan **fotosentez** reaksiyonlar dizisini güdüler. Üretilen bu şekerler, bitki mitokondrisinde hücresel solunum yoluyla adenozin trifosfat enerjisi sağlamak üzere kullanılır ve bu yönüyle kloroplast, hücrenin karbon tabanlı besin üretiminden doğrudan sorumludur. [32]\n\n\n\nMitokondri ve kloroplastların kendilerine ait DNA ve ribozomlar içermesi, bu organellerin kökenini açıklayan **endosimbiyoz** teorisi ile temellendirilir. Bu teoriye göre, evrimsel süreçte ana hücrelerin aerobik ve ototrofik bakterileri yutması ancak bunları yok etmemesi sonucunda karşılıklı yarara dayalı kalıcı bir ortak yaşam ilişkisi kurulmuştur. [33]\n\n\nMilyonlarca yıllık evrim sonucunda bu yutulan bakteriler özelleşerek, aerobik olanlar mitokondriye, ototrofik olan cyanobacteria kökenli yapılar ise kloroplasta dönüşmüştür. Bu süreç, prokaryotik hücrelerin endosimbiyotik mekanizmalarla ökaryotik hücrelerin karmaşık organel sistemlerine evrilmesindeki temel basamağı oluşturur. [34]\n\n\n\nHücre içi atıkların ve makromoleküllerin hidrolitik olarak parçalanmasını sağlayan, zarla çevrili sindirim kompartmanlarına **lizozomlar** adı verilir. Çoğu hayvansal hücrede bolca bulunan bu organeller, enzim içerikleri sayesinde hücresel artıkların bertaraf edilmesini ve metabolik dengenin korunmasını sağlar. [35]\n\n\nBitki hücrelerinde tipik hayvansal lizozomlar bulunmaz; bu hücrelerde sindirim işlevi ve makromoleküllerin parçalanması merkezi koful sistemleri aracılığıyla yürütülür. Lizozomal zarın geçirgenliğinin bozulması veya işlevinin aksaması, hidrolitik enzimlerin sitoplazmaya sızmasına ve hücre içi hasarın tetiklenmesine yol açar. [36]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "OpenStax Biology 2e: Studying Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "A cell is the smallest unit of life."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Hücreler",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre",
+    "tur": "Kullanıldı",
+    "alinti": "Robert Hooke, mikroskopla incelemekte olduğu şişe mantar parçasının yan yana dizili bitişik bölümlerden oluştuğunu görmüş."
+   },
+   {
+    "n": 3,
+    "ad": "OpenStax Biology 2e: Studying Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "By the late 1830s, botanist Matthias Schleiden and zoologist Theodor Schwann were studying tissues and proposed the unified cell theory, which states that one or more cells comprise all living things, the cell is the bas…"
+   },
+   {
+    "n": 4,
+    "ad": "OpenStax Biology 2e: Studying Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Two parameters that are important in microscopy are magnification and resolving power."
+   },
+   {
+    "n": 5,
+    "ad": "OpenStax Biology 2e: Studying Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Visible light passes and bends through the lens system to enable the user to see the specimen."
+   },
+   {
+    "n": 6,
+    "ad": "OpenStax Biology 2e: Studying Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "A scanning electron microscope would be ideal when you want to view the minute details of a cell’s surface, because its beam of electrons moves back and forth over the surface to convey the image."
+   },
+   {
+    "n": 7,
+    "ad": "OpenStax Biology 2e: Prokaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Prokaryotes are single-celled organisms of the domains Bacteria and Archaea."
+   },
+   {
+    "n": 8,
+    "ad": "OpenStax Biology 2e: Prokaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "If the cell grows too large, the plasma membrane will not have sufficient surface area to support the rate of diffusion required for the increased volume."
+   },
+   {
+    "n": 9,
+    "ad": "OpenStax Biology 2e: Prokaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "The prokaryotes' small size allows ions and organic molecules that enter them to quickly diffuse to other parts of the cell."
+   },
+   {
+    "n": 10,
+    "ad": "OpenStax Biology 2e: Prokaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "One way to become more efficient is to divide."
+   },
+   {
+    "n": 11,
+    "ad": "Vikipedi (Türkçe): Hücreler",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre",
+    "tur": "Kullanıldı",
+    "alinti": "Hücreyi dış ortamdan ayıran, seçici geçirgen canlı yapıdır."
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Hücreler",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre",
+    "tur": "Kullanıldı",
+    "alinti": "Hücre zarının yapısında protein, yağ ve karbonhidrat bulunur."
+   },
+   {
+    "n": 13,
+    "ad": "Vikipedi (Türkçe): Hücreler",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre",
+    "tur": "Kullanıldı",
+    "alinti": "Hücre zarı ile çekirdek zarı arasında kalan hücre bölümünü kaplayan, homojen nitelikte, kolloidal ve devamlı değişim halinde bulunan bir eriyiktir."
+   },
+   {
+    "n": 14,
+    "ad": "Vikipedi (Türkçe): Hücreler",
+    "u": "https://tr.wikipedia.org/wiki/H%C3%BCcre",
+    "tur": "Kullanıldı",
+    "alinti": "Büyük oranda sudan ibaret olduğu halde ne sıvı ne de katı özellik gösterir yani kolloidal yapıdadır."
+   },
+   {
+    "n": 15,
+    "ad": "Interior designers: Host cell membrane reshaping by bacterial pathogens.",
+    "u": "https://europepmc.org/article/PMC/PMC13873081",
+    "tur": "Kullanıldı",
+    "alinti": "The cytoskeleton, consisting of actin, microtubules, intermediate filaments, and septins, is a filamentous network that provides shape and rigidity to host cells and links organelles to the plasma membrane and to each ot…"
+   },
+   {
+    "n": 16,
+    "ad": "Interior designers: Host cell membrane reshaping by bacterial pathogens.",
+    "u": "https://europepmc.org/article/PMC/PMC13873081",
+    "tur": "Kullanıldı",
+    "alinti": "Likewise, microtubule dynamics are a key elements of chromosome segregation during cell division [15]."
+   },
+   {
+    "n": 17,
+    "ad": "Interior designers: Host cell membrane reshaping by bacterial pathogens.",
+    "u": "https://europepmc.org/article/PMC/PMC13873081",
+    "tur": "Kullanıldı",
+    "alinti": "For example, the organization of intermediate filaments depends on microtubules and actin filaments, while microtubules elongate next to stable actin filaments and recruit actin nucleating factors at actin tips [12]."
+   },
+   {
+    "n": 18,
+    "ad": "Multiscale Architecture and Mechanics of the Cell Nucleus: Implications for Disease, Bioengineering and Nanomedicine.",
+    "u": "https://europepmc.org/article/PMC/PMC13334631",
+    "tur": "Yorumlandı",
+    "alinti": "The cell nucleus is the largest and stiffest organelle within eukaryotic cells, functioning as both a genetic repository and a central mechanosensory hub [1, 2]."
+   },
+   {
+    "n": 19,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "The nuclear envelope is a double-membrane structure that constitutes the nucleus' outermost portion ()."
+   },
+   {
+    "n": 20,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The nucleoplasm is the semi-solid fluid inside the nucleus, where we find the chromatin and the nucleolus."
+   },
+   {
+    "n": 21,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "When the cell is in the growth and maintenance phases of its life cycle, proteins attach to chromosomes, and they resemble an unwound, jumbled bunch of threads."
+   },
+   {
+    "n": 22,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "A darkly staining area within the nucleus called the nucleolus (plural = nucleoli) aggregates the ribosomal RNA with associated proteins to assemble the ribosomal subunits that are then transported out through the pores …"
+   },
+   {
+    "n": 23,
+    "ad": "Organelle dysfunction and regulated cell death in inflammatory diseases: mechanisms and therapeutic implications.",
+    "u": "https://europepmc.org/article/PMC/PMC13813196",
+    "tur": "Kullanıldı",
+    "alinti": "Under pathological conditions, dysfunction of organelles such as mitochondria, ER, lysosomes, and GA can disrupt redox balance, Ca²⁺ homeostasis, protein quality control, and membrane integrity, thereby creating a permis…"
+   },
+   {
+    "n": 24,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Electron microscopy shows us that ribosomes, which are large protein and RNA complexes, consist of two subunits, large and small ()."
+   },
+   {
+    "n": 25,
+    "ad": "Organelle dysfunction and regulated cell death in inflammatory diseases: mechanisms and therapeutic implications.",
+    "u": "https://europepmc.org/article/PMC/PMC13813196",
+    "tur": "Kullanıldı",
+    "alinti": "The rough endoplasmic reticulum (RER), distinguished by ribosomes bound to its cytoplasmic side, mainly functions in synthesizing and modifying proteins, especially those destined for secretion or incorporation into memb…"
+   },
+   {
+    "n": 26,
+    "ad": "Organelle dysfunction and regulated cell death in inflammatory diseases: mechanisms and therapeutic implications.",
+    "u": "https://europepmc.org/article/PMC/PMC13813196",
+    "tur": "Kullanıldı",
+    "alinti": "To counteract this cellular crisis, the UPR is activated through three major ER membrane-associated sensors."
+   },
+   {
+    "n": 27,
+    "ad": "Organelle dysfunction and regulated cell death in inflammatory diseases: mechanisms and therapeutic implications.",
+    "u": "https://europepmc.org/article/PMC/PMC13813196",
+    "tur": "Kullanıldı",
+    "alinti": "To cope with various cellular insults, cells activate the Golgi stress response, which initiates compensatory mechanisms and shifts toward cell death signaling when necessary."
+   },
+   {
+    "n": 28,
+    "ad": "Organelle dysfunction and regulated cell death in inflammatory diseases: mechanisms and therapeutic implications.",
+    "u": "https://europepmc.org/article/PMC/PMC13813196",
+    "tur": "Kullanıldı",
+    "alinti": "In addition, ERS can disrupt ER-Golgi trafficking and promote Golgi fragmentation, while Golgi dysfunction may impair the delivery of lysosomal enzymes and membrane proteins, thereby compromising lysosomal degradation an…"
+   },
+   {
+    "n": 29,
+    "ad": "Organelle dysfunction and regulated cell death in inflammatory diseases: mechanisms and therapeutic implications.",
+    "u": "https://europepmc.org/article/PMC/PMC13813196",
+    "tur": "Yorumlandı",
+    "alinti": "Beyond their role as the primary site of ATP generation through oxidative phosphorylation (OXPHOS), mitochondria serve as dynamic hubs in the regulation of cell fate."
+   },
+   {
+    "n": 30,
+    "ad": "Organelle dysfunction and regulated cell death in inflammatory diseases: mechanisms and therapeutic implications.",
+    "u": "https://europepmc.org/article/PMC/PMC13813196",
+    "tur": "Yorumlandı",
+    "alinti": "As the major source of intracellular ROS, mitochondria contribute to redox signaling and defense at physiological levels."
+   },
+   {
+    "n": 31,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Chloroplasts are plant cell organelles that carry out photosynthesis."
+   },
+   {
+    "n": 32,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Photosynthesis is the series of reactions that use carbon dioxide, water, and light energy to make glucose and oxygen."
+   },
+   {
+    "n": 33,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Have you wondered why? Strong evidence points to endosymbiosis as the explanation."
+   },
+   {
+    "n": 34,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Through many millions of years of evolution, these ingested bacteria became more specialized in their functions, with the aerobic bacteria becoming mitochondria and the autotrophic bacteria becoming chloroplasts."
+   },
+   {
+    "n": 35,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Lysosomes are the digestive organelles of animal cells."
+   },
+   {
+    "n": 36,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Other than the fact that vacuoles are somewhat larger than vesicles, there is a very subtle distinction between them."
+   }
+  ],
+  "kaynak": [
+   "https://openstax.org/details/books/biology-2e",
+   "https://tr.wikipedia.org/wiki/H%C3%BCcre",
+   "https://europepmc.org/article/PMC/PMC13873081",
+   "https://europepmc.org/article/PMC/PMC13334631",
+   "https://europepmc.org/article/PMC/PMC13813196"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
