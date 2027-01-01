@@ -12587,5 +12587,350 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerBakteriler": {
+  "baslik": "Bakteriler",
+  "baglanti": [
+   "g3",
+   "Canlılar AtlasıCanlılık ve sınıflandırma",
+   "Canlılar AtlasıCanlılığın özellikleri",
+   "Canlılar AtlasıÜç üst âlem",
+   "Canlılar AtlasıFilogenetik ağaç",
+   "Canlılar AtlasıCanlı karşılaştırma",
+   "by",
+   "OrganellerRibozom",
+   "OrganellerHücre zarı",
+   "OrganellerHücre duvarı",
+   "OrganellerSitoplazma",
+   "OrganellerPlazmit",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerProkaryot hücreler",
+   "Hücreler ve virüslerE. coli",
+   "Hücreler ve virüslerSiyanobakteri",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaDNA replikasyonu",
+   "MekanizmaProtein sentezi",
+   "MekanizmaTranskripsiyon",
+   "MekanizmaTranslasyon",
+   "MekanizmaEnzimatik reaksiyonlar",
+   "MekanizmaGenetik mekanizmalar",
+   "MekanizmaMutasyon",
+   "MekanizmaRekombinasyon",
+   "MekanizmaTranspozonlar",
+   "MekanizmaOperon modeli",
+   "MekanizmaHücresel solunum",
+   "MekanizmaGlikoliz",
+   "MekanizmaFermantasyon",
+   "Evrim",
+   "EvrimDoğal seçilim",
+   "EvrimEvrimde mutasyon",
+   "EvrimAdaptasyon",
+   "EvrimBirlikte evrim",
+   "EvrimMikroevrim",
+   "EvrimMakroevrim",
+   "EvrimYaşamın kökeni",
+   "Evrimİlk hücreler",
+   "EvrimEndosimbiyoz",
+   "Filogeni",
+   "FilogeniFilogenetik ağaç",
+   "FilogeniOrtak atalar",
+   "FilogeniMonofiletik grup",
+   "FilogeniYatay gen aktarımı",
+   "FilogeniYaşam ağacı",
+   "FilogeniBakteriler üst âlemi",
+   "Ekoloji",
+   "EkolojiKomünite",
+   "EkolojiEkosistem",
+   "EkolojiEkolojik ilişkiler",
+   "EkolojiSimbiyoz",
+   "EkolojiMutualizm",
+   "EkolojiKommensalizm",
+   "EkolojiParazitizm",
+   "EkolojiBesin zincirleri",
+   "EkolojiBesin ağları",
+   "EkolojiÜreticiler",
+   "EkolojiAyrıştırıcılar",
+   "EkolojiEnerji akışı",
+   "EkolojiMadde döngüleri",
+   "EkolojiAzot döngüsü",
+   "EkolojiBiyoçeşitlilik ve koruma",
+   "EkolojiBiyoçeşitlilik",
+   "Ekolojiİstilacı türler"
+  ],
+  "metin": "## Temel Farklar ve Prokaryotik Organizasyon\nBakteriler, hücresel yapılarında çekirdek ve zarla çevrili organel barındırmayan **prokaryot** organizmalar olarak tanımlanır. Bu temel yapı, bu canlıların ökaryotlardan evrimsel ve yapısal olarak ayrılmasını sağlar; çünkü ökaryotlarda bulunan zar kaplı çekirdek, mitokondri ve kloroplast gibi yapılar bakterilerde bulunmaz. [1]\n\nEvrimsel süreçte moleküler sistematik, prokaryotik yaşamın iki ayrı üst âlemden oluştuğunu göstermiştir; bunlar eskiden tek bir grupta incelenen ancak ortak bir atadan ayrı ayrı evrimleşen **Bacteria** ve Archaea gruplarıdır. Bu durum, bakterilerin diğer prokaryotlardan bile ayrı bir evrimsel soya sahip olduğunu ortaya koyar.\n\nBakteriyel genetik materyal, tipik olarak tek bir dairesel kromozomdan oluşur ve bu yapı sitoplazmada yer alan, nükleoit olarak adlandırılan düzensiz şekilli bir cismin içinde bulunur. Zarsız bu organizasyonda **nükleoit**, kromozomun yanı sıra onunla ilişkili proteinleri ve RNA'yı barındırır. [2]\n\n## Hücre Zarından Sitoplazmaya Temel Yapılar\nBakteri hücresi, hücrenin içindekileri içine alıp besinler, protein ve sitoplazmanın diğer gerekli bileşenlerini hücrenin içinde tutan, hücre zarı olarak adlandırılan bir lipit zarla çevrilidir. Bu zarın temel işlevi, seçici geçirgenlik mekanizmasıyla dış ortam ile hücre içi arasındaki moleküler trafiği denetlemek, böylece hayati bileşenlerin dışarı kaçmasını önlemektir. Zarf yapısındaki bazı özel proteinler ise hücre zarından içeri besin ithal eder veya atık maddeleri sitoplazmadan dışarı atar. Bu seçici taşıma süreci aksarsa, hücre gerekli besin maddelerini alamaz ve zehirli atıkları uzaklaştıramaz, bu durum hücresel metabolizmanın durmasına ve hücre ölümüne yol açar. [3] [4] [5]\n\nBakteriler prokaryot olduklarından dolayı sitoplazmalarında ender olarak zar kaplı organeller bulundururlar ve içlerinde büyük boylu yapılardan az sayıda olur; bu durum bir zamanlar bakterilerin sadece sitoplazmadan içeren basit torbalar olduğu düşüncesine yol açmıştır. Ancak günümüzde bu yapının karmaşık olduğu bilinmektedir; örneğin prokaryotik hücre iskeleti ve bazı proteinlerin bakteriyel sitoplazmanın belli konumlarında stabil olarak konuşlanması bu organizasyonu sağlar. Hücre içi organizasyonun bir diğer seviyesi mikrokompartımanlaşma ile sağlanır ve lipit membran yerine polihedral bir protein kabukla çevrili olan karboksizom gibi bölmeler, ökaryotlardaki zar kaplı organellere benzer şekilde bakteri metabolizmasının bölümlerinin hücre içinde konuşlanmasını ve birbirlerinden ayrı tutulmasını sağlar. Eğer bu düzenli kompartımanlaşma ve iskelet sistemi bozulursa, hücresel tepkimeler birbirine karışır ve metabolik verimlilik tamamen ortadan kalkar. [6] [7] [8]\n\nÇoğu önemli biyokimyasal tepkime, örneğin enerji üretimi, membran aşırı bir konsantrasyon gradyanı ile, bir bataryadakine benzer şekilde, potansiyel fark oluşması sonucu meydana gelir. Bakterilerde genelde dahilî zarlı yapıların olmaması nedeniyle, elektron taşıma zinciri gibi bu tür tepkimeler, hücre zarının iki yanı arasında, yani sitoplazma ile periplazmik aralık veya hücre dışı arasında oluşur. Bu zar potansiyeli ve iyon dağılımı sayesinde kamçının hareketi için gereken enerji, hücre zarının iki yanı arasındaki bir elektrokimyasal gradyan boyunca iyonların taşınması sonucu elde edilir. Bu zar potansiyeli veya konsantrasyon gradyanı herhangi bir nedenle ortadan kalkarsa, enerji üretimi ve kamçı hareketi gibi iyon gradyanına bağımlı tüm süreçler derhal durur. [9] [10] [11]\n\n## Hücre Duvarı Mimarisi ve Peptidoglikan\nHücre zarının dışında yer alan **hücre duvarı**, bakteriyel yapının mekanik bütünlüğünü koruyan temel bir kalkan görevi görür. Bu sert tabaka, bitki hücre duvarlarında bulunan selülozdan veya mantar hücre duvarlarında bulunan kitinden kimyasal olarak tamamen farklıdır; aynı zamanda peptidoglikan içermeyen arke duvarlarından da ayrılır. Çoğu bakterinin dış ortamda varlığını sürdürebilmesi için bu duvar hayati derecede gereklidir. [12]\n\n\nHücrenin içinde çözünmüş moleküllerin oluşturduğu yüksek konsantrasyon, suyun osmoz yoluyla sürekli olarak hücre içine girmesine neden olur ve bu durum devasa bir iç basınç yaratır. Hücre duvarı, sağladığı yüksek gerilme direnci sayesinde bu tazyike karşı koyarak **ozmotik lizis** olayını, yani hücrenin aşırı su alarak patlamasını engeller. Eğer peptidoglikan sentezi herhangi bir nedenle sekteye uğrarsa, örneğin bir antibiyotik olan **penisilin** bu mekanizmayı engellerse, hücre duvarı iç basıncı tutamaz ve bakteriler kaçınılmaz olarak ölür. [13]\n\n\nBu koruyucu duvarın ana bileşeni olan **peptidoglikan** (eski literatürde mürein olarak adlandırılır), şeker-peptit kafes yapısına sahip devasa bir makromoleküler ağdır. Bu yapı, birbirine kovalent bağlarla tutturulmuş polisakkarit zincirleri ve bunları yatay düzlemde bağlayan kısa peptit zincirlerinden meydana gelir. Söz konusu peptit zincirleri, hücredeki standart protein ve peptit sentezi süreçlerinden farklı olarak, doğal proteinlerde nadir bulunan **D-amino asitler** içerir; bu stereo-kimyasal özellik, yapısal kararlılığı artırır ve konak enzimlerinin duvarı sindirmesini zorlaştırır. [14]\n\n## Gram Boyama Yöntemi ve Duvar Tipleri\nBakterileri hücre duvarlarının yapısal özelliklerine göre ayırt etmek ve sınıflandırmak için **Gram boyama** yöntemi kullanılır; bu test 1884 yılında Hans Christian Gram tarafından geliştirilmiştir. Bu prosedür, bakteriyel hücrelerin yapısındaki farklılıkları görünür kılmak için sırasıyla dört temel adımdan oluşur ve her adımda moleküler düzeyde belirli tepkimeler gerçekleşir. İlk adımda, ısı ile fikse edilmiş bakteriyel hücrelere birincil boya olan **kristal viyole** (koyu mavi renkli bazik boya) uygulanır ve bu boya her iki duvar tipinin de yüzeyini maviye boyar. [15]\n\nİkinci aşamada ortama **iyot** (veya Lugol solüsyonu) eklenir; bu koyu kahverengi bileşik, birincil boyanın rengini değiştirmez ancak negatif yüklü hücre yüzeyi ile kristal viyole arasındaki etkileşimi güçlendirerek bağlanmayı artırır ve kristal viyole-iyot kompleksinin oluşmasını sağlar. Üçüncü aşama olan dekolorizasyon (renk giderme) sürecinde ortama dekolorizan verilir; bu ajan lipitleri çözerek dış zarı ortadan kaldırır ve gözenekli yapıdan rahatça geçerek boya kompleksini dışarı atar. Son aşamada ise **karşıt boyama** uygulanarak birincil boyadan farklı bir renk sağlanır; bu işlem renkleri atılmış olan hücreleri kolayca boyarken, mavi rengini koruyan hücreler üzerinde çok az etki yaratır veya hiç etki yaratmaz. [16]\n\nBakteriler bu boyama tepkimelerine ve temel mimarilerine göre iki farklı duvar tipine ayrılır; bunların ilki olan **Gram-pozitif** bakteriler, plazma zarının hemen dışında yer alan ve kuru hücre ağırlığının yaklaşık yüzde doksanını oluşturan, yirmi ila seksen nanometre kalınlığında çok sayıda peptidoglikan tabakasına sahiptir. Bu kalın peptidoglikan tabakası, dekolorizan uygulandığı sırada dehidrasyon ajanı etkisiyle büzüşerek gözenekleri daraltır; böylece içeride sıkışan kristal viyole-iyot kompleksinin dışarı çıkışı engellenir ve hücreler mor renkte kalır. [17]\n\nBuna karşın **Gram-negatif** bakteriler, plazma zarnı çevreleyen yalnızca yedi ila sekiz nanometre kalınlığında ince bir peptidoglikan tabakasına sahiptir; bu az miktardaki peptidoglikan, hücreyi kimyasal saldırılardan koruyan ve lipopolisakkaritler ile lipoproteinler içeren ikinci bir zar olan **dış zar** ile kuşatılmıştır. Dekolorizasyon aşamasında dekolorizan dış zardaki lipitleri çözüp zarı ortadan kaldırdığı ve ince peptidoglikan tabakasından kolayca geçtiği için kristal viyole-iyot kompleksi dışarı yıkanır ve hücreler renksiz hâle gelir; ardından uygulanan karşıt boya bu hücreleri pembe renge boyar. [18]\n\n## Hücre Zarfı Yapı Taşları ve Dış Zar\nGram-pozitiv hücre duvarının yapısında yer alan teikoik asitler, hücre zarından dışarıya doğru uzanarak kalın peptidoglikan tabakasına kovalent olarak bağlanır; bu moleküller, duvarın mekanik bütünlüğünü korumada ve hücre bölünmesinde rol oynayan yapısal birer ankraj görevi üstlenir. Dış zar, **lipopolisakkarit** adı verilen, iç kısımdaki lipit A ile dış kısımdaki O-antijen polisakkarit zincirlerinden oluşan karmaşık makromolekülleri yoğun bir şekilde içerir; bu yapı, Gram-negatif bakterilerin dış yüzeyine negatif bir yük kazandırarak hücreyi çeşitli kimyasal maddelerden korur. Dış zarın varlığı, **Gram-negatif** bakterilerde hidrofobik moleküllerin ve büyük bileşiklerin hücreye girişini kısıtlayan seçici bir **geçirgenlik** bariyeri oluşturur; bu durum, porin adı verilen transmembran protein kanalları aracılığıyla yalnızca küçük hidrofilik moleküllerin geçişine izin verilmesiyle sağlanır ve bu mekanizma aksarsa hücre toksik maddelere karşı savunmasız kalır. [19] [20] [21]\n\n## Yüzey Uzantıları ve Ekstrem Yapılar\nBazı bakteri türleri, hücre duvarının hemen dışında yer alan ve **kapsül** adı verilen, çok düzenli yapıdaki hücre dışı polimerik tabakalarla çevrilidir; bu tabaka, organizmanın yüzeylere tutunmasını sağlamasının yanı sıra kurumaya ve makrofaj gibi **fagositik** hücreler tarafından yutulmaya karşı koruma işlevi görür. Bu savunma mekanizması aksarsa patojen bakteriler konak bağışıklık sisteminin hücreleri tarafından kolayca yok edilir ve enfeksiyon oluşturma yetenekleri azalır. Kapsülün varlığı, patojenik bakterilerin immün yanıtlarımıza karşı daha dirençli hale gelmesini tetikler ve bu durum hastalık yapma potansiyelini doğrudan artırır. [22]\n\n\nBakterilerin hareket etmesini sağlayan en iyi çalışılmış yapı, çapı yaklaşık 20 nanometre ve uzunluğu 20 mikrometreyi bulabilen sert protein iplikçiklerinden oluşan **flagella** (tekili **flagellum**) bileşenleridir. Bu yapının tabanında yer alan motor, hücre zarı boyunca iyonların taşınmasıyla oluşan elektrokimyasal gradyan enerjisini kullanır ve bu süreç aksarsa bakteri yönlü hareket yeteneğini kaybeder. Motorun ürettiği güç, flagellin proteininden oluşan iplikçiğin bir pervane gibi dönmesini tetikler; böylece bakteri sıvı ortamda yüzme veya yuvarlanma hareketlerini gerçekleştirebilir. [23]\n\n\nHücre yüzeyine dağılmış ince protein iplikçikleri olan fimbrialar ve bunlardan biraz daha büyük hücresel uzantılar olan **pili** (tekili **pilus**), bakterilerin sert yüzeylere veya başka hücrelere bağlanmasında kritik rol oynar. Tip IV pilus adı verilen yapı, dışarı doğru uzanarak bir substrata bağlanır ve ardından geri çekilerek hücreyi ileri doğru çeken bir hareket mekanizması olan kayma veya sürünme benzeri hareketi sağlar. Pili aynı zamanda konjügasyon adı verilen bir süreç aracılığıyla bakteri hücreleri arasında genetik materyal aktarılmasını da mümkün kılar. [24]\n\n\nKromozomal DNA'nın dışında yer alan ve ek genetik bilgi taşıyan dairesel DNA molekülleri olan **plazmitler**, birçok bakteri türünün sitoplazmasında serbestçe bulunur. Bu ek genetik unsurlar, hücreye normal koşullarda hayati olmayan ancak antibiyotik direnci gibi çevresel baskı altında hayatta kalmayı sağlayan avantajlar kodlayan genler aktarır; bu durum moleküler biyoloji çalışmalarında ve biyoteknolojik uygulamalarda gen aktarım aracı olarak kullanılmalarını tetikler. Plazmitlerin varlığı aksarsa, bakteri popülasyonları hızla değişen antibiyotik gibi toksik baskılara karşı direnç kazanma yeteneğini yitirir. [25]\n\n## Temel Bakteriyel Örnekler\nE. coli, moleküler biyoloji çalışmalarında en kapsamlı şekilde incelenen model organizma olup insan bağırsağında kommensal olarak yaşayan ancak bazı suşları idrar yolu enfeksiyonu veya ölümcül patojenite sergileyebilen çubuk şekilli bir bakteridir. Siyanobakteri ise fotosentez yaparak hücresel karbonu karbondioksit fiksasyonu ile elde eden ve sularda kitlesel büyüme potansiyeli taşıyan ototrofik bir fototrofik bakteri grubudur.\n\n## Genomik Organizasyon ve Çeşitlilik\nBakteriyel genetik materyal, ökaryotik sistemlerden kökten ayrılan mimari ve organizasyon özelliklerine sahiptir. Bu organizasyonun merkezinde, zarla çevrili çekirdek yapısının yokluğunda kromozomun konumlandığı **nükleoit** bölgesi yer alır; bu yapı, DNA, ilişkili proteinler ve RNA'dan oluşan düzensiz şekilli bir cisimdir. Çoğu bakteride genetik materyal tek bir dairesel kromozomdan meydana gelir ve hücreler hemen her zaman **haploit** bir gene sahiptir; bu durum, her proteini kodlayan genden yalnızca tek bir kopya taşındığı anlamına gelir. Bu organizasyon sonucunda, ökaryotların aksine inaktive edici bir mutasyon meydana geldiğinde bakterinin ilgili proteini üretmesi tamamen imkânsız hale gelir çünkü yedek kopya bulunmaz. [26]\n\nBakteriyel kromozomlar, proteinleri kodlayan genlerin kesintisiz tek bir DNA uzantısı halinde bulunduğu yüksek bir **gen yoğunluğu** sergiler; ökaryotlarda yaygın olan intronlar bakterilerde son derece nadirdir. Genom boyutları genellikle birkaç yüzden birkaç bine kadar gen kodlayacak aralıktadır. Örnek olarak, en kapsamlı şekilde incelenen model organizma olan *E. coli*'nin 4000 geninin bulunduğu, ancak bu genlerin dörtte birinin zayıf düzeyde çalışıldığı veya henüz karakterize edilmediği bilinmektedir. [27]\n\nEvrimsel süreçte genomik sadeleşmeye gitmiş olan **minimal genomalı türler**, 600'den az gen içeren ve bu genlerin büyük kısmının hayatsal öneme sahip olup başka birçok türde korunmasından ötürü işlevsel olarak karakterize edildiği organizmalardır. Bu duruma örnek olarak en küçük bakteriler arasında yer alan *Mycoplasma* cinsinin üyeleri gösterilebilir; bu organizmalar hücre duvarına sahip olmadıkları ve kırılgan yapıda bulundukları için genellikle başka bir hücre içinde yaşayarak azaltılmış genom boyutuna sahip olabilmektedirler. Aksine, bu genetik azlık ve hücre duvarı yokluğu, onların laboratuvarda hücre kültürlerinde kontaminasyon kaynağı olmalarına zemin hazırlar. [28]\n\nKlonsal üreyen ve eşeysiz çoğalan bakteriler, ebeveyn genomunun özdeş kopyasını miras almalarına rağmen **fenotipik heterojenlik mekanizmaları** sayesinde genetik çeşitlilik ve adaptasyon sağlarlar. Bu çeşitliliğin arkasındaki ana motorlardan biri, DNA diziliminde meydana gelen mutasyonlar ve genetik rekombinasyondur; mutasyonlar replikasyon hatalarından veya mutajen maruziyetinden kaynaklanırken, stres odaklı mutasyonlar büyüme sınırlayıcı süreçlerde mutasyon oranını artırır. Ayrıca hücreler, eksogenöz DNA'nın alınması (**transformasyon**), virüsler aracılığıyla genetik materyal aktarımı (**transdüksiyon**) ve doğrudan hücre temasıyla gen transferi (**konjugasyon**) gibi yatay gen transferi yollarıyla da genetik çeşitlilik kazanır. [29]\n\n## Evrimsel Köken ve Endosimbiyoz\nModern bakterilerin ataları, dünyada gelişen ilk yaşam biçimleri olarak yaklaşık 4 milyar yıl önce ortaya çıkmış tek hücreli mikroorganizmalardı. Yaklaşık 3 milyar yıl boyunca yeryüzündeki tüm canlılar mikroskobik düzeyde kalmış, bakteri ve arkeler yaşamın başlıca biçimlerini oluşturmuştur. Bakteri fosilleri arasında stromatolitler mevcut olsa da, bu yapıların kendine has belirgin morfolojilerinin bulunmaması bakteri evriminin anlaşılmasını ve belli bakteri türlerinin kökeninin tarihlendirilmesini engeller. Bu eksiklik, evrimsel ilişkilerin çözülmesinde gen dizilerinin kullanılmasına yol açmış; bu genetik çalışmalar bakterilerin arke ve ökaryot soyundan ayrılarak bağımsız bir evrimsel dal oluşturduğunu kanıtlamıştır. [30]\n\n\nBakteri ve arkelerin ortak atası, moleküler filogenetik analizlere göre muhtemelen yaklaşık 2,5 ila 3,2 milyar yıl önce yaşamış bir **hipertermofil** idi; bu organizma, yüksek sıcaklıklara adapte olmuş metabolik özellikler barındırıyordu. Bu erken evrimsel süreçte, prokaryotik organizasyonun iki ayrı soya ayrılması sonucunda Bacteria ve Archaea üst âlemleri şekillenmiştir. Evrim tarihindeki bu büyük ayrışmaların yanı sıra, bakteriler ökaryotların kökeninde de kritik bir rol oynamışlardır. Evrimdeki ikinci büyük ayrışma olarak kabul edilen bu süreçte, eski bakteriler proto-ökaryotik hücrelerin atalarıyla **endosimbiyotik** bir ilişki kurmuşlardır. [31]\n\n\nBu endosimbiyoz sürecinin ilk adımında, proto-ökaryotik hücreler alfa-proteobakteriyel hücreleri içlerine almış ve bu ortak yaşam evrilerek hücre solunumunu sağlayan mitokondrileri ya da anaerobik enerji üreten hidrojenozomları oluşturmuştur. Bu hayati organeller, günümüz ökaryotlarının tümünde varlığını sürdürmekte olup, \"mitokondrisiz\" olarak bilinen protozoalarda bile son derece küçülmüş kalıntılar halinde hâlâ mevcuttur. Daha sonraki bir jeolojik dönemde, farklı bir içe alma olayı gerçekleşmiş ve mitokondriye sahip bazı ökaryotlar bu kez siyanobakteri-benzeri canlıları içlerine alarak bitki ve yosunlardaki kloroplastları meydana getirmiştir. [32]\n\n## Patojenite ve Epidemi Dinamikleri\nPatojen bakterilerin konak doku hasarı, tek bir nedene bağlı olmayıp, bakterinin konak savunmasını bastırma yeteneği ile konağın bu duruma verdiği aşırı ve uyumsuz immün tepkilerin ortak sonucudur. Bacillus anthracis, Yersinia pestis ve Francisella tularensis gibi yüksek tehdit oluşturan patojenler; verimli bir şekilde konak hücrelerine girmeyi, bağışıklık sisteminin ilk savunma hatlarını geciktirmeyi ve hızla çoğalmayı koordine eden mekanizmalar geliştirmişlerdir. Bu süreçte bakteriler toksin salgılayarak, hücre içi hayatta kalma stratejileri izleyerek ve immün baskılama uygulayarak doku hasarını hızlandırır ve klinik müdahale penceresini daraltır. [33]\n\n\nBakteriyel enfeksiyonlarda şiddetli hastalık tablosu her zaman sadece bakteri yükünün artışından kaynaklanmaz; örneğin pnömonik veba vakalarında akciğer dokusundaki hasar, hem aşırı çoğul üremeden hem de bağışıklık sisteminin oluşturduğu maladaptif (uyumsuz) inflamatuar yanıttan ötürü nekrotizan pnömoniye ve ani klinik kötüleşmeye yol açar. Bu tür durumlarda hastalar spesifik olmayan hafif belirtilerden hızla solunum yetmezliğine geçiş yapabilirler. Ayrıca bazı yüksek tehditli bakteriyel sendromlar, bakteriyel sayıdan bağımsız olarak konağa zarar veren ve antimikrobiyal tedavi başlandıktan sonra bile klinik etkisini sürdüren güçlü toksinlerin hakimiyetindedir. [34]\n\n\nEpistemolojik ve tarihsel açıdan incelendiğinde, epidemi belirli bir popülasyonda aynı anda olağandışı yüksek sayıda bireyi etkileyen hastalıkları tanımlarken; pandemi dünya çapında yayılan küresel epidemileri ifade eder, endemik hastalıklar ise bir popülasyonda düşük oranda sürekli var olan durumlardır. Tarih boyunca bu dinamikler insan toplumlarını derinden sarsmış; M.Ö. 430 yılında Atina'daki Peloponez Savaşı sırasında binlerce askerin ölümüne yol açan Atina Vebası gibi olaylar, kalabalık yaşam koşullarının yayılmayı nasıl tetiklediğini göstermiştir. Günümüz bilimsel incelemeleri, bu antik salgının kaynağında tifo ateşine neden olan bir patojenin bulunduğunu ortaya koymuş olup, bu tür tarihi salgınlar kalabalık alanların hastalık yayılımındaki belirleyici rolünü kanıtlamaktadır. [35]\n\n\nTarihsel pandemilerin en yıkıcı örneklerinden biri, bubonic plague (**bubon vebası**) olarak bilinen ve etkeni **Yersinia pestis** olan, 1346 ile 1361 yılları arasında Avrupa nüfusunun üçte birine yakınını yok eden Kara Veba'dır. Bu bakteri doğada kemirgenler üzerinde yaşayan pireler aracılığıyla taşınır ve köken aldığı bölgelerden ticaret yolları üzerinden Akdeniz ile Avrupa'ya yayılmıştır; doku nekrozu (**nekroz**, hücre ve doku ölüm süreçleri) nedeniyle kararmalara yol açtığı için bu adı almıştır. Vebanın lenf bezlerinde ağrılı şişmeler (**bubo**) oluşturan bubonik formunun yanı sıra, enfekte bireylerin öksürük ve hapşırmalarıyla yayılan pnömonik veba (**pnömonik veba**, solunum yoluyla insandan insana doğrudan bulaşan ölümcül veba formu) formu da mevcuttur. Pnömonik form insandan insana doğrudan hızla bulaşarak bir hafta içinde ölüme sebep olabilir ve Kara Veba'nın Avrupa'da patlayıcı bir hızla yayılmasından doğrudan sorumlu tutulmuştur. [36]\n\n## Antimikrobiyal Direnç ve One Health\nAntikorlar ya da kimyasal maddeler yoluyla mikroorganizmaların büyümesini engellemek veya ortadan kaldırmak amacıyla kullanılan **antibiyotik** ajanlar, modern tıp uygulamalarının temelini oluşturur. Bu bileşikler bakteriyel enfeksiyonların profilaksisinde ve tedavisinde hayati rol oynamakla birlikte, mikroorganizmaların yapısal değişimler geçirerek bu maddelerden etkilenmez hale gelmesi **antimikrobiyal direnç (AMR)** olgusunu doğurur.\n\n\nAMR doğal olarak ortaya çıkabilen bir süreç olsa da, insan ve veterinerlik bağlamlarında antimikrobiyallerin aşırı, eksik veya yanlış kullanımı bu gelişimi büyük ölçüde hızlandırmıştır. Tedavi süreçlerinde etken maddeler bakteriyel hedef moleküllere bağlandığında, hassas suşlar elimine olur; ancak rastgele mutasyonlar veya gen aktarımıyla direnç kazanmış bireyler hayatta kalarak çoğalma avantajı elde eder. Bu durum, zamanla popülasyon içindeki dirençli bireylerin oranını artırarak geleneksel tedavilerin başarısız olmasına ve küresel çapta milyonlarca ölümle sonuçlanan ciddi sağlık tehditlerine yol açar. [37]\n\n\nAntimikrobiyal ajanların yalnızca beşeri tıpta değil, aynı zamanda tarımda ürün verimini artırmak, hayvancılıkta enfeksiyonları tedavi etmek ve hayvan yemlerinde düşük konsantrasyonlarda büyüme destekleyicisi olarak yaygın kullanımı direnç baskısını tırmandırmıştır. Bu geniş kullanım alanı, hayvansal gıdalar ve su ürünleri yetiştiriciliği aracılığıyla dirençli bakterilerin ve direnç genlerinin gıda zincirine katılmasına, dolayısıyla insan popülasyonlarına doğrudan transfer olmasına zemin hazırlar.\n\n\nBu küresel krizle başa çıkabilmek için insan, hayvan ve çevresel sağlık alanlarının bir arada değerlendirilmesini zorunlu kılan **One Health (Tek Sağlık)** çerçevesi benimsenmiştir. Bu entegre yaklaşım; tarım, veterinerlik, gıda güvenliği ve beşeri tıp sektörlerinin ortak bir strateji izlemesini, böylece antimikrobiyal direncin ekosistemler arasındaki yayılım yollarının kesilmesini ve düzenleyici denetimlerin küresel düzeyde uyumlaştırılmasını hedefler.",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "ökaryotlardan farklı olarak bakteri hücreleri hücre çekirdeği ve membran kaplı organel içermez."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bakterilerin genetik malzemeleri tipik olarak tek bir dairesel kromozomdan oluşur. Bakterilerde zar kaplı bir çekirdek yoktur ve kromozom tipik olarak sitoplazmada yer alan, nükleoit olarak adlandırılan düzensiz şekilli …"
+   },
+   {
+    "n": 3,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bakteri hücresi hücre zarı olarak adlandırılan bir lipit zarla çevrilidir."
+   },
+   {
+    "n": 4,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Yorumlandı",
+    "alinti": "Bu zar, hücrenin içindekiler içine alıp besinler, protein ve sitoplazmanın diğer gerekli bileşenlerini hücrenin içinde tutar."
+   },
+   {
+    "n": 5,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Başka proteinler hücre zarından içeri besin ithal eder veya atık maddeleri sitoplazmadan dışarı atar."
+   },
+   {
+    "n": 6,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bakteriler prokaryot olduklarından dolayı sitoplazmalarında ender olarak zar kaplı organeller bulundururlar, içlerinde büyük boylu yapılardan az sayıda olur."
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bir zamanlar bakterilerin sadece sitoplazmadan içeren basit torbalar olduğu düşünülürdü ama artık karmaşık bir yapıları olduğu bilinmektedir, örneğin prokaryotik hücre iskeleti, ve bazı proteinlerin bakteriyel sitoplazma…"
+   },
+   {
+    "n": 8,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Hücre içi organizasyonun bir diğer seviyesi mikrokompartımanlaşma ile sağlanır."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Çoğu önemli biyokimyasal tepkime, örneğin enerji üretimi, membran aşırı bir konsantrasyon gradyanı ile, bir bataryadakine benzer şekilde, potansiyel fark oluşması sonucu meydana gelir."
+   },
+   {
+    "n": 10,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bakterilerde genelde dahilî zarlı yapıların olmaması nedeniyle, elektron taşıma zinciri gibi bu tür tepkimeler, hücre zarının iki yanı arasında, yani sitoplazma ile periplazmik aralık veya hücre dışı arasında oluşur."
+   },
+   {
+    "n": 11,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Kamçının hareketi için gereken enerji, hücre zarının iki yanı arasındaki bir elektrokimyasal gradyan boyunca iyonların taşınması sonucu elde edilir."
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Hücre zarının dışında bakteriyel hücre duvarı bulunur."
+   },
+   {
+    "n": 13,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Hücre duvarı çoğu bakterinin varlığını sürdürmesi için gereklidir, bu yüzden bir antibiyotik olan penisilin tarafından peptidoglikan sentezinin engellemesi bakterilerin ölümüne neden olur."
+   },
+   {
+    "n": 14,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bakteriyel hücre duvarları peptidoglikan (eski metinlerde mürein olarak adlandırılırdı)'dan oluşur."
+   },
+   {
+    "n": 15,
+    "ad": "Vikikitap (İngilizce): Bacteria",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Three_Domains_of_Life/Bacteria",
+    "tur": "Kullanıldı",
+    "alinti": "The first step is to carry out the primary stain using crystal violet (deep blue) after the bacterial cell is heat fixed."
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Bacteria",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Three_Domains_of_Life/Bacteria",
+    "tur": "Kullanıldı",
+    "alinti": "Although Gram's iodine is of dark brown color, it does not change the color of the primary stain."
+   },
+   {
+    "n": 17,
+    "ad": "Vikikitap (İngilizce): Bacteria",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Three_Domains_of_Life/Bacteria",
+    "tur": "Kullanıldı",
+    "alinti": "The thick peptidoglycan layer of the Gram-positive bacteria slows down the entry of decolorizer."
+   },
+   {
+    "n": 18,
+    "ad": "Vikikitap (İngilizce): Bacteria",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Three_Domains_of_Life/Bacteria",
+    "tur": "Kullanıldı",
+    "alinti": "After the outer membrane is gone, it can easily pass through the thin, porous layer of peptidoglycan as well as the cell membrane."
+   },
+   {
+    "n": 19,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Gram-pozitif hücreler, pek çok peptidoglikan ve teikoik asit tabakasından oluşan kalın bir hücre duvarına sahiptir."
+   },
+   {
+    "n": 20,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Buna karşın, Gram-negatif bakteriler birkaç peptidoglikan tabakası bulunur, bunun etrafını ikinci bir hücre zarı sarar, bu zarda lipopolisakkaritler ve lipoproteinler bulunur."
+   },
+   {
+    "n": 21,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Yorumlandı",
+    "alinti": "Başka proteinler hücre zarından içeri besin ithal eder veya atık maddeleri sitoplazmadan dışarı atar."
+   },
+   {
+    "n": 22,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bu yapılar, bakterileri makrofaj gibi ökaryotik hücreler tarafından yutulmaya karşı korur."
+   },
+   {
+    "n": 23,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Kamçılar (flagellum, çoğul hali flagella), sert protein yapılardır, çapları yaklaşık 20 nanometre olup uzunlukları 20 mikrometreyi bulabilir, hareket etmeye yararlar."
+   },
+   {
+    "n": 24,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Piluslar fimbrialardan biraz daha büyük hücresel uzantılardır, konjügasyon denen bir süreç ile bakteri hücreleri arasında genetik malzeme aktarılmasını sağlarlar (aşağıda bakteri genetiği ile ilgili bölüme bakınız)."
+   },
+   {
+    "n": 25,
+    "ad": "Vikikitap (İngilizce): Bacteria",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Three_Domains_of_Life/Bacteria",
+    "tur": "Kullanıldı",
+    "alinti": "Bacteria are also important in the fields of biotechnology and gene therapy due to their possession of circular DNA called plasmids, which contain the genes that encode antibiotic resistance."
+   },
+   {
+    "n": 26,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bakterilerde zar kaplı bir çekirdek yoktur ve kromozom tipik olarak sitoplazmada yer alan, nükleoit olarak adlandırılan düzensiz şekilli bir cismin içinde yer alır."
+   },
+   {
+    "n": 27,
+    "ad": "Wikipedia: Bacteria",
+    "u": "https://en.wikipedia.org/wiki/Bacteria",
+    "tur": "Kullanıldı",
+    "alinti": "While E. coli is probably the best-studied bacterium, a quarter of its 4000 genes are poorly studied or remain uncharacterized."
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Bacteria",
+    "u": "https://en.wikipedia.org/wiki/Bacteria",
+    "tur": "Kullanıldı",
+    "alinti": "Some bacteria with minimal genomes (< 600 genes, e.g. Mycoplasma) usually have a large fraction of their genes functionally characterized, given that most of them are essential and conserved in many other species."
+   },
+   {
+    "n": 29,
+    "ad": "Wikipedia: Bacteria",
+    "u": "https://en.wikipedia.org/wiki/Bacteria",
+    "tur": "Kullanıldı",
+    "alinti": "Some bacteria transfer genetic material between cells."
+   },
+   {
+    "n": 30,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bakteri fosilleri, örneğin stromatolitler, mevcut olmakla beraber, bunların kendine has morfolojilerinin olmaması, bunlar kullanılarak bakteri evriminin anlaşılmasına veya belli bakteri türlerinin kökeninin belirlenmesin…"
+   },
+   {
+    "n": 31,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bakteri ve arkelerin en yakın zamanlı ortak atası muhtemelen yaklaşık 2,5-3,2 milyar yıl önce yaşamış bir hipertermofil'di."
+   },
+   {
+    "n": 32,
+    "ad": "Vikipedi (Türkçe): Bakteri",
+    "u": "https://tr.wikipedia.org/wiki/Bakteri",
+    "tur": "Kullanıldı",
+    "alinti": "Bu süreçte, proto-ökaryotik hücreler, alfa-proteobakteriyel hücreleri içlerine alıp mitokondri veya hidrojenozomları oluşturdular."
+   },
+   {
+    "n": 33,
+    "ad": "Infectious bacteria as biological warfare agents: mechanisms, epidemiological threats, and defense strategies.",
+    "u": "https://europepmc.org/article/PMC/PMC13223098",
+    "tur": "Yorumlandı",
+    "alinti": "Across Bacillus anthracis, Yersinia pestis, and Francisella tularensis, virulence is typically not driven by a single determinant but by coordinated mechanisms that delay recognition, blunt clearance, and accelerate tiss…"
+   },
+   {
+    "n": 34,
+    "ad": "Infectious bacteria as biological warfare agents: mechanisms, epidemiological threats, and defense strategies.",
+    "u": "https://europepmc.org/article/PMC/PMC13223098",
+    "tur": "Yorumlandı",
+    "alinti": "In pneumonic plague, lung injury can reflect both overwhelming replication and a maladaptive inflammatory response that culminates in necrotizing pneumonia and abrupt clinical deterioration"
+   },
+   {
+    "n": 35,
+    "ad": "OpenStax Biology 2e: Bacterial Diseases in Humans (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Epidemiologists study how diseases are transmitted and how they affect a population."
+   },
+   {
+    "n": 36,
+    "ad": "OpenStax Biology 2e: Bacterial Diseases in Humans (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Bubonic plague is caused by the bacterium Yersinia pestis."
+   },
+   {
+    "n": 37,
+    "ad": "Silent Contaminants: Antibiotic-Resistant Bacteria in Food Systems.",
+    "u": "https://europepmc.org/article/PMC/PMC13730813",
+    "tur": "Kullanıldı",
+    "alinti": "Although AMR arises naturally, its development has been significantly accelerated by the inappropriate use of antimicrobials, including overuse, underuse, and misuse, in both human and veterinary contexts."
+   }
+  ],
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/Bakteri",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Three_Domains_of_Life/Bacteria",
+   "https://en.wikipedia.org/wiki/Bacteria",
+   "https://europepmc.org/article/PMC/PMC13223098",
+   "https://openstax.org/details/books/biology-2e",
+   "https://europepmc.org/article/PMC/PMC13730813"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
