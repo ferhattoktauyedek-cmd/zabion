@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 01.01.2027 16:24:49 · güncellendi: index.html · 31.12.2026: core/muze.html’de Bağlantılı konular büyük sol kutudan sağ altta küçük, kapalı başlayan pencereye taşındı (kullanıcı isteği).
 - 01.01.2027 15:20:21 · güncellendi: planlayici/panel.html · Birleştirmeli eşitleme, süre önerisi, sade simgeler.
 - 01.01.2027 00:22:47 · güncellendi: planlayici/panel.html · Birleştirmeli eşitleme, süre önerisi, sade simgeler.
 - 01.01.2027 00:22:39 · güncellendi: planlayici/motor.js · Öğün aralığı korunur, ileri güne erteleme ve hazırlık sırasında kararlılık.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 31.12.2026 14:09:08 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
 - 31.12.2026 13:53:33 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller 200’lük toplu kaydediliyor (denenmedi).
 - 31.12.2026 13:53:21 · güncellendi: core/muze.html · Görsel klasörü artık 1000 dosya sınırı olmadan okunuyor (denenmedi).
-- 31.12.2026 13:37:55 · güncellendi: core/core.html · GitHub’da site kapalıyken de görsel toplayan robot eklendi (Başlat ve Durdur düğmeli; denenmedi).
