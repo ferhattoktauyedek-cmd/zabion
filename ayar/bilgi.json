@@ -19169,5 +19169,179 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "n13": {
+  "baslik": "Ekzokrin bezler",
+  "baglanti": [
+   "g1",
+   "do",
+   "n0",
+   "n1",
+   "n12",
+   "n15",
+   "n16",
+   "n17",
+   "n18",
+   "n19",
+   "n20",
+   "or",
+   "orh",
+   "orhKaraciğer",
+   "orhPankreas",
+   "orhTükürük bezleri",
+   "orhMeme bezi",
+   "si",
+   "siSindirim sistemi",
+   "siSindirim sistemiKaraciğer",
+   "siSindirim sistemiPankreas",
+   "siSindirim sistemiTükürük bezleri",
+   "siÜreme sistemiMeme bezi",
+   "MekanizmaEkzositoz"
+  ],
+  "metin": "## Ekzokrin bezlerin temel mimarisi ve embriyolojik kökeni\nEkzokrin bezler, salgılarını özel bir kanal aracılığıyla ya da doğrudan vücut yüzeyine veya epitel yüzeyine veren yapılardır; bu yönüyle salgılarını doğrudan kana veren endokrin bezlerden ayrılırlar. Bu bezlerin yapısal organizasyonunun çözülmesi, vücudun homeostazi, sindirim, termoregülasyon ve mukozal koruma gibi hayati işlevlerini nasıl yerine getirdiğini anlamak açısından temel bir adımdır. Karaciğer ve pankreas gibi karmaşık organlar hem ekzokrin hem de endokrin özellik gösterir; bu organlar salgılarını bir dizi kanal sistemi aracılığıyla gastrointestinal sisteme ilettikleri için ekzokrin sınıfına girerler. [1]\n\n\nMorfolojik ve işlevsel olarak ekzokrin bezler, **stroma** ve **parankima** adı verilen iki temel kısımdan oluşur. Stromayı oluşturan bağ dokusu, beze mekanik destek sağlar, kan damarlarını ve sinir liflerini taşır; parankima ise salgı yapma ve iletme görevini üstlenen epitel doku bileşenidir. Embriyonik gelişim sürecinde bu bezler, örtü epitelinden köken alıp derinleşerek gelişir ve çevre dokularla olan ilişkilerini kanal sistemleri aracılığıyla sürdürürler. [2]\n\n\nBezlerin makroskopik ve mikroskopik mimarisi incelendiğinde, temel birimlerin iki ana kısımdan meydana geldiği görülür: salgı yapımından sorumlu glandüler porsiyon (salgı birimi) ve salgıyı hedef yüzeye taşıyan kanal sistemi. Bu kanal sistemi dallanmamış ise basit bez, dallanmış bir yapı gösteriyorsa **bileşik** bez adını alır. Salgı biriminin şekli ise tübüler, asinöz (alveolar) veya her ikisinin birleşimi olan tübüloasinar yapı gösterebilir. [3]\n\n\nSalgı birimi, hücrelerin dizilim şekline ve morfolojisine göre tübüler bezlerde tüp benzeri, alveolar bezlerde ise kese veya baloncuk biçiminde organize olur. Eğer bu glandüler birimler kendi içinde dallanma gösterirse, yapısal olarak dallanmış bez sınıfına dahil edilir. Bu mimari çeşitlilik, bezin salgı kapasitesini, üreteceği salgının miktarını ve akışkanlık derecesini doğrudan belirleyen temel fiziksel altyapıyı oluşturur. [4]\n\n## Hücre ve kanal organizasyonuna göre bez sınıflandırması\nBez epitelinin organizasyonu, epitel doku ile olan anatomik ilişkilerine bağlı olarak iki temel gruba ayrılır. Bu gruplardan ilki, salgı hücrelerinin epitel tabakasının içinde tek başına yer aldığı ve kendine ait bir kanalı bulunmadığı **endoepiteliyal** bezlerdir. Diğer grup ise, epitel dokudan dışarıya doğru gelişerek daha büyük bir yapı oluşturan ve salgılarını bir kanalla boşaltan **ekzoepiteliyal** bezlerdir. [5]\n\n\nBu bezler, yapılarındaki hücre sayısına göre de sınıflandırılmaktadır. Tek bir salgı hücresinden oluşan **tek hücreli** bezler, yüzey epitelinin arasına dağılmış halde bulunur ve doğrudan salgı üretir. Buna karşılık, birden fazla hücrenin bir araya gelerek organize bir yapı oluşturduğu **çok hücreli** bezler ise karmaşık doku mimarileri sergilerler. [6]\n\n\nHücrelerin oluşturduğu salgı birimlerinin geometrik şekilleri de sınıflandırmada temel kriterdir. Salgı birimi dar ve düz bir tüp formunda ise **tübüler** bez adını alır; buna karşılık birim küresel veya kese biçiminde bir baloncuk görünümündeyse alveolar, yani **asinöz** bez olarak adlandırılır. Bazı bezlerde ise bu iki mimari birleşerek **tübüloalveolar** yapıları meydana getirir. [7]\n\n\nSalgı birimlerinin kendi içindeki sayısal ve yapısal organizasyonu bezleri başka bir kategoriye ayırır. Eğer salgı birimleri dallanma göstermiyorsa **basit** bez olarak adlandırılır. Salgı birimi veya kanal sistemi kendi içinde dallanmalar gösteriyorsa, yapısal olarak **bileşik** bez sınıfına dahil edilir. [8]\n\n## Salgı kimyası ve hücresel tipler\nEkzokrin bezlerin salgı ürünlerinin kimyasal yapısı ve bu ürünleri sentezleyen hücresel elemanlar, bezlerin işlevsel çeşitliliğinin temelini oluşturur. Bez epitelinde yer alan **seröz hücre**, genellikle enzim niteliğinde olan proteinleri sentezlemek ve salgılamakla görevlidir. Bu hücrelerin ürettiği proteinler, hücre içi organellerde işlendikten sonra exocytosis yoluyla dışarı atılır ve yapısal olarak sulu, akışkan bir salgı karakteristiği ortaya çıkarır. [9]\n\n\nProtein sentez mekanizmasının yanı sıra, bezlerin bir diğer temel hücresel elemanı olan **müköz hücre** ise viskoz ve koruyucu bir yapıya sahip olan mukus salgısını üretir. Müsin adı verilen glikoproteinlerin sentezi ve salgılanması, epitelyal yüzeylerin kayganlaşmasını ve patojenlere karşı bariyer oluşturmasını sağlar. Bu hücre tipi, özellikle sindirim ve solunum sistemindeki yüzeylerin nemlendirilmesinde ve korunmasında kritik bir rol oynar. [10]\n\n\nBazı bezler ise tek bir hücre tipine bağlı kalmaksızın, hem protein hem de mukus salgılayan yapıları bünyesinde barındırır ve bu yapılar **serömüköz bez** olarak sınıflandırılır. Tükürük bezleri bu durumun en net örneğidir; örneğin parotis bezi ağırlıklı olarak seröz nitelikte çalışırken, sublingual bez temel olarak müköz karakterdedir, submandibular bez ise her iki salgı tipini de içeren karmaşık bir yapı sergiler. Bu hücresel çeşitlilik, salgılanan sıvının viskozitesini ve içeriğini vücudun fizyolojik ihtiyaçlarına göre hassas bir şekilde ayarlar. [11]\n\n\nÜretilen salgıların kimyasal sınıflandırmasında, protein ve müsinlerin dışında lipit yapılı ürünler de yer alır ve **sebum** adı verilen bu yağlı karışım özel bezler tarafından salgılanır. Genellikle kıl foliküllerine bağlı olarak bulunan sebase bezler, yüz, saç derisi ve üst gövde gibi bölgelerde yoğunlaşarak cilde bariyer bütünlüğü, hidrasyon ve antimikrobiyal koruma sağlar. Bu lipit ağırlıklı salgı türü, ekzokrin bezlerin yalnızca sulu veya mukoid sıvılar değil, aynı zamanda hidrofobik koruyucu maddeler de üretebildiğini kanıtlar. [12]\n\n## Salgılama mekanizmaları ve hücresel dinamikler\nEkzokrin bezlerin salgılarını hücre dışına ya da epitel yüzeyine aktarırken kullandığı temel yöntemler, hücrenin yapısını ve salgılama sonrasındaki kaderini doğrudan belirleyen dinamik süreçlere dayanır. Salgılanan maddelerin niteliğine ve hücrenin bu süreçte ne ölçüde harcandığına bağlı olarak ekzokrin salgılama mekanizmaları **merokrin** salgılama, **apokrin** salgılama ve **holokrin** salgılama olmak üzere üç temel kategoride incelenir. Bu sınıflandırma, hücrelerin salgı üretimi sırasında yaşadığı sitoplazmik kayıpları ve hücresel bütünlüğün korunma derecesini anlamak açısından fizyolojik bir temel oluşturur. [13]\n\nMerokrin salgılama mekanizmasında hücreler, ürettikleri maddeleri herhangi bir yapısal kayba uğramadan ve zar bütünlüklerini bozmadan dışarıya aktarır; bu süreçte salgı kesecikleri hücre zarıyla kaynaşarak içeriklerini bir kanala boşaltır. Panikreasın asinöz hücreleri, ekrin ter bezleri, tükürük bezleri, goblet hücreleri, bağırsak bezleri ve gözyaşı bezleri bu mekanizmayla çalışan başlıca yapılardır. Bu aktarımın temel moleküler temeli **ekzositoz** sürecine dayanır; bu süreçte hücre içinde sentezlenen salgı vezikülleri hücre zarına doğru hareket eder, zar ile birleşir ve içeriğini dış ortamdaki kanala bırakır. Merokrin salgılama sırasında hücre kendi sitoplazmasından veya zar yapısından hiçbir parça kaybetmez; bu nedenle sitoplazmik bütçelenme son derece ekonomiktir ve hücre bölünmeden ya da yıkılmadan uzun süre işlevini sürdürebilir.\n\nApokrin salgılama tipinde ise hücre, salgıyı bünyesinde barındıran sitoplazmanın apikal yani tepe kısmını bir bütün olarak dışarıya doğru kabartarak koparır ve salgı bu hücre parçasıyla birlikte serbest kalır. Koltuk altı, kasık bölgesi, anüs çevresi, dudaklar ve meme uçlarındaki ter bezleri ile meme bezleri bu mekanizmayla salgı üreten yapılardır. Bu süreçte hücrenin üst kısmı koptuğu için belirli bir miktar sitoplazma ve hücre zarı kayba uğrar; bu durum sitoplazmik bütçelenme açısından merokrin sisteme kıyasla bir maliyet yaratır. Ancak hücre tamamen yok olmaz, apikal kısmını yeniden sentezleyerek onarır ve salgılama döngüsüne devam edebilir; bu mekanizmanın aksaması veya bu yapıların zarar görmesi durumunda ilgili epitel yüzeylerin nemlendirilmesi ve korunması süreci sekteye uğrar.\n\nHolokrin salgılama, hücrenin kendi kendini feda ettiği en radikal süreci temsil eder; bu mekanizmada salgıyı üreten hücrenin **tamamı** parçalanarak dağılır ve hücrenin içindeki biriken maddeler dışarıya salgı olarak dökülür. Derinin ve burnun sebase bezleri ile meibomian ve zeis bezleri bu yıkıcı mekanizmayla çalışan örneklerdir. Bu süreçte hücrenin tamamı parçalandığı için sitoplazmik bütçelenme sıfırlanır ve hücre tamamen ortadan kalkarak hayatını sonlandırır; salgı üretiminin devam edebilmesi için tabandaki kök hücrelerin sürekli olarak yeni hücreler üretmesi ve bu yeni hücrelerin olgunlaşarak kendini feda etmesi gerekir. Eğer bu hücresel yenilenme döngüsü aksarsa veya hücre yıkımı süreci sekteye uğratılırsa, bezler lipid içerikli koruyucu salgılarını üretemez ve buna bağlı olarak cilt bariyer bütünlüğü ile antimikrobiyal savunma ciddi şekilde bozulur.\n\n## Otonom sinir sistemi ve reseptör aracılı kontrol\nEkzokrin bezlerin işlevsel düzenlenmesi, temelde sempatik sinir sistemi ve parasempatik sinir sistemi olmak üzere iki anatomik ve işlevsel bölüme ayrılan **otonom sinir sistemi** tarafından yönetilir; bu iki sistem bez aktivitesi üzerinde birbirini tamamlayıcı ve sıklıkla karşılıklı etkiler gösterir. Parasempatik uyarı, asiner ve duktal epitel hücrelerini uyararak sıvı açısından zengin olan ve seröz olarak adlandırılan salgıların üretimini tetikler; bu kolinerjik girdi ayrıca elektrolit taşınmasını ve bezsel kan akımını düzenler. Buna karşılık, sempatik innervasyon etkilerini ağırlıklı olarak alfa- ve beta-adrenerjik reseptörler aracılığıyla göstererek protein yapısından zengin, vizkoz salgıların salınmasını teşvik eder, vazomotor tonusu düzenler ve sıvı atılımını kolaylaştırmak için **myoepitel hücre** kasılmasını indükler. [14]\n\n\nFizyolojik düzeyde, derinin tamamına yayılmış olan ecrin ter bezleri, bu bezleri inerve eden sempatik kolinerjik liflerden asetilkolin salınmasıyla aktive olur. Bezlerin aktivitesinde parasempatik sinir sisteminin doğrudan katılımı yok denecek kadar azdır; ecrin bezleri tarafından salgılanan ter, evaporatif soğumayı teşvik ederek çekirdek vücut sıcaklığının düzenlenmesine yardımcı olur ve ayrıca duygusal ile tat duyusuna bağlı uyaranlar tarafından da tetiklenebilir. Sempatik liflerin aktivasyonundaki bozulmalar veya bu liflerin hedef dokular üzerindeki kontrolünün yitirilmesi, terleme süreçlerinin aksamasına ve klinik olarak hipohidroz veya hiperhidroz tabir edilen terleme bozukluklarının ortaya çıkmasına yol açar. [15]\n\n\nParankimal hücrelerin uyarılmasında kritik bir rol oynayan **kolinerjik muskarinik reseptör** ailesinden M3 tipi reseptörler, özellikle parasempatik sistemin hedef organlardaki sıvı salgılamasını tetiklemesinde merkezi bir işlev görür. Buna karşın, parkinson hastalığı gibi durumlarda veya bazı farmakolojik ajanların kullanımıyla bu M3 reseptörleri bloke edildiğinde, parasempatik sistem tarafından sürülen sıvı salgılanması bozulur ve klinik olarak anlamlı xerostomia tablosu gelişir. Benzer bir mekanizmayla, trisiklik antidepresanlar tükürük ve ter bezlerindeki M3 muskarinik reseptörleri bloke ederek antimuskarinik etkiler gösterir; bu blokaj sonucunda tükürük salgısı azalır ve sudomotor fonksiyonlar bozularak hipohidroz tablosu tetiklenir ya da taklit edilir. [16]\n\n## Merkezi sinir sistemi entegrasyonu ve klinik yansımalar\nEkzokrin bezlerin merkezi sinir sistemi tarafından kontrolü, beyinsapı ve ön beynin (forebrain) bütünleşik çekirdek ağları tarafından koordine edilir; bu entegre ağda **hipotalamus** çekirdeklerinden gelen önemli düzenleyici girdiler de yer alır. Bu merkezi bölgelerde köken alan **pregangliyonik otonom nöron** yapıları, miyelinli lifler aracılığıyla periferik otonom ganglionlara projekte olur ve burada hedef **ekzokrin doku** birimlerine ulaşan postgangliyonik nöronlarla sinaps yapıp nihai efektör işlevleri yönetir. [17]\n\n\nBu merkezi otonom kontrol devrelerinde ve **beyinsapı çekirdekleri** yapılarında, Lewy cisimciği patolojisiyle birlikte **alfa-sinüklein** birikimi görülmesi, otonom alanların etkilenmesine yol açar. Önemli otonom merkezleri tutan bu patolojik birikim, parasempatik ve sempatik sinyalleşmede dengesizliğe neden olarak hedef bezlerin neural kontrolünü bozar; bu süreç, otonom sinir sistemi **otonom disfonksiyonu** tablosunu tetikleyerek salgı bezlerinin işleyişini sekteye uğratır. [18]\n\n\n**Parkinson hastalığı** süresince, nigrostriatal yolun ötesinde yayılan diffüz nörodejenerasyon **klinik bozukluklar** ve otonom yetersizlikler doğurur; bu durum, ekzokrin bezlerin regülasyonunu bozarak sialore, xerostomia, seborore ve hiperhidroz gibi çok çeşitli salgı anomalilerinin ortaya çıkmasına neden olur. [19]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Exocrine gland",
+    "u": "https://en.wikipedia.org/wiki/Exocrine_gland",
+    "tur": "Yorumlandı",
+    "alinti": "Exocrine glands are glands that secrete substances onto an epithelial surface by way of a duct."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Dış salgı bezi",
+    "u": "https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_salg%C4%B1_bezi",
+    "tur": "Kullanıldı",
+    "alinti": "Ekzokrin bezler, stroma ve parankima denilen iki kısımdan oluşur."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Exocrine gland",
+    "u": "https://en.wikipedia.org/wiki/Exocrine_gland",
+    "tur": "Yorumlandı",
+    "alinti": "Exocrine glands contain a glandular portion and a duct portion, the structures of which can be used to classify the gland."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Exocrine gland",
+    "u": "https://en.wikipedia.org/wiki/Exocrine_gland",
+    "tur": "Kullanıldı",
+    "alinti": "The glandular portion may be tubular or acinar, or may be a mix of the two (called tubuloacinar)."
+   },
+   {
+    "n": 5,
+    "ad": "Vikipedi (Türkçe): Dış salgı bezi",
+    "u": "https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_salg%C4%B1_bezi",
+    "tur": "Kullanıldı",
+    "alinti": "Epitel doku ile ilişkisine göre: Endoepiteliyal (endoepitel) bezler Ekzoepiteliyal (ekzoepitel) bezler"
+   },
+   {
+    "n": 6,
+    "ad": "Vikipedi (Türkçe): Dış salgı bezi",
+    "u": "https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_salg%C4%B1_bezi",
+    "tur": "Kullanıldı",
+    "alinti": "Bezlerin hücre sayısına göre: Tek hücreli bezler Çok hücreli bezler"
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Dış salgı bezi",
+    "u": "https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_salg%C4%B1_bezi",
+    "tur": "Yorumlandı",
+    "alinti": "Bezi oluşturan birimlerin şekline göre: Tübüler bezler Alveolar (asinöz) bezler Tübüloalveolar bezler"
+   },
+   {
+    "n": 8,
+    "ad": "Vikipedi (Türkçe): Dış salgı bezi",
+    "u": "https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_salg%C4%B1_bezi",
+    "tur": "Yorumlandı",
+    "alinti": "Bezi oluşturan birimlerin sayısına göre: Basit bezler Bileşik bezler"
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Exocrine gland",
+    "u": "https://en.wikipedia.org/wiki/Exocrine_gland",
+    "tur": "Kullanıldı",
+    "alinti": "Serous cells secrete proteins, often enzymes."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Exocrine gland",
+    "u": "https://en.wikipedia.org/wiki/Exocrine_gland",
+    "tur": "Kullanıldı",
+    "alinti": "Mucous cells secrete mucus."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Exocrine gland",
+    "u": "https://en.wikipedia.org/wiki/Exocrine_gland",
+    "tur": "Kullanıldı",
+    "alinti": "Seromucous glands (mixed) secrete both protein and mucus."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Exocrine gland",
+    "u": "https://en.wikipedia.org/wiki/Exocrine_gland",
+    "tur": "Kullanıldı",
+    "alinti": "Sebaceous glands secrete sebum, a lipid product."
+   },
+   {
+    "n": 13,
+    "ad": "Vikipedi (Türkçe): Dış salgı bezi",
+    "u": "https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_salg%C4%B1_bezi",
+    "tur": "Yorumlandı",
+    "alinti": "Salgısını meydana getiriş şekline göre: Merokrin bezler Apokrin bezler Holokrin bezler"
+   },
+   {
+    "n": 14,
+    "ad": "Exocrine Gland Dysfunction in Parkinson's Disease: Pathophysiology, Clinical Manifestations, and Therapeutic Perspectives-A Narrative Review.",
+    "u": "https://europepmc.org/article/PMC/PMC13338979",
+    "tur": "Kullanıldı",
+    "alinti": "Parasympathetic innervation, primarily via cholinergic muscarinic receptors (notably M3), induces fluid‐rich (serous) secretions by stimulating acinar and ductal epithelial cells."
+   },
+   {
+    "n": 15,
+    "ad": "Exocrine Gland Dysfunction in Parkinson's Disease: Pathophysiology, Clinical Manifestations, and Therapeutic Perspectives-A Narrative Review.",
+    "u": "https://europepmc.org/article/PMC/PMC13338979",
+    "tur": "Yorumlandı",
+    "alinti": "From a physiologic standpoint, eccrine sweat glands, which are found all over the skin, are activated by the release of acetylcholine from sympathetic cholinergic fibers that innervate these glands."
+   },
+   {
+    "n": 16,
+    "ad": "Exocrine Gland Dysfunction in Parkinson's Disease: Pathophysiology, Clinical Manifestations, and Therapeutic Perspectives-A Narrative Review.",
+    "u": "https://europepmc.org/article/PMC/PMC13338979",
+    "tur": "Yorumlandı",
+    "alinti": "Anticholinergic agents, commonly used for treatment of tremor or sialorrhea, reduce salivary secretion primarily through antagonism of muscarinic M3 receptors on salivary gland acinar cells, leading to impaired parasympa…"
+   },
+   {
+    "n": 17,
+    "ad": "Exocrine Gland Dysfunction in Parkinson's Disease: Pathophysiology, Clinical Manifestations, and Therapeutic Perspectives-A Narrative Review.",
+    "u": "https://europepmc.org/article/PMC/PMC13338979",
+    "tur": "Kullanıldı",
+    "alinti": "Central autonomic control of exocrine secretion is orchestrated by an integrated network of nuclei in the brainstem and forebrain, including the dorsal motor nucleus of the vagus, nucleus ambiguus, and the pontine parasy…"
+   },
+   {
+    "n": 18,
+    "ad": "Exocrine Gland Dysfunction in Parkinson's Disease: Pathophysiology, Clinical Manifestations, and Therapeutic Perspectives-A Narrative Review.",
+    "u": "https://europepmc.org/article/PMC/PMC13338979",
+    "tur": "Kullanıldı",
+    "alinti": "Important autonomic brain areas like the hypothalamus, dorsal motor nucleus of the vagus, and locus coeruleus are affected by Lewy body pathology with α‐synuclein accumulation."
+   },
+   {
+    "n": 19,
+    "ad": "Exocrine Gland Dysfunction in Parkinson's Disease: Pathophysiology, Clinical Manifestations, and Therapeutic Perspectives-A Narrative Review.",
+    "u": "https://europepmc.org/article/PMC/PMC13338979",
+    "tur": "Yorumlandı",
+    "alinti": "In PD, exocrine gland dysfunction presents as a range of symptoms that paradoxically range from sialorrhea to xerostomia, as a result of autonomic denervation, impaired central regulation, and drug effects"
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Exocrine_gland",
+   "https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_salg%C4%B1_bezi",
+   "https://europepmc.org/article/PMC/PMC13338979"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
