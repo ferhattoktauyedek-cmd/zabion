@@ -10542,5 +10542,166 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerÇekirdekçik": {
+  "baslik": "Çekirdekçik",
+  "baglanti": [
+   "okaryot",
+   "by",
+   "Organeller",
+   "OrganellerÇekirdek",
+   "OrganellerRibozom",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerBitki hücresi",
+   "Hücreler ve virüslerMantar hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "Hücreler ve virüslerSperm hücresi",
+   "Hücreler ve virüslerYumurta hücresi",
+   "Hücreler ve virüslerProtist hücreleri",
+   "MekanizmaProtein sentezi",
+   "MekanizmaTranskripsiyon"
+  ],
+  "metin": "## Çekirdekçiğin Tanımı ve Genel Çerçevesi\n**Çekirdekçik**, ökaryotik hücrelerin **çekirdek** (nükleus) alanı içerisinde yer alan en büyük **subnükleer** (çekirdek içi) yapıdır ve temel görevi **ribozom biyogenezi** (ribozom üretimi) sürecini yönetmektir. Bu yapı, klasik hücre organellerinden farklı olarak fosfolipid yapılı bir zar ile çevrili değildir; dolayısıyla hücre içinde zarsız **biyomoleküler kondensat** (yoğunlaşma alanı) olarak bulunur. Zarsız bu özel kompartıman mimarisi, gerekli moleküler faktörlerin aynı alanda yüksek derişimde toplanmasını sağlayarak ribozom üretim verimliliğini artırır ve daha büyük ile karmaşık hücresel yapıların gereksinimlerini karşılar. [1]\n\n\nTarihsel olarak yüzyılı aşkın bir süre boyunca yalnızca ribozom üretim fabrikası olarak bilinen çekirdekçik, son yıllarda hücresel homeostazinin (denge durumunun) korunmasında kilit bir kontrol noktası ve dinamik bir stres sensörü olarak yeniden tanımlanmıştır. Hücrenin büyüme evresinde protein sentez makineleri olan ribozomların üretimi en yüksek enerji tüketen süreç olduğundan, çekirdekçik hücrenin genel sağlık durumunun ve kaynak mevcudiyetinin hassas bir barometresi gibi işlev görür. Besin eksikliği, DNA hasarı, toksinler veya radyasyon gibi hücresel işleyişi bozan herhangi bir dış ya da iç etken, bu yüksek maliyetli metabolik süreci derhal sekteye uğratır. [2]\n\n\nEvrimsel süreçte bu merkezi metabolik sürecin durumunun hücre proliferasyonu (çoğalması) ve apoptoz (programlı hücre ölümü) gibi temel hücresel kader kararlarıyla doğrudan ilişkilendirilmesi büyük bir avantaj sağlamıştır. Bu bağlamda çekirdekçik, yalnızca ribozomal RNA (**rRNA**) sentezini ve işlenmesini gerçekleştiren statik bir merkez değil; aynı zamanda hücresel sinyallere yanıt olarak geniş çaplı faaliyetleri düzenleyen çok işlevli, dinamik bir alan olma özelliği taşır. [3]\n\n## Çekirdekçiğin Triad Mimarisi ve Faz Ayrılması\nMembranlı tipik bir organel olmaktan farklı olarak çekirdekçik, doğası gereği lipit zarla çevrili olmayan, dinamik ve çok fazlı bir çekirdek altı alt birimidir. Bu yapısal özelliğin temelinde, hücre içi makromoleküllerin fiziksel ilkeler doğrultusunda ayrışmasını sağlayan ve organelin iç mimarisini belirleyen sıvı-sıvı faz ayrımı (**liquid-liquid phase separation, LLPS**) mekanizması yatar. Temel homeostatik koşullar altında insan çekirdekçiki, birbirine karışmayan üç eş merkezli alt kompartmandan oluşan hassas ve üçlü (triad) bir mimari sergiler.\nDİPNOT: P3 | YORUMLANDI | The human nucleolus is a dynamic, membrane-less subnuclear organelle that plays an essential role in RiBi and functions as a central hub coordinating cellular growth and stress signalling pathways.\n\nBu triad mimarinin en iç kısmında, **fibriller merkez** (**fibrillar center, FC**) adı verilen ve birden fazla modül halinde iç içe geçmiş olan odaklar yer alır. FC bölgesini çevreleyen ve ara katmanı oluşturan yapı ise **yoğun ipliksi bölge** (**dense fibrillar component, DFC**) olarak adlandırılır. En dış katmanda ise, çok sayıda FC-DFC modülünün gömülü olduğu geniş bir matris oluşturan **tanecikli bölge** (**granular component, GC**) bulunur. Çekirdekçiğin en dışındaki bu GC katmanı, geliştiği hücrenin yapısal işlevlerine göre değişen ve transkripsiyonal olarak inaktif kromatin halkalarından oluşan çevresel çekirdekçik kromatiniyle kuşatılmıştır.\nDİPNOT: P3 | YORUMLANDI | The nucleolus exhibits a highly organised structure comprising three immiscible concentric sub-compartments: the innermost fibrillar centre (FC), the surrounding dense fibrillar component (DFC), and the outer granular component (GC), within which multiple FC-DFC modules are embedded (Figure 1) [3,4].\n\nBu çok katmanlı ve sıvı benzeri mimarinin oluşumu, hücre içindeki zayıf ve çok değerli (**multivalent**) protein-protein ile protein-RNA etkileşimlerine dayanır. Özellikle yapısızlaşmış özellikteki **intrinsically disordered protein (IDP)** sınıfına ait olan, **fibrillarin (FBL)** ve **nukleofosmin (NPM1)** gibi moleküller bu faz ayrımı sürecini yönlendiren ana motor proteinlerdir. Fibrillarin proteini ve nukleofosmin proteininin taşıdığı farklı etkileşim özellikleri ile arayüz gerilimleri, in vitro deneylerde bu moleküllerin çekirdek içindeki in vivo dağılımına benzer çekirdek-kabuk (**core-shell**) damlacıkları şeklinde ko-asamble olmasına yol açar.\nDİPNOT: P17 | YORUMLANDI | This molecular organization is mediated by proteins with intrinsically disordered regions (IDRs), such as fibrillarin (GAR domains) and nucleophosmin (domains containing acidic and basic tracts), which form multivalent RNA–protein interaction networks (Ferrolino et al. 2018; Mitrea et al. 2016; Yao et al. 2019).\n\nÇekirdekçiğin bu kendine özgü akışkan rheolojik özellikleri, gerçekleşen biyokimyasal süreçlerin yönüyle doğrudan ilişkilidir. Çekirdekçiğin iç çekirdeğinde yer alan ve henüz tam işlenmemiş ipliksi öncül RNA molekülleri kıvrılıp sarılarak küçük bir dönme yarıçapı oluşturduğu için bu merkez daha elastik bir karakter sergiler. Önceden sentezlenmiş moleküllerin işlenme aşamaları ilerledikçe akışkanlık değişir ve süreç, kesilen öncül rRNA'nın tanecikli bölgede ribozomal proteinlerle birleştiği viskoz yapılı bir faza evrilir.\nDİPNOT: P16 | YORUMLANDI | Directional flux and processing stages impact the rheology of the nucleolus, with entangled pre-rRNA in the core (small gyration radius; Rg) rendering the nucleolus elastic, while progressive processing stages make the nucleolus more viscoelastic, culminating in the assembly of cleaved pre-rRNA with ribosomal proteins in the GC, which is characterized by viscous-like rheology (Lafontaine et al. 2020; Riback et al. 2023).\n\nBütün bu fiziksel ve yapısal düzen, hücrenin enerji tüketen temel faaliyetlerinin belirli bölgesel sınırlarda yürütülmesini garanti eden işlevsel bir mimari sunar. Mekanizma normal işleyişini sürdürdüğü sürece FC, DFC ve GC kompartmanları arasındaki sınırlar akışkanlık dengesiyle korunur; ancak bu dengenin dış etkenlerle bozulması, faz ayrımı kurallarının değişmesine ve alt birim sınırlarının fiziksel olarak dağılmasına yol açar.\nDİPNOT: P3 | YORUMLANDI | Collectively, this organisation reflects a functional architecture in which spatial compartmentalisation is tightly coupled to sequential steps in rDNA transcription, rRNA processing, and ribosomal subunit assembly (Figure 1).\n\n## Çekirdekçik Organizatör Bölgeleri ve rDNA Genomik Yerleşimi\nÇekirdekçiğin mimarisi ve işlevsel sürekliliği, genom içinde belirli bölgelerin bir araya gelmesiyle doğrudan başlar. Hücre çekirdeği içerisinde gözlenen bu yapı, ardışık dizilim gösteren ribozomal DNA (**rDNA**) gen kümelerinin çevresinde organize olur. İnsan genomunda bu özelleşmiş bölgeler, beş farklı akrosentrik kromozomun kısa kolları üzerinde yer alır; bu kromozomlar 13, 14, 15, 21 ve 22 numaralı kromozomlardır. \nDİPNOT: P1 | KULLANILDI | The nucleolus itself forms around the tandemly repeated clusters of ribosomal DNA (rDNA) genes, which in humans are located on the short arms of five acrocentric chromosomes (13, 14, 15, 21, and 22) [24].\n\nBu genetik odak noktaları nükleolar organizatör bölgeler (**NOR**) olarak adlandırılır ve çekirdekçiğin yapısal temelini oluşturur. Bu bölgelerin varlığı, transkripsiyon süreçlerinin ve nükleolar alt kompartmanların yerleşimi için fiziksel bir çekirdeklenme noktası sağlar. Benzetmek gerekirse, NOR bölgeleri bir şehrin ana imalat merkezinin etrafında kurulduğu stratejik kavşaklar gibidir; ancak bu benzetme, söz konusu bölgelerin sabit bir yapı olmayıp sürekli değişen dinamik nükleik asit-protein etkileşimleriyle çevrili olduğunu tam olarak yansıtmaz.\nDİPNOT: P3 | KULLANILDI | In contrast, a large body of evidence demonstrates that the assembly of the nucleolus is driven by liquid–liquid phase separation (LLPS) following the nucleation of RNA polymerase I (Pol I) complex at the nucleolar organizer regions (NORs) of acrocentric chromosomes (Lafontaine et al. 2020).\n\nNOR bölgelerindeki rDNA genleri, yüksek düzeyde kopyalanmış ardışık diziler şeklinde organize olmuştur. Bu yoğun tekrarlı yapı, rDNA lokusunu stres koşullarında istikrarsızlığa açık, benzersiz ve karmaşık bir epigenetik ortam haline getirir. Herhangi bir hücrede, bu rDNA genlerinin tamamı aynı anda aktif değildir; önemli bir kesimi epigenetik mekanizmalar aracılığıyla transkripsiyonal olarak sessiz tutulur. Bu durum, hücrelerin içsel ve dışsal gereksinimlerine göre ribozom biyogenez hızını geniş bir dinamik aralıkta ayarlamasına olanak tanıyan işlevsel bir yedek havuz oluşturur.\nDİPNOT: P8 | KULLANILDI | The rDNA genes in humans are organized into large arrays of tandem repeats on five different chromosomes.\n\nTranskripsiyonel aktivitenin düzenlenmesinde en kritik basamak, **RNA Polimeraz I** (Pol I) enziminin görev almasıdır. RNA Polimeraz I, rDNA promotörüne bağlanarak uzun bir 47S öncül rRNA (pre-rRNA) molekülünün transkripsiyonunu gerçekleştirir. Bu başlama basamağı, hücresel büyüme ve stres sinyallerine yanıt veren yukarı bağlanan transkripsiyon faktörü (**UBF**) ve SL-1 kompleksi gibi düzenleyici faktörler tarafından kontrol edilen büyük bir denetim noktasıdır.\nDİPNOT: P1 | KULLANILDI | RNA polymerase I (Pol I) binds to the rDNA promoter to transcribe a long 47S precursor rRNA (pre-rRNA) [28].\n\n## Ribozom Biyogenezi Adım Adım: Transkripsiyon ve Pre-rRNA İşlenmesi\nTranskripsiyonel aktivitenin düzenlenmesinde en kritik basamak, **RNA Polimeraz I** enziminin görev almasıdır. RNA Polimeraz I, rDNA promotörüne bağlanarak uzun bir 47S öncül rRNA (pre-rRNA) molekülünün transkripsiyonunu gerçekleştirir. Bu başlama basamağı, hücresel büyüme ve stres sinyallerine yanıt veren yukarı bağlanan transkripsiyon faktörü (**UBF**) ve SL-1 kompleksi gibi düzenleyici faktörler tarafından kontrol edilen büyük bir denetim noktasıdır. [4]\n\n47S pre-rRNA transkripsiyonunun ardından, yeni oluşan bu transkriptler fibrillar merkez (FC) ile yoğun fibrillar bileşen (DFC) arayüzünden DFC bölgesine doğru sıralanır. Yoğun fibrillar bileşen bölgesi, öncül rRNA işleme ve modifikasyon faktörleri açısından oldukça zengindir. Pre-rRNA'lar, transkripsiyon ile eş zamanlı olarak ribozomal proteinler ve küçük nükleolar ribonükleoproteinler (**snoRNP**) ile etkileşime girer. [5]\n\nBu eş zamanlı birlikteliğin ardından pre-rRNA'lar katlanma süreçlerinden geçer ve kimyasal modifikasyonlara uğrar. Bu kimyasal modifikasyonlar temel olarak C/D ve H/ACA kutusu snoRNP'leri tarafından katalizlenen 2'-O-riboz metilasyonu ile psödouridilasyondur. Ardından, birden fazla ara bölgede (spacer) gerçekleşen ardışık endonükleaz ve eksonükleaz kesilmeleri sayesinde işleme ara ürünleri üretilir. Tüm bu adımların sonucunda nihai olarak olgun 5.8S, 18S ve 28S rRNA molekülleri elde edilir. [6]\n\n## Ribozom Alt Birimlerinin Birleşmesi ve Çekirdekten İhracı\nRibozomal proteinler, hücrenin sitoplazmasında bulunan **RNA Polimeraz II (Pol II)** enzimi tarafından kodlanarak sentezlenir. Sentezlenen bu ribozomal proteinler, nükleer zar üzerindeki taşıyıcı moleküller aracılığıyla çekirdeğe ve ardından çekirdekçik yapısına doğru ithal edilir. Bu ithalat sürecinin gerçekleşmesi, proteinlerin yapısında bulunan nükleer yerelleştirme sinyalleri sayesinde mümkün olur. [7]\n\n\nRibozomun büyük alt biriminin yapı taşları arasında yer alan **5S rRNA**, çekirdekçik dışında nükleoplazmada bulunan RNA Polimeraz III tarafından transkribe edilir. Nükleoplazmada üretilen bu 5S rRNA molekülü, ribozomal proteinlerden **RPL5** ve **RPL11** ile birleşerek **5S-ribonükleoprotein parçacığı (5S-RNP)** adı verilen trimerik kompleksi oluşturur. Oluşan bu 5S-RNP kompleksi, daha sonra çekirdekçik içindeki olgunlaşma alanlarına doğru yönlendirilir. [8]\n\n\nÇekirdekçiğin en dış katmanı olan granular bileşende, işlenen rRNA molekülleri ile ribozomal proteinlerin kademeli birleşmesiyle **pre-40S** ve **pre-60S** montaj süreçleri tamamlanır. Küçük alt birim öncülü olan pre-40S, küçük alt birim ribozomal proteinleri ile 18S rRNA molekülünün bir araya gelmesiyle oluşurken; büyük alt birim öncülü olan pre-60S, 5.8S ile 28S rRNA molekülleri, büyük alt birim ribozomal proteinleri ve dışarıdan gelen 5S-RNP kompleksinin katılımıyla monte edilir. Bu montaj döngüsü, araya girme faktörlerinin yardımıyla yapısal bütünlüğü ve işlevsel merkezleri oluşturur. [9]\n\n\nMontaj süreçleri tamamlandığında, olgunlaşan pre-40S ve pre-60S alt birimlerinin **nükleer ihracat** mekanizmasıyla sitoplazmaya geçişi gerçekleşir. Granular bileşendeki bu son aşamada, alt birimlerin nükleoplazmik geçiş komplekslerine olan afinitesi azalır ve yapılar nükleer gözenek kompleksleri yoluyla sitoplazmaya ihraç edilir. Sitoplazmaya ulaşan bu öncül alt birimler son olgunlaşma adımlarından geçerek tam işlevsel **80S ribozom** yapısını oluşturur; bu süreç aksar veya bloke olursa hücresel stres yanıtı tetiklenir. [10]\n\n## Hücre Bölünmesinde Çekirdekçik Dinamiği\nMitoz başında çekirdekçik dağılımı, hücrenin bölünme evresine girmesiyle birlikte **çekirdekçik** yapısının çözülmesini ve bileşenlerinin hücre içerisine yayılmasını tetikler. Bölünmenin başlangıcında kromozomlar yoğunlaşmaya başladığı için çekirdekçik küçülür; bu küçülme, çekirdekçiği oluşturan kromatitlerin nükleozom oluşumuyla kısalmaya başlamasından kaynaklanır. Metafaz evresine gelindiğinde, DNA ultrastrüktür yapıda başlangıçtaki halinin 10.000 katı kadar kısalır ve bu durum çekirdekçiğin tamamen görünmez olmasına yol açar. Çekirdekçiğin protein kısımları, fibrilli ve granüllü bölgeleri bu süreçte sitoplazmaya dağılır. [11]\n\n\n\nDağılım sürecinde, ribozomal DNA (rDNA) bölgeleri tipik kromozom yoğunlaşmasına uğramak yerine, transkripsiyon olmamasına rağmen yukarı bağlayıcı faktör (UBF) ve seçici faktör 1 (SL1) gibi bazal transkripsiyon makineleriyle yüklü kalmaya devam eder. Bu özgül kromozom özelliği, rDNA içeren bölgelerin ikincil daralmalar adı verilen benzersiz bir mitoz morfolojisi sergilemesini sağlar. Ayrıca, tek hücreli görüntüleme yaklaşımları, hücre bölünmesi sırasında kromozomal çevreye yeniden lokalize olan 65 çekirdekçik proteini olduğunu ortaya koymuştur; bu proteinlerin içsel olarak düzensiz bölgeler açısından zengin olması, faz ayrılması ve kondensat dinamiklerindeki rolleriyle doğrudan uyumludur. [12]\n\n\n\nTelofaz evresinin sonuna doğru, mitoz sonlanırken çekirdekçik yeniden toplanmaya ve kromozomal yeniden organizasyon sürecine başlar. Bu aşamada ultrastrüktür yapıdaki DNA, sarmallarından kurtulup uzamaya başladığında çekirdek yapıcı kromozomların rRNA genlerini taşıyan DNA bölgeleri bir araya gelerek tekrar çekirdekçiği oluştururlar. G1 evresine geçişle birlikte, beş akrocentric kromozom çiftinin p-kolları üzerinde bulunan rDNA bölgeleri yayılır ve çekirdekçikleri oluşturmak üzere bir araya gelir. Mitoz çıkışında protein fosfatazlar olan PP1 ve PP2A tarafından gerçekleştirilen defosforilasyon, çekirdekçik protein aktivitesini geri kazandırır ve ribozom biyogenezini yeniden başlatır. [13]\n\n## Hücresel Stres Yanıtı ve Nükleolar Gözetim Yolu\nÇekirdekçik, yalnızca ribozom üretim merkezi olarak kalmayıp, hücresel büyüme, stres yanıtları ve homeostazi süreçlerini birleştiren dinamik, zarsız bir alt-nükleer kompartman olarak görev yapar [P1]. Geleneksel olarak sadece ribozom biyogenezi ile özdeşleştirilse de, günümüzde yapısı ve aktivitesi hücresel durumla sıkı sıkıya bağlı çok işlevli bir organel olarak kabul edilmektedir [P1]. Bu bağlamda çekirdekçik, hücresel bütünlüğün bozulmasıyla tetiklenen ve hücre döngüsü durdurulmasından (cell cycle arrest) apoptoza ve hücresel korunmaya kadar uzanan yanıtlar ortaya çıkaran **nükleolar gözetim yolu** (Nucleolar Surveillance Pathway - NSP; veya nükleolar stres yanıtı) ile transkripsiyonel ağları entegre eder [P1]. Çekirdekçiğin bu işlevi, onu hücre kaderini ve genom fonksiyonunu şekillendiren merkezi bir stres sensörü haline getirir [P1].\n\nHücresel stres algılama mekanizması ilk olarak Rubbi ve Milner tarafından ortaya konmuş; bu araştırmacılar çekirdekçiğin ribozom biyogenezisindeki bozulmaları izleyen ve hücre kaderi kararlarını yönlendiren bir hücresel stres sensörü olarak işlev gördüğünü kanıtlamıştır [P2]. Pol I transkripsiyonunun inhibisyonunun p53 proteinini DNA hasarından bağımsız olarak aktive ettiği ve bunun p53 bağımlı hücre döngüsü durdurulmasına yol açtığına dair ilk kanıtlar bu çalışmalarla sağlanmıştır [P2]. Nükleolar bütünlüğü bozan stres faktörleri bu mekanizmayı tetikler; bunlar arasında rRNA transkripsiyonu veya işlenmesindeki aksamalar, ribozom birleşimi veya ihracındaki kusurlar, rDNA hasarları (topluca ribozomal stres olarak adlandırılır) ile besin veya serum açlığı, hücre temas inhibisyonu, pH değişiklikleri, ultraviyole radyasyon, viral enfeksiyonlar, anormal protein birikimi, bozulmuş transkripsiyon veya translasyon, hipoksi, reaktif oksijen türlerinin (ROS) birikimi, ribozomal olmayan DNA hasarları ve oksidatif, ozmotik, termal, onkojenik veya metabolik stresler yer alır [P2].\n\nDaha ileri düzey stres mekanizmalarında, ribozomal stres apoptoz sinyal düzenleyici kinaz 1 (**ASK1**) / p38 sinyallemesini aktive ederek p53 fosforilasyonunu ve G1 durdurulmasını teşvik eder [P3]. Bu süreçlerin ötesinde, p53 stabilizasyonunun sadece ribozomal protein-MDM2 ekseniyle sınırlı kalmayıp; translasyonel, post-translasyonel ve sinyal tabanlı girdileri entegre eden çok katmanlı bir ağ tarafından yönetildiği görülmektedir [P3]. Kanonik ribozomal protein-MDM2-p53 ekseninin yanı sıra, PICT-1, GRWD1, MYBBP1A, RPS26, RPS3, NPM1/p14ARF ve RPS19-PIM1-AKT-MDM2 sinyallemesi gibi faktörler aracılığıyla işleyen ek p53 bağımlı yollar, farklı nükleolar stresörler ve hücre bağlamları altında devreye girer [P3].\n\nKanonik p53 ekseninin haricinde, nükleolar stres, hücre döngüsü durdurulması, apoptoz, yaşlanma (senescence) ve/veya otofajiyi düzenleyen farklı p53 bağımsız yanıt ağlarını da aktive eder [P5]. Bu p53 bağımsız yollar; c-Myc, TAp73, E2F-1, p21 ve NF-$\\kappa$B transkripsiyon programlarının yanı sıra mitokondriyal apoptotik yolları ve hücre döngüsü kontrolünü modüle eden ribozomal, nükleolüler ve nükleer proteinleri kapsar ve farklı stres koşullarında duruma göre işlev görür [P5]. Örneğin p53-null modellerde, CX-5461 ile Pol I inhibisyonu **CHK1/2** kinazlarını aktive ederek G2/M durdurulmasına yol açarken, alkilleyici ajanlar p14ARF'yi yukarı regüle ederek **ATM/ATR** yollarını tetikler ve G2 durdurulmasına neden olur [P4]. Benzer şekilde **RPL5** ve **RPL11** ribozomal proteinleri, p53 ve MDM2'den bağımsız olarak S fazı durdurulmasını ve apoptozu teşvik etmek üzere p53 homologu **TAp73** ile etkileşime girer [P4].\n\nBiyolojik patolojiler bağlamında, ribozomal proteinleri veya ribozom biyogenez faktörlerini kodlayan genlerdeki mutasyonlar veya delesyonlar nükleolar stresin doğrudan bir nedenidir [P11]. Diamond-Blackfan anemisi ve Treacher-Collins sendromu gibi topluca **ribozomopati** olarak adlandırılan bu durumlar, bozulmuş ribozom üretimi ile karakterize olup gelişimsel defektlere ve artmış kanser riskine yol açar [P11]. Patolojik süreçlerin sistemik bir örneği de bağırsak mikrobiyomu ve nörodejenerasyon ekseninde görülmektedir; bağırsak mikrobiyal dispiyozisi durumunda bağırsak epitel duvarındaki sıkı bağlantıların yıkılması (\"sızdıran bağırsak\") periferik lipopolisakkarit (**LPS**) ligandlarının sistemik dolaşıma geçmesine neden olur [P13]. Kan-beyin bariyerini (BBB) geçen LPS, merkezi sinir sistemi parankiminde mikroglia üzerindeki **TLR4** komplekslerini bağlayarak MyD88 bağımlı yolağı aktive eder ve NF-$\\kappa$B'nin nükleusa taşınmasını uyarır [P13]. Aktive olan mikroglia hücreleri TNF-$\\alpha$ ve IL-1$\\beta$ salgılar; bu pro-inflamatuar sitokinler nöron yüzey reseptörlerine (TNFR1/IL-1R) bağlanarak hücre içi **p38 MAPK** yolağını tetikler [P13]. Aktif hale gelen p38 MAPK nükleusa transloke olarak **UBF** (Upstream Binding Transcription Factor) üzerinde inhibe edici bir fosforilasyon gerçekleştirir; bu da UBF'nin promotör çevresine bağlanmasını önleyerek Pol I komplekslerinin yapısal çökmesine ve merkezi nükleolar strese yol açar [P13]. [14]\n\n## Çekirdekçiğin Alternatif Görevleri ve Mekanobiyoloji\nRibozom sentezinin otesinde, cekirdekcik hucre ici aktiviteleri duzenlemek amaciyla protein tutma ve saliverme mekanizmalarini kullanan dinamik ve cok islevli bir kompartmandir [P2]. Bu baglamda cekirdekcik; sinyal tanima parcaciklarinin birlesmesi, hucre dongusu kontrolu, hucre disi ve ici mekanik sinyallerin tasanmasi gibi bircok alternatif goreviustlenmektedir [P1, P4, P21]. Ornegin, hucre bolunmesini zamansal olarak kontrol etmek amaciyla **CDC14**, p21 ve cesitli siklinler cekirdekcikte tutulmaktadir [P8]. Bu molekuller dogru zamanda saliverilerek hucre dongusu ilerleyisi duzenlenir. [15]\n\n\nCekirdekcikte gerceklesen baska bir gorev ise sinyal tanima parcaciklarinin (**SRP**) birlesmesidir [P1]. SRP bilesenlerinin bu alt kompartmanda organize edilmesi, cekirdekcigin sadece ribozomal RNA uretim yeri olmadigini, ayni zamanda cesitli yonetici ribonucleoprotein komplekslerinin montaj merkezi oldugunu gosterir [P4]. Benzer sekilde, hucre dongusu duzenleyicilerinden biri olan PIM1 proteini ribozomal stres altinda kararli yapisini kaybederek destabilize olur [P5]. Bu destabilizasyon p27 fosforilasyonunu azaltir ve p53 proteini bulunmayan hucrelerde bile hucre dongusu durmasina neden olur [P5]. [16]\n\n\nMekanobiyoloji perspektifinden bakildiginda, hucre disi matrisin (**ECM**) sertligi ve uzaysal organizasyonu cekirdekcik mimarisini dogrudan duzenlemektedir [P20]. Hucre yuzeyindeki integrin ve cadherinler hucre disi matrisi sitoskelete ve nükleer zara baglar [P17]. Bu mekanik sinyaller sitoskelet uzantilari ve **LINC kompleksi** (Linker of Nucleoskeleton and Cytoskeleton) araciligiyla nükleer laminaya ve kromatine iletilerek nükleer mekanigi degistirir [P17]. Fiziksel kuvvetlerin bu sekilde hucre ici biyokimyasal sinyallere donusturulmesi surecine mekanotransdüksiyon adi verilir [P16]. [17]\n\n\nDis ortamdan gelen mekanik baskilar ve hucreler arasi yogunluk farklari cekirdekcik yapisini ve bilesenlerini donusturur. Ornegin, siklik mekanik stres altinda hucreler, otofaji isaretcisi olan LC3 proteininin nükleer ve cekirdekciksEL kompartmanlara transloke olmasini tetikler [P21]. Ayrica meme kanseri hucrelerinde odaksal adezyon kinazi (**FAK**) bilesenlerinin cekirdekcige yeniden lokalize oldugu gosterilmistir [P21]. FAK kinaz inhibe edildiginde cekirdekcikteki **nukleostemin** proteini tukenir; bu durum FAK'in mTOR, Akt ve diger cekirdekcik proteinleriyle bir sinyal kompleks olusturarak tumor ilerlemesini koordine ettigini gosterir [P21]. [18]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "The evolution of a distinct, non-membrane-bound compartment dedicated to this task likely provided a significant advantage by concentrating the necessary factors, thereby increasing the efficiency of ribosome production …"
+   },
+   {
+    "n": 2,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "As ribosome synthesis is the most energy-intensive process in a growing cell, it is a sensitive barometer of the cell’s overall health and resource availability."
+   },
+   {
+    "n": 3,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Yorumlandı",
+    "alinti": "This incredible diversity of function revealed that the nucleolus is not merely a factory but a dynamic, multifunctional compartment that uses protein sequestration and release as a powerful mechanism to regulate widespr…"
+   },
+   {
+    "n": 4,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "RNA polymerase I (Pol I) binds to the rDNA promoter to transcribe a long 47S precursor rRNA (pre-rRNA) [28]."
+   },
+   {
+    "n": 5,
+    "ad": "The Nucleolus in Human Disease: Ribosome Biogenesis, Nucleolar Surveillance, and Therapeutic Opportunities.",
+    "u": "https://europepmc.org/article/PMC/PMC13510598",
+    "tur": "Kullanıldı",
+    "alinti": "Following 47S pre-rRNA transcription, nascent transcripts are sorted from the FC-DFC interface to the DFC, which is enriched in pre-rRNA processing and modification factors [3,4]."
+   },
+   {
+    "n": 6,
+    "ad": "The Nucleolus in Human Disease: Ribosome Biogenesis, Nucleolar Surveillance, and Therapeutic Opportunities.",
+    "u": "https://europepmc.org/article/PMC/PMC13510598",
+    "tur": "Kullanıldı",
+    "alinti": "Pre-rRNAs associate co-transcriptionally with RPs and snoRNPs, undergoing folding, chemical modification (primarily 2′-O-ribose methylation and pseudouridylation catalysed by C/D and H/ACA box snoRNPs), and sequential en…"
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Nucleolus",
+    "u": "https://en.wikipedia.org/wiki/Nucleolus",
+    "tur": "Kullanıldı",
+    "alinti": "The mature r-proteins are then imported into the nucleus and, finally, the nucleolus."
+   },
+   {
+    "n": 8,
+    "ad": "The Nucleolus in Human Disease: Ribosome Biogenesis, Nucleolar Surveillance, and Therapeutic Opportunities.",
+    "u": "https://europepmc.org/article/PMC/PMC13510598",
+    "tur": "Kullanıldı",
+    "alinti": "The 5S rRNA complexes with RPL5 and RPL11 to form the 5S-ribonucleoprotein particle (5S-RNP)."
+   },
+   {
+    "n": 9,
+    "ad": "The Nucleolus in Human Disease: Ribosome Biogenesis, Nucleolar Surveillance, and Therapeutic Opportunities.",
+    "u": "https://europepmc.org/article/PMC/PMC13510598",
+    "tur": "Kullanıldı",
+    "alinti": "The small subunit RPs and 18S rRNA assemble to form the pre-40S subunit, and the large subunit RPs, 5.8S and 28S rRNA, and the 5S-RNP assemble to form the pre-60S subunit."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Nucleolus",
+    "u": "https://en.wikipedia.org/wiki/Nucleolus",
+    "tur": "Kullanıldı",
+    "alinti": "These are exported through the nuclear pore complexes to the cytoplasm, where they remain free or become associated with the endoplasmic reticulum, forming the rough endoplasmic reticulum (RER)."
+   },
+   {
+    "n": 11,
+    "ad": "Vikipedi (Türkçe): Çekirdekçik",
+    "u": "https://tr.wikipedia.org/wiki/%C3%87ekirdek%C3%A7ik",
+    "tur": "Kullanıldı",
+    "alinti": "Hücre bölünmesi sırasında çekirdekçik kaybolur. Bölünmeden sonra tekrar oluşur."
+   },
+   {
+    "n": 12,
+    "ad": "The Nucleolus in Human Disease: Ribosome Biogenesis, Nucleolar Surveillance, and Therapeutic Opportunities.",
+    "u": "https://europepmc.org/article/PMC/PMC13510598",
+    "tur": "Yorumlandı",
+    "alinti": "Stenström et al. further characterised nucleolar proteome dynamics throughout the cell cycle with a single-cell imaging approach, an aspect not resolved by bulk MS approaches [5]."
+   },
+   {
+    "n": 13,
+    "ad": "Vikipedi (Türkçe): Çekirdekçik",
+    "u": "https://tr.wikipedia.org/wiki/%C3%87ekirdek%C3%A7ik",
+    "tur": "Kullanıldı",
+    "alinti": "Bölünmenin telofaz evresinin sonuna doğru ultrastrüktür yapıdaki DNA, sarmallarından kurtulup uzamaya başladığında çekirdek yapıcı kromozomların rRNA genlerini taşıyan DNA bölgeleri bir araya gelerek tekrar çekirdekçiği …"
+   },
+   {
+    "n": 14,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "Under conditions of intestinal microbial dysbiosis, the epithelial gut wall experiences a breakdown of its tight junctions (broken tight junction), rendering the barrier abnormally permeable (“leaky gut”)."
+   },
+   {
+    "n": 15,
+    "ad": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+    "u": "https://europepmc.org/article/PMC/PMC13506573",
+    "tur": "Kullanıldı",
+    "alinti": "Key regulators like CDC14, p21, and various cyclins are sequestered in the nucleolus to temporally control cell division."
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Nucleolus",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Nucleolus",
+    "tur": "Kullanıldı",
+    "alinti": "The nucleolus also contains proteins and RNAs that are not related to ribosome assembly and a number of new functions for the nucleolus have been identified. These include assembly of signal recognition particles, sensin…"
+   },
+   {
+    "n": 17,
+    "ad": "Mechanobiology of the Nucleolus.",
+    "u": "https://europepmc.org/article/PMC/PMC12949487",
+    "tur": "Kullanıldı",
+    "alinti": "At the cellular level, mechanotransduction begins at the cell surface, where integrins and cadherins couple the ECM and neighboring cells to the cytoskeleton and nuclear envelope."
+   },
+   {
+    "n": 18,
+    "ad": "Mechanobiology of the Nucleolus.",
+    "u": "https://europepmc.org/article/PMC/PMC12949487",
+    "tur": "Kullanıldı",
+    "alinti": "Another mechanotransduction pathway based on focal adhesion kinase (FAK) re‐localization to the nucleolus is activated in breast carcinoma cells (Tancioni et al. 2015)."
+   }
+  ],
+  "kaynak": [
+   "https://europepmc.org/article/PMC/PMC13506573",
+   "https://europepmc.org/article/PMC/PMC13510598",
+   "https://en.wikipedia.org/wiki/Nucleolus",
+   "https://tr.wikipedia.org/wiki/%C3%87ekirdek%C3%A7ik",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Nucleolus",
+   "https://europepmc.org/article/PMC/PMC12949487"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
