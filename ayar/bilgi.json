@@ -11340,5 +11340,241 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerKoful": {
+  "baslik": "Koful",
+  "baglanti": [
+   "okaryot",
+   "g5",
+   "g6",
+   "g1",
+   "by",
+   "Organeller",
+   "OrganellerHücre zarı",
+   "OrganellerVezikül",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerBitki hücresi",
+   "Hücreler ve virüslerMantar hücresi",
+   "Hücreler ve virüslerProtist hücreleri",
+   "Hücreler ve virüslerParamesyum",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaEndositoz",
+   "MekanizmaFagositoz",
+   "MekanizmaPinositoz",
+   "MekanizmaEkzositoz",
+   "MekanizmaOtofaji"
+  ],
+  "metin": "## Giriş ve Büyük Resim\nKoful, zarla çevrili ve temel olarak hücre içinde su, inorganik ile organik moleküller ve enzimlerin çözelti halinde bulunduğu kapalı kompartımanlar olan bir organeldir. Bu yapıların oluşumu, birden fazla zar **vezikül**ünün —yani hücre içi madde taşıyan küçük zar keseciklerinin— birleşmesiyle gerçekleşir ve koful yapısı aslında bu veziküllerin daha büyük bir formundan ibarettir. Evrimsel köken açısından kofulun, özellikle Viridiplantae (yeşil bitkiler) grubunda bile birkaç kez bağımsız olarak evrimleştiği muhtemeldir. Bu durum, zarla çevrili bu iç bölme oluşturma stratejisinin farklı organizma soy hatlarında benzer çevresel gereksinimlere yanıt olarak ayrı ayrı ortaya çıktığını gösterir. [1]\n\n\nHücre içi genel rolü bağlamında kofullar; bitki ve mantar hücrelerinde, bazı protistlerde, hayvanlarda ve bakterilerde hücrenin o anki gereksinimlerine göre şekil, boyut ve işlev açısından çeşitlilik gösterir. Organelin temel boyutu veya sabit bir geometrik şekli bulunmamaktadır; hücrenin fizyolojik ihtiyaçlarına bağlı olarak yapısı dinamik bir şekilde uyum sağlar. İçeriğinde sıvı çözeltilerin yanı sıra bazen hücre dışından yutulmuş katı maddeleri de barındırabilir. [2]\n\n\nBitkiler, mantarlar ve belirli protistlerde koful sistemleri çok daha büyük bir prominence (önem ve baskınlık) ve hacimsel orana sahipken, hayvan ve bakteri hücrelerinde kofullar daha küçük ve sayıca farklılık gösteren yapılardır; hatta bazı hayvansal hücrelerde hiç koful bulunmaz. Bu kompartımanlar; potansiyel olarak hücreye zarar verebilecek veya tehdit oluşturabilecek materyalleri izole etme, atık ürünleri ve su depolama, iç hidrostatik basıncı koruma, asidik iç pH dengesini sağlama ve istenmeyen maddelerin hücre dışına atılmasını koordine etme gibi hayati işlevleri yerine getirir. [3]\n\n## Tarihsel Gelişim\nKoful kavramının bilimsel tarihteki yeri, mikroskobik gözlemlerin başlangıcına ve hücresel kompartımanlaşma bilincinin evrimine dayanmaktadır. Bitki kofulu, ilk kez 1676 yılında Antonie van Leeuwenhoek tarafından tanımlanmış; bu ilk gözlem, organelin hücresel mimarideki yerini belirlemede milat olmuştur. Su dengesinden sorumlu özelleşmiş yapılar olan kontraktil koful (\"yıldız\" formları), 1776 yılında Spallanzani tarafından protozoalarda gözlemlenmiş, ancak bu yapılar ilk başta solunum organı olarak yanlış yorumlanmıştır. [4]\n\nTarihsel süreçte bu yapıların terminolojik ve işlevsel tanımı ilerlemiştir. Dujardin, 1841 yılında protozoalarda gözlenen bu \"yıldız\" yapılarına koful adını vermiş, Schleiden ise 1842 yılında hücre öz suyu içeren yapıyı geri kalan protoplazmadan ayırmak amacıyla bitki hücreleri için bu terimi uygulamıştır. De Vries, 1885 yılında kofulu çevreleyen zarı **tonoplast** olarak adlandırmış ve böylece organelin sitoplazmadan fiziksel olarak ayrıldığını kanıtlamıştır. [5]\n\n20. yüzyılın ortalarına gelindiğinde, biyokimyasal yöntemlerin gelişmesi koful ve benzeri organellerin anlaşılmasında dönüm noktası olmuştur. Christian de Duve, 1970'lerin ortalarında memeli lizozomlarını keşfetmiş ve sindirim anlamına gelen \"lysis\" ile gövde anlamına gelen \"soma\" kelimelerinden türeterek bu organellere lizozom adını vermiştir. Lizozomların fiziksel formu kısa süre sonra elektron mikroskopisi ile doğrulanmış ve bu yapıların taksonomik krallıklar genelindeki kofullarla birçok özelliği paylaştığı anlaşılmıştır. [6]\n\nBu tarihsel bağlam, kofullar ile lizozomların farklı organeller olduğu yönündeki dikotominin işlevsel olmaktan ziyade tarihsel bir nitelik taşıdığını ortaya koymuştur. Kofullar, bitkilerde ve mantarlarda merkezi bir rol üstlenirken, hayvan hücresindeki karşılıkları olan lizozom ve veziküllerle ortak bir evrimsel ve işlevsel köken paylaşmaktadır. Keşif sürecindeki bu adımlar, kofulların sadece statik birer depo olmadığını, aksine dinamik bir zar sistemiyle çevrili metabolik birimler olduğunu kanıtlamıştır. [7]\n\n## Temel Yapı ve Tonoplast\nKoful, yapısal olarak lipit tabakalı iki katmanlı bir zarla çevrelenmiş özelleşmiş bir kompartümandır. Hücre zarına benzer biçimde yapılanan bu **koful zarı**, moleküllerin koful içine ve dışına hareketini düzenleyen **seçici geçirgen** bir bariyer görevi üstlenir. Bu zar yapısı, kofulun içini sitoplazmadan fiziksel olarak ayırarak hücre içi metabolik süreçlerin düzenli yürütülmesini sağlar. [8]\n\n\nKofulun dış sınırını oluşturan bu zar biyolojide **tonoplast** olarak adlandırılır. Terim, Yunancadaki gerilme ve tansiyon anlamına gelen \"tonos\" ile şekillendirilmiş ifade eden \"plastos\" kelimelerinin birleşmesinden türetilmiştir. Sınırları tonoplast ile çizilen bu iç bölme, inorganik ve organik moleküllerin yanı sıra çözünmüş enzimler içeren **hücre öz suyu** ile doludur. [9] [10]\n\n\nTonoplast, sitoplazmik zar sistemi içinde yer alarak koful içeriğini hücre sitoplazmasından kesin olarak ayırır. Temel işlevsel rollerinden biri, hücre içindeki iyon hareketlerini düzenlemek ve hücre için potansiyel olarak zararlı ya da tehdit oluşturabilecek materyalleri izole etmektir. Bu izolasyon mekanizması sayesinde sitoplazmanın hassas biyokimyasal dengesi korunur. [11]\n\n## Bitkilerde Merkezi Koful ve Turgor Basıncı\nBitkilerde gelişmiş hücre mimarisinin en dikkat çekici özelliklerinden biri, sitoplazmanın büyük bir kısmını kaplayan özel bir bölmenin varlığıdır. Çoğu bitki hücresinde olgunlaşma süreci tamamlandığında tek bir **merkezi koful** oluşur; bu yapı hücre toplam hacminin yüzde 30'undan fazlasını kaplar, belirli hücre tiplerinde ve koşullarda bu oran yüzde 80'e kadar çıkabilir. Bu devasa hacim, hücrenin içindeki diğer bütün organelleri çeper yönüne doğru iter ve hücre içi yerleşimi kökten değiştirir.\n\nDİPNOT: P17 | KULLANILDI | Most mature plant cells have one large vacuole that typically occupies more than 30% of the cell's volume, and that can occupy as much as 80% of the volume for certain cell types and conditions.\n\nHacim oranının bu denli yüksek olması, bitkilerin büyüme ve dik durma mekanizmalarında doğrudan belirleyici bir fiziksel sonuç doğurur. Merkezi koful içi suyla dolu ve basınç altında bir balon gibi davranarak, bitkilere çıtır ve sert bir yapı kazandıran **turgor basıncı** adı verilen iç hidrostatik basıncı üretir. Bu basınç mekanizması, yaprak ve çiçek gibi yapıların dik konumda desteklenmesini sağlar ve turgor basıncında belirgin bir düşüş yaşanırsa hücre **plazmoliz** durumuna geçer.\n\nDİPNOT: P2 | KULLANILDI | Turgor pressure exerted by the vacuole is also essential in supporting plants in an upright position.\nDİPNOT: P3 | KULLANILDI | The central vacuole is found only in plant cells. It is filled with water and is pressurised, like a balloon.\n\nSu dengesinin ve buna bağlı olarak ortaya çıkan turgor basıncının düzenlenmesi, tonoplast zarında yer alan özel proteinler aracılığıyla hassas bir biçimde yürütülür. Tonoplast üzerinde bulunan ve su geçişini sağlayan **akuaporinler** ile potasyum iyonlarını koful içine ve dışına pompalayan taşıyıcılar aktif taşınma gerçekleştirir. Bu iyon hareketlerinin ardından **ozmoz** kuralı gereği su, koful içine doğru difüzyonla akar ve hücre duvarına karşı sürekli bir baskı oluşturur.\n\nDİPNOT: P2 | KULLANILDI | Proteins found in the tonoplast (aquaporins) control the flow of water into and out of the vacuole through active transport, pumping potassium (K+) ions into and out of the vacuolar interior.\n\nOluşan bu turgor basıncı sadece bitkinin dik durmasını sağlamakla kalmaz, aynı zamanda hücresel uzama sürecinde de zorunlu bir fiziksel güç kaynağıdır. Hücre duvarı **ekspansin** enzimlerinin eylemiyle kısmen gevşetildiğinde, daha az rijit hale gelen çeper kofulun içinden gelen turgor basıncı sayesinde genişler. Ayrıca merkezi koful, sitoplazmanın tüm içeriğini hücre zarına doğru ittiği için kloroplastların ışığa daha yakın konumda kalmasını temin eder.\n\nDİPNOT: P2 | KULLANILDI | Turgor pressure exerted by vacuoles is also required for cellular elongation: as the cell wall is partially degraded by the action of expansins, the less rigid wall is expanded by the pressure coming from within the vacuole.\n\n## İyon ve pH Dengesi\nSitoplazmadan kofulun içine proton taşınması, sitoplazmik pH stabilizasyonunu sağlar; aynı zamanda koful içerisini daha asidik hale getirerek hücrenin besinleri kofulun içine ya da dışına taşımak için kullanabileceği bir proton itici güç oluşturur. Bu süreç, koful zarında yer alan özel protein komplekslerinin düzenli çalışmasına dayanır. Kofulun içindeki düşük pH, aynı zamanda parçalayıcı enzimlerin (hidrolitik enzimler) işlev görebilmesi için elverişli ortamı yaratır. [12]\n\nAsidik pH değerinin sürdürülmesi ve proton gradyanının oluşturulmasında temel olarak iki farklı **proton pompası** görev yapar; bu pompaların ilki V-tipi H+-ATPaz, ikincisi ise H+-pirofosfatazdır. Bu enzimler enerji harcayarak protonları sitoplazmadan koful lümenine pompalar ve içerideki hidrojen iyonu derişimini artırır. Pompaların işlevinde herhangi bir aksama meydana gelmesi, koful içi asiditenin düşmesine ve dolayısıyla pH'a duyarlı hidrolitik enzimlerin inaktif hale gelmesine yol açar. [13]\n\nOluşan bu **proton itici güç**, zar boyunca bir elektrokimyasal gradyan meydana getirerek çözünen maddelerin ve besinlerin taşınmasını tetikler. Örneğin sıtma parazitinde bulunan bir **proton simporteri**, koful lümenindeki proton itici gücü kullanarak peptid gibi çözünen molekülleri zarın iki yanında hareket ettirir. Eğer bu proton itici güç ortadan kalkarsa, koful ile sitoplazma arasındaki madde alışverişi durur ve hücre içi metabolik dengesizlikler baş gösterir. [14]\n\n## Bitkilerde Fizyolojik İşlevler\nBitkilerde **merkezi koful** (central vacuole), hücre hacminin çok büyük bir kısmını kaplayarak bitkisel organizmanın hem büyümesini hem de mekanik direncini doğrudan belirleyen dinamik bir kompartmandır. Bu organelin en temel fizyolojik rollerinden biri, çimlenen bitkinin veya yaprak gibi organların ağırlıklı olarak su tüketerek son derece hızlı bir şekilde büyümesini sağlamaktır; zira koful, boyutunu hızla artırarak maliyetli bir hücre duvarı sentezine gerek kalmadan sitoplazmanın genişlemesine öncülük eder. [15]\n\n\nBu hacim artışı ve hücre uzaması, **tonoplast** (koful zarı) üzerinde yer alan **akuporinler** aracılığıyla suyun koful içine kontrollü geçişiyle ve aktif taşımayla koful lümenine pompalanan potasyum iyotları gibi çözünen maddelerin oluşturduğu ozmotik basınçla tetiklenir. Ozmoz kuralları gereği su, çözünen yoğunluğunun yüksek olduğu koful içine doğru diffüze olur ve bu durum hücre zarı ile duvarına doğru yönelen **turgor basıncı** adı verilen mekanik bir gerilim yaratır. Eğer bu su kaybı turgor basıncında belirgin bir düşüşe yol açarsa, hücre içi içerik büzüşür ve bitki plazmolize olur; bu süreç aksarsa bitki dik duruşunu destekleyen iç desteğini kaybeder. [16]\n\n\nYaratılan bu turgor basıncı aynı zamanda hücresel uzama için mutlak bir gerekliliktir çünkü hücre duvarı **ekspansin** proteinlerinin etkisiyle kısmen parçalandığında, daha az rijit hale gelen bu duvar içeriden gelen turgor basıncının itici gücüyle genişler. Bitkilerin dik bir pozisyonda desteklenmesini sağlayan bu basınç, aynı zamanda sitoplazmanın tüm içeriğini hücre zarına doğru iter ve bu sayede kloroplastların ışığa daha yakın konumlanmasını garanti eder. Bu mekanizmaların tümü, merkezi kofulun sadece bir depo alanı değil, bitki mimarisini ve fotosentez verimliliğini optimize eden aktif bir hidrolik motor olduğunu gösterir. [17]\n\n\nMerkezi kovalun bir diğer kritik fizyolojik işlevi, stomaların açılıp kapanmasını denetleyen **stoma hareketi** sürecidir; buradaki kofullar, stomata hücreleri içinde yer alan büyük miktarlardaki potasyum iyonlarını lümene pompalayarak veya lümenden dışarı salarak stomanın açılış ve kapanış mekanizmasını yönetir. Benzer şekilde, tohumlarda **protein cisimcikleri** adı verilen modifiye kofullar, çimlenme için mutlak surette gerekli olan depo proteinlerini güvenle muhafaza eder ve bitkinin yaşam döngüsünün en hassas evresinde bu rezervleri kullanıma sunar. [18]\n\n\nFizyolojik savunma mekanizmalarında da koful kritik bir eşik oluşturur; çünkü çoğu bitki, sitozoldeki kimyasallarla reaksiyona girecek maddeleri koful içinde ayrı tutar ve otçul bir canlı hücreyi parçaladığında bu iki bileşen birleşerek toksik maddeler üretir. Örneğin soğanda zarsal bütünlük bozulduğunda koful içeriği sitozolik enzimlerle temasa geçer ve bu kimyasal reaksiyonlar sonucunda bitkiyi otçullardan koruyan keskin savunma molekülleri sentezlenir. [19]\n\n## Hayvan Hücrelerinde Kofullar ve Vesikül Trafiği\nHayvan hücrelerinde kofullar, bitki hücrelerindeki devasa merkezi yapıların aksine, sayıca daha fazla fakat boyut olarak oldukça küçük yapılardır; hatta bazı hayvan hücrelerinde hiç koful bulunmaz. Bu organeller, hücre içindeki temel homeostatik dengeyi doğrudan sağlamaktan ziyade, hücre dışı ortamla madde alışverişini ve büyük çaplı taşıma süreçlerini koordine eden ikincil görevler üstlenir. Bu bağlamda kofullar, hücrenin madde yönetim ağının esnek birer bileşeni olarak işlev görür.\n\nDİPNOT: P2 | KULLANILDI | Animal vacuoles are smaller than their plant counterparts but also usually greater in number.\n\nHayvan hücrelerinde kofulların temel işlevlerinden biri, hücre içi maddelerin dış ortama verilmesini sağlayan **ekzositoz** sürecine aracılık etmektir. Bu süreçte, hücrede sentezlenen protein ve lipitler öncelikle **Golgi cisimciği** içinde **salgı granülleri** adı verilen keseciklerde paketlenir; ardından bu yapılar hücre zarına doğru taşınarak içeriklerini hücre dışı ortama salgılar. Bu mekanizmada kofullar, seçilmiş moleküllerin hücre dışına güvenle taşınmasını ve uzaklaştırılmasını sağlayan basit depolama kesecikleri olarak görev yapar.\n\nDİPNOT: P2 | KULLANILDI | Exocytosis is the extrusion process of proteins and lipids from the cell.\n\nEkzositozun tersi olan **endositoz**, maddelerin hücre dışından içeriye alınmasını sağlar ve farklı biçimlerde gerçekleşebilir. Bu döngünün en somut örneklerinden biri, mikroskop altında görülebilen bakteri, ölü doku veya benzeri materyallerin hücre tarafından sarılarak içeri alınması olan **fagositoz** sürecidir. Hedef materyal hücre zarı ile temas ettiğinde zar içe doğru katlanır ve bu invajinasyon boğumlanarak kopar; böylece içeri alınan materyal zarla çevrili bir kofulun içinde kalırken hücre zarı bütünlüğünü korur.\n\nDİPNOT: P5 | KULLANILDI | Phagocytosis (\"cell eating\") is the process by which bacteria, dead tissue, or other bits of material visible under the microscope are engulfed by cells.\n\nSıvı halde çözünmüş maddelerin hücreye alnmasını sağlayan **pinositoz** da fagositoza benzer şekilde işler; aradaki temel fark, bu süreçte hücreye alınan maddelerin çözelti halinde bulunması ve mikroskop altında doğrudan seçilememesidir. Hem fagositoz hem de pinositoz süreçleri, içeri alınan materyallerin parçalanmasını ve sindirimini tamamlamakla görevli **lizozom** organelleri ile iş birliği içinde gerçekleştirilir. Bu ortak çalışma sayesinde hayvan hücreleri, dış ortamdan aldıkları yapı taşlarını güvenle işler ve hücresel atıkları bertaraf eder.\n\nDİPNOT: P5 | KULLANILDI | Pinocytosis (\"cell drinking\") is essentially the same process, the difference being that the substances ingested are in solution and not visible under the microscope.\n\n## Endositoz Türleri: Fagositoz ve Pinositoz\nSıvı halde çözünmüş maddelerin hücreye alınmasını sağlayan **pinositoz** da fagositoza benzer şekilde işler; aradaki temel fark, bu süreçte hücreye alınan maddelerin çözelti halinde bulunması ve mikroskop altında doğrudan seçilememesidir. [20]\n\n\nHem fagositoz hem de pinositoz süreçleri, içeri alınan materyallerin parçalanmasını ve sindirimini tamamlamakla görevli **lizozom** organelleri ile iş birliği içinde gerçekleştirilir. Bu ortak çalışma sayesinde hayvan hücreleri, dış ortamdan aldıkları yapı taşlarını güvenle işler ve hücresel atıkları bertaraf eder. [21]\n\n## Madde Depolama ve Atık Yönetimi\nHücreler, dış ortamdan aldıkları veya metabolik faaliyetler sonucunda ürettikleri çeşitli molekülleri güvenli bir şekilde saklamak ve zararlı yapıları hücre içi diğer kısımlardan yalıtmak zorundadır; bu bağlamda **koful**, hücre içinde madde depolama ve atık yönetimi işlevlerini yerine getiren temel bir zarlı bölmedir. Bu organel, seçici geçirgen bir bariyer olan lipit çift katmanlı yapısı sayesinde, potansiyel olarak hücreye zarar verebilecek maddeleri sitoplazmadan izole eder ve böylece hücresel bütünlüğü korur.\n\n\nHücre içi atıkların ve tehlikeli bileşiklerin depolanması sürecinde koful, zararlı maddelerin sitoplazmik enzimlerle temasını engeller; örneğin bazı bitkiler, otçul canlılar tarafından parçalandıklarında toksik kimyasallar oluşturan öncül molekülleri kofullarda ayrı tutar. Bu mekanizma, soğan doğrandığında veya sarımsak ezildiğinde gerçekleşen kimyasal reaksiyonlara benzer şekilde, normal koşullarda birbirinden yalıtılmış olan maddelerin hücre hasarı durumunda bir araya gelerek savunma ürünleri üretmesini sağlar. [22]\n\n\nBitki tohumlarında, çimlenme için gerekli olan proteinler koful kökenli modifiye yapılar olan protein cisimciklerinde depolanırken; mantar hücrelerinde ise stronsiyum, kobalt ve kurşun gibi toksik iyonlar koful içine taşınarak hücrenin geri kalanından uzaklaştırılır. Bu iyon yalıtımı, ağır metallerin veya zararlı kimyasalların hücresel metabolizmayı ve enzimatik süreçleri aksatmasını önleyen hayati bir detoksifikasyon adımıdır. [23]\n\n\nAtık yönetimi ve hücresel kalite kontrolünün bir diğer kritik basamağı olan **otofaji**, koful veya lizozom benzeri yapılar aracılığıyla yürütülür; bu süreç, hücre içindeki hasarlı bileşenlerin ve katlanma hatası yapmış proteinlerin yıkımını ve geri dönüşümünü sağlar. Otofaji mekanizması, hücre içi biyojenez ile yıkım arasındaki dinamik dengenin korunmasında rol oynar ve zamanla biriken hatalı yapıların uzaklaştırılamaması durumunda hücresel işlevlerde bozulmalara yol açar. [24]\n\n## Patojen Barındıran Kofullar\nZorunlu hücre içi patojenlerden biri olan **Coxiella burnetii**, Q humması etkeni olarak bilinir ve konak hücre içerisindeki endositik trafiği manipüle ederek özelleşmiş bir **Coxiella Containing Vacuole** (CCV) oluşturur. Enfeksiyon süreci, bakterinin yüzey reseptörlerine (lipid sal ile ilişkili integrin alfa-v beta-3 dahil) bağlanması, aktin iskeletinin yeniden şekillenmesi ve membran düzenlenmesi yoluyla **fagositoz** ile başlar. Konak hücreye girişin ardından, bakteri içeren fagozom endositik yoldan ilerleyerek fagozolizoma olgunlaşır ve buradaki asidik pH, bakteriyel metabolizmayı aktive ederek farklılaşmayı tetikler. [25]\n\n\nOluşan bu ilk yapının ardından, enfeksiyonun 24. saatine doğru pH yükselerek yaklaşık 5.2 değerinde dengelenir ve bakteri küçük, dar bir koful içerisinde bir ila iki kez çoğalır. Enfeksiyondan sonraki 24 ila 48 saatlik süreçte CCV ile konak endozomları, lizozomları ve otolizozomlar arasındaki füzyon (kaynaşma), kofulun hızla genişlemesini sağlar. Olgunlaşmış CCV, bakteriyel replikasyonun üstel evresini destekleyen, dakikada veya saatte katlanarak büyümeyi sağlayan ve bakterinin 10-12 saatlik ikilenme süresine imkan tanıyan orta derecede asidik büyük bir organeldir. [26]\n\n\nBakterinin bu koful içerisinde hayatta kalması ve çoğalması, konak hücredeki **lipid homeostazı** (lipid dengesi) mekanizmalarının etkin bir şekilde manipülasyonuna bağlıdır. Enfekte makrofajlarda triaçilgliseroller (TAG) ve kolesterol esterleri gibi nötral lipidleri depolayan dinamik hücresel organeller olan lipid damlacıkları artış gösterir ve koful bu süreçte konak lipidlerini aktif olarak kullanır. Konak hücre lipidleri, hem immün savunmada aracı olarak görev yapar hem de bakterinin yapısal bütünlüğü ve enerji ihtiyacı için vazgeçilmez kaynaklar oluşturur. [27]\n\n\nBu süreçte koful zarındaki fosfotidilinositol fosfatlar (**PIP**) protein bağlanma bölgeleri olarak işlev görür ve CCV'nin genişlemesi için gereken sinyal iletimi ile veziküler trafiği yönlendirir. Bakterinin salgıladığı **T4BSS** efektör proteinleri, özellikle PI(3)P ve PI(4)P olmak üzere koful zarındaki PIP türlerini doğrudan düzenleyerek konak proteinlerinin alımını kontrol eder. Örneğin CvpB ve CvpE gibi efektör proteinler, lipid kinazların işleyişine müdahale ederek koful zarındaki PIP bileşimini stabilize eder ve kofulun büyümesini, lizozomal dinamiklerin değişmesini tetikler. [28]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "A vacuole () is a membrane-bound organelle which is present in plant and fungal cells and some protist, animal, and bacterial cells."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Vacuoles are essentially enclosed compartments which are filled with water containing inorganic and organic molecules including enzymes in solution, though in certain cases they may contain solids which have been engulfe…"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "The function and significance of vacuoles varies greatly according to the type of cell in which they are present, having much greater prominence in the cells of plants, fungi and certain protists than those of animals an…"
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Antonie van Leeuwenhoek described the plant vacuole in 1676."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "In 1885, de Vries named the vacuole membrane as tonoplast."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Christian de Duve discovered mammalian lysosomes using biochemical methods in the mid-1970s."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Because lysosomes share many properties with vacuoles across taxonomic kingdoms, the notion that vacuoles and lysosomes are distinct organelles is more historical than functional."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Vacuole",
+    "u": "https://en.wikibooks.org/wiki/Cell_Biology/Organelles",
+    "tur": "Kullanıldı",
+    "alinti": "Like the cell membrane, they are comprised of a lipid bilayer that functions as a selectively permeable barrier to regulate movement of materials into and out of the compartment."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Yorumlandı",
+    "alinti": "In 1885, de Vries named the vacuole membrane as tonoplast."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "A vacuole is surrounded by a membrane called the tonoplast (word origin: Gk tón(os) + -o-, meaning “stretching”, “tension”, “tone” + comb. form repr. Gk plastós formed, molded) and filled with cell sap."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Also called the vacuolar membrane, the tonoplast is the cytoplasmic membrane surrounding a vacuole, separating the vacuolar contents from the cell's cytoplasm."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Transport of protons from the cytosol to the vacuole stabilizes cytoplasmic pH, while making the vacuolar interior more acidic creating a proton motive force which the cell can use to transport nutrients into or out of t…"
+   },
+   {
+    "n": 13,
+    "ad": "The Digestive Vacuole of the Malaria Parasite: A Specialized Lysosome.",
+    "u": "https://europepmc.org/article/PMC/PMC10974218",
+    "tur": "Kullanıldı",
+    "alinti": "The acidic pH of the Plasmodium digestive vacuole is maintained by two proton pumps. As is also seen in plants, one pump is a V-type H+-ATPase and the other pump is a H+-pyrophosphatase [38]."
+   },
+   {
+    "n": 14,
+    "ad": "The Digestive Vacuole of the Malaria Parasite: A Specialized Lysosome.",
+    "u": "https://europepmc.org/article/PMC/PMC10974218",
+    "tur": "Kullanıldı",
+    "alinti": "CRT may be a proton symporter that utilizes the proton-motive force of the digestive vacuole to move solutes across the membrane [64]."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "By increasing in size, allowing the germinating plant or its organs (such as leaves) to grow very quickly and through using up mostly just water."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Aside from storage, the main role of the central vacuole is to maintain turgor pressure against the cell wall."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Turgor pressure exerted by vacuoles is also required for cellular elongation: as the cell wall is partially degraded by the action of expansins, the less rigid wall is expanded by the pressure coming from within the vacu…"
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "In seeds, storing proteins needed for germination (these are kept in 'protein bodies', which are modified vacuoles)."
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Most plants store chemicals in the vacuole that react with chemicals in the cytosol."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Pinocytosis (\"cell drinking\") is essentially the same process, the difference being that the substances ingested are in solution and not visible under the microscope."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Phagocytosis and pinocytosis are both undertaken in association with lysosomes which complete the breakdown of the material which has been engulfed."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Most plants store chemicals in the vacuole that react with chemicals in the cytosol."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "In seeds, storing proteins needed for germination (these are kept in 'protein bodies', which are modified vacuoles)."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Vacuole",
+    "u": "https://en.wikipedia.org/wiki/Vacuole",
+    "tur": "Kullanıldı",
+    "alinti": "Vacuoles also play a major role in autophagy, maintaining a balance between biogenesis (production) and degradation (or turnover), of many substances and cell structures in certain organisms."
+   },
+   {
+    "n": 25,
+    "ad": "Mechanisms of lipid homeostasis in the Coxiella Containing Vacuole.",
+    "u": "https://europepmc.org/article/PMC/PMC12224891",
+    "tur": "Kullanıldı",
+    "alinti": "CCV formation begins with C. burnetii phagocytosis, during which the bacterium binds to surface receptors, including the lipid raft-associated integrin αvβ3, to initiate actin cytoskeleton remodeling and membrane rearran…"
+   },
+   {
+    "n": 26,
+    "ad": "Mechanisms of lipid homeostasis in the Coxiella Containing Vacuole.",
+    "u": "https://europepmc.org/article/PMC/PMC12224891",
+    "tur": "Kullanıldı",
+    "alinti": "Within 24 hours, the pH elevates and stabilizes at ~pH 5.2, and the bacteria undergo one or two rounds of replication in a small and tight-fitting vacuole [13,14]."
+   },
+   {
+    "n": 27,
+    "ad": "Mechanisms of lipid homeostasis in the Coxiella Containing Vacuole.",
+    "u": "https://europepmc.org/article/PMC/PMC12224891",
+    "tur": "Kullanıldı",
+    "alinti": "Lipid droplets (LDs) are dynamic cellular organelles that store neutral lipids such as triacylglycerols (TAG) and cholesterol esters (CE)."
+   },
+   {
+    "n": 28,
+    "ad": "Mechanisms of lipid homeostasis in the Coxiella Containing Vacuole.",
+    "u": "https://europepmc.org/article/PMC/PMC12224891",
+    "tur": "Kullanıldı",
+    "alinti": "Phosphatidylinositol phosphates (PIPs) on the membrane of bacterial-containing vacuole membranes act as protein docking sites, influencing signal transduction and vesicular trafficking events required for CCV expansion a…"
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Vacuole",
+   "https://en.wikibooks.org/wiki/Cell_Biology/Organelles",
+   "https://europepmc.org/article/PMC/PMC10974218",
+   "https://europepmc.org/article/PMC/PMC12224891"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
