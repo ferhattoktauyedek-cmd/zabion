@@ -11576,5 +11576,340 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerPlazmit": {
+  "baslik": "Plazmit",
+  "baglanti": [
+   "g3",
+   "g2",
+   "Hücreler ve virüslerProkaryot hücreler",
+   "Hücreler ve virüslerBakteriler",
+   "Hücreler ve virüslerE. coli",
+   "Hücreler ve virüslerArkeler",
+   "FilogeniYatay gen aktarımı"
+  ],
+  "metin": "## Plazmit Nedir ve Hücre İçindeki Yeri\n**Plazmit Nedir ve Hücre İçindeki Yeri**\n\n**Plazmit**, hücre içerisinde kromozomal DNA'dan fiziksel olarak ayrı duran ve bağımsız bir şekilde çoğalabilen küçük, dairesel veya doğrusal yapıda bir **ekstrakromozomal DNA** molekülüdür. Bu yapılar en yaygın olarak bakteri ve arkelerde çift sarmallı dairesel DNA molekülleri şeklinde bulunur, ancak bazen ökaryotik organizmalarda da var olurlar. Hücrenin ana kromozomu, normal yaşam koşulları altında hayatta kalmak için gereken tüm esansiyel genetik bilgiyi barındırırken, plazmitler genellikle çok küçüktür ve özel durumlar için ek genler taşırlar. [1]\n\n\nTarihsel süreçte bu terim ilk olarak 1952 yılında Amerikan moleküler biyolog Joshua Lederberg tarafından, kromozom dışındaki her türlü kalıtımsal belirteci tanımlamak amacıyla ortaya atılmıştır. İlk dönemlerde bakteriyofajları da kapsayan bu tanım, zaman içinde daraltılarak virüslerden ayrılmış; yalnızca kromozomun dışında (veya baskın olarak dışında) var olan, özerk olarak çoğalabilen ve genetik elementlerin akraba olmayan bakteriler arasında taşınmasına katkıda bulunan yapılar olarak rafine edilmiştir. [2]\n\n\nProkaryotlardaki evrimsel rolü bağlamında plazmitler, canlıların hızla değişen çevresel koşullara uyum sağlamasını kolaylaştıran dinamik araçlardır. Bakteriyel popülasyonlarda sıklıkla antibiyotik direnci, virülans (hastalık yapma yeteneği), ikincil metabolizma ve biyoremediasyon gibi özel koşullarda avantaj sağlayan faydalı genler taşıdıkları için evrimsel açıdan kritik bir esneklik sunarlar. Kromozomun taşıdığı temel yaşamsal yükü artırmadan, bu tür ek işlevsel genleri barındırıp aktarabilmeleri, prokaryotların gen havuzunu zenginleştirerek doğal seçilim karşısında hayatta kalma şansını doğrudan artırır.\n\n## Temel Yapısal Özellikler ve Boyut Çeşitliliği\nDoğal olarak bulunan plazmitler, fiziksel özelliklerinde büyük çeşitlilik gösterir. Bu moleküllerin boyutu, 1 kilobaz çiftinden (kbp) küçük mini-plazmitlerden, birkaç megabaz çiftine (Mbp) ulaşabilen büyük megaplazmitlere kadar geniş bir aralıkta değişir; üst sınırda bir megaplazmit ile minikromozom arasında neredeyse fark kalmaz [P4]. Plazmitler genel olarak dairesel yapıda olmakla birlikte, doğrusal formdaki plazmit örnekleri de bilinmektedir [P4]. Doğrusal plazmitler, uç kısımlarını çoğaltmak için özel mekanizmalara ihtiyaç duyar [P4]. Bu yapısal çeşitlilik, molekülün hücre içindeki davranışını ve replikasyon mekanizmalarını doğrudan belirler. [3]\n\nPlazmitler, bir hücrede bireysel olarak birden fazla sayıda bulunabilir ve bu sayı hücre başına birden yüzlerce hatta binlere kadar çıkabilir [P2, P27]. Bir hücrede normal koşullar altında bulunabilen özdeş plazmit kopya sayısı **kopya sayısı** olarak adlandırılır [P2]; bu sayı, replikasyon başlangıcının nasıl düzenlendiğine ve molekülün boyutuna bağlıdır [P2]. Daha büyük plazmitler genellikle daha düşük kopya sayılarına sahip olma eğilimindedir [P2]. Örneğin, küçük boy plazmitlerin yüzlerce kopyası bulunabilirken, yüksek kopya sayısına sahip olması amacıyla seleksiyona uğratılmış bazı yapay plazmitlerin binlerce kopyası olabilir [P27]. Kopya sayısının düşük veya yüksek olması, plazmitin hücre içindeki idame stratejilerini ve hücre bölünmesi sırasında yavrulara aktarılma risklerini doğrudan etkiler.\n\n## Replikasyon Orijini ve Özerk Çoğalma\nHer plazmidin hücre içerisinde bağımsız bir şekilde kopyalanabilmesi için **replikasyon orijini** adı verilen özel bir DNA dizisine sahip olması zorunludur; bu temel birim bir **replikon** olarak nitelendirilir. Tipik bir bakteriyel replikonda plazmide özgü replikasyon başlangıç proteini geni olan **Rep proteinleri**, iteron adı verilen tekrar eden birimler, DnaA kutuları ve bu dizilere komşu AT zengini bir bölge bulunur. Daha küçük yapılı plazmitler kendi kopyalarını üretebilmek için konak hücrenin temel replikasyon enzimlerinden yararlanırken, daha büyük plazmitler yalnızca kendi kopyalanmalarına hizmet eden özel genler taşıyabilir. [4]\n\n\nHücre bölünmesi sırasında genetik kararlılığın korunması ve plazmitlerin yayılması için replikasyon süreci hayati bir biyolojik adımdır ve kromozomal DNA'dan farklı olarak büyük ölçüde özerk bir şekilde gerçekleşir. Bu özerklik, plazmitin taşıdığı replikasyon orijininin, yine aynı plazmit tarafından kodlanan spesifik bir **Rep proteini** tarafından tanınmasıyla sağlanır. Bu bağımsızlık mekanizması sayesinde plazmitler farklı konaklarda kararlı biçimde çoğalabilir ve özellikle direnç ile virülans genlerinin aktarılmasında kritik bir araç işlevi görür. [5]\n\n\nÖzerk çoğalmanın ilk basamağını tetikleyen bu plazmit kökenli Rep proteinleri ile konak bakterinin kromozomal replikasyon başlatıcısı olan DnaA proteini birincil dizi homolojisinden yoksundur. Evrimsel olarak tamamen farklı soy hatlarından türedikleri için standart dizi hizalama algoritmaları bu proteinler arasında anlamlı bir kimlik yüzdesi hesaplayamaz; nitekim DnaA korunmuş DNA bağlanma alanına güvenirken, Rep proteinleri özgün plazmit orijinlerine bağlanmak için farklı **Kanatlı-Sarmal (Winged-Helix)** alanları kullanır. Bu köklü moleküler ayrışma, orijin dizilerinin birbiriyle değiştirilememesini garantiler ve plazmit replikasyonuna müdahale eden ajanların konak kromozomal DNA sentezine zarar vermesini engeller. [6]\n\n\nPlazmitler, kendi replikasyonlarını gerçekleştirebilmek amacıyla konak hücrenin temel replikasyon makinelerini ödünç almak zorundadır ve bu amaçla kritik alım düğümleri olarak işlev gören özel **protein-protein etkileşim arayüzleri** evrimleştirmiştir. Örneğin Rep proteinleri, konak hücreye ait olan **DnaB helikaz** veya **DnaG primaz** enzimlerini doğrudan yakalayıp plazmit orijinine yüklemek için hidrofobik etkileşim yüzeyleri kullanır. Bu etkileşim noktaları konak hücrenin hayatta kalması için espiyel değildir çünkü konak hücre kendi kromozomal orijininde DnaB'yi toplamak için yerel DnaA proteinine güvenir, bu da plazmit kaynaklı kaynak akışının konak kromozomuna zarar vermeden seçici olarak kesilebilmesini sağlar. [7]\n\n## Antibiyotik Direnci ve Seçilim Avantajı\nAntibiyotik direncinin yayılımı ve plazmitlerin bu süreçteki rolü, modern mikrobiyolojinin temel çalışma alanlarından birini oluşturur. Tarihsel olarak **R faktörü** (direnç faktörü), bir **direnç determinantı** (R determinantı) ile bir **direnç transfer faktörü** (RTF) bileşenini aynı yapıda barındıran ve ilk kez 1959 yılında keşfedilen bir plazmit türü olarak tanımlanmıştır. Bu iki bileşen aynı hücrede mevcut olduğunda etkili olurken, direnç transfer faktörü tek başına ilaç direnci geliştirememektedir; çünkü asıl direnç determinantı iletilmediği sürece fenotipik direnç ortaya çıkmaz. Benzer şekilde, **R plazmitleri** (direnç plazmitleri), yapılarında antibiyotiklere veya zehirlere karşı direnç genleri barındıran ve aynı zamanda bakteriyel pilus üretimine yardımcı olarak konjugasyonu tetikleyen ekstrakromozomal elemanlardır. Bu genetik yapılar, duyarlı bakterilerin hiçbir kromozomal mutasyon geçirmeksizin \"hazır\" bir çoklu ilaç direnci fenotipi edinmesini sağlar. [8]\n\n\nPlazmitler tarafından kodlanan **geniş spektrumlu beta-laktamazlar** (ESBL'ler, örneğin *blaCTX-M*, *blaNDM-1* ve *blaKPC* genleri), bakterilerin antimikrobiyal ajanların etkilerinden küresel ölçekte kaçmasını sağlayan kritik moleküler silahlar olarak görev yapar. Konak bakteri, tıpkı kendi antibiyotik direncini sağlayan proteinleri üretirken olduğu gibi, plazmit taşıdığı sırada uyarılabilir ve bu durum genetik materyalin eklenmesiyle büyük miktarlarda protein sentezlenmesine olanak tanır. Çoğu plazmit, içinde bulundukları bakteriye selektif avantaj sağlayan, bakteriyi bir antibiyotiğe dirençli kılan özellikler kodlar; ancak bu genlerin taşınması ve idamesi hücre için enerji maliyeti doğurur. Seçilim baskısının ortadan kalkması durumunda, bu enerji harcamasının gerekçesi kalmadığı için plazmitler hücreler tarafından kaybedilebilir. [9]\n\n\nBakteriyel popülasyonlarda geleneksel tedavi stratejileri neredeyse yalnızca hücre duvarı sentezini engelleyen beta-laktamlar, DNA replikasyonuna müdahale eden kinolonlar ve protein translasyonunu baskılayan aminoglikozitler gibi bakterisit veya bakteriyostatik ajanlara dayanmıştır. Bu ajanlar duyarlı bakterileri hızla ortadan kaldırırken, taşıdıkları direnç plazmitlerinin yatay gen aktarımı yoluyla mikrobiyal topluluk içinde yayılmasını engelleyemez. Aksine, antibiyotiklerin yarattığı **seçilim baskısı** (selektif baskı), duyarlı suşları temizlerken direnç mutasyonlarına sahip suşlara ekolojik bir avantaj sağlar ve dirençli klonların kolonizasyonunu iletimini tetikler. Bu durum, antibiyotik tedavisinin altın çağının solmasına ve antikor direncinin küresel bir halk sağlığı tehdidi haline gelmesine yol açmıştır. [10]\n\n\nBu krizle başa çıkmak amacıyla araştırmaların odak noktası, bakterileri doğrudan öldürmek yerine direnç plazmitlerinin konakçılardan eliminasyonunu hedefleyen **plazmit kürlemesi** stratejisine kaymıştır. Genetik direnç determinantlarının uzaklaştırılması, bakterileri duyarlı bir fenotipene geri döndürür ve onları geleneksel dar spektrumlu antibiyotiklere karşı yeniden savunmasız hale getirir. Parinhibisyonundan sağ kurtulan bakterilerde direncin kalıcı olmamasının temel nedeni **asimetrik kalıtım** mekanizmasıdır; plazmit hücre bölünmesi sırasında aktif olarak ayrılamadığında, oluşan yavru hücrelerin birinde kaçınılmaz olarak kaybolur. Plazmid içermeyen bu yavru hücreler tamamen canlı olmakla birlikte direnç determinantlarından arındırılmış durumdadır ve konvansiyonel antibiyotiklerle hızlı bir şekilde elimine edilebilirler. [11]\n\n## Yatay Gen Aktarımı ve Konjugasyon\nBakteriler genetik bilgiyi dikey olarak ebeveyn hücreden yavru hücrelere aktarırken, aynı zamanda hücreler arasında **yatay gen aktarımı** (HGT) adı verilen süreçle de paylaşabilirler; bu süreç rastgele mutasyonlardan çok daha hızlı bir şekilde yeni metabolik ve direnç fenotiplerinin kazanılmasını sağlar. Bu aktarımın mikrobiyal topluluklar içinde en yaygın ve baskın yolu **konjugasyon**dur ve bu mekanizma, özellikle antimikrobiyal direnç genlerinin ve virülans faktörlerinin küresel çapta yayılmasında kritik bir rol oynar. [12]\n\nKonjugatif vektörler sınıfında yer alan **konjugatif plazmit**ler, kendilerini başka bir hücreye aktarabilmek için gerekli olan tüm genetik şifreyi taşırken, taşıdıkları bu genler sayesinde prokaryotik evrimin en güçlü itici güçlerinden biri olarak görev yaparlar. Plazmitlerin hücreler arası bu yayılım kapasitesi ve toplam hareketlilik potansiyeli, onları **mobilome** kavramının ayrılmaz bir bileşeni haline getirir.\n\nKonjugatif plazmitler, hücreler arasında fiziksel teması ve DNA transfer kanalını oluşturmak için **tip IV sekresyon sistemi** (T4SS) adı verilen karmaşık bir zar transmembran protein düzenini kodlar. Bu sistemin kalbinde yer alan VirB/VirD4 homologları ve enerji sağlayıcı Tra ATPazlar koordineli bir şekilde çalışarak eşleşme çifti oluşumunu tetikler ve hücreler arası uzanan **pilus** yapısının kurulmasını sağlar. [13]\n\nPilus yapısı alıcı hücreye tutunup onu yaklaştırdığında, plazmit DNA'sı transfer için özel bir hazırlık sürecinden geçer ve bu aşamada **relaksaz** enzimi devreye girer. Relaksaz, yardımcı proteinlerin desteğiyle plazmit aktarım orijini olan **oriT** bölgesindeki fosfodiester bağını spesifik olarak keser ve 5' ucuna kovalent olarak bağlanarak T-ipliciğini oluşturur; bu tek sirküler iplik daha sonra T4SS kanalı aracılığıyla alıcı hücreye sevk edilir. [14]\n\nBütün bu mekanik ve moleküler süreçlerin aksaması durumunda, örneğin T4SS kanalını oluşturan proteinler arası etkileşimler engellenirse veya enerji sağlayan ATPazların aktivitesi durdurulursa, donör ve alıcı hücreler arasında eşleşme çifti oluşumu kesintiye uğrar ve yatay gen aktarımı durdurulur. Benzer şekilde relaksaz enzimi hedef alınarak oriT bölgesindeki kesim engellenirse, plazmit tek sirküler formda kalamaz ve alıcı bakterinin içine transfer edilemez. [15]\n\n## Bölünme ve Kararlılık Sistemleri\nBakteri hücrelerinin bölünmesi sırasında plazmitlerin yavru hücrelere eksiksiz ve aktif bir şekilde aktarılmasını güvence altına alan moleküler mekanizmaya **bölünme sistemi** adı verilir. Özellikle hücre içinde tek veya çok düşük kopya sayısıyla bulunan düşük kopya sayılı plazmitler için, genetik kararlılık sadece rastgele difüzyona bırakılamayacak kadar kritiktir. Bu nedenle söz konusu sistemler, rastgele ayrışma nedeniyle plazmitin yavru hücrelerden birinde kaybolmasını engellemek zorundadır. [16]\n\n\nKanonik bir bölünme sistemi temel olarak üç bileşenden meydana gelir: cis etkili sentromere benzer bir bölge olan **parS bölge**si, ATPase aktivitesine sahip **ParA** proteini ve CTPase ile DNA bağlama yeteneği taşıyan **ParB** proteini. Ayrışma süreci ParB proteininin kondensasyonu ile başlar ve ParB molekülü bir CTP bağımlı moleküler anahtar olarak işlev görür. CTP molekülüne bağlanan ParB dimerleri parS bölgesinde nükleatlanır ve sıvı benzeri bir kondensat oluşturmak üzere faz ayrımına uğrar. [17]\n\n\nBu CTP hidroliz döngüsü, geçici bir boyutlu kayma ve üç boyutlu protein-DNA köprülenmesini tetikleyerek etraftaki DNA'yı sürekli olarak yoğunlaştırır ve devasa bir nükleoprotein kompleksinin oluşumunu sağlar. ParB yoğunlaşmasının ardından plazmitin hareketi dinamik bir ParA konsantrasyon gradyanı tarafından yönlendirilir. ParA-ATP dimerleri konak nükleoidine spesifik olmayan bir şekilde bağlanarak yoğun, sol el sarımlı hekzagonal filamentli bir halı yapısı oluşturur. [18]\n\n\nBüyük ParB-parS kompleksi nükleoid üzerindeki bu ParA ile dinamik olarak etkileşime girerek onun ATPase aktivitesini güçlü bir şekilde uyarır. Gerçekleşen yerel ATP hidrolizi ParA'nın DNA'dan ayrışmasına yol açar ve hareket eden plazmitin hemen arkasında nükleoid ile ilişkili bir ParA seyreltilme bölgesi oluşturur. Plazmit, ParA-ATP yoğunluğunun yüksek olduğu bölgelere doğru bu konsantrasyon gradyanı üzerinde sürekli difüzyona uğrayarak gradyan sörfü mekanizmasıyla nükleoid boyunca yönlü bir şekilde taşınır ve yavru hücrelere doğru ayrışır. [19]\n\n\nBakteri hücrelerinin kopya sayısı kontrolü ve hücre bölünmesi sırasında eşit dağılımı sağlamak adına kullandığı bir diğer kritik mekanizma ise **bağımlılık sistemi** veya diğer adıyla ayrılma sonrası öldürme sistemi olan **PSK sistemi**dir. Bu sistemler, uzun ömürlü bir zehir proteini ile kısa ömürlü bir panzehir molekülünü birlikte kodlar. Plazmiti bünyesinde tutan yavru hücreler hayatta kalırken, plazmitin bir kopyasını alamayan hücreler ana hücreden kalan bu kalıntı zehrin etkisiyle ölür veya büyüme hızında ciddi bir düşüş yaşar. [20]\n\n## Plazmit Etkileşimleri ve Rekabet\nBakteri hücreleri içerisinde yer alan plazmitler, birbirleriyle faydalı ortaklıklardan şiddetli antagonistik mücadelelere kadar uzanan karmaşık bir etkileşim ağı sergilerler. Bu etkileşimler, konak hücre düzeyinde veya daha geniş popülasyon ölçeğinde gerçekleşerek plazmit kararlılığını, zindelik maliyetini ve konjugasyon hızlarını doğrudan belirler. Örneğin aynı hücrede ortak olarak bulunan plazmitler arasında gözlenen epitetik etkileşimler, bu moleküllerin taşıdığı maliyetleri maskeleyerek **plazmit stabilitesi**ni artırabilir. Benzer şekilde, kendi kendine aktarılabilen konjugatif plazmitler, karşılıklı etkileşimler sayesinde bireysel transfer oranlarını yükseltebilir ve dinamik ortamlarda avantaj sağlayabilir. [21]\n\n\nBakteri genomları sıklıkla tesadüfi beklenen değerlerden çok daha yüksek oranlarda birden fazla farklı plazmit barındırır ve tek bir hücre 20'den fazla ayrı plazmit taşıyabilir. Bu çoklu barınma durumu, büyük konjugatif plazmitlerin oluşturduğu topluluklarda zindelik maliyeti ile transfer dinamiklerinin dengelenmesiyle şekillenir. Taşıma maliyeti spesifik plazmit çiftine bağlı olarak pozitif ya da negatif epitetik özellikler gösterebilir ve sinerjistik etkileşimler plazmit popülasyonlarının uzun vadeli kalıcılığını destekler. Bununla birlikte, yeni edinilen maliyetli bir plazmit, daha önceki adaptasyon süreçleri sayesinde stabilize edilebilir ve bu durum **çoklu plazmit barındıran genomlar**ın ortaya çıkışını kolaylaştırır. [22]\n\n\nKonak merkezli seçilim, bakteri için maliyetli olan plazmit kombinasyonlarını elimine ederken toplam bakteriyel zindeliği artıran eşsiz kombinasyonları destekler ve bu sayede plazmit ko-okuzyonunu doğrudan şekillendirir. Ortak konak hücrede yaşayan plazmitler tamamlayıcı işlevler kodladıklarında, dalgalanan çevresel koşullarda bakterinin adaptasyon yeteneğini artırırlar. Özellikle halk sağlığı açısından kritik olan çoklu antibiyotik direnci ve virülans faktörlerinin aynı hücrede bir araya gelmesi bu duruma örnek teşkil eder. Bu tür ortak bulunma durumları, genetik **rekombinasyon**u teşvik ederek her iki özelliği de taşıyan hibrit plazmitlerin üretilmesine zemin hazırlayabilir. [23]\n\n\nYakın akraba plazmitler, aynı bakım ve replikasyon sistemlerine bağımlı olmalarının pasif bir sonucu olarak **plazmit uyumsuzluğu** yoluyla hücre içinde doğrudan rekabet ederler. Paylaşılan replikasyon makineleri ya da ortak ayrışma sistemleri, tekil plazmitler yerine tüm plazmit havuzu üzerinden etki göstererek kopya sayısı eşitsizliklerine ve stokastik kayıplara yol açar. Bu çatışma, benzer replikonların aynı hücrede ortak bulunmasını önlemek adına güçlü bir seçilim baskısı yaratır ve plazmitler savunma stratejileri geliştirmiştir. Hücrelerin benzer ve uyumsuz plazmitleri dışarıdan edinmesini engellemek için **yüzey dışlanması** ve **giriş dışlanması** olmak üzere iki temel mekanizma evrimleşmiştir. [24]\n\n\nYüzey dışlanması, alıcı bakterinin dış zarında bulunan TraT lipoproteini aracılığıyla yürütülür ve verici ile alıcı hücreler arasında kararlı çiftleşme çiftlerinin oluşumunu engelleyerek konjugasyon verimliliğini yaklaşık 10 kat azaltır. Giriş dışlanması ise daha geç bir aşamada, DNA aktarımı sırasında veya sonrasında devreye girer ve konjugasyon verimliliğinde çok daha büyük bir düşüşe neden olur. Bu süreç, alıcı hücrenin iç zarında konumlanan TrbK veya Exc gibi spesifik proteinler tarafından gerçekleştirilir; bazen bu proteinlerin işlev görebilmesi için verici hücrede de bulunması gerekir. Her ne kadar bu dışlama sistemleri geleneksel olarak fojardaki süperenfeksiyon dışlanmasına benzer şekilde plazmit spesifik kabul edilse de, akraba olmayan plazmitlerle de etkileşime girebildikleri gösterilmiştir. [25]\n\n\nAkraba olmayan plazmitler arasındaki rekabet ise aktif bir nitelik taşır ve birincil işlevi diğer plazmitleri engellemek olan, kendi replikasyon ve idamesi için zorunlu olmayan özel **anti-plazmit sistemleri**ni gerektirir. Akraba olmayan bu replikonların aynı hücrede veya popülasyonda ortak bulunması, sınırlı hücresel kaynakların tükenmesi veya metabolik yeniden kablolama gibi geniş fizyolojik adaptasyonların tetiklenmesi yoluyla konak zindeliğini düşürebilir. Ayrıca bu ortak yaşam, spesifik genetik lokuslar arasındaki işlevsel etkisizliklere, konjugasyon verimliliklerinin azalmasına ve konjugasyona bağımlı faj predasyonuna maruz kalma riskinin artmasına neden olur. Uyumsuzluk probleminden farklı olarak bu tür mekanik çözümü olmayan çatışmalar, seçilimin akraba olmayan rakiplere doğrudan etki edebilen stratejileri desteklemesine neden olur. [26]\n\n\nBakteriyel bağışıklık sistemlerinin en eski örneklerinden biri olan **restriksiyon-modifikasyon sistemi**, tanıma dizisini taşıyan herhangi bir mobil genetik elemana karşı kesici enzimler aracılığıyla savunma hattı oluşturur. Doğrudan plazmitlere karşı işlev gördüğüne dair kanıtlar sınırlı olsa da, RM sistemlerinin plazmit genomlarında hedef sitelerden kaçınma eğilimi göstermesi bu mekanizmanın rekabette yaygın olduğunu destekler. Buna ek olarak, **toksin-antitoksin sistemi** geleneksel olarak plazmitsiz yavru hücreleri elimine eden bağımlılık sistemleri olarak anlaşılsa da, bir plazmit uyumsuzluk veya rekabet yoluyla uzaklaştırıldığında konak hücreyi öldürerek rakip plazmitin de hayatta kalmasını engelleyen bir rekabet aracı olarak işlev gördüğü bilinmektedir. [27]\n\n\nDoğal **CRISPR-Cas sistemi**, başlangıçta faj savunması olarak tanımlanmasına rağmen plazmitleri hedef aldığı ve bunların eliminasyonunu tetikleyebildiği gösterilen bir diğer önemli plazmit rekabet aracıdır. Boyut faktörüne göre düzeltme yapıldığında, CRISPR-Cas bileşenlerinin kromozomlara kıyasla plazmitler üzerinde ortalama olarak daha yaygın olduğu ve plazmit kodlu sistemlerin güçlü bir plazmit hedefleme eğilimi sergilediği görülür. Özellikle **Tip IV CRISPR-Cas** sistemleri neredeyse münhasıran plazmitler üzerinde kodlanır ve bu sistemlerin taşıdığı bağlayıcı spacer dizilerinin büyük bir kısmı diğer plazmitleri hedefler. Klinik izolatlarda bu sistemler, konjugatif çoklu direnç plazmitlerinin çekirdek işlevlerini baskılayarak büyük plazmitlerin yayılımını engellemede kritik bir rol üstlenir. [28]\n\n## Genetik Mühendisliğinde Vektör Kullanımı\nGenetik mühendisliğinde kullanılan plazmidlere **vektör** denir; bu yapılar bir canlıdan diğerine gen aktarımı için kullanılır ve genelde seleksiyon için kullanılabilecek bir fenotip oluşturan bir genetik işaret taşır. Çoğu vektörde, DNA parçalarının kolayca eklenmesi için yaygınca kullanılan restriksiyon yerleri içeren kısa bir bölge olan **çoklubağlaç** (polylinker veya çoklu klonlama yeri) da bulunur. Yapay olarak oluşturulmuş plazmitler genetik ve biyoteknoloji laboratuvarlarında önemli araçlar olarak hizmet eder; burada yaygın biçimde belirli genleri klonlamak, amplifiye etmek (çok sayıda kopya yapmak) veya eksprese etmek için kullanılırlar. Aktarılacak gen normalde, kullanımı için tipik olarak bir dizi özellik barındıran bir plazmite yerleştirilir; bu özellikler arasında belirli antibiyotiklere karşı direnç sağlayan bir gen, bakteri hücrelerinin plazmit DNA'sını çoğaltmasına izin veren bir **replikasyon orijini** ve uygun bir klonlama bölgesi bulunur. [29]\n\n\nYapısal kararsızlık, genetik materyalin öngörülemeyen bir yeniden düzenlenmesi, kaybı veya kazancıyla sonuçlanan bir dizi kendiliğinden gerçekleşen olay olarak tanımlanabilir. Bu tür olaylar sıklıkla hareketli elemanların transpozisyonu veya non-kanonik (non-B) yapılar gibi kararsız elemanların varlığı tarafından tetiklenir; nitekim doğrudan, ters çevrilmiş ve ardışık tekrar dizilerinin, piyasada bulunan çok sayıda klonlama ve ekspresyon vektöründe belirgin olduğu bilinmektedir. Yabancı ekleme dizileri, delesyonlara ve yeniden düzenlenmelere, komşu gen ekspresyonunun aktivasyonuna, baskılanmasına veya inaktivasyonuna yol açarak plazmit işlevini ve verimini ciddi şekilde etkileyebilir; dolayısıyla, kodlama yapmayan dış omurga dizilerinin azaltılması veya tamamen ortadan kaldırılması bu olayların gerçekleşme eğilimini belirgin biçimde düşürür. [30]\n\n\nBir **klonlama vektörü**, bir organizmada stabil bir şekilde muhafaza edilebilen ve içine klonlama amacıyla yabancı bir DNA parçasının yerleştirilebildiği küçük bir DNA parçasıdır. Vektör ve yabancı DNA, DNA'yı kesen bir **kısıtlama enzimi** ile işlenebilir ve bu şekilde oluşturulan DNA fragmanları, künt uçlar veya yapışkan uçlar olarak bilinen çıkıntılar içerir; böylece vektör DNA ve uyumlu uçlara sahip yabancı DNA daha sonra moleküler olarak **ligasyon** ile birleştirilebilir. Bir DNA fragmanı bir klonlama vektörüne klonlandıktan sonra daha spesifik kullanım için tasarlanmış başka bir vektöre alt klonlanabilir ve bu amaçla çoğunlukla **Escherichia coli** bakterisi kullanılır. [31]\n\n\nBir **ekspresyon vektörü**, genellikle hücrelerde gen ekspresyonu için tasarlanmış bir plazmid veya virüstür; bu vektör, belirli bir geni bir hedef gen hücreye sokmak için kullanılır ve gen tarafından kodlanan proteini üretmek için hücrenin protein sentezi mekanizmasına kumanda edebilir. İyi tasarlanmış bir ekspresyon vektörünün amacı, sonradan proteine çevrilebilecek önemli miktarda kararlı mesajcı RNA'nın üretilmesiyle gerçekleştirilen verimli protein üretimidir. Bu vektörler, güçlendirici ve **promotör** bölgeler olarak hareket eden ve ekspresyon vektörü üzerinde taşınan genin verimli transkripsiyonuna yol açan düzenleyici dizileri içerecek şekilde tasarlanır. [32]\n\n## Laboratuvar İzolasyonu ve Alkali Lizis\nBakterilerden plazmid DNA'sının eldesi, genomik DNA ile plazmid DNA'sının fiziksel ve kimyasal özelliklerindeki farklılıklara dayanan çeşitli yöntemlerle gerçekleştirilir; bu amaçla miniprep, midiprep, maksiprep gibi farklı ölçeklerde ticari kitler veya klasik protokoller kullanılır. Bu izolasyon süreçlerinin en temel ve yaygın olanı, 1979 yılında geliştirilmiş olan **alkali lizis** yöntemidir. Bu yöntemde amaç, hedef bakteriyel hücrelerin kontrollü bir şekilde parçalanarak hücresel içeriğin dışarı salınmasını sağlamak ve ardından büyük kromozom DNA'sı ile proteinleri çöktürerek uzaklaştırırken küçük, sarmal yapılı plazmid DNA'sını çözeltide tutarak saflaştırmaktır. [33] [34] [35]\n\n\n\n\nİzolasyon sürecini başlatmak için öncelikle uygun antibiyotik içeren sıvı besiyerinde (örneğin LB ortamı) büyütülen ve istenen plazmidi taşıyan bakteri kültürü hasat edilir ve hücreler çöktürülür. Elde edilen bakteri peleti, hücre duvarını ve zarını ani bir osmotik şoktan korumak ve hücreleri sonraki adıma hazırlamak üzere **Çözelti I** adı verilen buz soğuğundaki bir süspansiyon tamponu içinde yeniden askıya alınır. Çözelti I'in bileşiminde yer alan glikoz, hücre içi ozmotik basıncı dengede tutarak hücrelerin hemen patlamasını engeller; Tris-HCl tamponu ortamın pH değerini 8.0'de sabit tutarak nükleik asitleri bozabilecek enzimlerin faaliyetini sınırlar; ve bir şelatlama ajanı olan **EDTA** ise hücre zarını kararlı kılan iki değerlikli katyonları (magnezyum ve kalsiyum gibi) bağlayarak hücre zarını zayıflatır ve nükleaz enzimlerini inaktive eder. [36]\n\n\nHücreler askıya alındıktan sonra ortama taze olarak hazırlanan ve hücre duvarının yıkımını ve lizisini tetikleyen **Çözelti II** eklenir. Çözelti II, sodyum hidroksit (NaOH) ve güçlü bir deterjan olan sodyum dodesil sülfat (**SDS**) içerir. SDS, hücre zarındaki lipid tabakasını ve hücre duvarı yapılarını çözerek hücrelerin erimesini (lizis) tetikler ve hücresel proteinleri denatüre eder; alkali ajan olan NaOH ise ortamın pH değerini çok yüksek bir seviyeye çıkararak hidrojen bağlarını koparır. Bu şiddetli bazik ortam, bakteri kromozomunun devasa çift sarmallı DNA iplikçiklerinin birbirinden tamamen ayrılmasına (denatürasyonuna) yol açar. [37] [38]\n\n\n\nAlkali koşullarda gerçekleşen bu denatürasyon adımının ardından, reaksiyonu durdurmak ve koşulları tersine çevirmek üzere ortama buz soğuğunda potasyum asetat içeren **Çözelti III** eklenir. Çözelti III'ün eklenmesiyle ortamın yüksek pH değeri aniden nötrleşir; bu ani nötrleşme, devasa boyuttaki ve birbirine dolanmış doğrusal kromozomal DNA zincirlerinin doğru şekilde yeniden katlanmasını (renatürasyonunu) imkânsız kılar. Sonuç olarak, denatüre olmuş dev kromozomal DNA iplikçikleri, denatüre proteinler ve deterjan kompleksleri birbirine yığılır ve beyaz, çözünmez büyük bir **çökelek** oluşturur. [39] [40]\n\n\n\nBuna karşın, plazmid DNA'sı oldukça küçük, dairesel ve kendi içinde katlanmış kompakt bir yapıya sahip olduğu için, alkali koşullarda iplikçikleri tamamen birbirinden ayrılsa bile bazlar arasındaki topolojik bütünlük bozulmaz. Ortam nötrleştiğinde, küçük plazmid molekülleri hızla doğru uzaysal formlarına geri dönerek kusursuz bir şekilde yeniden katlanır (**renatürasyon**) ve sıvı fazda, yani süpernatan içinde çözünmüş halde kalır. Bu aşamada tüp yüksek hızda santrifüj edildiğinde, yoğun ve büyük kromozom-protein-deterjan kümeleri tüpün dibine çökerken, içinde çözünmüş saf plazmid DNA'sını barındıran berrak üst sıvı kısmı ayrı bir kaba güvenle aktarılabilir. [41] [42]\n\n\n\nSüpernatan içerisinde kalan plazmid DNA'sını çözeltiden tamamen ayırmak ve yoğunlaştırmak için çökeltme adımı uygulanır. Bu amaçla berrak sıvıya eklenen etanol (alkol), su moleküllerinin DNA fosfat omurgası etrafındaki hidratasyon kılıfını zayıflatarak DNA'nın çözünürlüğünü azaltır ve plazmid DNA'sının bir araya gelerek pellet oluşturacak şekilde katılaşmasını tetikler. Etanolik çökeltme sonrasında yapılan santrifüj ile toplanan plazmid peleti, kalan tuz ve safsızlıklardan arındırılmak üzere %70'lik etanol ile yıkanır ve ardından kısa sürede hava kurusuna bırakılarak uçucu alkol uzaklaştırılır. [43]\n\n\nElde edilen saf plazmid DNA peleti, moleküler biyoloji çalışmalarında kullanılmak üzere steril su veya uygun bir tampon çözelti içinde yeniden çözündürülür. Bakteriyel izolasyon sırasında plazmid ile birlikte gelebilecek olası RNA kalıntılarını ortadan kaldırmak için bu aşamada çözeltiye nükleaz içermeyen **ribonükleaz (RNase)** enzimi eklenebilir; bu enzim, RNA moleküllerini parçalayarak DNA preparatının saflığını artırır. Son aşamada elde edilen plazmid DNA'sı, agaroz jel elektroforezi kullanılarak analiz edilir; burada plazmidin konformasyonel yapısı (örneğin **süpersarmal** veya açık dairesel form) kontrol edilir ve molekül daha sonraki genetik mühendisliği uygulamaları için uygun sıcaklıkta saklanır. [44]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Plasmid",
+    "u": "https://en.wikipedia.org/wiki/Plasmid",
+    "tur": "Kullanıldı",
+    "alinti": "A plasmid is a small, extrachromosomal DNA molecule within a cell that is physically separated from chromosomal DNA and can replicate independently."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Plasmid",
+    "u": "https://en.wikipedia.org/wiki/Plasmid",
+    "tur": "Kullanıldı",
+    "alinti": "The term plasmid was coined in 1952 by the American molecular biologist Joshua Lederberg to refer to \"any extrachromosomal hereditary determinant."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Plasmid",
+    "u": "https://en.wikipedia.org/wiki/Plasmid",
+    "tur": "Kullanıldı",
+    "alinti": "Naturally occurring plasmids vary greatly in their physical properties."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Plasmid",
+    "u": "https://en.wikipedia.org/wiki/Plasmid",
+    "tur": "Kullanıldı",
+    "alinti": "In order for plasmids to replicate independently within a cell, they must possess a stretch of DNA that can act as an origin of replication."
+   },
+   {
+    "n": 5,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "Unlike chromosomal DNA, which relies on the host chromosome’s replication initiation system, plasmid replication is predominantly autonomous."
+   },
+   {
+    "n": 6,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "Plasmid-specific Rep proteins and bacterial chromosomal replication initiation proteins (e.g., DnaA) lack detectable primary sequence homology."
+   },
+   {
+    "n": 7,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "To utilize the host’s fundamental replication machinery, plasmids have evolved specific PPI interfaces that act as critical recruitment nodes."
+   },
+   {
+    "n": 8,
+    "ad": "Vikipedi (Türkçe): Plazmid",
+    "u": "https://tr.wikipedia.org/wiki/Plazmid",
+    "tur": "Kullanıldı",
+    "alinti": "Rezistans-(R) Plazmidleri Bu plazmidler, antibiyotikler veya zehir direnci genleri içerir ve bakteriyel pili üretimine yardımcı olur (plazmidin doğası anlaşılmadan önce tarihsel olarak R-faktörleri olarak bilinir)."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Plasmid",
+    "u": "https://en.wikipedia.org/wiki/Plasmid",
+    "tur": "Kullanıldı",
+    "alinti": "Bacteria under selective pressure will keep plasmids containing virulence factors as it is a cost - benefit for survival, removal of the selective pressure can lead to the loss of a plasmid due to the expenditure of ener…"
+   },
+   {
+    "n": 10,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "Moreover, the selective pressure exerted by antibiotics has a dual effect: while clearing susceptible strains, it also provides an ecological advantage to strains with resistance mutations, promoting the colonization and…"
+   },
+   {
+    "n": 11,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "When a plasmid fails to partition actively during cell division, it is inevitably lost in one of the resulting daughter cells."
+   },
+   {
+    "n": 12,
+    "ad": "Models for Gut-Mediated Horizontal Gene Transfer by Bacterial Plasmid Conjugation.",
+    "u": "https://europepmc.org/article/PMC/PMC9280185",
+    "tur": "Kullanıldı",
+    "alinti": "Bacteria transmit genetic information either vertically from origin cell to progeny cells, or horizontally in the form of conjugation, transformation, or transduction (Smith, 2012; Juhas, 2015)."
+   },
+   {
+    "n": 13,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "The assembly and function of the T4SS rely on the coordinated action of various VirB/VirD4 homologous proteins, particularly the energy-providing Tra ATPases."
+   },
+   {
+    "n": 14,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "With the assistance of accessory proteins, it specifically recognizes and cleaves the phosphodiester bond at the plasmid transfer origin (oriT)."
+   },
+   {
+    "n": 15,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "This approach involves designing molecules to interfere with the protein–protein interactions of T4SS core components (e.g., VirB8) or to inhibit the ATPase (Tra ATPase) that energizes the transport process, thereby phys…"
+   },
+   {
+    "n": 16,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "A plasmid partitioning system is a molecular apparatus that ensures the accurate and active segregation of plasmids into both daughter cells during bacterial cell division."
+   },
+   {
+    "n": 17,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "A canonical Par system comprises three core elements: a cis-acting centromere-like sequence (the parS site) and two trans-acting proteins—an ATPase (ParA) and a CTPase/DNA-binding protein (ParB)."
+   },
+   {
+    "n": 18,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "This CTP hydrolysis cycle triggers transient 1D sliding and 3D protein-DNA bridging, continuously condensing the flanking DNA into a robust, massive nucleoprotein partition complex."
+   },
+   {
+    "n": 19,
+    "ad": "Beyond bactericidal: targeting plasmid-mediated antibiotic resistance with natural product-based plasmid curing agents.",
+    "u": "https://europepmc.org/article/PMC/PMC13149292",
+    "tur": "Kullanıldı",
+    "alinti": "The large ParB-parS partition complex dynamically interacts with this nucleoid-bound ParA, highly stimulating its ATPase activity."
+   },
+   {
+    "n": 20,
+    "ad": "Vikipedi (Türkçe): Plazmid",
+    "u": "https://tr.wikipedia.org/wiki/Plazmid",
+    "tur": "Kullanıldı",
+    "alinti": "Bazı plazmidler bir bağımlılık sistemi veya ayrılma sonrası öldürme sistemi (İngilizce \"postsegregational killing system (PSK)\") içerirler."
+   },
+   {
+    "n": 21,
+    "ad": "Plasmid competition: an overlooked driver of plasmid ecology and evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC13872934",
+    "tur": "Yorumlandı",
+    "alinti": "Interactions among plasmids range from beneficial to antagonistic, can occur within a bacterial cell or at a population level and can have major consequences for plasmid stability traits, such as fitness cost and conjuga…"
+   },
+   {
+    "n": 22,
+    "ad": "Plasmid competition: an overlooked driver of plasmid ecology and evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC13872934",
+    "tur": "Kullanıldı",
+    "alinti": "Indeed, genomes containing multiple plasmids occur more frequently than expected by chance [χ2(5, N=13,415)=8,530.1, P<0.001] (Fig. 2a), consistent with previous reports [8]."
+   },
+   {
+    "n": 23,
+    "ad": "Plasmid competition: an overlooked driver of plasmid ecology and evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC13872934",
+    "tur": "Kullanıldı",
+    "alinti": "Plasmid co-occurrence can also promote recombination, generating plasmids that carry both AMR and Vir determinants [43, 44]; such plasmids currently account for 5% of K. pneumoniae plasmids (Fig. 2d; right)."
+   },
+   {
+    "n": 24,
+    "ad": "Plasmid competition: an overlooked driver of plasmid ecology and evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC13872934",
+    "tur": "Yorumlandı",
+    "alinti": "Closely related plasmids compete intracellularly through plasmid incompatibility [11], a passive consequence of two plasmids relying on the same maintenance systems."
+   },
+   {
+    "n": 25,
+    "ad": "Plasmid competition: an overlooked driver of plasmid ecology and evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC13872934",
+    "tur": "Kullanıldı",
+    "alinti": "Entry exclusion acts later, during or after DNA transfer and causes a greater reduction in conjugation efficiency."
+   },
+   {
+    "n": 26,
+    "ad": "Plasmid competition: an overlooked driver of plasmid ecology and evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC13872934",
+    "tur": "Kullanıldı",
+    "alinti": "Competition between unrelated plasmids, in contrast, is active and requires dedicated anti-plasmid systems: plasmid-encoded proteins whose primary function is to interfere with other plasmids and which are dispensable fo…"
+   },
+   {
+    "n": 27,
+    "ad": "Plasmid competition: an overlooked driver of plasmid ecology and evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC13872934",
+    "tur": "Yorumlandı",
+    "alinti": "RM systems can also exert post-segregational killing and eliminate the bacteria that lose the RM-encoding plasmid [94, 95], like toxin/antitoxin (T/AT) systems."
+   },
+   {
+    "n": 28,
+    "ad": "Plasmid competition: an overlooked driver of plasmid ecology and evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC13872934",
+    "tur": "Kullanıldı",
+    "alinti": "CRISPR–Cas type IV stands out as the major mediator of plasmid competition."
+   },
+   {
+    "n": 29,
+    "ad": "Wikipedia: Plasmid",
+    "u": "https://en.wikipedia.org/wiki/Plasmid",
+    "tur": "Yorumlandı",
+    "alinti": "The gene to be replicated is normally inserted into a plasmid that typically contains a number of features for their use."
+   },
+   {
+    "n": 30,
+    "ad": "Wikipedia: Plasmid",
+    "u": "https://en.wikipedia.org/wiki/Plasmid",
+    "tur": "Kullanıldı",
+    "alinti": "DNA structural instability can be defined as a series of spontaneous events that culminate in an unforeseen rearrangement, loss, or gain of genetic material."
+   },
+   {
+    "n": 31,
+    "ad": "Vikipedi (Türkçe): Plazmid",
+    "u": "https://tr.wikipedia.org/wiki/Plazmid",
+    "tur": "Yorumlandı",
+    "alinti": "Klonlama vektörü, bir organizmada stabil bir şekilde muhafaza edilebilen ve içine klonlama amacıyla yabancı bir DNA parçasının yerleştirilebildiği küçük bir DNA parçasıdır."
+   },
+   {
+    "n": 32,
+    "ad": "Vikipedi (Türkçe): Plazmid",
+    "u": "https://tr.wikipedia.org/wiki/Plazmid",
+    "tur": "Yorumlandı",
+    "alinti": "Ekspresyon vektörü, genellikle hücrelerde gen ekspresyonu için tasarlanmış bir plazmid veya virüstür."
+   },
+   {
+    "n": 33,
+    "ad": "Wikipedia: Plasmid",
+    "u": "https://en.wikipedia.org/wiki/Plasmid",
+    "tur": "Yorumlandı",
+    "alinti": "There are several methods to isolate plasmid DNA from bacteria, ranging from the plasmid extraction kits (miniprep to the maxiprep or bulkprep), alkaline lysis, enzymatic lysis, and mechanical lysis."
+   },
+   {
+    "n": 34,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "Minipreparation of plasmid DNA is a rapid, small-scale isolation of plasmid DNA from bacteria. It is based on the alkaline lysis method invented by the researchers Birnboim and Doly in 1979."
+   },
+   {
+    "n": 35,
+    "ad": "Vikipedi (Türkçe): Plazmid",
+    "u": "https://tr.wikipedia.org/wiki/Plazmid",
+    "tur": "Yorumlandı",
+    "alinti": "Bakterilerden plazmid DNA'sı elde etmenin birkaç yöntemi vardır."
+   },
+   {
+    "n": 36,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "Re-suspend the bacterial pellet from 3 ml of the overnight culture in 100 µl of ice-cold solution I (50 mM glucose, 25 mM Tris.HCl pH 8.0, 10 mM EDTA pH 8.0) by vortexing."
+   },
+   {
+    "n": 37,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "When bacteria are lysed under alkaline conditions both DNA and proteins are precipitated."
+   },
+   {
+    "n": 38,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "Add 200 µl of freshly prepared solution II (0.2 N NaOH, 1% SDS) and the mix the contents by inverting the tube 4-6 times."
+   },
+   {
+    "n": 39,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "After the addition of acetate-containing neutralization buffer the large and less supercoiled chromosomal DNA and proteins precipitate, but the small bacterial DNA plasmids can renature and stay in solution."
+   },
+   {
+    "n": 40,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "Then 150 µl of ice-cold solution III (3 M potassium- 5 M acetate) was added and mixed by inverting the tube 4-6 times."
+   },
+   {
+    "n": 41,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "After the addition of acetate-containing neutralization buffer the large and less supercoiled chromosomal DNA and proteins precipitate, but the small bacterial DNA plasmids can renature and stay in solution."
+   },
+   {
+    "n": 42,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "Incubate the tube on ice for 5 min and centrifuged at 12,000g for 10 min at room temperature. The clear supernatant containing the plasmid DNA was collected into a fresh 1.5 ml eppendorf tube leaving the cellular debris …"
+   },
+   {
+    "n": 43,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "and precipitated with two volumes of 95% ethanol for 5 min on ice. The precipitated plasmid DNA was pelleted by centrifugation at 12,000g for 20 min at room temperature, washed with 70% ethanol, air-dried"
+   },
+   {
+    "n": 44,
+    "ad": "Vikikitap (İngilizce): Plasmid",
+    "u": "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction",
+    "tur": "Yorumlandı",
+    "alinti": "and dissolved in 20 µl of water or TE pH 8.0 containing 20 µg/ml of DNase-free pancreatic RNase A (prepared by boiling RNase A for 20 min). The plasmid DNA was then checked on a 0.8% agarose gel and stored at -20C."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Plasmid",
+   "https://europepmc.org/article/PMC/PMC13149292",
+   "https://tr.wikipedia.org/wiki/Plazmid",
+   "https://europepmc.org/article/PMC/PMC9280185",
+   "https://europepmc.org/article/PMC/PMC13872934",
+   "https://en.wikibooks.org/wiki/Molecular_Cloning/Plasmid_extraction"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
