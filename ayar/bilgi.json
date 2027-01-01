@@ -16313,5 +16313,280 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerSperm hücresi": {
+  "baslik": "Sperm hücresi",
+  "baglanti": [
+   "okaryot",
+   "g1",
+   "by",
+   "Organeller",
+   "OrganellerÇekirdek",
+   "OrganellerSentrozom ve sentriyoller",
+   "OrganellerSiller ve kamçılar",
+   "OrganellerMitokondri",
+   "OrganellerHücre zarı",
+   "OrganellerÇekirdekçik",
+   "OrganellerSitoplazma",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "Hücreler ve virüslerYumurta hücresi",
+   "orhTestis",
+   "orhEpididim",
+   "orhSperm kanalı",
+   "siEndokrin sistemiTestis",
+   "siÜreme sistemi",
+   "siÜreme sistemiTestis",
+   "siÜreme sistemiEpididim",
+   "siÜreme sistemiSperm kanalı",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaMayoz",
+   "MekanizmaGelişimsel mekanizmalar",
+   "MekanizmaDöllenme",
+   "MekanizmaHücre farklılaşması",
+   "EvrimEşeysel seçilim"
+  ],
+  "metin": "## Giriş ve Üreme Biyolojisindeki Yeri\n**Sperm hücresi**, erkek bireylere ait olan ve eşeyli üremede rol oynayan **gamet** (üreme hücresi) yapısıdır. Hayvanlarda bu hücreler kamçılı, hareketli bir yapı gösterir ve **spermatozoon** olarak adlandırılır. Canlılar neslinin devamını sağlamak amacıyla üreme sistemine ihtiyaç duyarlar; bu sistem bireyin hayatta kalması için zorunlu olmasa da türün devamlılığı açısından mutlak bir gerekliliktir. [1]\n\n\nEvrimsel süreçte üreme hücreleri **izogami**den (aynı boyutta ve yapıda gametlerin birleşmesi) **anisogami**ye (daha büyük, hareketsiz dişi gamet ile daha küçük, hareketli erkek gametin birleşmesi) evrilmiştir. Bu anisogamik eşeyli üreme biçiminde sperm, n sayıdaki nükleer genetik bilginin yaklaşık yarısını (mitokondriyal DNA hariç olmak üzere) döllenme yoluyla diploit yavruluğa aktarır. Döllenme sonucunda erkek ve dişi DNA materyalleri birleşerek **zigot** oluşturur ve yeni bir organizmanın gelişimi başlar. [2]\n\n\nCanlılar aleminde üreme stratejileri farklılık gösterir; bazı algler ve mantarlar hareketsiz sperm hücreleri olan **spermatia** üretirken, kapalı tohumlu bitkiler polen içinde hareketsiz sperm çekirdekleri barındırır. Buna karşın hayvanlardaki spermatozoa, dişinin üreme kanalında ilerleyebilmek için **flagellum** (kamçı) adı verilen kuyruk yapısıyla donatılmış hareketli hücreler olarak özelleşmiştir. Bu yapısal çeşitlilik, su ortamına bağımlılığın azalmasından karasal hayata uyuma kadar türlerin çevresel koşullarda üreme başarısını belirleyen temel evrimsel basamakları oluşturur. [3]\n\n## Testislerin Anatomisi ve Termoregülasyon\nİki testisin her biri **skrotum** adı verilen etsi bir kesenin içerisinde bulunur. Skrotum kesesinin temel işlevi, testislerin sıcaklığını 37 santigrat dereceden daha düşük bir seviyede tutmaktır. Bu sıcaklık düzenlemesi zorunludur çünkü **spermatogenez** (sperm üretimi) sürecinin gerçekleşebilmesi için sıcaklığın normal vücut ısısının altında olması gerekir. Testislerin sıcaklığı yaklaşık 35 santigrat derecede sürdürülür ve optimum sıcaklık vücut ortalama sıcaklığından 2 ila 4 derece daha düşüktür. Eğer bu termal aralık korunamazsa hücresel süreçler aksar ve sperm üretim verimliliği düşer. [4]\n\n\nSkrotumun dış görünümü, sıcaklığa bağlı olarak ve buna akabinde iki kasın kasılması veya gevşemesiyle aynı bireyde farklı zamanlarda değişiklik gösterir. Ortam soğuk olduğunda bu iki kas istemsiz olarak kasılır ve testisleri pelvik bölgedeki vücut ısısına doğru yaklaştırır. Bu kasılma hareketi skrotumun sıkıca kırışık bir görünüme bünmesine neden olur. Aksine, sıcak ortamlarda bu kaslar gevşer; böylece testisler aşağı sarkar ve skrotum sarkık bir hal alır. Bu mekanizma, çevresel ısı dalgalanmalarına karşı fiziksel bir uzaklık ayarı yaparak iç sıcaklığı sabitlemeyi amaçlar. [5]\n\n\nTestislerin sıcaklığını düzenleyen bu iki yapıdan biri olan **dartos kası**, skrotumun deri altı dokusunda yer alan bir düz kas lifleri tabakasıdır. Dartos kası, spermatogenez için doğru sıcaklığı korumak amacıyla soğuk hava koşullarında skrotumun kırışmasını sağlar. Düz kas yapısında olduğu için istemsiz çalışır; kasıldığında yüzey alanını daraltarak ısı kaybını azaltır. Bu kas tabakasının işlevini yitirmesi veya hasar görmesi, skrotumun termal uyum yeteneğini zayıflatarak lokal ısı dengesizliklerine yol açabilir. [6]\n\n\nSıcaklık düzenlemesinde görev alan diğer yapı olan **kremaster kası**, testisler ve sperm kordonu ile ilişkili ince bir iskelet kası demetidir. Bu kas, köken aldığı karın duvarının iç oblik kasının bir uzantısıdır. İskelet kası kökenli olmasına rağmen termoregülasyon reflekslerinde istemsiz bir şekilde kasılarak testisleri yukarı çeker. Dartos ve kremaster kaslarının eş zamanlı çalışması, pampiniform pleksustaki karşı akım sistemleriyle birlikte, testis içi ısının optimal aralıkta tutulmasını sağlayan çok mekanizmalı sistemin temelini oluşturur. [7]\n\n## Seminifer Tübüller ve Hücresel Yapı\nHer testis, sıkıca paketlenmiş yüz yardadan fazla **seminifer tübüller** (testisler içinde spermatozoa üreten, yüksek derecede kıvrık tübüller) içerir ve bu yapılar her bir testis ağırlığının yaklaşık yüzde 90'ını oluşturur. Seminifer tübüller, spermatogenezin gerçekleştiği testislerin fonksiyonel birimleridir; üretilen sperm buradan ileri olgunlaşma için rete teste taşınır. Bu tübüllerin iç mimarisi, milyonlarca sperm öncülünün aynı anda güvenle üretilebilmesi için karmaşık bir hücresel ağ sunar. [8]\n\nSeminifer tübüllerin duvarlarında, hem salgısal hem de yapısal destek sağlayan ve **Sertoli hücresi** (seminifer tübülün parçası olan, gelişen sperm hücrelerini destekleyen bir hemşire hücre) olarak adlandırılan özel hücreler bulunur. Bu destek hücreleri, gelişim aşamalarındaki sperm hücrelerini beslediği için \"ana hücre\" olarak da bilinir; hipofiz bezinden salgılanan folikül uyarıcı hormon tarafından zarlarındaki reseptörler aracılığıyla aktive edilirler. Folikül uyarıcı hormon ve **testosteron** (Leydig hücreleri tarafından salgılanan ve sperm üretimi için hayati önem taşıyan erkek eşeysel hormonu) sinyalleri, Sertoli hücrelerinin olgunlaşmamış spermleri olgun sperm haline getirmesini tetikler. Spermiyogenezin olgunlaşma aşamasında Sertoli hücreleri, spermatozoanın gereksiz kısımlarını tüketerek temizler. [9]\n\nSeminifer tübüllerin arasındaki interstisyel alanda, **Leydig hücreleri** (testisler içinde seminifer tübüllerin arasında yer alan, erkek cinsiyet hormonlarını salgılamaktan sorumlu interstisyel hücreler) yer alır. Beyindeki hipotalamustan salgılanan gonadotropin salgılatıcı hormon sinyalini alan hipofiz bezi, **luteinistleştirici hormon** salgılar ve bu hormon Leydig hücrelerini uyararak testosteron üretmesini tetikler. Üretilen bu testosteron, erkeklerde ikincil cinsiyet özelliklerinin ortaya çıkmasını sağlar ve sperm üretiminin sürdürülebilmesi için kritik bir hormonal zemin oluşturur. [10]\n\nSertoli hücrelerinin zarlarındaki sıkı bağlantılar (tight junctions) ise seminifer tübüller içinde **kan-testis bariyeri** adı verilen hayati yapıyı oluşturur. Bu bariyer, testis içindeki gelişmekte olan spermatozoalar ile interstisyel alandaki kan damarlarında dolaşan bağışıklık hücreleri ve toksik maddeler arasındaki iletişimi engeller. Aksarsa, bağışıklık sistemi kendi sperm hücrelerini yabancı bir ajan olarak algılayıp bağışıklık tepkisi üretebilir veya toksik maddeler spermatogenez sürecini bozarak kısırlığa yol açabilir. [11]\n\n## Spermatogenez ve Mayoz Süreci\nSpermatogenez süreci, **spermatogonyum** adı verilen diploid (çift set kromozomlu) kök hücrelerin seminifer tübüllerde mitoz bölünme geçirmesiyle başlar. Bu mitoz bölünmeler, hem sürekli bir kök hücre havuzunun korunmasını sağlar hem de bir sonraki basamağa geçecek olan öncül hücrelerin düzenli bir şekilde üretilmesini garanti eder. Bu basamakta üretilen hücreler birerincil **spermatosit** olarak adlandırılır. Bu ilk aşama, nesnelliği korumak adına sürekli bir hücre arzı oluşturmak ve spermatogenez hattını beslemek için mutlak bir zorunluluktur; aksaması durumunda ilerleyen evrelerde üretilecek sperm hücresi sayısı sıfıra kadar düşebilir.\n\nOluşan birincil spermatositler daha sonra **mayoz** bölünme sürecine girer; bu süreç, kalıtsal materyalin yarıya indirilerek genetik çeşitliliğin sağlanması için kritik bir evredir. Mayozun birinci aşamasında birincil spermatositler ikiye bölünerek **ikincil spermatosit** adı verilen haploid (tek set kromozomlu) hücreleri oluşturur. Bu aşamada kromozom sayısı yarıya inmiş olur, çünkü amaç döllenme sırasında yumurta ile birleştiğinde normal diploid sayıyı yeniden yakalamaktır. Eğer bu azaltma işlemi gerçekleşmezse, oluşan embriyo anormal kromozom sayısı nedeniyle yaşayamaz ve süreç başarısızlıkla sonuçlanır.\n\nİkincil spermatositler hızla ikinci mayoz bölünmesini geçirerek **spermatid** adı verilen nihai haploid hücreleri üretir. Spermatid evresindeki hücreler henüz dölleme yeteneğine sahip değildir ve tipik sperm morfolojisinden uzundur; ancak kromozom seti açısından tam bir olgunlaşma basamağını temsil ederler. Bu noktada genetik onarım mekanizmaları devreye girerek hücre bölünmesi sırasında oluşabilecek DNA hasarlarını tarar ve düzeltir. Onarım genlerinin işlevsizleşmesi veya baskılanması, spermatogenezin bu aşamasında matürasyon durmasına ve sonuç olarak kısırlığa yol açabilir.\n\n## Spermiogenez ve Olgunlaşma\nMayoz bölünmeyi tamamlayarak oluşan yuvarlak **spermatid**, henüz dölleme yeteneğine sahip olmayan ve tipik sperm morfolojisinden uzak bir hücredir. Bu aşamada hücre, döllenme için gerekli olan hareket, genetik paketlenme ve yumurta duvarını delme donanımlarını kazanmak üzere **spermiogenez** adı verilen köklü yapısal dönüşüm sürecine girer. Spermiogenez, spermatidin olgun **spermatozoon** hücresine dönüşmesini sağlayan, bölünmesiz fakat karmaşık farklılaşma basamaklarının tamamıdır. Eğer bu süreçte yapısal yeniden modellemeler aksarsa, hücre olgunlaşamaz ve erkek kısırlığı kaçınılmaz hale gelir. [12]\n\n\nBu dönüşümün en kritik yapısal adımlarından biri, çekirdeğin ön kısmında yer alacak olan **akrozom** kesesinin oluşumudur. Golgi cisimciğinin modifikasyonuyla türetilen bu ince ve yassı kesecik, ileride yumurta zarını delmek için kullanılacak hidrolitik enzimleri barındırır. Akrozom yapısının içerisinde **spermlysin** olarak adlandırılan hiyalüronidaz, korona-penetran enzim, zona lysin ve akrozin gibi sindirici enzimler bulunur. Yumurtaya yaklaşan sperm, akrozom zarını plazma zarıyla kaynaştırarak bu enzim dışa salınımını tetikler; bu mekanizma aksarsa sperm yumurta duvarını aşamaz. [13]\n\n\nAkrozom gelişimiyle eş zamanlı olarak hücre çekirdeğindeki genetik materyal de yoğun bir biçimde paketlenir. Çekirdek içerisindeki kromatin iplikleri, **histon-protamin kromatin yeniden modellenmesi** adı verilen radikal bir süreçle dönüştürülür. Bu değişim sırasında normal histon proteinleri çıkarılarak yerini **protamin** molekülleri alır; protaminlerdeki yüksek arjinin kalıntıları sayesinde DNA, histonlara kıyasla altı kat daha verimli bir şekilde sıkıştırılır. Bu olağanüstü sıkıştırma, babaya ait genomun hacmini minimuma indirerek yüzme verimliliğini artırır; protamin eksikliği ise kromatin yoğunlaşmasını bozarak DNA'yı enzimatik yıkıma açık hale getirir. [14]\n\n\nKromatinin gevşetilmesi ve yeniden paketlenmesi evresinde topoisomerazlar aracılığıyla geçici DNA iplik kırıkları oluşur ve sağlıklı bireylerde olgunlaşma tamamlanmadan bu kırıklar onarılır. Onarım mekanizmaları başarısız olursa veya kaspazlar erken aktive olursa, **DNA fragmantasyonu** (parçalanması) birikir ve bu durum embriyo kalitesini doğrudan düşürür. Ayrıca **manşet** adı verilen ve nükleer zarın etrafına tutunan mikrotübül demetleri, çekirdeğin yuvarlak formdan türe özgü karakteristik baş şekline dönüşmesini sağlar. Çekirdek şekillenmesi sürerken bir yandan da baş ile kuyruğu birbirine bağlayan karmaşık moleküler düzenekler inşa edilir. [15]\n\n\nBaş ve kuyruk arasındaki bağlantıyı kuran **baş-kuyruk bağlantı aparatı (HTCA)**, sentriyollerin nükleusa göç etmesiyle tesis edilir. Memelilerde proksimal ve distal sentriyoller hücre merkezinden çevreye göç eder ve distal sentriyol hücre yüzeyine dik açıyla **aksonem** adı verilen yapıları organize ederek kuyruk gelişimini başlatır. Sentriyoller daha sonra nükleusun arka kısmındaki sığ bir çukur olan **implantasyon fossa** alanına kilitlenir. Bu kenetlenme sırasında çevrede dokuz sütun halinde **çizgili kolonlar** ve proksimal sentriyolün üzerinde ince bir levha olan **kapitulum** oluşarak baş ile kuyruk arasındaki mekanik bütünlüğü sağlar. [16]\n\n\nKuyruk gelişiminin en önemli unsuru olan kamçı (**flagellum**), yaklaşık 50 mikrometre uzunluğa ulaşan ve hücreyi ileri iten dalga benzeri hareketleri üreten yapıdır. Aksonemi çevreleyen bu uzun kuyruk yapısının orta bölgesinde yer alan mitokondriler, fruktoz metabolizması yoluyla yüzme için gerekli enerjiyi sağlar. Bütün bu yapısal aşamaların kusursuz tamamlanmasıyla birlikte, spermatid tamamen hareket yeteneğine ve dölleme kapasitesine sahip olgun bir spermatozoon hücresine dönüşmüş olur. [17]\n\n## Epididim ve Sperm Depolanması\nSeminifer tübüllerde üretilen ve şekilsel olarak olgunlaşmasını tamamlayan spermatozoa, testislerden dışarıya doğru bir dizi efferent kanalçık (**efferent ductules**) aracılığıyla taşınır. Bu kanalçıklar, testis içerisinde üretilen hücreleri toplayarak epididime iletmekle görevlidir.\nDİPNOT: P2 | KULLANILDI | The sperm are transported out of the testis and into the epididymis through a series of efferent ductules.\n\nTestislerin arka yüzeyinde yer alan ve yaklaşık iki inç uzunluğunda, son derece kıvrık bir tüp yapısı olan **epididim** (**epididymis**), seminifer tübüllerin birleşmesiyle oluşur. Yapısal olarak üç bölüme ayrılır; baş kısmını oluşturan **caput epididymis** (baş) testisten gelen spermleri taşır, oldukça kıvrımlı orta bölüm olan **corpus epididymis** (gövde) yapıyı devam ettirir ve son kısım olan **cauda epididymis** (kuyruk) ise spermleri **ductus deferens** adlı kanala taşımakla görevlidir.\nDİPNOT: P3 | KULLANILDI | The seminifer tubules join together to become the epididymis.\n\nEpididim içerisinde, sperm hücreleri tam olgunlaşma sürecini tamamlamaz çünkü tam olgunlaşma yalnızca dişi üreme kanalında gerçekleşir, ancak bu bölgede kısmi bir olgunlaşma süreci görülür. Bu süreçle eş zamanlı olarak sperm hücrelerinin kamçıları hareketlilik kazanmaya başlar.\nDİPNOT: P3 | KULLANILDI | Within the epididymis the sperm incomplete their maturation (full maturation occur in female genital tract) and their flagella become mobile.\n\nEpididim aynı zamanda sperm hücrelerinin bir sonraki boşalmaya kadar beslenerek saklandığı bir depolama bölgesidir. Depolama alanından sonra, epididim duvarında bulunan **düz kas** (**smooth muscle**) kasılarak sperm hücrelerini ductus deferens kanalına doğru iter.\nDİPNOT: P3 | KULLANILDI | This is also a site to store sperm, nourishing them until the next ejaculation.\n\n## Ejekülat ve Seminal Sıvı Dinamiği\nEjakülasyon anında testislerden gelen sperm hücreleri tek başına hareket edemez ve hayatta kalamaz; bu nedenle erkek üreme sistemi bünyesindeki çeşitli yardımcı bezlerden salgılanan sıvılarla karışarak **semen** (meni) adı verilen karmaşık yapılı bir süspansiyon oluşturur. Semen sıvısının büyük kısmı, idrar kesesinin arkasında konumlanan bir çift **seminal vezikül** (seminal kese) tarafından üretilir. Bu bezler, sperm hücrelerinin hareketliliğini artıran ve flagella aktivitesi için esas enerji kaynağı olan **fruktoz** şekeri ile sperm hareketliliğini ve mobilitesini güçlendiren bazik bileşenleri salgılar. [18]\n\nSeminal veziküllerin hemen ardından, ilk inçlik üretra bölümünü çevreleyen kaslı bir yapı olan **prostat bezi** devreye girer ve seminal plazmanın içeriğine katkı sağlar. Prostat bezinin ürettiği salgı, kadının üreme kanalındaki elverişsiz ve düşmüș ortamı telafi etmek amacıyla **alkali** (bazik) özellik gösterir ve bu bazik yapı sayesinde asidik vajinal salgılar nötralize edilir. Bu sıvıların kimyasal içeriğinde yer alan temel aminler, yani putresin, spermin, spermidin ve kadaverin, meninin kendine has kokusunu oluşturmanın yanı sıra DNA'yı asidik denatürasyondan koruyan bir kalkan işlevi görür. [19] [20]\n\nProstat bezinin altında yer alan ve üretra içine açılan diğer yardımcı bezler ise **bulbouretral bezler** (Cowper bezleri) olarak adlandırılır. Bu bezlerin salgıladığı sıvı da aynı şekilde seminal sıvının alkali karakterine katkı sunarak, spermin aksi takdirde elverişsiz olacak bir ortamda hareket etmesine olanak tanır ve böylece tüm bu katkılar birleşerek **seminal plazma** medyumunu meydana getirir. [21] [22]\n\nSemen dişi üreme kanalına aktarıldıktan sonra karmaşık bir **koagülasyon-likefaksiyon döngüsü** başlar. Bu sürecin ilk basamağında, seminal veziküllerden salgılanan **fibrinojen** molekülü pıhtılaşmayı tetikleyerek bir pıhtı oluşturur; bu pıhtı yapısı sperm hücrelerini güven altına alır ve korur. Bu geçici pıhtılaşma evresini takiben, kadının vajinal sıvılarının asidik pH'ı kademeli olarak bazik yapıyı nötralize etmeye başlar ve bu süreç yaklaşık 20-30 dakika sürer. [23]\n\nNötralizasyon süreciyle eş zamanlı olarak, prostat bezinden salgılanan **fibrinolizin** enzimi daha önce oluşan pıhtıyı çözer (likefaksiyon). Bu pıhtının çözülmesi, sperm hücrelerinin en yüksek hareket kabiliyetine (**hipermotilite**) ulaşmasını ve optimal bir şekilde ilerleyerek yumurtaya doğru yol almasını sağlar. [24]\n\n## Oksidatif Stres ve DNA Hasarı\nSperm hücrelerinin yapısal bütünlüğü ve genetik materyali, oksidatif stres ve buna bağlı olarak gelişen hücresel hasarlara karşı yüksek düzeyde hassasiyet gösterir. Bu kırılganlığın temel nedeni, hücrelerin fosfolipid zarlarında bulunan **çoklu doymamış yağ asitleri** (PUFA) konsantrasyonunun son derece yüksek olmasıdır. Ayrıca, spermin sitoplazmik hacminin neredeyse tamamen atılmış olması, somatik hücrelerde bulunan geniş kapsamlı sitoplazmik antioksidan koruma sistemlerinin bu hücrelerde bulunmadığı anlamına gelir. Buna ek olarak, hareket kabiliyetini sağlamak için gereken yoğun mitokondriyal aktivite, hücre içindeki enerji üretim süreçlerini hızlandırırken oksidatif riskleri de beraberinde getirir. [25]\n\n\nNormal fizyolojik süreçlerde, düşük düzeylerde üretilen **reaktif oksijen türleri** (ROS), spermin kapasitasyonu ve hipermotilite kazanması gibi kritik işlevler için hayati birer sinyal molekülü olarak görev yapar. Ancak patolojik durumlar, enfeksiyonlar veya metabolik bozukluklar bu dengenin bozulmasına ve aşırı ROS üretiminin tetiklenmesine yol açar. Aşırı biriken ROS, hücrenin kendi savunma sistemlerinin kapasitesini aştığında, membran yapısındaki doymamış bağlara saldıran serbest radikal zincirleme reaksiyonlarını başlatarak **lipid peroksidasyonu** sürecini tetikler. Bu zincirleme reaksiyon sonucunda akrolein ve **4-hidroksinonenal** (4-HNE) gibi biyoaktif aldehitler oluşur. [26]\n\n\nOluşan bu biyolojik olarak aktif aldehitler, sperm fonksiyonları üzerinde doğrudan toksik etkiler göstererek motiliteyi bozar, yeni ROS üretimini körükler ve kaspaz aktivasyonunu tetikler. Lipid peroksidasyonunun yanı sıra, açığa çıkan hidroksil radikalleri deoksiriboz şekerleri ve nükleotit bazlarıyla doğrudan etkileşime girerek protein oksidasyonuna ve **sperm DNA fragmantasyonu** (SDF) adı verilen nükleik asit iplikçik kırılmalarına neden olur. DNA bütünlüğünün bu şekilde bozulması, somatik hücrelerin apoptoz sürecine benzer şekilde, hücre içi endonükleaz aktivasyonunu ve plazma zarının dış tabakasının bozulmasını beraberinde getirir. [27]\n\n\nYüksek düzeyde sıkıştırılmış DNA yapısı nedeniyle insan sperminin genetik onarım kapasitesi son derece sınırlıdır; buna rağmen hücreler, 8-oksoguanin DNA glikozilaz 1 (OGG1) enzimi aracılığıyla yürütülen kesitli bir baz çıkarım onarım mekanizmasına sahiptir. Bununla birlikte, oksidatif stresin bu onarım kapasitesinin sınırlarını aşması durumunda kalıcı genetik hasarlar meydana gelir. Genetik materyalin zarar görmesi, embriyo kalitesinin düşmesine, implantasyon başarısızlığına ve gebelik kayıplarına doğrudan zemin hazırlar. [28]\n\n## Seçilim Teknikleri ve İleri Androloji\nGeleneksel morfolojik değerlendirmenin sınırları, klasik mikroskop altında yapılan incelemelerin spermin sadece dış görünüşüne odaklanması ve hücrenin içindeki genetik bütünlüğü gösterememesi nedeniyle yetersiz kalmasına dayanmaktadır. Dışarıdan kusursuz görünen bir sperm hücresi bile yüksek oranlarda genetik hasar taşıyabilmekte, bu durum ise yardımcı üreme tekniklerinde gebelik başarılarını doğrudan sınırlandırmaktadır. Bu kısıtlamaları aşmak amacıyla geliştirilen modern sperm seçme yöntemleri, hücrelerin farklı biyolojik ve fiziksel özelliklerini kullanarak daha sağlıklı gametleri ayıklamayı hedefler. [29]\n\nManyetik olarak aktifleştirilmiş hücre ayırma (**MACS**) yöntemi, apoptoza uğrayan spermlerin plazma zarının dış yüzeyine **fosfatidilserin** (PS) moleküllerini taşımasına dayanan biyolojik bir süreçtir. Bu teknikte, apoptotik hücrelere bağlanma özelliği olan ekstraselüler eksin V ile kaplanmış mıknatıslanabilen mikrokürecikler kullanılır; bu sayede canlı ve sağlıklı spermler hasarlı olanlardan fiziksel olarak ayrılır. Ayıklanan bu spermlerin daha düşük düzeyde **sperm DNA fragmantasyonu** içerdiği akım sitometri analizleriyle doğrulanmıştır. [30]\n\nMikroakışkanlar teknolojisine dayanan mikroakışkan tabanlı sperm ayırma sistemleri, spermleri geleneksel santrifüj işlemlerine gerek kalmadan, akışkan dinamikleri ve doğal göç yetenekleri üzerinden seçer. Bu sistemde işlenmemiş semen örneği cihaza verilir ve sağlıklı, yüksek hareketliliğe sahip spermler özel mikro kanallar boyunca yüzerek ilerlerken hasarlı veya ölü hücreler geride kalır. Bu süreç, DNA bütünlüğünü bozan oksidatif stres unsurlarından spermi arındırarak son derece düşük DNA hasar oranlarına sahip gamet popülasyonlarının elde edilmesini sağlar. [31]\n\nFizyolojik sitoplazmik sperm enjeksiyonu (**PICSI**), tamamen olgunlaşmış spermlerin **hiyalüronik asit** (HA) molekülüne bağlanma yeteneğini taklit eden fizyolojik bir seçilim mekanizmasıdır. Epididimal olgunlaşma sürecini tamamlamış sağlıklı spermlerin yüzeyinde HA reseptörleri bulunur ve bu reseptörler sayesinde hiyalüronik aside bağlanan spermler seçilerek kullanılır; böylece daha iyi kromatin yoğunlaşmasına sahip ve daha düşük DNA kırığı barındıran hücreler ayrıştırılmış olur. Ancak her ne kadar bu yöntemler laboratuvar ortamında DNA kalitesini artırıp, kimyasal gebelik veya düşük oranlarında kısmi iyileşmeler sağlasa da, geniş ölçekli klinik çalışmalarda canlı doğum oranlarını istikrarlı biçimde artırdığına dair yeterli kanıt henüz bulunmamaktadır. [32]\n\n## Azospermi ve Cerrahi Sperm Eldesi\nAzospermi, ejakülatta (menide) hiç sperm hücresinin bulunmaması durumudur ve üreme tıbbında **obstrüktif azospermi** (**OA**) ile **non-obstrüktif azospermi** (**NOA**) olmak üzere iki temel klinik gruba ayrılır. Obstrüktif azospermi vakalarında testislerde sperm üretimi normal bir şekilde gerçekleşmekte ancak epididim, vaz deferens veya ejakülatuar kanallardaki anatomik tıkanıklıklar nedeniyle sperm dışarı atılamamaktadır. Buna karşın, non-obstrüktif azospermi tablosunda ejakülatta sperm bulunmamasının temel sebebi tıkanıklık değil, testis parankimindeki bozulmaya bağlı olarak sperm üretiminin (spermatogenezin) ciddi oranda yetersiz kalması veya tamamen durmasıdır. Bu iki tablonun ayrımı, tedavi yaklaşımı ve cerrahi sperm eldesi yöntemlerinin belirlenmesinde kritik bir rol oynamaktadır.\n\nNon-obstrüktif azospermi hastalarında testis biyopsisi sonrasında gözlenen başlıca histolojik paternler matürasyon arresti, hipospermatogenez ve Sertoli hücresi-yalnız sendromudur (**SCO**). **Matürasyon arresti**, germ hücresi gelişiminin premeiötik spermatogonyal, meiötik spermatosit veya postmeiötik spermatid aşamalarından birinde kesintiye uğraması durumudur. **Hipospermatogenez**, spermatogenezin tüm aşamalarının mevcut ancak sayısal olarak azalmış olması halidir; SCO sendromu fenotipinde ise testiste hiç germ hücresine rastlanmaz ve yalnızca **Sertoli hücresi** bulunur. Testis içinde odaksal (**fokal**) ve heterojen spermatojenik nişlerin varlığı, bu hastaların bir kısmında canlı sperm elde edilebilme olasılığını doğrudan belirleyen temel faktördür.\n\nNon-obstrüktif azospermi olgularında genetik ve genomik yaklaşımlar, spermatojenik yetmezliğin biyolojik temelini aydınlatarak hastaların cerrahi öncesi sınıflandırılmasını sağlar. Klasik sitogenetik incelemelerde karyotip anomalileri ve Y kromozomu mikrodelesyonları standart tanı testleri arasında yer alır; örneğin tam AZFb mikrodelesyonları cerrahi sperm eldesi açısından aşırı kötü bir prognozla ilişkilendirilirken, AZFc delesyonu taşıyan bireyler rezidüel spermatogenez barındırabilir. Bununla birlikte, bu yapısal anomaliler vakaların yalnızca sınırlı bir kısmını açıklar ve hastaların çoğunluğu idiyopatik olarak sınıflandırılır. Bu durum, spermatogenezi kontrol eden aday genlerdeki patojenik mutasyonların tespiti için yeni nesil dizileme (**NGS**) ve tüm ekzom dizileme (**WES**) gibi kapsamlı genomik karakterizasyon yöntemlerinin uygulanmasını zorunlu kılmaktadır.\n\nGenomik analizler, matürasyon arresti veya SCO fenotipi gibi belirli spermatojenik profillere sahip ve sperm eldesi ihtimali neredeyse sıfır olan alt grupları hassasiyetle tanımlayabilmektedir. Örneğin, homolog rekombinasyon sırasında programlanmış çift iplikçik kırıklarının oluşumundan sorumlu meiyoz spesifik bir proteini kodlayan **MEI1** genindeki biallelik mutasyonlar meiyotik arza ve başarısız cerrahi sperm eldesine yol açmaktadır. Benzer şekilde, **FSHB** genindeki polimorfizmler ve transkripsiyon regülasyonunu, kromatin yeniden modellenmesini (**kromatin remodelling**) ve DNA metilasyonunu düzenleyen epigenetik mekanizmaların bozulması, spermatogenez kusurlarının moleküler tabanını oluşturur. **Transkriptomik** profilleme çalışmaları, kodlayan ve kodlamayan RNA türlerinin (mikroRNA, piRNA vb.) ifadesindeki farklılıkların cerrahi başarıyı öngörmede potansiyel biyobelirteçler olabileceğini göstermiştir.\n\nPreoperatif (ameliyat öncesi) değerlendirmede skrotal ultrasonografi parametreleri, testis perfüzyonu ve parankimal yapının incelenmesi non-invaziv öngörü sağlayarak gereksiz cerrahi müdahalelerin önlenmesine yardımcı olur. Hücresel düzeydeki işleyişi aydınlatmak amacıyla kullanılan seminal **proteomik** analizler, seminal plazmada yer alan testise özgü metabolik proteinlerin ve şaperoninlerin düzeylerini inceleyerek spermatojenik durum hakkında bilgi verir. Bunun yanı sıra, testis hücre dışı matrisinin (**ECM**) bileşenlerindeki (örneğin nidogen-2 ve heparan sülfat proteoglikan-2) yerel metabolik bozulmalar, Sertoli hücreleri arasındaki sıkı bağlantıları (**tight junctions**) ve kan-testis bariyerini oluşturan **claudin-11** proteininin düzenini bozarak spermatogenezi dolaylı yoldan engeller. Tüm bu biyomoleküler belirteçlerin entegrasyonu, hastaların klinik yönetiminde yol gösterici bir nitelik taşır.\n\nNon-obstrüktif azospermi hastalarında hormonal tedaviler spermatogenezi kısmen iyileştirebilse de, çoğu hasta için biyolojik babalığa ulaşmanın temel yolu cerrahi sperm eldesi ile birlikte uygulanan intrasitoplazmik sperm enjeksiyonudur (**ICSI**). Geleneksel testis sperm ekstraksiyonu (**TESE**), non-obstrüktif azospermi vakalarında ilk olarak uygulanmaya başlandığında %50'yi geçmeyen sperm elde etme oranlarına ulaşırmıştır. Bu geleneksel yöntemin aksine, mikrodiseksiyon TESE (**mikro-TESE**) ameliyat mikroskobu altında dilate (genişlemiş) seminifer tübüllerin seçilerek çıkarılmasını sağlar; bu teknik vasküler yaralanmayı ve parankim kaybını en aza indirerek sperm elde etme oranlarını %35 ila %77 aralığına yükseltir. Testis içinde dağınık halde bulunan sağlıklı spermatojenik nişlerin mikrocerrahi yöntemiyle taranması, başarısızlık riski yüksek olan bu vakalarda viable (canlı) gamet bulma şansını maksimize eden en etkin cerrahi yaklaşımdır.",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Yorumlandı",
+    "alinti": "In human reproduction, two kinds of sex cells or gametes are involved."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Sperm",
+    "u": "https://en.wikipedia.org/wiki/Sperm",
+    "tur": "Yorumlandı",
+    "alinti": "Sperm cells contribute approximately half of the nuclear genetic information to the diploid offspring (excluding, in most cases, mitochondrial DNA)."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Sperm",
+    "u": "https://en.wikipedia.org/wiki/Sperm",
+    "tur": "Kullanıldı",
+    "alinti": "The gametophytes of bryophytes, ferns and some gymnosperms produce motile sperm cells, contrary to pollen grains employed in most gymnosperms and all angiosperms."
+   },
+   {
+    "n": 4,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "The major function of the scrotal sac is to keep the testes cooler than thirty-seven degrees Celsius (ninety-eight point six degrees Fahrenheit)."
+   },
+   {
+    "n": 5,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "The external appearance of the scrotum varies at different times in the same individual depending upon temperature and the subsequent contraction or relaxation of two muscles."
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "The dartos muscle is a layer of smooth muscle fibers in the subcutaneous tissue of the scrotum (surrounding the scrotum)."
+   },
+   {
+    "n": 7,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "The cremaster muscle is a thin strand of skeletal muscle associated with the testes and spermatic cord."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "The seminiferous tubules are the functional units of the testis, where spermatogenesis takes place."
+   },
+   {
+    "n": 9,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "Its main function is to nurture the developing sperm cells through the stages of spermatogenesis."
+   },
+   {
+    "n": 10,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "In between the seminiferous tubules within the testes, are instititial cells, or, Cells of Leydig."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Sperm",
+    "u": "https://en.wikipedia.org/wiki/Sperm",
+    "tur": "Kullanıldı",
+    "alinti": "The blood-testis barrier, maintained by the tight junctions between the Sertoli cells of the seminiferous tubules, prevents communication between the forming spermatozoa in the testis and the blood vessels (and immune ce…"
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Sperm",
+    "u": "https://tr.wikipedia.org/wiki/Sperm",
+    "tur": "Kullanıldı",
+    "alinti": "Spermiyogenez, spermatogenezin son aşamasıdır."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Sperm",
+    "u": "https://en.wikipedia.org/wiki/Sperm",
+    "tur": "Kullanıldı",
+    "alinti": "Head: contains the nucleus with densely coiled chromatin fibers, surrounded anteriorly by a thin, flattened sac called the acrosome, formed by modification of the Golgi body, which contains enzymes such as spermlysin (hy…"
+   },
+   {
+    "n": 14,
+    "ad": "Advanced sperm selection techniques and DNA integrity: are we truly selecting the 'best' sperm?",
+    "u": "https://europepmc.org/article/PMC/PMC13900172",
+    "tur": "Yorumlandı",
+    "alinti": "In spermatogenesis, there is extensive chromatin remodeling, with histone replacement by protamine enabling the compaction of DNA during nuclear condensation (19)."
+   },
+   {
+    "n": 15,
+    "ad": "Advanced sperm selection techniques and DNA integrity: are we truly selecting the 'best' sperm?",
+    "u": "https://europepmc.org/article/PMC/PMC13900172",
+    "tur": "Kullanıldı",
+    "alinti": "This process involves DNA strand breaks and DNA relaxation mediated by topoisomerases, and, in healthy individuals, these transient strand breaks are normally resolved before sperm maturation is complete (20, 21)."
+   },
+   {
+    "n": 16,
+    "ad": "Sperm Head-Tail Coupling Apparatus Diversity and Common Themes Among Species.",
+    "u": "https://europepmc.org/article/PMC/PMC13788434",
+    "tur": "Kullanıldı",
+    "alinti": "At the most basic level, mature sperm consist of a head (the nucleus and acrosome) and tail (the flagellum, containing the axoneme, mitochondrial sheath, and periaxonemal structures) connected by the neck (Figure 1)."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Sperm",
+    "u": "https://en.wikipedia.org/wiki/Sperm",
+    "tur": "Kullanıldı",
+    "alinti": "Tail: also called the flagellum, is the longest part, at approximately 50 μm (0.050 mm)."
+   },
+   {
+    "n": 18,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "The pair of seminal vesicles are posterior to the urinary bladder. They secrete fructose to provide an energy source for sperm and alkalinity to enhance sperm mobility."
+   },
+   {
+    "n": 19,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "The prostate gland is a muscular gland that surrounds the first inch of the urethra as it emerges from the bladder."
+   },
+   {
+    "n": 20,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "Basic amines such as putrescine, spermine, spermidine and cadaverine are responsible for the smell and flavor of semen. These alkaline bases counteract the acidic environment of the vaginal canal, and protect DNA inside …"
+   },
+   {
+    "n": 21,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "The bulbourethral glands also called Cowper's glands are located below the prostate gland and empty into the urethra. The alkalinity of seminal fluid helps neutralize the acidic vaginal pH and permits sperm mobility in w…"
+   },
+   {
+    "n": 22,
+    "ad": "Vikikitap (İngilizce): Sperm",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+    "tur": "Kullanıldı",
+    "alinti": "Seminal plasma, in turn, is produced by contributions from the seminal vesicle, prostate, and bulbourethral glands."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Sperm",
+    "u": "https://en.wikipedia.org/wiki/Sperm",
+    "tur": "Kullanıldı",
+    "alinti": "During this period, fibrinogen from the seminal vesicles forms a clot, securing and protecting the sperm."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Sperm",
+    "u": "https://en.wikipedia.org/wiki/Sperm",
+    "tur": "Kullanıldı",
+    "alinti": "Just as they become hypermotile, fibrinolysin from the prostate gland dissolves the clot, allowing the sperm to progress optimally."
+   },
+   {
+    "n": 25,
+    "ad": "Advanced sperm selection techniques and DNA integrity: are we truly selecting the 'best' sperm?",
+    "u": "https://europepmc.org/article/PMC/PMC13900172",
+    "tur": "Kullanıldı",
+    "alinti": "The vulnerability of sperm to OS is caused by the high levels of polyunsaturated fatty acids (PUFAs) in their phospholipid membranes, the lack of cytoplasmic antioxidative protection, and the high mitochondrial activity …"
+   },
+   {
+    "n": 26,
+    "ad": "The Seminal Microenvironment as a Potentially Tractable Interface Between Metabolic Disease and Sperm Damage.",
+    "u": "https://europepmc.org/article/PMC/PMC13762547",
+    "tur": "Kullanıldı",
+    "alinti": "Excess ROS accumulation promotes the peroxidation of membrane PUFAs through free-radical chain reactions, generating bioactive aldehydes such as 4-HNE [145]."
+   },
+   {
+    "n": 27,
+    "ad": "The Seminal Microenvironment as a Potentially Tractable Interface Between Metabolic Disease and Sperm Damage.",
+    "u": "https://europepmc.org/article/PMC/PMC13762547",
+    "tur": "Kullanıldı",
+    "alinti": "Other aldehydic products of lipid peroxidation include acrolein and malondialdehyde; in human spermatozoa, acrolein and 4-HNE show marked bioactivity by impairing motility and increasing ROS generation, lipid peroxidatio…"
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Sperm",
+    "u": "https://en.wikipedia.org/wiki/Sperm",
+    "tur": "Kullanıldı",
+    "alinti": "Although DNA repair has long been considered impossible in human spermatozoa because of the high level of DNA compaction in these cells, human spermatozoa possess a truncated base excision repair pathway that is mediated…"
+   },
+   {
+    "n": 29,
+    "ad": "Advanced sperm selection techniques and DNA integrity: are we truly selecting the 'best' sperm?",
+    "u": "https://europepmc.org/article/PMC/PMC13900172",
+    "tur": "Yorumlandı",
+    "alinti": "Emerging sperm selection methods use more sophisticated technologies, such as magnetic-activated cell sorting (MACS), microfluidics, and physiological intracytoplasmic sperm injection (PICSI), among others, which aim to …"
+   },
+   {
+    "n": 30,
+    "ad": "Advanced sperm selection techniques and DNA integrity: are we truly selecting the 'best' sperm?",
+    "u": "https://europepmc.org/article/PMC/PMC13900172",
+    "tur": "Yorumlandı",
+    "alinti": "In the MACS methodology, the phenomenon of phosphatidyl serine (PS) exposure by apoptotic spermatozoa is employed through the use of annexin V-coated magnetizable microbeads, thus facilitating the separation of apoptotic…"
+   },
+   {
+    "n": 31,
+    "ad": "Advanced sperm selection techniques and DNA integrity: are we truly selecting the 'best' sperm?",
+    "u": "https://europepmc.org/article/PMC/PMC13900172",
+    "tur": "Yorumlandı",
+    "alinti": "Early data show a superiority of microfluidics-assisted sperm sorting for DNA quality and the ability of fertilized eggs to develop embryos, but no large clinical studies have yet been done on the topic."
+   },
+   {
+    "n": 32,
+    "ad": "Advanced sperm selection techniques and DNA integrity: are we truly selecting the 'best' sperm?",
+    "u": "https://europepmc.org/article/PMC/PMC13900172",
+    "tur": "Kullanıldı",
+    "alinti": "The PICSI method is based on the physiological phenomenon of the interaction between fully mature spermatozoa and the molecule of hyaluronic acid (HA), thereby imitating the physiological selection mechanism that takes p…"
+   }
+  ],
+  "kaynak": [
+   "https://en.wikibooks.org/wiki/Human_Physiology/The_male_reproductive_system",
+   "https://en.wikipedia.org/wiki/Sperm",
+   "https://tr.wikipedia.org/wiki/Sperm",
+   "https://europepmc.org/article/PMC/PMC13900172",
+   "https://europepmc.org/article/PMC/PMC13788434",
+   "https://europepmc.org/article/PMC/PMC13762547"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
