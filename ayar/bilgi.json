@@ -16588,5 +16588,199 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerYumurta hücresi": {
+  "baslik": "Yumurta hücresi",
+  "baglanti": [
+   "okaryot",
+   "g1",
+   "by",
+   "Organeller",
+   "OrganellerÇekirdek",
+   "OrganellerMitokondri",
+   "OrganellerHücre zarı",
+   "OrganellerSitoplazma",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "Hücreler ve virüslerSperm hücresi",
+   "orhYumurtalık",
+   "orhTestis",
+   "siEndokrin sistemiYumurtalık",
+   "siEndokrin sistemiTestis",
+   "siÜreme sistemi",
+   "siÜreme sistemiYumurtalık",
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaMayoz",
+   "MekanizmaRekombinasyon",
+   "MekanizmaKrossing over",
+   "MekanizmaEmbriyonik gelişim",
+   "MekanizmaDöllenme",
+   "MekanizmaHücre farklılaşması",
+   "EvrimEşeysel seçilim",
+   "EvrimEmbriyolojik kanıtlar",
+   "FilogeniÖkaryotlar üst âlemi",
+   "FilogeniHayvanlar âlemi"
+  ],
+  "metin": "## Yumurta Hücresine Giriş ve Temel Tanım\nYumurta hücresi veya **ovum**, çoğu anizogamik organizmada dişi üreme hücresi ya da **gamet** olarak tanımlanan temel yapıdır. Bu terim, dişi gametin hareket yeteneği bulunmadığı, yani hareketsiz olduğu durumlarda kullanılır. Erkek gamet olan sperm ise hareket kabiliyetine sahiptir ve bu eşeyli üreme biçimi oogamik olarak sınıflandırılır.\n\nDİPNOT: P1 | KULLANILDI | The egg cell or ovum (pl.: ova) is the female reproductive cell, or gamete, in most anisogamous organisms (organisms that reproduce sexually with a larger, female gamete and a smaller, male one).\n\nCanlıların neslini devam ettirmesinde kritik bir rol üstlenen yumurta, temel biyolojik birimler olan hücrelerin genel özelliklerini taşır ve her hücre gibi çekirdek, sitoplazma ve hücre zarından meydana gelir. Dişi bireylerde yumurta üretimi yumurtalıklarda gerçekleşir.\n\nDİPNOT: P2 | KULLANILDI | Yumurta her hücre gibi çekirdek, sitoplazma ve hücre zarından oluşur.\n\nBiyolojik organizasyon basamaklarında hücre, canlı bir şeyin en küçük birimidir ve organizmanın temel yapı taşını oluşturur. İnsan gibi çok hücreli canlılar tek bir döllenmiş yumurta hücresiyle başlar; bu hücre bölünerek embriyoyu ve nihayetinde tüm organ sistemlerini meydana getirir.\n\nDİPNOT: P13 | YORUMLANDI | Adult humans begin with the fusion of a male gamete cell with a female gamete cell to form a fertilized egg (single cell).\n\nHücrelerin boyutları incelendiğinde, yumurta hücresi dikkat çekici bir ölçek sunar. Tipik insan yumurtası yaklaşık 120 mikrometre (μm) çapındadır ve bu özelliğiyle insan vücudundaki en büyük hücrelerden biri olarak çıplak gözle görülebilir. Karşılaştırma yapmak gerekirse, tipik bir insan alyuvar hücresi yaklaşık 8 μm çapındadır; bu durum, yumurta hücresinin hacimsel ve boyutsal olarak hücresel ölçekte ne denli büyük olduğunu ortaya koyar.\n\nDİPNOT: P5 | KULLANILDI | The ovum is one of the largest cells in the human body, typically visible to the naked eye without the aid of magnification.\n\n## Mayoz Bölünme ve Genetik Altyapı\nMayoz, diploit bir ana hücreden genetik olarak birbirinden farklı **haploit** (tek takım kromozom içeren) gametlerin oluşmasını sağlayan iki aşamalı bir bölünme sürecidir. Bu sürecin temel amacı, organizmanın kromozom sayısını nesiller boyu sabit tutmak ve genetik çeşitliliği artırmaktır. Somatik hücre bölünmesi olan mitozdan farklı olarak mayoz, hücredeki DNA miktarını yarıya indirerek 23 kromozomlu hücreler üretir. Bu azalma gerçekleşmezse, döllenme sonucunda oluşan sonraki nesillerin kromozom sayısı katlanarak artar ve canlı yaşamı imkansız hale gelir. [1]\n\nMayoz süreci, birbirini izleyen mayoz I ve mayoz II olmak üzere iki ana evreden meydana gelir. Mayoz I evresinde, insan yumurtalığında gelişen **primer oosit** (birincil oosit) adı verilen olgunlaşmamış yumurta hücresi, genetik materyalini yarıya indirmek için homolog kromozom çiftlerini ayırır. Bu bölünme sonucunda birincil oosit, **sekonder oosit** (ikincil oosit) adı verilen yapıya dönüşür. Mayoz II ise mitoz bölünmeye benzer şekilde kardeş kromatitlerin ayrılmasıyla devam eder ancak bu aşamada hücreler zaten haploit durumdadır. [2]\n\nGenetik çeşitliliğin en önemli mekanizmalarından biri, mayoz I sırasında gerçekleşen **rekombinasyon** (parça değişimi veya krossing-over) olayıdır. Bu süreçte anne ve babadan gelen homolog kromozomlar fiziksel olarak birbirine sarılır ve karşılıklı DNA parçaları değiştirir. İnsan biyolojisinde bu olay anne kaynaklı DNA'da ortalama 42 kez, baba kaynaklı DNA'da ise ortalama 27 kez gerçekleşir. Bu mekanizma, her bir gametin benzersiz bir genetik kombinasyona sahip olmasını tetikler; aksaması veya hatalı gerçekleşmesi durumunda ise genetik bozukluklar ortaya çıkabilir. [3]\n\n## Oogenez ve Fetal Gelişim Süreci\nDişi bireyin üreme hattındaki hücrelerin gelişimi, embriyonik dönemde başlayıp yaşam boyu süren sıkı bir zamanlamaya ve programlanmış hücre ölümlerine dayanır. Dişi bir fetüs, gebeliğin dördüncü veya beşinci ayına ulaştığında yumurtalıklarında altı ila yedi milyon arasında **oosit** adı verilen olgunlaşmamış yumurta hücresi geliştirmiş olur. Bu erken dönemde ulaşılan devasa sayı, dişi üreme sisteminin başlangıç kapasitesini belirler; ancak bu hücrelerin ezici bir çoğunluğu olgunlaşma sürecine hiç katılamaz. [4]\n\n\nOluşan bu milyonlarca oosit, doğum öncesinden itibaren sürekli ve kademeli bir şekilde azalmaya başlar; bu süreç rezistans gösteremeyen hücrelerin yapısal olarak gerilemesiyle devam eder. Fetal dönemin sonrasından ergenlik çağına kadarki süreçte hücrelerin büyük bir kısmı kendiliğinden yok olur ve ergenliğe ulaşıldığında ortalama bir dişi bireyin yumurtalıklarında sadece 300.000 oosit kalmış olur. Rezervlerdeki bu dramatik tükenme, hiçbir zaman geri döndürülemeyen doğal bir seçilim ve kayıp döngüsüdür; aksaması durumunda erken yaşta tükenme vakaları görülebilir ancak fizyolojik kural her zaman bu büyük oranlı azalmadır. [5]\n\n\nErgenlik sonrasında ise bu sınırlı rezerv, her bir adet döngüsünde (menstrual siklus) yeniden harekete geçirilir ve genellikle ayda bir veya iki oosit olgunlaşma sürecine dahil olur. Bu döngüsel olgunlaşma sırasında oositler, **follikülojenez** adı verilen yumurtalık folliküllerinin gelişimi süreciyle eş zamanlı olarak **mayoz I** aşamasını tamamlayıp birincil formdan ikincil formlara dönüşür. Yaşam boyunca tekrarlanan bu periyodik serbest bırakma ve olgunlaşma mekanizması, rezervlerin tamamen tükenmesiyle birlikte kadınlarda vücudun yumurta hücresi salmayı durdurduğu dönem olan menopozun ortaya çıkmasıyla son bulur. [6]\n\n## Ooplazma ve Besin Depoları\nYumurta hücresinin merkezi yapısını oluşturan **ooplazma**, yumurtanın özünü oluşturan sitoplazmik alanı ifade eder. Bu sıvı matris, tıpkı sıradan bir hayvansal hücrenin **sitoplazma** yapısında olduğu gibi, hücre içi sıvıyı temsil eden **hialoplazma** ve ağsı yapıyı oluşturan **spongiyoplazma** bileşenlerini içerir. Bu temel bileşenlerin birleşimi, şekillendirici yumurta anlamını taşıyan ve embriyonun erken yapılanmasında rol alan **formatif vitellüs** yapısını meydana getirir. Ooplazmanın en belirgin çekirdeksel unsuru olan ve **germinal vezikül** adıyla bilinen özel yapı, hücrenin genetik materyalini barındırır. Bu çekirdeğin içerisinde ise ribozom alt birimlerinin üretim ve montaj merkezi olan çekirdekçik yer alır ve bu yapı aynı zamanda **germinal disk** olarak adlandırılır. [7]\n\nFormatif vitellüsün yanı sıra ooplazma, hücrenin besin deposu olan ve **deutoplazma** olarak isimlendirilen ikinci bir majör bileşeni barındırır. Deutoplazma; sitoplazma içerisine gömülü halde bulunan, yağlı ve albüminoid maddelerden oluşan yuvarlak granüllerden meydana gelir. Bu besinsel vitellüs maddesi, hücrenin metabolik gereksinimlerini karşılamak ve ilerleyen evrelerde oluşacak embriyoyu beslemek üzere ooplazma içinde depolanır. Memeli yumurtaları, embriyonun yalnızca gelişiminin en erken evrelerinde beslenmesini sağlamak amacıyla oldukça küçük miktarda deutoplazma içerir. Buna karşılık, kuş yumurtaları kuluçka dönemi boyunca civcivin tüm besin ihtiyacını karşılayacak kadar devasa miktarda deutoplazma barındırır. [8]\n\n## Hücre Zarı ve Zona Pellucida\nMemelilerde yumurta hücresi, hücre içinin çevresel koşullardan ayrılmasını sağlayan plazma zarının hemen dışında, **zona pellucida** adı verilen ve glikolize olmuş proteinlerden oluşan ekstraselüler bir matris ile çevrelenmiştir. Bu koruyucu matris, hücrenin dış sınırını belirleyerek kimyasal ve fiziki bir kalkan görevi üstlenir. [9]\n\n\nİnsanlarda bu özel hücre dışı kılıf, **ZP1**, **ZP2**, **ZP3** ve **ZP4** olarak adlandırılan dört farklı glikoproteinden meydana gelir. Bu özgül protein bileşenleri, birbirleriyle etkileşerek ağsı bir yapı kurar ve yumurta hücresinin yapısal bütünlüğünün korunmasında doğrudan rol oynar. [10]\n\n\nZona pellucida yapısında bulunan bu proteinler, yalnızca yapısal bir iskele sunmakla kalmaz; aynı zamanda üreme sürecinde spermin türe özgül olarak tanınmasını ve bağlanmasını tetikleyen moleküler reseptör işlevleri görür. Bu mekanizma sayesinde, farklı türlere ait sperm hücrelerinin yumurtaya bağlanması engellenerek genetik kararlılık güvence altına alınır. [11]\n\n## Döllenme Mekanizması ve Blokajlar\nDöllenme, dişi üreme hücresi olan yumurta ile erkek üreme hücresi olan **sperm** hücresinin birleşmesi sürecidir ve bu olay genellikle fallopi tüplerinde gerçekleşir. Bu birleşme anı, iki farklı hücrenin genetik materyallerini bir araya getirerek yeni bir organizmanın temelini atar ve embriyonun gelişim zincirini tetikler. Sürecin başlangıcında, hareketli erkek gamet olan sperm, yumurtanın dışındaki koruyucu engelleri aşarak plazma zar seviyesine ulaşır ve iki hücre birleşir. Bu temas, yumurta hücresinin iç dengesini kökten değiştirecek ve kilit fizyolojik yanıtları art arda harekete geçirecek olan ilk sinyaldir. [12]\n\n\nYumurtaya ilk sperm hücresinin girmesiyle birlikte, **polispermi** yani birden fazla spermin yumurtaya giriş yaparak embriyonun kromozom dengesini bozması tehlikesi ortaya çıkar. Bu ölümcül genetik hatayı önlemek için yumurta hücresi anında bir savunma mekanizması devreye sokar ve en dıştaki hücre zarını katılaştırır. Zarın bu şekilde sertleşmesi, arkadan gelen diğer sperm hücrelerinin hücre içine penetre olmasını fiziksel olarak engeller ve böylece sadece tek bir spermin genetik katkısıyla normal bir **zigot** oluşumu güvence altına alınır. [13]\n\n## Evrimsel Çeşitlilik ve Amniyotik Yumurta\n**Amniyotik yumurta**, karaya uyum sağlamış omurgalılar olan **Tetrapoda** yani dört üyeliler sınıfına mensup hayvanlarda bulunan korunaklı bir yumurta çeşididir. Bu yumurtanın evrimsel ortaya çıkışı, su ortamından karasal ortama geçiş yapan canlıların üreme süreçlerini kuruma tehlikesinden koruyarak karaya tam uyum sağlamasını mümkün kılmıştır. Yapısında barındırdığı özelleşmiş tabakalar sayesinde bu özel yapı, embriyonun karada güvenle gelişmesi için gereken tüm içsel su ve besin koşullarını sağlar. [14]\n\n\n\nBu korunaklı yapı; **amniyon**, **koriyon**, **vitellüs kesesi** ve **allantoyis** adı verilen dört özelleşmiş zar içerir. Ekstra embriyonik zarlar olarak nitelendirilen bu koruyucu zarlar, embriyonun dışında büyüyen doku tabakalarından gelişerek içindeki canlıyı dış etkenlere karşı izole eder. Her bir zar, embriyonun hayatta kalabilmesi için fizyolojik ve metabolik yükü paylaşan farklı yaşamsal görevler üstlenir. [15]\n\n\n\nZarlardan biri olan **amniyon**, embriyonun içinde yüzdüğü amniyotik sıvıyı kuşatan yapı olarak sarsıntıları en aza indirgeyen bir kalkan gibi iş görür. **Allantoyis**, embriyonun metabolik atıklarını düzenleyen ve biriktiren bir kesedir. **Koriyon** ve allantoyis zarı birlikte çalışarak embriyo ile dış ortam arasındaki gaz değişiminden sorumludur. **Vitellüs kesesi** ise besinleri depolama işlevini üstlenirken, bu kesede bulunan kan damarları depolanan besinlerin embriyoya geçişini sağlar. [16]\n\n\n\nVitellüs kesesinin yanı sıra yumurtanın dışında yer alan ve yumurta akı olarak adlandırılan kısmında bulunan depo proteini **albümin** de embriyo için gerekli besini temin eder. İçindeki tüm bu destekleyici zarlar ve protein yapılı besin depoları sayesinde amniyotik yumurta, canlıya dış dünyadan tamamen bağımsız, kapalı ve güvenli bir yaşam alanı sunar. Bu biyolojik donanım, omurgalıların su ortamına bağımlı kalmadan karada çoğalabilmesinin temel mekanizmasını oluşturur. [17]\n\n## Bitkilerde Yumurta Hücresi Üretimi\nNeredeyse tüm kara bitkileri, diploid ve haploid nesillerin birbirini izlediği bir yaşam döngüsüne sahiptir. Gametler, **gametofit** adı verilen haploid nesil tarafından üretilir ve bu süreç bitkilerde üremenin temelini oluşturur. Dişi gametofit, içinde yumurta hücrelerinin geliştiği **arkegon** adı verilen yapıları üretir. Tipik bir karayosunu arkegonu, içinde yumurta hücresini barındıran daha geniş bir tabana ve uzun bir boyuna sahiptir. [18]\n\nOlgunlaşma evresinde arkegonun boyu açılır ve bu açıklık, sperm hücrelerinin yüzerek arkegona girmesini ve yumurtayı döllenmesini sağlar. Yumurta hücresinin sperm ile birleşmesi sonucu oluşan **zigot**, yeni bir diploid birey olan sporofiti meydana getirecek olan embriyoyu oluşturur. Tohumlu bitkilerde ise yumurta hücresini üreten dişi gametofiti barındıran yapıya **tohum taslağı (ovulus)** adı verilir. [19]\n\nÇiçekli bitkilerde dişi gametofit (aynı zamanda **embriyo kesesi** olarak da adlandırılır) tohum taslağının içinde sadece sekiz hücreye indirgenmiştir. Tohum taslağının mikropil açıklığına en yakın olan gametofit hücresi gelişerek yumurta hücresini oluşturur. Tozlaşma gerçekleştiğinde, **polen tüpü** spermi gametofitin içine ulaştırır ve bir sperm çekirdeği yumurta çekirdeği ile kaynaşır. [20]\n\nKaynaşma sonucunda oluşan zigot, tohum taslağının içinde gelişerek embriyoyu meydana getirir. Tohum taslağı bu süreçte tohuma dönüşürken, birçok bitkide bitki yumurtalığı da tohumların yayılmasını kolaylaştırmak için meyveyi oluşturur. Çimlenme aşamasında embriyo büyüyerek fidancığı meydana getirir. [21]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikikitap (İngilizce): Egg cell",
+    "u": "https://en.wikibooks.org/wiki/Sexual_Health/Sex_Cells",
+    "tur": "Kullanıldı",
+    "alinti": "In meiosis, however, the resultant cell has only half the necessary DNA: 23 chromosomes, one from each pair."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Kullanıldı",
+    "alinti": "In the human ovary, egg cells develop from primary oocytes into secondary oocytes through meiosis I during oogenesis, alongside the development of ovarian follicles through folliculogenesis."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Maternal DNA: Recombines approximately 42 times on average."
+   },
+   {
+    "n": 4,
+    "ad": "Vikikitap (İngilizce): Egg cell",
+    "u": "https://en.wikibooks.org/wiki/Sexual_Health/Sex_Cells",
+    "tur": "Kullanıldı",
+    "alinti": "During fetal development, a female fetus will have developed between 6 and 7 million eggs by the fourth or fifth month of pregnancy."
+   },
+   {
+    "n": 5,
+    "ad": "Vikikitap (İngilizce): Egg cell",
+    "u": "https://en.wikibooks.org/wiki/Sexual_Health/Sex_Cells",
+    "tur": "Kullanıldı",
+    "alinti": "Most of the eggs gradually waste away; by puberty, the average female has 300,000 eggs remaining."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Kullanıldı",
+    "alinti": "In the human ovary, egg cells develop from primary oocytes into secondary oocytes through meiosis I during oogenesis, alongside the development of ovarian follicles through folliculogenesis."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Ooplasm consists of the cytoplasm of the ordinary animal cell with its spongioplasm and hyaloplasm, often called the formative yolk; and the nutritive yolk or deutoplasm, made of rounded granules of fatty and albuminoid …"
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The ooplasm consists of the cytoplasm of the ordinary animal cell with its spongioplasm and hyaloplasm, often called the formative yolk; and the nutritive yolk or deutoplasm, made of rounded granules of fatty and albumin…"
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Yorumlandı",
+    "alinti": "In mammals, the egg cell is surrounded by the zona pellucida, an extracellular matrix made of glycosylated proteins."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Yorumlandı",
+    "alinti": "In humans, it is made of four glycoproteins, called ZP1, ZP2, ZP3 and ZP4."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Yorumlandı",
+    "alinti": "In humans, it is made of four glycoproteins, called ZP1, ZP2, ZP3 and ZP4."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Egg cell",
+    "u": "https://en.wikibooks.org/wiki/Sexual_Health/Sex_Cells",
+    "tur": "Kullanıldı",
+    "alinti": "Fertilization, also called conception, happens when a sperm cell combines with an egg cell, usually in the uterus."
+   },
+   {
+    "n": 13,
+    "ad": "Vikikitap (İngilizce): Egg cell",
+    "u": "https://en.wikibooks.org/wiki/Sexual_Health/Sex_Cells",
+    "tur": "Kullanıldı",
+    "alinti": "Once the first sperm enters the egg, the egg's cell membrane solidifies, to prevent multiple sperm from entering."
+   },
+   {
+    "n": 14,
+    "ad": "Vikipedi (Türkçe): Yumurta (hücre)",
+    "u": "https://tr.wikipedia.org/wiki/Yumurta_(h%C3%BCcre)",
+    "tur": "Kullanıldı",
+    "alinti": "Amniyotik yumurta, karaya uyum sağlamış omurgalılar olan Tetrapoda (dört üyeliler) sınıfına mensup hayvanlarda bulunan korunaklı bir yumurta çeşididir."
+   },
+   {
+    "n": 15,
+    "ad": "Vikipedi (Türkçe): Yumurta (hücre)",
+    "u": "https://tr.wikipedia.org/wiki/Yumurta_(h%C3%BCcre)",
+    "tur": "Kullanıldı",
+    "alinti": "Bu yumurta; amniyon, koriyon, vitellüs kesesi ve allantoyis adı verilen dört özelleşmiş zar içerir."
+   },
+   {
+    "n": 16,
+    "ad": "Vikipedi (Türkçe): Yumurta (hücre)",
+    "u": "https://tr.wikipedia.org/wiki/Yumurta_(h%C3%BCcre)",
+    "tur": "Kullanıldı",
+    "alinti": "Amniyon olarak isimlendirilen ve embriyonun içinde yüzdüğü amniyotik sıvıyı kuşatan yapı, sarsıntıları en aza indirgeyen bir kalkan gibi iş görür."
+   },
+   {
+    "n": 17,
+    "ad": "Vikipedi (Türkçe): Yumurta (hücre)",
+    "u": "https://tr.wikipedia.org/wiki/Yumurta_(h%C3%BCcre)",
+    "tur": "Kullanıldı",
+    "alinti": "Ayrıca yumurtanın dışında yer alan ve yumurta akı olarak adlandırılan kısmında depo proteini albümin de besin temin eder."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Nearly all land plants have alternating diploid and haploid generations."
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Upon maturation, the neck opens to allow sperm cells to swim into the archegonium and fertilize the egg."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Kullanıldı",
+    "alinti": "In flowering plants, the female gametophyte (sometimes referred to as the embryo sac) has been reduced to just eight cells inside the ovule."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Egg cell",
+    "u": "https://en.wikipedia.org/wiki/Egg_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The resulting zygote develops into an embryo inside the ovule."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikibooks.org/wiki/Sexual_Health/Sex_Cells",
+   "https://en.wikipedia.org/wiki/Egg_cell",
+   "https://tr.wikipedia.org/wiki/Yumurta_(h%C3%BCcre)"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
