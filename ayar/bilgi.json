@@ -10311,5 +10311,236 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "OrganellerHücre duvarı": {
+  "baslik": "Hücre duvarı",
+  "baglanti": [
+   "g3",
+   "g2",
+   "g7",
+   "g4",
+   "g5",
+   "g6",
+   "Canlılar AtlasıVirüsler",
+   "Hücreler ve virüslerProkaryot hücreler",
+   "Hücreler ve virüslerBakteriler",
+   "Hücreler ve virüslerE. coli",
+   "Hücreler ve virüslerSiyanobakteri",
+   "Hücreler ve virüslerArkeler",
+   "Hücreler ve virüslerHalobacterium",
+   "Hücreler ve virüslerBitki hücresi",
+   "Hücreler ve virüslerMantar hücresi",
+   "Hücreler ve virüslerProtist hücreleri",
+   "n57",
+   "n59",
+   "n60",
+   "n61",
+   "n64",
+   "n65",
+   "n66",
+   "n67",
+   "n68",
+   "n69",
+   "n70",
+   "n71",
+   "n72",
+   "n73",
+   "n74"
+  ],
+  "metin": "## Hücre Duvarının Tanımı, Evrimi ve Temel İşlevleri\nHücre duvarı, bazı hücre tiplerini çevreleyen ve hücre zarının hemen dışında yer alan yapısal bir tabakadır [P1]. Bu yapı sert, esnek ve bazen de katı özellikler göstererek hücreye yapısal destek, şekil ve koruma sağlar, ayrıca seçici bir bariyer işlevi görür [P1]. [1]\n\n\nHücre duvarları çoğu prokaryotta, mollicutes bakterileri hariç olmak üzere bulunur [P1]. Ökaryotlar arasında ise hücre duvarları mantarlarda, alglerde ve bitkilerde yaygın olarak görülürken, hayvansal hücrelerde ve diğer birçok taksonda bulunmaz [P1]. [2]\n\n\nHücre duvarlarının evrimsel kökeni incelendiğinde, bu yapıların farklı organizma gruplarında bağımsız olarak evrimleştiği görülür [P2]. Örneğin, bitkilerde ve alglerde bulunan selüloz hücre duvarları, çok hücreliliğin evrimi, karasallaşma ve iletim demetlisi sistemlerin (vaskülarizasyon) gelişimi ile yakından ilişkilidir [P10]. [3]\n\n\nHücre duvarının en hayati rollerinden biri, hücrenin osmotik basınç ve mekanik strese direnebilmesine yardımcı olmaktır [P1]. Bitki hücrelerinin içindeki çözünen madde konsantrasyonu ile dış solüsyonlar arasındaki farktan kaynaklanan ve atmosfer basıncının kat kat üzerine çıkabilen iç osmotik basınçlara dayanabilmek için hücre duvarlarının yeterli çekme mukavemetine sahip olması gerekir [P11]. [4]\n\n\nBu mekanizmayı somutlaştırmak için, hücre duvarını içi şişirilmiş ve içeriden dışarıya doğru basınç uygulayan bir balonun etrafını saran hasır bir sepete benzetebiliriz; ancak bu benzetme, sepetin lifli yapısının esnekliğini ve balonun akışkanlar mekaniğini tam olarak yansıtmaz, sadece içerideki tazyikin dışarıdaki kafes ile dengelenmesini açıklar [P2]. Bu pasif su alımı ve turgor basıncı, hücre duvarı yapısıyla birleşerek bitki dokularına görünür bir katılık kazandırır [P2]. [5]\n\n\nEğer bu denge aksar ve bitki önemli miktarda su kaybederse turgor basıncında düşüş meydana gelir, hücre plazmolize olur [P13] ve bitki solduğunda gövde ile yaprakların sarkmasından anlaşılacağı üzere hücre duvarları esneklik gösterir [P2]. [6]\n\n## Bitki Hücre Duvarının Mimarisi ve Katmanları\nBitki hücre duvarı, sitokinez (sitoplazma bölünmesi) sürecinde hücre plağından köken alan ve oluşum sırasına göre farklı katmanlardan oluşan karmaşık bir mimariye sahiptir. Hücreler arası yapının en dışındaki tabaka olan **orta lamel** ilk olarak serilir; bu tabaka pektince zengin olup komşu bitki hücreleri arasındaki ara yüzü oluşturur ve onları birbirine yapıştırır [P3, P4]. Orta lamelin inşasında magnezyum ve kalsiyum pektatlar (pektik asidin tuzları) görev alarak jelatinimsi bir membran yapısının paylaşılmasını sağlar [P4]. Bu yapının hemen içerisinde, hücre büyürken oluşturulan **birincil duvar** (primer duvar) yer alır [P1, P4]. [7]\n\n\nBirincil duvar, genellikle ince, esnek ve uzamaya elverişli bir tabaka olup küçük moleküller ile küçük proteinlerin geçişine izin verecek şekilde yarı geçirgendir [P1, P8]. Bu tabakanın ana karbonhidrat bileşenlerini selüloz, hemiselüloz ve pektin oluşturur [P3]. Plazma zarında bulunan heksamerik rozet yapısındaki **selüloz sentaz kompleksi** tarafından üretilen **selüloz mikrofibril** yapıları, hidrojen bağları aracılığıyla bir arada tutularak yüksek çekme mukavemeti sağlar [P4]. Bu mikrofibriller, birincil duvar içerisinde her açıdan hizalanmış durumdadır [P4]. [8]\n\n\nSelüloz mikrofibrilleri, en yaygın hemiselüloz türü olan ksiloglukan gibi **hemiselülozik bağlayıcılar** aracılığıyla birbirine bağlanarak selüloz-hemiselüloz ağını oluşturur; bu ağ da pektin matrisinin içine gömülmüş hâldedir [P3]. Çim bitkilerinin duvarlarında ise ksiloglukan ve pektin miktarı azalmış olup bunların yerini kısmen glukuronoarabinoksilan adı verilen başka bir hemiselüloz türü alır [P3]. Büyüme sürecindeki birincil duvarlar, asidik koşullar altında aktive olan ve pektin ile selüloz arasındaki hidrojen bağlarını değiştirerek duvarın uzayabilirliğini artıran hücre dışı proteinler olan **ekspansinler** aracılığıyla asit büyümesi mekanizmasıyla uzar [P3]. Ayrıca bitki epidermisinin birincil duvarının dış kısmı genellikle kutin ve mum ile emprenye edilerek **bitki kütikulası** adı verilen geçirgenlik bariyerini oluşturur [P3]. [9]\n\n\nBazı bitkilerde ve hücre tiplerinde, hücre maksimum boyutuna ulaştıktan veya gelişiminde belirli bir noktaya geldikten sonra plazma zarı ile birincil duvar arasında kalın bir ilave katman olan **ikincil duvar** (sekonder duvar) inşa edilir [P8, P9]. Birincil duvardan farklı olarak, ikincil duvardaki selüloz mikrofibrilleri katmanlar hâlinde paralel olarak hizalanır ve her ek katmanla birlikte yönelim hafifçe değişerek yapıyı helisoidal bir hâle getirir [P9]. İkincil duvar; su iletimini ve sertliği artırmak için odun borularında (ksilem) **lignin** veya mantar dokuda **suberin** gibi bileşikler içerebilir; bu bileşikler yapıyı sert ve su geçirmez klarak odun ile kabuk hücrelerine dayanıklılık kazandırır [P8, P10]. [10]\n\n\nHücre duvarlarının kalınlaşmasının durduğu ve duvarın daha fazla kalınlaşmadığı bölgelerde çöküntüler veya ince alanlar meydana gelir; bu alanlara **pit** (çukurluk) adı verilir [P2]. Komşu hücreler arasında genellikle çiftler hâlinde bulunan bu pitler, sitoplazmanın komşu hücrelerin protoplastlarına bağlanmasını sağlayan mikroskobik sitoplazmik kanallar olan **plazmodesmata** yapıları aracılığıyla hücreler arası doğrudan ve düzenli madde taşınımını ve iletişimi mümkün kılar [P2, P4, P9]. Plazmodesmata, yeni bölünmüş iki bitki hücre arasına yeni bir hücre duvarı örülürken endoplazmik retikulumun bir kısmının orta lamel boyunca sıkışmasıyla birincil aşamada oluşabileceği gibi, olgun hücreler arasında ikincil olarak da şekillenebilir [P2]. [11]\n\n## Selüloz Sentezi ve Mikrofibril Organizasyonu\nHücre duvarının temel yük taşıyan bileşeni olan **selüloz**, bitki hücrelerinde gerilme direnci ve mekanik anizotropi sağlayan doğrusal beta-1,4bağlı glukan zincirlerinden meydana gelir [P3, P5]. Bu temel polimer, hücre zarında yer alan ve **hücre sintez kompleksi (CESA)** olarak adlandırılan çoklu protein yapılarındaki **selüloz sentaz A (CesA)** proteinleri aracılığıyla doğrudan sentezlenir [P2, P5]. Çekirdek katalitik alt birimler olan bu proteinler, zar içine gömülü glikoziltransferazlar şeklinde organize olarak yeni polimer zincirlerinin üretimini tetikler [P5].\n\nDİPNOT: P5 | KULLANILDI | Cellulose is synthesized at the plasma membrane by cellulose synthase A proteins, CesAs, which are membrane-integrated glycosyltransferases organized into large cellulose synthase complexes, CSCs.\n\nBitkilerde selüloz sentezinin yapısal çerçevesi, plazma zarında dondurma-dağlama elektron mikroskobuyla keşfedilen hekzagonal **rozet** yapılarına dayanır [P6]. Bu rozetler, birden fazla glukan zincirini eşzamanlı olarak sentezleme kapasitesine sahip selüloz sentaz kompleksleri olarak işlev görür ve enzim organizasyonunu doğrudan mikrofibril oluşumuna bağlar [P6]. Bitki CesA homotrimerlerinin kriyo-elektron mikroskobu (kriyo-EM) analizleri, her alt birimin yedi transmembran sarmalına ve bağımsız bir glukan iletken kanalına sahip olduğunu, üç glukan zincirinin ise ortak bir hücre dışı çıkış bölgesinde birleştiğini göstermiştir [P6].\n\nDİPNOT: P6 | KULLANILDI | Cryo-EM analysis of recombinant PttCESA8 revealed a plant CesA homotrimer in which each subunit contains seven transmembrane helices and an independent glucan-conducting channel, with the three glucan chains converging toward a common extracellular exit region [32].\n\nSelüloz sentaz kompleksleri, hücre içi zar sisteminde birleştirildikten sonra Golgi ve trans-Golgi ağı bağımlı salgı trafiği yoluyla plazma zarına taşınır [P4]. Membrana başarılı bir şekilde yerleştirilen bu kompleksler, glukan zincirlerini sentezlerken plazma zarı boyunca yanal olarak hareket eder; bu hareket mikrotübül tabanlı motor aktivitelerle değil, doğrudan selüloz polimerleşmesinin yarattığı itme kuvvetiyle sürdürülür [P4]. Komplekslerin hücre zarındaki yönelimleri ve hareketleri, sitoplazmik yüzde yer alan **kortikal mikrotübül** ağları tarafından yönlendirilir [P2, P3].\n\nDİPNOT: P4 | KULLANILDI | After insertion, CSCs move within the plasma membrane as they synthesize glucan chains; this movement is driven primarily by cellulose polymerization rather than by microtubule-based motor activity.\n\nKompleksler ile kortikal mikrotübüller arasındaki bu kritik bağlantı, her iki yapı ile etkileşime giren ve mikrotübül güdümlü hareketlilik için mutlak gerekli olan **CELLULOSE SYNTHASE INTERACTIVE1/POM2 (CSI1/POM2)** proteinleri aracılığıyla sağlanır [P4]. Tuz stresi gibi olumsuz çevre koşullarında kortikal mikrotübüller kararsızlaştığında, **COMPANION OF CELLULOSE SYNTHASE (CC)** proteinleri devreye girerek kompleksler ile mikrotübüller arasındaki fiziksel bağın korunmasına ve selüloz sentezinin kesintisiz sürmesine destek olur [P4].\n\nDİPNOT: P4 | KULLANILDI | The connection between CSCs and cortical microtubules is mediated in large part by CELLULOSE SYNTHASE INTERACTIVE1/POM2, CSI1/POM2, which interacts with both CesA complexes and microtubules and is required for efficient microtubule-guided CSC motility [35].\n\nHücre zarından dış ortama (apoplast) ekstrüde edilen yeni oluşmuş beta-1,4-glukan zincirleri, su moleküllerinden arınarak hidrojen bağları yoluyla düzenli bir şekilde kristalleşir ve **mikrofibril** adı verilen kalın lif yapılarını oluşturur [P1, P8, P11]. Muhtemelen 18 adet bireysel glukan zincirinden oluşan bu kalın selüloz lifleri, birincil duvarda uzamayı sağlayan sulu ve esnek matris içine gömülü halde bulunur [P2, P3]. İkincil duvarlarda ise bu mikrofibriller, odun borularında (ksilem) transpirasyon gerilimi altında işlev görmeyi sağlayan daha kalın ve yüksek derecede düzenli katmanlar halinde biriktirilir [P3].\n\nDİPNOT: P3 | KULLANILDI | In primary walls, cellulose microfibrils are embedded in a hydrated, extensible matrix that permits growth, whereas in secondary walls they are deposited in thicker, highly ordered layers that provide mechanical support and enable xylem function under transpirational tension.\n\nSelüloz sentezi ve mikrofibril organizasyonu yalnızca katalitik alt birimlerin faaliyetine değil, aynı zamanda çok sayıda yardımcı proteine de bağımlıdır [P1, P14]. Membrana bağlı bir endo-beta-1,4-glukanaz olan **KORRIGAN** enzimi, anormal veya düzensiz glukan zincirlerini işleyerek sentez sürecine katkı sağlar [P14]. Glikozilfosfatidilinositol (GPI) çapa proteinlerinden biri olan **COBRA** ise selüloz birikimini, kristalliğini ve hücrenin yönlendirilmiş bir şekilde genişlemesini doğrudan etkiler [P14].\n\nDİPNOT: P14 | KULLANILDI | KORRIGAN, a membrane-associated endo-beta-1,4-glucanase, has been implicated in cellulose synthesis and may help process abnormal or disordered glucan chains, although its exact biochemical role remains unresolved [22,23,24].\n\n## Matris Polisakkaritleri: Pektin ve Hemiselüloz\nMatris polisakkaritleri, **hemicellulose** (hemiselüloz) ve pektin gibi temel karbonhidrat bileşenlerini kapsar. Hemiselülozlar, yan zincirlerle süslenmiş nötr polisakkarit ana omurgalarına sahipken, pektinler ana omurgalarında asidik şekerler bulunduran polisakkaritlerdir. Bu matris polisakkaritleri, **Golgi apparatus** (Golgi aygıtı) içinde glikoziltransferazlar tarafından sentezlenir. Sentezlenen bu bileşenler daha sonra **apoplast** alanına salgılanır ve burada ilave modifikasyonlara uğrayabilir. [12]\n\n\nPektin grubunun önemli bir bileşeni olan homojalakturonan (**homogalacturonan (HG)**), metil gruplarıyla olan ikame derecesine bağlı olarak hücre duvarında hayati mekanik roller üstlenir. Genel kural olarak homojalakturonan yüksek oranda metilesterleşmiş bir formda sentezlenir ve hücre duvarında **pectin methylesterase (PME)** (pektin metilesteraz) enzimleri vasıtasıyla demetilesterleşmeye uğratılabilir. Pektin metilesterleşme durumu hücre duvarı için çok yönlü sonuçlar doğurur ve doğrudan hücre duvarı sertliğini ile hidrasyonunu etkiler. [13]\n\n\nHomojalakturonan molekülü çok az metil grubuna sahip olduğunda, asidik omurga hücre duvarı içinde **Ca2+ ions** (kalsiyum iyonları) aracılığıyla diğer homojalakturonan molekülleriyle çapraz köprüler kurarak pektin ağını sertleştirir. Buna karşılık, homojalakturonan yüksek oranda metilesterleşmiş durumdayken bu kalsiyum köprülerinin çok azı oluşabilir ve bunun sonucunda daha az çapraz bağlı bir pektin ağı meydana gelir. Düşük metilesterleşme derecesine sahip homojalakturonan sert kalsiyum köprülü pektin ağları oluşturabilmesine rağmen, aynı zamanda pektinazlar tarafından hedef alınabilir; bu durum pektin ağının sindirilmesine ve yumuşamasına yol açar. [14]\n\n## Hücre Duvarı Sinyalleşmesi ve Bütünlük Denetimi\nBitki hücreleri, içlerindeki yüksek turgor basıncına karşı koyabilmek ve dış çevreyle uyum içinde yaşayabilmek için sürekli olarak duvarlarının durumunu denetlemek zorundadır. **Hücre duvarı bütünlüğü** (CWI - cell wall integrity) algılama mekanizmaları, duvar yapısında meydana gelen en ufak aksamaları veya mekanik stresleri dahi algılayıp hücre içindeki sinyal ağlarına ileten karmaşık bir sistemdir. Bu denetim mekanizması bozulursa hücreler kontrolsüz bir şekilde şişer, şekil bozuklukları yaşar ve nihayetinde hayatta kalamazlar. [15]\n\n\nDuvar bütünlüğünün bozulması, **selüloz biyosentez inhibitörleri** adı verilen özel kimyasal maddelerin uygulanmasıyla laboratuvar ortamında net bir şekilde incelenebilir. İsoxaben, indaziflam ve endosidin-20 gibi küçük moleküller, **selüloz sentaz** (**CESA**) enzimlerinin aktivitesini doğrudan hedef alarak selüloz üretimini durdurur ve bu durum duvarın mekanik direncini zayıflatır. Ancak bu inhibitörlerin her biri farklı mekanizmalarla etki gösterir; örneğin isoxaben, CESA komplekslerinin plazma zarından hızla sitoplazmik bölmelere (*SmaCCs*) içselleştirilmesine neden olurken, indaziflam bu hareketliliği zarda durdurur, endosidin-20 ise enzimlerin Golgi aygıtından plazma zarına salgılanmasını engeller. [16]\n\n\nDuvar yapısındaki bozulmalar sadece sentaz enzimlerinin yer değiştirmesine yol açmakla kalmaz, aynı zamanda hücre içi tonoplast yapısını ve diğer stres yanıtlarını da doğrudan tetikler. İsoxaben veya **Driselase** (hücre duvarını hidrolize eden enzim kokteyli) gibi maddelerle duvar bütünlüğü zedelendiğinde, makrootofaji proteinlerinden olan **AUTOPHAGY8** (**ATG8**) molekülü koful zarına (tonoplast) konjuge olur ve bu durum kofulun bütünlüğünü korumada kritik bir rol oynar. Bununla birlikte, pektin yapısını değiştiren etkenler ile selüloz sentezinin durdurulması hücrede birbirinden farklı kofullarsal yanıtlar ortaya çıkarır, çünkü pektin inhibitörü olan EGCG uygulaması ATG8'in tonoplastta birikmesine yol açmaz. [17]\n\n\nHücre duvarında meydana gelen hasarlar veya parçalanmalar, **hasarla ilişkili moleküler örüntüler** (**DAMPs**) adı verilen sinyal moleküllerinin ortaya çıkmasına neden olur. Selülozun hidroliz ürünleri olan selotriyoza veya hemiselüloz parçalarına maruz kalan bitki hücreleri, **CORK1/IGP1** gibi reseptör kinazlar aracılığıyla bu parçaları algılar ve dakikalar içinde sitoplazmik kalsiyum iyonu ($Ca^{2+}$) akışını, mitojen aktive protein kinazlar olan **MPK3** ve **MPK6** proteinlerinin fosforilasyonunu ve reaktif oksijen türleri (**ROS**) patlamasını tetikler. Bu durum, bitkinin sadece fiziksel bir hasar almakla kalmayıp aynı zamanda bağışıklık benzeri bir alarm mekanizmasını da devreye soktuğunu gösterir. [18]\n\n\nÇevresel stres faktörleri de hücre duvarı bütünlüğü sinyalleşmesiyle doğrudan etkileşim halindedir; örneğin tuz ($NaCl$) ve ozmotik stres, selüloz sentazların plazma zarından içselleştirilmesine ve selüloz sentezinin yavaşlamasına neden olur. Stres uzun süre devam ettiğinde, mikrotübül bağlayıcı transmembran proteinler olan **CC1** ve **CC2** ile bunlara eşlik eden **TTL3** proteinleri sayesinde hem CESA'lar hem de mikrotübül organizasyonu başarıyla eski haline döndürülür. Reseptör kinaz **FER** (FERONIA), CC1 proteinini in vitro koşullarda fosforile ederek tuz stresine karşı büyümenin ve mikrotübül yapısının yeniden organizasyonunun dinamik kontrolünü sağlar. [19]\n\n\nDuvar bütünlüğü tehdit altında olduğunda veya turgor basıncı ile duvar direnci arasındaki denge bozulduğunda, bitkide hormonal yanıtlar da kaçınılmaz olarak değişir. Güçlü isoxaben veya Driselase uygulamaları hücre zarının yırtılmasına ve dokularda yara benzeri bir tepkinin oluşmasına yol açarak 6 ila 8 saat içinde jasmonik asit (**JA**) birikimini, 24 saat içinde ise salisilik asit birikimini tetikler. Ancak sorbitol gibi maddelerle oluşturulan hiperozmotik koşullar, hücrenin turgor basıncını düşürerek bu hormonların birikimini ve hücre şişmesini engeller; bu durum ozmotik stresin mekanik hasarları dengelemedeki kritik rolünü açıkça ortaya koyar. [20]\n\n## Prokarotlarda Hücre Duvarı Çeşitliliği\nBakterilerde hücre duvarının temel yapı taşını oluşturan **peptidoglikan**, alternatif N-asetilmuramik asit (**NAM**) ve N-asetilglukozamin (**NAG**) kalıntılarından oluşan bir disakkarit iskeletine sahiptir. Bu NAM molekülünün D-laktoyl grubu, iki ila beş amino asitten oluşan ve **stem peptid** adı verilen bir oligopeptidin ilk amino asidi ile sübstitüe olur ve bu yapısal düzen Gram-pozitif ile Gram-negatif hücre duvarlarının ana iskeletini kurar. Gram-pozitif bakterilerde bu tabaka çok katmanlı ve kalın bir yapı sergilerken, Gram-negatif bakterilerde daha ince birkaç katmandan oluşur ve lipopolisakkaritler içeren ikinci bir zarla çevrelenmiştir. [21]\n\n\nBu iki farklı mimari, bakterilerin antibiyotik duyarlılıklarını doğrudan belirler; örneğin penisilin ve sefalosporin gibi beta-laktam antibiyotikler peptidoglikan çapraz bağlanmasını önleyerek hücre duvarını zayıflatır ve lizise yol açar. Gram-pozitif bakteri peptidoglikanı, *Staphylococcus aureus* örneğinde olduğu gibi, NAM'ın C-6 hidroksil grubundan O-asetilasyon ile modifiye edilebilir ve bu durum bakterinin lizozim gibi konak bağışıklık yanıtlarından kaçınmasını sağlar. Duvar bütünlüğünü korumak için, Gram-pozitif hücre duvarında peptidoglikana kovalent bağlı duvar teichoic asitleri (**WTA**) ve sitoplazmik zarda demirlenmiş lipoteichoic asitler (**LTA**) yer alır. [22]\n\n\nArkelerde ise hücre duvarı bileşimi bakterilerden köklü bir biçimde ayrılır ve peptidoglikan içermez. Bazı metanojenlerde bakteriyel peptidoglikana benzeyen ancak **pseudopeptidoglikan** (ya da pseudomurein) adı verilen alternatif bir polimer bulunur. Bu polimerde şeker olarak N-asetilmuramik asit yerine N-asetiltalosaminuronik asit yer alır ve bu iki şeker molekülü beta-1,3 glikozidik bağıyla bağlanır. Ayrıca bu yapının çapraz bağlayan peptidleri, bakterilerdeki D-amino asitler yerine L-amino asitlerden oluşur.\n\n\nDiğer arke türlerinde hücre duvarı tamamen polisakkaritlerden veya glikoproteinden oluşabilirken, bazı methanomicrobium ve desulfurococcus türlerinde duvar sadece **S-tabakası** (**S-layer**) adı verilen yüzey tabakası proteinlerinden meydana gelir. Örneğin *Halobacterium* gibi ekstrem koşullarda yaşayan arkelerde, glikoprotein yapısındaki duvar yüksek oranda asidik amino asit içerdiği için genel olarak negatif bir yük taşır; bu kararsız yapı büyük miktarlardaki pozitif sodyum iyonları tarafından yükün nötrleştirilmesiyle kararlı hale gelir ve bu nedenle bu organizmalar yalnızca yüksek tuzluluk koşullarında yaşayabilir. [23]\n\n## Mantar ve Alg Hücre Duvarlarının Yapısı\nMantarların dış yüzeyini çevreleyen hücre duvarı, plazma zarının hemen dışında yer alan karmaşık bir matristir ve bu yapı temel olarak **kitin** (**chitin**), **beta-glukan** (**beta-glucan**) ve **mannoprotein** (**mannoprotein**) bileşenlerinden meydana gelir. Gerçek mantarlarda selüloz bulunmaz; bunun yerine hücre duvarının ana iskeletini oluşturan kitin, dallanmamış beta-(1,4) bağlarıyla birbirine bağlı **N-asetilglukozamin** (**N-acetylglucosamine**) moleküllerinden oluşan bir **polisakkarit** (**polysaccharide**) zinciridir. Bu kitin ve şitosan benzeri polimerler plazma zarafından dışarıya sentezlenip salgılanırken, sisteme rijitlik kazandıran glukanlar ise beta-(1,3) veya beta-(1,6) bağlarıyla birbirine bağlanmış glikoz polimerleri olarak bu kitin ağını çapraz bağlar. [24]\n\nMantar hücre duvarındaki proteinlerin büyük bir kısmı yapısal işlev görür ve bu proteinler mannoz ile glikozillendiği için mannoproteinler veya **mannan** (**mannan**) olarak adlandırılır; ayrıca duvarda sentez ve lizis süreçlerini yürüten enzimler de yer alır. Mantarlar ve bitkiler, homolog GT48 ailesi 1,3-beta-glukan sentazları kullanarak 1,3-beta-glukan sentez yolunu paylaşırlar ki bu durum bu enzimin ökaryotlar içinde çok eski olduğunu göstermektedir. Mantar hücre duvarı, bitkilerde olduğu gibi hücrenin içindeki eriyik derişiminin yarattığı yüksek iç ozmotik basınçlara karşı koyabilecek çekme mukavemetini sağlamakla birlikte, evrimsel süreçte muhtemelen viral enfeksiyonları engellemek amacıyla da gelişmiştir.\n\nAlglerin hücre duvarları ise bitkilerinkinden farklı olarak son derece büyük bir kimyasal ve yapısal çeşitlilik sergiler ve hem polisakkaritleri hem de glikoproteinleri içerir. Alg hücre duvarlarında, bitkilerde olduğu gibi selüloz bulunabileceği gibi, Volvocales grubunda görüldüğü gibi çeşitli glikoproteinler veya bunların her ikisi bir arada yer alabilir. Bu gruptaki ilave polisakkaritlerin varlığı, taksonomide alglerin sınıflandırılması için ayırt edici bir özellik olarak kullanılır. [25]\n\nAlglerin ekstraselüler örtüleri, kırmızı ve kahverengi alglerde bulunan sülfatlanmış polimerler gibi polisakkarit açısından zengin duvarlardan, silis ve kalsiyum karbonat temelli yapılara kadar değişir; örneğin kahverengi alglerin hücre duvarında **aljinik asit** (**alginic acid**) yaygın bir polisakkarittir. Kırmızı alglerde ve bazı yeşil alglerde mannanlar mikrofibril oluştururken, kırmızı alglerde yaygın olarak bulunan sülfonatlı polisakkaritler arasında **agar** (**agar**) ve **karragenan** (**carrageenan**) da yer alır. Bu karmaşık ve türe özgü bileşim, alg hücre duvarlarının bitkilerden farklı olarak çok farklı soy hatlarına özgü bir çeşitlilik geçirdiğini açıkça göstermektedir. [26]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "A cell wall is a structural layer that surrounds some cell types, found immediately outside the cell membrane."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "Cell walls are found in most prokaryotes, with the exception of mollicute bacteria."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "The photosynthetic eukaryotes (plants and algae) have cellulose cell walls, where the cell wall is closely related to the evolution of multicellularity, terrestrialization and vascularization."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "The walls of plant cells must have sufficient tensile strength to withstand internal osmotic pressures of several times atmospheric pressure that result from the difference in solute concentration between the cell interi…"
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Yorumlandı",
+    "alinti": "Think of the cell wall as a wicker basket in which a balloon has been inflated so that it exerts pressure from the inside."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "The flexibility of the cell walls is seen when plants wilt, so that the stems and leaves begin to droop, or in seaweeds that bend in water currents."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "The middle lamella is laid down first, formed from the cell plate during cytokinesis, and the primary cell wall is then deposited inside the middle lamella."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Cell wall",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "The primary cell wall of most plant cells is semi-permeable so that small molecules and proteins are allowed passage into and out of the cell."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "In the primary (growing) plant cell wall, the major carbohydrates are cellulose, hemicellulose and pectin."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "In plants, a secondary cell wall is a thicker additional layer of cellulose which increases wall rigidity."
+   },
+   {
+    "n": 11,
+    "ad": "Vikikitap (İngilizce): Cell wall",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "Plasmodesmata are microscopic channels that traverse the cell walls of plant cells enabling the transport and communication between the cells."
+   },
+   {
+    "n": 12,
+    "ad": "Cell wall signalling across spatial and temporal scales.",
+    "u": "https://europepmc.org/article/PMC/PMC13873536",
+    "tur": "Kullanıldı",
+    "alinti": "Matrix polysaccharides include hemicelluloses, which have neutral polysaccharide backbones substituted by side chains, and pectins, which are polysaccharides with acidic sugars in their backbones."
+   },
+   {
+    "n": 13,
+    "ad": "Cell wall signalling across spatial and temporal scales.",
+    "u": "https://europepmc.org/article/PMC/PMC13873536",
+    "tur": "Kullanıldı",
+    "alinti": "Generally, HG is synthesized in a highly methylesterified form and can be demethylesterified by pectin methylesterases (PMEs) in the cell wall."
+   },
+   {
+    "n": 14,
+    "ad": "Cell wall signalling across spatial and temporal scales.",
+    "u": "https://europepmc.org/article/PMC/PMC13873536",
+    "tur": "Kullanıldı",
+    "alinti": "When HG has few methyl groups, the acidic backbone can form cross-bridges with other HG molecules via Ca2+ ions in the cell wall to stiffen the pectin network."
+   },
+   {
+    "n": 15,
+    "ad": "Cell wall signalling across spatial and temporal scales.",
+    "u": "https://europepmc.org/article/PMC/PMC13873536",
+    "tur": "Kullanıldı",
+    "alinti": "Cellulose biosynthesis inhibitors, such as isoxaben, indaziflam, or endosidin-20, inhibit cellulose synthase (CESA) activity, thus compromising cell wall integrity and leading to cell swelling."
+   },
+   {
+    "n": 16,
+    "ad": "Cell wall signalling across spatial and temporal scales.",
+    "u": "https://europepmc.org/article/PMC/PMC13873536",
+    "tur": "Kullanıldı",
+    "alinti": "Furthermore, endosidin20 decreased secretion of CESAs from the Golgi apparatus to the plasma membrane (Huang et al., 2020), while indaziflam caused CESA movement to stall in the plasma membrane (Brabham et al., 2014), an…"
+   },
+   {
+    "n": 17,
+    "ad": "Cell wall signalling across spatial and temporal scales.",
+    "u": "https://europepmc.org/article/PMC/PMC13873536",
+    "tur": "Kullanıldı",
+    "alinti": "During treatment with isoxaben, Driselase, or the CBI endosidin20-1 (Huang et al., 2021), the macroautophagy protein AUTOPHAGY8 (ATG8) co-localized with the tonoplast, suggesting that ATG8 is conjugated to the tonoplast …"
+   },
+   {
+    "n": 18,
+    "ad": "Cell wall signalling across spatial and temporal scales.",
+    "u": "https://europepmc.org/article/PMC/PMC13873536",
+    "tur": "Kullanıldı",
+    "alinti": "Treatment with the cellulose fragment cellotriose or some neutral oligosaccharide fragments from hemicelluloses induced cytosolic Ca2+ influx within 1–2 min, differential phosphorylation of MPK3/6 and other proteins with…"
+   },
+   {
+    "n": 19,
+    "ad": "Cell wall signalling across spatial and temporal scales.",
+    "u": "https://europepmc.org/article/PMC/PMC13873536",
+    "tur": "Kullanıldı",
+    "alinti": "For example, salt stress caused CESA internalization and microtubule depolymerization within 2 h, but both CESAs and microtubules recovered when stress persists over 28 h (Endler et al., 2015)."
+   },
+   {
+    "n": 20,
+    "ad": "Cell wall signalling across spatial and temporal scales.",
+    "u": "https://europepmc.org/article/PMC/PMC13873536",
+    "tur": "Kullanıldı",
+    "alinti": "After strong (600 nM) isoxaben treatment, JA accumulated in seedlings within 6–8 h (Denness et al., 2011; Bacete et al., 2022) and SA accumulated within 24 h (Engelsdorf et al., 2018)."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "Gram-positive bacteria possess a thick cell wall containing many layers of peptidoglycan and teichoic acids."
+   },
+   {
+    "n": 22,
+    "ad": "Detection and identification of pathogens using agents targeting the bacterial cell wall.",
+    "u": "https://europepmc.org/article/PMC/PMC13167891",
+    "tur": "Kullanıldı",
+    "alinti": "The peptidoglycan of Gram-positive bacteria is described based on the cell wall of the most prominent representative of the Staphylococcus genus – Staphylococcus aureus."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "A third type of wall among the Archaea consists of glycoprotein, and occurs in the hyperthermophiles, Halobacterium, and some methanogens."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "chitin: polymers consisting mainly of unbranched chains of β-(1,4)-linked-N-Acetylglucosamine in the Ascomycota and Basidiomycota, or poly-β-(1,4)-linked-N-Acetylglucosamine (chitosan) in the Zygomycota."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "Like plants, algae have cell walls. Algal cell walls contain either polysaccharides (such as cellulose (a glucan)) or a variety of glycoproteins (Volvocales) or both."
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: Cell wall",
+    "u": "https://en.wikipedia.org/wiki/Cell_wall",
+    "tur": "Kullanıldı",
+    "alinti": "Alginic acid: It is a common polysaccharide in the cell walls of brown algae."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Cell_wall",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+   "https://europepmc.org/article/PMC/PMC13873536",
+   "https://europepmc.org/article/PMC/PMC13167891"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
