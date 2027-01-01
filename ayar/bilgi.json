@@ -18103,5 +18103,186 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "n2": {
+  "baslik": "Örtü epiteli",
+  "baglanti": [
+   "n1",
+   "n3",
+   "n4",
+   "n5",
+   "n6",
+   "n7",
+   "n8",
+   "n9",
+   "n10",
+   "n11",
+   "n12",
+   "n13",
+   "n14",
+   "n15",
+   "n16",
+   "n17",
+   "n18",
+   "n19",
+   "n20",
+   "n21",
+   "orhDeri",
+   "siÖrtü sistemi",
+   "siÖrtü sistemiDeri",
+   "siDuyu sistemiDeri"
+  ],
+  "metin": "## Örtü Epitelinin Genel Tanımı ve Temel Özellikleri\n**epitel doku** ectodermal veya endodermal materyal gibi çeşitli kaynaklardan köken alan, bir yüzeyi veya vücut boşluğunu döşeyen hücre tabakasıdır. Bu doku vücutta iki temel kategoride, yani tabakalar ve bezler şeklinde bulunur. [1]\n\nHücre tabakası şeklindeki **örtü epiteli**, yapıları ve vücut boşluklarını döşeyen hücrelerin oluşturduğu **hücre tabakası**dır. Bu dokunun serbest yüzey veya **apikal yüz** olarak adlandırılan bir tarafı hayvanın iç kısmına (lümene form vererek) veya vücut boşluğunun dışına maruz kalır; diğer tarafı ise bazal tabaka üzerinde dinlenir. [2]\n\nEpitel dokunun en karakteristik özelliklerinden biri, kan damarları tarafından penetre edilmemesi, yani **avasküler** bir yapı sergilemesidir. Kan damarlarının bu dokuya nüfuz etmemesi, onun madde alışverişi ve yüzey kaplama gibi işlevsel dinamiklerini doğrudan belirler. [3]\n\n## Epitel Hücrelerinin Polaritesi ve Temel Yüzeyleri\n**Epitel polaritesi**, epitel hücrelerinin yapısal ve işlevsel olarak yönlenmesini ifade eden temel bir özelliktir. Bu yönlenme sayesinde hücre zarının farklı bölgeleri, moleküler bileşim ve fonksiyon açısından özelleşir. Polaritenin varlığı, dokunun madde taşıyıcı ve bariyer oluşturucu rollerini kusursuz bir şekilde yerine getirmesini sağlar. [4]\n\nHücrenin iç kısmına veya vücut boşluğunun dışına bakan tarafı **apikal yüz** olarak adlandırılır. Bu serbest yüzey, lümen ile doğrudan temas kurarak madde alışverişinin yapıldığı veya salgıların dışarı atıldığı ana cephedir. [5]\n\nHücrelerin komşu hücrelerle temas eden yan kısımları **lateral yüz** adını alır. Bu yüzey, hücreler arası iletişimi ve mekanik tutunmayı sağlayan özel bağlantı komplekslerini barındırır. [6]\n\nEpitel tabakasının en altında yer alan ve hücreyi alttaki bağ dokuya bağlayan kısım ise **bazal yüz** olarak tanımlanır. Bazal yüz, hücrenin madde alışverişini ve desteklenmesini sağlayan taban zarı ile doğrudan etkileşim halindedir. [7]\n\n## Bazal Lamina ve Hücrelerarası Bağlantı Kompleksleri\nEpitel hücrelerinin altta yer alan bağ dokuya tutunmasını ve hücreler arası mekanik bütünlüğü sağlayan temel yapı **bazal lamina**dır. Bu özel tabaka, hücre tabanı ile bağ doku arasında yer alarak yapısal bir sınır oluşturur ve maddelerin seçici geçişini destekler. Aksaması durumunda epitel hücrelerinin yerleşimi ve doku bütünlüğü bozulur.\nDİPNOT: P3 | YORUMLANDI | Hücreler birbirine çok sıkı bağlıdır.\n\nKomşu hücreler arasında sıvı sızıntısını önleyen en üstteki yapı **sıkı bağlantılar** (tight junctions) olarak adlandırılır. Bu bağlantılar, hücre zarlarının dış yüzeylerindeki proteinlerin birbirine kaynamasıyla oluşur ve maddelerin hücreler arasından geçişini engeller. Eğer bu mekanizma aksarsa, maddeler kontrolsüz bir şekilde dokular arasına sızar.\nDİPNOT: P3 | KULLANILDI | Hücreler birbirine çok sıkı bağlıdır.\n\nHücrelerin birbirine mekanik olarak tutunmasını sağlayan **yapışma zonları** (zonula adherens), aktin filament ağını komşu hücreye bağlayan adezyon moleküllerini içerir. Bu moleküller hücrelerin birbirine sıkıca tutunmasını tetikler ve mekanik gerilime karşı direnç oluşturur. Bu yapılar zarar görürse hücre tabakası mekanik basınca karşı dayanıksız hâle gelir.\nDİPNOT: P3 | YORUMLANDI | Travmalara, basınca ve mekanik olaylara duyarlıdır.\n\nHücreler arası en sağlam mekanik tutunmayı sağlayan **desmozomlar**, ara filamentler aracılığıyla hücre içi iskeleti komşu hücreye kenetler. Bu moleküler mimari, dokunun gerilme kuvvetlerine karşı dayanıklılığını maksimum seviyeye çıkarır. Sistemde bir aksaklık meydana gelirse, hücreler mekanik stres altında birbirinden koparak doku bütünlüğünü kaybeder.\nDİPNOT: P3 | KULLANILDI | Travmalara, basınca ve mekanik olaylara duyarlıdır.\n\n## Örtü Epitelinin Sınıflandırma Kriterleri\nÖrtü epitel dokusu temel olarak iki ana kategoriye ayrılır; bu kategoriler hücrelerin organizasyon biçimini belirleyen tabaka yapılanmalarıdır. Epiteller tek bir hücre katından oluşan yapılar ile birden fazla hücre katını içeren yapılar olarak ikiye ayrılır. Bu sınıflandırma mantığı, dokunun işlevsel gereksinimlerine göre şekillenmesini tetikler. [8]\n\nEpitel dokusunun sınıflandırılmasında dikkate alınan ikinci temel kriter, serbest yüzeydeki hücrelerin morfolojik şeklidir. Serbest yüzeyde yer alan hücreler geniş ve yassı, küre benzeri kübik ya da uzun ve ince prizmatik formlarda bulunabilir. Bu şekil çeşitliliği, hücrelerin bulundukları dokunun fizyolojik görevini yerine getirmesini sağlar. [9]\n\n## Tek Katlı Yassı Epitelin Yapısı ve Yerleşimi\nTek katlı yassı epitel, tek bir **hücre** katından oluşan, geniş ve yassı biçimli yapıların oluşturduğu **tek katlı yassı epitel** (pavement epithelium) formudur. Bu dokuyu oluşturan hücreler birbirine çok sıkı bağlıdır ve merkezi konumda bulunan, yassılaşmış ve dikdörtgene benzer çekirdeklere sahiptir. Doku son derece ince olması ve kiremit benzeri bir görünüm sergilemesi nedeniyle **hassas** bir hat oluşturur ve mekanik yaralanmalara karşı çok az koruma sağlar. Bu yapısal incelik, küçük moleküllerin membranlar boyunca filtrasyon veya difüzyon yoluyla hızla geçmesini tetikler ve bu fizyolojik kategorisi onu **değişim epiteli** (exchange epithelium) sınıfına sokar. [10]\n\nBu doku tipinde hücreler birbirine çok sıkı bağlıdır ve organizmadaki en dayanıksız epitel olarak travmalara, basınca ve mekanik olaylara duyarlılık gösterir. Bu dayanıksızlık aksarsa bariyer fonksiyonu zarar görür; nitekim akciğer, beyin ve retina gibi bölgelerde özel yapılarla bariyer oluşumu tetiklenir ve bu epiteller kandan dokulara zararlı maddelerin geçişini engeller. Hücrelerin sıkı paketlenmesi pürüzsüz bir yüzey oluşturur ve moleküllerin doku katmanı üzerinden hızla taşınmasını sağlar, hatta bazı tiplerde moleküllerin geçişine izin veren gözenekler bulunabilir. Bu hızlı madde alışverişi gereksinimi, akciğerlerde gaz değişimi, kılcal damarlarda besin değişimi ve böbreklerde kan plazmasının nefrona filtrasyonunu doğrudan mümkün kılar. [11]\n\nMorfolojik olarak endotel ve mezotel, bulundukları konuma göre özelleşmiş iki farklı tek katlı yassı epitel türüdür. **Endotel**, kalp içi, atardamar, toplardamar ve lenf kılcal damarları dahil olmak üzere tüm damarları ve lenf damarlarının iç yüzeyini döşeyen özel **endotel** tabakasıdır. **Mezotel**, plevra, periton ve perikart gibi vücut boşluklarını çevreleyen ve seröz zarları oluşturan seröz boşluk örtüsüdür; parietal seröz zarlar vücut duvarını çizerken visseral seröz zarlar organları örter ve bu yapılar organlar arasındaki sürtünmeyi azaltmak için kayganlaştırıcı sıvılar salgılar. Bu iki yapı dışında doku; akciğerlerdeki alveol keseleri ve akciğer kapillerleri, böbrekte Bowman kapsülünün paryetal yaprağı, böbreğin Henle kulpu ve sertoli hücreleri ile kornea ve kulak zarının iç yüzeylerinde yer alır. [12]\n\n## Tek Katlı Kübik ve Prizmatik Epitelin Yapısı ve İşlevleri\n**Tek katlı kübik epitel**, böbrek tübülleri ve salgı bezlerinin kanalları gibi alanlarda yer alır. Bu dokunun temel yapısı, küre şekline benzer kübik hücrelerden oluşur ve salgı ile emilim süreçlerinde aktif rol oynar. [13]\n\n**Tek katlı prizmatik epitel** ise silli olmayan tipiyle sindirim kanalını döşerken, silli tipi uterus tüplerinin ve akciğerlerin bazı bölgelerini döşer. Bu hücreler uzun ve ince yapılarıyla sindirim kanalında emilim, silli bölgelerde ise maddelerin yönlendirilmesi gibi işlevleri yerine getirir. [14]\n\n## Yalancı Çok Katlı ve Çok Katlı Epitel Çeşitleri\n**Yalancı çok katlı silli prizmatik epitel**, soluk borusunu döşer ve yapısal olarak tabakalı görünmesine karşın tüm hücreleri bazal laminaya temas eder. Erkek üretrasında ise aynı dokunun silli olmayan tipi yer alır. Bu dokunun çekirdekleri farklı yüksekliklerde konumlandığı için mikroskop altında çok katlı izlenimi yaratır ancak tek katlı bir organizasyondur. Soluk borusundaki silli yapı, solunum yollarına giren yabancı partiküllerin yukarı doğru taşınmasını ve böylece temizlenmesini sağlar. [15]\n\n**Çok katlı yassı keratinize epitel**, ağız, yemek borusu ve vajina hatlarını döşeyen hücrelerin bazen ölü, yassı ve keratinize olmasıyla karakterizedir. Bu **keratinizasyon** süreci, dokuya mekanik sürtünmelere ve aşınmalara karşı yüksek direnç kazandırır. Yemek borusu boyunca aşağı doğru ilerledikçe bu doku kademeli olarak prizmatik epiteline dönüşür. [16]\n\nYemek borusunun bazı bölgelerinde ve iç yüzeylerde görülen **çok katlı yassı keratinize olmayan epitel** ise dış yüzeyindeki hücrelerin canlılığını korumasıyla keratinize tipten ayrılır. Bu dokunun hemen altında, kan damarlarını içeren daha kalın bir yapı olan dermis tabakası yer alır. Yüzeydeki hücrelerin yassı formu ve tabakalı dizilimi, alttaki hassas dokuları mekanik hasarlardan koruyan koruyucu bir bariyer işlevi görür. [17]\n\n## Çok Katlı Kübik, Prizmatik ve Değişici Epitelin Özellikleri\n**Çok katlı kübik epitel** ve **çok katlı prizmatik epitel**, vücudun belirli salgı ve iletim hatlarında görev alan, birden fazla hücre katmanından oluşan özel **epitel doku** türleridir. Bu dokular, salgı bezlerinin kanallarında ve bazı özel iç yüzeylerde yer alarak hem mekanik dayanıklılık sağlar hem de maddelerin taşınmasını ve salgılanmasını düzenler. Hücrelerin çok katlı dizilimi, tek katlı dokulara kıyasla daha yüksek bir koruma kapasitesi ortaya çıkarırken, hücre içi organellerin yoğunluğu sayesinde salgısal işlevlerin kesintisiz sürdürülmesini tetikler. [18]\n\nBu dokulardan özellikle **değişici epitel** (**ürotelyum**), yalnızca mesanede ve idrar sisteminde bulunan dinamik bir yapı gösterir. İdrar kesesinin boş olduğu durumlarda doku kalın ve çok katlı görünürken, mesane dolup idrar biriktikçe gerilir. Bu mekanik gerilme tetiklendiğinde hücreler birbirinin üzerine kayarak yayılır ve tabaka sayısı azalır. [19]\n\nGerilme süreci, dokunun kalınlığında belirgin bir değişimle sonuçlanır; doku gerildiğinde katman sayısı altıdan üç hücre katmanına kadar düşer. Bu esneme yeteneği, organın hacim değişikliklerine karşı yırtılmadan uyum sağlamasına neden olur. Eğer bu gerilme kapasitesi genetik veya fiziksel bir nedenle aksarsa, epitel bariyeri zarar görür ve idrar sisteminin iç bütünlüğü bozulur. [20]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Comes from various sources, ectodermal or endodermal material. Cell sheet lines a surface or body cavity."
+   },
+   {
+    "n": 2,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Yorumlandı",
+    "alinti": "Cell sheet lines a surface or body cavity. One side, called freesurface or Apical, is exposed to animal interior (forming the lumen) or exterior of its body cavity. The other side rests on the basal layer."
+   },
+   {
+    "n": 3,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Epithelial tissue is not penetrated by blood vessels."
+   },
+   {
+    "n": 4,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Yorumlandı",
+    "alinti": "One side, called freesurface or Apical, is exposed to animal interior (forming the lumen) or exterior of its body cavity."
+   },
+   {
+    "n": 5,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "One side, called freesurface or Apical, is exposed to animal interior (forming the lumen) or exterior of its body cavity."
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Yorumlandı",
+    "alinti": "The other side rests on the basal layer."
+   },
+   {
+    "n": 7,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "The other side rests on the basal layer."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Two categories: sheets glands Classified on two features: simple, (a single layer of cells), stratified, (more than one cell layer.)"
+   },
+   {
+    "n": 9,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Cell shape at free surface: squamous (broad and flat) cuboidal (spherish) columnar (tall and thin)"
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Simple squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+    "tur": "Yorumlandı",
+    "alinti": "Cells are flat with flattened and oblong nuclei."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Simple squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "Simple squamous epithelium consists of a single layer of flat, scale-like cells with centrally located, flattened nuclei."
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Tek katlı yassı epitel",
+    "u": "https://tr.wikipedia.org/wiki/Tek_katl%C4%B1_yass%C4%B1_epitel",
+    "tur": "Yorumlandı",
+    "alinti": "Damarları döşeyen tek katlı yassı epitele endotel denir."
+   },
+   {
+    "n": 13,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Simple cuboidal epithelium in ducts like kidney and salivary glands."
+   },
+   {
+    "n": 14,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Simple columnar epithelium nonciliated type lines digestive tract, ciliated type lines some regions of uterine tubes and lungs"
+   },
+   {
+    "n": 15,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Pseudostratified epithelia lines the trachea (where it is ciliated)and the male urethra (where it is non ciliated), looks stratified but not."
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "(important) lines mouth, esophagus,and vagina. Cells sometimes dead, flat and keratinized, making them resistant to abrasion. Stratified squamous epithelium changes to columnar squamous epithelium progressively down esop…"
+   },
+   {
+    "n": 17,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Epidermis from epithelium. Below this is dermis, thicker and with blood vessels."
+   },
+   {
+    "n": 18,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Simple cuboidal epithelium in ducts like kidney and salivary glands."
+   },
+   {
+    "n": 19,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Yorumlandı",
+    "alinti": "Transitional epithelia found only in bladder and urinary system."
+   },
+   {
+    "n": 20,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "As it stretches it appears to go from 6 to 3 cell layers deep."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+   "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+   "https://tr.wikipedia.org/wiki/Tek_katl%C4%B1_yass%C4%B1_epitel"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
