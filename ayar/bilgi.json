@@ -17108,5 +17108,316 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerParamesyum": {
+  "baslik": "Paramesyum",
+  "baglanti": [
+   "okaryot",
+   "g7",
+   "Canlılar AtlasıCanlılık ve sınıflandırma",
+   "Canlılar AtlasıCanlılığın özellikleri",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Canlılar AtlasıSınıflandırma basamakları",
+   "Canlılar AtlasıFilogenetik ağaç",
+   "by",
+   "Organeller",
+   "OrganellerÇekirdek",
+   "OrganellerGolgi aygıtı",
+   "OrganellerLizozom",
+   "OrganellerRibozom",
+   "OrganellerHücre iskeleti",
+   "OrganellerSiller ve kamçılar",
+   "OrganellerMitokondri",
+   "OrganellerHücre zarı",
+   "OrganellerÇekirdekçik",
+   "OrganellerSitoplazma",
+   "OrganellerVezikül",
+   "OrganellerKoful",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerProtist hücreleri",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaMitoz",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaPasif taşıma",
+   "MekanizmaBasit difüzyon",
+   "MekanizmaKolaylaştırılmış difüzyon",
+   "MekanizmaOsmoz",
+   "MekanizmaAktif taşıma",
+   "MekanizmaEndositoz",
+   "MekanizmaFagositoz",
+   "MekanizmaPinositoz",
+   "MekanizmaEkzositoz",
+   "MekanizmaHücre ölümü",
+   "MekanizmaOtofaji",
+   "MekanizmaProtein sentezi",
+   "MekanizmaTranskripsiyon",
+   "MekanizmaTranslasyon",
+   "MekanizmaEnzimatik reaksiyonlar",
+   "MekanizmaHomeostazi",
+   "MekanizmaHücresel solunum",
+   "MekanizmaGlikoliz",
+   "MekanizmaKrebs döngüsü",
+   "MekanizmaElektron taşıma zinciri",
+   "Evrim",
+   "EvrimAdaptasyon",
+   "Filogeni",
+   "FilogeniFilogenetik ağaç",
+   "FilogeniYaşam ağacı",
+   "FilogeniÖkaryotlar üst âlemi",
+   "FilogeniProtistler",
+   "Ekoloji",
+   "EkolojiEkolojik organizasyon",
+   "EkolojiBirey",
+   "EkolojiEkolojik tolerans",
+   "EkolojiEkolojik niş",
+   "EkolojiHabitat",
+   "EkolojiPopülasyon",
+   "EkolojiKomünite",
+   "EkolojiEkosistem",
+   "EkolojiBiyotik etmenler",
+   "EkolojiAbiyotik etmenler",
+   "EkolojiSucul ekosistemler",
+   "EkolojiEkolojik ilişkiler",
+   "EkolojiAv-avcı ilişkisi",
+   "EkolojiRekabet",
+   "EkolojiSimbiyoz",
+   "EkolojiMutualizm",
+   "EkolojiParazitizm",
+   "EkolojiBesin zincirleri",
+   "EkolojiBesin ağları",
+   "EkolojiÜreticiler",
+   "EkolojiTüketiciler",
+   "EkolojiAyrıştırıcılar",
+   "EkolojiEnerji akışı",
+   "EkolojiTrofik düzeyler",
+   "EkolojiEkolojik piramitler",
+   "EkolojiMadde döngüleri",
+   "EkolojiBiyoçeşitlilik"
+  ],
+  "metin": "## Hücre Mimarisi ve Pellikül Yapısı\nParamesyumun hücre gövdesi, sert ancak esnek yapıdaki **pellikül** ile çevrelenmiştir. Pellikül; dış yüzde yer alan hücre zarı, bu zarın altında bulunan yassılaşmış zar kesecikleri ve iç zardan oluşan karmaşık bir dış zar sistemidir. Bu sistem, hücrenin dış etkenlere karşı dayanıklılığını artırırken esnekliğini korumasını sağlar. Pellikül yapısının düzgün bir yüzeye sahip olmayıp heksagonal ya da diktörtgensel çöküntülerle dokulu olması, hücrenin yapısal bütünlüğünü destekleyen mekanik bir avantaj oluşturur. [1]\n\nPellikülün temel bileşenlerinden biri, zar kesecikleri olarak bilinen **alveol** yapılarıdır. Alveoller, plazma zarının hemen altında yer alan ve düzleşmiş kesecikler formunda organize olmuş birimlerdir. Bu keseciklerin varlığı, hücrenin dış sınırını mekanik olarak destekler. Alveolların altında ise **epiplazm** adı verilen iç zar tabakası bulunur. Epiplazm tabakası, pellikülün yapısal direncine katkıda bulunarak hücrenin şeklini korumasında doğrudan rol oynar. [2]\n\nPellikül yüzeyindeki her bir çokgensel çöküntünün merkezinde bir açıklık bulunur ve bu açıklıktan tek bir **sil** dışarı doğru uzanır. Sillerin bu düzenli çıkış noktaları, hücre yüzeyindeki hareket ve duyusal algılama süreçlerinin organize olmasını sağlar. Alveolar keseciklerin arasında ise mil biçiminde ve yakından dizilmiş patlayıcı organeller olan **trikosist** yapıları yer alır. Trikosistler, uyarılma durumunda ince ve toksik olmayan filamentler fırlatabilen özel savunma organelleridir. [3]\n\n## Locomotor Sistem ve Silli Hareket\nParamesyum, hücre dış yüzeyini çevreleyen ve sık aralıklı sıralar halinde düzenlenmiş olan kıl benzeri yapılar vasıtasıyla su içinde hareket eder. Bu kamçı benzeri hareketleri gerçekleştiren yapılar **sil** olarak adlandırılır ve sillerin bu koordineli çalışması hücrenin ilerlemesini sağlar. Bu mekanizmanın sürdürülebilmesi için hücre enerjisinin yarısından fazlasını harcamaktadır ve silli hareket yöntemi %1'den daha az bir verimliliğe sahiptir. Bu düşük yüzde, Paramesyum üyelerininkiler gibi kısa kirpiklerle donatılmış bir organizmanın ulaşabileceği maksimum teorik verimliliğe yine de yakındır. [4] [5]\n\n\nHer bir kirpiğin vuruş döngüsü iki farklı aşamadan meydana gelir ve bu evreler sırayla gerçekleşir. İlk aşama olan **etkili tarak**, kirpiğin nispeten sert olduğu ve hızlı bir şekilde vuruş yaptığı evredir; bu esnada hücre su içinde ileri doğru itilir. İkinci aşama ise **toparlanma tarağı** evresidir ve bu süreçte kirpik bir tarafa kıvrılmakta serbesttir, saat yönünün tersine yavaşça ilerleyerek başlangıç pozisyonuna döner. Bu iki aşamalı döngü, sillerin fiziksel esnekliğini ve hidrodinamik direncini ayarlayarak sürekli bir itme kuvveti üretir. [6] [7]\n\n\nYoğun bir şekilde düzenlenmiş olan bu siller tek başına rastgele hareket etmez, aksine **sil halısı** adı verilen yapı boyunca yayılan aktivite dalgaları ile son derece koordineli bir biçimde çalışır. Bu eş güdümlü hareket, bazen bir ekmek tarlası üzerinde esen rüzgârın yarattığı dalgalanma etkisine benzetilir; ancak bu benzetme sadece görsel bir dalga yayılımını ifade eder, tarladaki bitkilerin pasif salınımının aksine siller aktif ve biyokimyasal olarak denetlenir. Hücre bu silli halı koordinasyonu sayesinde su içerisinde ilerlerken aynı zamanda kendi ekseni etrafında spiral çizecek şekilde döner. [8] [9]\n\n\nHareket halindeki organizma irili ufaklı engellerle karşılaştığında ani bir yön değiştirme mekanizması devreye girer. Bu durum **kaçınma tepkisi** olarak adlandırılır ve hücrenin katı bir nesneye çarptığı an tetiklenir. Çarpışma uyarısını alan hücrede, kirpiklerin etkili tarak hareketleri tersine çevrilir ve organizma kısa bir süre boyunca geriye doğru yüzer. Bu geri hareket, engelin aşılması veya farklı bir açıya yönelinmesi için hücreye zaman kazandırır; aksi takdirde hücre aynı engelde sıkışıp kalır ve metabolik verimliliği düşer. [10]\n\n\nGeriye doğru kısa süre yüzdükten sonra ilerleme yönünü tekrar öne çeviren Paramesyum, eğer hâlâ aynı katı nesneye çarparsa bu süreci engeli geçene kadar tekrarlar. Kaçınma tepkisi sırasında sillerin vuruş yönünün anlık olarak tersine dönmesi, hücrenin mekanik uyarıları algılama ve motor yanıt oluşturma kapasitesinin somut bir göstergesidir. Bu döngü, en basit tek hücreli canlıların bile çevresel engeller karşısında adaptif ve tekrarlayan bir davranışsal esneklik sergileyebildiğini kanıtlar. [11]\n\n## Beslenme ve Sindirim Mekanizması\nParamesyum, beslenmesini heterotrof olarak sürdüren, bakteriler, algler ve mayalar gibi küçük mikroorganizmaları alarak beslenen tek hücreli bir ökaryottur. Beslenme süreci, hücre dışındaki besin partiküllerinin belirli yapısal yollardan geçerek hücre içine alınması ve sitoplazma içerisinde sindirilmesi basamaklarını izler. Bu mekanik ve kimyasal süreç, hücrenin katı besin kaynaklarını yakalaması ve enerji elde etmesi için kusursuz bir sıra ile işler.\n\nBeslenme sürecinin ilk adımı, hücrenin ventral yüzeyinde (karın kısmında) bulunan derin bir yapı olan **ağız oluğu** ile başlar. Hücrenin ön ucundan orta noktasına kadar uzanan bu yapı, üzerinde yer alan sillerin sürekli olarak çırpılması sayesinde çevredeki su akıntılarını ve besin maddelerini yakalar. Ağız oluğunu kaplayan sillerin çırpım özellikleri, lokomotor sillerden farklıdır ve su ile birlikte bakteri veya alg gibi av organizmalarını hücreye doğru süpürür. Bu sillerin yarattığı akıntılar, besin partiküllerinin hücreye doğru yönlendirilmesini tetikler; bu durum aksarsa hücre dış ortamdaki besin kaynaklarını toplayamaz ve metabolik girdiden mahrum kalır. [P1, P2, P4]\n\nAğız oluğunda toplanan besinler, bu yoldan daha dar bir yapı olan **buccal kavite** (yutak) içine geçer. Sillerle kaplı olan ağız oluğundan gelen besin partikülleri bu dar geçide girdiğinde, mekanik olarak sıkıştırılır ve hücrenin iç kısmına doğru yönlendirilir. Buccal kavitede ilerleyen besinler, hücre ağzı olarak adlandırılan **sitostom** adlı küçük bir açıklıktan geçerek hücrenin iç kısmına ulaşır. Sitostom, besinlerin dış ortamdan sitoplazmaya geçiş kapısıdır; bu açıklıktan geçen partiküller doğrudan hücre içine aktarılır. [P1]\n\nBesinler sitostomdan içeri girdiğinde, hücre içinde **besin kofulu oluşumu** tetiklenir ve partiküller koful zarları içine toplanarak periyodik olarak kapatılıp serbest bırakılır. Yeni oluşan bu yapılar sitoplazmaya salınır ve **sikloz** (sitoplazmik akış) süreci devreye girer. Sikloz, hücre içerisindeki içeriklerin akış hareketidir ve besin kofulunun hücre gövdesi boyunca dairesel veya akışsal bir yörüngede dolaşmasını sağlar. Bu dolaşım sayesinde besin kofulu sitoplazmanın farklı bölgelerinden geçer ve sindirim enzimleri kofulun içine girerek içerikleri sindirmeye başlar. [P1]\n\nEnzimatik sindirim ilerledikçe, besin kofulunun içerisindeki kimyasal ortam değişir ve kofulun içeriği daha asidik hale gelir. Bir besin kofulunun oluşumundan sonraki ilk beş dakika içinde, koful içerisindeki pH değeri 7'den 3'e kadar düşer; bu asidifikasyon sindirim enzimlerinin aktivitesi için gerekli ortamı sağlar. Sindirilen besin maddeleri koful zarından sitoplazmaya geçtikçe, koful hacim kaybederek küçülür. Tamamen sindirime uğramış olan koful anal açıklığa (sitoprokt) ulaştığında zar patlar ve atık içerikler hücre dışına atılır. [P1, P2] [12]\n\n## Ozmoregülasyon ve Su Dengesi\n\n\n## Genetik Organizasyon ve Nükleer Dimorfizm\n*Paramecium* hücresi, tek hücreli organizmalar arasında istisnai sayılabilecek bir biçimde iki farklı çekirdek tipini aynı sitoplazmada barındırır; bu duruma **nükleer dimorfizm** denir. Hücredeki bu çekirdeklerden biri küçük, diploid ve üretime hizmet eden **mikronükleus**, diğeri ise büyük, yüksek derecede poliploid ve günlük yaşamsal faaliyetleri yöneten **makronükleus**tur. Bu işlevsel ayrım, hücrenin hem kalıtsal bilgiyi hatasız korumasını hem de metabolik gereksinimler için yoğun transkripsiyon yapabilmesini aynı anda sağlar. [13]\n\nMikronükleus, nesilden nesile aktarılan eksiksiz genetik bilgiyi barındıran eşeysel soy (**germline**) çekirdeğidir. Vejetatif büyüme evresinde mitotik olarak bölünür ancak tamamen **transkripsiyonel olarak sessiz** kalır, yani bu evrede genleri RNA'ya kopyalanmaz. Bu sessizlik sayesinde, mikronükleus içindeki mutasyonlar doğal seçilimin doğrudan baskısından uzakta, nötr bir şekilde birikebilir. [14]\n\nMakronükleus ise somatik işlevleri yürüten çekirdektir ve mikronükleus DNA'sının olgunlaşma sürecinde önemli miktarda dizinin çıkarılmasıyla oluşan, her bir kromozomun yüzlerce kopyasını içeren son derece **poliploid** bir yapı sunar. Bu yapı, sürekli olarak transkripsiyonel açıdan aktiftir ve günlük işleyiş için gerekli genleri eksprese ederek hücrenin protein sentezi ile metabolizmasını yönetir. Ancak makronükleus amitotik olarak bölünür ve eşeysel süreçlerin ardından eski halinden arındırılarak mikronükleustan türetilen yeni bir versiyonla değiştirilir. [15]\n\nTranskripsiyon mekanizmaları açısından *Paramecium*, standart ökaryotik modellerden farklılıklar gösterir. Hücrenin günlük transkripsiyon faaliyetleri, somatik makronükleus içinde gerçekleşen RNA Polimeraz II kompleksinin ve buna eşlik eden düzenleyici süreçlerin denetimindedir. Mikronükleus ise vejetatif evrede transkripsiyona kapalı olduğundan, bu süreçlerin dışında kalır ve ancak eşeysel süreçlerde (konjugasyon veya otogami) mayoz geçirmek üzere devreye girer. [16]\n\n## Eşeysiz Üreme ve Konjugasyon Döngüsü\nParamesyum, eşeysiz çoğalmasını sürdürürken öncelikli olarak **ikiye bölünme** yöntemini kullanır; bu süreçte hücre döngüsü sırasında mitoz bölünmeler gerçekleşir. Bu vejetatif evrede, somatik makronükleus amitotik olarak bölünürken, generatif mikronükleuslar standart mitoz geçirir ve hücre enine bir şekilde bölünerek iki yeni yavru hücre oluşturur. Oluşan her bir yeni hücre, eksiksiz birer mikronükleus ve makronükleus kopyasına sahip olur. [17]\n\n\nAncak çevresel koşullar değiştiğinde ve özellikle yeterli besin maddelerinin bulunmadığı ortamlarda, hücreler eşeysiz üremeye ara vererek **konjugasyon** adı verilen eşeysel sürece yönelirler. Bu süreçte uyumlu eşleşme tiplerine sahip iki farklı birey geçici olarak bir araya gelir ve sitoplazmalarını bir köprü aracılığıyla birleştirerek karşılıklı genetik materyal alışverişi gerçekleştirirler. Konjugasyon doğrudan birey sayısını artıran sayısal bir çoğalma yöntemi olmayıp, genetik rekombinasyon ve nükleer yeniden organizasyon sağlayan eşeysel bir fenomendir. [18]\n\n\nKonjugasyonun hemen ardından hücreler birbirinden ayrılır ve yeni nesil hücreler bir dizi bölünme geçirerek sayılarını artırır; bu olay genellikle eksonjugant bölünmeleri olarak adlandırılır. Bölünmeler sırasında genetik olarak yenilenen bu hücre hatları, belirli bir klonal yaşlanma sınırına ulaşana kadar eşeysiz olarak çoğalmaya devam eder. Eğer hücreler uzun süre bu eşeysel süreçlerden mahrum kalırsa, klonal yaşlanma süreci derinleşir ve hücre canlılığını yitirir. [19]\n\n\n\nUyumlu eşleşme türlerine sahip bireylerin karşılaşmasıyla tetiklenen konjugasyon basamakları, öncelikle bu hücrelerin birbirine yaklaşmasını ve kısmen füzyona uğramasını gerektirir. Bu ilk temasın ardından, her iki hücrenin de çekirdek mimarisinde köklü değişimleri başlatan mayoz evresi devreye girer. Mikronükleuslar mayoz geçirerek her bir hücrede dörder adet haploid mikronükleusun oluşumunu sağlar. [20]\n\n\nOluşan bu dört haploid çekirdekten üçü işlevsiz kalarak parçalanır ve ortadan kalkar; geriye kalan tek bir mikronükleus ise mitoz bölünme geçirerek sayısal çoğalmayı ve değişim için gerekli ön hazırlığı tamamlar. Bu aşamadan sonra, iki hücre arasında geçici olarak kurulan sitoplazmik köprü üzerinden karşılıklı birer mikronükleus transferi, yani genetik materyal değişimi gerçekleşir.  [21]\n\n\n\nKarşılıklı mikronükleus transferi tamamlandığı anda, iki birey birbirine bağlandıkları geçici köprü bölgesinden ayrılarak yollarına bağımsız birer hücre olarak devam ederler. Ayrılma gerçekleştikten hemen sonra, hücrelerin içindeki mikronükleuslar karşılıklı olarak birbirleriyle kaynaşarak yeni ve kalıcı bir **diploit mikronükleus** yapısını oluştururlar. Bu nükleer füzyon, eski kalıtsal hatların temizlenip yepyeni bir genetik kombinasyonun kurulmasında kritik bir eşiktir.\n\n\nBirleşip diploit hale gelen mikronükleus, art arda üç kez mitoz geçirerek toplamda sekiz adet mikronükleusun üretilmesine yol açar. Bu hızlı çoğalma dalgasının ardından, eski ve işlevini yitirmiş olan yaşlı makronükleus tamamen parçalanıp yok edilir. Sekiz yeni mikronükleustan dördü farklılaşarak yepyeni makronükleuslara dönüşür ve böylece hücrenin yönetici genetik merkezi baştan inşa edilir. [22]\n\n\n\nYeniden düzenlenen çekirdek yapısı ve tamamlanan nükleer reorganizasyon döngüsü, hücrelerin eşeysiz üreme evresine, yani mitozla ikiye bölünme döngüsüne tekrar girmesine olanak tanır. Konjugasyonun ardından gerçekleşen ilk bölünmeler sonucunda, her biri özgün genetik özellikler taşıyan dört adet özdeş yavru hücre, yani karyonitler meydana gelir. Bu karyonitlerin oluşumu, paramesyum populasyonunun hem sayısal olarak yeniden artmasını hem de genetik olarak taze, gençleşmiş hatlarla yola devam etmesini sağlar. [23]\n\n\n\nClonal olarak yaşlanmış paramesyum hatları, eğer autogamy veya konjugasyon gibi eşeysel süreçlerden geçmezse yaklaşık ikiyüz bölünme sonrasında canlılıklarını tamamen yitirerek ölürler. Yaşlanmanın temel sebebi, somatik makronükleus içinde nesiller boyu biriken DNA hasarlarının artmasıdır; çünkü mikronükleus eşeysiz evrede transkripsiyona kapalı kaldığı için bu mutasyonlar gizli kalır. Eşeysel süreçler sırasındaki bu nükleer yenilenme, DNA hasarlarının onarılmasını sağlayarak hücreyi gençleştirir. [24]\n\n\nBu onarım ve yeniden yapılanma sürecinde, **CtlP** proteini ile Mre11 nükleaz kompleksi, homolog rekombinasyon sırasındaki çift sırada kopmaların doğru bir şekilde işlenmesi ve onarılması için kesinlikle gerekli kilit faktörler olarak görev yapar. Bu moleküler makinelerin aksaması, mayozun tamamlanamamasına ve hücrenin eşeysel kökenli canlı yavrular üretememesine neden olur. Dolayısıyla konjugasyon, sadece genetik çeşitlilik sağlamakla kalmayıp, aynı zamanda hücrenin genomik bütünlüğünü koruyan hayati bir onarım mekanizmasıdır. [25]\n\n## Endosimbiyoz ve Algal İlişkiler\nParamecium bursaria, Ciliophora şubesine ait bir protist türüdür ve en ayırt edici özelliği sitoplazmasında yüzlerce **endosimbiyont** alg barındırmasıdır; bu algler çoğunlukla Trebouxiophyceae sınıfına ait Chlorellaceae familyasından Chlorella variabilis veya Micractinium reisseri türlerindendir. Bu ortak yaşam, her iki organizmanın da yarar sağladığı bir **mutualizm** ilişkisiyle karakterizedir ve konukçu Paramecium algler için korunaklı bir habitat sağlarken, algler de fotosentez yoluyla silyata besin katkısında bulunur. Paramecium bursaria hücrelerindeki simbiyotik algler, konukçu hücre bölünmesi sırasında kız hücrelere aktarılır ve konjugasyon süresince de muhafaza edilir. [26]\n\nParamecium bursaria ve simbiyotik Chlorella türleri arasındaki bu ilişki, serbest yaşayan alglerin ve alg içermeyen paramesyumların bağımsız olarak da büyüyebilmesi nedeniyle **fakültatif mutualizm** olarak sınıflandırılır. Alg içermeyen hücreler; hızlı fisyon, karanlıkta kültivasyon, X ışını radyasyonu veya paraquat, DCMU ya da sikloheksimit gibi fotosentez veya protein sentezi inhibitörleriyle muamele edilerek elde edilebilir. Karanlıkta kültivasyon veya sikloheksimit uygulaması, lizozomların **perialgal vakuol** (PV) zarına füzyonunu tetikleyerek alglerin konukçu tarafından sindirilmesine yol açar; bu yolla elde edilen alg içermeyen paramesyumlar, serbest yaşayan Chlorella türleriyle karıştırılarak yeniden **reendosimbiyoz** oluşturacak şekilde birleştirilebilir. [27]\n\nAlg içermeyen konukçu hücrelerin yeniden enfeksiyon süreci, alglerin sitofarenksten geçerek ilk sindirim kofulu olan DV-I içerisine endositoz edilmesiyle başlar. Nötr pH özellikli DV-I, asidozomların füzyonuyla 30 saniye ile 1 dakika içinde yoğunlaşmış ve asidifiye olmuş DV-II evresine dönüşür; içi pH 2.4-3 aralığına düşmesine rağmen algler morfolojilerini korur ve yeşil renklerini muhafaza eder. Konukçu lizozomlarının DV-II evresine füzyonu yaklaşık 2-3 dakika içinde gerçekleşir ve bu durum koful içi pH değerinin yükselmesiyle birlikte genişlemiş **DV-III** evresini oluşturur; bu aşamada bazı algler sindirilirken diğerleri yeşil kalmaya devam eder. Sindirimin ve farklılaşmanın ilerlemesiyle koful boyutunun küçüldüğü **DV-IV** evresine ulaşılır ve bu aşamada algler sitoplazmaya doğru tomurcuklanmaya başlar. [28]\n\nSimbiyotik alglerin sindirim kofulundan konukçu sitoplazmasına geçişi, DV-IV evresinden membran tomurcuklanması yoluyla gerçekleşir; **dinamin** inhibitörü olan Dynasore bu süreci önemli ölçüde engellediği için dinamin molekülü burada kritik bir rol oynar. Tomurcuklanma aşamasından sonra, yeşil algleri çevreleyen DV zarları perialgal vakuol zarlarına dönüşür ve bu zar değişimi yaklaşık 15 dakika içinde tamamlanarak alglerin konukçu lizozomları ile birleşmesi engellenir. Perialgal vakuol zarı ile çevrelenen bu algler hızla hareket ederek konukçu korteksinin hemen altına yerleşir ve orada **trikosit** adı verilen savunma organelleri her bir algin etrafında halkasal bir düzen oluşturur. [29]\n\nKonukçu hücre ile endosimbiyont arasındaki metabolik alışveriş, azot döngüsünün düzenlenmesinde kilit rol oynamaktadır; örneğin P. bursaria, simbiyontlarının popülasyon yoğunluğunu **glutamin** sağlama yoluyla titizlikle kontrol eder. Alglerin varlığı paramesyuma yalnızca besin sağlamakla kalmaz, aynı zamanda canlıya UV radyasyonu, yüksek sıcaklıklar, kimyasallar ve oksidatif strese karşı direnç kazandırarak stres yanıtlarını ve sirkadiyen ritimleri de doğrudan etkiler. Aljlerin konukçu sitoplazmasındaki varlığı, paramesyumun hücre içi fizyolojisini değiştirerek trikositlerin, mitokondrilerin, sitoplazmik kristallerin ve toplam hücre proteininin miktarını azaltır; bu durum, iki organizma arasında enerji ve madde alışverişine dayanan kusursuz bir metabolik entegrasyonun kurulduğunu gösterir. [30]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "The body of the cell is enclosed by a stiff but elastic structure called the pellicle."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "The pellicle consists of an outer cell membrane (plasma membrane), a layer of flattened membrane-bound sacs called alveoli, and an inner membrane called the epiplasm."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "Each of these polygons is perforated by a central aperture through which a single cilium projects."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Yorumlandı",
+    "alinti": "Paramecium propels itself by whip-like movements of the cilia, which are arranged in tightly spaced rows around the outside of the body."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "It has been calculated that a Paramecium expends more than half of its energy in propelling itself through the water."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Yorumlandı",
+    "alinti": "The beat of each cilium has two phases: a fast \"effective stroke,\" during which the cilium is relatively stiff, followed by a slow \"recovery stroke,\" during which the cilium curls loosely to one side and sweeps forward i…"
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Terliksi hayvan",
+    "u": "https://tr.wikipedia.org/wiki/Terliksi_hayvan",
+    "tur": "Yorumlandı",
+    "alinti": "Her bir kirpiğin hareketi iki aşamadan oluşur: kirpiklerin nispeten sert olduğu hızlı bir \"etkili tarak\" ve ardından kirpiklerin bir tarafa kıvrılmakta serbest olduğu ve saat yönünün tersine ilerlediği yavaş bir \"toparla…"
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Yorumlandı",
+    "alinti": "The densely arrayed cilia move in a coordinated fashion, with waves of activity moving across the \"ciliary carpet,\" creating an effect sometimes likened to that of the wind blowing across a field of grain."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Terliksi hayvan",
+    "u": "https://tr.wikipedia.org/wiki/Terliksi_hayvan",
+    "tur": "Yorumlandı",
+    "alinti": "Yoğun bir şekilde düzenlenmiş siller, \"sil halısı\" boyunca yayılan aktivite dalgaları ile koordineli bir şekilde hareket eder ve bazen bir ekmek tarlası üzerinde esen rüzgârla karşılaştırılan bir etki yaratır."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Yorumlandı",
+    "alinti": "When it happens to encounter an obstacle, the \"effective stroke\" of its cilia is reversed and the organism swims backward for a brief time, before resuming its forward progress. This is called the avoidance reaction."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Yorumlandı",
+    "alinti": "If it runs into the solid object again, it repeats this process, until it can get past the object."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "Paramecium feed on microorganisms such as bacteria, algae, and yeasts."
+   },
+   {
+    "n": 13,
+    "ad": "<i>Paramecium</i> Genetics, Genomics, and Evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC11334263",
+    "tur": "Kullanıldı",
+    "alinti": "As with all other ciliates, each cell harbors two types of nuclei—a germline micronucleus and a somatic macronucleus (Figure 1f)."
+   },
+   {
+    "n": 14,
+    "ad": "<i>Paramecium</i> Genetics, Genomics, and Evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC11334263",
+    "tur": "Kullanıldı",
+    "alinti": "The micronucleus divides mitotically but remains transcriptionally silent during vegetative growth and then undergoes meiosis during conjugation and autogamy."
+   },
+   {
+    "n": 15,
+    "ad": "<i>Paramecium</i> Genetics, Genomics, and Evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC11334263",
+    "tur": "Kullanıldı",
+    "alinti": "By contrast, the macronucleus contains a highly polyploid genome (with hundreds of copies of each chromosome, each with a substantial amount of DNA excised during maturation from the micronucleus) (87)."
+   },
+   {
+    "n": 16,
+    "ad": "<i>Paramecium</i> Genetics, Genomics, and Evolution.",
+    "u": "https://europepmc.org/article/PMC/PMC11334263",
+    "tur": "Kullanıldı",
+    "alinti": "The micronucleus divides mitotically but remains transcriptionally silent during vegetative growth and then undergoes meiosis during conjugation and autogamy."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "During fission, the macronucleus splits by a type of amitosis, and the micronuclei undergo mitosis."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "(conjugation being a sexual phenomenon, not directly resulting in increase of numbers)."
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "Following conjugation, the cells separate."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "The micronuclei undergo meiosis, producing four haploid micronuclei per cell."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "Three of these micronuclei disintegrate. The fourth undergoes mitosis."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "Mitosis occurs three times, giving rise to eight micronuclei."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "Binary fission occurs twice, yielding four identical daughter cells."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "Meiosis appears to be an adaptation for DNA repair and rejuvenation in P. tetraurelia."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Paramecium",
+    "u": "https://en.wikipedia.org/wiki/Paramecium",
+    "tur": "Kullanıldı",
+    "alinti": "The CtlP and Mre11 nuclease complex are essential for accurate processing and repair of double-strand breaks during homologous recombination."
+   },
+   {
+    "n": 26,
+    "ad": "Effects of the Symbiotic <i>Chlorella variabilis</i> on the Host Ciliate <i>Paramecium bursaria</i> Phenotypes.",
+    "u": "https://europepmc.org/article/PMC/PMC11678095",
+    "tur": "Kullanıldı",
+    "alinti": "The protist Paramecium bursaria is a member of the diverse phylum Ciliophora, and its most famous feature harbors several hundred endosymbiotic algae in its cytoplasm (Figure 1A)."
+   },
+   {
+    "n": 27,
+    "ad": "Effects of the Symbiotic <i>Chlorella variabilis</i> on the Host Ciliate <i>Paramecium bursaria</i> Phenotypes.",
+    "u": "https://europepmc.org/article/PMC/PMC11678095",
+    "tur": "Kullanıldı",
+    "alinti": "Although this mutually beneficial relationship between P. bursaria and its symbiotic algae is classified as facultative mutualism, both algae-free P. bursaria cells (also known as algae-removed cells; Figure 1B) and isol…"
+   },
+   {
+    "n": 28,
+    "ad": "Effects of the Symbiotic <i>Chlorella variabilis</i> on the Host Ciliate <i>Paramecium bursaria</i> Phenotypes.",
+    "u": "https://europepmc.org/article/PMC/PMC11678095",
+    "tur": "Kullanıldı",
+    "alinti": "Upon mixing with algae-free P. bursaria cells, one or more algal cells moved through the P. bursaria cytopharynx and were endocytosed inside the initial DV, DV-I."
+   },
+   {
+    "n": 29,
+    "ad": "Effects of the Symbiotic <i>Chlorella variabilis</i> on the Host Ciliate <i>Paramecium bursaria</i> Phenotypes.",
+    "u": "https://europepmc.org/article/PMC/PMC11678095",
+    "tur": "Kullanıldı",
+    "alinti": "Subsequent to the budding of DV-IV membrane containing algae, DV membranes encompassing an undigested single green alga differentiate into PV membranes, thereby conferring protection against host lysosomal fusion [51,57,…"
+   },
+   {
+    "n": 30,
+    "ad": "Effects of the Symbiotic <i>Chlorella variabilis</i> on the Host Ciliate <i>Paramecium bursaria</i> Phenotypes.",
+    "u": "https://europepmc.org/article/PMC/PMC11678095",
+    "tur": "Kullanıldı",
+    "alinti": "P. bursaria regulates the abundance of its symbionts through glutamine supply [9]."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Paramecium",
+   "https://tr.wikipedia.org/wiki/Terliksi_hayvan",
+   "https://europepmc.org/article/PMC/PMC11334263",
+   "https://europepmc.org/article/PMC/PMC11678095"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
