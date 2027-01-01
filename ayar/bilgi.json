@@ -18284,5 +18284,117 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "n3": {
+  "baslik": "Tek katlı yassı epitel",
+  "baglanti": [
+   "g1",
+   "Hücreler ve virüsler",
+   "do",
+   "n0",
+   "n1",
+   "n2",
+   "orhKılcal damar",
+   "orhDeri",
+   "siDolaşım sistemiKılcal damar",
+   "siÖrtü sistemiDeri",
+   "siDuyu sistemiDeri"
+  ],
+  "metin": "## Epitel Dokunun Temel İlkeleri ve Sınıflandırma\nEktoderm veya endoderm gibi çeşitli kaynaklardan köken alan **epitel doku**, bir yüzeyi ya da vücut boşluğunu döşeyen hücre tabakasıdır. Bu dokunun serbest yüzey olarak adlandırılan apikal yüzü hayvanın iç kısmını veya vücut boşluğunun dışını çevrelerken, diğer yüzü **bazal tabaka** üzerine oturur ve yapıda kan damarları bulunmaz. [1]\n\nEpitel doku tabaka ve bezler olmak üzere iki kategoriye ayrılır ve hücre katmanı sayısı ile serbest yüzeydeki hücre şekline göre sınıflandırılır. Katman sayısına göre tek bir hücre katmanından oluşan yapılar **basit (tek katlı)**, birden fazla hücre katmanından oluşanlar ise **stratifiye (çok katlı)** olarak adlandırılır. Serbest yüzeydeki hücre şekli ise yassı (geniş ve düz), kübik (küremsi) veya prizmatik (uzun ve ince) olabilmektedir. [2]\n\n## Tek Katlı Yassı Epitelin Yapısal Özellikleri\nTek katlı yassı epitel tek bir hücre katmanından oluşur ve yapısal olarak geniş, yassılaşmış, ölçeğe benzeyen hücreleri barındırır. Bu hücreler üstten bakıldığında çokgen formdadır ve son derece ince bir doku tabakası meydana getirerek organizmadaki en dayanıksız epitele dönüşür; bu durum onun travmalara, basınca ve mekanik olaylara karşı duyarlı olmasını sağlar. Hücreler birbirine oldukça sıkı bir şekilde bağlanarak pürüzsüz ve karo benzeri bir döşeme düzeni oluşturur, buna kaldırım epiteli de denir.\n\nDİPNOT: P1 | YORUMLANDI | Simple squamous epithelium consists of a single layer of flat, scale-like cells with centrally located, flattened nuclei.\n\nBu yapının çekirdekleri hücrelerin tam ortasında yer alır ve hücrelerin yassı yapısına uyum sağlayacak biçimde merkezî konumda basık veya oblong (uzunlamasına oval) bir form gösterir. Çekirdeğin bu yassılaştırılmış konumu, hücrenin toplam kalınlığını minimumda tutarak difüzyon mesafesini kısaltmak adına yapısal bir uyum mekanizması olarak işlev görür.\n\nDİPNOT: P2 | KULLANILDI | Cells are flat with flattened and oblong nuclei.\n\nHücreler yan yana geldiklerinde aralarında boşluk kalmayacak biçimde sıkıca paketlenir ve organizmada hızlı madde alışverişinin gerektiği alanlarda pürüzsüz bir yüzey hattı çizer. Bu düzenlenme, bazı özel tiplerde moleküllerin geçişine izin veren hücreler arası gözeneklerin bulunabildiği sızdıran yapılar oluşturmasına rağmen genel hatlarıyla difüzyon ve süzülme süreçlerini optimize eder.\n\nDİPNOT: P3 | YORUMLANDI | To facilitate this movement, some types of simple squamous epithelium may have pores between cells to allow molecules to move through it, creating a leaky epithelium.\n\nDoku son derece ince ve zarif bir astarsı yapı kurduğu için mekanik yaralanmalara ve patojenlere karşı çok az koruma sağlar ve bu nedenle dayanıklılığın ikinci planda olduğu bölgelerde konumlanır. Yapısındaki bu incelik, gazların, besinlerin ve atık ürünlerin hızlı değişimine olanak tanırken, aynı zamanda seröz zarlarda organlar arasındaki sürtünmeyi azaltan kayganlaştırıcı sıvıların salgılanmasını destekler.\n\nDİPNOT: P1 | YORUMLANDI | This tissue is extremely thin and forms a delicate lining. It offers very little protection.\n\n## Madde Alışverişi ve Fiziksel İlkeler\nBu dokunun temel işlevsel kapasitesi, moleküllerin ve gazların hücre tabakasından hızla taşınmasını sağlayan fiziksel ilkeler üzerine kuruludur; bu nedenle fizyolojik kategoride **değişim epiteli** olarak sınıflandırılır. Bu hızlı taşıma yeteneği, yapının temel mekanizmaları olan **pasif difüzyon** (moleküllerin yüksek konsantrasyondan düşük konsantrasyona enerji harcanmaksızın geçişi) ve **süzülme** (hidrostatik basınç etkisiyle sıvı ve çözünenlerin zardan geçmesi) süreçleriyle doğrudan ilişkilidir. Küçük moleküllerin zarlardan hızla geçmesi gerektiği yerlerde bu epitel sıklıkla geçirgendir ve moleküllerin hareketini kolaylaştırmak için bazı tiplerinde hücreler arasında gözenekler bulunarak **sızdıran epitel** yapısı oluşturulabilir.\nDİPNOT: P3 | YORUMLANDI | Simple squamous epithelium falls under the physiological category of exchange epithelium due to its ability to rapidly transport molecules across the tissue layer.\n\nYapının bu işlevi yerine getirebilmesi, Fick yasası temelli mesafe minimizasyonu ve geçirgenlik mekanizmaları ile optimize edilir. Tek katlı ve yassı hücrelerin oluşturduğu bu sıra, Fick'in difüzyon yasasına göre difüzyon mesafesini (moleküllerin kat etmesi gereken yolu) en aza indirerek gazların akciğerlerdeki alışverişini, kılcal damarlardaki besin değişimini ve böbreklerdeki kan plazması süzülmesini en üst düzeyde destekler. \nDİPNOT: P1 | YORUmlandi | This epithelium facilitates passive diffusion and filtration due to its thinness.\n\n## Vasküler Sistem ve Endotel\nKardiyovasküler sistem içerisinde, atardamarları, toplardamarları, kılcal damarları ve kalbin iç yüzeyini döşeyen tek katlı yassı epitele özel olarak **endotel** adı verilir. Bu yapı, tek bir kat oluşturduğu için hücrelerin merkezi konumda bulunan ve basıklaşmış çekirdeklerine sahip yassı, karo benzeri görünümüyle pürüzsüz bir iç yüzey sağlar. [3]\n\nKan ve lenf damarlarının içini kaplayan bu zar, olağanüstü inceliği sayesinde kan ile dokular arasındaki madde alışverişini en üst düzeye çıkarır. Hücrelerin birbirine sıkı bir şekilde tutunmasıyla oluşan bu pürüzsüz örtü, kan akış direncini en aza indirgeyerek sıvının ve çözünmüş moleküllerin damar duvarından geçişini hızlandırır. [4]\n\nEndotel tabakasının işlevsel bütünlüğünün bozulması veya hasar görmesi, damar sağlığını doğrudan tehdit eden ciddi patolojik süreçleri tetikler. Örneğin, endotelyal disfonksiyon adı verilen bu tür işlev bozuklukları, kan damarlarında plak oluşumuna yol açarak ateroskleroz gelişimine zemin hazırlar. [5]\n\n## Vücut Boşlukları ve Mezotel\nVücut içerisindeki plevra, periton ve perikart boşluklarını çevreleyen özel yapıdaki tek katlı yassı epitele **mezotel** adı verilir. Bu zar sistemi, organların dış yüzeyini örten viseral seröz membranlar ile vücut duvarını çevreleyen paryetal seröz membranlar şeklinde iki temel tabakadan meydana gelir. [6]\n\nMezotel tabakası, tek bir kat oluşturan yassı hücrelerin bir araya gelmesiyle vücut boşluklarını ve bu boşluklardaki organları kuşatır. Bu yapısal düzenlenme sayesinde, seröz membranlar organların hareketleri sırasında birbirine sürtünmesini engelleyen koruyucu bir örtü görevi üstlenir. [7]\n\nBu özel epitel örtüsü, seröz membranlar aracılığıyla kayganlaştırıcı sıvılar salgılayarak organlar arasındaki sürtünmeyi en aza indirir. Salgılanan bu akışkan yapı, organların sürekli hareket halinde olduğu göğüs ve karın boşluklarında mekanik aşınmayı önleyen hayati bir işlev yürütür. [8]\n\n## Solunum Sistemi ve Alveoler Gaz Değişimi\nAkciğer içindeki alveol keseleri ve bu keseleri çevreleyen kapiller ağ, gaz alışverişini en üst düzeye çıkarmak için kusursuz bir yapısal uyum sergiler. Bu bölgede yer alan **tek katlı yassı epitel** hücreleri, son derece ince ve yassı yapılarıyla gazların kat etmesi gereken mesafeyi minimuma indirir. Bu stratejik yerleşim, oksijen ve karbondioksitin difüzyon adı verilen pasif taşıma süreciyle hızla geçiş yapabilmesini doğrudan mümkün kılar. [9]\n\nYapının bu denli ince ve zarif olması, aynı zamanda çözülemeyen büyük bir fiziksel sorunu, yani mekanik dayanıksızlık sorununu beraberinde getirir. Organizmadaki en zayıf ve hassas epitel türü olan bu doku, basınca, travmalara ve mekanik olaylara karşı neredeyse hiç koruma sağlayamaz. Akciğerlerde gaz değişiminin kesintisiz gerçekleşebilmesi için mutlak bir ince zar zorunludur; ancak bu incelik, dokunun mekanik stresler karşısında son derece kırılgan ve hasara açık olmasına neden olur. [10]\n\n## Böbrek Süzülme Mekanizmaları\nBöbrek nefronlarında gerçekleşen süzülme süreci, kan plazmasının arındırılması ve idrar oluşumunun ilk basamağını oluşturur. Bu mekanizmanın en kritik yapısal bileşenlerinden biri, böbrek içindeki **Bowman kapsülü** (nefronun başlangıcında yer alan, kılcal damar yumaklarını çevreleyen ve süzüntüyü toplayan çay bardağı biçimindeki kese) paryetal yaprağıdır. Bowman kapsülünün bu dış duvarı, tek katlı yassı epitel ile döşenmiştir ve süzülme sırasında yapının bütünlüğünü korur.\nDİPNOT: P2 | KULLANILDI | Böbrekte bowman kapsülünün paryetal yaprağını oluşturur.\n\nAynı süreçte görev yapan bir diğer özelleşmiş bölge ise **Henle ansı** (nefron içinde yer alan, su ve iyon emilimini sağlayan U harfi biçimindeki kıvrımlı tübül) bölgesidir; bu alanın belirli kısımları da tek katlı yassı epitel ile kaplanmıştır. Bu hücre katmanının son derece ince yapısı, maddelerin doku katmanları boyunca hızla ve pasif olarak taşınmasını fiziksel olarak kolaylaştırır. Böylece nefrona giren sıvılar, hücrelerin arasından veya üzerinden gereken hızda geçiş yapabilir.\nDİPNOT: P2 | KULLANILDI | Böbreğin henle ansı denilen bölgesi ve sertoli hücreleri de tek katlı yassı epitel ile döşenmelidir.\n\nKan plazmasının filtrasyonu, bu epitel dokunun sunduğu özel geçirgenlik özellikleri sayesinde doğrudan gerçekleşir. Kan damarlarından gelen basınçlı sıvı, bu ince hücre katmanından süzülerek nefrona aktarılır ve böylece kan plazmasının nefrona filtrasyonu kusursuzca sağlanır. Bu mekanizma aksadığında, örneğin yapısal bozulmalar meydana geldiğinde, idrardaki protein seviyelerini etkileyen süzülme kusurları ortaya çıkabilir.\nDİPNOT: P3 | KULLANILDI | In the kidneys, it allows for the filtration of blood plasma into the nephron.\n\n## Klinik Önnem ve Patolojiler\nTek katlı yassı epitel dokusunun hasar görmesi veya işlevini yitirmesi, bu dokunun sağladığı kritik bariyer ve geçiş fonksiyonlarının aksamasına neden olarak çeşitli sağlık sorunlarını tetikler. Bu patolojik süreçlerin başında, akciğer alveollerinde meydana gelen hasarlar sonucunda ortaya çıkan **pulmoner ödem** durumu gelir; bu tabloda alveollerdeki gaz değişim mekanizması bozulur. Doku disfonksiyonunun bir diğer önemli yansıması, kan damarlarını döşeyen **endotel** tabakasında görülen ve damar duvarlarında plak oluşumuna zemin hazırlayan **endotel disfonksiyonu** sürecidir. [11]\n\nBenzer şekilde, vücut boşluklarını çevreleyen ve **mezotel** olarak adlandırılan zar yapısının enfeksiyon nedeniyle zarar görmesi, peritonal zarın iltihaplanması anlamına gelen **peritonit** tabakasını tetikler. Bu durumlar, en dayanıksız epitel türü olan bu dokunun travmalara, basınca ve mekanik olaylara duyarlı yapısının ne denli kritik bir fizyolojik dengeyi koruduğunu açıkça gösterir. [12]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Comes from various sources, ectodermal or endodermal material. Cell sheet lines a surface or body cavity. One side, called freesurface or Apical, is exposed to animal interior (forming the lumen) or exterior of its body …"
+   },
+   {
+    "n": 2,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Two categories: sheets glands Classified on two features: simple, (a single layer of cells), stratified, (more than one cell layer.) Cell shape at free surface: squamous (broad and flat) cuboidal (spherish) columnar (tal…"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Simple squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "Within the cardiovascular system such as lining capillaries or the inside of the heart, simple squamous epithelium is specifically called the endothelium."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Simple squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+    "tur": "Yorumlandı",
+    "alinti": "The cells are tightly packed together, forming a smooth surface."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Simple squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+    "tur": "Yorumlandı",
+    "alinti": "Atherosclerosis: Endothelial dysfunction leading to plaque formation in blood vessels."
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Simple squamous epithelium",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Simple squamous epithelium usually lines body cavities and vessels,alveoli, glomeruli of kidney; in blood and lymph vessels called endothelium; in body cavities called mesothelium (serosae): parietal serous membranes lin…"
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Tek katlı yassı epitel",
+    "u": "https://tr.wikipedia.org/wiki/Tek_katl%C4%B1_yass%C4%B1_epitel",
+    "tur": "Kullanıldı",
+    "alinti": "Plevra, periton ve perikart boşluklarını çevreler. Burada mezotel adını alır."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Simple squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "In serous membranes, it secretes lubricating fluids to reduce friction between organs."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Simple squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+    "tur": "Yorumlandı",
+    "alinti": "This epithelium facilitates passive diffusion and filtration due to its thinness."
+   },
+   {
+    "n": 10,
+    "ad": "Vikipedi (Türkçe): Tek katlı yassı epitel",
+    "u": "https://tr.wikipedia.org/wiki/Tek_katl%C4%B1_yass%C4%B1_epitel",
+    "tur": "Yorumlandı",
+    "alinti": "Tek katlı yassı epitel, organizmadaki en dayanıksız epiteldir."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Simple squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "Damage or dysfunction of simple squamous epithelium can lead to various health issues: Pulmonary edema: Impaired gas exchange in the alveoli."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Simple squamous epithelium",
+    "u": "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "Peritonitis: Inflammation of the peritoneal lining due to infection."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Epithelial_Tissue",
+   "https://en.wikipedia.org/wiki/Simple_squamous_epithelium",
+   "https://tr.wikipedia.org/wiki/Tek_katl%C4%B1_yass%C4%B1_epitel"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
