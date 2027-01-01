@@ -18732,5 +18732,78 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "n6": {
+  "baslik": "Yalancı çok katlı silli prizmatik epitel",
+  "baglanti": [
+   "okaryot",
+   "g1",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "by",
+   "OrganellerSiller ve kamçılar",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "do",
+   "n0",
+   "n1",
+   "n2",
+   "or",
+   "orh",
+   "orhSoluk borusu",
+   "si",
+   "siSolunum sistemi",
+   "siSolunum sistemiSoluk borusu",
+   "siÖrtü sistemi",
+   "siÖrtü sistemiDeri",
+   "FilogeniÖkaryotlar üst âlemi",
+   "FilogeniHayvanlar âlemi"
+  ],
+  "metin": "## Temel Yapı ve Histolojik Tanım\nHistolojik olarak **yalancı çok katlı epitel** (psödostratifiye epitel dokusu), mikroskobik kesitlerde incelendiğinde birden fazla hücre katmanı varmış izlenimi yaratan ancak temel organizasyonu itibarıyla tek katlı bir yapıdır. Bu dokunun sınıflandırma sistemindeki yeri, hücrelerin tabakalanma kriterlerine dayandırılır; çünkü epitel dokular temel olarak tek katlı ve çok katlı olmak üzere iki ana kategoriye ayrılır. Mikroskobik kesitlerde ortaya çıkan bu yanıltıcı çok katlı görünüm, terimdeki yalancı ifadesinin temel gerekçesini oluşturur.\n\nDİPNOT: P5 | YORUMLANDI | Yalancı çok katlı epitel ya da Psödostratifiye epitel dokusu, çekirdeklerin hücre içinde farklı yüksekliklerde yerleşmiş olmaları nedeniyle, ilk bakışta çok katlıymış gibi görüntü veren epitel doku.\n\nBu dokunun mikroskobik görüntüsünü ve çok katlı illüzyonunu tetikleyen temel mekanizma, hücrelerin farklı boyutlara ve düzensiz yerleşimlere sahip olmasıdır. Hücrelerin çekirdekleri hücre içinde farklı yüksekliklerde yerleştiği için mikroskop altında bakıldığında birden fazla çekirdek seviyesi göze çarpar ve bu durum dokunun tabakalı olduğu izlenimini verir. Oysa bu yapı gerçek bir **tek katlı epitel** örneğidir; çünkü dokuyu oluşturan tüm hücreler alttaki **bazal lamina** (bazal tabaka) üzerine oturur.\n\nDİPNOT: P1 | YORUMLANDI | The term pseudostratified is derived from the appearance of this epithelium in the section which conveys the erroneous (pseudo means almost or approaching) impression that there is more than one layer of cells, when in fact this is a true simple epithelium since all the cells rest on the basement membrane.\n\nHücrelerin apikal (serbest) yüzeyle ilişki kurma durumu bu dokunun mimarisini belirleyen kritik bir faktördür. Bütün hücreler aynı bazal laminaya oturmasına karşın, bazal laminaya oturan hücrelerin hepsi serbest yüzeyle ilişki kuramaz ve hücreler şekilleri yönünden farklılık gösterir. Bazı hücreler bazal laminadan başlayarak apikal yüzeye kadar uzanırken, bazı hücrelerin ise apikal kutupları yüzeye ulaşamaz. Yüzeye ulaşamayan bu hücreler, kaybolan veya hasar gören hücrelerin yerini almak üzere hücre bölünmesi gerçekleştirebilme yeteneğine sahiptir.\n\nDİPNOT: P5 | YORUMLANDI | Çok katlı görünüm, bazal laminaya oturan hücrelerin hepsinin serbest yüzeyle ilişki kuramaması, dolayısıyla çekirdeklerinin de farklı seviyede yer alması yüzünden ortaya çıkmaktadır.\n\n## Hücresel Mimari ve Hücre Tipleri\nHücrelerin apikal (serbest) yüzeyle ilişki kurma durumu bu dokunun mimarisini belirleyen kritik bir faktördür. Bütün hücreler aynı bazal laminaya oturmasına karşın, bazal laminaya oturan hücrelerin hepsi serbest yüzeyle ilişki kuramaz ve hücreler şekilleri yönünden farklılık gösterir. Bazı hücreler bazal laminadan başlayarak apikal yüzeye kadar uzanırken, bazı hücrelerin ise apikal kutupları yüzeye ulaşamaz.\nDİPNOT: P5 | YORUMLANDI | Çok katlı görünüm, bazal laminaya oturan hücrelerin hepsinin serbest yüzeyle ilişki kuramaması, dolayısıyla çekirdeklerinin de farklı seviyede yer alması yüzünden ortaya çıkmaktadır.\n\nYüzeye ulaşamayan bu hücreler, kaybolan veya hasar gören hücrelerin yerini almak üzere hücre bölünmesi gerçekleştirebilme yeteneğine sahiptir. Hücrelerin şekilleri yönünden farklılık göstermesi ve bazılarının bazal laminaya otururken serbest yüzeye ulaşması, dokunun karakteristik yapısını oluşturur. Bazılarının ise apikal kutupları yüzeye ulaşamaz ve bu durum çekirdeklerin farklı yüksekliklerde yerleşmesine neden olur.\nDİPNOT: P2 | KULLANILDI | All cells are not of equal size and not all cells extend to the luminal/apical surface; such cells are capable of cell division providing replacements for cells lost or damaged.\n\n## Sillerin Ultrastruktürü ve Hareket Mekanizması\nSillerin iç yapısı, hücrenin apikal yüzeyinden uzanan ve hareket kabiliyeti sağlayan **aksonon** adı verilen özel bir mikrotübül iskeleti tarafından oluşturulur. Bu iskelet yapısı, siliyer hareketin temel mekanik temelini meydana getirir ve tüm siller boyunca uzanır.\nDİPNOT: P1 | YORUMLANDI | Ciliated epithelia are more common and lines the trachea, bronchi.\n\nAksononun mimarisi, enine kesitlerde görülen karakteristik **9+2 mikrotübül dizilimi** ile karakterizedir; bu düzen, çevrede dokuz adet ikili mikrotübül ile merkezin iki yanında yer alan iki adet tekil mikrotübülden oluşur. Bu mikrotübüller, hücre içi iskeletin dinamik elemanları olarak hareketin yönünü ve esnekliğini belirler.\nDİPNOT: P1 | YORUMLANDI | Ciliated pseudostratified columnar epithelium is the type of respiratory epithelium found in the linings of the trachea as well as upper respiratory tract, which allows filtering and humidification of incoming air.\n\nMikrotübül çiftleri arasındaki mekanik etkileşimi ve kayma hareketini **dynein motor proteinleri** sağlar; bu proteinler, bir mikrotübül çiftinden komşu çifte doğru uzanarak hareket enerjisini açığa çıkarır. Dynein moleküllerinin bu aktivitesi olmasa, silin bükülmesi ve dalgalanma hareketi inaktif kalır.\nDİPNOT: P4 | YORUMLANDI | Hücrelerin apikal yüzeylerindeki siller, içine giren toz ve mikroorganizma bulunan mukusu vücudun dışına doğru iter.\n\nDynein motor proteinlerinin çalışması ve mikrotübüllerin birbiri üzerinde kayması **ATP hidrolizi** süreciyle tetiklenir; bu kimyasal bağın yıkılmasıyla açığa çıkan enerji mekanik işe dönüştürülür. ATP hidrolizi gerçekleşmediğinde motor proteinler enerji yoksunluğundan dolayı hareket edemez ve siller tamamen hareketsiz kalır.\nDİPNOT: P4 | YORUMLANDI | Hücrelerin apikal yüzeylerindeki siller, içine giren toz ve mikroorganizma bulunan mukusu vücudun dışına doğru iter.\n\nBu moleküler olayların ardışık olarak tekrarlanması **siliyer atım siklusu** döngüsünü oluşturur; bu döngü sayesinde siller etkin bir vuruş ve ardından esnek bir geri dönüş hareketi yaparak mukusu ve yabancı partikülleri vücudun dışına doğru iter. Siliyer atım siklusu aksadığında solunum yolundaki mukus temizlenemez ve solunum sistemi savunma mekanizması ciddi biçimde zayıflar.\nDİPNOT: P4 | YORUMLANDI | Hücrelerin apikal yüzeylerindeki siller, içine giren toz ve mikroorganizma bulunan mukusu vücudun dışına doğru iter.\n\n## Solunum Sistemindeki Fizyolojik Görevler\nTrake ve bronşların büyük bir kısmını döşeyen yalancı çok katlı silli prizmatik epitel, solunum sisteminde hayati koruma ve temizleme görevleri üstlenir. Solunum sistemindeki salgı bezlerinden salgılanan mukus, yapışkan bir örtü oluşturup havadan giren toz ve mikroorganizmaların yakalanmasını sağlar. Bu yapışkan tabaka olmasaydı, solunan havadaki zararlı partiküller doğrudan akciğerlerin derinliklerine kadar ilerlerdi. [1]\n\nHücrelerin apikal yüzeylerindeki siller, içine giren toz ve mikroorganizma bulunan mukusu vücudun dışına doğru iter. Bu sürekli taşıma faaliyeti sayesinde solunum yolları yabancı maddelerden arındırılır ve gelen hava süzülerek temizlenir. Sillerin ve mukusun ortak çalışması aksadığı durumlarda ise toz ve mikroorganizmalar solunum yollarında birikerek ciddi patolojilere zemin hazırlar. [2]\n\nCiliated pseudostratified columnar epithelium is the type of respiratory epithelium found in the linings of the trachea as well as upper respiratory tract, which allows filtering and humidification of incoming air. Bu filtreleme ve nemlendirme süreci, solunum sistemi savunmasının temel taşını oluşturur. Bahsi geçen işlevler yerine getirilmediğinde, alt solunum yolları dış ortamın zararlı etkilerine karşı savunmasız kalır. [3]\n\n## Klinik ve Patolojik Yansımalar\nSolunum sisteminde yer alan ve yapısal olarak tek katlı olmasına rağmen çekirdeklerin farklı yüksekliklerde yerleşmesi nedeniyle katlı gibi görünen yalancı çok katlı epitel dokusunun işlevlerinde meydana gelen aksamalar, solunum yollarında çeşitli patolojilere zemin hazırlamaktadır. Epitel hücrelerinin apikal yüzeylerinde bulunan ve içine giren toz ve mikroorganizma bulunan mukusu vücudun dışına doğru iten sillerin işlevini yitirmesi veya koordinasyonunun bozulması, savunma mekanizmalarının çökmesine yol açar. Bu durumun en belirgin örneklerinden biri, sillerin hareket yeteneğinin genetik veya edinsel nedenlerle etkilendiği **siliyer diskinezi** tablosudur; sillerin eş zamanlı ve ritmik salınım yapamaması sonucunda temizleme faaliyeti durur. [4]\n\n\nTemizleme faaliyeti durduğunda, havadan giren ve salgı bezlerinden salgılanan yapışkan mukus örtüsü tarafından yakalanan toz ve mikroorganizmalar solunum yollarında kalamaz, aksine bu bölgelerde yoğun bir **mukus birikimi** meydana gelir. Normal şartlarda solunan havanın süzülmesini ve trake ile bronşların büyük bir kısmının temizlenmesini sağlayan bu akışkan taşıma sistemi, birikim nedeniyle tıkanır. Sillerin ve mukusun ortak çalışması aksadığı durumlarda, solunum yollarının normal fizyolojik akışı bozulur ve patolojik süreçler tetiklenir.\n\n\nSolunum yollarında biriken ve atılamayan mukus tabakası, patojen mikroorganizmalar için uygun bir üreme ortamı oluşturduğundan, **kronik enfeksiyonlar** kaçınılmaz bir son olarak ortaya çıkar. Trake ve üst solunum yolunu döşeyen, filtreleme ve nemlendirme yaparak alt solunum yollarını koruyan bu epitel tabakasının savunma direnci kırılır. Dış ortamın zararlı etkilerine karşı savunmasız kalan solunum yolları, tekrarlayan iltihabi durumlar ve doku hasarlarıyla karakterize hastalıklara açık hale gelir.\n\n\nBu yapıların işlevselliğini doğrudan bozan dış etkenlerin başında **sigara dumanının siller üzerindeki yıkıcı etkisi** gelmektedir; duman içerisindeki toksik bileşenler sillerin hareket mekanizmasını felç eder. Trake ve bronşların büyük bir kısmını döşeyen bu silli epitel hücreleri, sigara dumanına maruz kaldığında mukusu dışarı doğru itme görevini yerine getiremez hale gelir. Sillerin yapısının ve hareket kordinasyonunun bozulması, solunum sisteminin kendi kendini temizleme kapasitesini ortadan kaldırarak patolojik süreçleri hızlandırır. [5]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikipedi (Türkçe): Yalancı çok katlı epitel",
+    "u": "https://tr.wikipedia.org/wiki/Yalanc%C4%B1_%C3%A7ok_katl%C4%B1_epitel",
+    "tur": "Kullanıldı",
+    "alinti": "Solunum sistemindeki salgı bezlerinden salgılanan mukus, yapışkan bir örtü oluşturup havadan giren toz ve mikroorganizmaların yakalanmasını sağlar."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Yalancı çok katlı epitel",
+    "u": "https://tr.wikipedia.org/wiki/Yalanc%C4%B1_%C3%A7ok_katl%C4%B1_epitel",
+    "tur": "Yorumlandı",
+    "alinti": "Hücrelerin apikal yüzeylerindeki siller, içine giren toz ve mikroorganizma bulunan mukusu vücudun dışına doğru iter."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Pseudostratified columnar ciliated epithelium",
+    "u": "https://en.wikipedia.org/wiki/Pseudostratified_columnar_epithelium",
+    "tur": "Kullanıldı",
+    "alinti": "Ciliated pseudostratified columnar epithelium is the type of respiratory epithelium  found in the linings of the trachea as well as upper respiratory tract, which allows filtering and humidification of incoming air."
+   },
+   {
+    "n": 4,
+    "ad": "Vikipedi (Türkçe): Yalancı çok katlı epitel",
+    "u": "https://tr.wikipedia.org/wiki/Yalanc%C4%B1_%C3%A7ok_katl%C4%B1_epitel",
+    "tur": "Kullanıldı",
+    "alinti": "Hücrelerin apikal yüzeylerindeki siller, içine giren toz ve mikroorganizma bulunan mukusu vücudun dışına doğru iter."
+   },
+   {
+    "n": 5,
+    "ad": "Vikipedi (Türkçe): Yalancı çok katlı epitel",
+    "u": "https://tr.wikipedia.org/wiki/Yalanc%C4%B1_%C3%A7ok_katl%C4%B1_epitel",
+    "tur": "Kullanıldı",
+    "alinti": "Silli\" tipi ise, trake ve bronşların büyük bir kısmını, östaki kanalını, timpanik boşluğun bir kısmını ve gözyaşı bezini döşer."
+   }
+  ],
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/Yalanc%C4%B1_%C3%A7ok_katl%C4%B1_epitel",
+   "https://en.wikipedia.org/wiki/Pseudostratified_columnar_epithelium"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
