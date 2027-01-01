@@ -15127,5 +15127,599 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerBitki hücresi": {
+  "baslik": "Bitki hücresi",
+  "baglanti": [
+   "okaryot",
+   "g6",
+   "by",
+   "Organeller",
+   "OrganellerÇekirdek",
+   "OrganellerKloroplast",
+   "OrganellerGranüllü ER",
+   "OrganellerDüz ER",
+   "OrganellerGolgi aygıtı",
+   "OrganellerPeroksizom ve koful",
+   "OrganellerRibozom",
+   "OrganellerHücre iskeleti",
+   "OrganellerMitokondri",
+   "OrganellerHücre zarı",
+   "OrganellerHücre duvarı",
+   "OrganellerÇekirdekçik",
+   "OrganellerSitoplazma",
+   "OrganellerVezikül",
+   "OrganellerKoful",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "n43",
+   "n44",
+   "n45",
+   "n46",
+   "n47",
+   "n48",
+   "n49",
+   "n50",
+   "n51",
+   "n52",
+   "n53",
+   "n54",
+   "n55",
+   "n56",
+   "n57",
+   "n58",
+   "n59",
+   "n60",
+   "n61",
+   "n62",
+   "n63",
+   "n64",
+   "n65",
+   "n66",
+   "n67",
+   "n68",
+   "n69",
+   "n70",
+   "n71",
+   "n72",
+   "n73",
+   "n74",
+   "n75",
+   "n76",
+   "n77",
+   "n78",
+   "n79",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaMitoz",
+   "MekanizmaProfaz",
+   "MekanizmaMetafaz",
+   "MekanizmaAnafaz",
+   "MekanizmaTelofaz",
+   "MekanizmaMayoz",
+   "MekanizmaMayoz I",
+   "MekanizmaMayoz II",
+   "MekanizmaSitokinez",
+   "MekanizmaHücre içi taşıma",
+   "MekanizmaPasif taşıma",
+   "MekanizmaBasit difüzyon",
+   "MekanizmaKolaylaştırılmış difüzyon",
+   "MekanizmaOsmoz",
+   "MekanizmaAktif taşıma",
+   "MekanizmaEndositoz",
+   "MekanizmaEkzositoz",
+   "MekanizmaHücre sinyalleşmesi",
+   "MekanizmaReseptörler",
+   "Mekanizmaİkincil haberciler",
+   "MekanizmaHormonal sinyalleşme",
+   "MekanizmaHücre ölümü",
+   "MekanizmaProgramlı hücre ölümü",
+   "MekanizmaOtofaji",
+   "MekanizmaMoleküler mekanizmalar",
+   "MekanizmaDNA replikasyonu",
+   "MekanizmaProtein sentezi",
+   "MekanizmaTranskripsiyon",
+   "MekanizmaTranslasyon",
+   "MekanizmaProtein katlanması",
+   "MekanizmaProtein hedeflenmesi",
+   "MekanizmaEnzimatik reaksiyonlar",
+   "MekanizmaEnzim-substrat etkileşimi",
+   "MekanizmaEnzim inhibisyonu",
+   "MekanizmaAllosterik düzenleme",
+   "MekanizmaKofaktör ve koenzimler",
+   "MekanizmaEnzim kinetiği",
+   "MekanizmaGenetik mekanizmalar",
+   "MekanizmaDNA onarımı",
+   "MekanizmaMutasyon",
+   "MekanizmaRekombinasyon",
+   "MekanizmaGen ifadesinin düzenlenmesi",
+   "MekanizmaEpigenetik düzenleme",
+   "MekanizmaRNA interferansı",
+   "MekanizmaHücresel solunum",
+   "MekanizmaGlikoliz",
+   "MekanizmaKrebs döngüsü",
+   "MekanizmaElektron taşıma zinciri",
+   "MekanizmaFotosentez",
+   "MekanizmaIşığa bağımlı tepkimeler",
+   "MekanizmaCalvin döngüsü",
+   "MekanizmaC4 ve CAM bitkileri",
+   "MekanizmaGelişimsel mekanizmalar",
+   "MekanizmaHücre farklılaşması",
+   "MekanizmaMorfogenez",
+   "EvrimEndosimbiyoz",
+   "FilogeniÖkaryotlar üst âlemi",
+   "FilogeniBitkiler âlemi",
+   "EkolojiÜreticiler"
+  ],
+  "metin": "## Giriş ve Ökaryotik Hücre Bağlamı\nBitkiler, zarla çevrili organellere sahip çok hücreli organizmalar olan **ökaryot**lar kategorisinde yer alır. Prokaryotik hücrelerden farklı olarak ökaryotik hücreler, genetik materyallerini çevreleyen zar bound bir **çekirdek** içerir. Yeşil bitkiler, güneş ışığı, su ve karbondioksiti glikoz, oksijen ve suya dönüştürmek için **fotosentez** gerçekleştirir; bu da onları kendi besinlerini üreten ototroflar yapar. [1]\n\n\nHücreler genel olarak prokaryot ve ökaryot olmak üzere iki geniş kategoriye ayrılırken, bitki hücreleri diğer ökaryotik hücrelerden bazı ayırt edici yapısal özellikleriyle ayrılır. Tüm hücreler plazma zarı, sitoplazma, DNA ve protein sentezleyen ribozomlar gibi ortak bileşenleri paylaşır. Ancak bitki hücresi; sert bir **hücre duvarı**, merkezî koful, plasmodesmata ve plastitlerin varlığı ile hayvan hücrelerinden belirgin biçimde ayrılır. [2]\n\n\nBitki hücrelerinin ait olduğu ökaryotik yapı, hücresel işlevlerin organeller aracılığıyla farklı alanlarda kompartmanlara ayrılmasına olanak tanır. Prokaryotlar tek ve dairesel bir kromozoma sahip basit, çekirdeksiz ve zarsız organizmalarken, bitki hücreleri gelişmiş zar sistemlerine sahiptir. Hücre teorisi ve mikroskopi temelleri bağlamında, bu karmaşık organizasyon bitkilerin çok hücreli yaşam döngüsünü, doku formasyonunu ve ototrofik beslenmesini olanaklı kılan temel biyolojik çerçeveyi oluşturur. [3]\n\n## Hücre Duvarı Mimarisi ve Bileşenleri\nBitki hücrelerinin dış yüzeyini çevreleyen **hücre duvarı** plazma zarının dışında inşa edilen, bitkiye şekil veren ve doku organizasyonunu sağlayan karmaşık bir yapısal matristir. Bu yapı temel olarak **selüloz**, hemiselüloz, pektin ve bitki türüne göre değişen oranlarda lignin, suberin gibi polimerlerden oluşur; ayrıca yüzey tabakalarında cutin de yer alır. [4]\n\nHücre duvarı gelişmekte olan bitkilerde esnek bir yapı sergilerken, büyüme durduktan sonra kalınlaşarak daha sert ve özelleşmiş katmanlara ayrılır. Hücreler arası iletişimi ve bitki-mikrop etkileşimlerini yöneten bu yapı, hücreler arasında besin ve hormon değişimine olanak tanıyan **plasmodesmata** adı verilen küçük gözenekler barındırır. [5]\n\nHücre duvarının en dış tabakasını oluşturan ve komşu hücreler arasındaki ara yüzü meydana getiren yapı **orta lamel** (middle lamella) olarak adlandırılır. Pektin açısından zengin olan bu tabaka, yan yana bulunan bitki hücrelerini birbirine yapıştırarak bir arada tutar. [6]\n\nOrta lamelin hemen altında yer alan ve hücre büyümesi evresinde şekillenen ilk katman **birincil hücre duvarı** (primary cell wall) adını alır. Genellikle ince ve esnek yapıda olan bu tabaka, bitki dokularının büyümesine uyum sağlar ve seçici geçirgen özelliği sayesinde küçük moleküller ile proteinlerin geçişine izin verir. [7]\n\nHücre büyümesi büyük ölçüde tamamlandıktan sonra ise protoplast tarafından birincil duvarın iç kısmına **ikincil hücre duvarı** (secondary cell wall) salgılanır. Bu ikincil tabakalar birincil duvara kıyasla çok daha kalın, sert ve özelleşmiştir; özellikle suyun uzun mesafeli taşınmasını sağlayan ksilem damarları, trakeitler ve mekanik destek sunan liflerde karakteristik olarak bulunur. [8]\n\nİkincil duvarlar kendi içinde mikrofibril açısı, kalınlık ve bileşim bakımından farklılık gösteren S1, S2 ve S3 olmak üzere en fazla üç tabakaya ayrılabilir. Bunlar arasında mekanik dirence en büyük katkıyı **S2 tabakası** sunar ve bu tabakadaki mikrofibril yönelimi hücre duvarının sertliği ile esnekliğini doğrudan belirler. [9]\n\nHücre duvarının ana yük taşıyan iskeletini oluşturan **selüloz**, plazma zarında yer alan **selüloz sentaz kompleksleri** (CSC) tarafından sentezlenen doğrusal beta-1,4 bağlı glukan zincirlerinin kristalleşerek mikrofibrillere dönüşmesiyle meydana gelir. Doğrudan hücre dışına ekstrüde edilen bu mikrofibriller, duvara gerilme direnci kazandırarak duvar mimarisinin temel dayanıklılık eksenini oluşturur. [10]\n\nZar bileşeni olan glikoziltransferaz sınıfı enzimler, özellikle **CesA proteinleri** (cellulose synthase A), bu karmaşık yapının inşasında görev alır; birincil ve ikincil duvarlarda farklı CesA izoformları işlev görür. Bu enzim komplekslerinin yörüngeleri kortikal mikrotübüller tarafından yönlendirilir; böylece hücre iskeleti organizasyonu, yeni biriken mikrofibrillerin yönelimini doğrudan belirler. [11]\n\nSentezlenen bu selüloz iskeletinin etrafını saran matris polisakkaritlerinden biri olan **hemiselüloz**, hücre tipine ve bitki soyuna göre yapısal çeşitlilik gösterir. Örneğin dicot bitkilerinin birincil duvarlarında xyloglucan baskınken, angiosperm ikincil duvarlarında ve otların duvarlarında xylans, gymnosperm duvarlarında ise glucomannans gibi hemiselülozlar baskın olarak rol oynar. [12]\n\nHücre duvarının matrisinde yer alan bir diğer temel bileşen olan **pektin**, hidratlanmış, jelleşmiş bir ortam yaratarak duvarın gözenekliliğini, yapışkanlığını ve esnekliğini düzenler. Çoğu hemiselüloz ve pektin molekülü Golgi aygıtında sentezlendikten sonra vezikül trafiğiyle hücre yüzeyine taşınır ve selüloz iskeletiyle etkileşime girer. [13]\n\nHücre duvarına sertlik, hidrofobisite ve biyotik ile abiyotik bozulmalara karşı direnç kazandıran bir diğer temel polimer **lignin**dir. Lignin öncülleri hücre dışına salgılanarak bu iskelet üzerinde ekstraselüler olarak polimerleşir; özellikle vasküler dokularda gerçekleşen bu **lignifikasyon** süreci basınca karşı direnç sağlarken, pamuk lifleri gibi bazı özel dokularda lignin azdır veya hiç bulunmaz. [14]\n\nBuna ek olarak, bazı özelleşmiş hücre duvarı katmanlarında **suberin** polimerleri birikerek hücrenin geçirgenliğini kontrol eder. Örneğin köklerde endodermis bölgesinde biriken suberin lamelleri, su ve iyonların kontrolsüz geçişini engelleyen bir difüzyon bariyeri oluşturur. [15]\n\nBu polimerlerin oluşturduğu çok katmanlı ve karmaşık mimari sayesinde hücre duvarı, bitkiye yalnızca sabit bir biçim kazandırmakla kalmaz; aynı zamanda turgor basıncına karşı koyan mekanik direnç sağlayarak hücre bütünlüğünü korur. Aksine, bu polimerlerin sentezindeki herhangi bir aksaklık veya bileşen eksikliği duvar mimarisinin çökmesine, bitki büyümesinin aksamasına ve çevresel streslere karşı direncin zayıflamasına yol açar. [16]\n\n## Plazma Zarı ve Madde Taşınımı\nBitki hücresinin iç ve dış ortamı arasındaki ana sınır, hücrenin iç içeriğini çevreleyen ortamdan ayıran **plazma zarı**dır. Bu zar, hücrenin bütünlüğünü korumak ve madde alışverişini düzenlemek için iki katmanlı bir düzenle organize olmuştur. [17]\n\nPlazma zarı, temel yapı taşları olan **fosfolipid** moleküllerinin oluşturduğu bir çift katman olarak düzenlenmiştir. Her bir fosfolipid, iki adet yağ asidi zincirinden oluşan hidrofobik yani suyu iten bir kuyruk ile fosfat içeren hidrofilik yani suyu seven bir baştan meydana gelir. [18]\n\nBu zarın çift katmanlı olmasının nedeni, yapısındaki fosfolipidlerin **amfifilik** yani hem suyu seven hem de suyu iten özellikler taşımasıdır. Eğer plazma zarı tek bir katmandan oluşsaydı, fosfolipidlerin suyu iten kuyrukları hücrenin içiyle doğrudan temas ederdi; ancak sitoplazma büyük ölçüde sudan oluştuğu için bu etkileşim kararsız olurdu ve kuyruklar sudan kaçarken zarı bozardı. [19]\n\nSu ortamında fosfolipidler, suyu seven başlar dışarıya bakacak ve suyu iten kuyrukları sudan yalıtacak şekilde kendiliğinden küresel damlacıklar oluşturur. Çift katmanlı düzende ise suyu seven başlar sulu sitoplazmaya ve hücre dışı boşluğa maruz kalırken, suyu iten kuyruklar zarın orta kısmında birbirleriyle etkileşir. [20]\n\nBu kimyasal yapı, plazma zarının **seçirgen geçirgenlik** yani maddelerin geçişini seçici olarak kontrol etme yeteneğini kazandırır. Zarın yapısına gömülü olan **membran proteinleri**, bu seçici geçirgenlik sürecine yardımcı olur ve hücre içi ile dışı arasındaki alışverişi yönetir. [21]\n\nPlazma zarı, organik moleküllerin, iyonların, suyun ve oksijenin hücre içine ve dışına geçişini denetler. Aynı zamanda karbondioksit ve amonyak gibi hücresel atıklar da plazma zarından geçerek hücreyi terk eder. [22]\n\n## Çekirdek ve Genetik Materyal Organizasyonu\nTipik bir bitki hücresinde hücrenin en belirgin ve en büyük organeli olan **çekirdek**, kalıtsal materyali barındırır ve hem protein sentezini hem de ribozom üretimini doğrudan yönetir. Bu merkezi kontrol odası, kalıtım molekülü olan DNA'yı muhafaza ederek hücresel faaliyetlerin hatasız yürütülmesini sağlar; aksaması durumunda hücrenin hayatsal emirleri ve protein üretimi durur. [23]\n\nÇekirdeği dış ortamdan ayıran **çekirdek kılıfı**, hücrenin en dış kısmını oluşturan çift zar yapılı bir sistemdir ve bu yapının hem iç hem de dış zarları birer fosfolipid tabakasıdır. Bu çift katlı zar mimarisi, genetik materyali sitoplazmanın karmaşık kimyasal ortamından yalıtarak korur; aksi takdirde nükleik asitler kararsız koşullardan doğrudan zarar görür. [24]\n\nBu koruyucu kılıf, endoplazmik retikulumun bir uzantısı olarak çekirdeği sarar ve üzerinde bulunan çok sayıda kesinti sayesinde molekül trafiğine izin verir. Çekirdek zarının delikli yapısı, iyonların, moleküllerin ve RNA'nın geçişini denetleyen **gözenekler** ile donatılmıştır. [25]\n\nÇekirdek kılıfı üzerinde yer alan bu gözenekler, nükleoplazm ile sitoplazma arasındaki çift yönlü madde akışını seçici olarak kontrol eder. Bu geçiş kapıları tıkandığında veya işlevini yitirdiğinde, çekirdek içi ve dışı moleküler iletişim kesilir, bu da protein sentezi gibi temel süreçleri derhal aksatır. [26]\n\nÇekirdeğin içerisinde bulunan **nükleoplazm**, kromatin ile nükleolusun gömülü olduğu, yarı katı kıvama sahip özel bir sıvıdır. Bu sıvı ortam, nükleer içeriklerin asılı kalmasını ve moleküler reaksiyonların uygun viskozitede gerçekleşmesini sağlar; kıvamının bozulması içerideki hassas yapıların organizasyonunu zayıflatır. [27]\n\nKalıtsal materyali anlamak için öncelikle çekirdek içinde yer alan ve kalıtsal bilgiyi taşıyan **kromozomlar** incelenmelidir; prokaryotlarda tek ve dairesel olan bu yapılar, ökaryotlarda doğrusal yapıdadır. Her ökaryotik tür, çekirdeğinde türe özgü sabit sayıda doğrusal kromozom barındırır; örneğin insanlarda bu sayı 46 iken meyve sineklerinde 8'dir. [28]\n\nKromozomlar yalnızca hücre bölünmeye hazırlandığı evrelerde mikroskop altında görünür ve birbirinden ayırt edilebilir hale gelir. Hücrenin büyüme ve onarım evrelerinde ise proteinler kromozomlara bağlanarak onları çözülmüş, karmaşık iplik yumaklarına dönüştürür. [29]\n\nÇözülmüş bu protein-kromozom kompleksine **kromatin** adı verilir ve bu terim, genetik materyalin ister yoğunlaşmış ister çözülmüş olsun tüm hallerini tanımlar. Kromatin yapısı, DNA'nın genetik şifresinin okunmasını ve kopyalanmasını kolaylaştırır; bu yapı paketlenip açılamazsa gen ifadesi durur ve hücre yaşamsal proteinleri üretemez. [30]\n\nÇekirdek içinde koyu renkli boyanan bölge olan **nükleolus**, ribozomal RNA sentezinin gerçekleştiği temel alandır. Nükleolusun bu işlevi aksarsa, hücre için hayati olan ribozom alt birimleri üretilemez ve dolayısıyla protein sentezi tamamen durur. [31]\n\n## İç Zar Sistemi ve Protein Sentez Ağı\nÇekirdek kılıfının çeşitli tüp veya yapraksı uzantıları, hücre içinde madde taşınımı ve olgunlaşmasından sorumlu olan **endoplazmik retikulum (ER)** adlı ağı oluşturur. ER yapısı, taşıdığı yüke ve yüzey özelliklerine göre iki temel bölgeye ayrılır; bunlardan yüzeyinde ribozomlar bulunduran kısım **granüllü ER**, ribozom bulundurmayan kısım ise **granülsüz ER** olarak adlandırılır. Granüllü ER üzerinde yer alan ribozomların sentezlediği proteinler doğrudan bu yapının iç kısmına, yani **lümen** denilen boşluğa girer. Granüllü ER bu proteinleri depolar, birbirinden ayırır ve hücre içinde taşır; lümende üretilen bu proteinler daha sonra ya hücre zarına yerleşir ya da bir sonraki durağa gönderilir. [32]\n\n\nGranüllü ER bölgelerinde üretilen protein ve lipitler, granülsüz ER alanlarına yönlendirilir. Yüzeyinde ribozom taşımayan **granülsüz ER**, aynı zamanda lipit ve proteinlerin üretilip sindirildiği yerdir. Granülsüz ER, granüllü ER'dan tomurcuklanarak yeni sentezlenen bu molekülleri taşımak üzere **vezikül** adı verilen zar keseciklerini oluşturur. Bu veziküller, içerdikleri protein ve lipitleri hücre zarına ve bir sonraki hedef organellere ulaştırmak üzere yola çıkar. [33]\n\n\nVeziküllerin taşıdığı bu moleküllerin çoğu, yassılaşmış kesecik destelerinden oluşan **golgi aygıtı** ile kaynaşır. Bu aşamada golgi aygıtı, zarla çevrili veziküllerin protein ve karbonhidratlarla paketlendiği temel merkez olarak işlev görür. Bu yapının işlevi aksarsa, moleküller uygun şekilde paketlenemez ve hücre dışına salgılanma veya zara yerleşme süreçleri sekteye uğrar. [34]\n\n\nGolgi aygıtına ulaşan protein ve lipitler, burada çeşitli yapısal değişimlere ve olgunlaşma aşamalarına uğrar. Karbonhidrat ve protein paketlemesinin tamamlanmasının ardından, bu moleküller veziküllerin içine yüklenerek hücre dışına salgılanmak üzere yola çıkar. Bu organize taşınım ağı, hücrenin içindeki ham maddelerin işlenmesini, hedefine varmasını ve zar yapısının güncellenmesini kusursuz bir iş bölümüyle sağlar. [35]\n\n## Plastit Çeşitleri ve Fotosentez Mekaniği\nBitki hücrelerinde hayatsal faaliyetlerin sürdürülebilmesi ve inorganik maddelerden organik besin üretilebilmesi, **plastit** adı verilen ve hücre içinde özelleşmiş görevler üstlenen organeller grubu sayesinde gerçekleşir. Tüm plastitler, bitkinin meristematik bölgelerinde bulunan ve henüz farklılaşmamış yapılar olan **proplastit** formundan köken alır ve hücrenin gereksinimine göre farklı biçimlere dönüşür. Bu gelişimsel esneklik, bitkinin fotosentez yapma, pigment sentezleme ve madde depolama gibi işlevleri en verimli şekilde yerine getirmesini sağlar; bu durum aksarsa hücre özelleşemez ve metabolik çeşitlilik ortadan kalkar. [36]\n\n\nPlastitlerin en dikkat çekici ve yaygın üyesi olan **kloroplast**, su ve karbon dioksiti güneş enerjisi yardımıyla dönüştürerek bitkinin kendi besinini üretmesini sağlayan fotosentez sürecini gerçekleştirir. Genellikle 2 ila 10 mikrometre çapında ve 1 mikrometre kalınlığında yassı diskler şeklinde gözlenen bu organel, dış ve iç olmak üzere iki fosfolipit zar tabakasından oluşan bir zar sistemiyle çevrilidir. Bu iki zarın arasında **intermembran boşluk** (zarlar arası boşluk) yer alır ve tüm bu mimari, organelin iç ortamını sitoplazmadan izole ederek kendine özgü kimyasal tepkimelerin yürütülmesine olanak tanır. [37]\n\n\nKloroplastın iç zarı tarafından kuşatılan sıvı dolgulu ana bölgeye **stroma** adı verilir ve bu sıvı içerisinde küçük, dairesel yapıda çok sayıda DNA molekülü bulunur. Stroma sıvısı, fotosentezin karbonhidrat üretim evrelerinin gerçekleştiği kimyasal tepkimeler için gerekli ortamı sunar; bu yapı zarar görürse enzim faaliyetleri ve karbon sabitleme süreçleri durur. Stromanın içerisinde, **tilakoyit** adı verilen birbirine bağlı ve üst üste yığılmış akışkan dolu zar kesecikleri yer alır ve bu keseciklerin desteleri **grana** olarak adlandırılır. [38]\n\n\nHer bir tilakoyit keseciği yassı disk şeklindedir ve içinde **tilakoyit boşluk** (lumen) adı verilen boş bir alan barındırır, ayrıca fotosentez olayının fiziksel basamakları doğrudan bu tilakoyit zar üzerinde gerçekleşir. Tilakoyit zar içine gömülü olarak bulunan ve **anten kompleksi** adı verilen yapılar, pigmentleri bağlayan proteinler ile klorofil ve karotenoid gibi ışığı emen pigment moleküllerini içerir. Bu kompleksler ışık yakalama yüzey alanını artırarak farklı dalga boylarındaki fotonların soğurulmasını sağlar ve bu süreç aksarsa ışıktan bağımsız tepkimeler için gerekli olan enerji taşıyıcı moleküller üretilemez. [39]\n\n\nSoğurulan fotonların enerjisi pigmentler tarafından kapılır ve rezonans enerji transferi yoluyla kompleksin reaksiyon merkezine iletilir; bu aktarım sonucunda iki klorofil molekülü iyonize olarak uyarılmış bir elektron üretir ve bu elektron fotokimyasal reaksiyon merkezine geçer. Bu mekanizma neticesinde kloroplast, yakalanan ışık enerjisini serbest enerji biçiminde korumak üzere ATP üretir ve NADP molekülünü NADPH bileşiğine indirger. Üretilen bu enerji molekülleri ve geçici olarak depolanan karbonhidratlar stromadaki nişasta granüllerinde saklanır; bu süreçlerin tamamlanması bitkinin kendi besinini üreten bir ototrof olmasını sağlar. [40]\n\n\nProplastitlerin farklılaşmasıyla oluşan bir diğer grup olan **kromoplast**, bitkilerin meyve ve çiçek taç yaprakları gibi renkli organlarında bulunarak turuncu karoten, sarı ksantofiller ve çeşitli kırmızı pigmentlerin sentezlenmesinden ve depolanmasından sorumludur. Bu pigment birikimi, su altında çözünmeyen bu bileşiklerin sulu dokularda depolanmasına olanak tanır ve polen taşıyan hayvanları çekerek ya da renkli meyvelerin yenmesini sağlayarak tohum yayılımına hizmet eder. Kloroplastlarda ise bazı karotenoidler yardımcı pigment olarak işlev görerek klorofilin ışık enerjisini toplama verimliliğini artırır; sonbaharda yaprakların renk değiştirmesi, yeşil klorofil kaybının yaprakta halihazırda bulunan bu karotenoidleri görünür kılmasından kaynaklanır. [41]\n\n\nPlastitailerin renksiz üyeleri olan ve pigment barındırmayan **lökoplast** grubu içerisinde yer alan **amiloplast** ise nişasta depolamak üzere özelleşmiş bir plastit türüdür. Amiloplastlar ve diğer özelleşmiş plastitler, bitki hücresinin metabolik ihtiyaçlarına göre besin maddelerini güvenli formlarda muhafaza eder ve bu depolama işlevi aksarsa hücrenin uzun süreli enerji rezervleri tükenir. Tüm bu plastit çeşitleri ve kloroplastların karmaşık iç yapıları, evrimsel süreçte erken ökaryotik ataların hücreleri içinde yaşayan prokaryotik endosimbiont kökenlere dayanır ve organellerin kendine ait DNA'ya sahip olması bu teoriyi kanıtlar. [42]\n\n## Mitokondri ve Hücresel Solunum\n**Mitokondri**, oval biçimli ve çift zarla çevrili bir organel olup, hücrenin enerji gereksinimini karşılamak üzere **hücresel solunum** sürecini gerçekleştirir. Bu organel, yapısında proteinler barındıran fosfolipid çift tabakalı dış ve iç olmak üzere iki ayrı zar sistemine sahiptir; ayrıca kendine ait DNA ve ribozomlar içerir. Evrimsel süreçte endosimbiyotik bakterilerden (proteobakteriler) köken aldığı kabul edilen mitokondriler, hücre içinde glikozda depolanan kimyasal enerjiyi **ATP** formuna dönüştürür.\n\nMitokondrinin dış zarı organelin dış sınırını çizerken, iç zar solunum reaksiyonlarının yüzey alanını artırmak amacıyla **krista** adı verilen iç kıvrımlar oluşturur. Bu kıvrımlı iç zarın çevrelediği merkezi alana **matriks** adı verilir ve kristalar ile matriks hücresel solunumun farklı aşamalarında kritik roller üstlenir. Bu iç zar mimarisi, oksidatif fosforilasyon için gerekli elektrokimyasal gradyanın kurulabilmesi adına kapalı ve geçirgenliği kontrollü kompartmanlar oluşturur. [43]\n\nHücresel solunum, glikoz gibi besinlerin kimyasal enerjisini kullanarak adenozin trifosfat üretme sürecidir ve bu reaksiyonlar oksijen tüketip atık ürün olarak karbondioksit açığa çıkarır. Üretilen bu adenozin trifosfat, hücrenin kısa vadeli depolanmış enerji taşıyan ana molekülü olarak işlev görür. Mitokondriler bu metabolik faaliyetleri nedeniyle hücrelerin enerji fabrikaları veya güç merkezleri olarak adlandırılır. [44]\n\nOksidatif fosforilasyon süreci, iç zarın katlanmasıyla oluşan kristalar üzerinde gerçekleşir ve burada elektron taşıma zinciri bileşenleri ile ATP sentaz enzimleri görev yapar. Matriks ise Krebs döngüsünün enzimlerini ve mitokondriyal DNA'yı barındırarak glikoz yıkım ürünlerinin ara adımlarını işler. Bu iki bölgenin yapısal işlev ayrımı aksarsa, hücre yeterli adenozin trifosfat sentezleyemez ve hayatsal faaliyetleri durma noktasına gelir. [45]\n\n## Merkezî Koful ve Turgor Basıncı\nBitki hücrelerinin stoplazmik hacminin büyük bir kısmını kaplayan, sudan ve çözünmüş organik ile inorganik moleküllerden oluşan yapıya **merkezî koful** adı verilir. Bu kompartman, birden fazla zar keseciğinin birleşmesiyle meydana gelmiş olup temel şeklini hücrenin ihtiyaçlarına göre belirler. İçinde suyun yanı sıra fosfor ve azot gibi yararlı maddeler depolanır; aynı zamanda zararlı olabilecek bileşikler ve atık ürünler dış ortamdan izole edilir. [46]\n\n\nMerkezî kofulu sitoplazmadan ayıran ve içeriğini çevreleyen özelleşmiş zara **tonoplast** adı verilir. Tonoplast zarı üzerinde yer alan proteinler, potasyum iyonlarını kofulun içine ve dışına aktif olarak pompalayarak iyon hareketlerini düzenler. Bu zar yapısı ayrıca sitozol ile bitki öz suyu arasındaki molekül geçişlerini denetler ve böylece koful içi pH değerinin asidik kalmasını sağlar. [47]\n\n\nKoful içerisinde potasyum gibi çözünen maddelerin birikmesi, seçici geçirgen tonoplast zarından dolayı **osmotik denge** yasalarını tetikler. Bu süreçte su, ozmoz kuralları gereği kofulun içine doğru akar ve koful şişerek hücre zarını dışarıdaki rijit yapıya doğru iter. Oluşan bu hidrostatik basınca **turgor basıncı** adı verilir, ve bu mekanizma bitki hücrelerinin genişlemesini ve dik durmasını sağlar. [48]\n\n\nKofulun oluşturduğu turgor basıncı aksayıp yeterli su kaybı yaşandığında, hücre duvarını destekleyen iç kuvvet azalır ve bitki solmaya başlar. Eğer bu su kaybı aşırı boyuta ulaşırsa koful küçülür ve hücre zarı duvardan ayrılarak plazmoliz gerçekleşir. Ayrıca turgor basıncı, hücrenin büyük miktarda yeni sitoplazma sentezleme enerjisi harcamasına gerek kalmadan büyümesini ve kloroplastların ışığa yakın tutulmasını destekler. [49]\n\n\nMerkezî koful sadece basınç düzenlemekle kalmaz, aynı zamanda hücre içi metabolit depolama ve atık yönetimi süreçlerini de yürütür. Kofulun içindeki enzimler, hücrede biriken katlanmamış proteinlerin ve istilacı bakterilerin yıkımını sağlayarak makromoleküllerin geri dönüşümünü gerçekleştirir. Bu sindirim ve depolama faaliyetleri aksarsa, hücre içi atıklar birikir ve hücresel sindirim dengesi bozulur. [50]\n\n## Hücre İskeleti ve Sitoplazmik Dinamik\nÖkaryotik hücrelerin iç hacmi, plazma zarından nükleer zara kadar uzanan sitoplazma içinde askıda duran organeller ve kimyasallarla doludur. Hücrenin iç yapısını, şeklini ve içindeki maddelerin taşınmasını **hücre iskeleti** belirler; bu ağ mikrotübüller, mikrofilamentler ve ara iplikçiklerden oluşur. Hücre iskeleti aksarsa hücre şeklini koruyamaz ve iç madde taşınması sekteye uğrar. [51]\n\nHücre iskeletinin ana bileşenlerinden biri olan **mikrotübüller**, hücre bölünmesi sırasında iğ ipliği oluşumunda rol oynayabilir ve bitkilerde hücre duvarı bileşenlerinin konumlandırılmasını yönlendirir. Mikrotübüllerin dinamik yapısı, motor proteinleri olan dinein ve kinesin gibi moleküllerin yardımıyla hücre içi taşımayı destekler. Mikrotübüllerin işleyişi bozulursa, hücre içi madde nakli ve bölünme sırasında kromozom hareketleri aksar. [52]\n\nBir diğer temel bileşen olan **mikrofilamentler** (aktin ve ona bağlanan proteinler), hücre zarının alt yüzeyinde tabaka ve desteler hâlinde bir ağ oluşturur. Bu aktin temelli mikrofilament ağları, hücrenin iç dinamizmini korumasını sağlar ve sitoplazmik hareketleri destekler. Mikrofilament yapısının bozulması durumunda hücrenin zar altı iskelet desteği zayıflar ve hücre içi akışkanlık dengesi bozulur. [53]\n\nHücre iskeletini tamamlayan **ara iplikçikler**, mikrotübüller ve mikrofilamentlerle birlikte hücrenin mekanik direncini ve kararlı şeklini korumasına katkı sunar. Bu iplikçikler sayesinde hücre, dışarıdan gelen fiziksel baskılara karşı direncini artırır ve organellerin sitoplazma içinde belirli konumlarda sabitlenmesini sağlar. Ara iplikçiklerin işlevini yitirmesi, hücrenin mekanik bütünlüğünün bozulmasına ve yapısal çöküntülere yol açar.\n\n## Özelleşmiş Hücre İletişimi ve Plasmodesmata\nBitki hücrelerinin komşu birimlerle kurduğu yapısal ve işlevsel ilişkiler, çok hücreli organizasyonun sürdürülebilmesi açısından kritik bir öneme sahiptir. Bu bağlamda **plasmodesmata**, hücre duvarlarını kateden mikroskobik kanallar olarak tanımlanır ve hücreler arasında madde taşınımı ile iletişimi doğrudan mümkün kılar. Bu yapılar sayesinde, komşu hücrelerin sitoplazmaları birbirine bağlanır ve çok hücreli yapıda biyokimyasal bir süreklilik sağlanır. Plasmodesmata, oluşum zamanlarına bağlı olarak iki temel formda incelenir: hücre bölünmesi sırasında oluşan **birincil plasmodesmata** ve olgun hücreler arasında sonradan gelişen ikincil plasmodesmata. Birincil plasmodesmata, yeni bölünen iki bitki hücresi arasında yeni hücre duvarı örülürken orta lamel boyunca endoplazmik retikulumun bir kısmının sıkışmasıyla meydana gelir. Bu süreç sonucunda, söz konusu bölgede hücre duvarı daha fazla kalınlaşmaz ve duvarlarda pit adı verilen çöküntüler veya ince alanlar oluşur; bu pitler genellikle komşu hücreler arasında karşılıklı çiftler oluşturur. Aksaması durumunda hücreler arası eşgüdüm kaybolur ve doku bütünlüğü bozulur. [54]\n\nYapısal olarak plasmodesmata, üç temel katmandan oluşan karmaşık bir mimariye sahiptir. Bu katmanlardan ilki, hücre zarının bir uzantısı olan ve yapısal olarak hücresel fosfolipid çift katmanlarına benzeyen **plazma zarı** bileşenidir. İkincisi, plazma zarı ile çevrili, sitozolün bir uzantısı olan ve sıvı dolu bir alan sunan **sitoplazmik kılıf** bölgesidir; şekerler, amino asitler ve iyonlar gibi daha küçük moleküller ek kimyasal enerjiye ihtiyaç duyulmadan difüzyon yoluyla bu geçit üzerinden taşınır. Üçüncü temel bileşen ise komşu hücreler arasında uzanan sıkışmış bir endoplazmik retikulum tüpü olan **desmotubule** yapısıdır. Her ne kadar bazı moleküller bu tüp içinden geçebilse de, bu durum plasmodesmatal taşınımın ana güzergâhını oluşturmaz. Bu mekanizmanın kusursuz işlemesi, hücreler arası moleküler alışverişin hızını ve seçiciliğini belirler; taşınım yollarındaki bir tıkanıklık metabolik aksamalara yol açar. [55]\n\nPlasmodesmata üzerinden taşınabilen moleküllerin boyutu, aktif olarak modifiye edilebilen ve oldukça değişken bir eşik olan **boyut dışlama sınırı** ile belirlenir. Bu kanallar yalnızca küçük besinleri ve iyonları değil, aynı zamanda proteinleri, kısa müdahale edici RNA'ları, haberci RNA'ları ve viral genomları da hücreden hücreye taşıma kapasitesine sahiptir. Aktif taşınım süreçleri için öne sürülen modeller arasında, desmotubule üzerinde yerleşen proteinlerle etkileşimler veya şaperonların proteinleri kısmen açarak dar geçitten geçmelerine imkân tanıması yer alır. Bu yolla iletilen sinyal molekülleri, bitkinin çevresel uyaranlara karşı ortak bir bağışıklık ve gelişim yanıtı vermesini tetikler. Sinyal iletiminin engellenmesi, dokuların dış etkenlere karşı savunmasız kalmasına neden olur. [56]\n\nBitkilerde iletim yollarının düzenlenmesinde ve savunma mekanizmalarında, hızlı bir şekilde biriken beta-1,3-glukan yapısındaki bir polisakkarit olan **callose** kritik bir rol oynar. Bu karbonhidrat polimeri; plasmodesmata kanallarında, kök ve gövde tüylerinde ve vasküler dokularda bolca bulunur; plasmodesmatal geçirgenliği kontrol ederek simplastik taşınımı düzenler ve doku hasarı sonrasında sızıntıları önler. Zararlı böcek saldırıları veya patojen enfeksiyonları gibi durumlarda, hassas bitki çeşitlerinde callose birikimi aşırı düzeylere ulaşabilir. Bu aşırı birikim, plasmodesmataları tıkayarak hücreler arası temel sinyal moleküllerinin hareketini engeller ve hayati bitki iletişim süreçlerini bloke eder. Bu durumun neticesinde bitkinin savunma tepkileri gecikir veya tamamen başarısız olur. [57]\n\nDayanıklı bitki çeşitlerinde ise callose birikimi, **beta-1,3-glukanaz** ve **peroksidaz** gibi enzimlerin sinerjistik faaliyetleriyle sıkı bir şekilde denetlenir. Beta-1,3-glukanaz aktivitesi callose birikimini düzenleyerek aşırı yığılmaları engeller ve plasmodesmata ile vasküler dokulardaki tıkanmaların önüne geçer; böylece hücreler arası iletişim ve fotoasimilat taşınımı kesintisiz devam eder. Aynı süreçte peroksidaz aktivitesi, lignin veya fenolik bileşiklerin hücre duvarının holoselüloz bileşenine çapraz bağlanmasını sağlayarak duvarı güçlendirir ve apoplast bölgesindeki reaktif oksijen türlerini temizler. Hassas cultivars adı verilen duyarlı hatlarda bu enzimlerin üretimi geciktiği için callose birikimi kontrol edilemez, kanallar tıkanır ve bitki ölüme sürüklenir. Bu mekanizmanın aksaması, bitkinin hem besin naklini hem de biotik streslere karşı direncini doğrudan tehlikeye atar. [58]\n\n## Peroksizomlar ve Diğer Mikrogövdecikler\nBitki hücrelerinde metabolik süreçlerin bölmesel olarak ayrılması, hücre içi düzenin korunması açısından kritik öneme sahiptir. Bu bağlamda, **peroksizom** adı verilen küçük, yuvarlak ve tek bir zarla çevrili organeller devreye girer. Bu organeller, hücrenin içindeki zararlı olabilecek kimyasal süreçleri diğer yaşamsal bileşenlerden izole ederek yürütür. Peroksizomlar, metabolik faaliyetler, patojen savunması ve stres yanıtı gibi çok çeşitli işlevlerde rol oynayan dinamik yapılardır. [59]\n\nPeroksizomların temel işlevlerinden biri, yağ asidi ve amino asit metabolizmasını gerçekleştirmektir. Bu süreçte yağ asitleri ve amino asitler oksidasyon tepkimeleriyle parçalanır. Bitki hücrelerinde bu oksidasyon tepkimeleri, özellikle depolanmış yağların şekere dönüştürülmesinden sorumlu olan **glioksizom** adı verilen özelleşmiş peroksizom alt tipleri aracılığıyla yürütülür. Yağ asitlerinin karbon iskeletleri bu yolla karbonhidratlara dönüştürülerek çimlenme ve büyüme evresindeki bitkiye enerji ve yapı taşları sağlar. [60]\n\nBu oksidatif yıkım tepkimeleri sırasında, hücre için son derece zararlı olan hidrojen peroksit ($\\text{H}_2\\text{O}_2$) molekülleri yan ürün olarak üretilir. Hidrojen peroksit güçlü bir oksitleyici ajan olduğundan serbest kalması durumunda hücre bileşenlerine zarar verecektir; ancak bu tepkimeler peroksizomların içinde sınırlandırıldığı için bu tehlike önlenir. Organel içinde bulunan enzimler, oluşan $\\text{H}_2\\text{O}_2$ molekülünü güvenli bir şekilde oksijen ve suya parçalar. Böylece organel, bir yandan gerekli metabolik yıkımı gerçekleştirirken diğer yandan hücreyi oksidatif toksisiteden koruyan bir **detoksifikasyon** mekanizması işletir. [61]\n\n## Hücre Bölünmesi ve Fragmoplast Oluşumu\nBitkilerde somatik büyüme ve doku oluşumu, mevcut hücrelerin **mitoz** ile çekirdek materyalini eşitlemesi ve ardından **sitokinez** süreciyle sitoplazmayı bölmesiyle gerçekleşir; bu döngü, her kromozomun birer kopyasının yavru hücrelere eksiksiz dağıtılmasını sağlar [P18]. Bitki hücrelerinin bu süreçteki en ayırt edici mekanik özelliği, hayvan hücrelerinden farklı olarak, hücre bölünmesi sırasında bir **sentriyol** veya **kamçı** kompleksine sahip olmamalarına rağmen, **fragmoplast** adı verilen karmaşık mikrotübül yapısını bir şablon olarak inşa etmeleridir [P1, P2, P22]. Çekirdek bölünmesi tamamlandıktan sonra sitokinez, hücrenin ortasında bir **hücre plakası** sentezlenmesi yoluyla yürütülür ve bu yapı nihayetinde iki yeni yavru hücreyi birbirinden ayıran yeni hücre duvarını oluşturur [P1, P2]. [62]\n\n\nMitoz ve çekirdek bölünmesinin ardından başlayan sitokinez sürecinde, bitki hücresinde ilk olarak **fragmoplast** inşası tetiklenir; bu yapı, iki yeni yavru çekirdeğin arasında mikrotübüllerin ve veziküllerin koordine bir şekilde bir araya gelmesiyle oluşan fıçı biçimli bir şablondur [P1]. Fragmoplast, bölünmekte olan hücrenin ekvatoral düzleminde, Golgi aygıtından köken alan ve polisakkarit ile yapı taşları taşıyan sekretuar veziküllerin birikmesini sağlar [P1]. Bu veziküller, mikrotübül rayları boyunca hareket ederek merkeze taşınır ve ekvatoral düzlemde birbirleriyle kaynaşarak zarsal tüp ağları oluşturur [P1]. Veziküllerin zarlarının birleşmesi, gelecekteki plazma zarını meydana getirirken, içerdikleri karbonhidrat içerikli matriks maddeleri de iki hücre arasında birikecek olan yeni ara tabakanın temelini atar [P1]. [63]\n\n\nVeziküllerin kaynaşmasıyla merkezde kurulan bu zarsal yapı, merkezden dışarıya (çeper yönünde) doğru büyüyen **hücre plakası** haline gelir; bu büyüme, yeni veziküllerin yapının kenarlarına eklenmesi ve fragmoplastın da merkezen çeperlere doğru yayılmasıyla adım adım gerçekleşir [P1, P2]. Hücre plakası, büyüyüp ana hücre duvarının yan yüzeyleriyle temas ettiğinde, iki yavru hücrenin sitoplazmasını tam olarak birbirinden ayıran kesintisiz bir bariyer oluşturur [P2]. Bu süreç işlerken, endoplazmik retikulumun bazı parçalarının yeni oluşan bu plakanın ortasında sıkışıp kalması, ileride hücreler arası iletişim ve madde alışverişini sağlayacak olan **plazmodesmata** kanallarının öncül birincil yapısını oluşturur [P6]. Eğer bu vezikül taşınması veya fragmoplastın merkezden dışa doğru organize büyümesi aksarsa, çekirdekler bölünmüş olmasına rağmen sitoplazma bölünemez; bu durum, çok çekirdekli anormal hücrelerin oluşmasına ve bitkinin doku mimarisinin bozulmasına yol açar [P1, P2]. [64]\n\n\nHücre plakasının zarları ve matrisi oluştuktan sonra, yapı içerisine selüloz, hemiselüloz ve pektin gibi birincil hücre duvarı bileşenleri biriktirilir ve plaka olgunlaşarak kalıcı bir ara lamel ile birincil hücre duvarlarına dönüştürülür [P11, P12]. Bu olgunlaşma evresinde, pektin moleküllerinin metilesterifikasyon durumları ve yerel duvar sertliği, hücrenin büyüme anizotropisini ve bölünme düzlemi yönelimini mekanik olarak koordine eder; nitekim bu süreçteki moleküler aksaklıklar meristem bütünlüğünün kaybına neden olur [P15]. Bölünme tamamlandığında, fragmoplast mikrotübülleri dağılır ve her iki yavru hücre kendi plazma zarlarını tamamen çevreleyerek bağımsız metabolik birimler haline gelir [P1, P2]. [65]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "Plants are eukaryotes, multicellular organisms that have membrane-bound organelles."
+   },
+   {
+    "n": 2,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "A plant cell is different from other eukaryotic cells in that it has a rigid cell wall, a central vacuole, plasmodesmata, and plastids."
+   },
+   {
+    "n": 3,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Organelles allow different functions to be compartmentalized in different areas of the cell."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Plant cell",
+    "u": "https://en.wikipedia.org/wiki/Plant_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Plant cells have cell walls composed of cellulose, hemicelluloses, and pectin and constructed outside the cell membrane."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Plant cell",
+    "u": "https://en.wikipedia.org/wiki/Plant_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The cell wall is flexible during growth and has small pores called plasmodesmata that allow the exchange of nutrients and hormones between cells."
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "The middle lamella, which is a layer rich in pectins."
+   },
+   {
+    "n": 7,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "The primary cell wall which is generally a thin, flexible layer that is formed when the cell is growing."
+   },
+   {
+    "n": 8,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Kullanıldı",
+    "alinti": "Secondary cell walls are deposited after cell expansion has largely ceased, forming structures that are thicker, stiffer, and more specialized than primary walls."
+   },
+   {
+    "n": 9,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Kullanıldı",
+    "alinti": "In many secondary walls, particularly in wood fibers and tracheary cells, the wall is classically divided into S1, S2, and S3 layers, which differ in thickness, composition, and cellulose microfibril angle."
+   },
+   {
+    "n": 10,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Kullanıldı",
+    "alinti": "Cellulose is synthesized at the plasma membrane by cellulose synthase complexes, where newly formed β-1,4-glucan chains crystallize into microfibrils as they are extruded into the wall."
+   },
+   {
+    "n": 11,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Kullanıldı",
+    "alinti": "It is synthesized at the plasma membrane by cellulose synthase (CesA) rosette complexes, whose trajectories are guided by cortical microtubules, thereby linking cytoskeletal organization to the orientation of newly depos…"
+   },
+   {
+    "n": 12,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Kullanıldı",
+    "alinti": "Their hemicellulose composition varies phylogenetically, with xylans predominating in angiosperms and glucomannans being more abundant in gymnosperms [1,8]."
+   },
+   {
+    "n": 13,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Kullanıldı",
+    "alinti": "In contrast, most matrix polysaccharides, including hemicelluloses and pectins, are synthesized in the Golgi apparatus and delivered to the cell surface through vesicle trafficking."
+   },
+   {
+    "n": 14,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Kullanıldı",
+    "alinti": "Together with cellulose microfibrils, these polymers help define wall architecture, while lignification in vascular tissues provides compressive strength, hydrophobicity, and resistance to microbial degradation."
+   },
+   {
+    "n": 15,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Kullanıldı",
+    "alinti": "Likewise, suberin is deposited in the endodermis, periderm, and wound-associated tissues, where it restricts the uncontrolled movement of water, ions, and pathogens; in roots, suberin lamellae act together with the ligni…"
+   },
+   {
+    "n": 16,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Kullanıldı",
+    "alinti": "The plant cell wall is a structurally complex and compositionally diverse integral component of plant cells that shapes their morphology, mechanics, and function."
+   },
+   {
+    "n": 17,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Like prokaryotes, eukaryotic cells have a plasma membrane (), a phospholipid bilayer with embedded proteins that separates the internal contents of the cell from its surrounding environment."
+   },
+   {
+    "n": 18,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "A phospholipid is a lipid molecule with two fatty acid chains and a phosphate-containing group."
+   },
+   {
+    "n": 19,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The plasma membrane is a bilayer because the phospholipids that create it are amphiphilic (hydrophilic head, hydrophobic tail)."
+   },
+   {
+    "n": 20,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "By having a bilayer, the hydrophilic heads are exposed to the aqueous cytoplasm and extracellular space, while the hydrophobic tails interact with each other in the middle of the membrane."
+   },
+   {
+    "n": 21,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "Cell (Plasma) Membrane- it is composed of a phospholipid lipid bilayer (including polar hydrophilic heads facing outside and hydrophobic tails facing each other inside) that makes it semipermeable and thus capable of sel…"
+   },
+   {
+    "n": 22,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The plasma membrane controls the passage of organic molecules, ions, water, and oxygen into and out of the cell."
+   },
+   {
+    "n": 23,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Typically, the nucleus is the most prominent organelle in a cell (). The nucleus (plural = nuclei) houses the cell’s DNA and directs the synthesis of ribosomes and proteins."
+   },
+   {
+    "n": 24,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The nuclear envelope is a double-membrane structure that constitutes the nucleus' outermost portion (). Both the nuclear envelope's inner and outer membranes are phospholipid bilayers."
+   },
+   {
+    "n": 25,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "Nuclear Membrane (envelope)- the an extension of the endoplasmic reticulum that wraps around the nucleus. Its many gaps allow traffic in/out of the nucleus."
+   },
+   {
+    "n": 26,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The nuclear envelope is punctuated with pores that control the passage of ions, molecules, and RNA between the nucleoplasm and cytoplasm."
+   },
+   {
+    "n": 27,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The nucleoplasm is the semi-solid fluid inside the nucleus, where we find the chromatin and the nucleolus."
+   },
+   {
+    "n": 28,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "To understand chromatin, it is helpful to first explore chromosomes, structures within the nucleus that are made up of DNA, the hereditary material."
+   },
+   {
+    "n": 29,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "When the cell is in the growth and maintenance phases of its life cycle, proteins attach to chromosomes, and they resemble an unwound, jumbled bunch of threads."
+   },
+   {
+    "n": 30,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "We call these unwound protein-chromosome complexes chromatin (). Chromatin describes the material that makes up the chromosomes both when condensed and decondensed."
+   },
+   {
+    "n": 31,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Some chromosomes have sections of DNA that encode ribosomal RNA. A darkly staining area within the nucleus called the nucleolus (plural = nucleoli) aggregates the ribosomal RNA with associated proteins to assemble the ri…"
+   },
+   {
+    "n": 32,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "covered with ribosomes, it stores, separates, and transports materials through the cell."
+   },
+   {
+    "n": 33,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "Smooth ER buds off from rough ER to move newly-synthesized proteins and lipids."
+   },
+   {
+    "n": 34,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "Golgi Apparatus (body/complex)- it is the site where membrane-bound vesicles are packed with proteins and carbohydrates."
+   },
+   {
+    "n": 35,
+    "ad": "Vikipedi (Türkçe): Bitki hücresi",
+    "u": "https://tr.wikipedia.org/wiki/%C3%96karyot",
+    "tur": "Kullanıldı",
+    "alinti": "Çoğu ökaryotta bu protein taşıyan veziküller golgi aygıtı veya diktiyozom denen yassılaşmış vezikül desteleriyle kaynaşırlar ve proteinler orada çeşitli yapısal değişimlere uğrarlar."
+   },
+   {
+    "n": 36,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "In plants, plastids may differentiate into several forms depending on what function they need to play in the cell."
+   },
+   {
+    "n": 37,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "They are observed as flat discs usually 2 to 10 micrometers in diameter and 1 micrometer thick."
+   },
+   {
+    "n": 38,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "We call the fluid enclosed by the inner membrane that surrounds the grana the stroma."
+   },
+   {
+    "n": 39,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "Embedded in the thylakoid membrane are antenna complexes that consist of the light-absorbing pigments, such as chlorophyll and carotenoids, as well as the proteins that bind the pigments."
+   },
+   {
+    "n": 40,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "They capture light energy to conserve free energy in the form of ATP and reduce NADP to NADPH."
+   },
+   {
+    "n": 41,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "The most probably main evolutionary role of chromoplasts is to act as an attractant for pollinating animals or for seed dispersal via the eating of colored fruits."
+   },
+   {
+    "n": 42,
+    "ad": "Wikipedia: Plant cell",
+    "u": "https://en.wikipedia.org/wiki/Plant_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Other types of plastids are the amyloplasts, specialized for starch storage, elaioplasts specialized for fat storage, and chromoplasts specialized for synthesis and storage of pigments."
+   },
+   {
+    "n": 43,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The inner layer has folds called cristae."
+   },
+   {
+    "n": 44,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Cellular respiration is the process of making ATP using the chemical energy in glucose and other nutrients."
+   },
+   {
+    "n": 45,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The cristae and the matrix have different roles in cellular respiration."
+   },
+   {
+    "n": 46,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Yorumlandı",
+    "alinti": "Most mature plant cells have a single large central vacuole that takes up approximately 30% of the cell's volume."
+   },
+   {
+    "n": 47,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "It is surrounded by a membrane called the tonoplast, which is the cytoplasmic membrane separating the vacuolar contents from the cell's cytoplasm."
+   },
+   {
+    "n": 48,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Yorumlandı",
+    "alinti": "Because of osmosis, water will flow into the vacuole placing pressure on the cell wall."
+   },
+   {
+    "n": 49,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "If there is a significant amount of water loss, there is a decline in turgor pressure and the cell will plasmolyse."
+   },
+   {
+    "n": 50,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Yorumlandı",
+    "alinti": "The functions of the vacuole in the plant cell include isolating materials that may be harmful to the cell, containing waste products, maintaining internal hydrostatic pressure within the cell, maintaining an acidic inte…"
+   },
+   {
+    "n": 51,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Yorumlandı",
+    "alinti": "It provides shape the shape of the cell and helps in transporting materials in and out of the cell."
+   },
+   {
+    "n": 52,
+    "ad": "Vikipedi (Türkçe): Bitki hücresi",
+    "u": "https://tr.wikipedia.org/wiki/%C3%96karyot",
+    "tur": "Yorumlandı",
+    "alinti": "Mikrotübüllerin motor proteinleri, örneğin dinein ve kinesin, bu ağa dinamik bir özellik sağlar."
+   },
+   {
+    "n": 53,
+    "ad": "Vikipedi (Türkçe): Bitki hücresi",
+    "u": "https://tr.wikipedia.org/wiki/%C3%96karyot",
+    "tur": "Kullanıldı",
+    "alinti": "Mikroiplik yapılar (aktin ve ona bağlanan α-aktinin, filamin, fimbrin) hücre zarının alt yüzeyinde tabaka ve desteler hâlinde bir ağ oluşturur."
+   },
+   {
+    "n": 54,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "Plasmodesmata are microscopic channels that traverse the cell walls of plant cells enabling the transport and communication between the cells."
+   },
+   {
+    "n": 55,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "Plasmodesmata are constructed of three main layers, the plasma membrane, the cytoplasmic sleeve, and the desmotubule."
+   },
+   {
+    "n": 56,
+    "ad": "Vikikitap (İngilizce): Plant cell",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+    "tur": "Kullanıldı",
+    "alinti": "The plasmodesmata have been shown to transport proteins, short interfering RNA, messenger RNA, and viral genomes from cell to cell."
+   },
+   {
+    "n": 57,
+    "ad": "Peroxidase and β-1,3-glucanase synergistic functions strengthen plant cell wall and protect wheat against Diuraphis noxia infestation.",
+    "u": "https://europepmc.org/article/PMC/PMC12227470",
+    "tur": "Kullanıldı",
+    "alinti": "Furthermore, callose plugs the plasmodesmata in susceptible cultivars and blocks the movement of essential signalling molecules from one cell to another (Ellinger and Voigt 2014)."
+   },
+   {
+    "n": 58,
+    "ad": "Peroxidase and β-1,3-glucanase synergistic functions strengthen plant cell wall and protect wheat against Diuraphis noxia infestation.",
+    "u": "https://europepmc.org/article/PMC/PMC12227470",
+    "tur": "Kullanıldı",
+    "alinti": "We attribute the lower levels of callose deposition in the resistant wheat or barley cultivars infested with RWA to the increased levels of β−1,3-glucanase activity, which gradually increase over the infestation period."
+   },
+   {
+    "n": 59,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Peroxisomes are small, round organelles enclosed by single membranes."
+   },
+   {
+    "n": 60,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Glyoxysomes, which are specialized peroxisomes in plants, are responsible for converting stored fats into sugars."
+   },
+   {
+    "n": 61,
+    "ad": "OpenStax Biology 2e: Eukaryotic Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "(Many of these oxidation reactions release hydrogen peroxide, H2O2, which would be damaging to cells; however, when these reactions are confined to peroxisomes, enzymes safely break down the H2O2 into oxygen and water.)"
+   },
+   {
+    "n": 62,
+    "ad": "Wikipedia: Plant cell",
+    "u": "https://en.wikipedia.org/wiki/Plant_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Their distinctive features include primary cell walls containing cellulose, hemicelluloses and pectin, the presence of plastids with the capability to perform photosynthesis and store starch, a large vacuole that regulat…"
+   },
+   {
+    "n": 63,
+    "ad": "Wikipedia: Plant cell",
+    "u": "https://en.wikipedia.org/wiki/Plant_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Cell division in land plants and a few groups of algae, notably the charophytes and the chlorophyte order Trentepohliales, takes place by construction of a phragmoplast as a template for building a cell plate late in cyt…"
+   },
+   {
+    "n": 64,
+    "ad": "Wikipedia: Plant cell",
+    "u": "https://en.wikipedia.org/wiki/Plant_cell",
+    "tur": "Kullanıldı",
+    "alinti": "...and a unique method of cell division involving the formation of a cell plate or phragmoplast that separates the new daughter cells."
+   },
+   {
+    "n": 65,
+    "ad": "The Plant Cell Wall: From Structural Diversity and Biosynthesis to Integrity Signaling and Physiological Functions.",
+    "u": "https://europepmc.org/article/PMC/PMC13610622",
+    "tur": "Yorumlandı",
+    "alinti": "Primary cell walls are formed outside the plasma membrane during cytokinesis and are continuously remodeled throughout cell expansion [1,6]."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Organelles/Plant_Cell",
+   "https://openstax.org/details/books/biology-2e",
+   "https://en.wikipedia.org/wiki/Plant_cell",
+   "https://europepmc.org/article/PMC/PMC13610622",
+   "https://tr.wikipedia.org/wiki/%C3%96karyot",
+   "https://europepmc.org/article/PMC/PMC12227470"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
