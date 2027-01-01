@@ -19343,5 +19343,408 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "n14": {
+  "baslik": "Endokrin bezler",
+  "baglanti": [
+   "n15",
+   "orhPankreas",
+   "orhHipofiz",
+   "orhTiroit bezi",
+   "orhBöbrek üstü bezi",
+   "orhHipotalamus",
+   "orhEpifiz bezi",
+   "orhParatiroit bezi",
+   "orhMeme bezi",
+   "siSindirim sistemiPankreas",
+   "siEndokrin sistemi",
+   "siEndokrin sistemiHipofiz",
+   "siEndokrin sistemiTiroit bezi",
+   "siEndokrin sistemiBöbrek üstü bezi",
+   "siEndokrin sistemiPankreas",
+   "siEndokrin sistemiHipotalamus",
+   "siEndokrin sistemiEpifiz bezi",
+   "siEndokrin sistemiParatiroit bezi",
+   "siÜreme sistemiMeme bezi",
+   "MekanizmaHücre sinyalleşmesi",
+   "MekanizmaReseptörler",
+   "Mekanizmaİkincil haberciler",
+   "MekanizmaHormonal sinyalleşme",
+   "MekanizmaHomeostazi",
+   "MekanizmaGeri bildirim döngüleri",
+   "MekanizmaKan şekeri düzenlenmesi"
+  ],
+  "metin": "## Endokrin Sisteme Giriş ve Temel İlkeler\nEndokrin sistem, belirli organlar içinde **hormon** salgılayan **kanalsız bezler**den oluşan bir kontrol sistemidir. Bu sistem, beyindeki hipotalamustan vücudun metabolizma, büyüme, gelişme ve üremesini kontrol eden tüm organlarına elektrokimyasal bir bağlantı sağlar. [1]\n\n\nBezler salgılarını salgı kanalları aracılığıyla bir organın iç boşluğuna veya dışına salgılayan dış salgı bezleri ile karıştırılmamalıdır; endokrin bezler ise kanalsızdır ve salgularını doğrudan hücreler arası sıvıya veya kana salıverir. Bu **endokrin bezler**in oluşturduğu koleksiyon endokrin sistemi meydana getirir ve ana bezler arasında hipofiz, tiroid, paratiroid, adrenal bezler, pankreas ve gonadlar yer alır. [2]\n\n\nHücreler tarafından üretilen kimyasal bir haberci olan hormon, diğer hücrelerin hücresel aktivitesinde spesifik bir değişikliğe neden olur. Endokrin bezler hormonlarını doğrudan çevreleyen hücre dışı boşluğa salgılar, hormonlar buradan yakındaki kılcal damarlara difüzyonla geçer ve kan yoluyla vücut içinde taşınır. [3]\n\n\nHormonlar uzak organlardaki hedef hücreler tarafından yorumlanır ve bu hücreler mesajlar üzerinde harekete geçer. Vücut sıcaklığını sabit tutmak, üremek, büyümek ve yaşam için gerekli temel fonksiyonları yerine getirmek büyük ölçüde vücutta salgılanan hormonlar sayesinde gerçekleşir; böylece hormonlar **homeostazi**nin (iç dengenin) korunmasını ve uyaranlara yanıt verilmesini sağlar. [4]\n\n\nHoemostazinin yönetimi ve sürdürülmesi genellikle **negatif geri bildirim** sistemiyle gerçekleşir; bu süreçte bir hormonun aktivitesindeki artış, o hormonun üretimini azaltır. Vücut iç koşullardaki sapmaları izler, normal koşullar sağlandığında ise düzeltici eylem yani hormon üretimi durdurulur. [5]\n\n## Hormonların Kimyasal Sınıflandırılması ve Etki Mekanizmaları\nHormonlar kimyasal yapılarına göre genel olarak iki gruba ayrılır: Steroidal temelli lipit yapılı hormonlar ve protein temelli steroid olmayan hormonlar. Endokrin sistemin işleyişinde hormonlar temel olarak **amino asit türevleri**, **polipeptit ve proteinler**, **steroidler** ve **eikosanoitler** olmak üzere dört kimyasal sınıfa ayrılır. [6]\n\nAmino asit türevleri modifiye edilmiş amino asitlerden oluşan hormonlardır. Polipeptit ve protein hormonları ise sırasıyla yaklaşık 100 amino asitten az veya çok amino asit zincirlerinden meydana gelir ve bazı protein hormonları aslında glikoz veya diğer karbonhidrat gruplarını içeren glikoproteinlerdir. Steroidler ise kolesterolden sentezlenen ve dört birbirine kenetlenmiş karbonhidrat halkasıyla karakterize edilen lipit yapılı hormonlardır. [7]\n\nKırmızı kan hücreleri dışındaki tüm hücreler, **eikosanoit** adı verilen bir sınıf hormon salgılar. Bu hormonlar öncelikle komşu hücreleri etkileyen yerel hormonlar veya parakrinlerdir ve prostaglandinler ile lökotrienler olmak üzere iki gruba ayrılır. Eikosanoit aktivitesi kan basıncını, kan pıhtılaşmasını, bağışıklık ve iltihap yanıtlarını, üreme süreçlerini ve düz kasların kasılmasını etkileyebilir. [8]\n\nHücreler kanda dolaşan hormonları seçici olarak yorumlar ve belirli bir hormon için özgül reseptörleri bulunan hedef hücreler uygun bir eylemle yanıt verir. Hormonlar hedef hücreleri kimyasal yapılarına bağlı olarak iki yöntemden biriyle aktive eder. Suda çözünen hormonlar (polipeptit, protein ve çoğu amino asit hormonu) hücrenin plazma zarındaki bir **reseptör proteini**ne bağlanır. [9]\n\nZar üzerindeki reseptör protein, **ikinci haberci** olarak adlandırılan moleküllerin üretimini tetikler. Reseptör protein **G proteini** adı verilen zara bağlı başka bir protein aktive ettiğinde siklik AMP üretilir. G proteini, ATP'den **siklik AMP (cAMP)** üretimini katalize eden enzim olan **adenilat siklaz**ı aktive eder ve siklik AMP belirli hücresel değişiklikler üreten bir enzimi tetikler. [10]\n\nSuda çözünen hormonların tetiklediği bir diğer ikinci haberci mekanizmasında, zar fosfolipidlerinden **inozitol trifosfat (IP3)** üretilir. IP3, endoplazmik retikulumdan Ca2+ salınımını tetikler ve salınan kalsiyum iyonları hücresel değişiklikler oluşturan enzimleri aktive eder. Bu süreçler zinciri, hormonun kendisi hücre içine girmeden zar düzeyindeki sinyalin hücre içinde ikincil moleküllerle yayılmasını sağlar. [11]\n\nBuna karşın lipitte çözünen hormonlar (steroid hormonlar ve tiroid bezinin hormonları) hedef hücrelerin hücre zarlarından doğrudan difüzyonla geçer. Lipitte çözünen hormon daha sonra, belirli genleri açan bir **DNA segmenti**ni aktive eden bir reseptör proteinine bağlanır. Genlerin transkripsiyonu ve müteakip mRNA translasyonu sonucunda üretilen proteinler, spesifik fizyolojik hücre aktivitesini düzenleyen enzimler olarak işlev görür. [12]\n\n## Hipotalamusun Anatomik Konumu ve Bölgesel Organizasyonu\n**Hipotalamus**, omurgalıların beyninde, talamusun hemen altında yer alan ve üçüncü ventrikülün tabanını oluşturan küçük ancak son derece kritik bir **diensefalon** yapısıdır. Anatomi düzleminde omurgalıların ön beyin bölgesine ait olan bu yapı, üçüncü ventrikülü çevreleyen anatomik olarak ayrı **nükleus** kümelerinden oluşur ve sinir sistemi ile endokrin sistemi birbirine bağlar. Her bir nükleus, kendine özgü transkripsiyonel profillere, reseptör ekspresyon desenlerine ve projeksiyon hedeflerine sahip farklı nöronal popülasyonları barındırır. Bu uzaysal ve işlevsel ayrışma, hipotalamusun çevresel değişiklikleri algılamasını ve dolaşımdaki hormonlar, besinler ve neuropeptitler gibi çeşitli sinyalleri entegre etmesinin yapısal temelini sağlar.\n\nDİPNOT: P1 | KULLANILDI | The hypothalamus comprises anatomically discrete nuclei situated around the third ventricle.\n\nDİPNOT: P13 | KULLANILDI | The hypothalamus is located below the thalamus and is part of the limbic system. It forms the basal part of the diencephalon.\n\nDİPNOT: P1 | KULLANILDI | Each nucleus contains distinct neuronal populations characterized by specific transcriptional profiles, receptor expression patterns, and projection targets.\n\nDİPNOT: P1 | KULLANILDI | This spatial and functional segregation provides the structural basis through which the hypothalamus detects environmental changes and integrates diverse circulating signals, including hormones, nutrients, and neuropeptides (Fig. 1) [1].\n\nHipotalamusun gelişimsel kökenini ve bölgesel organizasyonunu açıklamak üzere iki temel model öne sürülmüştür. Bunlardan biri olan **prosomerik model**, hipotalamusu ön beyinin bir parçası olarak konumlandırır; bu modele göre yapı telensefalonun ventralinde ve diensefalonun anteriorundadır. Ön-arka eksen boyunca hipotalamus, hipotalamik prosomer 1'e ait olan ve pedunküler hipotalamus adıyla bilinen posterior kısım ile hipotalamik prosomer 2'ye ait olan ve terminal hipotalamus adıyla bilinen anterior kısım olmak üzere ikiye ayrılır. Ayrıca alar-bazal eksen boyunca hipotalamus, paraventriküler ve subparaventriküler alanlar ile retrotuberal, tuberal, retromamiller ve mamiller bölgeler gibi çeşitli alt alanlara bölünür.\n\nDİPNOT: P4 | KULLANILDI | According to the prosomeric model, the hypothalamus is part of the anterior forebrain, ventral to the telencephalon and anterior to the diencephalon.\n\nDİPNOT: P4 | KULLANILDI | Along the A-P axis, the hypothalamus is divided into two parts: posterior, the peduncular hypothalamus (PHy) belonging to hypothalamic prosomere 1 (Hp1) and anterior, the terminal hypothalamus (THy) belonging to hypothalamic prosomere 2 (Hp2, Figure 2A,B).\n\nDİPNOT: P4 | KULLANILDI | Along the alar/basal axis, the hypothalamus is divided into the alar peduncular and terminal paraventricular and subparaventricular areas, the basal retrotuberal and tuberal, and basal retromammillary and mammillary areas in the Hp1 and Hp2, respectively (Figure 2B).\n\nBuna karşın, gen ekspresyon kalıpları, hücre soyu haritalaması ve hücre karışma deneyleri **üçlü model** adı verilen alternatif bir organizasyonu desteklemektedir. Bu modele göre hipotalamus telensefalonun ve diensefalonun iki bileşeni olan pre-talamus ile zona limitans interkanalisin ventralinde yer alır. Üçlü modelde ön-arka ve dorsal-ventral eksenler prosomerik modele göre 90 derece döndürülmüştür; bu durum tuberal hipotalamusun ventral bir yapı olmasını sağlar ve ön beyin segmentlere ayrılmamış bir yapı olarak kabul edilir.\n\nDİPNOT: P6 | KULLANILDI | Altogether, gene expression, fate mapping, fate conversion and cell intermingling support the tripartite model.\n\nDİPNOT: P6 | KULLANILDI | According to it, (1) the hypothalamus lies ventral to the telencephalon and to two parts of the diencephalon, the prethalamus and the ZLI; (2) the D-V and A-P axes are rotated 90 degrees, relative to the prosomeric model (Figure 2B,C), so that the tuberal hypothalamus is a ventral structure; (3) the anterior forebrain is non-segmented, i.e., does not have an Hp1-Hp2 boundary; and (4) the retromammillary hypothalamus has a more posterior forebrain identity to the rest of the hypothalamus [6].\n\nParasagital düzlemde hipotalamus ön-arka konumu belirtecek şekilde preoptik, supraoptik, tuberal ve mamiller olmak üzere dört bölgeye ayrılır. Koronal düzlemde ise medial-lateral konumu göstermek üzere periventriküler, intermediate (ara) ve lateral olmak üzere üç bölgeye bölünür; spesifik nükleuslar bu bölgeler ve alanlar içerisinde yerleşir. Örneğin, paraventriküler nükleus ve supraoptik nükleus gibi yapılar bu anatomik organizasyonun parçası olarak işlev görür.\n\nDİPNOT: P29 | KULLANILDI | The hypothalamus is divided into four regions (preoptic, supraoptic, tuberal, mammillary) in a parasagittal plane, indicating location anterior-posterior; and three zones (periventricular, intermediate, lateral) in the coronal plane, indicating location medial-lateral.\n\nDİPNOT: P29 | KULLANILDI | Hypothalamus are located within these specific regions and zones.\n\nDİPNOT: P29 | KULLANILDI | In mammals, magnocellular neurosecretory cells in the paraventricular nucleus and the supraoptic nucleus of the hypothalamus produce neurohypophysial hormones, oxytocin and vasopressin.\n\n## Hipotalamik Nükleuslar ve Nöroendokrin Çıktılar\nHipotalamus içerisindeki nöronal yapılar, homojen bir kitle oluşturmak yerine belirli anatomik bölgelerde kümelenerek özelleşmiş **hipotalamik nükleuslar** oluşturur. Bu nükleuslar, iç ve dış çevreden gelen sinyalleri işleyerek otonom sinir sistemi ve hipofiz bezi aracılığıyla koordine edilmiş nöroendokrin çıktılar üretir. Bu yapıların en belirgin örneklerinden biri olan **paraventriküler nükleus** (PVN), içsel ve dışsal sinyalleri bütünleştirerek fizyolojik süreçleri ve hayatta kalma davranışlarını düzenleyen kritik bir merkezdir. PVN içerisinde, gövdeleri büyük olan **magnosellüler nörosekresyon hücreleri** bulunur; bu hücreler yüksek miktarlarda **oksitosin** (OXT) ve **arginin-vazopressin** (AVP) neuropeptitlerini üretirler. [13] [14] [15]\n\n\n\n\nYapısal olarak PVN ile benzer özellikler gösteren bir diğer temel yapı **supraoptik nükleus** (SON) olup, bu nükleus da magnosellüler nörosekresyon hücreleri barındırır. Her iki nükleusta üretilen oksitosin ve vazopressin hormonları, nörosekresyon hücrelerinin aksonları boyunca paketlenmiş veziküller içinde taşınarak arka hipofiz bezindeki akson terminallerinde depolanır. Akson terminallerinin bulunduğu bu bölgeye ulaşan uyarılar neticesinde üretilen aksiyon potansiyelleri, depolanan hormonların arka hipofizdeki kılcal damar ağına salgılanmasını tetikler. Bu sistemin aksaması durumunda, örneğin vazopressin salınımının veya böbreklerin bu hormona duyarlılığının azalması, aşırı idrar üretimi (poliüri), artmış kan sodyum içeriği (hipernatremi) ve aşırı susama (polidipsi) ile karakterize **diabetes insipidus** tablosuna yol açar. [16] [17] [18]\n\n\n\n\nBuna ek olarak paraventriküler nükleus bünyesinde, magnosellüler hücrelere kıyasla çok daha küçük olan ve **parvosellüler nörosekresyon hücreleri** adı verilen nöronlar da yer alır. Bu parvosellüler nöronlar, **kortikotropin salgılatıcı hormon** (CRH) ve diğer hormonları **hipofizer portal sistem** içine salgılarlar; salınan bu moleküller portal sistem boyunca difüzyona uğrayarak ön hipofize ulaşır ve buradaki endokrin süreçleri kontrol eder. PVN ayrıca tirotropin salgılatıcı hormon (TRH) üreten nöronları barındırır ve bu nöronlar, infundibular nükleus ile median eminens bölgesindeki glial hücreler tarafından T4'ten dönüştürülen T3 hormonunu algılayarak tiroid hormon üretimini düzenler. [19] [20]\n\n\n\nEnerji dengesi, üreme ve beslenme gibi homeostatik işlevlerde ise **arkuat nükleus** (ARC) ve **ventromedial hipotalamus** (VMH) merkezi bir rol üstlenir. Arkuat nükleus, median eminensin hemen komşuluğunda bulunur; bu bölge pencereli kılcal damarlara sahip **ventriküler çevre organlar** (circumventricular organs) sınıfına girdiği için etkin bir kan-beyin bariyerinden yoksundur. Bu özel vasküler yapı sayesinde çevresel dolaşımdaki hormonlar, besinler ve diğer metabolik sinyaller median eminensin geçirgen mikrodamarlarından ventromedial arkuat nükleusa geçerek enerji homeostazını kontrol eden sinir devrelerine ulaşabilir. Arkuat nükleus içerisinde, **kisspeptin**, nörokinin B ve dinorfin neuropeptitlerini birlikte ifade eden ve **KNDy nöronları** olarak bilinen popülasyon, çocukluk dönemindeki göreceli sessizliğin ardından gonadotropin salgılatıcı hormonun (GnRH) pulsatil salınımının yeniden başlatılmasını koordine eden GnRH darbe üretecini oluşturur. [21] [22] [23]\n\n\n\n\nBuna ek olarak arkuat nükleus ve ventromedial hipotalamus, beslenme ve enerji dengesini ayarlamak üzere steroidlere ve glikoza karşı güçlü tepki veren özelleşmiş **glikoza duyarlı nöronlar** barındırır. Arkuat nükleus içerisindeki kisspeptin nöronları; pro-opiomelanokortin (**POMC**) nöronlarını uyarırken, agouti ilişkili peptid (**AgRP**) / neuropeptid Y (**NPY**) nöronlarını gama-aminobütirik asit (**GABA**) yolları aracılığıyla dolaylı olarak inhibe eder. Tersine, AgRP nöronları ARC ve anteroventral periventriküler nükleustaki Kiss1 nöronlarına inhibe edici girdiler sağlayarak açlık veya yetersiz beslenme durumlarında üreme ekseninin baskılanmasına katkıda bulunur. [24] [25] [26]\n\n## Hipotalamus-Hipofiz Ekseni ve Kapı Sistemi\nHipofiz bezi, alt uç kısmında küçük bir yuvarlak durumundadır ve beyin sapının hemen üzerinde, diensefalonun alt bölgesini oluşturan **hipotalamus** yapısının tabanına ince bir sap olan **infundibulum** ile bağlıdır. Bu iki yapı, sinir sistemi ile hormonal kontrol ağını birbirine bağlayan temel komuta merkezini oluşturur. [27]\n\n\nHipofiz bezi, gelişimsel kökenleri ve işlevsel özellikleri farklı olan iki ana bölüme ayrılır: ağsı dokudan oluşan ve hipotalamusun uzantısı niteliğindeki **arka hipofiz** (**nörohipofiz**) ile oral ektodermden türeyen glandüler epitel yapısındaki **ön hipofiz** (**adenohipofiz**). Adenohipofiz kendi içinde pars distalis, pars tuberalis ve pars intermedia olmak üzere üç bölüme ayrılır ve vücuttaki diğer tüm hormonları kontrol eden hormonlar gönderir. [28]\n\n\nHipotalamus, ön hipofiz ile iletişimini **salgılatıcı hormonlar** (hipofizyotropik veya hipotalamik hormonlar olarak da bilinir) ve inhibe edici hormonlar aracılığıyla gerçekleştirir. Bu hormonlar, hipotalamusun özelleşmiş nöronları olan **nörosekreter hücreler** tarafından üretilir ve **hipofiz portal sistemi** (hipotalamo-hipofiz portal dolaşımı) adı verilen özel bir kapı damar ağı üzerinden ön hipofize ulaştırılır.\n\n\nPortal sistemin işleyiş mekanizması basamak basamak şu şekilde gerçekleşir: Periventriküler alanda yer alan parvoselüler nörosekreter hücreler tarafından uyarılan salgılatıcı hormonlar, hipotalamusun bir uzantısı olan **median eminens** bölgesine salınır. Bu maddeler ilk olarak üçüncü ventrikülün kapiler ağına ve median eminesteki bir primer pleksusa (birinci kılcal damar ağına) verilerek **hipofiz portal venleri** aracılığıyla taşınır ve ön hipofizi besleyen ikincil bir kapiler ağ olan sekonder pleksusa ulaşır. [29]\n\n\nSekonder pleksusa varan salgılatıcı hormonlar, buradan difüzyon yoluyla ön hipofiz hücrelerinin yüzeyinde bulunan özgül reseptörlerine bağlanır ve bu bağIanma sonucunda ön hipofiz hücreleri, hedef organları uyaran **tropik hormonlar** (tropinler) dahil olmak üzere kendi hormonlarını kana salgılamaya başlar ya da salgıyı durdurur. [30]\n\n\nÖn hipofiz bu karmaşık kimyasal sinyaller ağına yanıt olarak tiroid stimüle edici hormon (**TSH**), adrenokortikotropik hormon (**ACTH**), prolaktin, folikül stimüle edici hormon (**FSH**), luteinizm sağlayan hormon (**LH**), büyüme hormonu (**GH**) ve endorfinler gibi çok sayıda hormonu sentezleyip kana salgılar. Hipotalamustan salgılanarak bu üretimi tetikleyen başlıca faktörler arasında tirotropin salgılatıcı hormon (**TRH**), kortikotropin salgılatıcı hormon (**CRH**), prolaktin inhibe edici faktör olarak da bilinen **dopamin** (DA), gonadotropin salgılatıcı hormon (**GnRH**) ve büyüme hormonu salgılatıcı hormon (**GHRH**) yer alır. [31]\n\n## Enerji Metabolizması ve Homeostatik Kontrol Ağı\nSistemik homeostazın sürdürülebilmesi için periferik organlar, beslenme durumunu, enerji taleplerini ve metabolik stresi hipotalamusa kesintisiz ve gerçek zamanlı olarak iletir. Bu yukarıdan aşağıya veya aşağıdan yukarıya iletişim, dolaşımdaki faktörler ve afferent sinir yollarından oluşan karmaşık bir ağ aracılığıyla gerçekleştirilir; iskelet kası, karaciğer, yağ dokusu ve bağırsak gibi temel metabolik organlar, beslenme davranışı ile enerji harcamasını denetleyen **hipotalamik devre** yapılarını yeniden şekillendiren farklı sinyaller salgılar. [32]\n\n\nArkuat nükleus (**ARC**), ventromedial nükleus (**VMH**) ve paraventriküler nükleus (**PVH**), periferik metabolik düzenlemenin temel merkez nodları olarak görev yapar. ARC, leptin ve insülin gibi hormonlar ile glukoz, amino asitler ve yağ asitleri gibi besin öğelerinden gelen sinyalleri entegre ederek birincil bir metabolik sensör işlevi görür ve anoreksijenik ile oreksijenik nöron popülasyonlarını modüle eder. VMH, tokluk, glukoz algılama ve termojenez için kritik bir kavşak olup; yağ dokusu, karaciğer ve iskelet kası gibi periferik organlara giden otonom çıkışları düzenler; PVH ise ARC ve VMH'den gelen yükselen girdileri bütünleştirerek hipofiz hormonu salgılanmasını ve otonom tonusu koordine eden temel bir komuta merkezi olarak çalışır. [33]\n\n\n**Leptin**, beyaz yağ dokusu tarafından salgılanan ve merkezi sinir sistemine enerji yeterliliğini bildiren temel bir peptit hormonu olarak işlev görür. Dolaşımdaki leptin seviyeleri yağ kütlesiyle orantılı olarak artar ve hormon ARC içerisindeki leptin reseptörleri aracılığıyla anoreksijenik pro-opiomelanokortin / kokain ve amfetamin ile düzenlenen transkript (**POMC / CART**) nöronlarını uyarırken, oreksijenik nöropeptid Y / agouti ile ilişkili peptid (**NPY / AgRP**) nöronlarını inhibe eder. [34]\n\n\nAdiponektin, kandaki yüksek konsantrasyonlarda dolaşan ve obezite ile metabolik sendromda seviyeleri önemli ölçüde azalan bir yağ dokusu hormonu olup; periferik dokularda adenozin monofosfat aktive protein kinaz (**AMPK**) ve peroksizom proliferatörleri aktive edici reseptör alfa sinyalleşmesini aktive ederek glukoz metabolizmasını düzenler. Kemirgen modellerinde adiponektin reseptörleri, ARC'deki POMC ve NPY/AgRP nöronlarında ifade edilir; adiponektin bu nöronlar üzerinde doğrudan depolarizasyon veya inhibisyon yaratarak leptin sinyalleşmesine benzer anoreksijenik etkiler potansiyalize eder. [35]\n\n\nBununla birlikte, açlık koşullarında beyin omurilik sıvısındaki adiponektin, arkuat nöronlardaki adiponektin reseptörü 1 (**AdipoR1**) aracılığıyla AMPK'yi aktive edebilir ve bu durum gıda alımının artmasına ve enerji harcamasının azalmasına yol açar. Bu zıt sonuçlar, adiponektinin beslenme durumuna, hormonal ortama ve deneysel koşullara bağlı olarak farklı hipotalamik yolları devreye sokmasından kaynaklanır; enerji açısından yeterli durumlarda anoreksijenik yolları tetiklerken, açlık durumunda öncelikli olarak hipotalamik AMPK'yi aktive eder. [36]\n\n\nNikotinamid fosforiboziltransferaz olarak da bilinen ve esas olarak visseral beyaz yağ dokusundan salgılanan **visfatin**, nikotinamid adenin dinükleotit (**NAD⁺**) biyosentezinde hız sınırlayıcı bir enzim olarak görev yapar. Hipotalamus içinde visfatin, türe ve deneysel koşullara bağlı olarak hem oreksijenik hem de anoreksijenik etkiler sergileyerek beslenme ve hormonal ipuçlarını bütünleştirir ve iştahı kontrol eden hipotalamik devreleri iki yönlü olarak düzenler. [37]\n\n\nARC, klasik AgRP/NPY ve POMC nöronlarına ek olarak, leptine son derece duyarlı olan ve PVH'ye GABAerjik girdiler sağlayan sıçan insülin promotörü (**RIP**)-Cre nöronlarının farklı bir alt kümesini barındırır. Bu ARC GABAerjik RIP-Cre nöronlarının farmakogenetik olarak aktive edilmesi, kahverengi yağ dokusu (**BAT**) sıcaklığını ve genel enerji harcamasını artırırken, optogenetik haritalama bu hücrelerin PVH'den solitarius traktus nükleusuna (**NTS**) uzanan devrelere inhibe edici GABAerjik ton sağladığını gösterir. [38]\n\n\nBesin alımı ve leptin, insülin veya besin maddelerinin uygulanmasıyla yukarı regüle edilen hipotalamik anjiyopoietin benzeri 4 (**ANGPTL4**) ifadesi, hipotalamik AMPK sinyallemesinin baskılanması yoluyla enerji harcamasını artırırken açlığın tetiklediği aşırı yeme durumunu ve vücut ağırlığı kazancını zayıflatır. Bunun aksine, ANGPTL4 kaybı gıda alımını, beyaz yağ dokusu genişlemesini ve obeziteyi artırır; ancak bu metabolik etkilerin tam olarak hangi nükleuslar ve nöronal popülasyonlar aracılığıyla gerçekleştiği tam olarak açıklığa kavuşturulamamıştır. [39]\n\n\nDolaşımdaki hormonların ARC nöronlarına erişimi yalnızca pasif difüzyonla gerçekleşmez; üçüncü ventrikülün tabanını döşeyen özelleşmiş radial glia benzeri hücreler olan **tansisitler**, kan-beyin omurilik sıvısı arayüzünü aktif olarak düzenler. Tansisitler, dolaşımdaki leptini leptin reseptörü-epidermal büyüme faktörü reseptörü (**LepR-EGFR**) bağımlı mekanizmalarla içselleştirip ekstraselüler sinyal düzenlenmiş kinaz (**ERK**) sinyalleşmesi yoluyla beyin omurilik sıvısına doğru salıverebilirler. [40]\n\n\nAçlık, vasküler endotelyal büyüme faktörü A (**VEGFA**) bağımlı yerel vaskülatür yeniden modellenmesini tetikler ve bu durum dolaşımdaki metabolitlerin ARC nöronlarına erişimini değiştirerek hipotalamik metabolik algılamanın hem vasküler mimariye hem de aktif hücresel düzenlemeye bağlı olmasını sağlar. ARC içerisinde, glukoz, leptin ve insülin gibi dolaşımdaki metabolik sinyallere zıt yanıtlar veren anoreksijenik POMC nöronları ile oreksijenik AgRP/NPY nöronları yer almaktadır. [41]\n\n\nEgzersiz, miyokin ve ekzersin ilişkili iletişimi tercihli olarak geliştirirken, açlık ghrelin, fibroblast büyüme faktörü 21 (**FGF21**) ve besin kaynaklı afferent girdiler gibi açlık ve enerji tükenmesiyle ilgili sinyalleri artırarak homeostatik entegrasyonu duruma bağlı olarak şekillendirir. Periferik FGF21 sinyallemesi, karaciğer kaynaklı hormonal ipuçlarının hipotalamik devreleri nasıl devreye sokabileceğini ve periferik metabolizmayı nasıl değiştirebileceğini gösterir; ancak önerilen geri bildirim döngülerinin birçoğunda doğrudan nedensel kuplajın tam olarak kanıtlanması gerekmektedir. [42]\n\n## Üreme Ekseni ve Puberte Başlangıcının Nöroendokrin Kontrolü\nPubertenin başlangıcı, çocukluk dönemindeki göreceli sessizlik evresinin ardından **gonadotropin-releasing hormone** (**GnRH**) salgısının pulsatil karakterde yeniden başlamasına bağlıdır ve bu geçiş gelişmesel, hormonal, metabolik ve çevresel sinyalleri bütünleştiren bir hipotalamik ağ tarafından koordine edilir [P2]. Enerji dengesi ve beslenme durumu gibi sinyalleri bütünleştiren hipotalamus, **hipotalamik-hipofiz-gonadal** (**HPG**) ekseni başlatarak pubertenin koordinasyonunu sağlar; ancak çocukluk çağı obezitesindeki erken bulgular doğrudan merkezi HPG aktivasyonunu göstermez [P1]. Puberte ve üreme metabolik açıdan maliyetli süreçler olduğundan, HPG ekseninin aktivasyonu beslenme durumu ve enerji mevcudiyetini yansıtan sinyallere sıkı sıkıya bağlıdır [P16]. GnRH nöronları sınırlı sayıda metabolik hormon reseptörü eksprese eder; bu nedenle vücudun beslenme durumuna ilişkin bilginin büyük kısmı, GnRH ağıyla etkileşen diğer hipotalamik nöronlar tarafından bütünleştirilir [P16]. [43]\n\n\nBu entegrasyon sürecinde, arkus nükleus (**ARC**) içinde yer alan ve **kisspeptin**, **neurokinin B** ve **dynorphin** neuropeptitlerini birlikte eksprese eden **KNDy nöronları**, **GnRH puls jeneratörü**nün temel bileşeni olarak kabul edilir [P2]. KNDy nöronları tarafından sentezlenen bu üç neuropeptit, pulsatil GnRH salgısının üretiminde tamamlayıcı rol oynar [P3]. Kisspeptin, **KISS1R** (kisspeptin receptor) üzerine bağlanarak GnRH nöronlarına ana uyarıcı girdiyi sağlar ve hipofizer portal dolaşıma GnRH salınımını uyarır [P3]. Bu sistemin eşgüdümlü çalışmasında neurokinin B, komşu KNDy nöronları arasındaki iletişimi uyarıcı Gq kenetli **NK3R** (tachykinin receptor 3) aktivitesi aracılığıyla sağlayarak ağdaki nöronal aktiviteyi senkronize eder [P3]. Buna karşılık dynorphin, k-opioid reseptörleri aracılığıyla KNDy nöronal aktivitesini sonlandırır ve ritmik GnRH salınım örüntüsünün korunmasına katkıda bulunur [P3]. [44]\n\n\nKNDy ağının olgunlaşması ani bir nöroendokrin anahtar değil, kademeli bir gelişmesel süreçtir ve puberte öncesinde GnRH salgısının baskılanması birden fazla düzenleyici mekanizma içerir [P3]. İnsan genetik kanıtları, baskılanmış bir gen olan **MKRN3** (**Makorin ring-finger 3**) molekülünü pubertal başlangıcın önemli bir inhibitörü olarak tanımlar ve bu gendeki fonksiyon kaybı varyantları merkezi erken puberte ile ilişkilendirilir [P3]. Ayrıca deneysel çalışmalar, Polycomb grubu proteinlerini içeren epigenetik düzenleyicilerin hipotalamik ARC nöronlarındaki Kiss1 ekspresyonunu bastırdığını ve üremesel aktivasyonun puberte öncesi kısıtlanmasına katkıda bulunduğunu göstermektedir [P3]. Pubertal gelişmeyle birlikte, GnRH nöronal ağındaki uyarıcı girdinin artması ve puberte öncesi inhibitör etkilerin zayıflaması, pulsatil GnRH salgısının artmasına ve üreme fonksiyonunun olgunlaşmasına yol açar [P3]. [45]\n\n\nÜreme fonksiyonunu düzenleyen hipotalamik devreler içerisinde belirgin bir eşeysel dimorfizm de mevcuttur; ARC KNDy nöronları her iki cinsiyette de GnRH salgısının pulsatil düzenlemesine katılırken, **anteroventral periventricular nucleus** (**AVPV**) içinde yer alan diğer bir kisspeptin nöron popülasyonu kadınlarda çok daha belirgindir [P15]. Bu AVPV kisspeptin nöronları, ovulasyon öncesi **luteinizing hormone** (**LH**) dalgalanmasının (**LH surge**) üretilmesi için gereken östrojen pozitif geri bildirimine aracılık eder [P15]. Deneysel çalışmalar, AVPV kisspeptin nöronlarının GnRH nöronları üzerinde sinaps yaptığını ve östradial pozitif geri bildirim etkilerine yanıt olarak arttırılmış nöronal aktivite sergilediğini göstermektedir [P15]. [46]\n\n## Çevresel Girdiler, Stres ve Sirkadiyen Ritim\nDÜNYANIN dönme hareketi ve güneşin doğuşu ile batışı, organizmaların moleküler, hücresel ve davranışsal düzeyde 24 saatlik döngülere sahip olmasını zorunlu kılar; bu dahili zamanlama süreci **sirkadiyen ritim** olarak adlandırılır. İçsel saat mekanizması, organizmanın çevresel dalgalanmaları önceden sezinlemesini sağlar ve dış ipuçları ortadan kalksa bile kendi kendine devam etme özelliği gösterir [P15]. Bu zamanlama döngülerinin sağlıklı sürdürülebilmesi, hipotalamusun ön bölgesinde yer alan **suprachiasmatic nucleus** (**SCN**) yapısının merkezi eşgüdüm sağlamasına dayanır [P1, P15]. SCN, vücuttaki diğer doku ve organ saatlerini senkronize ederken, hipotalamusun farklı nükleusları da uyku-uyanıklık döngüsü ile günlük besin alımı gibi fizyolojik ritimleri düzenler [P15]. [47]\n\nGün uzunluğu ve **fotoperiyot** gibi ışık girdileri, SCN üzerinden sirkadiyen ve mevsimsel ritimlerin denetlenmesinde temel çevresel uyaranları oluşturur [P8]. Bu 24 saatlik döngünün kronik olarak kesintiye uğraması; gece vardiyalı çalışma, jet lag, beslenme stresi, gece ışık kirliliği ve zamanlaması yanlış yapılmış besin alımı gibi güçlü **zeitgeber** (zaman verici) etkenler aracılığıyla gerçekleşir [P16]. Bu tür kronik uyumsuzluk durumları, içsel biyolojik saatin dokular arasındaki uyumunu bozarak erken yaşlanma ile birlikte obezite, kardiyovasküler hastalıklar ve nörodejeneratif bozuklukların ortaya çıkma riskini ciddi biçimde artırır [P16]. SCN dışındaki bazı beyin bölgeleri de özerk salınım özellikleri sergileyebilir; örneğin *Period1* gen ekspresyonu incelendiğinde, omurilik soğanı, arcuate nükleus, hipofiz bezi ve paraventriküler nükleus gibi 14 farklı hipotalamik bölgenin SCN eşgüdümü olmadan da bir süre bağımsız ritim koruyabildiği gösterilmiştir [P17]. [48]\n\nHipotalamik sirkadiyen ağın entegrasyonunda merkezi bir kavşak olan **dorsomedial hypothalamus** (**DMH**), ventromedial hipotalamusun dorsalinde yer alır ve neuropeptid Y ile alfa-melanosit uyarıcı hormon uçları tarafından yoğun olarak uyarılır [P18]. DMH; ventrolateral preoptic nucleus, locus coeruleus ve lateral hipotalamustaki oreksin nöronlarına uzanan projeksiyonları vasıtasıyla uyku-uyanıklık döngülerini yönetirken, kan basıncı, beslenme ve termoregülasyonla ilgili merkezleri birbirine bağlar [P18]. DMH bölgesinin seçici lezyonları, lokomotor aktiviteyi, beslenme davranışını, uyanıklığı ve en belirgin şekilde serum kortikosteron düzeylerini düşürmektedir [P18]. Enerji durumu bu nükleusun aktivitesini doğrudan kontrol eder; çünkü yapı, ventrolateral parabrakial çekirdekten visseral afferent sinyaller alır ve leptin, ghrelin ile kolesistokinin gibi çevresel hormonlara yanıt verir [P18]. [49]\n\nOrganizmanın karşılaşabileceği metabolik ve çevresel zorluklara karşı uzun vadeli yanıtlar, **hypothalamic-pituitary-adrenal axis** (**HPA aksı**) ve böbrek üstü bezlerinin (adrenal bezler) ortak çalışmasıyla düzenlenir [P8, P22]. Böbrek üstü bezlerinin dış katmanı olan **adrenal cortex**, en az iki hormon ailesi üretir; bunlar mineralokortikoidler ile **glukokortikoidler** (kortizon, kortikosteron ve hidrokortizon yani kortizol) olarak sınıflandırılır [P22, P23]. Glukokortikoidler, ACTH denetiminde karbonhidrat, protein ve yağ metabolizmasını izleyerek amino Asitlerin glukoneogenez yoluyla karbonhidratlara dönüşümünü ve karaciğerde glikojen oluşumunu uyarır; ayrıca dokulardaki yedek glikojen sentezini teşvik ederek kan glikozunu artırır ve bağışıklık sisteminin iltihap yanıtını baskılar [P22, P23]. Bu sistemin kontrolünde, beyindeki yaygın dağılım gösteren **glucocorticoid receptor** (**GR**) molekülleri paraventriküler nükleus içinde CRF sentez ve salgılanmasının negatif geri bildirim denetimine aracılık eder [P21]. [50]\n\nMerkezi sinir sistemi ve otonom sinir sistemi, çevresel ve içsel girdileri birleştirerek vücut ısısını ve iç dengesini koruyan **termoregülasyon** mekanizmalarını işletir [P1, P2]. Karaciğer kaynaklı bir stres hormonu olan **fibroblast growth factor 21** (**FGF21**), açlık, ketojenik diyet, basit şeker yüklemesi ve endoplazmik retikulum stresi gibi çeşitli metabolik zorlanmalar sonucunda hepatositler tarafından sentezlenir [P11]. Dolaşıma katılan FGF21, kan-beyin bariyerini aşarak hipotalamus ve çevresindeki glutamaterjik nöronlar üzerinde bulunan beta-klotho ve fibroblast büyüme faktörü reseptörü 1c birleşimine bağlanır [P11]. Hipotalamus içinde kortikotropin salgılatıcı faktör ekspresyonunu ve sempatik sinir aktivitesini artıran FGF21, kahverengi yağ dokusu (BAT) termojenezi üzerinden enerji harcamasını yükseltir ve obez farelerde kilo kaybına katkı sağlar [P11]. Benzer şekilde, bağırsak hücreleri ve nucleus tractus solitarius nöronlarından salgılanan glukagon benzeri peptid-1 molekülü de DMH içindeki glutamaterjik nöronlarla sinaps yaparak BAT termojenezini uyarır ve enerji harcamasını destekler [P18]. [51]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "The endocrine system is a control system of ductless glands that secrete hormones within specific organs."
+   },
+   {
+    "n": 2,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "Endocrine Glands are those glands which have no duct and release their secretions directly into the intercellular fluid or into the blood."
+   },
+   {
+    "n": 3,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "A hormone is a chemical messenger produced by a cell that effects specific change in the cellular activity of other cells (target cells)."
+   },
+   {
+    "n": 4,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "The ability to maintain homeostasis and respond to stimuli is largely due to hormones secreted within the body."
+   },
+   {
+    "n": 5,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "Most hormone production is managed by a negative feedback system."
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "There are two types of hormones secreted in the endocrine system: Steroidal (or lipid based) and non-steroidal, (or protein based) hormones."
+   },
+   {
+    "n": 7,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "Hormones can be chemically classified into four groups: Amino acid-derived: Hormones that are modified amino acids. Polypeptide and proteins: Hormones that are chains of amino acids of less than or more than about 100 am…"
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "In addition, all cells, except red blood cells secrete a class of hormones called eicosanoids.  These hormones are paracrines, or local hormones, that primarily affect neighboring cells.  Two groups of eicosanoids, the p…"
+   },
+   {
+    "n": 9,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "Water-soluble hormones (polypeptide, protein, and most amino acid hormones) bind to a receptor protein on the plasma membrane of the cell."
+   },
+   {
+    "n": 10,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "Cyclic AMP (cAMP) is produced when the receptor protein activates another membrane-bound protein called a G protein.  The G protein activates adenylate cyclase, the enzyme that catalyzes the production of cAMP from ATP. …"
+   },
+   {
+    "n": 11,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "Inositol triphosphate (IP3) is produced from membrane phospholipids.  IP3, in turn, triggers the release of CA2+ from the endoplasmic reticulum, which then activates enzymes that generate cellular changes."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "Lipid-soluble hormones (steroid hormones and hormones of the thyroid gland) diffuse through the cell membranes of target cells.  The lipid-soluble hormone then binds to a receptor protein that, in turn, activates a DNA s…"
+   },
+   {
+    "n": 13,
+    "ad": "The paraventricular nucleus of the hypothalamus: a key node in the control of behavioural states.",
+    "u": "https://europepmc.org/article/PMC/PMC12013795",
+    "tur": "Yorumlandı",
+    "alinti": "The paraventricular nucleus (PVN) of the hypothalamus integrates interoceptive and exteroceptive signals to regulate physiological processes and behaviours that are essential for survival."
+   },
+   {
+    "n": 14,
+    "ad": "The paraventricular nucleus of the hypothalamus: a key node in the control of behavioural states.",
+    "u": "https://europepmc.org/article/PMC/PMC12013795",
+    "tur": "Yorumlandı",
+    "alinti": "Magnocellular neurons produce the neuropeptides oxytocin (OXT) and arginine‐vasopressin (AVP) in high quantities and other neuropeptides at lower levels (Berkhout et al., 2024)."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Hypothalamus",
+    "u": "https://en.wikipedia.org/wiki/Hypothalamus",
+    "tur": "Yorumlandı",
+    "alinti": "In mammals, magnocellular neurosecretory cells in the paraventricular nucleus and the supraoptic nucleus of the hypothalamus produce neurohypophysial hormones, oxytocin and vasopressin."
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Yorumlandı",
+    "alinti": "Communication between the hypothalamus and the posterior pituitary occurs through neurosecretory cells that span the short distance between the hypothalamus and the posterior pituitary."
+   },
+   {
+    "n": 17,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Yorumlandı",
+    "alinti": "Decreased ADH release or decreased renal sensitivity to ADH produces a condition known as diabetes insipidus. Diabetes insipidus is characterized by polyuria (excess urine production), hypernatremia (increased blood sodi…"
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Hypothalamus",
+    "u": "https://en.wikipedia.org/wiki/Hypothalamus",
+    "tur": "Yorumlandı",
+    "alinti": "These hormones are released into the blood in the posterior pituitary."
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Hypothalamus",
+    "u": "https://en.wikipedia.org/wiki/Hypothalamus",
+    "tur": "Yorumlandı",
+    "alinti": "Much smaller parvocellular neurosecretory cells, neurons of the paraventricular nucleus, release corticotropin-releasing hormone and other hormones into the hypophyseal portal system, where these hormones diffuse to the …"
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Hypothalamus",
+    "u": "https://en.wikipedia.org/wiki/Hypothalamus",
+    "tur": "Yorumlandı",
+    "alinti": "Subsequent to this, T3 is transported into the thyrotropin-releasing hormone (TRH)-producing neurons in the paraventricular nucleus. Thyroid hormone receptors have been found in these neurons, indicating that they are in…"
+   },
+   {
+    "n": 21,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Yorumlandı",
+    "alinti": "A major site for this integration is the arcuate nucleus, which is located adjacent to the median eminence. Unlike most brain regions, the median eminence is a circumventricular structure characterized by fenestrated cap…"
+   },
+   {
+    "n": 22,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Yorumlandı",
+    "alinti": "Within this network, neurons located in the arcuate nucleus (ARC) that co-express the neuropeptides kisspeptin, neurokinin B, and dynorphin, collectively known as KNDy neurons, are widely regarded as a key component of t…"
+   },
+   {
+    "n": 23,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Yorumlandı",
+    "alinti": "Permeable microvessels of the median eminence penetrate the ventromedial ARC, particularly in the vicinity of the stalk of the pituitary, providing an anatomical organization adapted to detect variations in the systemic …"
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Hypothalamus",
+    "u": "https://en.wikipedia.org/wiki/Hypothalamus",
+    "tur": "Yorumlandı",
+    "alinti": "It also contains specialized glucose-sensitive neurons (in the arcuate nucleus and ventromedial hypothalamus), which are important for appetite."
+   },
+   {
+    "n": 25,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Yorumlandı",
+    "alinti": "Kisspeptin stimulates POMC neurons and appears to inhibit AgRP/NPY neurons indirectly through GABAergic pathways [68,69], whereas AgRP neurons provide inhibitory input to Kiss1 neurons in the ARC and AVPV."
+   },
+   {
+    "n": 26,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Yorumlandı",
+    "alinti": "During fasting or undernutrition, increased AgRP/NPY activity and reduced Kiss1 neuronal activity contribute to suppression of the reproductive axis [33,69]."
+   },
+   {
+    "n": 27,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "The pituitary gland (hypophysis) is attached to the bottom of the hypothalamus by a slender stalk called the infundibulum."
+   },
+   {
+    "n": 28,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "The anterior lobe is derived from oral ectoderm and is composed of glandular epithelium."
+   },
+   {
+    "n": 29,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "The hormones are released into a capillary network or primary plexus, and transported through veins or hypophyseal portal veins, to a second capillary network or secondary plexus that supplies the anterior pituitary."
+   },
+   {
+    "n": 30,
+    "ad": "Wikipedia: Hypothalamus",
+    "u": "https://en.wikipedia.org/wiki/Hypothalamus",
+    "tur": "Kullanıldı",
+    "alinti": "Once they reach their destination in the anterior pituitary, these hormones bind to specific receptors located on the surface of pituitary cells."
+   },
+   {
+    "n": 31,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "The anterior pituitary secretes: thyroid-stimulating hormone (TSH) adrenocorticotropic hormone (ACH) prolactin follicle-stimulating hormone (FSH) luteinizing hormone (LH) growth hormone (GH) endorphins and other hormones"
+   },
+   {
+    "n": 32,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "To maintain systemic homeostasis, peripheral organs continuously transmit real-time information about nutritional status, energy demands, and metabolic stress to the hypothalamus."
+   },
+   {
+    "n": 33,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "The ARC, VMH, and PVH are well-established core nodes of peripheral metabolic regulation."
+   },
+   {
+    "n": 34,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "Leptin is a primary peptide hormone secreted by WAT and functions as a key afferent signal of energy sufficiency to the CNS."
+   },
+   {
+    "n": 35,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "Adiponectin is an adipose-derived hormone that circulates at relatively high concentrations in the blood."
+   },
+   {
+    "n": 36,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "Under fasting conditions, cerebrospinal fluid adiponectin activates AMPK in arcuate neurons through AdipoR1, leading to increased food intake and reduced energy expenditure."
+   },
+   {
+    "n": 37,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "Visfatin, also known as nicotinamide phosphoribosyltransferase (NAMPT), is another adipokine secreted mainly by visceral WAT."
+   },
+   {
+    "n": 38,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "In addition to the well-characterized AgRP/NPY and POMC neurons, the ARC contains a distinct subset of rat insulin promoter (RIP)-Cre neurons that are highly responsive to leptin and provide GABAergic inputs to the PVH."
+   },
+   {
+    "n": 39,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "Hypothalamic ANGPTL4 expression is upregulated by food intake and administration of leptin, insulin, or nutrients."
+   },
+   {
+    "n": 40,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Kullanıldı",
+    "alinti": "Access of circulating hormones to ARC neurons is not mediated solely by passive diffusion."
+   },
+   {
+    "n": 41,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Kullanıldı",
+    "alinti": "Fasting-induced vascular endothelial growth factor A (VEGFA)-dependent remodeling of the local vasculature alters access of circulating metabolites to ARC neurons, illustrating how hypothalamic metabolic sensing can depe…"
+   },
+   {
+    "n": 42,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "For example, exercise may preferentially enhance myokine- and exerkine-associated communication, whereas fasting may increase hunger- and energy depletion-related signals, such as ghrelin, FGF21, and nutrient-derived aff…"
+   },
+   {
+    "n": 43,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Kullanıldı",
+    "alinti": "The onset of puberty is dependent upon the re-initiation of pulsatile gonadotropin-releasing hormone secretion after the relative quiescence of childhood."
+   },
+   {
+    "n": 44,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Kullanıldı",
+    "alinti": "Experimental studies indicate that the three neuropeptides synthesized by KNDy neurons have complementary roles in the generation of pulsatile GnRH secretion."
+   },
+   {
+    "n": 45,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Kullanıldı",
+    "alinti": "The maturation of the KNDy network is a gradual developmental process, not an abrupt neuroendocrine switch."
+   },
+   {
+    "n": 46,
+    "ad": "Obesity, Oxidative Stress, and Inflammation in Precocious Puberty: Do All Roads Lead to the Hypothalamus?",
+    "u": "https://europepmc.org/article/PMC/PMC13607323",
+    "tur": "Kullanıldı",
+    "alinti": "Sexual dimorphism is also evident within the hypothalamic circuitry regulating reproductive function."
+   },
+   {
+    "n": 47,
+    "ad": "Circadian Rhythms of the Hypothalamus: From Function to Physiology.",
+    "u": "https://europepmc.org/article/PMC/PMC7931002",
+    "tur": "Kullanıldı",
+    "alinti": "Most organisms on earth exhibit highly conserved 24 h rhythms in physiology and behavior."
+   },
+   {
+    "n": 48,
+    "ad": "Circadian Rhythms of the Hypothalamus: From Function to Physiology.",
+    "u": "https://europepmc.org/article/PMC/PMC7931002",
+    "tur": "Kullanıldı",
+    "alinti": "Over time, disruption of our 24 h cycle can lead to deleterious physiological outcomes, such as premature aging, and an increased risk for several diseases and disorders including obesity, cardiovascular disease, Alzheim…"
+   },
+   {
+    "n": 49,
+    "ad": "Circadian Rhythms of the Hypothalamus: From Function to Physiology.",
+    "u": "https://europepmc.org/article/PMC/PMC7931002",
+    "tur": "Kullanıldı",
+    "alinti": "Sitting dorsal to the VMH and populated by NPY and α-MSH terminals, the DMH is another primary target of ARC, SCN and SPVZ innervation."
+   },
+   {
+    "n": 50,
+    "ad": "Vikikitap (İngilizce): Hypothalamus",
+    "u": "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+    "tur": "Kullanıldı",
+    "alinti": "The glucocorticoids include corticosterone, cortisone, and hydrocortisone or cortisol."
+   },
+   {
+    "n": 51,
+    "ad": "Hypothalamus-Peripheral Organ Crosstalk in Energy Metabolism: A Bidirectional Regulatory Network.",
+    "u": "https://europepmc.org/article/PMC/PMC13555225",
+    "tur": "Kullanıldı",
+    "alinti": "Fibroblast growth factor 21 (FGF21) is a stress-inducible endocrine hormone in the fibroblast growth factor family and is produced predominantly by hepatocytes."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikibooks.org/wiki/Human_Physiology/The_endocrine_system",
+   "https://europepmc.org/article/PMC/PMC12013795",
+   "https://en.wikipedia.org/wiki/Hypothalamus",
+   "https://europepmc.org/article/PMC/PMC13607323",
+   "https://europepmc.org/article/PMC/PMC13555225",
+   "https://europepmc.org/article/PMC/PMC7931002"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
