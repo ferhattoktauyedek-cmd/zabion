@@ -12251,5 +12251,341 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "Hücreler ve virüslerProkaryot hücreler": {
+  "baslik": "Prokaryot hücreler",
+  "baglanti": [
+   "g3",
+   "g2",
+   "Canlılar AtlasıÜç üst âlem",
+   "OrganellerRibozom",
+   "OrganellerHücre zarı",
+   "OrganellerHücre duvarı",
+   "OrganellerSitoplazma",
+   "OrganellerPlazmit",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerBakteriler",
+   "Hücreler ve virüslerE. coli",
+   "Hücreler ve virüslerSiyanobakteri",
+   "Hücreler ve virüslerArkeler",
+   "Hücreler ve virüslerHalobacterium",
+   "Evrimİlk hücreler",
+   "FilogeniBakteriler üst âlemi",
+   "FilogeniArkeler üst âlemi"
+  ],
+  "metin": "## Hücresel Organizasyon ve Temel Tanım\nProkaryotik hücre organizasyonu, hücresel evrimin temel düzeylerinden birini temsil eder ve adını, Yunancada \"çekirdekten önce\" anlamına gelen kökünden alır. Bu organizasyonun en belirgin fiziksel özelliği, hücre genetik materyalini çevreleyen bir **çekirdek zarı** (nüklear zar) veya herhangi bir iç zar sistemine sahip olmamasıdır. Eukaryotik hücrelerde görülen mitokondri, endoplazmik retikulum ve Golgi aygıtı gibi iç zarla çevrili organeller prokaryotlarda bulunmaz; bu durum, hücresel bileşenlerin doğrudan **sitoplazma** (organik moleküller ve tuzlardan oluşan karmaşık çözelti) içerisinde yer almasını tetikler. Evrimsel süreçte son evrensel ortak atadan (LUCA) türeyen bu hücreler, zarla çevrili bir çekirdekten yoksun yapılarıyla ökaryotlardan ayrılır. [1]\n\nTüm hücresel organizasyonlar incelendiğinde, zar yapısı ve kalıtsal materyal gibi bazı temel yapıların evrensel olduğu görülür. Prokaryotik hücreler; hücreyi çevresinden ayıran ve bir bariyer işlevi gören **plazma zarı** (hücre zarı), sitoplazma, hücrenin bilgi arşivini oluşturan çift sarmallı DNA genomu ve protein sentezinin gerçekleştiği **ribozom** olmak üzere dört ortak yapıya sahiptir. İç zar sistemlerinin yokluğu, bu bileşenlerin sitoplazma içinde serbestçe organize olmasına neden olur ve hücrenin iç mimarisini basitleştirir. Bu basit yapısal temel, prokaryotların evrimsel kökenlerinden bu yana korunmuş olan en temel organizasyon biçimidرینidir. [2]\n\nFiziksel boyutlar ve hacimsel oranlar, prokaryotik hücrelerin iç organizasyonunu doğrudan sınırlandırır ve şekillendirir. Prokaryotik hücreler genellikle ökaryotik hücrelerden hacim olarak binlerce kat daha küçüktür ve boyutları çoğunlukla 1 ile 10 mikrometre arasında değişir. Bu küçük hacim, hücrenin **yüzey alanı-hacim oranı**nı artırarak maddelerin hücre içine ve dışına difüzyonla taşınmasını hızlandırır. Küçük boyut ve iç zar sistemlerinin olmaması aksarsa, hücre içi madde taşınımı yavaşlar ve metabolik hız düşer; bu fiziksel zorunluluk, prokaryotların yüksek metabolik hıza ve kısa nesil süresine sahip olmasını tetikler. [3]\n\nMekânsal olarak prokaryotik organizasyon, genetik materyalin konumlanış biçimiyle de ökaryotlardan ayrılır. Hücrenin ana genetik materyali olan çift sarmallı dairesel DNA molekülü, zarla çevrili bir çekirdekte değil, sitoplazma içinde **nükleoid** adı verilen düzensiz bir bölgede bulunur. Nükleoidi çevreleyen bir nüklear zarın bulunmaması, DNA replikasyonu ve transkripsiyon süreçlerinin doğrudan sitoplazmik ortamda gerçekleşmesine neden olur. Eğer nükleoid bölgesi bir zarla çevrelenmiş olsaydı, prokaryotik hücrelerin hızlı bölünme yeteneği kısıtlanırdı; bu yapısal esneklik, hücrenin bölünme mekanizmalarını doğrudan destekler. [4]\n\n## Hücre Zarı Mimarisi ve Geçirgenlik\nProkaryotik hücrelerin dış çevresi ile iç ortamı arasındaki fiziksel sınırı belirleyen temel yapı, kalınlığı 6 ila 8 nanometre arasında değişen **hücre zarı**dır. Bu zar, hücreyi tamamen kuşatarak sitoplazmayı dış ortamdan ayırır ve hücre içi bileşenlerin dışarı yayılmasını engeller. Eğer hücre zarı bu bütünsel yapıyı koruyamazsa, hayati moleküller hücre dışına difüzyonla kaçar ve hücre içi homeostazi bozularak metabolik faaliyetler durur; bu durum zarı tüm prokaryotlar için vazgeçilmez kılar. [5]\n\n\nHücre zarının temel mimarisi, iki sıra halinde dizilen lipid moleküllerinden oluşan bir **fosfolipid çift katman** yapısına dayanır. Bu çift katmanlı yapı, iyonların, proteinlerin ve diğer moleküllerin gelişi güzel geçişini engelleyen **seçici geçirgenlik** özelliğini tetikler. Bu mekanizma sayesinde hücre, kendi yaşamsal süreçleri için gerekli iyon ve molekülleri içeride tutarken, zarın özelliklerine uygun bazı maddelerin geçişine izin verir. Seçici geçirgenlik işlevi aksarsa, hücre zararlı maddelerin içeri girmesini önleyemez veya yararlı bileşenleri tutamaz; bu da hücresel zehirlenmeye ya da besin eksikliğine yol açar. [6]\n\n\nBakteriler ve arkeler arasında hücre zarı kimyası bakımından temel yapısal farklar bulunur. Bakteriyel zarlarda gliserole bağlı yağ asitleri yer alırken, arkeyal zarlarda gliserole bağlı izopren türevi olan **fitanil** zincirleri bulunur. Bu kimyasal değişiklik, arkelerin aşırı çevre koşullarına uyum sağlamasını kolaylaştırır; nitekim bazı arkeyal zarlarda yapı çift katman yerine **lipid monolayer** (tek katman) formundadır. Eğer arkelere özgü bu fitanil zincirleri ve tek katmanlı yapılar oluşmasaydı, bu mikroorganizmalar ekstrem sıcaklık veya basınç gibi zorlu koşullarda zar bütünlüğünü koruyamaz ve erirdi. [7]\n\n\nHücre zarının bir diğer kritik işlevi de enerji üretimi ve madde taşınımı gibi temel metabolik süreçlere ev sahipliği yapmasıdır. Ökaryotik hücrelerde bu tür işlevler özelleşmiş organellerde gerçekleşirken, prokaryotlarda mitokondri veya kloroplast gibi yapılar bulunmadığı için oksidatif fosforilasyon ve fotosentez gibi süreçler doğrudan hücre zarı üzerinde gerçekleşir. Bu durum, zarın sadece pasif bir bariyer olmadığını, aynı zamanda aktif bir metabolik platform olduğunu gösterir. Eğer zar bu enzimatik ve enerjik süreçleri destekleyemezse, hücre enerji üretemez ve osmotik dengesini koruyamayarak ölür. [8]\n\n## Hücre Duvarı ve Osmoz Dengesi\nProkaryot hücrelerin sitoplazması, çözünmüş iyon ve moleküllerin yüksek konsantrasyonu nedeniyle yoğun bir iç çözelti ortamına sahiptir; bu durum, hücre içindeki **osmotik basınç** değerinin yükselmesine yol açar. Sitoplazmadaki çözünen madde derişimi dış ortamdan yüksek olduğundan, su osmoz kuralları gereği sürekli olarak hücre içine girmek ister. Eğer bu hidrodinamik baskı denetlenmezse, hücre hacmi sürekli genişler ve sonunda zar gerilerek patlar. [P1]\nDİPNOT: P1 | KULLANILDI | The cytoplasm of prokaryotic cells has a high concentration of dissolved solutes.\n\nBu yıkıcı sürece **osmotik lizis** adı verilir ve bu durum hücrenin iç hacminin artışına bağlı olarak patlaması demektir. Çoğu prokaryot hücrede, plazma zarının hemen dışında yer alan ve hücreye şekil ile rijitlik kazandıran koruyucu bir tabaka olan **hücre duvarı** bu patlamayı engeller. Hücre duvarı, tıpkı sağlam bir lastik muhafazanın içindeki şambrelle yaptığı gibi dışarıdan su girişine karşı mekanik bir direnç gösterir; böylece su içeri doldukça duvar esnemeyi sınırlandırarak aşırı genleşmeyi önler ve osmotik dengeyi sağlar. [P1]\nDİPNOT: P1 | KULLANILDI | The cell wall is a protective layer that surrounds some cells and gives them shape and rigidity.\n\nBakteriyel hücre duvarlarının bu mekanik gücü sağlamasının temel sebebi, yapısındaki **peptidoglikan** bileşenidir. Peptidoglikan, aralarındaki bağlarla sağlam bir ağ oluşturan polisakkarit zincirleri ile bu zincirleri birbirine bağlayan sıra dışı peptit çapraz bağlarından meydana gelir. Bu peptit yapılar, normal proteinlerde bulunmayan D-amino asitlerini (örneğin D-glutamik asit ve D-alanin) içerir; nitekim pek çok antibiyotik, bu D-amino asitlerini taklit ederek bakteriyel hücre duvarı gelişimini engeller ve bu sayede osmotik korumayı bozarak bakteriyi öldürür. Eğer bu çapraz bağlı peptidoglikan iskeleti kusurlu sentezlenirse, hücre duvarı zayıflar ve hücre içi osmotik basıncın yarattığı baskıya dayanamayarak osmotik lizisle parçalanır. [P1]\nDİPNOT: P1 | KULLANILDI | Bacterial cell walls contain peptidoglycan, composed of polysaccharide chains that are cross-linked by unusual peptides containing both L- and D-amino acids including D-glutamic acid and D-alanine.\n\n## Gram Boyama ve Zar Çeşitliliği\nBakteriler temel olarak, Hans Christian Gram tarafından geliştirilen **Gram boyama** yöntemine verdikleri tepkilere göre iki ana gruba ayrılır. Bu sınıflandırmanın temel sebebi, hücrelerin dış yapılarındaki kimyasal ve fiziksel farklılıklardır; nitekim tüm Gram-pozitif bakteriler Firmicutes ve Actinobacteria şubelerinde yer alırken diğer şubelerdeki bakteriler Gram-negatif özellik gösterir. Hücrelerin bu boyayı tutma veya bırakma mekanizması, doğrudan hücre duvarı mimarisindeki çeşitliliğe dayanır.\n\nDİPNOT: P1 | KULLANILDI | Bacteria are divided into two major groups: Gram positive and Gram negative, based on their reaction to Gram staining.\n\n**Gram-pozitif** organizmalar, genellikle Gram-negatif organizmalarda bulunan ikinci bir dış zardan yoksundur ve kalın bir hücre duvarına sahiptir. Bu hücre duvarının yüzde 90'ına varan kısmı peptidoglikandan oluşurken, kalan kısmın büyük bölümünü **teikoik asitler** adı verilen asidik maddeler meydana getirir. Teikoik asitler, hücre zarındaki lipitlerle kovalent bağlar kurarak **lipoteikoik asit** yapılarını oluşturabilir ve bu sayede sağlam hücre duvarını plazma zarına sabitler.\n\nDİPNOT: P1 | KULLANILDI | Gram-positive organisms typically lack the outer membrane found in Gram-negative organisms ().\n\nBuna karşın **Gram-negatif** bakteriler, toplam hücre duvarının yalnızca yüzde 10'unu oluşturan birkaç katmanlı ince bir peptidoglikan tabakasına sahiptir. Bu ince duvar yapısı, lipopolisakkaritler (LPS) ve lipoproteinler içeren karmaşık bir **dış zar** (dış kılıf) ile kuşatılmıştır. Her ne kadar bu dış zar tipik plazma zarlarına benzer bir lipid çift katmanı gibi görünse de, içerdiği moleküllerin kimyası standart zarlardan oldukça farklıdır.\n\nDİPNOT: P1 | KULLANILDI | Gram-negative bacteria have a relatively thin cell wall composed of a few layers of peptidoglycan (only 10 percent of the total cell wall), surrounded by an outer envelope containing lipopolysaccharides (LPS) and lipoproteins.\n\n## Nükleoid ve Genomik Organizasyon\nProkaryot hücrelerin genetik materyali, ökaryotik hücrelerde olduğu gibi zarla çevrili bir çekirdek içinde bulunmaz; bunun yerine sitozol içerisinde **nükleoid** adı verilen özel bir bölgede tutulur. Bu bölge, genetik bilgiyi barındıran DNA molekülünün özel proteinlerle birlikte oluşturduğu bir kompleks yapıdır. Nükleoid yapısının en temel bileşeni, ökaryotlardaki çoklu, doğrusal ve son derece organize kromozomların aksine, stabil kromozomal DNA'dan oluşan halkasal ve çift sarmallı bir yapı sergileyen tek bir **kromozom**dur. Bu kromozomal yapı, ökaryotik DNA'yı paketleyen histon proteinlerinden yoksundur; yani prokaryotik DNA sarılmamış ve serbest haldedir. [9]\n\nProkaryotik genomun temelini oluşturan bu tek dairesel DNA molekülü, ökaryotik hücrelerinkine kıyasla oldukça büyük bir yapı arz etmesine rağmen küçük bir hücre hacmine sığmak zorundadır. Örneğin, *Escherichia coli* (E. coli) bakterisinin tek bir dairesel kromozomunda 4.6 milyon baz çifti bulunur. Bu devasa uzunluktaki dairesel DNA molekülü, hücre içinde sıkıştırılarak organize edilir ve nükleoid bölgesinde serbestçe bulunur. Çekirdek zarının bulunmayışı, DNA'nın sitoplazma ile doğrudan temas etmesine neden olur; bu durum transkripsiyon (RNA sentezi) ve translâsyon (protein sentezi) süreçlerinin fiziksel olarak aynı ortamda gerçekleşmesini sağlar. Ökaryotlarda transkripsiyon çekirdek içinde gerçekleşip mRNA sitoplazmaya taşınırken, prokaryotlarda çekirdek zarının yokluğu nedeniyle henüz sentezlenmekte olan mRNA molekülleri üzer ಉತ್ಪetilen ribozomlar aracılığıyla hemen protein sentezine (translâsnyona) yönlendirilebilir. [10]\n\n## Plazmitler ve Genetik Çeşitlilik\nAna kromozomun yanı sıra, prokaryot hücrelerde **plazmit** adı verilen, ana kromozomdan bağımsız olarak kendi kendine eşlenebilen küçük, dairesel ekstragenez-kromozomal DNA unsurları bulunur. Bu moleküller, hücrenin temel yaşamsal faaliyetleri için zorunlu olmasa da, hücreye ek avantajlar sağlayan genetik bilgiler taşır. [11]\n\n\nPlazmitler, hücre içinde ana kromozomdan bağımsız **replikasyon** (DNA'nın kopyalanması) mekanizmalarına sahip oldukları için hücre bölünmelerinden bağımsız olarak çoğalabilirler. Bu bağımsız çoğalma yeteneği sayesinde hücredeki kopya sayıları artabilir ve hücre içi genetik çeşitliliğe katkıda bulunurlar.\n\n\nBu ekstra-kromozomal unsurların taşıdığı genler, özellikle antibiyotik direnci ve virülans gibi kritik çevresel baskılara karşı direnç mekanizmalarını kodlar. Eğer bir hücre bu plazmitleri kaybederse, ani çevresel değişimlerde hayatta kalma avantajını yitirir ve seçilim baskısı altında dezavantajlı duruma düşer. [12]\n\n## Ribozomlar ve Protein Sentezi\nProkaryotik hücrelerde **protein sentezi**, hücrenin genetik materyalinde kodlanan bilgilerin işlevsel moleküllere dönüştürüldüğü temel biyosentetik süreçtir. Bu hayatsal mekanizma, hücre içinde evrensel olarak bulunan ve ribonükleik asit (RNA) ile proteinden oluşan **ribozom** adı verilen karmaşık yapıların üzerinde gerçekleştirilir. [P14]\n\nProkaryotik ribozomlar, ökaryotik hücrelerin sitoplazmasında bulunanlardan daha küçüktür ve fiziksel olarak 70S büyüklüğündedir. Bu **70S ribozom**, hücre içinde protein üretimini organize etmek üzere iki farklı fiziksel parçaya, yani alt birime ayrılır. [P1, P11]\n\nBu alt birimlerden büyük olanı **50S alt birim** olarak adlandırılır ve bu yapı protein sentezi sırasında amino asitler arasında peptit bağlarının kurulmasını katalize eder. Küçük olanı ise **30S alt birim** adını alır ve genetik şifreyi taşıyan haberci RNA molekülünün doğru bir şekilde okunmasını ve bağlanmasını sağlar. [P1]\n\nProkaryotik translasyon dinamikleri, ökaryotlardan farklı olarak, transkripsiyon süreci henüz tamamlanmamışken bile mRNA molekülünün ribozomlar tarafından okunabilmesine olanak tanır. Bu eşzamanlılık, hücrenin çevresel değişikliklere çok hızlı bir şekilde protein üreterek adapte olmasını tetikler; eğer bu dinamikler sekteye uğrarsa, hücre hayatta kalması için gerekli olan yapısal ve enzimatik proteinleri üretemez ve metabolik faaliyetleri durur. [P1] [13]\n\n## Hareket ve Tutunma Organelleri\nProkaryot hücrelerin sıvı ortamda yer değiştirmesini tetikleyen temel yapı, kuyruk benzeri organeller olan ve **kamçı** adı verilen yapıdır; bu yapılar hücrenin aktif olarak hareket etmesini sağlar. Kamçının çalışabilmesi için hücre zarında bulunan **motor proteinleri** devreye girer ve bu proteinler, hücre dışı ile sitoplazma arasındaki proton derişim farkından doğan enerjiyi mekanik işe dönüştürür. [14]\n\nBu mekanik dönüşümü tetikleyen temel güç, hücre zarının iki tarafı arasındaki proton yoğunluğu gradyanından sağlanan **proton motor kuvveti**dir. Hücre zarının dışına pompalanan protonlar, konsantrasyon eğimini izleyerek motor proteinleri aracılığıyla tekrar sitoplazmaya akar ve bu akış, kamçının ekseni etrafında dönmesini sağlayan kinetik enerjiyi üretir; eğer bu proton akışı sekteye uğrarsa motor döner miyopati yaşar ve hücre yönlü hareket kabiliyetini tamamen kaybeder. [15]\n\nBununla birlikte, yüzeylere tutunmayı ve diğer hücrelerle temas kurmayı sağlayan daha kısa ve ince uzantılar olan **pilus** yapıları da hücre yüzeyinden dışarı doğru uzanır. Piluslar, motor proteinleri ve iyon akışlarıyla doğrudan bir lokomosyon sağlamasa da, hücrelerin katı yüzeylere veya komşu hücrelere tutunmasını kolaylaştırarak biyofilm oluşumunu ve gen aktarım süreçlerini fiziksel olarak destekler. [16]\n\n## DNA Replikasyon Mekaniği\nProkaryotik DNA kopyalanma süreci, yaklaşık 245 baz çifti uzunluğunda olan ve adenin-timin bağlarınca zengin **çoğalma orijini** bölgesinden başlar; bu özel nükleotit dizisi, kalıtım materyalinin açılacağı noktayı tayin eden belirli proteinler tarafından tanınır. [17]\n\n\nBu bölgeye bağlanan **helikaz** enzimi, ATP hidrolizinden sağlanan enerjiyi kullanarak azotlu bazlar arasındaki hidrojen bağlarını koparır ve sarmal yapıyı çözer; böylece kopyalama işleminin ilerleyeceği Y şeklindeki **replikasyon çatalı** oluşur. [18]\n\n\nÇözülen tek ipliklerin tekrar ikili sarmal oluşturmasını engellemek amacıyla **tek iplik bağlayıcı protein** adı verilen yapılar bölgedeki iplikleri kaplar, bu arada sarmalın ilerleyen kısımlarında oluşan aşırı bükülmeleri önlemek için **topoizomeraz** enzimi geçici kesikler açarak gerginliği alır. [19]\n\n\nAçılan iki replikasyon çatalı orijin noktasından itibaren zıt yönlerde ilerleyerek tüm kromozomun çift yönlü olarak kopyalanmasını sağlar; bu süreçte nükleotitleri ekleyen ana katalitik güç **DNA polimeraz III** enzimiyledir. [20]\n\n\nYeni nükleotit zincirinin kurulabilmesi için serbest bir 3'-OH ucuna mutlak ihtiyaç duyulur çünkü bu polimeraz enzimi nükleotitleri yalnızca 5' ucundan 3' ucuna doğru ekleyebilir; bu kısıtlama nedeniyle doğrudan senteze başlayamayan sistemde öncelikle **primaz** enzimi devreye girer. [21]\n\n\nBir RNA polimeraz olan primaz, kalıp ipliğe antiparalel ve 5'ten 3'e yönelen 5 ila 10 nükleotit uzunluğunda kısa bir RNA parçası olan **primer** sentezler; bu öncül yapı, polimerazın nükleotit eklemesi için gerekli serbest ucu temin eder. [22]\n\n\nSentez sırasında nükleotit eklenmesi için gereken kimyasal enerji, yüksek enerjili nükleozit trifosfat moleküllerinin hidrolizinden sağlanır; bu bağların kopmasıyla açığa çıkan enerji, gelen nükleotit ile büyüyen zincir arasında **fosfodiester bağı** kurulmasını sağlar. [23]\n\n\nDNA sarmalının iplikleri antiparalel uzandığı ve enzim yalnızca tek yönde çalışabildiği için, replikasyon çatalının açılma yönünde kesintisiz uzayan **kesintisiz iplik** oluşurken, diğer kalıp üzerinde ise sentez çataldan uzaklaşarak kesintili yürür. [24]\n\n\nZıt yönde kaldığı için kesintili ilerlemek zorunda kalan bu diğer kolda, her biri yeni bir primer gerektiren **Okazaki fragmenti** adı verilen kısa DNA parçaları ardışık olarak üretilir. [25]\n\n\nTüm bu işlemler sürerken **kayan kelepçe** adı verilen halka şeklindeki protein yapısı DNA polimerazı kalıp ipliğe bağlayarak onun hattan sapmasını engeller ve sentezin kesintisiz sürmesini sağlar. [26]\n\n\nSentez tamamlandığında, RNA primer moleküllerinin yerini DNA nükleotitlerinin alması gerekir; bu aşamada **DNA polimeraz I** enzimi eksonükleolitik aktivitesiyle RNA'yı uzaklaştırır ve geriye kalan boşlukları DNA nükleotitleriyle doldurur. [27]\n\n\nSon olarak, bu yeni eklenen parçalar ile önceden sentezlenmiş nükleotit zincirleri arasında kalan açıklıkları kapatmak üzere **DNA ligaz** enzimi devreye girer ve bu yapılar arasında kovalent bağlar oluşturarak tüm replikasyon hattını kusursuzca mühürler. [28]\n\n## Kesintisiz ve Kesintili Sentez\nDNA polimeraz enzimi nükleotitleri yalnızca 5' ucundan 3' ucuna doğru ekleyebilme ve daha önceden sentezlenmiş bir zincirin serbest 3'-OH ucuna ihtiyaç duyma kısıtlarına sahiptir. Bu yönelim kısıtı ile çift sarmallı DNA'nın zıt yönlü yapısı birleştiğinde, replikasyon çatalında topolojik bir uyumsuzluk ortaya çıkar. İki ebeveyn iplikçik zıt yönlerde uzandığı için, bunlardan yalnızca bir tanesinin kopyalanması çatalın açılma yönüne doğru kesintisiz olarak yürüyebilir. [29]\n\n\n3' den 5' yönelimine sahip ebeveyn iplikçiğin tamamlayıcısı olan **öncü iplikçik** denilen yeni DNA zinciri, çatalın açılma yönünde kesintisiz biçimde uzatılır. Buna karşın, diğer kalıp 5' den 3' yönünde uzandığı için sentez çatalın ilerleyiş yönünün tersine doğru yürümek zorundadır. Bu topolojik zorunluluk nedeniyle ikinci iplikçik üzerinde sentez kesintili gerçekleşir ve bu kola **gecikmeli iplikçik** adı verilir. [30]\n\n\nGecikmeli iplikçik üzerinde sentez çatalın ters yönünde ilerlediği için, bu kolda **Okazaki fragmenti** denilen kısa DNA parçaları ardışık olarak üretilir. Her bir Okazaki parçasının sentezini başlatabilmek amacıyla **primaz** enzimi her defasında yeni bir RNA **primer** molekülü sentezlemek zorundadır. Bu mekanizma sonucunda gecikmeli iplikçik tek bir başlangıç noktasından değil, aralıklı olarak yerleştirilen çok sayıda primer yardımıyla parça parça oluşturulur. [31]\n\n## Gen Aktarım Mekanizmaları\nProkaryot hücreler, eşeysiz üremenin yanı sıra **yatay gen transferi** (eşeysel üreme içermeyen ve replikasyona dayanmayan genetik alışveriş ve rekombinasyon süreci) yoluyla genetik materyal alışverişi yapabilmektedir. Bakteriler ve arkeler arasında gerçekleşen bu süreçler, hücrelerin kalıtsal çeşitlilik kazanmasını ve çevresel koşullara uyum sağlamasını mümkün kılar. Bakterilerde bu gen alışverişi temel olarak üç farklı yolla yürütülür: virüs aracılı **transdüksiyon**, **konjugasyon** ve doğal **transformasyon**. Arkeler de benzer şekilde genetik materyal aktarımı gerçekleştirerek popülasyon içi çeşitliliği destekler. [32]\n\n\nTransformasyon sürecinde prokaryot, çevresindeki suya diğer prokaryotların saldığı DNA moleküllerini hücre içine alır. Doğal bakteriyel transformasyon, çok sayıda bakteriyel gen ürününün etkileşimine dayandığı için hücresel bir adaptasyon süreci olarak işler. Bu mekanizmanın gerçekleşebilmesi için bakterinin öncelikle **kompetans** (transformasyon için gerekli fizyolojik alıcı durum) adı verilen özel bir fizyolojik duruma girmesi şarttır; örneğin *Bacillus subtilis* türünde bu hazırlık evresi 40 ayrı genin ortak çalışmasını gerektirir. Çevreden alınan DNA miktarı bazen tüm kromozomun üçte biri kadar büyük bir orana ulaşabilir ve bu süreç en az 67 bakteri türünde yaygın olarak görülür. Eğer patojenik olmayan bir bakteri, çevreden bir patojene ait toksin geninin DNA'sını alır ve bu yeni parçayı kendi kromozomuna dahil ederse, kendisi de patojenik bir nitelik kazanabilir. [33]\n\n\nTransdüksiyon, bakterileri enfekte eden virüsler olan **bakteriyofaj** virüslerinin, kısa kromozomal DNA parçalarını bir bakteriden diğerine taşımasıyla gerçekleşir. Bu olay, konak bakterinin bir adaptasyonundan ziyade, virüs parçacıklarının hücre içi birleşmesi sırasında meydana gelen tesadüfi hataları yansıtır. En az üç farklı yolu bulunan bu süreçte, virüsün içine bir miktar bakteriyel DNA'nın dahil olması ve bu viral partikülün başka bir bakteriyi enfekte etmesi temel alınır. Sonuç olarak transdüksiyon, yeni genetik kombinasyonlara sahip **rekombinant** (farklı kaynaklardan gelen DNA'nın birleştiği) organizmaların ortaya çıkmasını sağlar ve bu mekanizma arkelerde de genetik materyalin bireyler arası translokasyonunu (yer değiştirmesini) sağlayabilir. [34]\n\n\nKonjugasyon, DNA'nın iki prokaryot arasında doğrudan hücre teması yoluyla aktarıldığı mekanizmadır. Bu süreçte iki hücreyi birbirine temas ettiren ve aralarında DNA geçişi için bir kanal sağlayan **pilus** (hücreleri birbirine yaklaştırarak konjugasyon kanalı oluşturan yapı) kullanılır. Aktarılan DNA molekülü serbest bir plazmit şeklinde olabileceği gibi, hem plazmit hem de kromozomal DNA içeren karmaşık (kompozit) bir molekül yapısında da bulunabilir. Konjugasyon temel olarak **plazmit**leri (hücre içinde ana kromozomdan bağımsız eşlenebilen dairesel DNA moleküllerini) kapsar ve plazmit DNA'sının bir bakteriden diğerine geçmesine izin verir; ayrıca nadir durumlarda bir plazmit konak bakteriyel kromozomuna entegre olarak host DNA'sının bir kısmını da diğer bakteriye taşıyabilir. [35]\n\n## Biyofilm ve Çok Hücreli Davranışlar\nProkaryotlar yapısal olarak tek hücreli organizmalar olmalarına rağmen, doğada çoğunlukla **biyofilm** (hücrelerin yüzeylere tutunarak oluşturduğu, hücre dışı maddelerle çevrili kararlı topluluklar) adı verilen kararlı ortaklık toplulukları kurma eğilimi gösterirler [P1]. Bu topluluk yapısının oluşumu, hücrelerin dış ortama **hücre dışı polimerik madde (EPS)** (bakteriyel biyofilmleri oluşturan, hücrelerin salgıladığı polimerik yapılı matriks bileşeni) salgılamasıyla tetiklenir ve bu sayede hücreler katı yüzeylere veya sıvı-hava arayüzlerine sağlam bir şekilde tutunur [P1]. [36]\n\nBakteriyel biyofilmlerin iç mimarisi, kubbe şeklindeki bakteri kütleleri ile matriks yapısından oluşan **mikrokoloni** (bakteri ve matriksin oluşturduğu kubbe biçimli yapılar) adı verilen alt birimlerden meydana gelir [P1]. Bu mikrokoloniler, aralarında suyun kolayca akışını sağlayan kanallarla birbirinden ayrılır ve zamanla tabanın üzerinde birleşerek kesintisiz bir tabaka oluşturur [P1]. Bu karmaşık mimari, biyofilm içinde suyun hareketini sağlayarak ilkel bir sirkülasyon sistemi işlevi görür; bu mekanizma sayesinde, hücreler dış ortamda sıklıkla kıt bulunan **oksijen** (hücrelerin metabolik faaliyetleri için ihtiyaç duyduğu ve biyofilm içi sirkülasyonla sağlanan gaz) ile beslenir [P1]. [37]\n\n## Bakteriler\nBakteriler, hücre duvarlarında çapraz bağlı **peptidoglikan** (bakteri hücre duvarına sertlik ve direnç kazandıran, polisakkarit zincirleri ile olağan dışı peptidlerin oluşturduğu yapı) bileşiğini bulunduran, hücre zarlarında düz zincirli yağ asitleri içeren ve tek çeşit RNA polimeraza sahip olan prokaryotik mikroorganizmalardır [P28]. Bu domain içerisindeki hücreler, genetik materyallerini sınırlayan zarın bulunmayışı, iç zarlarla çevrili organellerden yoksun olmaları ve çoğul üreme süreçlerini **ikiye bölünme** (eşeysiz üreme döngüsüyle ana hücrenin eşit hacimli iki kopya hücreye ayrılması) yoluyla gerçekleştirmeleri gibi temel prokaryotik özellikleri paylaşır [P2, P3]. Bununla birlikte bakteriler, sahip oldukları yapısal ve metabolik çeşitlilik sayesinde yeryüzündeki neredeyse tüm ekosistemleri kolonize etme yeteneğine sahiptir [P17]. [38]\n\nBakteriyel hücrelerin morfolojik formları oldukça çeşitlidir; bu formlar arasında küresel veya yumurta biçimli **kok** (küresel veya ovoid şekilli bakteri morfolojisi), silindirik veya çubuk biçimli **basil** (silindirik formdaki bakteri morfolojisi) ile kıvrık veya sarmal yapılı **spiril** gibi morfolojik tipler yer alır [P15]. Bu yapılar, türlerin mikroskobik düzeyde sınıflandırılmasını ve tanımlanmasını sağlarken, hücrelerin dış ortamla kurduğu madde alışverişini ve yüzey tutunma kapasitelerini de doğrudan etkiler [P27]. [39]\n\nBakteriyel metabolizma, ökaryotlara kıyasla çok daha geniş bir yelpazeye yayılır ve hücrelerin kimyasal sentez reaksiyonları ile enerji elde etme süreçlerinde uç noktalarda dahi hayatta kalabilmesini tetikler [P17]. Örneğin bazı bakteriler enerji gereksinimlerini **kemosentez** (inorganik moleküllerin oksidasyonu yoluyla kimyasal enerji üretilmesi süreci) mekanizmasıyla karşılar; bu sayede derin deniz hidrotermal bacaları veya yeraltı sıcak su kaynakları gibi uç ortamlarda dahi yaşamsal faaliyetlerini sürdürebilirler [P17]. [40]\n\nBakteriler ekolojik döngülerde ve diğer organizmalarla kurdukları ilişkilerde yaşamsal roller üstlenir; örneğin atmosferdeki azotu bitkilerin kullanabileceği forma dönüştüren biyolojik azot fiksasyonu süreçlerinin büyük bir kısmı toprak bakterileri tarafından gerçekleştirilir [P9]. Ayrıca insan derisinde ve sindirim kanalında yer alan kommensal bakteriler, patojen mikroorganizmaların kolonizasyonunu engeller, besinlerin sindirimine katkı sağlar ve hayati önem taşıyan vitaminlerin üretimini tetikler [P8]. [41]\n\n## Arkeler\nArke hücreleri, prokaryot domaininin iki ana kolundan birini oluşturur ve ilk olarak aşırı sıcaklık, pH ve radyasyon gibi misafirperver olmayan koşullarda yaşayan **ekstremofil** (aşırı uçlardaki ortamlarda yaşayabilen organizma) türleriyle tanınmış olsa da, günümüzde her türlü habitat içerisinde bulunurlar [P2]. Bakteriler ile benzer temel hücresel yapıları paylaşmalarına karşın, arkelerin zar kimyası, hücre duvarı yapıları ve genetik işleyiş mekanizmaları kökten farklılıklar gösterir [P25, P32]. Örneğin arke hücre zarlarında, bakteriyel membranlardaki gliserole bağlı yağ asitleri yerine gliserole bağlı **isopren** (**phytanyl** olarak da bilinen dallı hidrokarbon zincirleri) birimleri yer alır ve bazı arke zarları çift katman yerine **lipit tek katmanı** (lipid monolayer) biçiminde organize olur [P5, P10]. Bu kimyasal mimari, yüksek sıcaklık gibi zorlayıcı çevresel faktörlerde zarın bütünlüğünün korunmasını tetikler [P26].  [42]\n\nArke hücre duvarları peptidoglikan içermez; bunun yerine türüne bağlı olarak **psödopeptidoglikan** (morfoloji olarak peptidoglikana benzeyen ancak polisakkarit zincirinde farklı şekerler barındıran yapı), saf polisakkaritler, glikoproteinler veya saf proteinlerden oluşan dört farklı duvar tipinden biri bulunur [P8]. Bu yapısal çeşitlilik, arkelerin osmotik basınca karşı direnç geliştirme mekanizmalarını şekillendirir [P31]. Bakterilerden farklı olarak arkeler, protein sentezinin başlatılmasında formil-metionin yerine **metionin** amino asidini kullanır ve ökaryotlardakine benzer şekilde DNA'larını paketleyen **histon** proteinlerine sahiptir [P21, P25]. Ayrıca arkelerde transkripsiyonu yöneten **RNA polimeraz** enzimi tek bir tip değil, ökaryotlardakine benzer şekilde çok sayıda farklı tiptedir [P25]. Bu genetik ve yapısal ortaklıklar, evrimsel süreçte ökaryotların arke soyundan türediği hipotezini güçlendirir; nitekim güncel bulgular ökaryot kökenlerinin **Asgard** arke grubunda aranması gerektiğini göstermektedir [P9, P21]. [43]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Kullanıldı",
+    "alinti": "A prokaryote (; from Ancient Greek πρό pró, meaning 'before'; and κάρυον káruon, meaning 'nut' or 'kernel'), less commonly spelled procaryote, is a cellular organism that lacks a distinct cell nucleus or other membrane-b…"
+   },
+   {
+    "n": 2,
+    "ad": "OpenStax Biology 2e: Structure of Prokaryotes: Bacteria and Archaea (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "However, all cells have four common structures: the plasma membrane, which functions as a barrier for the cell and separates the cell from its environment; the cytoplasm, a complex solution of organic molecules and salts…"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Yorumlandı",
+    "alinti": "Prokaryotic cells are usually much smaller than eukaryotic cells."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Kullanıldı",
+    "alinti": "The genome in a prokaryote is held within a DNA/protein complex in the cytosol called the nucleoid, which lacks a nuclear envelope."
+   },
+   {
+    "n": 5,
+    "ad": "OpenStax Biology 2e: Structure of Prokaryotes: Bacteria and Archaea (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The prokaryotic plasma membrane is a thin lipid bilayer (6 to 8 nanometers) that completely surrounds the cell and separates the inside from the outside."
+   },
+   {
+    "n": 6,
+    "ad": "OpenStax Biology 2e: Structure of Prokaryotes: Bacteria and Archaea (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Its selectively permeable nature keeps ions, proteins, and other molecules within the cell and prevents them from diffusing into the extracellular environment, while other molecules may move through the membrane."
+   },
+   {
+    "n": 7,
+    "ad": "OpenStax Biology 2e: Structure of Prokaryotes: Bacteria and Archaea (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "In archaeal cell membranes, isoprene (phytanyl) chains linked to glycerol replace the fatty acids linked to glycerol in bacterial membranes."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Yorumlandı",
+    "alinti": "Instead, processes such as oxidative phosphorylation and photosynthesis take place across the prokaryotic cell membrane."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Kullanıldı",
+    "alinti": "The genome in a prokaryote is held within a DNA/protein complex in the cytosol called the nucleoid, which lacks a nuclear envelope."
+   },
+   {
+    "n": 10,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "E. coli has 4.6 million base pairs in a single circular chromosome and all of it gets replicated in approximately 42 minutes, starting from a single site along the chromosome and proceeding around the circle in both dire…"
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Yorumlandı",
+    "alinti": "In addition, many important genes of prokaryotes are stored in separate circular DNA structures called plasmids."
+   },
+   {
+    "n": 12,
+    "ad": "Challenges in prokaryote pangenomics.",
+    "u": "https://europepmc.org/article/PMC/PMC10272878",
+    "tur": "Yorumlandı",
+    "alinti": "The dynamics of pangenome diversity plays a central role in the evolution of prokaryotes, including in niche adaptation, competition within and between species, and in the case of pathogens, the development and maintenan…"
+   },
+   {
+    "n": 13,
+    "ad": "Vikikitap (İngilizce): Prokaryote",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Prokaryotes_and_Eukaryotes",
+    "tur": "Kullanıldı",
+    "alinti": "In prokaryote, the ribosomes are composed of a 50S and a 30S subunit forming an 70S ribosome."
+   },
+   {
+    "n": 14,
+    "ad": "Vikikitap (İngilizce): Prokaryote",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Prokaryotes_and_Eukaryotes",
+    "tur": "Kullanıldı",
+    "alinti": "Flagella: tail-like organelles in charge of movements of cells."
+   },
+   {
+    "n": 15,
+    "ad": "Vikikitap (İngilizce): Prokaryote",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Prokaryotes_and_Eukaryotes",
+    "tur": "Yorumlandı",
+    "alinti": "The way acidophiles can survive in such low pH levels is not known, but it is suggested that it could be due to a strong proton pump or low proton membrane permeability."
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Prokaryote",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Prokaryotes_and_Eukaryotes",
+    "tur": "Kullanıldı",
+    "alinti": "Pili: shorter and thinner than flagella, used also for motility and adherence."
+   },
+   {
+    "n": 17,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "It turns out that there are specific nucleotide sequences called origins of replication where replication begins."
+   },
+   {
+    "n": 18,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "An enzyme called helicase unwinds the DNA by breaking the hydrogen bonds between the nitrogenous base pairs."
+   },
+   {
+    "n": 19,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Single-strand binding proteins coat the single strands of DNA near the replication fork to prevent the single-stranded DNA from winding back into a double helix."
+   },
+   {
+    "n": 20,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "It is now known that DNA pol III is the enzyme required for DNA synthesis; DNA pol I is an important accessory enzyme in DNA replication, and along with DNA pol II, is primarily required for repair."
+   },
+   {
+    "n": 21,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "DNA polymerase has two important restrictions: it is able to add nucleotides only in the 5' to 3' direction (a new DNA strand can be only extended in this direction)."
+   },
+   {
+    "n": 22,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Another enzyme, RNA primase, synthesizes an RNA segment that is about five to ten nucleotides long and complementary to the template DNA."
+   },
+   {
+    "n": 23,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "When the bond between the phosphates is “broken,” the energy released is used to form the phosphodiester bond between the incoming nucleotide and the growing chain."
+   },
+   {
+    "n": 24,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "This continuously synthesized strand is known as the leading strand."
+   },
+   {
+    "n": 25,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The other strand, complementary to the 5' to 3' parental DNA, is extended away from the replication fork, in small fragments known as Okazaki fragments, each requiring a primer to start the synthesis."
+   },
+   {
+    "n": 26,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "A protein called the sliding clamp holds the DNA polymerase in place as it continues to add nucleotides."
+   },
+   {
+    "n": 27,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The primers are removed by the exonuclease activity of DNA pol I, which uses DNA behind the RNA as its own primer and fills in the gaps left by removal of the RNA nucleotides by the addition of DNA nucleotides."
+   },
+   {
+    "n": 28,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Once replication is completed, the RNA primers are replaced by DNA nucleotides and the DNA is sealed with DNA ligase, which creates phosphodiester bonds between the 3'-OH of one end and the 5' phosphate of the other stra…"
+   },
+   {
+    "n": 29,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Because DNA polymerase can only extend in the 5' to 3' direction, and because the DNA double helix is antiparallel, there is a slight problem at the replication fork."
+   },
+   {
+    "n": 30,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Only one new DNA strand, the one that is complementary to the 3' to 5' parental DNA strand, can be synthesized continuously towards the replication fork."
+   },
+   {
+    "n": 31,
+    "ad": "OpenStax Biology 2e: DNA Replication in Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The other strand, complementary to the 5' to 3' parental DNA, is extended away from the replication fork, in small fragments known as Okazaki fragments, each requiring a primer to start the synthesis."
+   },
+   {
+    "n": 32,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Kullanıldı",
+    "alinti": "Genetic exchange and recombination occur by horizontal gene transfer, not involving replication."
+   },
+   {
+    "n": 33,
+    "ad": "OpenStax Biology 2e: Structure of Prokaryotes: Bacteria and Archaea (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "In transformation, the prokaryote takes in DNA shed by other prokaryotes into its environment."
+   },
+   {
+    "n": 34,
+    "ad": "OpenStax Biology 2e: Structure of Prokaryotes: Bacteria and Archaea (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "In transduction, bacteriophages, the viruses that infect bacteria, may move short pieces of chromosomal DNA from one bacterium to another."
+   },
+   {
+    "n": 35,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Kullanıldı",
+    "alinti": "Conjugation involves plasmids, allowing plasmid DNA to be transferred from one bacterium to another."
+   },
+   {
+    "n": 36,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Kullanıldı",
+    "alinti": "Bacterial biofilms are formed by the secretion of extracellular polymeric substance (EPS)."
+   },
+   {
+    "n": 37,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Kullanıldı",
+    "alinti": "Bacterial biofilms are often made up of microcolonies (dome-shaped masses of bacteria and matrix) separated by channels through which water may flow easily."
+   },
+   {
+    "n": 38,
+    "ad": "OpenStax Biology 2e: Structure of Prokaryotes: Bacteria and Archaea (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Recall that prokaryotes are divided into two different domains, Bacteria and Archaea, which together with Eukarya, comprise the three domains of life ()."
+   },
+   {
+    "n": 39,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Kullanıldı",
+    "alinti": "Bacterial cells have various shapes, including spherical or ovoid cocci, e.g., Streptococcus; cylindrical bacilli, e.g., Lactobacillus; spiral bacteria, e.g., Helicobacter; or comma-shaped, e.g., Vibrio."
+   },
+   {
+    "n": 40,
+    "ad": "Wikipedia: Prokaryote",
+    "u": "https://en.wikipedia.org/wiki/Prokaryote",
+    "tur": "Kullanıldı",
+    "alinti": "For example,  prokaryotes may obtain energy by chemosynthesis."
+   },
+   {
+    "n": 41,
+    "ad": "OpenStax Biology 2e: Beneficial Prokaryotes (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The commensal bacteria that inhabit our skin and gastrointestinal tract do a host of good things for us."
+   },
+   {
+    "n": 42,
+    "ad": "OpenStax Biology 2e: Structure of Prokaryotes: Bacteria and Archaea (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "In archaeal cell membranes, isoprene (phytanyl) chains linked to glycerol replace the fatty acids linked to glycerol in bacterial membranes."
+   },
+   {
+    "n": 43,
+    "ad": "OpenStax Biology 2e: Structure of Prokaryotes: Bacteria and Archaea (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Archaean cell walls do not have peptidoglycan."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Prokaryote",
+   "https://openstax.org/details/books/biology-2e",
+   "https://europepmc.org/article/PMC/PMC10272878",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Prokaryotes_and_Eukaryotes"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-01"
  }
 }
