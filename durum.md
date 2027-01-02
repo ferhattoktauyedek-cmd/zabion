@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 02.01.2027 18:27:48 · güncellendi: planlayici/motor.js · Öğün aralığı korunur, ileri güne erteleme ve hazırlık sırasında kararlılık.
 - 02.01.2027 18:05:14 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 01.01.2027 16:29:27 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
 - 01.01.2027 16:24:49 · güncellendi: index.html · 31.12.2026: core/muze.html’de Bağlantılı konular büyük sol kutudan sağ altta küçük, kapalı başlayan pencereye taşındı (kullanıcı isteği).
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 31.12.2026 14:35:52 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
 - 31.12.2026 14:21:12 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
 - 31.12.2026 14:09:16 · güncellendi: core/muze.html · Görsel klasörü artık 1000 dosya sınırı olmadan okunuyor (denenmedi).
-- 31.12.2026 14:09:08 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
