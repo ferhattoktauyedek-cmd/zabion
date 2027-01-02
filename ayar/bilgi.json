@@ -23392,5 +23392,215 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n34": {
+  "baslik": "Kas dokusu",
+  "baglanti": [
+   "g1",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Hücreler ve virüslerKök hücre",
+   "do",
+   "n0",
+   "n35",
+   "n36",
+   "n37",
+   "orh",
+   "orhDiyafram",
+   "orhKalp",
+   "orhKol kasları",
+   "orhBacak kasları",
+   "orhYüz kasları",
+   "orhGöğüs kasları",
+   "orhKarın kasları",
+   "orhSırt kasları",
+   "siSolunum sistemiDiyafram",
+   "siDolaşım sistemiKalp",
+   "siKas sistemi",
+   "siKas sistemiDiyafram",
+   "siKas sistemiKol kasları",
+   "siKas sistemiBacak kasları",
+   "siKas sistemiYüz kasları",
+   "siKas sistemiGöğüs kasları",
+   "siKas sistemiKarın kasları",
+   "siKas sistemiSırt kasları",
+   "MekanizmaKas kasılması",
+   "MekanizmaKayan filament modeli",
+   "MekanizmaUyarılma-kasılma eşleşmesi"
+  ],
+  "metin": "## Genel Bakış ve Kas Tiplerinin Temel Tanımları\nKas dokusu, organizmanın hareket etmesini sağlayan, **iskelet kası** olarak adlandırılan yapıların kemiklere veya deriye bağlanmasıyla lokomosyonu ve bilinçli olarak kontrol edilebilen her türlü hareketi denetleyen özelleşmiş bir doku sistemidir. Bu dokunun temel işlevleri arasında hareket üretimi, vücut postürünün korunması, vücut sıcaklığının denetlenmesi ve eklemlerin stabil hale getirilmesi yer alır. Ayrıca iskelet kasları, farklı fizyolojik koşullar altında metabolik homeostazı düzenleyen ve çok sayıda protein, lipid, amino asit ile küçük RNA salgılayan aktif bir endokrin organ olarak da görev yapar.\n\n\nVücut dokularında kasılma yeteneğine sahip üç temel kas tipi bulunmaktadır ve bunlardan birincisi olan iskelet kası, istemli hareketleri yöneterek iskelet sistemine bağlanır. İkinci tip olan **kalp kası (miyokard)**, yalnızca kalpte bulunur ve kasılmalarıyla kanı vücuda pompalayarak kan basıncını korur. Üçüncü tip olan **düz kas**, içi boş organların duvarlarında ve solunum yolları ile kan damarları gibi geçitlerin çevresinde yer alarak istem dışı süreçleri yürütür.\n\n## Kas Dokusunun Makro ve Mikro Yapısı\nİskelet kası, kas liflerinden oluşan kasılabilen kısımların yanı sıra her iki ucunda **tendon** adı verilen yoğun lifli bağ dokudan oluşan kasılmayan bir kısmı da içerir. Bu tendonlar, iskelet hareketi sağlamak amacıyla kasları kemiklere bağlar ve kasın toplam uzunluğuna tendonlar da dâhildir. Bağ dokusu, tüm kaslarda derin fasya olarak bulunur; derin fasya kas içinde özelleşerek her bir kas lifini **endomisyum**, her bir kas demetini **perimisyum** ve tüm kası ise **epimisyum** adı verilen yapılarla sarar.\n\nDİPNOT: P1 | KULLANILDI | Apart from the contractile part of a muscle consisting of its fibers, a muscle contains a non-contractile part of dense fibrous connective tissue that makes up the tendon at each end.\n\nDerin fasya, kas liflerini ve demetlerini sarmasının yanı sıra kas gruplarını kas kompartmanlarına da ayırır. Kas hücreleri, kas lifleri olarak da adlandırılan bireysel kasılma hücreleridir ve genç yetişkin bir erkeğin biceps gibi tek bir kasında yaklaşık 253.000 kas lifi bulunur. Çoğu iskelet kası, kemiklere kolajen demetlerinden oluşan tendonlarla bağlanır ve bu yapılar sayesinde somatik sinir sistemi tarafından uyarılara yanıt vererek isteğe bağlı hareketleri gerçekleştirir.\n\nDİPNOT: P1 | YORUMLANDI | Connective tissue is present in all muscles as deep fascia.\n\nHer bir kas hücresi sarkolemma adı verilen hücre zarı ile çevrilidir ve her kas hücresi ayrıca endomisyum denen bağ doku ile sarılıdır. Lif demetleri (fasciculus) bir araya gelerek iskelet kasını oluştururken bu demetleri saran bağ doku perimisyumdur, tüm yapıyı saran dış kılıf ise epimisyumdur ve ayrıca bunun da üzerinde tüm vücut kaslarını saran fasya adı verilen bir bağ doku vardır.\n\nDİPNOT: P2 | KULLANILDI | Kas hücresi sarkolemma adı verilen hücre zarı ile çevrilidir.\n\n## Hücresel Düzey ve Çekirdek Dağılımı\nİskelet kası liflerinin yapısında plazma zarı **sarkolemma** olarak adlandırılır; bu yapı, kasılmayı tetikleyen aksiyon potansiyellerinin iletilmesinden sorumludur. Sarkolemmayı çevreleyen sitoplazma ise **sarkoplazm** olarak adlandırılır ve bu sıvı kısım içerisinde uzun protein demetleri yer alır. Normal hücrelerden farklı olarak iskelet kası lifleri, her biri kendine ait bir **miyonükleer alan** içerisinde sitoplazmik hacmi destekleyen, sayıları yüzlerce ila bin arasında değişen çok sayıda çekirdeğe sahiptir. Bu çekirdekler, hücre zarının hemen altında yer alır ve uzamış **miyonükleus** yapısındadır. [1]\n\n**Miyosatellit hücreler** (uydu hücreler olarak da bilinir), kas liflerinin bazal membranı ile sarkolemması arasında yer alan bir grup kas kök hücresidir. Normal koşullarda bu hücreler dinlenme halindedir, ancak egzersiz veya patolojik uyaranlarla aktive olarak kas büyümesi veya onarımı için ek miyonükleuslar sağlarlar. [2]\n\nÇok çekirdekli kas liflerinin oluşum süreci **miyogenez** olarak adlandırılır ve bu olay embriyonik gelişim sırasında miyoblastların füzyonu ile gerçekleşir. Her bir **miyoblast**, yapıya tek bir çekirdek katkısında bulunur; bu füzyon süreci, *myomaker* ve *myomerger* adı verilen kas spesifik füzyon proteinlerine (fusogenler) bağımlıdır. [3]\n\n## Sarkomer ve Filament Organizasyonu\nİskelet kası hücrelerinin sitoplazmasında baştan sona uzanan uzun silindirik yapılar **miyofibril** olarak adlandırılır; bu yapılar kas hücrelerinin kasılmasını sağlayan temel silindirik birimlerdir. Her bir miyofibril, daha küçük yapılar olan miyofilamentlerden oluşur ve bu miyofilamentler iki ana grupta incelenir: kalın filamentler ve ince filamentler. Bu filamentler, mikroskop altında iskelet kasına çizgili bir görünüm kazandıran düzenli birimler olan **sarkomer** yapılarını oluşturur. Sarkomerler, iskelet kasının fonksiyonel ve kasılma birimleridir. [4]\n\n\nHer bir sarkomer, ortasından dikey olarak geçen koyu renkli bir çizgi olan **Z diski** (veya Z çizgisi) ile sınırlanır; iki ardışık Z diskinin arasındaki boşluk bir sarkomeri tanımlar. Miyofibriller, Z diskine tutunan ara filamentler veya desmin filamentleri aracılığıyla birbirine bağlanır ve sarkomer, iskelet kası hücresinin plazma zarı olan **sarolemma** yapısına kostamer aracılığıyla tutunur. Sarkomerin yapısında koyu renkli **A bandı** ve açık renkli **I bandı** dönüşümlü olarak yer alır; her bir I bandı ortasından Z diskinin geçtiği bölgedir ve yalnızca ince filamentleri içerir. [5]\n\n\nKalın filamentlerin tamamı yalnızca A bandı bölgesinde bulunur ve bu filamentler ağırlıklı olarak **miyozin** proteininden oluşur. Miyozin molekülünün kuyruk kısmı diğer miyozin molekülleriyle birleşerek M hattına yakın kalın filamentin merkez bölgesini oluştururken, baş kısımları ince filamentlerin örtüştüğü kalın filamentin her iki yanına hizalanır. İnce filamentlerin ana bileşeni ise küresel bir protein olan **aktin**dir; ayrıca ince filament yapısında regülatuar proteinler olan **tropomiyozin** ve **troponin** yer alır. İnce filamentler Z diskindeki alfa-aktinin proteinine tutunur ve I bandının tamamı ile A bandının bir kısmında yer alır. [6]\n\n\nA bandının merkezinde, yalnızca kalın filamentleri içeren ve A bandının geri kalanına göre biraz daha açık renkli görünen bölge **H zonu** olarak adlandırılır. H zonunun tam ortasında, kalın filamentleri bir arada tutan aksesuar proteinlerin oluşturduğu dikey bir çizgi olan **M hattı** bulunur; Z diski ve M hattı miyofilamentleri yerinde tutarak miyofibrilin yapısal düzenini ve katmanlaşmasını korur. Kalın ve ince filamentlerin üst üste bindiği örtüşme bölgesi yoğun bir görünüme sahiptir çünkü filamentler arasında çok az boşluk kalır ve ince filamentler A bandının tamamına uzanmadığı için ortada sadece kalın filamentleri içeren H zonu kalır. [7]\n\n## Kayan Filamentler Teorisi ve Kasılma Mekanizması\nKasılma mekanizması, kalın ve ince filamentlerin boylarında bir değişiklik olmaksızın birbirleri üzerinde yer değiştirmesiyle gerçekleşir ve bu olgu **kayan filamentler teorisi** olarak adlandırılır. Kas hücresinin istirahat durumunda, ince filament üzerindeki **aktin** moleküllerinin üzerinde bulunan miyozin bağlanma bölgeleri kapalıdır; bu durum, regülatuar proteinler olan tropomiyozin ve troponin moleküllerinin ortak faaliyeti ile sağlanır. İstirahat halinde ipliksi bir yapıya sahip olan tropomiyozin, aktin üzerindeki bağlanma bölgelerini fiziksel olarak örtmek suretiyle aktin ile **miyozin** moleküllerinin etkileşmesini engeller. Üç adet küresel alt birimden oluşan troponin ise bu sistemin kilit düzenleyicisidir; bu alt birimlerden biri tropomiyozine bağlanırken, ikinci alt birim aktine tutunur ve üçüncü alt birim kalsiyum iyonlarını bağlama özelliği gösterir. [8]\n\n\nKas hücresi yeterince uyarılıp kalsiyum salınımı gerçekleştiğinde, sitoplazmadaki serbest kalsiyum iyonları troponin üzerindeki ilgili alt birime bağlanır ve bu bağlanma troponinde konformasyonel bir değişime yol açar. Troponinin şekil değiştirmesi, tropomiyozin molekülünün hareket etmesini tetikler ve böylece aktin üzerindeki miyozin bağlanma bölgeleri açıkta kalır. Bağlanma bölgeleri açığa çıktığı anda, kalın filamentin baş kısımları ile ince filament arasında bir köprü kurulur ve bu yapı **çapraz köprü** olarak adlandırılır. Miyozin başı aktin ve miyozin arasındaki mesafeyi kapatıp bu bağı kurduğunda, yapıda depolanmış olan enerji serbest bırakılır ve miyozin başı M hattına doğru hareket ederek aktin filamentini beraberinde çeker. [9]\n\n\nAktin filamentinin çekilmesiyle birlikte filamentler yaklaşık 10 nanometre kadar M hattına doğru kayar ve kuvvet üretiminin gerçekleştiği bu evre **güç vurusu** adını alır. Güç vurusunun sonunda miyozin başı düşük enerjili bir konuma geçer ve yapısındaki ADP molekülünü serbest bırakır; ancak aktin ile miyozin birbirine sıkıca bağlı durumda kalmaya devam eder. Kasılmanın devam edebilmesi ve miyozinin aktinden ayrılması için ortama ATP molekülünün katılması şarttır çünkü yeni bir ATP molekülünün miyozine bağlanması, çapraz köprünün çözülmesini ve ayrılma gerçekleşmesini sağlar. [10]\n\n\nBağlanma bölgesindeki enzim olan miyozin **ATPaz** aktivitesi sayesinde yeni bağlanan ATP'yi hidroliz ederek ADP ve inorganik fosfata dönüştürür ve bu sırada açığa çıkan enerji miyozin başının açısını değiştirerek onu yüksek enerjili hazır bir konuma getirir. **Çapraz köprü döngüsü** olarak bilinen bu süreç, kalsiyum iyonları veya ATP tükenene kadar tekrarlanmaya devam eder; çünkü enerji veya kalsiyum ortadan kalktığında tropomiyozin bağlanma bölgelerini tekrar kapatır ve kasılma sona erer. Eğer ölüm sonrasında olduğu gibi hücrede hiç ATP kalmazsa, miyozin aktinden ayrılamaz ve kaslar katılaşmış bir durumda kalır ki bu durum rigor mortis olarak adlandırılır. [11]\n\n## Kas Lif Tipleri ve Metabolik Dönüşüm\nİskelet kası dokusu, işlevsel ve metabolik özellikleri birbirinden farklı olan heterojen kas liflerinden oluşur ve bu lifler temel olarak yavaş kasılan oksidatif Tip I ile hızlı kasılan Tip II gruplarına ayrılır. Tip I lifler, aerobik solunum yoluyla ATP üretir ve yüksek miyoglobin içeriği ile bol miktarda mitokondri barındırdığı için kırmızı görünür; bu özellikleri sayesinde yorulmaya karşı dirençlidir ve duruşun korunması gibi sürekli efor gerektiren işlevlerde rol oynar. Tip II lifler ise kendi içinde alt tiplere ayrılır; örneğin Tip IIa lifleri oksidatif metabolizmayı kullanırken, Tip IId/x ve Tip IIb lifleri glikolize odaklanır ve düşük miyoglobin içerikleri nedeniyle beyaz görünerek hızla yorulur. Bu lif tiplerinin kasılma hızları, içerdikleri miyozin ağır zincir izoformlarına ve buna bağlı olarak değişen miyozin ATPaz enzim aktivitesine dayanır. [12]\n\nKas liflerinin metabolik ve işlevsel profillerini belirleyen en kritik hücresel faktörlerden biri, hücre içi kalsiyum konsantrasyonudur. Tip I lifler, istirahat durumunda yaklaşık 100 ile 300 nanomolar arasında değişen yüksek bir hücre içi kalsiyum konsantrasyonunu korurken, Tip IIb liflerinde bu değer 50 nanomoların altındadır. Bu kalsiyum seviyeleri, motor sinir aktivitesiyle oluşan kalsiyum dalgalanmalarını çözümleyen sinyal yollarını tetikler. Bu süreçte kalsiyuma bağımlı bir fosfataz olan **kalsinörin**, artan kalsiyum iyonları tarafından aktive edilir ve nükleer faktörleri deprotuinize ederek onların çekirdeğe göç etmesini sağlar. Çekirdekte miyosit güçlendirici faktör 2 (MEF2) gibi transkripsiyon faktörleriyle iş birliği yapan bu mekanizma, yavaş tip kas proteinlerinin ve oksidatif genlerin ifadesini doğrudan başlatır. [13]\n\nKas dokusunun genetik yapısı sabit olmayıp, çevresel faktörlere ve özellikle egzersiz sıklığına bağlı olarak büyük bir esneklik gösterir. Düzenli ve sürekli egzersiz yapan bir bireyde kas lifleri, hızlı tipten yavaş tipe doğru kademeli bir dönüşüm geçirir; bu dönüşüm sırasıyla Tip IIb'den Tip IId/x'e, buradan Tip IIa'ya ve nihayetinde Tip I liflerine doğru ilerler. Buna karşın, hiç egzersiz yapılmadığı veya hareketsiz kalındığı durumlarda bu dönüşüm süreci tamamen tersine döner ve lifler Tip I'den Tip IIa'ya, Tip IId/x'e ve son olarak Tip IIb'ye doğru evrilir. Bu uyumsal plastisite, vücudun enerji taleplerine ve mekanik yüklenmelere karşı kas metabolizmasını optimize etmesini sağlar. [14]\n\n## Kas Atrofisi ve Proteostaz\nKas dokusunun kütle kaybı ve homeostazi dengesinin bozulması, protein sentezi ile yıkımı arasındaki dengesizliğe dayanan ortak bir hücresel fenotip oluşturur. Bu durumun arkasındaki temel hücresel mekanizma **ubikitin-proteazom sistemi** olup, kas dokusuna özgü E3 ubikitin ligazları olan MuRF1 ve atrojen-1 proteinleri bu yıkım sürecinde efektör görev üstlenir. Bu sistemde proteinlerin etiketlenmesi ve yıkıma yönlendirilmesi, kas kütlesinin azalmasına yol açan katabolik stresi tetikler. [15]\n\nHücresel düzeyde protein kalitesinin denetlenmesi ve katabolik stres altındaki çöküşün önlenmesi için **atrogenler** kritik bir rol oynamaktadır. FoxO transkripsiyon ailesi bu genlerin transkripsiyonel upregulation sürecini tetiklerken, rapamisinin mekanistik hedefi (mTOR) yolunun baskılanması proteolizi düzenleyen güçlü bir eksen oluşturur. Eş zamanlı olarak, glukokortikoid reseptörü sinyallemesi ve endoplazmik retikulum (ER) stresi nedeniyle katlanan katlanmamış protein yanıtı (UPR) yolları, protein kalite kontrolünü pekiştiren yukarı akış düzenleyiciler olarak devreye girer. [16]\n\nE3 merkezli model kas proteostazını anlamada önemli bir çerçeve sunsa da, proteazomun farmakolojik veya genetik olarak baskılanmasına rağmen bazı modellerde kas kaybının önlenememesi bu modelin sınırlarını göstermektedir. Geleneksel yaklaşımlar ubikitin eklenmesini tek yönlü bir yıkım sinyali olarak görürken, ubikitin modifikasyonlarının dinamik ve tersinir düzenleyici sinyaller olduğu gerçeği göz ardı edilmektedir. Bu bağlamda, ubikitin sinyal yeniden modellemesini ve protein kararlılığını aktif olarak yöneten deubikitinaz enzimleri kritik bir önem taşır. [17]\n\nDeubikitinazlar, E3 ligaz aktivitesini dengeleyerek substrat proteinlerindeki ubikitin moleküllerini uzaklaştırır ve böylece proteinleri proteazomal yıkımdan kurtarır. İskelet kasında stresa duyarlı deubikitinazlar, oksidatif, inflamatuar veya metabolik zorluklar altında dinamik olarak düzenlenir. Bu grupta yer alan **deubikitinaz enzimi USP19**, denervasyon, Hareketsizlik, glukokortikoid maruziyeti ve kanser kaşeksi gibi pek çok kas yıkımı bağlamında ekspresyonu artan bir atrofi ilişkili enzim olarak tanımlanmıştır. [18]\n\n## Kas Yaşlanması ve Uydu Hücre Dinamiği\nİskelet kasının yaşlanması, kas kütlesinde ve gücünde ilerleyici bir azalmayla karakterize edilen **sarkopeni** sürecini tetikler; bu durumun merkezinde **uydu hücre** havuzunun tükenmesi ve işlevsel çöküşü yer alır. Yaşlanma sürecinde bu miyojenik kök hücrelerin sayıları azalırken öz-yenileme kapasiteleri de belirgin biçimde düşer ve bu kayıp özellikle Pax7Hi alt popülasyonunda daha baskındır. [19]\n\nYaşlanmayla birlikte uydu hücrelerinin döngü inhibitörleri olan **p21** ve **p57** proteinlerinin ekspresyonu artar ve bu artış hücrelerin çoğalma durmasına yani proliferasyon arrestine girmesine yol açar. Buna eşlik eden miyojenik farklılaşma düzenleyicilerinin azalması ve inhibitör faktörlerin yükselmesi, hücrelerin olgun kas liflerine dönüşmesini engeller. [20]\n\nYaşlı kas dokusundaki uydu hücreleri tek hücreli RNA dizileme analizlerinde **farklılaşma durması** adı verilen kritik bir geçiş durumunda bulunur; bu durum miyojenik düzenleyiciler olan MyoD ve Myogenin genlerinin düzensizleşmesiyle derinleşir. Ayrıca yaşlı hücrelerde aşırı eksprese edilen p16INK4a proteini kalıcı hücre döngüsü durdurulmasına sebep olan bir yaşlanma belirtecidir ve bu hücreler hasar gören lifleri onaramaz veya yeni miyofibirlere katılamaz. [21]\n\nBu hücresel çöküşü hızlandıran en önemli unsurlardan biri **mikro çevre değişiklikleri**dir; çünkü hücre dışı matrisin yapısı bozularak katılaşır ve fibroadipojenik progenitor hücrelerin anormal farklılaşması sonucu kolajen birikimi artar. Fibroadipojenik progenitor hücrelerin sekrete ettiği büyüme farklılaşma faktörü 10 ile insülin benzeri büyüme faktörü 1 miktarlarının azalması miyojenik sinyalleşmeyi zayıflatırken, yaşlanmayla ilişkili salgısal fenotip bileşenleri ve kronik düşük dereceli inflamasyon bağışıklık hücreleri aracılığıyla uydu hücre aktivitesini baskılar. [22]\n\nNöromüsküler kavşaklardaki dejenerasyon ile motor nöron innervasyonunun azalması hızlı kasılan tip II liflerin yavaş kasılan tip kaslara dönüşümünü tetiklerken, damarsal seyrelme ve endotel disfonksiyonu yerel iskemiye ve hipoksiye yol açarak besin ile oksijen arzını sınırlar. Bütün bu patolojik süreçlerin ortak sonucu olarak, uydu hücrelerinin öz-yenileme kapasitesi kaybolur ve iskelet kasının yenilenme yeteneği kalıcı olarak bozulur. [23]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Skeletal muscle fibers are multinucleated with the nuclei often referred to as myonuclei."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "A group of muscle stem cells known as myosatellite cells, also satellite cells are found between the basement membrane and the sarcolemma of muscle fibers."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "This occurs during myogenesis with the fusion of myoblasts each contributing a nucleus."
+   },
+   {
+    "n": 4,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Myofibrils are composed of smaller structures called myofilaments."
+   },
+   {
+    "n": 5,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Each I band has a dense line running vertically through the middle called a Z disc or Z line."
+   },
+   {
+    "n": 6,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Thick and thin filaments are themselves composed of proteins."
+   },
+   {
+    "n": 7,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Thick filaments occur only in the A band of a myofibril."
+   },
+   {
+    "n": 8,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Instead, they slide by one another, causing the sarcomere to shorten while the filaments remain the same length."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "Once a cell is sufficiently stimulated, the cell's sarcoplasmic reticulum releases ionic calcium (Ca2+), which then interacts with the regulatory protein troponin."
+   },
+   {
+    "n": 10,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "The myosin head moves toward the M line, pulling the actin along with it."
+   },
+   {
+    "n": 11,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Because ATP is required for myosin to release from actin, muscles would remain rigidly contracted until more ATP was available for the myosin cross-bridge release."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Skeletal muscle",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Signaling_Pathways/Skeletal_Muscle_Remodeling",
+    "tur": "Kullanıldı",
+    "alinti": "Skeletal muscles are composed of heterogeneous muscle fibers (myofibers), which are different in their metabolic functions."
+   },
+   {
+    "n": 13,
+    "ad": "Vikikitap (İngilizce): Skeletal muscle",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Signaling_Pathways/Skeletal_Muscle_Remodeling",
+    "tur": "Kullanıldı",
+    "alinti": "Type I myofiber -maintains a high intracellular calcium concentration (~100-300nM)"
+   },
+   {
+    "n": 14,
+    "ad": "Vikikitap (İngilizce): Skeletal muscle",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Signaling_Pathways/Skeletal_Muscle_Remodeling",
+    "tur": "Kullanıldı",
+    "alinti": "If a person exercises often: Type IIb --> type IId/x --> type IIa --> type I"
+   },
+   {
+    "n": 15,
+    "ad": "USP19 in skeletal muscle atrophy and proteostasis: an evidence-stratified review",
+    "u": "https://europepmc.org/article/PMC/PMC13845862",
+    "tur": "Yorumlandı",
+    "alinti": "Atrophy of the skeletal muscle can be caused by various pathophysiological stimuli, not limited to disuse, denervation, systemic inflammation, glucocorticoid excess, and aging."
+   },
+   {
+    "n": 16,
+    "ad": "USP19 in skeletal muscle atrophy and proteostasis: an evidence-stratified review",
+    "u": "https://europepmc.org/article/PMC/PMC13845862",
+    "tur": "Yorumlandı",
+    "alinti": "The transcriptional upregulation of these atrogenes through the FoxO family of transcription factors, along with the mechanistic targeting of rapamycin (mTOR) pathway suppression, creates a strong axis which is seen to r…"
+   },
+   {
+    "n": 17,
+    "ad": "USP19 in skeletal muscle atrophy and proteostasis: an evidence-stratified review",
+    "u": "https://europepmc.org/article/PMC/PMC13845862",
+    "tur": "Yorumlandı",
+    "alinti": "Although the E3-centric model has proven useful in the understanding of proteostasis and atrophy, it is not without limits."
+   },
+   {
+    "n": 18,
+    "ad": "USP19 in skeletal muscle atrophy and proteostasis: an evidence-stratified review",
+    "u": "https://europepmc.org/article/PMC/PMC13845862",
+    "tur": "Yorumlandı",
+    "alinti": "DUBs counterbalance E3 ligase activity by cleaving ubiquitin moieties from substrate proteins, thereby editing ubiquitin chains, rescuing proteins from proteasomal degradation, and recycling ubiquitin pools."
+   },
+   {
+    "n": 19,
+    "ad": "Satellite cell attrition and skeletal muscle aging.",
+    "u": "https://europepmc.org/article/PMC/PMC13768341",
+    "tur": "Kullanıldı",
+    "alinti": "Both the number and function of the satellite cell (SC) pool decrease with aging, and this decline exhibits significant subpopulation-specificity, with the Pax7Hi subpopulation showing preferential depletion."
+   },
+   {
+    "n": 20,
+    "ad": "Satellite cell attrition and skeletal muscle aging.",
+    "u": "https://europepmc.org/article/PMC/PMC13768341",
+    "tur": "Kullanıldı",
+    "alinti": "During aging, their self-renewal capacity significantly declines due to increased expression of cell cycle inhibitors, such as p21Cip1 (Cdkn1a) and p57Kip2 (Cdkn1c), leading to proliferation arrest."
+   },
+   {
+    "n": 21,
+    "ad": "Satellite cell attrition and skeletal muscle aging.",
+    "u": "https://europepmc.org/article/PMC/PMC13768341",
+    "tur": "Kullanıldı",
+    "alinti": "Regenerative capacity decline is also manifested as reduced differentiation efficiency: even when aged SCs proliferate, they often fail to fuse effectively into new myofibers or repair damaged ones, associated with dysre…"
+   },
+   {
+    "n": 22,
+    "ad": "Satellite cell attrition and skeletal muscle aging.",
+    "u": "https://europepmc.org/article/PMC/PMC13768341",
+    "tur": "Kullanıldı",
+    "alinti": "The deterioration of the aging microenvironment exacerbates satellite cell attrition and skeletal muscle functional decline."
+   },
+   {
+    "n": 23,
+    "ad": "Satellite cell attrition and skeletal muscle aging.",
+    "u": "https://europepmc.org/article/PMC/PMC13768341",
+    "tur": "Kullanıldı",
+    "alinti": "Furthermore, neuromuscular junction (NMJ) degeneration and diminished motor neuron innervation promote the conversion of fast-twitch to slow-twitch fibers, impairing contractile function."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Skeletal_muscle",
+   "https://openstax.org/details/books/biology-2e",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Signaling_Pathways/Skeletal_Muscle_Remodeling",
+   "https://europepmc.org/article/PMC/PMC13845862",
+   "https://europepmc.org/article/PMC/PMC13768341"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
