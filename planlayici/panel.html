@@ -1159,7 +1159,15 @@ function sabahBirak(){if(!window.ZB?.sabahKaydet||!hazir)return;const dur=al('zb
  ZB.sabahKaydet(JSON.stringify({soru:yzSoru(SABAH,durumu(8)),gmn:a('pl-gmn'),groq:a('zb-groq')}))}
 window.zbSabah=()=>{if(!window.ZB?.sabahOku||!hazir||kocta)return false;const t=ZB.sabahOku();if(!t)return false;
  try{goster(JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1)),()=>ZB.sabahSil());oneriSil();return true}catch(e){ZB.sabahSil();return false}};
-const gonder=async()=>{const t=$('istek').value.trim();if(kocta)return;$('istek').value='';if(hazir&&t){de('Cümle okunuyor…');if(await silOku(t)||await yerelKomut(t))return de('Hazır.');de('Yapay zekâya soruluyor…')}await sor(t);de('Hazır.')};
+const gonder=async()=>{
+ {// "2 buçuk saat sonra ..." / "45 dakika sonra ..." doğrudan hatırlatma
+  const c=$('istek').value.trim(),S={bir:1,iki:2,'üç':3,'dört':4,'beş':5,'altı':6,yedi:7,sekiz:8,'yarım':.5};
+  const x=c.toLocaleLowerCase('tr').match(/(\d+(?:[.,]5)?|bir|iki|üç|dört|beş|altı|yedi|sekiz|yarım)( buçuk)? ?(saat|dakika|dk)(?: ?ve)?(?: (\d+) ?(?:dakika|dk))? sonra(ya|sına)?/);
+  if(x&&!/planlama|koyma|çalış|ertele|taşı/i.test(c)&&hazir){
+   const n=(S[x[1]]??+x[1].replace(',','.'))+(x[2]?.5:0),t=Date.now()+Math.round(n*(x[3]==='saat'?60:1)+ +(x[4]||0))*6e4;
+   (V.hatirlat??=[]).push({zaman:Date.now(),t,ad:c});$('istek').value='';degisti('hatırlatma');
+   de('Hatırlatma kuruldu: '+new Date(t).toLocaleString('tr-TR',{weekday:'short',hour:'2-digit',minute:'2-digit'}));return}}
+const t=$('istek').value.trim();if(kocta)return;$('istek').value='';if(hazir&&t){de('Cümle okunuyor…');if(await silOku(t)||await yerelKomut(t))return de('Hazır.');de('Yapay zekâya soruluyor…')}await sor(t);de('Hazır.')};
 $('gonder').onclick=gonder;$('istek').onkeydown=e=>{if(e.key==='Enter')gonder()};
 window.zbSes=t=>{$('istek').value=t;gonder()};
 $('mik').onclick=()=>{if(window.ZB?.dinle)return ZB.dinle();const R=window.SpeechRecognition||window.webkitSpeechRecognition;
@@ -1288,7 +1296,15 @@ const mo=new MutationObserver(()=>{const u=$('uyari').children.length;oz.textCon
 document.querySelector('nav [data-s=ekle]').textContent='Dosya';
 $('cumle').placeholder='Dosya için not (ör. 2. sınıf, B şubesi)';$('anla').textContent='Dosyayı oku';
 // Tek kutu: komut → ekleme → yapay zekâ
-const gonder=async()=>{const t=$('istek').value.trim();if(!t||!hazir||kocta)return;$('istek').value='';$('anlasilan').textContent='';de('Cümle okunuyor…');
+const gonder=async()=>{
+ {// "2 buçuk saat sonra ..." / "45 dakika sonra ..." doğrudan hatırlatma
+  const c=$('istek').value.trim(),S={bir:1,iki:2,'üç':3,'dört':4,'beş':5,'altı':6,yedi:7,sekiz:8,'yarım':.5};
+  const x=c.toLocaleLowerCase('tr').match(/(\d+(?:[.,]5)?|bir|iki|üç|dört|beş|altı|yedi|sekiz|yarım)( buçuk)? ?(saat|dakika|dk)(?: ?ve)?(?: (\d+) ?(?:dakika|dk))? sonra(ya|sına)?/);
+  if(x&&!/planlama|koyma|çalış|ertele|taşı/i.test(c)&&hazir){
+   const n=(S[x[1]]??+x[1].replace(',','.'))+(x[2]?.5:0),t=Date.now()+Math.round(n*(x[3]==='saat'?60:1)+ +(x[4]||0))*6e4;
+   (V.hatirlat??=[]).push({zaman:Date.now(),t,ad:c});$('istek').value='';degisti('hatırlatma');
+   de('Hatırlatma kuruldu: '+new Date(t).toLocaleString('tr-TR',{weekday:'short',hour:'2-digit',minute:'2-digit'}));return}}
+const t=$('istek').value.trim();if(!t||!hazir||kocta)return;$('istek').value='';$('anlasilan').textContent='';de('Cümle okunuyor…');
  if(await silOku(t)||await yerelKomut(t))return de('Hazır.');
  const degisim=/(^| )(al|taşı|iptal|ertele|değiştir|kaydır|yok|koyma|mi|mı|mu|mü)( |\?|\.|$)/.test(kucuk(t));
  if(!degisim&&(cumleOku(t,new Date(),V.rutin.kalk)||sonraOku(t))&&!$('belge').files[0]){$('cumle').value=t;await $('anla').onclick();$('cumle').value=''}
