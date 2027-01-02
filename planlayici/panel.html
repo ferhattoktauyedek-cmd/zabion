@@ -89,7 +89,8 @@ function yer(bos, sure, en = 0, bitis = 1e9, tercih) {
 }
 
 function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
-  const uyarilar = [];
+  const uyarilar = []; let dunku = [];
+  const es = (k, x) => k.tur === 'rutin' && (k.rid && x.id ? k.rid === x.id : k.ad === x.ad);
   // Girdi temizliği: bozuk kayıt atlanır ve söylenir, diğerleri planlanır
   const gecerli = (L, kosul, tur) => (Array.isArray(L) ? L : []).filter(x => {
     const tamam = !!x && kosul(x);
@@ -137,8 +138,15 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       if (x.atla?.includes(gun) || x.bitis < gun || x.ayinGunu && t.getDate() !== x.ayinGunu) continue;
       if (!x.tarih && rutin.tatil?.includes(gun)) continue;
       if (x.tarih ? x.tarih !== gun : x.gunler && !x.gunler.includes(t.getDay())) continue;
-      if (i || bit(x) > bas) ekle(x.ad, dk(x.bas), bit(x), 'sabit', { hazirlik: sayi(x.hazirlik) });
+      if (i || bit(x) > bas) {
+        const xb = dk(x.bas), xs = bit(x), h = sayi(x.hazirlik);
+        for (const k of bloklar) if (k.tur === 'sabit' && xb - h < k.s && xs > k.b - (k.hazirlik || 0))
+          uyarilar.push(`${t.toLocaleDateString('tr-TR')}: ÇAKIŞMA: ${k.ad} (${saat(k.b)}–${saat(k.s)}) ile ${x.ad} (${x.bas}–${x.son}) üst üste biniyor (hazırlık dahil). Birini değiştirmeden bu gün geçerli değil.`);
+        for (const k of dunku) if (xb - h < k.s - 1440) uyarilar.push(`${t.toLocaleDateString('tr-TR')}: ÇAKIŞMA: gece süren ${k.ad} ile ${x.ad}.`);
+        ekle(x.ad, xb, xs, 'sabit', { hazirlik: h });
+      }
     }
+    dunku = bloklar.filter(k => k.tur === 'sabit' && k.s > 1440);
     const acik = id => gorevler.find(g => g.id === id && !g.bitti && g.yapildi !== gun && g.ertelendi !== gun && !(g.baslama > gun));
     const sabitle = (ad, b, s, id, hazirlik = 0) => {
       ekle(ad, b, s, 'gorev', { id, hazirlik });
@@ -149,7 +157,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       const b = eskiBas(k), s = eskiSon(k), h = sayi(k.hazirlik);
       if (b - h > bas || s <= bas || !bosMu(b - h, s)) continue;
       if (k.id !== undefined) { if (acik(k.id)) sabitle(k.ad, b, s, k.id, h) }
-      else if (k.tur === 'arge' || k.tur === 'rutin' && rutin.esnek.some(x => x.ad === k.ad)) ekle(k.ad, b, s, k.tur);
+      else if (k.tur === 'arge' || k.tur === 'rutin' && rutin.esnek.some(x => x.ad === k.ad)) ekle(k.ad, b, s, k.tur, { rid: k.rid });
     }
     // Onaylanan öneriler: görev duruyorsa ve yeri hâlâ boşsa
     for (const x of rutin.kabul) if (x.tarih === gun && (i || bit(x) > bas) && acik(x.id) && !bloklar.some(k => k.id === x.id && k.b === dk(x.bas))) {
@@ -159,8 +167,8 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     // "Kahvaltıdan sonra" gibi bağlı işler, bağlandığı iş yerleştikten sonra konur
     for (const x of [...(rutin.esnek || [])].sort((a, c) => !!a.sonra - !!c.sonra)) {
       // Zaten yerinde olan ya da bugün geçip giden rutin ikinci kez konmaz
-      if (bloklar.some(k => k.tur === 'rutin' && k.ad === x.ad)) continue;
-      if (!i && eski.some(k => k.tur === 'rutin' && k.ad === x.ad && eskiSon(k) <= bas)) continue;
+      if (bloklar.some(k => es(k, x))) continue;
+      if (!i && eski.some(k => es(k, x) && eskiSon(k) <= bas)) continue;
       if (x.atla?.includes(gun) || x.bitis < gun || x.gunler && !x.gunler.includes(t.getDay())) continue;
       if (!x.sonra && !i && dk(x.gec) < bas) continue;
       if (x.aralik > 1 && x.tbas && Math.round((t - new Date(x.tbas + 'T00:00')) / 864e5) % x.aralik !== 0) continue;
@@ -168,7 +176,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       if (x.sonra && !once) continue;
       // Önce istenen aralık; dolu ise aynı gün sonraki ilk boşluk
       const en = once ? once.s : dk(x.en);
-      const son = (once ? once.s + 90 : dk(x.gec)) + x.sure, onceki = tercih(k => k.tur === 'rutin' && k.ad === x.ad);
+      const son = (once ? once.s + 90 : dk(x.gec)) + x.sure, onceki = tercih(k => es(k, x));
       let sure = x.sure, b = yer(bos, sure, en, son, onceki);
       // Aralıkta yer yoksa süre en fazla %40 kısaltılır; aralık dışına taşınmaz
       const enKisa = Math.ceil(x.sure * 0.6 / 5) * 5;
@@ -176,7 +184,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       if (b === null) uyarilar.push(`${t.toLocaleDateString('tr-TR')}: ${x.ad} kendi saat aralığına sığmadı.`);
       else {
         if (sure < x.sure) uyarilar.push(`${t.toLocaleDateString('tr-TR')}: ${x.ad} ${sure} dakikaya kısaltıldı.`);
-        ekle(x.ad, b, b + sure, 'rutin');
+        ekle(x.ad, b, b + sure, 'rutin', { rid: x.id });
       }
     }
     // Uyku koruması: yatıştan önceki 1 saate ders ve Ar-Ge konmaz
@@ -221,13 +229,13 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     }
     const puan = (g.oncelik || 2) * 20 + Math.min(g.erteleme || 0, 5) * 4 +
       (son ? 100 / (Math.max(pay, 0) / 120 + 1) : 0) + (g.tip === 'gunluk' ? 10 : 0);
-    const gunAdet = son ? gunler.filter(d => d.t < son && d.bos().length).length + Math.max(0, Math.floor((son - bugun) / 864e5) - gunSayisi) : 1;
+    const gunAdet = son ? gunler.filter(d => (son - d.t) / 60000 >= dk(rutin.calBas || '09:00') + 30 && d.bos().length).length + Math.max(0, Math.floor((son - bugun) / 864e5) - gunSayisi) : 1;
     const tavan = son && tek ? Math.ceil(kalan / Math.max(1, gunAdet) / 10) * 10 : 1e9;
     // Teslim bu 7 günün ötesindeyse yalnız bu haftanın payı yerleştirilir, gerisi sonraki günlere kalır
     const simdilik = son && tek && son > ufuk
       ? Math.min(kalan, Math.max(30, Math.ceil(kalan * gunSayisi / Math.max(gunSayisi, gunAdet) / 10) * 10)) : kalan;
     return { ...g, dar: tek && son && pay < 0, tip: tek ? 'tek' : g.tip, son, kalan: simdilik, sonraya: kalan - simdilik, puan, tavan, gunluk_dk: {} };
-  }).sort((a, b) => b.puan - a.puan || b.sure - a.sure || String(a.id).localeCompare(String(b.id)));
+  }).sort((a, b) => b.puan - a.puan || (a.son || 8e15) - (b.son || 8e15) || (b.erteleme || 0) - (a.erteleme || 0) || String(a.olusturma || a.id).localeCompare(String(b.olusturma || b.id)) || b.sure - a.sure || String(a.id).localeCompare(String(b.id)));
 
   // Uzak sınavların bu haftaki payı günlere eşit bölünür
   const hedef = Math.ceil(isler.filter(g => g.son > ufuk && g.tip === 'tek').reduce((a, g) => a + g.kalan, 0) / gunSayisi / 10) * 10;
@@ -285,6 +293,8 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     if (ek === null) { isler.filter(sonraya).forEach(koy); return; }
     if (ek) { while (isler.filter(g => g.son && g.tip === 'tek').map(koy).includes(true)); return; }
     isler.forEach(g => { if (g.tip === 'gunluk') g.gunKalan = g.sure - (g.gunYapilan?.tarih === d.t.toLocaleDateString('sv') ? g.gunYapilan.dk : 0) - d.sabitDk(g.id) });
+    // Yetişmesi tehlikedeki, teslimi 48 saatten yakın işler önce yerleşir
+    isler.filter(g => g.tip === 'tek' && g.son > simdi && g.son - simdi < 1728e5).sort((a, b) => a.son - b.son).forEach(g => { while (koy(g)); });
     // Önce her işe bir parça, sonra günlük ve sıkışan işlere devam
     isler.filter(g => !sonraya(g) && (!sikisik || g.son && g.tip === 'tek')).forEach(koy);
     let ilerledi = true;
@@ -314,7 +324,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     gunler: gunler.map(d => ({
       tarih: d.t.toLocaleDateString('sv'),
       bloklar: d.bloklar.sort((a, b) => a.b - b.b).map(x => ({
-        ad: x.ad, tur: x.tur, id: x.id, bas: saat(x.b), son: saat(x.s), hazirlik: x.hazirlik || 0
+        ad: x.ad, tur: x.tur, id: x.id, rid: x.rid, bas: saat(x.b), son: saat(x.s), hazirlik: x.hazirlik || 0
       }))
     }))
   };
@@ -339,6 +349,7 @@ const iki = n => String(n).padStart(2, '0');
 const hm = m => iki(Math.floor(m / 60) % 24) + ':' + iki(m % 60);
 
 function oku(cumle, simdi = new Date(), kalk = '07:00') {
+  if (gecersizTarih(cumle, simdi)) return null;
   let s = ' ' + cumle.toLocaleLowerCase('tr').replace(/[’',!?]/g, ' ').replace(/akşma|aksam/g, 'akşam').replace(/her ?g[uü]n(?![a-zçğıöşü])/g, 'her gün').replace(/\s+/g, ' ').replace(/bir buçuk saat/g, '90 dakika').replace(/yarım saat(lik)?/g, '30 dakika').replace(/(\d)(de|da|te|ta)(?= |$)/g, '$1').trim() + ' ';
   if (/ boşum /.test(s)) return null;
   s = s.replace(/ yarından sonraki gün /, ' öbür gün ').replace(/ bir saat(lik)? (?!sonra)/, ' 1 saat ');
@@ -433,6 +444,17 @@ function oku(cumle, simdi = new Date(), kalk = '07:00') {
     oncelik: tarih ? 3 : 2
   };
 }
+const AYLAR_G = 'ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık';
+function gecersizTarih(c, simdi = new Date()) {
+  const m = c.toLocaleLowerCase('tr').match(new RegExp(`(?<![\\d.:])(\\d{1,2}) (${AYLAR_G})(?: (\\d{4}))?`));
+  if (!m) return null;
+  const ay = AYLAR_G.split('|').indexOf(m[2]), g = +m[1];
+  let y = m[3] ? +m[3] : simdi.getFullYear();
+  if (!m[3] && new Date(y, ay, g) < new Date(y, simdi.getMonth(), simdi.getDate())) y++;
+  const t = new Date(y, ay, g);
+  return t.getMonth() === ay && t.getDate() === g ? null : `${g} ${m[2]} ${y} diye bir tarih yok. Tarihi düzeltip yeniden yaz.`;
+}
+kok.gecersizTarih = gecersizTarih;
 kok.cumleOku = oku;
 if (typeof module !== 'undefined') module.exports = oku;
 })(globalThis);
@@ -562,7 +584,7 @@ function gunBul(t){if(/yarın/.test(t))return gunEk(1);if(/bugün/.test(t))retur
  for(let i=1;i<8;i++){const g=gunEk(i),a=GUNLER[new Date(g+'T12:00').getDay()];if(new RegExp(a+'(?![a-zçğıöşü])|'+a+'(ye|ya) ').test(t+' '))return g}return null}
 function kayitBul(q){q=q.replace(/['’](\S*)/g,'').trim();const k=q.replace(/(y?[ıiuüea]|n[ıiuü]|n?[ıiuü]n)$/,'');
  return q?[...(V.etkinlik||[]).filter(e=>e.tarih>=gunu()),...V.gorevler.filter(g=>!g.bitti)].find(x=>kucuk(x.ad).includes(q)||k.length>2&&kucuk(x.ad).includes(k)):null}
-function degistir(mesaj,yap){onceki=JSON.stringify({tam:1,g:V.gorevler,e:V.etkinlik||[],r:V.rutin});oncekiEsnek=null;yap();$('geri').hidden=false;degisti(mesaj);$('kocKart').textContent='✓ '+mesaj}
+function degistir(mesaj,yap){onceki=JSON.stringify({tam:1,g:V.gorevler,e:V.etkinlik||[],r:V.rutin,k:V.kayit,o:V.kabul});oncekiEsnek=null;yap();$('geri').hidden=false;degisti(mesaj);$('kocKart').textContent='✓ '+mesaj}
 const yazSaat=n=>String(n/60|0).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
 async function yerelKomut(c){const t=kucuk(c).trim().replace(/[.!?]+$/,'');let m;if(await window.haritaKomut?.(c)||await window.ekKomut?.(t))return true;const goster=x=>{$('kocKart').textContent=x;return true};
  if(/ne var|planım ne|programım/.test(t)){const g=gunBul(t)||gunu(),d=plan().gunler.find(d=>d.tarih===g);return goster(d?.bloklar.map(b=>b.bas+' '+b.ad).join('\n')||'Kayıt yok.')}
@@ -646,7 +668,7 @@ const tatil=t=>V.rutin.tatil=[...new Set([...(V.rutin.tatil||[]).filter(x=>x>=gu
 const istisna=(t,s)=>{(V.istisna??={})[t]=s;unut()};
 const gunPlani=t=>plan().gunler.find(d=>d.tarih===t)?.bloklar||[];
 const gunGorevleri=t=>[...new Map(gunPlani(t).filter(b=>b.id&&b.tur==='gorev').map(b=>[b.id,V.gorevler.find(g=>g.id===b.id)])).values()].filter(Boolean);
-const atla=(liste,ad,t)=>V.rutin[liste]=V.rutin[liste].map(x=>x.ad===ad?{...x,atla:[...(x.atla||[]),t]}:x);
+const atla=(liste,ad,t)=>V.rutin[liste]=V.rutin[liste].map(x=>(x.id===ad||x.ad===ad)?{...x,atla:[...(x.atla||[]),t]}:x);
 // Bir bloğu yalnız o gün için başka saate taşı
 function tasi(b,t,yeni){const sure=dak(b.son)-dak(b.bas);const e=(V.etkinlik||[]).find(e=>e.ad===b.ad&&e.tarih===t&&e.bas===b.bas);
  unut();
@@ -704,7 +726,7 @@ window.akilliKomut=async c=>{
   if(/ ve /.test(q)){for(const p of q.split(' ve '))await silAkisi(p);return true}return silAkisi(q)}
  if(/ (iptal( et)?|yapmayacağım) $/.test(s)){const q=s.replace(/ (iptal( et)?|yapmayacağım) $/,' ');
   if(tarih){const L=gunPlani(tarih).filter(b=>uyar(q,b.ad));if(!L.length)return bildir(`${gunAdi(tarih)} planında bu adda iş yok.`);
-   const S=await secim(gunAdi(tarih)+': yalnız bu gün iptal edilsin',L,b=>b.bas+' '+b.ad,L.length===1);if(S?.length)degistir('İptal edildi',()=>{S.forEach(b=>{const g=V.gorevler.find(g=>g.id===b.id),e=(V.etkinlik||[]).find(e=>e.ad===b.ad&&e.tarih===tarih);if(g)g.ertelendi=tarih;else if(e)sil({tur:'etkinlik',x:e});else atla(b.tur==='sabit'?'sabit':'esnek',b.ad,tarih)});unut()});return true}
+   const S=await secim(gunAdi(tarih)+': yalnız bu gün iptal edilsin',L,b=>b.bas+' '+b.ad,L.length===1);if(S?.length)degistir('İptal edildi',()=>{S.forEach(b=>{const g=V.gorevler.find(g=>g.id===b.id),e=(V.etkinlik||[]).find(e=>e.ad===b.ad&&e.tarih===tarih);if(g)g.ertelendi=tarih;else if(e)sil({tur:'etkinlik',x:e});else atla(b.tur==='sabit'?'sabit':'esnek',b.rid||b.ad,tarih)});unut()});return true}
   return silAkisi(q)}
  if((m=s.match(/^ (.+?) (bitirdim|tamamladım|yaptım) $/))&&!/yarısını/.test(s)){const L=V.gorevler.filter(g=>!g.bitti&&uyar(m[1],g.ad));if(!L.length)return bildir('Bu adda görev bulamadım.');
   const S=await secim('Tamamlandı olarak işaretlensin',L,g=>g.ad,L.length===1);if(S?.length)degistir('Tamamlandı',()=>S.forEach(g=>{g.yapildi=bugun;if(g.tip==='tek')g.bitti=true}));return true}
@@ -761,7 +783,7 @@ window.akilliKomut=async c=>{
 // Kalem: planda görünen her işi düzenle ya da sil
 window.blokDuzenle=async(b,t)=>{
  const g=V.gorevler.find(g=>g.id===b.id),e=(V.etkinlik||[]).find(e=>e.ad===b.ad&&e.tarih===t&&e.bas===b.bas);
- const liste=b.tur==='sabit'?'sabit':'esnek',r=!g&&!e&&V.rutin[liste].find(x=>x.ad===b.ad);
+ const liste=b.tur==='sabit'?'sabit':'esnek',r=!g&&!e&&V.rutin[liste].find(x=>b.rid?x.id===b.rid:x.ad===b.ad);
  if(!g&&!e&&!r&&b.tur!=='arge')return;
  const uzun=(dak(b.son)-dak(b.bas)+1440)%1440;
  const v=await pencere(b.ad,[{ad:'ad',etiket:'Ad',deger:b.ad},{ad:'bas',etiket:'Başlangıç',type:'time',deger:b.bas},{ad:'sure',etiket:g?'Bu bloğun süresi (dk)':'Süre (dk)',type:'number',inputMode:'numeric',deger:uzun},
@@ -805,20 +827,36 @@ function pencere(baslik,alanlar=[],{tamam='Kaydet',iptal='Vazgeç',sil,denetle}=
  d.onclose=()=>{d.remove();ok(sonuc)};d.showModal()})}
 const onayla=async(m,t='Evet',i='Vazgeç')=>!!await pencere(m,[],{tamam:t,iptal:i});
 // Eksik alanlar tamamlanır, boş kayıtlar atılır
+// Tüm kayıtlar (yapay zekâ dahil) buradan geçer
+const ST=s=>/^([01]?\d|2[0-3]):[0-5]\d$/.test(s),TR=s=>/^\d{4}-\d\d-\d\d$/.test(s)&&!isNaN(new Date(s+'T12:00'))&&new Date(s+'T12:00').toLocaleDateString('sv')===s;
+function temizle(r){
+ for(const k of ['sabit','esnek']){const say={};r.rutin[k]=(r.rutin[k]||[]).filter(x=>x&&x.ad&&(k==='sabit'?ST(x.bas)&&ST(x.son):+x.sure>0));
+  for(const x of r.rutin[k]){if(x.id&&!say[x.id]){say[x.id]=1;continue}const t=k+'|'+x.ad+'|'+(x.bas||x.en)+'|'+JSON.stringify(x.gunler||x.tarih||'');let n=0;while(say[t+'#'+n])n++;x.id=t+'#'+n;say[x.id]=1}}
+ if(r.etkinlik)r.etkinlik=r.etkinlik.filter(e=>e&&TR(e.tarih)&&ST(e.bas)&&ST(e.son));
+ r.gorevler=r.gorevler.filter(g=>g&&g.ad&&(g.bitti||+g.sure>0));
+ const M=new Map(r.gorevler.map(g=>[g.id,g]));
+ for(const g of r.gorevler){if(g.son&&(!TR(g.son.slice(0,10))||isNaN(new Date(g.son))))delete g.son;
+  if(g.yapilan!==undefined)g.yapilan=Math.min(Math.max(0,+g.yapilan||0),g.kez||1);
+  if(g.gunYapilan)g.gunYapilan.dk=Math.min(Math.max(0,+g.gunYapilan.dk||0),+g.sure||0);
+  const gor=new Set([g.id]);let o=g.onkosul;while(o!==undefined&&M.has(o)&&!gor.has(o)){gor.add(o);o=M.get(o).onkosul}
+  if(g.onkosul!==undefined&&(!M.has(g.onkosul)||o===g.id))delete g.onkosul}
+ for(const k of r.kayit||[])if(k.gercek!==undefined)k.gercek=Math.max(0,+k.gercek||0);
+ return r}
 function duzelt(v){const d=bos(),r={...d,...v,rutin:{...d.rutin,...v?.rutin}},L=x=>Array.isArray(x)?x.filter(Boolean):[];
  for(const k of ['gorevler','kayit','gecmis'])r[k]=L(r[k]);for(const k of ['sabit','esnek'])r.rutin[k]=L(r.rutin[k]);if(r.etkinlik)r.etkinlik=L(r.etkinlik);
  r.gecmis=r.gecmis.slice(-10).map(x=>({...x,gunler:(x.gunler||[]).slice(0,1).map(g=>({tarih:g.tarih,bloklar:(g.bloklar||[]).map(({bas,ad})=>({bas,ad}))}))}));
  if(r.ogrenme)r.ogrenme=r.ogrenme.filter(o=>!(o.r||[]).some(x=>/^bir /i.test(x.ad||'')));
- return r}
+ return temizle(r)}
 // Üç yönlü birleştirme: yalnız bir tarafın değiştirdiği alınır, ikisi de değiştirdiyse bu telefon
 const ayni=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sec=(t,y,u)=>ayni(y,t)?u:y;
 function birListe(t=[],y=[],u=[],anahtar){const M=L=>new Map(L.map(x=>[anahtar(x),x])),T=M(t),Y=M(y),U=M(u);
  return[...new Set([...U.keys(),...Y.keys()])].map(k=>sec(T.get(k),Y.get(k),U.get(k))).filter(x=>x!==undefined)}
 function birNesne(t={},y={},u={}){const r={};for(const k of new Set([...Object.keys(y),...Object.keys(u)])){const v=sec(t[k],y[k],u[k]);if(v!==undefined)r[k]=v}return r}
 function birlestir(t,y,u){const r=birNesne(t,y,u),L=(k,a)=>{if(y[k]||u[k])r[k]=birListe(t[k],y[k],u[k],a)};
- L('gorevler',x=>x.id);L('etkinlik',x=>x.id??x.ad+x.tarih+x.bas);L('kayit',x=>x.zaman+'|'+x.id);L('gecmis',x=>x.zaman);L('kabul',x=>x.id+x.tarih+x.bas);
- r.rutin=birNesne(t.rutin,y.rutin,u.rutin);r.istisna=birNesne(t.istisna,y.istisna,u.istisna);return r}
-const taban=()=>{try{return JSON.parse(al('pl-taban'))||{}}catch(e){return{}}};
+ L('gorevler',x=>x.id);L('etkinlik',x=>x.id??x.ad+x.tarih+x.bas);L('kayit',x=>x.zaman+'|'+x.id);L('gecmis',x=>x.zaman);L('hatirlat',x=>x.zaman);L('kabul',x=>x.id+x.tarih+x.bas);
+ r.rutin=birNesne(t.rutin,y.rutin,u.rutin);r.istisna=birNesne(t.istisna,y.istisna,u.istisna);
+ for(const k of ['sabit','esnek'])r.rutin[k]=birListe(t.rutin?.[k],y.rutin?.[k],u.rutin?.[k],x=>x.id);return r}
+const taban=()=>{try{const t=JSON.parse(al('pl-taban'));return t?duzelt(t):{}}catch(e){return{}}};
 let deneme=0;
 async function yukle(){
  const yerel=al('pl-veri');if(yerel)try{V=duzelt(JSON.parse(yerel))}catch(e){koy('pl-bozuk',yerel);localStorage.removeItem('pl-bekliyor');de('Telefondaki kayıt bozuk, yedeği saklandı.')}
@@ -826,14 +864,18 @@ async function yukle(){
  try{const r=await iste();
   if(r.ok){const j=await r.json();
    const uzak=duzelt(JSON.parse(coz(j.content)));
-   if(al('pl-bekliyor')){V=birlestir(taban(),V,uzak);sha=j.sha;koy('pl-sha',sha);koy('pl-taban',JSON.stringify(uzak));hazir=true;kaydet()}
+   if(al('pl-bekliyor')){V=birlestir(taban(),V,uzak);sha=j.sha;koy('pl-sha',sha);koy('pl-taban',JSON.stringify(uzak));hazir=true;kaydet(true)}
    else{V=uzak;sha=j.sha;koy('pl-sha',sha);koy('pl-veri',JSON.stringify(V));koy('pl-taban',JSON.stringify(V));de('Depodan yüklendi.')}}
   else if(r.status===404){sha=undefined;de('Depoda henüz kayıt yok. İlk kayıtta oluşacak.')}
   else return de('Depo okunamadı (hata '+r.status+'). Anahtarı kontrol et.');
   hazir=true;
  }catch(e){hazir=!!yerel;de('Bağlantı yok. Telefondaki son kayıt gösteriliyor.')}
 }
-function kaydet(){
+function kaydet(birlesme){
+ temizle(V);
+ // Yeni bir çakışma getiren değişiklik kaydedilmez (7 günlük plan içinde)
+ const eski=al('pl-veri');if(eski&&birlesme!==true){const C=()=>plan().uyarilar.filter(u=>u.includes('ÇAKIŞMA')),yeniV=V,sonra=C();V=duzelt(JSON.parse(eski));const once=C(),fark=sonra.filter(u=>!once.includes(u));
+  if(fark.length){ciz();pencere('Kaydedilmedi, saatler çakışıyor\n'+fark.join('\n'),[],{tamam:'Anladım',iptal:null});return}V=yeniV}
  koy('pl-veri',JSON.stringify(V));koy('pl-bekliyor','1');de('Kaydediliyor…');
  sira=sira.then(async()=>{try{const metin=JSON.stringify(V,null,1);
   const r=await iste({method:'PUT',body:JSON.stringify({message:'Planlayıcı kaydı',content:kodla(metin),sha})});
@@ -877,26 +919,27 @@ function acikCiz(){const a=$('acik'),L=acikHesapla();a.textContent='';a.hidden=!
 // Aynı uyarı her gün tekrar etmesin
 function grupla(U){const G={},D=[];for(const u of U){const m=u.match(/^[\d.]+: (.+) kendi saat aralığına sığmadı\.$/);if(m)G[m[1]]=(G[m[1]]||0)+1;else if(!/teslime yetişmiyor/.test(u))D.push(u)}
  return[...D,...Object.entries(G).map(([a,n])=>`${a}: ${n} gün kendi saat aralığına sığmıyor. Saatini Ayarlar’dan değiştirebilirsin.`)]}
-const cakismalar=()=>{const E=(V.etkinlik||[]).filter(e=>e.tarih>=gunu());return E.flatMap((x,i)=>E.slice(i+1).filter(y=>x.tarih===y.tarih&&x.bas<y.son&&y.bas<x.son).map(y=>`${x.ad} ve ${y.ad} (${tarihli(x.tarih+'T12:00')} ${y.bas})`))};
+const cakismalar=()=>{const E=(V.etkinlik||[]).filter(e=>e.tarih>=gunu(new Date(Date.now()-864e5))).map(e=>{const a=new Date(e.tarih+'T'+e.bas).getTime();let b=new Date(e.tarih+'T'+e.son).getTime();if(b<=a)b+=864e5;return{...e,a:a-(+e.hazirlik||0)*6e4,b}});return E.flatMap((x,i)=>E.slice(i+1).filter(y=>x.a<y.b&&y.a<x.b).map(y=>`${x.ad} ve ${y.ad} (${tarihli(x.tarih+'T12:00')} ${y.bas})`))};
 let bilinenCakisma=null;
 function degisti(neden){
  de('Plan yerleştiriliyor…');
  V.gecmis=[...V.gecmis,{zaman:Date.now(),neden,gunler:plan().gunler.slice(0,1).map(x=>({tarih:x.tarih,bloklar:x.bloklar.map(({bas,ad})=>({bas,ad}))}))}].slice(-10);
  kaydet();ciz();
 }
-async function isaretle(g,sonuc,blok){
+async function isaretle(g,sonuc,blok,sessiz){
  const dk=t=>+t.slice(0,2)*60+ +t.slice(3),uzun=(dk(blok.son)-dk(blok.bas)+1440)%1440;
  let gercek,tam=false,toplam,calisilan;
- if(sonuc==='yapildi'){const v=await pencere(g.ad,[{ad:'dk',etiket:'Kaç dakika çalıştın?',type:'number',deger:uzun,inputMode:'numeric'},...(g.tip==='haftalik'?[]:[{ad:'is',etiket:'İşin kaç dakikalık kısmı bitti?',type:'number',deger:uzun,inputMode:'numeric'}])],{denetle:v=>v.is&&!(+v.is>=0)?'Biten kısım sıfır ya da daha büyük olmalı.':''});if(!v)return;gercek=+v.dk>0?+v.dk:uzun;calisilan=gercek;
+ if(sonuc==='yapildi'){const v=sessiz?{dk:uzun}:await pencere(g.ad,[{ad:'dk',etiket:'Kaç dakika çalıştın?',type:'number',deger:uzun,inputMode:'numeric'},...(g.tip==='haftalik'?[]:[{ad:'is',etiket:'İşin kaç dakikalık kısmı bitti?',type:'number',deger:uzun,inputMode:'numeric'}])],{denetle:v=>v.is&&!(+v.is>=0)?'Biten kısım sıfır ya da daha büyük olmalı.':''});if(!v)return;gercek=+v.dk>0?+v.dk:uzun;calisilan=gercek;
+  onceki=JSON.stringify({tam:1,g:V.gorevler,e:V.etkinlik||[],r:V.rutin,k:V.kayit,o:V.kabul,po:al('pl-onceki')||'[]',iz:al('pl-izle')||'[]'});oncekiEsnek=null;
   const biten=v.is?Math.round(+v.is):uzun;
   if(g.tip==='gunluk'){const t=g.gunYapilan?.tarih===gunu()?g.gunYapilan.dk:0;g.gunYapilan={tarih:gunu(),dk:t+biten};if(t+biten>=g.sure){g.yapildi=gunu();tam=t===0;toplam=gercek}}
   else if(g.tip!=='haftalik'&&g.sure-biten>0){g.sure-=biten;g.harcanan=(g.harcanan||0)+gercek;g.kismi=true}
   else{tam=true;toplam=(g.harcanan||0)+gercek;g.yapildi=gunu();if(g.tip!=='haftalik')g.bitti=true}}
- else{g.ertelendi=gunu();g.erteleme=(g.erteleme||0)+1}
+ else{onceki=JSON.stringify({tam:1,g:V.gorevler,e:V.etkinlik||[],r:V.rutin,k:V.kayit,o:V.kabul,po:al('pl-onceki')||'[]',iz:al('pl-izle')||'[]'});oncekiEsnek=null;g.ertelendi=gunu();g.erteleme=(g.erteleme||0)+1}
  V.kabul=(V.kabul||[]).filter(x=>!(x.id===g.id&&x.tarih===gunu()&&x.bas===blok.bas));
  koy('pl-izle',JSON.stringify(JSON.parse(al('pl-izle')||'[]').filter(x=>!(x.id===g.id&&x.bas===blok.bas))));
  koy('pl-onceki',JSON.stringify(eskiPlan().map(d=>d.tarih===(blok.tarih||gunu())?{...d,bloklar:d.bloklar.filter(x=>!(x.id===g.id&&x.bas===blok.bas))}:d)));
- V.kayit.push({id:g.id,ad:g.ad,sonuc,gercek:tam?toplam:gercek,dk:calisilan,gun:blok.tarih||gunu(),tam,saat:+blok.bas.slice(0,2),zaman:Date.now()});degisti(g.ad+' '+sonuc);
+ V.kayit.push({id:g.id,ad:g.ad,sonuc,gercek:tam?toplam:gercek,dk:calisilan,gun:blok.tarih||gunu(),tam,saat:+blok.bas.slice(0,2),zaman:Date.now()});$('geri').hidden=false;degisti(g.ad+' '+sonuc);
 }
 // Android uygulamasında: planı bildirim olarak telefona kurar
 const dak=t=>+t.slice(0,2)*60+ +t.slice(3);
@@ -908,13 +951,23 @@ function izle(p){const n=Date.now(),L=JSON.parse(al('pl-izle')||'[]').filter(b=>
  for(const d of p.gunler.slice(0,2))for(const b of d.bloklar)if(b.id&&!L.some(x=>x.id===b.id&&an(d.tarih,b.bas)<bitisAn(x)&&an(d.tarih,b.son)>an(x.tarih,x.bas)))L.push({...b,tarih:d.tarih});
  koy('pl-izle',JSON.stringify(L));return L}
 function bildir(p,I){if(!window.ZB||!hazir)return;const once=V.rutin.once??15,n=Date.now(),L=[];
- for(const d of p.gunler)for(const b of d.bloklar){const bas=an(d.tarih,b.bas),h=b.hazirlik+once;L.push({t:bas-h*60000,b:b.ad,m:`${b.bas}–${b.son}${h?' · '+h+' dk sonra':''}`})}
- for(const b of I)L.push({t:bitisAn(b),t_:1,b:b.ad,m:'Bitti mi? Açıp işaretle.'});
- for(const d of p.gunler){const o=d.bloklar.slice(0,6).map(b=>b.bas+' '+b.ad).join(', ');if(o)L.push({t:an(d.tarih,V.rutin.kalk)+3e5,t_:1,b:'Günaydın, bugünün planı',m:o});L.push({t:new Date(d.tarih+'T21:30').getTime(),t_:1,b:'Gün özeti',m:'Yaptıklarını işaretle, yarına bak.'})}
+ for(const d of p.gunler)for(const b of d.bloklar){const bas=an(d.tarih,b.bas),h=b.hazirlik+once;const uyan=new Date(d.tarih+'T'+(V.istisna?.[d.tarih]||V.rutin.kalk)).getTime();L.push({t:Math.max(bas-h*60000,uyan),b:b.ad,m:`${b.bas}–${b.son}${h?' · '+h+' dk sonra':''}`})}
+ for(const b of I)L.push({k:b.id+'|'+b.tarih+'|'+b.bas,t:bitisAn(b),t_:1,b:b.ad,m:'Bitti mi? Açıp işaretle.'});
+ for(const d of p.gunler){const o=d.bloklar.slice(0,6).map(b=>b.bas+' '+b.ad).join(', ');if(o)L.push({t:an(d.tarih,V.rutin.kalk)+3e5,t_:1,b:'Günaydın, bugünün planı',m:o});const kalan=[...new Set([...d.bloklar.filter(b=>b.tur==='gorev'),...I.filter(b=>b.tarih===d.tarih)].map(b=>b.ad))];L.push({t:new Date(d.tarih+'T21:30').getTime(),t_:1,b:'Gün özeti',m:kalan.length?'Henüz işaretlenmedi: '+kalan.join(', '):'Bugün bekleyen görev yok.'});L.push({t:new Date(d.tarih+'T'+(V.istisna?.[d.tarih]||V.rutin.kalk)).getTime(),t_:1,b:'Uyanma vakti',m:'Günaydın'});for(const h of V.hatirlat||[])if(gunu(new Date(h.t))===d.tarih)L.push({t:h.t,t_:1,b:'Hatırlatma',m:h.ad})}
  const uzak=gunu(new Date(n+30*864e5)),yakin=p.gunler.map(d=>d.tarih);
  for(const e of V.etkinlik||[]){if(e.tarih<gunu()||e.tarih>uzak)continue;const o=new Date(e.tarih+'T20:00');o.setDate(o.getDate()-1);L.push({t:o.getTime(),t_:1,b:'Yarın: '+e.ad,m:e.bas+'–'+e.son});
   if(!yakin.includes(e.tarih))L.push({t:new Date(e.tarih+'T'+e.bas).getTime()-(once+60)*60000,b:e.ad,m:e.bas+'–'+e.son})}
  ZB.kur(JSON.stringify(L.filter(x=>x.t>n).sort((a,b)=>a.t-b.t).slice(0,200).map(({t_,...x})=>t_?{...x,baslik:x.m.startsWith('Bitti')?'Yaptın mı? '+x.b:x.b}:x)))}
+window.zbCevap=async()=>{if(!window.ZB?.cevapAl||!hazir)return;for(const s of ZB.cevapAl().split('\n')){const[sonuc,id,tarih,bas]=s.split('|');const b=JSON.parse(al('pl-izle')||'[]').find(x=>String(x.id)===id&&x.tarih===tarih&&x.bas===bas),g=b&&V.gorevler.find(g=>g.id===b.id);if(g)await isaretle(g,sonuc,b,true)}};
+async function hatirlatma(c){const s=c.toLocaleLowerCase('tr').replace(/['’]/g,' ');
+ if(!/hatırlat|bildirim (at|gönder)|uyar\b|uyandır|(ycam|ycem|[ae]c[ae]ğım|[ae]ceğim)(\s|$)/.test(s)||/sınav|randevu|ders|toplantı|teslim|çalış/.test(s))return false;
+ const m=s.match(/(?:saat\s*(\d{1,2})(?:[.:](\d\d))?|(\d{1,2})(?:[.:](\d\d))?\s*(?:de|da|te|ta|ye|ya)(?=\s|$))/);if(!m)return false;
+ let h=+(m[1]||m[3]);const dk=+(m[2]||m[4]||0);if(h>23||dk>59)return false;
+ const aksam=/akşam|gece/.test(s),belli=h>12||aksam||/sabah|uyandır/.test(s);if(aksam&&h<12)h+=12;
+ let saat=String(h).padStart(2,'0')+':'+String(dk).padStart(2,'0');
+ if(!belli){const v=await pencere('Sabah mı akşam mı? Saati kontrol et',[{ad:'s',etiket:'Saat',type:'time',deger:saat}]);if(!v)return true;saat=v.s}
+ const t=new Date();if(/yarın/.test(s))t.setDate(t.getDate()+1);const[x,y]=saat.split(':');t.setHours(+x,+y,0,0);if(t<new Date())t.setDate(t.getDate()+1);
+ (V.hatirlat??=[]).push({zaman:Date.now(),t:+t,ad:c});$('cumle').value='';degisti('hatırlatma');de(`Hatırlatma kuruldu: ${t.toLocaleDateString('tr-TR')} ${saat}`);return true}
 function sorCiz(){const a=$('soru');a.textContent='';for(const b of JSON.parse(al('pl-izle')||'[]')){const g=V.gorevler.find(g=>g.id===b.id);if(!g||bitisAn(b)>Date.now())continue;
  const k=el('p',`Yaptın mı? ${b.ad} (${b.bas}–${b.son}) `,a);el('button','Yaptım',k).onclick=()=>isaretle(g,'yapildi',b);el('button','Yapamadım',k).onclick=()=>isaretle(g,'ertelendi',b)}}
 // Bugün ekranındaki büyük kart: süren ya da sıradaki iş
@@ -1021,6 +1074,8 @@ function ogunAyarla(n){if(n<3||n>5)return null;const o=(ad,en,gec,sure)=>({ad,en
  V.rutin.esnek=[...L,...V.rutin.esnek.filter(x=>!/kahvaltı|öğle|akşam yemeği|öğün|kuşluk/i.test(x.ad))];return 'Günde '+n+' öğün ayarlandı (saatleri Ayarlar → Rutinim’den değiştirebilirsin)'}
 const tarihli=t=>new Date(t).toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'});
 $('anla').onclick=async()=>{
+  if(hazir&&await hatirlatma($('cumle').value))return;
+  const th=gecersizTarih($('cumle').value);if(th)return de(th);
  if(!hazir)return de('Veri yüklenmeden kaydedilmez.');
  if($('belge').files[0])return belgeOku();
  const satir=$('cumle').value.split('\n').map(s=>s.trim()).filter(Boolean);if(!satir.length)return;
@@ -1060,7 +1115,7 @@ async function silOku(c){if(await window.akilliKomut?.(c))return true;const m=ku
  const hepsi=[...V.gorevler.filter(g=>!g.bitti),...(V.etkinlik||[]),...(gun?[]:[...V.rutin.esnek,...V.rutin.sabit])],L=q?hepsi.filter(uy):[];
  if(!L.length){await onayla(`“${q}” adında kayıt bulamadım.`,'Tamam','');return true}
  if(!await onayla('Silinsin mi?\n'+L.map(x=>x.ad+(x.tarih?' ('+x.tarih+')':'')).join('\n'),'Sil'))return true;
- onceki=JSON.stringify({tam:1,g:V.gorevler,e:V.etkinlik||[],r:V.rutin});const k=x=>!L.includes(x);
+ onceki=JSON.stringify({tam:1,g:V.gorevler,e:V.etkinlik||[],r:V.rutin,k:V.kayit,o:V.kabul});const k=x=>!L.includes(x);
  V.gorevler=V.gorevler.filter(k);V.etkinlik=(V.etkinlik||[]).filter(k);V.rutin={...V.rutin,esnek:V.rutin.esnek.filter(k),sabit:V.rutin.sabit.filter(k)};
  $('geri').hidden=false;degisti('silindi');return true}
 // Koç: istek al, hemen yanıt ver, arkada çalış, bitince bildir
@@ -1068,7 +1123,7 @@ let kocta=false;
 const durumu=(gun=3)=>({ayar:{bos:V.rutin.bos??180,arge:V.rutin.arge??180,toplam:V.rutin.toplam??360,kalk:V.rutin.kalk,yat:V.rutin.yat},rutinler:V.rutin.esnek,dersler:V.rutin.sabit,etkinlikler:(V.etkinlik||[]).filter(e=>e.tarih>=gunu()),gorevler:V.gorevler.filter(g=>!g.bitti).map(g=>({ad:g.ad,dakika:g.sure,tip:g.tip,son:g.son,erteleme:g.erteleme})),plan:plan().gunler.slice(0,gun).map(d=>({tarih:d.tarih,isler:d.bloklar.map(b=>b.bas+'-'+b.son+' '+b.ad)}))});
 const tarif=r=>r.tur==='tasi'?`Taşı: ${r.ad} → ${r.tarih} ${r.bas}`:r.tur==='iptal'?`İptal: ${r.ad} (${r.tarih})`:r.tur==='sil'?'Sil: '+r.ad:r.tur==='sure'?`${r.ad}: kalan ${r.saat} saat`:r.tur==='ayar'?({bos:'Günlük boş zaman',arge:'Ar-Ge bloğu',toplam:'Günlük çalışma üst sınırı'})[r.anahtar]+': '+saatYaz(r.dakika):anlat(r);
 function uygula(L){
- onceki=JSON.stringify({tam:1,g:V.gorevler,e:V.etkinlik||[],r:V.rutin});oncekiEsnek=null;V.etkinlik??=[];
+ onceki=JSON.stringify({tam:1,g:V.gorevler,e:V.etkinlik||[],r:V.rutin,k:V.kayit,o:V.kabul});oncekiEsnek=null;V.etkinlik??=[];
  L.forEach((r,i)=>{const es=x=>kucuk(x.ad)===kucuk(r.ad),id=Date.now()+i;
   if(r.tur==='sil'){V.rutin.esnek=V.rutin.esnek.filter(x=>!es(x));V.rutin.sabit=V.rutin.sabit.filter(x=>!es(x));V.gorevler=V.gorevler.filter(x=>!es(x));V.etkinlik=V.etkinlik.filter(x=>!es(x))}
   else if(r.tur==='tasi'){const e=V.etkinlik.find(es);if(e){const c=calismasi(e),s=dak(e.son)-dak(e.bas),n=Math.min(1439,dak(r.bas)+s);Object.assign(e,{tarih:r.tarih,bas:r.bas,son:yazSaat(n)});if(c)c.son=r.tarih+'T'+r.bas}}
@@ -1110,7 +1165,7 @@ window.zbSes=t=>{$('istek').value=t;gonder()};
 $('mik').onclick=()=>{if(window.ZB?.dinle)return ZB.dinle();const R=window.SpeechRecognition||window.webkitSpeechRecognition;
  if(!R||window.ZB){$('kocKart').textContent='Ses düğmesi için APK’yı güncelle. Şimdilik klavyendeki mikrofonu kullan.';return}
  const r=new R();r.lang='tr-TR';r.onresult=e=>zbSes(e.results[0][0].transcript);r.onerror=()=>$('kocKart').textContent='Ses alınamadı.';r.start()};
-$('geri').onclick=()=>{const t=JSON.parse(onceki);if(t.tam){V.gorevler=t.g;V.etkinlik=t.e;V.rutin=t.r;$('geri').hidden=true;$('anlasilan').textContent='Geri alındı.';return degisti('geri alındı')}if(oncekiEsnek){V.rutin.esnek=oncekiEsnek;oncekiEsnek=null}const g=JSON.parse(onceki);[V.gorevler,V.etkinlik,V.istisna]=g;if(g[3])V.rutin.sabit=g[3];$('geri').hidden=true;$('anlasilan').textContent='Geri alındı.';degisti('geri alındı')};
+$('geri').onclick=()=>{const t=JSON.parse(onceki);if(t.tam){V.gorevler=t.g;V.etkinlik=t.e;V.rutin=t.r;if(t.k)V.kayit=t.k;if('o' in t)V.kabul=t.o;if(t.po!==undefined){koy('pl-onceki',t.po);koy('pl-izle',t.iz)}$('geri').hidden=true;$('anlasilan').textContent='Geri alındı.';return degisti('geri alındı')}if(oncekiEsnek){V.rutin.esnek=oncekiEsnek;oncekiEsnek=null}const g=JSON.parse(onceki);[V.gorevler,V.etkinlik,V.istisna]=g;if(g[3])V.rutin.sabit=g[3];$('geri').hidden=true;$('anlasilan').textContent='Geri alındı.';degisti('geri alındı')};
 $('belge').onchange=()=>{$('onizleme').textContent=$('belge').files[0]?'Dosya seçildi. Kutuya detayını yaz, sonra Ekle’ye bas.':''};
 async function belgeOku(){
  const f=$('belge').files[0],o=$('onizleme');if(!f)return;o.textContent='';
@@ -1290,7 +1345,7 @@ function cal(b){
  const k=b.tarih+'|'+b.ad+'|'+b.bas,pencere_=el('dialog','',document.body);
  el('h2',b.ad,pencere_);el('p',`${b.bas} – ${b.son}`+(b.hazirlik?` · ${b.hazirlik} dk hazırlık`:''),pencere_);
  const s=el('div','',pencere_);s.className='dugmeler';
- const titre=()=>navigator.vibrate?.([700,300]);titre();const z=setInterval(titre,1000);
+ let ac;try{ac=new AudioContext()}catch(e){}const titre=()=>{navigator.vibrate?.([700,300]);if(!ac)return;const o=ac.createOscillator(),k=ac.createGain();o.frequency.value=880;k.gain.setValueAtTime(.5,ac.currentTime);k.gain.exponentialRampToValueAtTime(.01,ac.currentTime+.9);o.connect(k).connect(ac.destination);o.start();o.stop(ac.currentTime+.9)};titre();const z=setInterval(titre,1000);
  const bitir=()=>{clearInterval(z);navigator.vibrate?.(0);pencere_.close();pencere_.remove();acik=false};
  const dugme=(ad,fn,c)=>{const d=el('button',ad,s);d.type='button';d.className=c||'';d.onclick=()=>{bitir();fn()}};
  const g=V.gorevler.find(g=>g.id===b.id);
@@ -1307,3 +1362,4 @@ setInterval(bak,5000);
 
 </script>
 </html>
+
