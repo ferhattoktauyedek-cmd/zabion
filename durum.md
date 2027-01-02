@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 02.01.2027 18:59:14 · güncellendi: planlayici/panel.html · Birleştirmeli eşitleme, süre önerisi, sade simgeler.
 - 02.01.2027 18:28:00 · güncellendi: planlayici/panel.html · Birleştirmeli eşitleme, süre önerisi, sade simgeler.
 - 02.01.2027 18:27:48 · güncellendi: planlayici/motor.js · Öğün aralığı korunur, ileri güne erteleme ve hazırlık sırasında kararlılık.
 - 02.01.2027 18:05:14 · APK dosyaları yazıldı (android/ ve .github/workflows/apk.yml)
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 31.12.2026 15:22:46 · güncellendi: core/core.html · Kalan çerçeve türlerine puanlama ve beş çerçeveye elle seçilmiş görsel eklendi (telefonda denenmedi).
 - 31.12.2026 15:07:28 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
 - 31.12.2026 14:35:52 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
-- 31.12.2026 14:21:12 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
