@@ -27931,5 +27931,126 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n54": {
+  "baslik": "Havalandırma parankiması",
+  "baglanti": [
+   "g6",
+   "Hücreler ve virüslerBitki hücresi",
+   "n43",
+   "n50",
+   "n51",
+   "orbGövde",
+   "orbYaprak"
+  ],
+  "metin": "## Havalandırma parankimasına giriş ve temel sorun\nBitkilerin toprak altı organları, özellikle kökleri, normal gelişim süreçleri için oksijene mutlak suretle ihtiyaç duyar. Toprak su baskınına uğradığında veya aşırı suya doygun hâle geldiğinde, toprak mikroorganizmaları oksijeni difüzyonun gerçekleşebileceğinden çok daha hızlı bir şekilde tüketir. Bu hızlı tüketim sonucunda kök çevresinde **hipoksi**, yani yetersiz oksijen durumu gelişir ve bu durum sulak alan topraklarının en belirgin özelliklerinden birini oluşturur. [1]\n\n\nOksijenin tükenmesi, bitkiler için ölümcül olabilecek metabolik krizleri tetikler çünkü kök hücreleri aerobik solunum için dış ortamdan sürekli oksijen almak zorundadır. Su baskını altındaki topraklarda oksijen difüzyonunun engellenmesi, kökler ile gövde arasında gaz alışverişini imkânsız hale getiren yüksek bir **gaz difüzyon direnci** yaratır. Bu direnç, kök uçlarına ve batık dokulara O₂ taşınmasını durdurarak bitkinin hayatta kalmasını doğrudan tehdit eden temel fiziksel engeli oluşturur. [2]\n\n\nBu yaşamsal sorunun aşılabilmesi için bitkiler, yukarıdaki organları ile suya batmış dokuları arasında kesintisiz bir gaz akışı sağlayan adaptasyonlar geliştirmiştir. Bu adaptasyonların başında, yapraklar ve gövdeden köklere kadar uzanan **kök ve gövde arası iç iletişim yolu** gelir; bu yol, oksijen, karbondioksit ve etilen gibi gazların bitki içinde taşınması için geniş hava kanalları ve boşluklar ağı sunar. Bazı sulak alan bitkilerinde ise bu iç iletişim yolu sayesinde, yapraklar ile rizomlar arasında devasa bir atmosferik hava kütle akışı (mass flow) gerçekleşir ve böylece kök hücrelerinin oksijen ihtiyacı karşılanır. [3]\n\n## Havalandırma parankimasının oluşum mekanizmaları\nHavalandırma parankimasının oluşumu, bitki bünyesinde iki farklı morfolojik ve biyokimyasal yolak üzerinden gerçekleşir. Bu mekanizmaların ilki, belirli kök korteks hücrelerinin programlanmış hücre ölümü (**hücre ölümü**) geçirmesiyle şekillenen lizijenik yoldur. Lizijenik süreçte, hücrelerin ölmesi ve ardından lizise uğraması neticesinde hava dolgulu boşluklar meydana gelir. [4]\n\n\nOluşumun ikinci yolu ise şizojenik yol olup, bu süreçte hücrelerin birbirinden ayrılması temel alıntıdır. Şizojenik **havalandırma parankiması**, hücrelerin orta lamelinde bulunan pektik maddelerin ayrışması ve bozulmasıyla ortaya çıkar. Bu pektin hidrolizi, komşu hücrelerin birbirine tutunmasını sağlayan bağların kopmasına ve dolayısıyla hücreler arası boşlukların genişlemesine neden olur. [5]\n\n\nHücrelerin ayrışması ve liziz süreçlerinin her ikisi de bitkinin doku mimarisinde devasa boşlukların açılmasını sağlar. Bu yapısal değişimler sonucunda oluşan **hücreler arası boşluklar**, yapraklar ile kökler arasında kesintisiz bir gaz akış rotası çizer. Böylece bitki, zorlu çevresel koşullarda dahi iç gaz difüzyon direncini kırarak oksijen iletimini sürdürür. [6]\n\n## Su baskını stresi ve biyokimyasal tetikleyiciler\nToprak suya doyduğunda veya su baskınına uğradığında, mikroorganizmaların oksijeni difüzyon hızından daha çabuk tüketmesi nedeniyle ortamda **hipoksi** (düşük oksijen) gelişir. Bu koşul, köklerde gaz değişimini zorlaştırarak iç **etilen** (temel bitki hormonu) birikimini tetikler; çünkü dışarıya yayılamayan bu gaz doku içinde hapsolur. Etilen birikiminin temel sebebi, artan etilen biyosentezi ile birlikte köklerdeki **gaz difüzyon kısıtı** (gazların yayılmasını engelleyen direnç) durumunun birleşmesidir. Eğer bu gaz difüzyon kısıtı ve etilen birikimi gerçekleşmezse, bitki düşük oksijen sinyalini alamaz ve sonraki uyum süreçleri aksar. [7]\n\n\n\nBiriken etilen molekülü, korteks hücrelerinde **RBOHH** (H-clade respiratory burst oxidase homologs) genlerinin transkripsiyonel aktivasyonunu uyararak **ROS** (**reaktif oksijen türleri**) sinyalleşmesini tetikler. Bu süreçte etilen, kök korteksindeki **hidrojen peroksit** ($H_2O_2$) ve **Süperoksit radikali** ($O_2^{\\cdot-}$) gibi reaktif oksijen türlerinin üretimini doğrudan artırır. Bu mekanizmanın aksaması, hücreleri programlı ölüme götürecek kimyasal sinyallerin eksik kalmasına ve dolayısıyla havalandırma parankimasının oluşturulamamasına yol açar.\n\n\n\nHücre içi **sitozolik $Ca^{2+}$** (sitoplazmada serbest halde bulunan kalsiyum iyonu) seviyesindeki geçici artış, **apoplast** (hücre çeperleri ve hücreler arası boşluklardan oluşan sürekli ağ) bölgesinden sitozole doğru gerçekleşen **kalsiyum akışı** ile sağlanır. Bu ani kalsiyum artışı, **kalsiyum bağımlı protein kinazlar** (**CDPK kinazlar**, özellikle OsCDPK5 ve OsCDPK13) enzimlerinin aktif forma dönüşmesi için gereken konformasyonel değişimi tetikler. Aktifleşen bu kinazlar, OsRBOHH proteinlerinin N-terminal serin kalıntılarını **fosforilasyon** (bir proteine fosfat grubu eklenmesi) sürecine sokarak süperoksit radikali üretimini hızlandırır. Bu akış veya kinaz aktivasyonu engellenirse, RBOHH aracılığıyla gerçekleşen ROS üretimi durur ve hücre ölümü sinyali kesilir. [8]\n\n\n\nSitozolik kalsiyum seviyelerinin taban değeri; **CAXs** (vakuolar kalsiyum/proton değiştiricileri) ve **ACAs** (otoinhibe kalsiyum ATPazları) gibi taşıyıcı proteinler aracılığıyla kalsiyumun organellere ve apoplasta pompalanarak **kalsiyum homeostazı**nın (hücre içi iyon dengesi) korunmasıyla sağlanır. Bu dengeleyici mekanizmalara ek olarak, kök korteksindeki **CNGC** (**siklik nükleotid kapılı kanallar**, özellikle mısırda zMCNGC10 ve zMCNGC11) genlerinin ekspresyonunun etilen sinyaliyle baskılanması, sitozolik kalsiyum akışını tetikleyen temel unsurdur. Bu CNGC kanallarının işlevi aksar veya normalin üzerinde kalırsa, hücre içi kalsiyum dalgalanması bozulur ve hücrelerin kaderini belirleyen programlı ölüm süreci düzensizleşir. [9]\n\n## Hücre programlı ölümünün tetiklenmesi ve aerenkima olgunlaşması\nİndüklenebilir aerenkima oluşumu sürecinde, bitki kökünün korteks bölgesindeki hücrelerin kaderi, kimyasal sinyallerin hassas bir dengesiyle belirlenir. Bu sürecin en kritik aşaması, biriken etilen sinyalinin ardından **reaktif oksijen türleri** (ROS; hücreye zarar verebilecek kimyasal reaktif oksijen molekülleri) üretiminin uyarılmasıyla başlar. Üretilen temel ROS bileşenlerinden biri olan **süreproksit radikali** (O₂⁻; tek elektron alarak indirgenmiş reaktif oksijen radikali), hücre içi enzimlerin aktivasyonunu tetikleyen birincil moleküler tetikleyicidir. Bu molekülün doğrudan kendisi veya indirgenmiş türevi olan **hidrojen peroksit** (H₂O₂; hücre içinde sinyal iletimi yapan kararlı reaktif oksijen bileşiği), bitki köklerinde **programlı hücre ölümü**nü (PCD; hücrelerin belirli bir genetik program dahilinde kontrollü olarak intihar etmesi) doğrudan tetikler. [10]\n\n\nHücrelerin kontrollü bir şekilde ölmesi ve geride hava kanallarının kalması, korteks dokusunun belirli bir düzen içinde ortadan kaldırılmasını sağlar. Bu yıkım mekanizması sırasında, hücre duvarları ve hücresel içerikler hidrolitik enzimler tarafından parçalanarak **korteks hücrelerinin yıkımı** (kortikal hücrelerin lizisi ve ortadan kalkması) gerçekleştirilir. Bu yapısal yıkım süreci aksarsa, hücreler zamanında ölemez ve oksijenin kök uçlarına iletilmesini sağlayacak olan iç hava kanalları açılamaz. Bunun sonucunda bitki, su baskını altında solunum yapamayarak metabolik kriz yaşar ve hayatta kalma şansı büyük ölçüde azalır. [11]\n\n\nBu yıkım ve sinyal iletim döngüsünün kusursuz işleyebilmesi için, hücre içi iyon akışlarının çok sıkı bir kontrol altında tutulması şarttır. Hücrenin sitozolündeki kalsiyum iyonu seviyeleri; vakuol, endoplazmik retikulum ve plazma zarında bulunan taşıyıcılar aracılığıyla sürekli olarak dengelenir. Bu mekanizmanın temelini oluşturan **kalsiyum homeostazı** (hücre içi iyon dengesi), kalsiyum iyonlarının sitozolden organellere ve apoplasta pompalanmasıyla sağlanır. Eğer bu dengeleyici mekanizmalar aksar ve hücre içi iyon dengesi bozulursa, hücreler erken veya düzensiz bir ölüme sürüklenir; bu da aerenkima kanal mimarisinin bozulmasına yol açar.\n\n## Fizyolojik avantajlar ve ekosistem etkileşimleri\nOluşan hava dolu boşluklar, suyun üzerindeki bitki organları ile batık dokular arasında gazların değişimi için düşük dirençli içsel bir yol sağlar; bu durum bitkilerin anaerobik solunumun metabolik maliyetlerine katlanmadan büyümesine imkan tanır. Bu avantaj, bitkinin enerji üretimini optimize ederken aynı zamanda kuraklık gibi stresler sırasında bitkilerin metabolik maliyetlerini de azaltır çünkü aerenkima oluşumu esnasında kortikal hücrelerin yıkımı gerçekleşir.  [12]\n\nAerenkima kanalları yoluyla taşınan oksijenin bir kısmı kök gözeneklerinden çevredeki toprağa sızar ve bu olay **radyal oksijen kaybı** (oksijenin kök yüzeyinden radyal yönde dışarı sızması) olarak adlandırılır. Bireysel köklerin etrafında oluşan bu oksijenli küçük toprak bölgesi olan **rizosfer**, sülfür, demir ve manganez gibi potansiyel olarak toksik toprak bileşenlerinin kök içine akışını önleyen mikroorganizmaları destekler.  [13]\n\nToprak su baskınına uğradığında, mikroorganizmalar oksijeni difüzyondan daha hızlı tükettiği için hipoksi gelişir ve bu durum sulak alanların belirgin özelliklerinden biridir. Su zambakları gibi bazı bitkilerde yapraklar ve rizomlar yoluyla kütlesel hava akışı gerçekleşirken, radyal oksijen kaybı bu bölgelerdeki indirgenmiş metal oksitlerin ve iyonların yeniden oksitlenmesini sağlar. [14]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Aerenchyma",
+    "u": "https://en.wikipedia.org/wiki/Aerenchyma",
+    "tur": "Kullanıldı",
+    "alinti": "When soil is flooded, hypoxia develops, as soil microorganisms consume oxygen faster than diffusion occurs."
+   },
+   {
+    "n": 2,
+    "ad": "Candidates for regulating cytosolic Ca&lt;sup&gt;2+&lt;/sup&gt; influx during inducible aerenchyma formation under low-oxygen conditions.",
+    "u": "https://europepmc.org/article/PMC/PMC12062121",
+    "tur": "Yorumlandı",
+    "alinti": "Oxygen diffusion from the shoot to the root tips through internal gas spaces is essential for plant survival in flooded soils (Colmer and Voesenek 2009)."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Aerenchyma",
+    "u": "https://en.wikipedia.org/wiki/Aerenchyma",
+    "tur": "Yorumlandı",
+    "alinti": "Many wetland plants possess aerenchyma, and in some, such as water-lilies, there is mass flow of atmospheric air through leaves and rhizomes."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Aerenchyma",
+    "u": "https://en.wikipedia.org/wiki/Aerenchyma",
+    "tur": "Kullanıldı",
+    "alinti": "Lysigenous aerenchyma form via apoptosis of particular cortical root cells to form air-filled cavities."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Aerenchyma",
+    "u": "https://en.wikipedia.org/wiki/Aerenchyma",
+    "tur": "Kullanıldı",
+    "alinti": "Schizogenous aerenchyma form via decomposition of pectic substances in the middle lamellae with consequent cell separation."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Aerenchyma",
+    "u": "https://en.wikipedia.org/wiki/Aerenchyma",
+    "tur": "Kullanıldı",
+    "alinti": "Aerenchyma or aeriferous parenchyma or lacunae is a modification of the parenchyma to form a spongy tissue that creates spaces or air channels in the leaves, stems, and roots of some plants, which allows the exchange of …"
+   },
+   {
+    "n": 7,
+    "ad": "Candidates for regulating cytosolic Ca&lt;sup&gt;2+&lt;/sup&gt; influx during inducible aerenchyma formation under low-oxygen conditions.",
+    "u": "https://europepmc.org/article/PMC/PMC12062121",
+    "tur": "Yorumlandı",
+    "alinti": "During inducible aerenchyma formation in rice and maize, ethylene accumulation is increased by enhanced ethylene biosynthesis and reduced gas diffusion in the roots (Yamauchi and Nakazono 2022)."
+   },
+   {
+    "n": 8,
+    "ad": "Candidates for regulating cytosolic Ca&lt;sup&gt;2+&lt;/sup&gt; influx during inducible aerenchyma formation under low-oxygen conditions.",
+    "u": "https://europepmc.org/article/PMC/PMC12062121",
+    "tur": "Kullanıldı",
+    "alinti": "Then, the elevated cytosolic Ca2+ activates CDPK5 and CDPK13 and stimulates RBOHH-mediated superoxide radical (O2·−) production by phosphorylation of N-terminal serine residues."
+   },
+   {
+    "n": 9,
+    "ad": "Candidates for regulating cytosolic Ca&lt;sup&gt;2+&lt;/sup&gt; influx during inducible aerenchyma formation under low-oxygen conditions.",
+    "u": "https://europepmc.org/article/PMC/PMC12062121",
+    "tur": "Yorumlandı",
+    "alinti": "In conclusion, reducing CNGC expression may trigger cytosolic Ca2+ influx during inducible aerenchyma formation."
+   },
+   {
+    "n": 10,
+    "ad": "Candidates for regulating cytosolic Ca&lt;sup&gt;2+&lt;/sup&gt; influx during inducible aerenchyma formation under low-oxygen conditions.",
+    "u": "https://europepmc.org/article/PMC/PMC12062121",
+    "tur": "Yorumlandı",
+    "alinti": "Finally, the accumulated O2·− and/or its reduced product hydrogen peroxide (H2O2) trigger PCD during inducible aerenchyma formation."
+   },
+   {
+    "n": 11,
+    "ad": "Candidates for regulating cytosolic Ca&lt;sup&gt;2+&lt;/sup&gt; influx during inducible aerenchyma formation under low-oxygen conditions.",
+    "u": "https://europepmc.org/article/PMC/PMC12062121",
+    "tur": "Yorumlandı",
+    "alinti": "Lysigenous aerenchyma in roots is formed by programmed cell death (PCD) and the lysis of cortical cells (Yamauchi and Nakazono 2022)."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Aerenchyma",
+    "u": "https://en.wikipedia.org/wiki/Aerenchyma",
+    "tur": "Kullanıldı",
+    "alinti": "The large air-filled cavities provide a low-resistance internal pathway for the exchange of gases between the plant organs above the water and the submerged tissues."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Aerenchyma",
+    "u": "https://en.wikipedia.org/wiki/Aerenchyma",
+    "tur": "Kullanıldı",
+    "alinti": "Some of the oxygen transported through the aerenchyma leaks through root pores into the surrounding soil."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Aerenchyma",
+    "u": "https://en.wikipedia.org/wiki/Aerenchyma",
+    "tur": "Kullanıldı",
+    "alinti": "When soil is flooded, hypoxia develops, as soil microorganisms consume oxygen faster than diffusion occurs."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Aerenchyma",
+   "https://europepmc.org/article/PMC/PMC12062121"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
