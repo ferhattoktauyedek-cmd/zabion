@@ -906,7 +906,7 @@ function planSakla(p){const E=eskiPlan(),n=Date.now();
 const bugunCalisilan=()=>V.kayit.filter(k=>k.sonuc==='yapildi'&&(k.gun??gunu(new Date(k.zaman)))===gunu()).reduce((a,k)=>a+(k.dk??k.gercek??0),0);
 function planGirdisi(){
  const hafta=Date.now()-7*864e5,R=V.rutin,L=R.dersSinir;
- return[{...V.rutin,kabul:V.kabul||[],sabit:[...V.rutin.sabit,...(V.etkinlik||[]).map(e=>({...e,hazirlik:e.ozel?e.hazirlik:/sınav/i.test(e.ad)?V.rutin.hazSinav??60:V.rutin.hazRandevu??30}))],istisna:V.istisna,tatil:V.rutin.tatil,verimli:verimli(),onceki:eskiPlan(),yapilanDk:bugunCalisilan(),...(R.sinavModu?{arge:0}:{}),...(L?{azami:L*60,toplam:Math.max(360,L*60+(R.sinavModu?0:R.arge??180)),bos:L>4?Math.min(R.bos??180,60):R.bos}:{})},V.gorevler.filter(g=>!(String(g.ad).endsWith(' çalışması')&&g.son&&new Date(g.son)<new Date())).map(g=>({...g,yapilan:V.kayit.filter(k=>k.id===g.id&&k.sonuc==='yapildi'&&k.zaman>hafta).length}))];
+ return[{...V.rutin,kabul:V.kabul||[],sabit:[...V.rutin.sabit,...(V.etkinlik||[]).map(e=>({...e,hazirlik:e.ozel?e.hazirlik:/^(alarm|du[sş])(?![a-zçğıöşü])/i.test(e.ad)?0:/sınav/i.test(e.ad)?V.rutin.hazSinav??60:V.rutin.hazRandevu??30}))],istisna:V.istisna,tatil:V.rutin.tatil,verimli:verimli(),onceki:eskiPlan(),yapilanDk:bugunCalisilan(),...(R.sinavModu?{arge:0}:{}),...(L?{azami:L*60,toplam:Math.max(360,L*60+(R.sinavModu?0:R.arge??180)),bos:L>4?Math.min(R.bos??180,60):R.bos}:{})},V.gorevler.filter(g=>!(String(g.ad).endsWith(' çalışması')&&g.son&&new Date(g.son)<new Date())).map(g=>({...g,yapilan:V.kayit.filter(k=>k.id===g.id&&k.sonuc==='yapildi'&&k.zaman>hafta).length}))];
 }
 const plan=()=>planla(...planGirdisi());
 // Son teslime kadar tüm günleri planlayıp gerçek açığı bulur
