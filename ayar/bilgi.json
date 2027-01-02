@@ -24150,5 +24150,425 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n37": {
+  "baslik": "Düz kas",
+  "baglanti": [
+   "okaryot",
+   "g1",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "by",
+   "OrganellerHücre iskeleti",
+   "OrganellerMitokondri",
+   "OrganellerHücre zarı",
+   "OrganellerSitoplazma",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "do",
+   "n0",
+   "n34",
+   "or",
+   "orh",
+   "orhYemek borusu",
+   "orhMide",
+   "orhİnce bağırsak",
+   "orhKalın bağırsak",
+   "orhAtardamar",
+   "orhToplardamar",
+   "orhİdrar kesesi",
+   "orhİdrar borusu (üreter)",
+   "orhİdrar kanalı (üretra)",
+   "orhBacak kasları",
+   "orhKarın kasları",
+   "orhRahim",
+   "orhYumurta kanalı",
+   "orhSperm kanalı",
+   "orhPlasenta",
+   "si",
+   "siSindirim sistemi",
+   "siSindirim sistemiYemek borusu",
+   "siSindirim sistemiMide",
+   "siSindirim sistemiİnce bağırsak",
+   "siSindirim sistemiKalın bağırsak",
+   "siDolaşım sistemi",
+   "siDolaşım sistemiAtardamar",
+   "siDolaşım sistemiToplardamar",
+   "siBoşaltım sistemi",
+   "siBoşaltım sistemiBöbrek",
+   "siBoşaltım sistemiİdrar kesesi",
+   "siBoşaltım sistemiİdrar borusu (üreter)",
+   "siBoşaltım sistemiİdrar kanalı (üretra)",
+   "siKas sistemi",
+   "siKas sistemiBacak kasları",
+   "siKas sistemiKarın kasları",
+   "siÜreme sistemi",
+   "siÜreme sistemiYumurtalık",
+   "siÜreme sistemiRahim",
+   "siÜreme sistemiYumurta kanalı",
+   "Mekanizma",
+   "MekanizmaAktif taşıma",
+   "MekanizmaSodyum-potasyum pompası",
+   "MekanizmaFizyolojik mekanizmalar",
+   "MekanizmaKas kasılması",
+   "MekanizmaKayan filament modeli",
+   "MekanizmaUyarılma-kasılma eşleşmesi",
+   "MekanizmaHomeostazi",
+   "MekanizmaGeri bildirim döngüleri"
+  ],
+  "metin": "## Düz kasın genel tanımı ve fizyolojik önemi\nVücuttaki temel üç kas dokusu türünden biri olan **düz kas**, iskelet kasından ve kalp kasından yapı, işlev, kasılma düzenlenmesi ve uyarılma-kasılma eşleşmesi bakımından farklılık gösterir. Bu kas dokusu, mide, bağırsaklar ve idrar kesesi gibi içi boş organların duvarlarında, solunum yolları ile kan damarları gibi geçitlerin çevresinde yer alır; ayrıca deride, gözde ve üreme sisteminin kanallarında bulunur.\n\nDüz kas, mikroskop altında incelendiğinde enine çizgilenmeler içermez ve bilinçli bir kontrol altında değildir, bu nedenle **istemsiz kas** olarak adlandırılır. İskelet kası ve kalp kasının aksine, bu dokunun hücrelerinde sarkomer adı verilen yapısal birimler ve kasılmayı düzenleyen troponin proteini bulunmaz; hücre başına yalnızca tek bir çekirdek içerir ve her iki uca doğru incelen iğsi bir yapı sergiler.\n\nBu kas dokusunun temel fizyolojik önemi, organların iç çapını düzenleme, maddeleri lümen boyunca ilerletme ve mekanik gerilime karşı koyma yeteneğinde yatar. Örneğin sindirim kanalındaki düz kaslar, ritmik peristaltik hareketlerle besinleri sindirim sistemi boyunca zorla ilerletirken, damar duvarlarındaki vasküler düz kaslar kan akışını ve direnci belirleyen lümen çapını ayarlar; cilde ait olanlar ise soğuk sıcaklık ve korku gibi durumlarda kılların dikleşmesini sağlar.\n\nDüz kas hücreleri, kasılma aktivitesini düşük bir enerji tüketimiyle uzun süre sürdürebilme kapasitesine sahiptir, bu da vücutta metabolik **enerji ekonomisi** sağlar. Bu doku, kasılı durumdayken bile yüksek esneklik göstererek büyük gerilim-uzunluk eğrileri içinde işlev görebilir; böylece bağırsaklar ve idrar kesesi gibi organlar hacimlerini değiştirirken organ boyutlarını kuvvete karşı koruyabilir. [1] [2] [3] [4] [5] [6] [7]\n\n## Anatomik alt tipler ve organizasyon\nDüz kas dokusu, işlevsel ve yapısal özelliklerine dayanarak temel olarak iki ana gruba ayrılır: viseral düz kas olarak da bilinen **tek üniteli düz kas** ve **çok birimli düz kas**. Çoğu düz kas dokusu tek üniteli tiptedir; bu tip, kalbin dışındaki çoğu iç organın (viscera) duvarlarında bulunur, büyük elastik arterler hariç kan damarlarını, üriner sistemi ve sindirim kanalını kaplar. [8]\n\n\nTek üniteli düz kas demetindeki her bir hücre otonom bir sinir lifi tarafından doğrudan uyarılmaz; bunun yerine bu yapı **miyojenik** bir karakter gösterir. Hücreler arasında çok sayıda **gap junction** (yarık bağlantı) adı verilen özel membran kanalları bulunur ve bu bağlantılar sayesinde bir aksiyon potansiyeli komşu kas hücrelerine doğrudan yayılabilir. [9]\n\n\nBu elektriksel ve kimyasal bağlar, tek üniteli düz kas hücrelerinin **sinsityum** adı verilen işlevsel bir bütün oluşturmasını sağlar. Bu sayede tüm demet veya tabaka koordine bir şekilde kasılır ya da gevşer; örneğin doğum sırasında rahim kasları bu mekanizmayla toplu halde kasılma gerçekleştirir. [10]\n\n\nTek üniteli viseral düz kasların miyojenik doğası, motor nöronlardan gelen bir girdiye ihtiyaç duymadan düzenli olarak kasılabilmesine olanak tanır; bu özellik, kasılmanın otonom sinir sistemi nöronu tarafından başlatılmasının zorunlu olduğu çok birimli düz kas yapısının tam tersidir. Belirli bir tek ünite içindeki az sayıdaki hücre, içsel elektriksel aktiviteleri sayesinde ritmik aksiyon potansiyelleri üreterek **kalp pili hücresi** gibi davranabilir. [11]\n\n\nMiyojenik yapısı nedeniyle tek üniteli düz kaslar, herhangi bir sinirsel uyarı almadıkları zamanlarda bile genellikle aktiftir. Buna karşın **çok birimli düz kas** trakeada, göz irisinde ve büyük elastik arterlerin duvarlarında bulunur; bu tip kasların uyarılması sinirsel girdilere bağlıdır. [12]\n\n## Miyojenik aktivite ve kalp pili hücreleri\nTek üniteli viseral düz kaslar, motor nöronlardan gelen dışsal bir sinirsel girdiye ihtiyaç duymadan düzenli ve istemsiz olarak kasılabilme yeteneğine sahiptir; bu durum, kasılmanın başlatılması için otonom sinir sistemi uyarısının zorunlu olduğu **çok birimli düz kas** yapısının tam tersidir. Belirli bir tek ünite içindeki az sayıdaki hücre, içsel iyonik kanal dinamikleri ve zar potansiyeli değişimleri sayesinde ritmik aksiyon potansiyelleri üreterek **kalp pili hücresi** gibi işlev görür ve bu mekanizma **miyojenik aktivite** olarak adlandırılır. [13]\n\n\nBu miyojenik ritisitenin sağlanmasında, hücreler arası iletişimi ve elektriksel yayılımı koordine eden özel hücre toplulukları kritik rol oynamaktadır; örneğin bağırsak sisteminde ve idrar yollarında **Cajal'ın interstisyel hücreleri** (ICC) adı verilen özelleşmiş yapılar, ritmik kasılma dalgalarını üreten ana merkezler veya amplifikatörler olarak görev yapar. Bu hücreler, hücre zarlarındaki **HCN** (hiperpolarizasyonla aktive olan siklik nükleotid kapılı) kanalları aracılığıyla, zar potansiyelinin istirahat seviyesinden yavaşça pozitif yönde kaymasına neden olan içsel bir elektriksel **kendiliğinden ritmik depolarizasyon** süreci gerçekleştirir. [14]\n\n\nCajal'ın interstisyel hücreleri ile komşu düz kas hücreleri arasında bulunan **boşluk bağlantısı** (gap junction) adı verilen düşük dirençli sitoplazmik köprüler, bu odaklar tarafından üretilen elektriksel uyarıların ve iyon akışlarının komşu hücrelere kesintisiz bir şekilde geçmesine olanak tanır. Bu sayede, kalp pili benzeri odaklarda başlayan elektriksel uyarı tüm doku boyunca hızla iletilir ve geniş bir hücre topluluğunun aynı anda uyarılmasını sağlayarak organ düzeyinde senkronize bir kasılma dalgasının yayılmasını garanti eder. [15]\n\n## Mikroanatomi ve hücre içi yapı\nDüz kas hücresi, geniş bir orta kısma ve sivrilen uçlara sahip olan iğsi formda bir miyosit yapısındadır ve istirahat halinde 30 ila 200 mikrometre uzunluktadır. Bu hücrelerin merkezi yerleşimli, soluk renkli ve tek bir çekirdeği bulunur; iskelet kası liflerinin aksine çok sayıda çekirdek içermezler. Hücre içinde iskelet kaslarında görülen düzenli **sarkomer** birimleri ve buna bağlı enine bantlaşmalar mevcut değildir. Bu yapısal eksiklik, düz kas hücrelerine yüksek oranda plastik esneklik kazandırarak organların gerilmesine rağmen kasılma yeteneğini korumasını sağlar. [16]\n\n\nEnine bantlaşmayı oluşturan düzenli miyofibriller düz kas hücrelerinde bulunmaz, bunun yerine sitoplazmanın büyük bir kısmı kasılmayı sağlayan **aktin** ve miyozin proteinleriyle doludur. Aktin filamentleri, hücre zarının hemen altında polimerize olabilen beta-aktin ile kasılmada doğrudan görev alan alfa-aktin izoformlarından oluşur. Hücre içi mekanizmanın temelini oluşturan bu proteinler, kasılma sırasında organize olarak kuvvet üretir ve iletimi sağlar. [17]\n\n\nAktin filamentlerinin uçları ve kuvvetin hücre dışına aktarılması **yoğun cisimcik** (dense body) adı verilen, elektron mikroskobunda koyu görünen yapılara tutunur. Bu yoğun cisimcikler, iskelet kasındaki Z disklerinin işlevsel analoğudur ve yapılarında bol miktarda alfa-aktinin barındırır. Yoğun cisimciklere ayrıca vimentin ve desmin gibi ara filamentler de bağlanarak hem kontraktil makinelerden hem de hücre iskeletinden gelen gerilimleri koordine eder. [18]\n\n\nHücre zarında bulunan ve kaburga benzeri bir desenle hücreyi çevreleyen **yoğun bant** (dense band) veya yoğun plak adı verilen bölgeler, ara filamentler aracılığıyla yoğun cisimciklere bağlanır. Yoğun bant alanları, hücre zarında çok sayıda **kaveol** (caveolae) içeren membran bölgeleriyle ardışık olarak sıralanır. Aktin ve miyozin kompleksleri kasıldığında, oluşan mekanik kuvvet bu ara filamentler ve yoğun bantlar aracılığıyla doğrudan hücre zarına iletilir. [19]\n\n## Miyozin II moleküler yapısı\nMemeli düz kasında kalın filamentlerin ana yapı taşını **miyozin II** oluşturur. Bu molekül, birbirine sarılmış iki **ağır zincir** (myosin heavy chain - MHC) ile bunların boyun bölgesine bağlı dört **hafif zincir** (myosin light chain - MLC) proteininden meydana gelir. Ağır zincirlerin amino terminal (N-terminal) uçları globüler baş alanlarını oluştururken, karboksi terminal (C-terminal) uçları ise sarmal bir yapı kazanarak iki ağır zinciri birbirine bağlayan kuyruk bölgesini meydana getirir. [20]\n\nHer bir miyozin başının tabanında ikişer adet olmak üzere toplam dört hafif zincir yer alır; bunlardan 20 kD ağırlığında olanına **düzenleyici hafif zincir** (regulatory light chain - RLC veya MLC20), 17 kD ağırlığında olanına ise **esas hafif zincir** (essential light chain - ELC veya MLC17) adı verilir. Hafif zincirler, baş ile kuyruk arasındaki boyun bölgesinde ağır zincirlere bağlanarak yapısal istikrara katkı sağlar.\n\nYapısal olarak **ağır zincirler** globüler bir baş bölgesi, sarmal bir çubuk bölgesi ve sarmal olmayan bir kuyruk bölgesinden oluşur. Baş bölgesinde adenozin trifosfatı (ATP) hidroliz eden ve aktine bağlanarak ince ile kalın filamentler arasında kayma hareketini sağlayan bölgeler bulunur. Çubuk bölgesindeki amino asit dizilimi oldukça tekrarlıdır ve komşu çubukların düzenli bir şekilde birleşmesini kolaylaştıran pozitif ve negatif yüklü kümeler içerir. [21]\n\nDüz kas miyozin ağır zincirleri tek bir genden (**MYH11**) kodlanır, ancak bu genin alternatif kırpılma (splice) varyantları sayesinde farklı yapısal izoformlar ortaya çıkar. Motor domende, adenozin trifosfataz (ATPase) bölgesine yakın yerde, tonik düz kaslarda bulunmayan ama fasik düz kaslarda bulunan yedi amino asitlik bir eklemenin varlığına veya yokluğuna göre **SM-A** ve **SM-B** izoformları oluşur. Karboksi terminal uçta ise 204 kD ağırlığındaki **SM1** ile 200 kD ağırlığındaki **SM2** adı verilen iki farklı C-terminal varyantı yer alır. [22]\n\nHafif zincir sınıfından olan ve 20 kD ağırlığındaki MLC20 (düzenleyici hafif zincir), kas kasılmasında aktif olarak rol oynar ve bu molekülün iki farklı izoformu bulunur. Esas hafif zincir olan 17 kD ağırlığındaki MLC17 ise **MLC17a** ve **MLC17b** olmak üzere iki varyant şeklinde mevcuttur; kesin işlevi tam olarak bilinmemekle birlikte, bu proteinin MLC20 ile birlikte miyozin başının yapısal kararlılığına katkıda bulunduğu kabul edilir. Ağır ve hafif zincirlerin farklı kombinasyonları yüzlerce miyozin yapısının oluşmasına olanak tanısa da, belirli bir düz kas dokusunda bunlardan yalnızca birkaç kombinasyon fiilen işlev görür. [23]\n\n## Aktin ve yardımcı düzenleyici proteinler\nDüz kas ince filamentlerinin temel yapısını oluşturan **aktin**, özellikle alfa-aktin ve gama-aktin izoformlarından meydana gelir; bu moleküllerin oluşturduğu ince filamentler, çizgili kaslardan farklı olarak **troponin** kompleksi içermez. Çizgili kaslarda kalsiyum iyonları troponine bağlanarak **tropomiyozin** molekülünü hareket ettirir ve miyozin bağlanma bölgelerini açığa çıkarırken, düz kas ince filamentlerinde troponinin bulunmaması nedeniyle mekanizma tamamen farklı işler. Aktin filamentleri boyunca uç uca uzanan tropomiyozin, düz kas hücrelerinde yaklaşık yedi aktin monomerini kapsar ve genetik olarak farklı **TPM1** ile **TPM2** genlerinden alternatif eklenmeyle türetilen TPM1.3, TPM1.4 ve TPM2.1 gibi 284 amino asit uzunluğundaki izoformlar aracılığıyla aktin filamentlerinin kararlılığını sağlamaya yardımcı olur. Çizgili kas tropomiyozini miyozin adenozin trifosfataz (**miyozin ATPase**) aktivitesini doğrudan engellerken, düz kas tropomiyozininin bu enzimatik aktivite üzerindeki etkisi farklılık gösterir ve filament yapısının bütünlüğünü korumada kilit rol oynar.  [24]\n\n\nİnce filament yapısında yer alan ve miktarı aktin monomerleriyle neredeyse eşit olabilen **kalponin**, aktin filament dinamiklerini modüle eden ve yük taşıyıcı bir protein olarak görev yapan kritik bir düzenleyicidir. Yalnızca düz kas hücrelerine özgü olan kalponin 1 izoformu, tropomiyozine bağlanan bir kalponin homoloji (**CH**) alanına ve ardından gelsolinin çekirdekleştirme yeteneğini inhibe eden iki aktin bağlanma bölgesine sahip olup, aktin miyozin ATPase aktivitesini tropomiyozinden bağımsız bir şekilde engeller. Kalponinin F-aktine bağlanması kalsiyum iyonlarından bağımsızdır, kasılmayı blokaj yeteneği fosforilasyon ile ortadan kaldırılır ve proteinin C-terminal bölgesindeki ikinci aktin bağlanma sitesi aracılığıyla mikrotübüllere de bağlandığı bildirilmiştir. Bu yapısal yerleşimiyle kalponin, ince filament regülasyonunda önemli bir işlev üstlenirken, hücre iskeletindeki dağılımı ve aktin filamentleriyle kurduğu etkileşim mekanizması hücre içi organizasyonun sürekliliğini destekler. [25]\n\n\nBir diğer temel düzenleyici protein olan ve düz kas dokusuna özgü **H-kaldesmon** izoformu, CALD1 geninden kodlanır; filament içindeki her on dört aktin monomerine karşılık yaklaşık bir kaldesmon molekülü düşecek şekilde yerleşir ve kas gerilimini sürdürme kapasitesini artırır. Kaldesmonun N-terminal bölgesi miyozinin alt fragman-2 (**S-2**) bölgesi ile etkileşime girerken, uzun merkezi bölgesi kararlı tek bir alfa sarmal (**SAH**) yapısı oluşturarak kalın ve ince filamentler arasında dinamik bir köprü görevi görür ve aktin filamentlerini demetler. Protein C-terminal bölgesindeki özel alanlar üzerinden F-aktin, miyozin ve tropomiyozini birbirine bağlar ve normal koşullarda miyozin ATPase aktivitesini inhihe ederek enerji ekonomisine katkı sağlar. Hücre içi kalsiyum artışına bağlı olarak **kalmodulin** molekülünün kaldesmonun C-terminaline bağlanması veya kaldesmonun serin kalıntılarından fosforilasyonu, bu inhibisyonu hızla ortadan kaldırarak çapraz köprü döngüsünün önünü açar. [26]\n\n\nİskelet kası ince filamentlerinde bulunan ve uzunluk ölçüsü ile stabilizasyon sağlayan nebulin proteininin aksine, düz kas hücrelerinde nebulin yer almaz ve ince filament uzunluğu bu kas tipinde farklı protein ağları tarafından kontrol edilir. Çizgili kaslarda Z-diskleri ince filamentlerin hızlı büyüyen uçlarını doğrudan sabitlerken, düz kaslarda bu mekanizmanın yerini aktin filamentlerinin bağlandığı ve alfa-aktininden zengin **yoğun cisimcikler** alır. Ayrıca iskelet kasında aktin filament organizasyonu ve miyozin etkileşimi katı bir troponin bağımlı mekanizmayla yürütülürken, düz kas ince filamentlerinde kaldesmon ve kalponin gibi yardımcı proteinlerin varlığı, kasılma aktivasyonunun kalsiyum-kalmodulin ve kinaz yolağı üzerinden miyozin merkezli olarak düzenlenmesini zorunlu kılar. Bu yapısal ve moleküler farklar, düz kasların çok daha geniş bir uzunluk gerilim eğrisinde çalışabilmesine ve uzun süreli tonik kasılmaları minimum enerji harcayarak sürdürebilmesine olanak tanır. [27]\n\n## Uyarma-kasılma eşleşmesi ve kalsiyum kaynakları\nDüz kas hücresinin plazma zarında, hücre sinyalleşme olayları ve iyon kanalları için özelleşmiş lipid raft mikrodomains (lipid sal havzaları) olan **kaveol** yapısı bulunur. Bu çöküntüler; reseptörler, ikincil haberci üreticileri, G proteinleri, kinazlar ve iyon kanallarını birbirine çok yakın bir konumda organize eder. Kaveollerin sıklıkla sarkoplazmik retikulum veya mitokondriye yakın yerleşmesi, membran üzerindeki sinyal moleküllerinin işlevsel koordinasyonunu sağlar. [28]\n\nNormal düz kas kasılması, koordine bir **hücre dışı kalsiyum akışı** ve IP3 ile ryanodin reseptörleri aracılığıyla sarkoplazmik retikulumdan kalsiyum salınımını gerektirir. Bu süreç, salınan kalsiyumun sarkoplazmik retikulum kalsiyum ATPaz (SERCA) pompasıyla hücre dışına veya organel içine uzaklaştırılması ile dengelenir. Mitokondriyal işlev bozuklukları kalsiyum tamponlama kapasitesini ve SERCA için gerekli ATP varlığını bozabilirken, inflamatuar sitokinler voltaj ve reseptör ile işletilen kalsiyum kanallarının işleyişini değiştirebilir. [29]\n\nFarklı düz kas dokuları bol ila az miktarda **sarkoplazmik retikulum** (SR) içeriğine sahip olduklarından, uyarma-kasılma eşleşmesinin hücre içi veya hücre dışı kalsiyuma bağımlılığı dokudan dokuya değişir. Bu durum, kas dokusunun kalsiyum iyonlarını hangi kaynaktan öncelikli olarak temin edeceğini ve mekanik yanıtın kinetiğini doğrudan belirler. [30]\n\nUyarma-kasılma eşleşmesi sırasında membran potansiyeli değişimleri, kaveollerde kümelenmiş olan **voltaj kapılı kanal** sistemlerini doğrudan etkiler. Bu kanallardan özellikle L tipi kalsiyum kanalları, dışarıdaki kalsiyumun hücre içine hızla akarak tetikleyici sinyali başlatmasını ve mekanik kasılma sürecinin sürdürülmesini sağlar. [31]\n\n## Kalsiyum-kalmodulin ve kinaz aktivasyonu\nHücre içi kalsiyum iyonlarının artması, düz kas kasılmasının başlamasında anahtar bir düzenleyici rol oynar. Bu süreç, serbest kalsiyumun sitoplazmada birikmesiyle ve özel bir algılayıcı moleküle bağlanmasıyla başlar.\n\nDİPNOT: P3 | YORUMLANDI | Smooth muscle contraction is regulated by intracellular Ca2+ signals, i.e., the elevation of cytosolic Ca2+ concentration ([Ca2+]cyt) as in the case of striated muscle (6).\n\nBu bağlamda **kalmodulin**, hücre içinde kalsiyum iyonlarını algılayan temel kalsiyum duyarlı sensör proteini olarak görev yapar. Kalsiyum iyonları kalmoduline bağlandığında, bu molekülde önemli konformasyonel değişiklikler meydana gelir ve molekülün terminal helislerinin hidrofobik yüzeyleri dışarı çıkar.\n\nDİPNOT: P3 | YORUMLANDI | In smooth muscle, calmodulin serves as a Ca2+ sensor protein and induces conformational changes upon Ca2+ binding, causing exposure of the hydrophobic surfaces of terminal helices and a central α-helical segment, which interact with the calmodulin-binding domain of myosin light chain kinase (MLCK) and activate kinase activity (3, 6).\n\nOluşan bu kalsiyum-kalmodulin kompleksi, **miyozin hafif zincir kinaz** (MLCK) adı verilen enzimin kalsiyum bağlayıcı alanıyla etkileşime girerek onun katalitik etkinliğini tetikler. MLCK, kasılmayı denetlemek amacıyla yalnızca kas hücreleri kasılmak üzere uyarılıp hücre içi kalsiyum konsantrasyonu arttığında çalışır.\n\nDİPNOT: P1 | YORUMLANDI | These bind to a molecule called calmodulin, and form a calcium-calmodulin complex. It is this complex that will bind to MLCK to activate it, allowing the chain of reactions for contraction to occur.\n\nAktive olan MLCK enzimi, 20-kDa ağırlığındaki miyozin hafif zincirinin (MLC20) belirli amino asit kalıntılarını hedef alır. Enzim, öncelikli olarak Ser19 kalıntısını, ikincil olarak ise Thr18 kalıntısını **fosforilasyon** süreciyle fosfat grubu ekleyerek modifiye eder.\n\nDİPNOT: P3 | YORUMLANDI | MLCK then phosphorylates Ser19 and Thr18 of the 20-kDa myosin light chain (MLC20), with preference of Ser19, thereby activating the ATPase activity of myosin and inducing contraction (3) (Fig. 1).\n\nMLC20 hafif zincirlerinin bu şekilde fosforlanması, miyozin başlığının yapısal olarak değişmesine ve miyozin **ATPaz** aktivitesinin uyarılmasına zemin hazırlar. Bu aktivasyon gerçekleşmeden miyozin başlıkları aktive olamayacağı için çapraz köprü döngüsü de başlayamaz; sonuç olarak kasılma sürecinin gerçekleşmesine imkân tanınır.\n\nDİPNOT: P1 | KULLANILDI | Crossbridge cycling cannot occur until the myosin heads have been activated to allow crossbridges to form.\n\n## Çapraz köprü döngüsü ve mandal (latch) durumu\nFosforlanma sonrasında **miyozin II** başlıkları **aktin** iplikçikleri ile etkileşime girerek **çapraz köprü döngüsü** sürecini başlatır ve bu mekanizma kasın gerim üretmesini sağlar. Döngü sırasında miyozin başlıkları aktine tutunur, enerji harcayarak bir **güç vuruşu** (power stroke) gerçekleştirir ve aktin iplikçiklerini miyozin merkezine doğru çekerek kısalmaya yol açar. Çapraz köprü döngüsünün devam edebilmesi ve miyozin başlıklarının aktinden ayrılarak yeni bir döngü başlatabilmesi için ortama **ATP** (adenozin trifosfat) molekülünün bağlanması ve hidroliz edilmesi şarttır. [32]\n\nDüz kas, iskelet kasından farklı olarak, kasılma kuvvetini çok düşük enerji tüketimiyle uzun süre koruma yeteneğine sahiptir ve bu durum tonik kasılma gösteren dokularda hayati önem taşır. Bu olağanüstü sürecin temelinde, **mandal durumu** (latch state) adı verilen ve çapraz köprülerin çok yavaş bir hızda döngü yaptığı özel bir evre yer alır. Kasılmanın başlangıcından birkaç dakika sonra hücre içi kalsiyum seviyeleri ve MLC20 fosforlanması azalmasına rağmen, kas gerimi yüksek bir etkinlikle korunmaya devam eder. [33]\n\nMandal durumunun moleküler mekanizması, defosforlanmış miyozin başlıklarının aktinden ayrılma hızının büyük ölçüde yavaşlamasına dayanır. Fosforu çözünen miyozin başlıkları aktine bağlı kalmaya devam eder ve **latch-bridge** adı verilen bu yavaş döngülü köprüler, minimum ATP tüketimiyle mekanik gerimin sürdürülmesini sağlar. Bu aksкса bu tür tonik kasılan organlar sürekli aktivite için gereken yüksek metabolik yükten kurtulur; ancak mekanizma bozulursa kas tonusu ve uzun süreli basınç regülasyonu sürdürülemez. [34]\n\n## Gevşeme mekanizması ve fosfatazlar\nDüz kasın kasılma döngüsünü sonlandıran ve mekanik gerimi ortadan kaldıran temel süreç, hücre içi kalsiyum iyonlarının uzaklaştırılması ile **miyozin hafif zincir fosfataz** (MLCP) enziminin eş zamanlı faaliyeti sonucunda gerçekleşir. Kasılmayı başlatan uyaranlar ortadan kalktığında, hücre içi kalsiyum seviyeleri hızla düşer ve bu durum, kalsiyum-kalmodulin kompleksinin çözülmesini sağlayarak **miyozi hafif zincir kinaz** (MLCK) enziminin aktivitesini durdurur. MLCK'nın inaktif hale gelmesiyle birlikte, miyozin başlıklarının düzenleyici hafif zincirlerinin (MLC20) yeni fosfat gruplarıyla yüklenmesi engellenir. [35]\n\n\nBu süreçte karşıt bir biyokimyasal görev üstlenen **miyozin hafif zincir fosfataz** (MLCP), MLC20 hafif zincirleri üzerindeki fosfat gruplarını hidroliz yoluyla uzaklaştırarak **defosforilasyon** tepkimesini katalize eder. Miyozin başlıklarının defosforilasyona uğraması, miyozin ile aktin arasındaki çapraz köprü etkileşimini ve bu yapıların ATPase aktivitesini doğrudan inhibe ederek kasın gevşemesini tetikler. Eğer bu fosfataz enzimi veya kalsiyumun uzaklaştırılma mekanizmaları aksarsa, kas gevşeyemez ve sürekli bir kasılma durumunda kalarak tonik regülasyon işlevini yitirir.\n\n\nGevşeme evresinde hücre içi kalsiyum derişimini düşüren mekanizmalar arasında L tipi kalsiyum kanallarının inhibisyonu, İnositol trifosfat reseptör kanallarının baskılanması ve sarkoplazmik retikulum kalsiyum pompalı **ATPaz** (SERCA) enziminin uyarılması yer alır. Ayrıca siklik nükleotitler olan cGMP ve cAMP molekülleri, sırasıyla Protein Kinaz G (PKG) ve Protein Kinaz A (PKA) enzimlerini aktive ederek hücre zarındaki potasyum kanallarını uyarır ve hücreyi hiperpolarize eder. Bu sinyal yolları, küçük ısı şok proteinlerinden biri olan **hsp20** molekülünün serin 16 amino asit kalıntısından fosforlanmasını sağlayarak aktin-miyozin dinamiklerini ve çapraz köprü oluşumunu engeller. [36]\n\n## Nöral ve hormonal uyaranlar\nDüz kas dokusu, **otonom sinir sistemi** aracılığıyla denetlenir ve kasılma ile gevşeme süreçleri hormonlar, ilaçlar ve nörotransmiterler gibi çeşitli fizikokimyasal etkenlerle tetiklenebilir. Kan damarları, solunum yolları ve iç organlardaki düz kaslar, işlevlerini belirleyen iyon kanalları, hormon reseptörleri ve hücre içi sinyal yolları bakımından farklılık gösterir. Bu durum, dokuların dışsal sinyallere verdiği yanıtsal çeşitliliğin temelini oluşturur. [37]\n\nVasküler yapulardaki düz kas hücreleri, sempatik sinir sisteminden veya adrenal medulladan salınan **norepinefrin** ve epinefrin gibi katekolaminlere farklı tepkiler verir. Deri, sindirim sistemi, böbrek ve beyin damarlarında bulunan düz kas hücreleri, alfa-1 adrenerjik reseptörler aracılığıyla bu molekülleri algılayarak **vazokonstriksiyon** yani damar daralması oluşturur. Buna karşın, iskelet ve kalp kası içindeki kan damarları beta-adrenerjik reseptörlere sahip olduklarından aynı katekolaminlere maruz kaldıklarında **vazodilatasyon** yani damar genişlemesi ile yanıt verir. [38]\n\n## Yerel ve metabolik faktörler\nArteriyel düz kas dokusu, karbondioksit ve oksijen gibi yerel gaz tansiyonlarına doğrudan yanıt vererek bölgesel kan akımını ve doku perfüzyonunu düzenler. Genel kural olarak arteriyel düz kas hücreleri karbondioksite maruz kaldıklarında **vazodilatasyon** yani damar genişlemesi üretirken, oksijene maruz kaldıklarında **vazokonstriksiyon** yani damar daralması oluşturur. Bu mekanizma, hücrelerin metabolik atıkları uzaklaştırmak ve oksijen arzını bölgesel gereksinime göre ayarlamak için yerel kimyasal ortamı doğrudan algılamasını sağlar. [39]\n\nAkciğer içindeki pulmoner kan damarları bu genel kuralın istisnasını oluşturarak yüksek oksijen geriliminde vazodilatasyon gösterirken oksijen seviyesi düştüğünde vazokonstriksiyon yapar. Solunum yollarını çevreleyen bronşiyol düz kası ise yüksek karbondioksit varlığında vazodilatasyon üretir ve karbondioksit azaldığında vazokonstriksiyon ile daralır. Pulmoner kan damarlarının ve bronşiyol hava yolu düz kasının bu gaz değişimlerine verdiği zıt yanıtlar, akciğerler içindeki perfüzyon ile ventilasyonun birbirine uyum sağlamasına yardımcı olur. [40]\n\nBiyolojik olarak aktif bir **sfingolipid** türevi olan sfingozin-1-fosfat (**S1P**), vasküler düz kas kasılmasının önemli bir düzenleyicisi olarak işlev görür. Hücre üzerindeki transmural basınç arttığında, **sfingozin kinaz 1** (**SPHK1**) enzimi sfingozin molekülünü fosforlayarak S1P'ye dönüştürür. Üretilen bu S1P, hücre plazma membranındaki **S1P2 reseptörü**ne bağlanarak hücre içi kalsiyum miktarında geçici bir artış meydana getirir. [41]\n\nPlazma membranındaki S1P2 reseptörünün uyarılması, hücre içinde Rac ve Rhoa sinyalleşme yollarını aktive eder. Topluca ele alındığında bu moleküler olaylar, miyozin hafif zincir kinaz (**MLCK**) aktivitesini artırırken miyozin hafif zincir fosfataz (**MLCP**) aktivitesini azaltarak düz kas kasılmasını teşvik eder. Bu kalsiyum bağımsız sinyal yolları, direnç arterlerinin tonüsünü düzenlemek için alternatif bir mekanizma sunar. [42]\n\nArtan kan basıncına yanıt olarak devreye giren bu S1P tabanlı mekanizma, arteriyollerin direnç artışıyla yanıt vermesini ve böylece kan akımının sabit tutulmasını sağlar. SPHK1 enzimi sitoplazmada sınırlı kalırken, yapısal homoloji gösteren **sfingozin kinaz 2** (**SPHK2**) nükleer lokalizasyon dizisi barındırdığı için sitoplazma ile çekirdek arasında geçiş yapabilir. SPHK2 çekirdek içinde DNA sentezini ve **histon deasetilaz** enzimlerini inhibe ederek gen ekspresyonunun epigenetik düzenlemesini değiştirir. [43]\n\n## Fenotipik plastisite ve hücre kaderi\nDüz kas hücrelerinin en belirgin özelliklerinden biri, iskelet ve kalp kası hücreleri gibi terminal olarak farklılaşmış (son evresine ulaşmış) yapılar olmamaları, bunun yerine olağanüstü bir **fenotipik plastisite** sergilemeleridir; bu kavram, hücrelerin gen ekspresyon profillerini ve işlevsel özelliklerini çevresel uyaranlara göre dinamik olarak değiştirebilme yeteneğini ifade eder. Sağlıklı arterlerde düz kas hücreleri esas olarak **kontraktil fenotip** halinde bulunur, vasküler tonüsü düzenler ve hücre dışı matriks üretimi yoluyla yapısal bütünlüğü korur; ancak mekanik stres, vasküler yaralanma veya aterosklerotik mikroçevre gibi çevresel ipuçlarıyla karşılaştıklarında **dediferensiye** (farklılaşmasını kaybetmiş) olarak quiescent durumdan ayrılarak **sentetik fenotip** adı verilen çoğalan ve göç eden bir duruma geçiş yaparlar. Bu dönüşüm süreci, kontraktil belirteçlerin baskılanması, hücrenin proliferasyon ve migrasyon yeteneklerinin artması, ayrıca hücre dışı matriks bileşenleri ile proteolitik enzimlerin salgılanmasının artmasıyla birlikte gerçekleşir; bu durum doku onarımı için yararlı olabilirken, kontrolden çıktığında ateroskleroz, restenoz ve anevrizma gibi patolojik süreçleri körükler. [44]\n\nVasküler düz kas hücrelerinin fenotipik modülasyonu, protein kodlayan genlerin ötesinde kromatin erişilebilirliğini yeniden şekillendiren epigenetik mekanizmalar, non-coding RNA'lar ve transkripsiyon faktörlerinin koordineli ağı tarafından yönetilir; bu mekanizmalar geçici sinyallerin vasküler yeniden yapılanmada kalıcı fenotipik değişikliklere dönüşmesini sağlar. Bu hücresel kader kararının merkezinde, **myokardin** ile **serum yanıt faktörü** (**SRF**) kompleksinin aktivitesini antagonize eden **Krüppel-like factor 4** (**KLF4**) yer alır; fizyolojik koşullarda KLF4 ekspresyonu düşükken, sitokinler veya tıkalı/yaralanmış dokulardan salınan trombosit kaynaklı büyüme faktörü (**PDGF**) gibi iltihabi ve mitojenik uyaranlar tarafından güçlü bir şekilde tetiklenir. Yükselen KLF4 düzeyleri, SRF'nin kontraktil genlerin promotörlerine bağlanmasını engeller ve miyokardin aktivitesini baskılayarak alfa-düz kas aktini ile SM22α gibi kontraktil proteinlerin gen ekspresyonunu düşürür, böylece hücreyi sentetik programa yönlendirir. [45]\n\nFenotipik geçişi yönlendiren bu moleküler ağda, mitojen ile aktive edilen protein kinaz/ekstraselüler sinyal düzenleyici kinaz (**MAPK/ERK**) sinyal yolağı gibi ekstraselüler uyaranları hücresel yanıta bağlayan kavşaklar ve **p300** / CREB bağlayıcı protein (**CBP**) gibi histon asetiltransferazlar da kromatin yeniden modellemesini koordine eder. Örneğin, vasküler yaralanma veya PDGF uyarımı **ELK1** proteinini aktive eder; bu protein, SRF ile birleşerek ve histon asetiltransferaz **KAT2B**'yi alarak kromatin erişilebilirliğini artıran bir pozitif geri besleme döngüsü oluşturur, böylece proliferasyon ve göç genlerinin transkripsiyonunu koordine eder. Buna ek olarak, **miR-143** ve **miR-145** mikroRNA kümesi kontraktil fenotipin korunmasında temel bir rol oynarken, bu mikroRNA'ların downregülasyonu fenotipik değişimi hızlandırır; nitekim hücre iskeletiyle ilişkili **Fblim1**, **Tns1** ve **Synpo2** gibi genlerin işlev kaybı iskeletin bozulmasına ve patolojik yeniden şekillenmeye yol açar. [46]\n\nAterosklerotik plak mikroçevresinde, okside düşük yoğunluklu lipoprotein (**ox-LDL**), pro-inflamatuar sitokinler (örneğin interlökin-1β ve tümör nekroz faktörü-α) ve hemodinamik kuvvetler düz kas hücrelerinin kaderini karmaşık şekillerde belirler; bu hücreler sadece sentetik ve kontraktil durumlarla sınırlı kalmayıp tek hücreli RNA dizileme ve genetik soy-haritalama çalışmalarıyla gösterildiği üzere makrofaj benzeri, fibroblast benzeri, osteokondrojenik ve mezenkimal kök hücre benzeri popülasyonlara da farklılaşabilir. Örneğin, ox-LDL alımı lipid metabolizmasının yeniden programlanmasına ve köpük hücre benzeri fenotipin kazanılmasına yol açarken, makrofajların salgıladığı inflamatuar faktörler Runt ile ilişkili transkripsiyon faktörü 2 (**RUNX2**) sinyal yolağını aktive ederek vasküler kalsifikasyonu tetikler. Bu plastisitenin çift yönlü doğası, erken lezyonlarda fibröz başlığın oluşumunu sağlayarak plağa mekanik bütünlük kazandırmasını sağlarken, kronik iltihap ve hiperlipidemi ortamında kalsifikasyon, lipid birikimi ve nekrotik çekirdek genişlemesi yoluyla plak rüptürünü ve kararsızlığını tetiklemesine neden olur. [47]\n\nVasküler düz kas hücrelerinin fenotipik plastisitesi sadece aterosklerozda değil, aynı zamanda balon anjiyoplasti veya stent yerleştirilmesi sonrasında gelişen **in-stent restenoz** ve abdominal aort anevrizması gibi hastalıklarda da temel patolojik sürücüdür. Stent strut iritasyonu veya vasküler travmanın tetiklediği iltihap süresince bağışıklık hücrelerinden salınan PDGF, interlökin-1β ve interlökin-6 gibi moleküller, düz kas hücrelerini dediferensiye durumda tutarak neointimal hiperplaziye ve damar lümeninin daralmasına neden olan aşırı proliferasyon ile göçü artırır. Anevrizmalarda ise kontraktil fenotipin kaybı, hücre dışı matriks yıkımından sorumlu proteazların artışı ve hücre ölümü, damar duvarının medikal tabakasının incelmesine ve ilerleyici dilatasyona yol açar; bu nedenle düz kas hücresi plastisitesini hedefleyen küçük moleküllü inhibitörler ve farmakolojik ajanlar, vasküler hastalıklarda patolojik yeniden şekillenmeyi önlemek için kritik terapötik stratejiler sunmaktadır. [48]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Smooth muscle tissue occurs in the walls of hollow organs such as the intestines, stomach, and urinary bladder, and around passages such as the respiratory tract and blood vessels."
+   },
+   {
+    "n": 2,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Smooth muscle has no striations, is not under voluntary control, has only one nucleus per cell, is tapered at both ends, and is called involuntary muscle."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "Smooth muscle differs from skeletal muscle and cardiac muscle in terms of structure, function, regulation of contraction, and excitation-contraction coupling."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Unlike cardiac and skeletal muscle, smooth muscle does not contain the calcium-binding protein troponin."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "In the digestive tract, smooth muscle contracts in a rhythmic peristaltic fashion, rhythmically forcing foodstuffs through the digestive tract as the result of phasic contraction."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "A smooth-muscle cell is a spindle-shaped myocyte with a wide middle and tapering ends, and a single nucleus."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "To maintain organ dimensions against force, cells are fastened to one another by adherens junctions."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Smooth muscle is grouped into two types: single-unit smooth muscle, also known as visceral smooth muscle, and multiunit smooth muscle."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "In single-unit smooth muscle a single cell in a bundle is innervated by an autonomic nerve fiber (myogenic)."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Due to this property, single-unit bundles form a syncytium that contracts in a coordinated fashion making the whole muscle contract or relax, such as the uterine muscles during childbirth."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Single-unit visceral smooth muscle is myogenic; it can contract regularly without input from a motor neuron (as opposed to multiunit smooth muscle, which is neurogenic - that is, its contraction must be initiated by an a…"
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "A few of the cells in a given single unit may behave as pacemaker cells, generating rhythmic action potentials due to their intrinsic electrical activity."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Single-unit visceral smooth muscle is myogenic; it can contract regularly without input from a motor neuron (as opposed to multiunit smooth muscle, which is neurogenic - that is, its contraction must be initiated by an a…"
+   },
+   {
+    "n": 14,
+    "ad": "The PGE2-EP receptor axis in urinary tract smooth muscle: one signaling system, three organ-specific strategies.",
+    "u": "https://europepmc.org/article/PMC/PMC13752544",
+    "tur": "Kullanıldı",
+    "alinti": "Spontaneous detrusor activity links PGE2 to interstitial cells: EP3 activation raises bladder excitability through HCN channels on interstitial cells of Cajal (Wu et al., 2017)."
+   },
+   {
+    "n": 15,
+    "ad": "Vikipedi (Türkçe): Düz kas",
+    "u": "https://tr.wikipedia.org/wiki/D%C3%BCz_kas",
+    "tur": "Kullanıldı",
+    "alinti": "Hücreler arasında birçok boşluk bağlantısının varlığından dolayı komşu kas hücreleri aracılığıyla bir aksiyon potansiyeli yayılabilir."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "A smooth-muscle cell is a spindle-shaped myocyte with a wide middle and tapering ends, and a single nucleus."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "There are no myofibrils present, but much of the cytoplasm is taken up by the proteins, myosin and actin, which together have the capability to contract."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "The actin filaments are attached to dense bodies, which are analogous to the Z-discs in striated muscle sarcomeres."
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "The intermediate filaments are connected to other intermediate filaments via dense bodies, which eventually are attached to adherens junctions (also called focal adhesions) in the cell membrane of the smooth muscle cell,…"
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Myosin II contains two heavy chains (MHC) which constitute the head and tail domains."
+   },
+   {
+    "n": 21,
+    "ad": "Filament evanescence of myosin II and smooth muscle function.",
+    "u": "https://europepmc.org/article/PMC/PMC7901143",
+    "tur": "Kullanıldı",
+    "alinti": "As illustrated in Fig. 1, a mammalian smooth muscle myosin heavy chain (MHC) has a globular head region, a helical rod region, and a nonhelical tail region."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "In smooth muscle, there is a single gene (MYH11) that codes for the heavy chains myosin II, but there are splice variants of this gene that result in four distinct isoforms."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "The MLC17 is also known as the essential light chain."
+   },
+   {
+    "n": 24,
+    "ad": "Smooth muscle contractile cytoskeleton in health and disease.",
+    "u": "https://europepmc.org/article/PMC/PMC13102872",
+    "tur": "Kullanıldı",
+    "alinti": "One of the key roles of tropomyosin in smooth muscle is to help stabilise the actin filaments, and thus mutations have the potential to decrease thin filament stability in the smooth muscle cells, affecting their contrac…"
+   },
+   {
+    "n": 25,
+    "ad": "Smooth muscle contractile cytoskeleton in health and disease.",
+    "u": "https://europepmc.org/article/PMC/PMC13102872",
+    "tur": "Yorumlandı",
+    "alinti": "Calponin, like caldesmon, also inhibits the actomyosin ATPase, but works independently of tropomyosin (reviewed in (Hodgkinson 2000)."
+   },
+   {
+    "n": 26,
+    "ad": "Smooth muscle contractile cytoskeleton in health and disease.",
+    "u": "https://europepmc.org/article/PMC/PMC13102872",
+    "tur": "Kullanıldı",
+    "alinti": "Phosphorylation of sites in the C-terminal domain of caldesmon (S759 and S789 in mammalian caldesmon) weaken its interaction for F-actin (reviewed in (Kordowska et al. 2006))."
+   },
+   {
+    "n": 27,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "Smooth muscle tissue tends to demonstrate greater elasticity and function within a larger length-tension curve than striated muscle."
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "The sarcolemma also contains caveolae, which are microdomains of lipid rafts specialized to cell signaling events and ion channels."
+   },
+   {
+    "n": 29,
+    "ad": "Airway smooth muscle dysfunction in sepsis: a mini review of mechanisms, signaling, cross-talk, and associated clinical implications.",
+    "u": "https://europepmc.org/article/PMC/PMC13842630",
+    "tur": "Kullanıldı",
+    "alinti": "Normal ASM contraction requires coordinated calcium influx and sarcoplasmic reticulum (SR) calcium release through IP3 and ryanodine receptors, followed by calcium removal through the SR calcium ATPase (SERCA) (Perez-Zog…"
+   },
+   {
+    "n": 30,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Further different smooth muscle tissues display extremes of abundant to little sarcoplasmic reticulum so excitation-contraction coupling varies with its dependence on intracellular or extracellular calcium."
+   },
+   {
+    "n": 31,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "ion channels (L type calcium channels, ATP sensitive potassium channels, calcium sensitive potassium channels) in close proximity."
+   },
+   {
+    "n": 32,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Movement of the filaments over each other happens when the globular heads protruding from myosin filaments attach and interact with actin filaments to form crossbridges."
+   },
+   {
+    "n": 33,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Still, smooth muscle has the ability of sustained maintenance of force in this situation as well."
+   },
+   {
+    "n": 34,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "This sustained phase has been attributed to certain myosin crossbridges, termed latch-bridges, that are cycling very slowly, notably slowing the progression to the cycle stage whereby dephosphorylated myosin detaches fro…"
+   },
+   {
+    "n": 35,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "In general, the relaxation of smooth muscle is by cell-signaling pathways that increase the myosin phosphatase activity, decrease the intracellular calcium levels, hyperpolarize the smooth muscle, and/or regulate actin a…"
+   },
+   {
+    "n": 36,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "The cyclic nucleotides (cGMP and cAMP) produced by these cyclases activate Protein Kinase G and Protein Kinase A and phosphorylate a number of proteins."
+   },
+   {
+    "n": 37,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Smooth muscle may contract spontaneously (via ionic channel dynamics) or as in the gut special pacemakers cells interstitial cells of Cajal produce rhythmic contractions. Also, contraction, as well as relaxation, can be …"
+   },
+   {
+    "n": 38,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "For instance, blood vessels in skin, gastrointestinal system, kidney and brain respond to norepinephrine and epinephrine (from sympathetic stimulation or the adrenal medulla) by producing vasoconstriction (this response …"
+   },
+   {
+    "n": 39,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Generally, arterial smooth muscle responds to carbon dioxide by producing vasodilation, and responds to oxygen by producing vasoconstriction."
+   },
+   {
+    "n": 40,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Pulmonary blood vessels within the lung are unique as they vasodilate to high oxygen tension and vasoconstrict when it falls."
+   },
+   {
+    "n": 41,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Recent research indicates that sphingosine-1-phosphate (S1P) signaling is an important regulator of vascular smooth muscle contraction."
+   },
+   {
+    "n": 42,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Collectively, these serve to increase MLCK activity and decrease MLCP activity, promoting muscle contraction."
+   },
+   {
+    "n": 43,
+    "ad": "Wikipedia: Smooth muscle",
+    "u": "https://en.wikipedia.org/wiki/Smooth_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "This allows arterioles to increase resistance in response to increased blood pressure and thus maintain constant blood flow."
+   },
+   {
+    "n": 44,
+    "ad": "Inflammation and vascular smooth muscle cell plasticity: from molecular reprogramming to therapeutic targeting.",
+    "u": "https://europepmc.org/article/PMC/PMC13915595",
+    "tur": "Kullanıldı",
+    "alinti": "Under such conditions, VSMCs can undergo dedifferentiation, transitioning from a quiescent, contractile phenotype to a synthetic, proliferative state (Figure 1) (Elmarasi et al., 2024; Bennett et al., 2016)."
+   },
+   {
+    "n": 45,
+    "ad": "Inflammation and vascular smooth muscle cell plasticity: from molecular reprogramming to therapeutic targeting.",
+    "u": "https://europepmc.org/article/PMC/PMC13915595",
+    "tur": "Kullanıldı",
+    "alinti": "KLF4 can repress smooth muscle genes by reducing myocardin expression and interfering with SRF/myocardin association with their promoters (Liu et al., 2005)."
+   },
+   {
+    "n": 46,
+    "ad": "Vascular Smooth Muscle Cell Plasticity in Atherosclerosis: Mechanisms, Recent Advances, and Therapeutic Implications.",
+    "u": "https://europepmc.org/article/PMC/PMC13540052",
+    "tur": "Kullanıldı",
+    "alinti": "Further research shows that vascular injury or PDGF stimulation activates ELK1, which directly induces expression of Staphylococcal nuclease and Tudor domain containing 1 (SND1)."
+   },
+   {
+    "n": 47,
+    "ad": "Inflammation and vascular smooth muscle cell plasticity: from molecular reprogramming to therapeutic targeting.",
+    "u": "https://europepmc.org/article/PMC/PMC13915595",
+    "tur": "Kullanıldı",
+    "alinti": "During early lesion development, medial VSMCs migrate into the intima and adopt a synthetic phenotype, enabling ECM deposition and expansion of the fibrous cap."
+   },
+   {
+    "n": 48,
+    "ad": "Inflammation and vascular smooth muscle cell plasticity: from molecular reprogramming to therapeutic targeting.",
+    "u": "https://europepmc.org/article/PMC/PMC13915595",
+    "tur": "Kullanıldı",
+    "alinti": "The injury and ensuing inflammation including PDGF release, IL-1β, and IL-6 from immune cells, create a milieu that encourages VSMC growth."
+   }
+  ],
+  "kaynak": [
+   "https://openstax.org/details/books/biology-2e",
+   "https://en.wikipedia.org/wiki/Smooth_muscle",
+   "https://europepmc.org/article/PMC/PMC13752544",
+   "https://tr.wikipedia.org/wiki/D%C3%BCz_kas",
+   "https://europepmc.org/article/PMC/PMC7901143",
+   "https://europepmc.org/article/PMC/PMC13102872",
+   "https://europepmc.org/article/PMC/PMC13842630",
+   "https://europepmc.org/article/PMC/PMC13915595",
+   "https://europepmc.org/article/PMC/PMC13540052"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
