@@ -28792,5 +28792,161 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n59": {
+  "baslik": "Epidermis",
+  "baglanti": [
+   "do",
+   "n1",
+   "n2",
+   "n7",
+   "orhDeri",
+   "siÖrtü sistemi",
+   "siÖrtü sistemiDeri",
+   "siDuyu sistemiDeri"
+  ],
+  "metin": "## Epidermise Giriş ve Temel İşlev\n**Epidermis**, bitkisel organizmanın birincil gövdesinin en dış hücre katmanıdır ve **dermal doku** sisteminin ana bileşenini oluşturur. Bu yapı, yapraklar, kökler, gövdeler, çiçekler, meyveler ve tohumlar dahil olmak üzere tüm bitki organlarını kaplayarak dış çevre ile bitkinin iç kısımları arasında temel bir sınır meydana getirir. [1]\n\nMorfolojik ve anatomik olarak bu katman, klasik bitki histolojisinde yer alan parankimadan farklı olarak değerlendirilir; parankima **temel doku** sınıfına girerken, epidermis doğrudan dış sınırları ören özelleşmiş bir doku olarak sınıflandırılır. Bitki anatomisindeki bu konumu, onu hem mekanik korumanın hem de çevresel alışverişin merkezine yerleştirir. [2]\n\nFizyolojik açıdan epidermisin en temel görevlerinden biri, bitkinin aşırı su kaybetmesini önlemek ve atmosfer ile gerçekleşen gaz değişimini düzenlemektir. Bunun yanı sıra, dışarıya çeşitli metabolik bileşiklerin salgılanmasını sağlar ve özellikle kök bölgesinde su ile mineral besin elementlerinin absorbe edilmesinde rol oynar.\n\n## Hücresel Yapı ve Çeşitlilik\nBitki anatomisinde dış çevreyi çevreleyen en dış tabaka, işlevsel ve mekansal gereksinimlere bağlı olarak farklı mimari planlar sunar. Çoğu bitki türünde bu tabaka tek bir hücre kalınlığındadır; ancak bazı bitki türlerinde (örneğin *Ficus elastica* ve *Peperomia*), yaprakların protodermis tabakasında gerçekleşen periklinal hücre bölünmesi sonucunda birden çok hücre katmanından oluşan çok katlı yapılar ortaya çıkar. Bu çok katlı düzenlenme, özellikle kurak orman altı gibi şiddetli ışıktan veya mekanik etkenlerden korunma ihtiyacının yüksek olduğu ekosistemlerde kalın bir bariyer sağlayarak bitkinin iç dokularını korur. Eğer bu katmanlaşma mekanizması genetik programda yer almasa ve tek katlı kalsaydı, bitkinin dış etkenlere karşı direnci azalır ve iç su dengesi kolayca bozulurdu. [3] [4]\n\n\n\nBu hücre topluluğunun bütünlüğünü koruması, hücreler arası sıkı bağlantılara dayanır; **epidermal hücreler** birbirine sıkı bir şekilde bağlanarak bitkiye mekanik direnç ve koruma sağlar. Bu hücrelerin büyük bir kısmı, üstten bakıldığında dalgalı ve girintili çıkıntılı kenarlara sahip **pavement hücreleri** (kaldırım taşı benzeri temel epidermal hücreler) olarak adlandırılır. Pavement hücrelerinin bu dalgalı yapısı, epidermiste oluşabilecek çatlakların yayılmasını önlemede ya da bu çatlakları belirli yönlere kanalize etmede kritik bir rol oynar. Sıkı bağlantılar ve dalgalı mimari aksasaydı, bitkinin rüzgâr veya büyüme gerilmeleri altında maruz kaldığı mekanik stresler epidermiste kontrolsüz yırtılmalara yol açarak patojen girişine zemin hazırlardı. [5]\n\n## Kütikula ve Transpirasyon Kontrolü\nBitkinin karasal ortama uyum sağlamasındaki en kritik evrimsel basamaklardan biri, su kaybını (transpirasyonu) sınırlayan hidrofobik bir bariyerin oluşturulmasıdır. Toprak üstü organların epidermal hücre duvarlarının dış kısımlarında **kütin** (hidroksiasitlerin polimerleşmesiyle oluşan su itici yapısal biyopolimer) birikmesiyle süreç tetiklenir. Bu kütin birikimi, hücre dışı alana doğru salgılanarak temel bir matriks oluşturur. [6]\n\nOluşan bu kütin matriksinin hemen üzerinde, lipit tabiatlı **kütikula** (epidermisin dış yüzeyini kaplayan, su kaybını azaltan koruyucu hidrofobik tabaka) tabakası yer alır. Kütikula, bitkinin iç dokularındaki nemin atmosferin kurutucu etkisine karşı korunmasını sağlayan ana hidrofobik bariyerdir. Eğer bu tabaka sentezlenmeseydi veya işlevsel olmasaydı, bitki atmosfer ile kuruma dengesizliği yaşar ve hızla su kaybederek turgor basıncını yitirirdi. [7]\n\nKütikula tabakasının dış yüzeyi, ek bir koruma katmanı olarak genellikle **mum** (kütikulanın üzerine biriken, su kaybını ve yoğun güneş ışığını engelleyen hidrofobik lipit bileşikleri) tabakasıyla kaplanır. Bu mum katmanları düz tabakalar, granüller, plaklar, tüpler veya filamentler şeklinde organize olabilir. Mum tabakalarının bu morfolojik çeşitliliği ve birikimi, bazı bitki yüzeylerine karakteristik beyazımsı veya mavimsi bir renk tonu kazandırır. [8]\n\nYüzeyde biriken bu mum katmanı, etkin bir nem bariyeri (moisture barrier) işlevi görerek suyun buharlaşmasını minimuma indirir ve aynı zamanda bitkiyi şiddetli güneş ışığı ile rüzgârın kurutucu mekanik etkilerine karşı korur. Mum katmanı aksasaydı veya olmasaydı, rüzgârın ve yoğun radyasyonun taşıdığı ısı enerjisi transpirasyon hızını katbekat artırarak bitkinin osmotik dengesini bozardı. [9]\n\n## Stoma Kompleksi ve Gaz Değişimi\nYaprak ve gövde epidermisi üzerinde, dış hava ile yaprak içi arasındaki gaz ve su buharı alışverişini düzenleyen **stoma** (epidermis üzerinde yer alan ve gaz değişimini sağlayan gözenek) adı verilen mikro düzeyde açıklıklar bulunur [P2]. Bu gözenekler, bitkinin su tutma kapasitesi ile solunum yeteneklerini doğrudan etkilediği için fizyolojik açıdan kritik bir öneme sahiptir [P4]. Stomalar genellikle yaprağın alt yüzeyinde (abaksiyal epidermis) üst yüzeyine (adaksiyal epidermis) kıyasla daha yoğun bulunur [P2]. Yüzen yapraklı bitkilerde ise tam tersi bir durum gözlenir; stomaların çoğu veya tamamı üst yüzeyde yer alır [P2]. Öte yandan, birçok çimen türünde olduğu gibi dikey uzanan yapraklarda stomalar her iki yüzeyde de yaklaşık olarak eşit sayılarda dağılım gösterir [P2]. [10]\n\n\nHer bir stoma, iki adet **bekçi hücresi** (stoma açıklığının her iki yanında yer alan, kloroplast içeren ve biçim değiştirerek açıklığı kontrol eden hücre) ile bunları kuşatan iki ila dört adet **komşu hücre** (bekçi hücrelerini çevreleyen, kloroplast içermeyen ve destek rolü üstlenen epidermal hücreler) tarafından oluşturulan bir **stoma kompleksi** (stoma gözenegi, bekçi hücreleri ve komşu hücrelerden oluşan işlevsel birim) yapısı içinde yer alır [P2]. Yüzeyden incelendiğinde bekçi hücreleri fasulye benzeri bir şekle sahipken, sıradan epidermal hücreler düzensiz bir formdadır [P2]. Karasal bitkilerin normal epidermal hücreleri kloroplast barındırmazken, bekçi hücreleri kloroplast içerir [P2]. Bu kloroplastlar sayesinde bekçi hücreleri fotosentez yoluyla kendi besinlerini üretebilen tek epidermal hücre grubunu oluşturur [P3]. [11]\n\n\nGündüz güneş ışığı altında, bekçi hücrelerinin içindeki potasyum iyonu ($K^+$) konsantrasyonu artış gösterir [P3]. Bu iyon birikimi, fotosentez sonucunda üretilen şekerlerle birlikte bekçi hücrelerindeki **su potansiyeli**ni (suyun bir sistemden diğerine hareket etme eğilimini belirleyen potansiyel enerji düzeyi) düşürür [P3]. Su potansiyelinin düşmesi tetikleyici bir etki yaratarak komşu hücrelerden osmoz yoluyla bekçi hücrelerine su girişini başlatır [P3]. Su alan hücreler şişer ve yüksek bir **turgor basıncı** (hücre içi suyun protoplazmaya uyguladığı ve hücre duvarını geren hidstatik basınç) kazanarak gergin duruma gelir [P3]. [12]\n\n\nBekçi hücrelerinin stoma gözenegine bakan taraftaki selüloz çeperi, diğer yanlarına kıyasla daha kalındır [P3]. Su alarak turgor basıncıyla şişen bu özel hücreler, kalın olan çeper bölgesinin direnci nedeniyle simetrik olarak genişleyemez ve kavisli bir biçim alır [P3]. Bu kavislenme hareketi, iki bekçi hücresinin birbirinden uzaklaşarak aralarındaki stoma açıklığını çekip açmasını sağlar [P3]. Gece vakti geldiğinde ise hücre içindeki şekerler tüketilir ve ozmotik gradyan tersine dönerek suyun bekçi hücrelerinden dışarı çıkmasına yol açar [P3]. Su kaybeden hücreler turgor basıncını yitirip gevşer ve stoma gözenegi kapanır [P3]. Bu mekanizma sayesinde bitki, yapraktan kaçan su buharı miktarını etkin biçimde azaltarak kuruma riskini sınırlar [P3]. [13]\n\n## Stoma Açılma ve Kapanma Mekanizması\nGün ışığı koşullarında **potasyum iyonu** (hücre içi sıvı ve osmoregülasyonda rol oynayan bir alkali metal katyonu olan $K^+$) konsantrasyonu **bekçi hücreleri** (stoma gözeneklerini çevreleyen ve açılıp kapanmalarını denetleyen fasulye şekilli kloroplastlı hücreler) içinde artış gösterir. Bu durum, fotosentez süreciyle oluşturulan şekerler ile birlikte, bekçi hücrelerindeki **su potansiyeli**ni (suyun bir sistemden diğerine hareket etme eğilimini belirleyen potansiyel enerji) düşürür. Su potansiyelinin düşmesi, komşu hücrelerdeki suyun **osmoz** (su moleküllerinin yarı geçirgen bir zar aracılığıyla az yoğun ortamdan çok yoğun ortama net hareketi) kuralına göre bekçi hücrelerine doğru geçişini tetikler.\n\nDİPNOT: P1 | KULLANILDI | According to one theory, in sunlight, the concentration of potassium ions (K+) increases in the guard cells.\n\nSu alarak şişen bu hücreler yüksek bir **turgor basıncı**na (hücre içi suyun protoplazmaya uyguladığı ve hücre duvarını geren hidrostatik basınç) ulaşarak gergin bir duruma gelir. Bekçi hücrelerinin stoma gözenegine bakan taraftaki selüloz çeperi, diğer yanlarına kıyasla daha kalındır. Su alıp turgor basıncıyla şişen bu özelleşmiş yapılar, kalın çeper bölgesinin gösterdiği direnç nedeniyle simetrik olarak genişleyemez ve bunun sonucunda kavisli bir biçim alır.\n\nDİPNOT: P3 | YORUMLANDI | Su alan hücreler şişer ve yüksek bir turgor basıncı (hücre içi suyun protoplazmaya uyguladığı ve hücre duvarını geren hidstatik basınç) kazanarak gergin duruma gelir [P3].\n\nBu kavislenme hareketi, iki bekçi hücresinin birbirlerinden uzaklaşmasına neden olur ve aralarındaki stoma açıklığını çekerek açar. Gece vakti geldiğinde hücre içinde biriken şekerler tüketilir, bu da ozmotik gradyanın tersine dönmesine ve suyun bekçi hücrelerini terk etmesine yol açar. Su kaybeden hücreler turgor basıncını yitirerek gevşer ve **stoma gözenegi** (bitki epidermisinde gaz ve su buharı değişimini sağlayan mikroskobik açıklık) kapanır.\n\nDİPNOT: P1 | KULLANILDI | At night, the sugar is used up and water leaves the guard cells, so they become flaccid and the stomatal pore closes.\n\nBu işleyişin aksaması, bitkinin gaz değişimi dengesini ve su tutma kapasitesini doğrudan tehdit eder. Eğer potasyum iyonu pompalanması veya şeker üretimi durursa ozmotik gradyan kurulamayacağından su girişi gerçekleşmez ve turgor basıncı oluşmaz. Turgor basıncının sağlanamadığı senaryolarda bekçi hücreleri kavislenemez; bu durum stoma gözeneklerinin sürekli kapalı kalmasına ve bitkinin fotosentez için gerekli olan karbon dioksiti alamayarak metabolik olarak zayıflamasına yol açar.\n\nDİPNOT: P2 | YORUMLANDI | As a consequence of these important functions, differentiation of cells to form stomata is also subject to environmental conditions to a much greater degree than other epidermal cell types.\n\n## Trichomlar ve Özelleşmiş Uzantılar\nBitki epidermisi üzerinde yer alan **trichom** (yaprak tüyü olarak da bilinen, epidermisten dışarı doğru büyüyen tüysü yapılar), birçok türde yüzeyden dışarı doğru uzanan özelleşmiş yapılardır. Kök epidermisinde ise bu uzantılar **kök emici tüyü** (su ve mineral besinlerin emilimi için özelleşermiş yaygın epidermal tüyler) adını alır; bu yapılar su ve mineral besin maddelerinin emilimini gerçekleştirmek üzere farklılaşır. Bunun yanı sıra, yaygın fasulyede (Phaseolus vulgaris) kancalı tüyler ve *Arabidopsis thaliana* bitkisinde collet tüyleri gibi farklı formlar da gözlemlenmiştir. [14]\n\nYaprak ve gövde yüzeyinde bulunan trichomların yanı sıra, taç yaprakların (petallerin) epidermisi de bu yapıların bir varyasyonu olan **konik hücre** (taç yaprak epidermisinde trichomların bir varyasyonu olarak oluşan hücreler) formlarını oluşturur. Bu hücresel çeşitlilik, epidermisin yalnızca pasif bir sınır tabakası olmadığını, aynı zamanda bitkinin çevreyle etkileşiminde aktif rol oynayan özelleşmiş uzantılara sahip dinamik bir sistem olduğunu gösterir. [15]\n\n## Epidermal Hücre Farklılaşması ve Genetik Kontrol\nEpidermal hücrelerin farklılaşması, bitki yüzeyindeki özelleşmiş yapıların ve hücre tiplerinin belirli genetik programlar ve moleküler sinyaller aracılığıyla kazanıldığı dinamik bir süreçtir. Yaprak gelişim sürecinde tüysü yapılar olan trichomların belirmesi, belirli transkripsiyon faktörlerinin ve bitkisel hormonların sıkı denetimi altında gerçekleşir. Bu süreçte **TTG** (tüysü yapıların oluşumunu ve hücreler arası desenlenmeyi kontrol eden transkripsiyon faktörü gen ürünü), **GL1** (tüysü yapı oluşumunu ve endoreplikasyonu tetikleyen GLABRA1 geni) ve **GL2** (tüysü yapıların son aşamasını ve hücresel uzamayı kontrol eden GLABRA2 geni) genleri kilit roller üstlenir. Gibberellin hormonları da bu mekanizmayı tetikleyebilir veya doğrudan gelişim üzerinde belirgin bir etki göstererek tüy oluşumunu destekler. [16]\n\n\nGL1 geninin işlevsellik kazanması, hücrede **endoreplikasyon** (sitokinez olmaksızın, yani hücre bölünmesi gerçekleşmeksizin DNA'nın eşlenmesi süreci) döngüsünü ve buna bağlı hücre genişlemesini tetikler. GL1, tüy oluşumunu sağlayan ikinci bir gen olan GL2'nin ifadesini (transkripsiyonunu) doğrudan aktive eder; böylece GL2 geni tüysü yapının gelişimindeki son aşamaları yöneterek belirgin hücresel dışa doğru uzamayı sağlar. Bu genetik kaskat aksadığı takdirde hücreler normal epidermal sınırlarda kalır ve özelleşmiş tüy çıkıntıları oluşturamaz. [17]\n\n\nBitkiler, tüy dağılımını ve düzenli aralıklarla yerleşmelerini denetlemek için inhibitör genlerin ürünlerinden yararlanır; bu mekanizmaya **yan hücre inhibisyonu** (gelişmekte olan bir hücrenin, komşu hücrelerin aynı yönde farklılaşmasını engelleyen moleküler sinyal mekanizması) adı verilir. *Arabidopsis thaliana* gibi türlerde TTG ve **TRY** (komşu hücrelerin tüy oluşturmasını engelleyip kaldırım hücrelerinin gelişimini destekleyen inhibitör gen ürünü TRYPTICHON) gibi inhibitör genlerin moleküler ürünleri yan hücrelere doğru difüzyonla yayılır. Bu difüzyon, komşu hücrelerin trichom oluşturmasını engeller ve TRY örneğinde olduğu gibi bu hücrelerin **kaldırım hücresi** (epidermisi oluşturan, düzensiz veya dalgalı şekilli en yaygın temel epidermal hücre tipi) karakterini kazanmasını teşvik eder. [18]\n\n\nHücresel farklılaşmanın ilerleyen evrelerinde, **MIXTA** (taç yaprak epidermisinde konik hücrelerin oluşumunu tetikleyen bir transkripsiyon faktörü) geninin veya diğer türlerdeki analoglarının ekspresyonu devreye girer. Bu transkripsiyon faktörü, taç yaprakların yüzeyinde trichomların bir varyasyonu olan konik hücrelerin meydana gelmesini sağlar. Bu genetik ve moleküler süreçlerin her biri, bitki epidermisinin tek tip bir tabaka olmaktan çıkıp, çevresel ve yapısal gereksinimlere göre özelleşmiş kompleks bir doku sistemine dönüşmesini kusursuz bir sıra ile yönetir. [19]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "The epidermis is the outermost cell layer of the primary plant body."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "In some older works the cells of the leaf epidermis have been regarded as specialized parenchyma cells, but the established modern preference has long been to classify the epidermis as dermal tissue, whereas parenchyma i…"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "Most plants have an epidermis that is one cell layer thick."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "Some plants like Ficus elastica and Peperomia, which have a periclinal cellular division within the protoderm of the leaves, have an epidermis with multiple cell layers."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "Particularly, wavy pavement cells are suggested to play a pivotal role in preventing or guiding cracks in the epidermis."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "The walls of the epidermal cells of the above-ground parts of plants contain cutin, and are covered with a cuticle."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "The cuticle reduces water loss to the atmosphere, it is sometimes covered with wax in smooth sheets, granules, plates, tubes, or filaments."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "The wax layers give some plants a whitish or bluish surface color."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "Surface wax acts as a moisture barrier and protects the plant from intense sunlight and wind."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "The leaf and stem epidermis is covered with pores called stomata (sing; stoma), part of a stoma complex consisting of a pore surrounded on each side by chloroplast-containing guard cells, and two to four subsidiary cells…"
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "The stoma is bounded by two guard cells."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "According to one theory, in sunlight, the concentration of potassium ions (K+) increases in the guard cells."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "Because the guard cells have a thicker cellulose wall on one side of the cell, i.e. the side around the stomatal pore, the swollen guard cells become curved and pull the stomata open."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "Trichomes or hairs grow out from the epidermis in many species."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "The epidermis of petals also form a variation of trichomes called conical cells."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "Trichomes develop at a distinct phase during leaf development, under the control of two major trichome specification genes: TTG and GL1."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "GL1 causes endoreplication, the replication of DNA without subsequent cell division as well as cell expansion."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "Arabidopsis thaliana uses the products of inhibitory genes to control the patterning of trichomes, such as TTG and TRY."
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Epidermis (botany)",
+    "u": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+    "tur": "Kullanıldı",
+    "alinti": "Expression of the gene MIXTA, or its analogue in other species, later in the process of cellular differentiation will cause the formation of conical cells over trichomes."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Epidermis_(botany)"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
