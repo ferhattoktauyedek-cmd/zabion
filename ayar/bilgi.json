@@ -22082,5 +22082,233 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n31": {
+  "baslik": "Kemik dokusu",
+  "baglanti": [
+   "g1",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "do",
+   "n22",
+   "or",
+   "orhKemik",
+   "orhKemik iliği",
+   "siİskelet sistemi",
+   "siİskelet sistemiKemik"
+  ],
+  "metin": "## Kemik Dokusunun Temel Bileşenleri ve Matriks Yapısı\nKemik dokusu, iskelet sistemini oluşturan, canlı hücreler ile zengin bir hücreler arası maddeden meydana gelen özel bir bağ dokusudur. Bu dokunun temel varlık amacı, vücuta mekanik destek sağlamak, iç organları korumak, kaslarla birlikte hareketin gerçekleşmesini sağlamak ve kalsiyum ile fosfor gibi hayati mineralleri depolamaktır. Kemik dokusunun yapısı incelendiğinde, ağırlığının yaklaşık %30'unun organik maddelerden, %70'inin ise inorganik fazdan oluştuğu görülür. [1]\n\nHücreler arası matriks, yapısal olarak organik ve inorganik bileşenlerin kusursuz bir uyum içinde birleşmesiyle meydana gelir. Kemiğin bu karmaşık kompozit yapısı sayesinde doku, hem basınca karşı yüksek direnç gösterir hem de esnekliğini koruyarak kırılmalara karşı dirençli hale gelir. Organik ve inorganik bileşenlerin bu sinerjik ortaklığı aksayacak olursa; dokuda yeterli organik madde bulunmazsa kemik kırılganlaşır, yeterli inorganik mineral bulunmazsa ise kemik bükülebilir bir nitelik kazanır. [2]\n\nMatriksin organik bileşenlerinin %90 ila %95'lik büyük kısmını **tip I kollajen** oluşturur; kalan kısmı ise homojen bir sıvı olan ve **ground substance** adı verilen temel madde kaplar. Tip I kollajen, birbirini tekrar eden ipliksi birimlerden oluşur ve bu lifler kayma stresini önleyecek şekilde örtüşen bir düzenle yerleşir. Bu yapısal düzenleme, kemiğe **çekme kuvveti (tensile strength)** kazandırarak gerilmelere karşı dayanıklılık sağlar.\n\nGround substance, yapısı gereği proteoglikanlar (örneğin hiyalüronik asit ve kondroitin sülfat) ile osteokalsin, osteopontin veya kemik siyaloproteini gibi kollajen dışı proteinleri barındıran şurup kıvamında homojen bir sıvıdır. Bu bileşenlerin yanı sıra, mineralize olmuş kemik matriksi vücut için hayati önem taşıyan insülin benzeri büyüme faktörleri, dönüşüm büyüme faktörü ve kemik morfogenetik proteinleri gibi önemli büyüme faktörlerini de depolar. [3]\n\nKemiğin inorganik bileşenlerinin temelini, kalsiyum fosfat esaslı bir mineral olan ve Ca10(PO4)6(OH)2 kimyasal formülüyle tanımlanan **hidroksiapatit** kristalleri oluşturur. Bu inorganik tuzlar kollajen lif matrisinin üzerine çökerek dokuyu kristalleştirir ve sertleştirir; kalsifikasyon adı verilen bu süreç yalnızca kollajen liflerin varlığında gerçekleşebilir. Matriks içine serpiştirilmiş olan bu hidroksiapatit kristalleri, kemiğe **basınç dayanımı (compressive strength)** ve rijitlik kazandırarak kemiğin ezilmelere karşı dirençli olmasını sağlar. [4]\n\nMineralizasyon sürecinin ve matriks üretiminin gerçekleşebilmesi için **osteoblast** adı verilen tek çekirdekli kemik yapım hücrelerinin aktif olarak çalışması gerekir. Osteoblastlar, kollajen alfa polipeptit zincirlerini sentezler ve ardından kollajen moleküllerini salgılarlar; bu moleküller lizil oksidaz aracılığıyla birbirine çapraz bağlanarak kollajen fibrillerini meydana getirir. Mineralizasyonun hemen öncesinde, henüz mineralleşmemiş bu kollajen fibril bölgesi **osteoid** olarak adlandırılır. [5]\n\nOsteoblastlar, matriksin mineralizasyonunu sağlamak amacıyla hücre dışına **alkalin fosfataz** enzimi salgılarlar. Bu enzim, mineralizasyonu engelleyen pirofosfatı parçalarken eş zamanlı olarak serbest fosfat iyonları üretir ve kalsiyum ile fosfatın çökmesi için odak noktası görevi üstlenir. Osteoblastlar ayrıca kalsiyum fosfatı salgılar ve bu birim hidroksit ile bikarbonat iyonları aracılığıyla sertleştirilir; bu karmaşık biyokimyasal olaylar silsilesi aksarsa kemik sertleşemez ve yapısal bütünlüğünü yitirir. [6]\n\n## Kemik Hücreleri ve Görevleri\nKemik dokusu metabolik olarak son derece aktif bir yapıdır ve bu dokunun yapım, yıkım ve bakım süreçlerini yürüten dört temel hücre tipi bulunur. Bu hücrelerden **osteoprojenitör hücreler**, kemik dokusunda yer alan yassı kök hücrelerdir ve bölünerek **osteoblast** hücrelerine farklılaşan yeni yavrular üretirler; bu kök hücrelerin bölünmesi aksarsa yeni hücre havuzu oluşamaz ve doku onarımı sekteye uğrar. Osteoblastlar ise tek çekirdekli, küboid karakterli ve doğrudan kemik oluşumundan sorumlu yapı hücreleridir. Bu hücreler, ekstraselüler matriksin hem organik hem de inorganik kısımlarını sentezleyip salgılayarak yeni kemik dokusunu inşa ederler. [7]\n\n\nOsteoblastlar, inşa ettikleri bu yeni organik ve inorganik matriks bileşenlerinin içine gömüldükçe metabolik aktiviteleri yavaşlar ve matrisin içinde sıkışıp kalırlar. Matrisin içinde sıkışıp kalan bu aktif osteoblastlar, daha az aktif olgun kemik hücreleri olan **osteosit** haline dönüşürler. Osteositler, olgun kemik dokusunun en temel ve en uzun ömürlü hücreleridir, bölünme yetenekleri yoktur ve mineral tuzlarını geri dönüştürerek normal kemik yapısının korunmasını sağlarlar. Osteositlerin hücre gövdeleri mineralize kollajen tip I matris içinde **lakün** adı verilen küçük boşluklarda yer alırken, hücre uzantıları ise **kanalikül** adı verilen ince kanallardaki boşlukları doldurur. [8]\n\n\nOsteositler, hücre uzantıları üzerinde bulunan aralarındaki **gap junction** (yarık benzeri geçitler) adı verilen eşleşmiş hücresel bağlantılar sayesinde birbirleriyle doğrudan temas kurarlar. Bu uzantılar ayrıca osteoblastlar, osteoklastlar, kemik yüzey hücreleri ve diğer osteositlerle de iletişim ağları kurarak doku içi haberleşmeyi sağlar. En önemlisi, osteositler temel **mekanoreseptör** olarak işlev görür; yani sıvı akışı makaslama stresi, sıkışma veya gerilme gerinimi ile hidrostatik basınç gibi mekanik uyarıları algılarlar. Mekanotransdüksiyon süreci sayesinde bu fiziksel uyarıları biyokimyasal sinyallere çevirirler ve bu sinyaller remodeling sırasında osteoblast ile osteoklast faaliyetlerini düzenler. [9]\n\n\nKemik dokusunun yıkımından ve yeniden şekillendirilmesinden sorumlu olan hücreler ise **osteoklast** adı verilen devasa, çok çekirdekli yapılardır; bu hücrelerin bünyesinde elliye kadar çekirdek bulunabilir. Monosit kök hücre soyundan türedikleri için dolaşımdaki makrofajlara benzer fagositik mekanizmalarla donatılmışlardır ve kemik yüzeylerinde **Howship lacunae** (rezorpsiyon çukurları) olarak bilinen alanlarda yer alırlar. Aktif hale gelen osteoklastlar, kemik yüzeyine hedef alarak lizozomal enzimler (örneğin **tartrat dirençli asit fosfataz**) ve asitler salgılarlar. Bu salgılanan enzimler ve asitler kemik matriksini çözerek reabsorpsiyonu gerçekleştirir; bu sayede depolanan kalsiyum vücut sıvılarındaki iyon dengesini korumak için kana salınır ve iskelet yeniden şekillenir. [10]\n\n## Kompakt Kemik ve Osteon Mimarisi\n**Kortikal kemik**, kemik dokusunun dış bölümünü oluşturan, çok daha yoğun yapısı nedeniyle **kompakt kemik** olarak da adlandırılan sert ve dayanıklı kısımdır. Bu yapı, iskeletin ana işlevleri olan tüm vücudu destekleme, iç organları koruma, hareket için kaldıraç oluşturma ve kimyasal elementleri, özellikle kalsiyumu depolayıp salma görevlerini kolaylaştırır; yetişkin insan iskeletindeki toplam kemik kütlesinin %80'ini oluşturur. [11]\n\n\nBu doku, kemiğin gövdesinde (diyafiz) ve yassı kemiklerin yüzeyinde yer alarak medüller boşluğu (kemik iliğini) çevreler ve kemiklere koruma ile güç sağlar. Mekanik açıdan, kompakt kemik dokusu yalnızca birkaç yönde kuvvet uygulanan bölgelerde belirgindir; buradaki silindirik birimler, kemiğin bükülmeye veya kırılmaya direnç göstermesine yardımcı olmak için gerilim hatları boyunca aynı yönde hizalanır.\n\n\nKompakt kemik dokusunun birincil anatomik ve işlevsel birimi, mikroskobik düzeyde çok sayıda sütundan oluşan **osteon** veya diğer adıyla **Havers sistemi**dir. Her bir osteon, uzun eksene paralel olarak uzanan, merkezi bir kanalın etrafını saran iç içe halkalar şeklindeki kompakt matriks katmanları olan **lameller**den oluşur; bu düzen, tıpkı kontrplaktaki gibi katmanların zıt yönlerde koşması sayesinde kemiğin burulma kuvvetlerine direnç gösterme yeteneğini artırır. [12]\n\n\nOsteonun merkezinde yer alan ve kemiğin kan damarları ile sinir liflerini barındıran yapıya **Havers kanalı** adı verilir. Bu merkezi kanalın etrafında canlı hücreler olan osteositler ve mineral matriks yer alırken, osteonları birbirine dik açılarla bağlayan tüneller ise **Volkmann kanalları** olarak adlandırılır; bu enine bağlantı kanalları, damarların birbirleriyle ve kemiğin dış yüzeyindeki damar ağıyla bağlantı kurmasını sağlar. [13]\n\n\nOsteositlerin hücre gövdelerinin içinde bulunduğu boşluklara **lacunae**, lacunae arasında hücreler arası madde alışverişini ve difüzyonu desteklemek için uzanan dalgalı mikro kanalcık ağlarına ise **canaliculi** denir. Canaliculi yapıları, osteositlerin hücre uzantılarını barındırarak bu canlı hücrelerin besin almasını ve atıkların uzaklaştırılmasını sağlar; bu sayede hücreler arasında boşluk bağlantıları kurularak metabolik devamlılık korunmuş olur. [14]\n\n## Süngerimsi Kemik ve Trabeküler Mimari\nKemik dokusunun iç kısmını oluşturan ve biyoköpüklerin malzeme özelliklerini takip eden açık hücreli gözenekli bir ağ yapısına **spongioz kemik** (veya süngerimsi kemik/kanseröz kemik) adı verilir. Spongioz kemik, kortikal kemikten daha düşük bir yoğunluğa ve daha yüksek bir yüzey alanı-hacim oranına sahip olduğu için daha zayıf ve esnektir; bu geniş yüzey alanı ise kalsiyum iyonlarının değişimi gibi metabolik faaliyetler için uygun bir ortam sağlar. Tipik olarak uzun kemiklerin uçlarında, eklemlerin yakınında ve omurların iç kısımlarında bulunan bu doku, oldukça damarlıdır ve içinde kan hücrelerinin üretimi olan hematopoezin gerçekleştiği kırmızı kemik iliğini barındırır. [15]\n\nSpongyum dokunun birincil anatomik ve işlevsel birimi, çubuk ve plaka benzeri elemanlardan oluşan düzensiz bir boşluk ağı yaratan ince **trabekül** (veya trabekulae) yapılarıdır. Trabeküller, endosteum ile kaplı osteoblastların ince oluşumları tarafından meydana getirilir; bu plakalar, süngerimsi kemiğe güç kazandıran payandalar (destekler) görevi görür ve zamanla kırılarak kemiğin daha az dirençli hale gelmesine yol açabilir. Trabeküler kemik, toplam kemik kütlesinin yüzde 20'sini oluşturmasına rağmen kompakt kemiğin neredeyse on katı kadar yüzey alanına sahiptir; bu ağ yapısı genel organı daha hafif kılarken kan damarları ve ilik için boşluklar bırakır. [16]\n\nSüngerimsi kemiğin içindeki bu boşluklarda kemik iliği ve trombositler, alyuvarlar ile akyuvarları üreten hematopoetik kök hücreler yer alır. Trabeküller arasındaki **kırmızı kemik iliği**, femur gibi uzun kemiklerin uçlarında ve ilium gibi diğer büyük kemiklerin iç kısımlarında kan hücrelerini biçimlendirirken, bu doku içindeki kan damarları osteositlere besin ulaştırıp atıkları uzaklaştırır. Aksine, kompakt kemikte bulunan osteonlar süngerimsi kemik dokusunda bulunmaz; bunun yerine doku, çubuk veya plakalar şeklinde düzenlenmiş lameller olan trabeküllerden oluşur. [17]\n\nTrabeküller, kemiğin femur gibi uzun kemikler içinde deneyimlediği **mekanik yük dağılımı** doğrultusunda hizalanır; kısa kemiklerde ise trabeküler hizalanma omur pedikülünde incelenmiştir. Süngerimsi kemik dokusu, yoğun bir şekilde stres altınd-a olmayan veya streslerin birçok yönden geldiği kemik bölgelerinde belirgin olarak bulunur. Bu doğrusal düzenlenme, kemiğin farklı yönlerden gelen kuvvetleri karşılamasını ve dağıtmasını sağlayarak iç yapının basınca direnç göstermesine olanak tanır. [18]\n\n## Kemik Zarları ve Vaskülarizasyon\nKemiğin dış yüzeyi, ekleme katılan yüzeyler hariç, **periost** adı verilen bağ dokusu esaslı zarla kaplıdır. Bu zar, kemiğin beslenmesinde, onarılmasında ve **enine büyüme** sürecinde kritik roller üstlenir; ayrıca yapısında yoğun kan damarları ve duyu sinirleri barındırır. [19]\n\nKemiğin iç bölümlerinde, kompakt kemik ile süngerimsi dokunun sınırını oluşturan veya boşlukları döşeyen zar ise **endost** olarak adlandırılır. Endost, trabeküllerin yüzeyini kaplayan ince bir hücre katmanıdır ve kemik içi olayların düzenlenmesinde görev yapar. [20]\n\nKemikler ömür boyu çaplarında artış gösterebilir; bu süreç **enine büyüme** veya appositional büyüme olarak bilinir. Yüzeydeki **osteoblast** hücreleri kemik matrisini salgılayarak dış yüzde kemik dokusu biriktirirken, iç yüzeydeki **osteoclast** hücreleri kemiği yıkarak medüller boşluğu genişletir; bu iki sürecin dengesi kemiğin aşırı ağırlaşmasını engeller. [21]\n\nCanlı sistemin metabolik gereksinimlerini karşılamak üzere kemik dokusu yoğun bir **beslenme ve sinir ağı** ile donatılmıştır. Kalp debisinin yaklaşık yüzde onu kemiklere ulaşır; kan endosttan girerek ilik içinden akar ve korteksteki küçük damarlar aracılığıyla dışarı çıkarken periosttaki duyu sinirleri dokunun duyusal girdisini sağlar. [22]\n\n## Kemik Çeşitleri ve Makroanatomi\nİnsan iskeletindeki kemikler, makroanatomik ve mikromorfolojik özelliklerine, üstlendikleri mekanik yüklere ve koruma işlevlerine göre beş temel şekil grubuna ayrılır. Bu sınıflandırma, iskelet sisteminin hem hareket kabiliyetini sağlamasını hem de organlar için güvenli bir çatı oluşturmasını mümkün kılar.\n\nDİPNOT: P1 | YORUMLANDI | Five types of bones are found in the human body: long, short, flat, irregular, and sesamoid.\n\nGenişliğinden çok daha uzun olan yapısal bir gövdeye ve her iki ucunda yuvarlak başlı bölümlere sahip olan iskelet elemanları **uzun kemikler** olarak adlandırılır. Bu kemiklerin merkezi gövdesi **diafiz** adını alır ve içinde kemik iliği barındıran medüller boşluğu çevreler; uçlardaki yuvarlak başlar ise **epifiz** olarak tanımlanır ve eklem yüzeyleri **artiküler kıkırdak** ile kaplıdır. Uzun kemikler ağırlıklı olarak kompakt kemikten oluşur ve kol, bacak, parmak ile ayak parmaklarındaki kemiklerin büyük kısmı bu gruptadır.\n\nDİPNOT: P3 | YORUMLANDI | Long bones are longer than they are wide and have a shaft and two ends.\n\nBoyutları birbirine yakın olan, küp biçimli yapıdaki iskelet birimleri **kısa kemikler** olarak sınıflandırılır. Kısa kemikler, dışta ince bir **kompakt kemik** tabakası ile çevrelenmiş **süngerimsi iç doku** içerir ve temel olarak stabilite, destek ile sınırlı hareket sağlar. El bileği ve ayak bileği kemikleri bu grupta yer alır.\n\nDİPNOT: P5 | YORUMLANDI | Short bones are roughly cube-shaped, and have only a thin layer of compact bone surrounding a spongy interior.\n\nGeniş ve ince yapılı, genellikle kavisli olan iskelet elemanları **yassı kemikler** olarak adlandırılır. Bu kemikler, iki paralel kompakt kemik katmanının arasında yer alan süngerimsi doku katmanından oluşan bir sandviç mimarisine sahiptir ve geniş kas tutunma yüzeyleri sağlayarak organları korur. Kafatası kemiklerinin çoğu ve sternum yassı kemiklere örnektir.\n\nDİPNOT: P5 | YORUMLANDI | Flat bones are thin and generally curved, with two parallel layers of compact bone sandwiching a layer of spongy bone.\n\nStandart geometrik kategorilere uymayan, karmaşık biçimli yapılar **düzensiz kemikler** olarak tanımlanır. Düzensiz kemikler, ince kompakt kemik katmanlarının sardığı bir süngerimsi iç dokudan meydana gelir ve omurga, pelvis ile bazı kafatası kemikleri bu gruba dahildir.\n\nDİPNOT: P5 | YORUMLANDI | Irregular bones do not fit into the above categories. They consist of thin layers of compact bone surrounding a spongy interior.\n\nTendonsal yapılar içerisinde gelişen küçük, yassı ve susam tanesine benzer formdaki birimler **sesamoid kemikler** olarak bilinir. Sesamoid kemikler, tendonu eklemden uzak tutarak açısını artırır ve böylece kasın kaldıraç etkisini yükseltir; diz kapağı ile el bileğindeki pisiform kemik bu sınıfa girer.\n\nDİPNOT: P5 | YORUMLANDI | Sesamoid bones are bones embedded in tendons. Since they act to hold the tendon further away from the joint, the angle of the tendon is increased and thus the leverage of the muscle is increased.\n\n## Kemik Gelişimi ve Ossifikasyon Süreçleri\nKemik dokusunun oluşumu **ossifikasyon** olarak adlandırılır ve bu süreç embriyonik evrede, döllenmeden yaklaşık altı hafta sonra başlar. Bu döneme kadar embriyonik iskelet tamamen fibröz membranlar ile hiyalin kıkırdaktan oluşur ve ossifikasyon işlevi yaklaşık 25 yaşına kadar devam eder. Fetal gelişim evresinde kemikleşme iki temel mekanizma aracılığıyla gerçekleşir: bağ dokudan kemik oluşturan **intramembranöz ossifikasyon** ve kıkırdaktan kemik oluşturan **endokondral ossifikasyon**. Bu süreçler sonucunda iskelet sistemi şekillenir, kemik büyümesi tamamlanır ve iskelet olgunluğuna erişilir. [23]\n\n\nİntramembranöz ossifikasyon, fibröz membranlardan kemik gelişmesini sağlayan süreçtir ve temel olarak kafatasının yassı kemikleri, alt çene, üst çene ve köprücük kemiklerinin oluşumunda rol oynar. Süreç, mezenkimal hücrelerin gelecekteki kemiğin taslağını oluşturmasıyla başlar; bu mezenkimal hücreler ossifikasyon merkezinde **osteoblast** hücrelerine farklılaşır. Osteoblastlar hücre dışı matriksi salgılar, kalsiyum biriktirerek matriksi sertleştirir ve kan damarları etrafında mineralleşmemiş kısım olan **osteoid** yapısını oluşturarak süngerimsi kemiği meydana getirir. Matriks içerisindeki bağ dokusu fetüste kırmızı kemik iliğine farklılaşırken, oluşan süngerimsi kemik yüzeyde ince bir kompakt kemik katmanına dönüştürülür.\n\n\nEndokondral ossifikasyon ise hiyalin kıkırdaktan kemik gelişimi sürecidir ve kafatasının yassı kemikleri, çene ve köprücük kemikleri dışındaki tüm vücut kemikleri bu yolla oluşur. Uzun kemiklerin boyca uzaması, kıkırdak hücrelerinin bölünmesi ve hiyalin kıkırdak salgılamasıyla gerçekleşir; osteoblastlar kıkırdak dokusunu yerinde kemik dokusuyla değiştirir. Bu süreçte kıkırdak modelin ortasında primer ossifikasyon merkezleri gelişir ve kısıtlanan besin difüzyonu sonucunda kıkırdak doku kemikle değiştirilir. Doğum sonrasında epifizlerde ikincil ossifikasyon merkezleri oluşur ve bu bölgelerdeki kıkırdak doku süngerimsi kemiğe dönüştürülür.\n\n\nUzun kemiklerin diyafizi ile her iki epifizi, uzunlamasına büyümeyi sağlayan ve iki bölge arasında yer alan **büyüme plağı** ile birbirine ayrılır. Büyüme plağındaki kıkırdak tarafında **kondrosit** hücreleri bölünür; hücrelerin bir kısmı epifiz yakınında farklılaşmamış olarak kalırken diğeri diyafize doğru ilerler. Diyafize itilen hücreler olgunlaşır, kalsifikasyon süreciyle yok edilir ve plakanın diyafiz tarafında kıkırdağın yerini kemik alarak kemiğin boyca uzaması sağlanır. İskelet olgunluğuna erişildiğinde (18-25 yaşları arasında) tüm kıkırdak doku kemikle değiştirilir, epifizler ve diyafiz birbirine kaynar ve epifiz kapanması gerçekleşir. [24]\n\n\nKıkırdağın kemiğe dönüşüm sürecinde epifiz plağı ve büyüme bölgeleri belirli mikroskobik tabakalardan oluşur. Marş kabiliyetli boşluktan en uzakta yer alan **rezerv kıkırdak bölgesi**, henüz kemiğe dönüşüm belirtisi göstermeyen tipik hiyalin kıkırıktan ibarettir. Bu bölgeye biraz daha yakın olan **hücre çoğalma bölgesi**nde kondrositler çoğalır ve yassılaşmış lakünler halinde uzunlamasına sütunlar oluşturacak şekilde düzenlenir.\n\n\nÇoğalma bölgesini takip eden **hücre hipertrofi bölgesi**nde kondrositler bölünmeyi durdurur, fetal primer ossifikasyon merkezindekine benzer şekilde büyür ve lakünler arasındaki matriks duvarları incelir. Bunu izleyen **kalsifikasyon bölgesi**nde, lakün sütunları arasındaki matriks içerisine mineraller çökerek kıkırdağı geçici olarak sertleştirir. Sürecin son aşaması olan **kemik birikim bölgesi**nde ise lakünler arasındaki duvarlar yıkılır, kondrositler ölür ve oluşan longitudinal kanallar kan damarları ile ilik tarafından istila edilir; osteoblastlar bu kanalların duvarları boyunca dizilerek eş merkezli matriks lamellerini biriktirirken osteoklaslar geçici olarak kalsifiye olmuş kıkırdağı çözer. [25]\n\n## Kemik Yenilenmesi ve Remodeling Döngüsü\nİskelet, yaşam boyu sürekli olarak **kemik yenilenmesi** adı verilen bir süreçle yeniden yapılır ve eski kemik dokusu yenisiyle değiştirilir [P1]. Bu sürekli dönüşüm, şekil değişikliği çok az olacak şekilde, mevcut kemiğin yıkılması ve ardından yerine yeni kemik konulması basamaklarıyla gerçekleştirilir [P1]. Yetişkin bir insanın iskelet kütlesinin yaklaşık yüzde onu her yıl bu süreçle yenilenmektedir [P1]. Bu döngünün temel amaçları, kalsiyum dengesini (homeostaz) düzenlemek, günlük stresler nedeniyle kemiklerde oluşan mikroskobik hasarları onarmak ve büyüme süresince iskeleti şekillendirmektir [P1].\n\nDöngünün ilk basamağı olan **kemik rezorpsiyonu**, iskelet dokusunun yıkılarak uzaklaştırılmasını sağlar [P19]. Bu yıkım sürecinde, monosit kök hücre soyundan türeyen, çok çekirdekli büyük hücreler olan **osteoklast**lar görev yapar [P19]. Osteoklastlar, kemik yüzeylerindeki rezorpsiyon çukurları olarak bilinen **Howship lakünaları** içine yerleşerek aktif enzimler salgılarlar [P19]. Bu hücreler, tartarat dirençli asit fosfataz gibi aktif enzimleri ve lizozomal enzimler ile asitleri mineral substrata doğru salgılayarak kemik matrisini çözerler [P5, P19]. Matrisin çözülmesiyle kemikte depolanan kalsiyum sistemik dolaşıma salınır ve böylece vücut sıvılarındaki kalsiyum konsantrasyonlarının düzenlenmesine katkı sağlanır [P5, P17]. Rezorpsiyon süreci, iskeletteki kalsiyum dengesinin korunmasında ve eskiyen dokuların ortadan kaldırılmasında hayati bir rol oynamaktadır [P17, P19].\n\n\nRezorpsiyon aşamasını takip eden **kemik formasyonu**, yıkılan dokunun yerine yeni kemik dokusunun eklenmesi sürecidir [P7]. Bu yapım aşamasında, kemik yüzeylerinde bulunan tek çekirdekli kemik yapı hücreleri olan **osteoblast**lar aktif olarak görev alır [P7, P18]. Osteoblastlar, tip I kollajen ağırlıklı organik bir karışım olan ve henüz mineleşmemiş **osteoid** adı verilen yeni bir matris salgılarlar [P18]. Bu hücreler daha sonra kalsiyum fosfat biriktirir ve hidroksit ile bikarbonat iyonları yardımıyla bu yapı sertleştirilir [P18]. Osteoblastlar çalışmasını tamamlayıp sertleşen kemiğin içinde kaldıklarında **osteosit** adı verilen olgun kemik hücrelerine dönüşürler; yüzeyde kalanlar ise altındaki dokuyu koruyan kemik kaplama hücreleri halini alır [P18]. [26]\n\n\nGünlük yaşamdaki mekanik yüklenmeler ve rutin stresler kemik dokusunda **mikrokırık onarımı** gerektiren küçük çatlakların oluşmasına yol açar [P1, P4]. Bu küçük çatlaklar zamanla stres altında büyüyebileceği için kemik sürekli olarak değiştirilir ve osteoklastlar mevcut kemiğin içinde kanallar açarak burayı yıkar [P1, P4]. Yıkılan alanın ardından osteoblastlar gelerek yeni matris bırakır ve süreç sonunda osteositler yerleşerek mineral yapıyı sürekli olarak sıfırlar [P4]. Bu önleyici bakım mekanizması sayesinde kemik yapısı bozulmaz ve günlük streslerin getirdiği hasarlar hızla ortadan kaldırılır [P1, P4]. [27]\n\n\nKemikler uygulanan mekanik kuvvetlere ve yüklere karşı **mekanik adaptasyon** yeteneğine sahiptir [P8]. Ağırlık taşıma egzersizleri veya iyileşme süreçleri gibi tekrarlayan stresler, kemiğin maksimum stres noktalarında kalınlaşmasıyla sonuçlanır [P1]. Bu durum **Wolff kanunu** olarak adlandırılır ve kemiklerin maruz kaldığı yüklere göre mimari yapısını güçlendirmesini sağlar [P1]. Bu adaptasyonun, kemiğin stres altında küçük elektriksel potansiyeller üretebilmesini sağlayan piezoelektrik özellikleri sonucunda gerçekleştiği hipotez olarak öne sürülmüştür [P1]. [28]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "Bone is not uniformly solid, but consists of a flexible matrix (about 30%) and bound minerals (about 70%), which are intricately woven and continuously remodeled by a group of specialized bone cells."
+   },
+   {
+    "n": 2,
+    "ad": "OpenStax Biology 2e: Animal Primary Tissues (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Without adequate organic material in the matrix, the tissue breaks; without adequate inorganic material in the matrix, the tissue bends."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Yorumlandı",
+    "alinti": "Growth factor storage—mineralized bone matrix stores important growth factors such as insulin-like growth factors, transforming growth factor, bone morphogenetic proteins and others."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "The primary inorganic component of human bone is hydroxyapatite, the dominant bone mineral, having the nominal composition of Ca10(PO4)6(OH)2."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "The extracellular matrix of bone is laid down by osteoblasts, which secrete both collagen and ground substance."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Yorumlandı",
+    "alinti": "The osteoblast then deposits calcium phosphate which is hardened by hydroxide and bicarbonate ions."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "Bone is metabolically active tissue composed of several types of cells."
+   },
+   {
+    "n": 8,
+    "ad": "OpenStax Biology 2e: Bone (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Osteoblasts become trapped in these secretions and differentiate into less active osteocytes."
+   },
+   {
+    "n": 9,
+    "ad": "Bone tissue regeneration: role of osteocyte mechanosensing and mechanotransduction.",
+    "u": "https://europepmc.org/article/PMC/PMC13080700",
+    "tur": "Kullanıldı",
+    "alinti": "Functioning as key mechanosensors, osteocytes initiate signaling cascades that regulate mechanotransduction processes."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "Osteoclasts are very large multinucleate cells that are responsible for the breakdown of bones by the process of bone resorption."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "The hard outer layer of bones is composed of cortical bone, which is also called compact bone as it is much denser than cancellous bone."
+   },
+   {
+    "n": 12,
+    "ad": "OpenStax Biology 2e: Bone (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Each osteon consists of lamellae, which are layers of compact matrix that surround a central canal called the Haversian canal."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "Volkmann's canals at right angles connect the osteons together."
+   },
+   {
+    "n": 14,
+    "ad": "OpenStax Biology 2e: Animal Primary Tissues (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The wavy lines seen between the lacunae are microchannels called canaliculi; they connect the lacunae to aid diffusion between the cells."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "Cancellous bone, spongy bone, or trabecular bone is the internal tissue of the skeletal bone and is an open-cell porous network that follows the material properties of biofoams."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "The primary anatomical and functional unit of cancellous bone is the trabecula."
+   },
+   {
+    "n": 17,
+    "ad": "OpenStax Biology 2e: Bone (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Spongy bone tissue does not contain osteons that constitute compact bone tissue."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "The trabeculae are aligned towards the mechanical load distribution that a bone experiences within long bones such as the femur."
+   },
+   {
+    "n": 19,
+    "ad": "Vikipedi (Türkçe): Kemik",
+    "u": "https://tr.wikipedia.org/wiki/Kemik",
+    "tur": "Kullanıldı",
+    "alinti": "Periost, kemiğin beslenmesinde, onarılmasında ve enine büyümesinde görev alır."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Yorumlandı",
+    "alinti": "The endosteum is the boundary between the cortical bone and the cancellous bone."
+   },
+   {
+    "n": 21,
+    "ad": "OpenStax Biology 2e: Bone (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Appositional growth is the increase in the diameter of bones by the addition of bony tissue at the surface of bones."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "Bone receives about 10% of cardiac output."
+   },
+   {
+    "n": 23,
+    "ad": "OpenStax Biology 2e: Bone (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Ossification, or osteogenesis, is the process of bone formation by osteoblasts."
+   },
+   {
+    "n": 24,
+    "ad": "OpenStax Biology 2e: Bone (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Until adolescence, hyaline cartilage persists at the epiphyseal plate (growth plate), which is the region between the diaphysis and epiphysis that is responsible for the lengthwise growth of long bones."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Yorumlandı",
+    "alinti": "Zone of cell hypertrophy. Next, the chondrocytes cease to divide and begin to hypertrophy (enlarge), much like they do in the primary ossification center of the fetus."
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "Osteoblasts are mononucleate bone-forming cells."
+   },
+   {
+    "n": 27,
+    "ad": "Vikikitap (İngilizce): Bone tissue",
+    "u": "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Connective_Tissue",
+    "tur": "Yorumlandı",
+    "alinti": "Bone remodeling and repair: bone has mineral structure, and develops tiny fractures, which, under stress, can lead to larger fractures."
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Bone tissue",
+    "u": "https://en.wikipedia.org/wiki/Bone",
+    "tur": "Kullanıldı",
+    "alinti": "Repeated stress, such as weight-bearing exercise or bone healing, results in the bone thickening at the points of maximum stress (Wolff's law)."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Bone",
+   "https://openstax.org/details/books/biology-2e",
+   "https://europepmc.org/article/PMC/PMC13080700",
+   "https://tr.wikipedia.org/wiki/Kemik",
+   "https://en.wikibooks.org/wiki/General_Biology/Tissues_and_Systems/Connective_Tissue"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
