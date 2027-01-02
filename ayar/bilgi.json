@@ -28052,5 +28052,237 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n55": {
+  "baslik": "İletim parankiması",
+  "baglanti": [
+   "g6",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerBitki hücresi",
+   "do",
+   "n43",
+   "n50",
+   "n51",
+   "n63",
+   "n67",
+   "n73",
+   "orb",
+   "orbKök",
+   "orbGövde",
+   "orbYaprak",
+   "FilogeniBitkiler âlemi",
+   "EkolojiEkosistem",
+   "EkolojiÜreticiler"
+  ],
+  "metin": "## Bitkisel Taşınım Ağında İletim Parankimasının Yeri ve Temel İşlevi\nBitkisel taşınım ağının merkezinde yer alan **iletim parankiması**, özümseme ürünlerinin ve suyun bitki genelinde dağıtılmasında ve dokular arası madde alışverişinde kritik bir kavşak görevi üstlenir. İletim sisteminin genel yapısı içinde bu parankimatik hücreler, özellikle özümleme yapılan kaynak organlar ile bu maddeleri tüketen ya da depolayan havuz organlar arasında konumlanarak sürekli bir taşıma koridoru oluşturur. [1]\n\n\nFotosentez yapan olgun yapraklar gibi **kaynak** organlarda üretilen özümsenmiş karbon, öncelikle karbon bölme süreciyle uzun mesafeli taşınım hatlarına aktarılır. Bu süreçte taşınan temel karbonhidrat olan sükroz, bitkinin kökler, gelişen yapraklar ve üreme yapıları gibi heterotrofik **havuz** organlarına doğru yönlendirilir. [2]\n\n\nİletim parankiması hücreleri, bu kaynak-havuz ilişkisinin kusursuz yürümesini sağlamak amacıyla iletim demetlerinin yakınında, özellikle floem yükleme ve boşaltma bölgelerinde yoğunlaşır. Bitki maternal dokularından embriyo ve endosperme doğru gerçekleşen besin taşınımı, bitkisel verimliliği belirleyen ana faktörlerden biri olduğundan, iletim parankimasının bu iletim hatlarındaki konumu tüm bitki metabolizmasının sürdürülebilirliği açısından hayati önem taşır. [3]\n\n\nUzun mesafeli taşınımda, osmotik basınç farklarıyla yönlendirilen kitlesel akış hipotezine dayanan mekanizmalar devreye girer. Floem borularındaki bu akışın kesintisiz sürebilmesi, iletim parankiması hücrelerinin maddeleri apoplast ve simport yollarıyla komşu dokulardan alıp iletim demetlerine aktarma kapasitesine doğrudan bağlıdır. [4]\n\n## İletim Parankiması Hücrelerinin Temel Yapısal Özellikleri\nİletim parankiması hücreleri, bitkinin kaynak organları ile havuz organları arasındaki yoğun madde alışverişini kesintisiz yürütebilmek için son derece dinamik ve esnek bir morfolojik tasarıma sahiptir. Bu hücrelerin en belirgin özelliklerinden biri, çevreye uyum sağlamak ve yoğun metabolik faaliyetleri barındırmak amacıyla **ince çeperli** bir yapıda olmalarıdır; bu durum hücrelerin değişen koşullarda hızla şekil değiştirmesini ve madde alışverişini kolaylaştırır [P22]. Parankima hücrelerinin çeperleri esas olarak polisakkaritlerden ve proteinlerden oluşan dinamik bir hücre dışı kompleksle örülüdür; bu ağ hücrenin şeklini korur ve belirler, iç turgor basıncına direnç gösterir ve apoplast yoluyla difüzyonu düzenler [P1]. İletim parankiması hücreleri, işlevsel besin taşınım bölgelerinde konumlandıklarında, madde akışının yönüne uyum sağlayacak şekilde özel ikincil çeper yapılanmaları geliştirebilir ve bu sayede bitkisel verimliliğin sürdürülebilirliğine doğrudan katkıda bulunurlar [P1].\n\nDİPNOT: P1 | KULLANILDI | The plant cell wall consists of a dynamic extracellular complex that responds to external and internal cellular signals, and forms a bridge between the plasma membrane and the cytoskeleton (Humphrey et al., 2007).\n\nHücrelerin iç mimarisi, sürdürülebilir madde akışının gerektirdiği yüksek metabolik maliyeti karşılamak üzere yoğun bir organel organizasyonuna sahiptir [P4]. Sitoplazma genellikle çok sayıda mitokondri ve endomembran salgı sistemine ait organellerle doludur; bu durum aktif taşıma süreçleri için gereken enerjinin hızla üretilmesini ve kullanılmasını sağlar [P1]. Bu hücrelerde **kofullu sitoplazma** yapısı dikkat çeker; kofullar ya çok küçüktür ya da yoğun metabolik yük ve kesintisiz madde akışı gereksinimi nedeniyle tamamen bulunmaz [P1]. Kofulların bu şekilde azalması veya yok olması, genişleyen hücre içi alanların ve salgı elemanlarının metabolik faaliyetler için maksimum kapasiteyle çalışmasına olanak tanır [P4].\n\nDİPNOT: P1 | KULLANILDI | Vacuoles in TCs may be small or not present.\n\nGenel morfolojik incelemelerde, iletim parankiması hücrelerinin ve benzer özelleşmiş taşıma birimlerinin, yüzey alanını maksimize eden labirent benzeri çıkıntılar oluşturduğu görülür [P4]. Bu yapısal adaptasyon, hücre çeperinin içe doğru büyümesiyle oluşan karmaşık **hücre çeperi çıkıntıları** (ingrowth) aracılığıyla plazma zarı yüzeyini katlarca genişletir ve böylece taşıma proteinlerinin yerleşebileceği geniş bir alan sağlar [P4]. Hücre çeperi temel olarak selüloz, hemiselüloz ve pektin gibi polisakkaritlerden oluşur; bu esnek ve güçlü yapı ağ örgüsü mimarisiyle hücrenin iç basıncını dengelerken aynı zamanda yoğun madde değişiminin mekansal altyapısını kurar [P1, P2]. Bu karmaşık mimari aksarsa, hücreler arası apoplast ve simplastik madde geçişi yavaşlar, bu da kaynak-havuz dengesinin bozulmasına ve bitkinin besin taşınım verimliliğinin düşmesine neden olur [P1].\n\nDİPNOT: P4 | KULLANILDI | Their hallmark is a secondary wall that grows inward as a labyrinth of flange- or reticulate-shaped ingrowths, greatly enlarging the plasma membrane surface available for transport proteins.\n\n## Aktif Madde Taşınımı ve Aktarım Hücreleri\nİletim parankimasının özelleşmiş bir formu olan **aktarım hücresi** (transfer cell), bitkilerde çözünmüş maddelerin hızla yüklenmesi veya boşaltılması gereken alanlarda bulunur [P3, P11]. Bu hücrelerin temel işlevi, apoplast yani hücre çeperi kompartımanı ile simplast yani sitoplazmik kompartıman arasındaki kısa mesafeli madde taşınımını artırmaktır [P1]. Yoğun madde akışının gerçekleşebilmesi için bu hücreler, plazma zarının yüzey alanını katlarca genişleten yapısal adaptasyonlar geliştirir [P4]. Bu bağlamda, hücre çeperinin içe doğru büyümesiyle flanş veya retiküler biçimde labirent benzeri **hücre çeperi çıkıntıları** (wall ingrowth) oluşur [P3, P4].\n\nBu karmaşık çıkıntılar sarmal bir mimariyle uzanarak plazma zarını tamamen kuşatır ve böylece taşıma proteinlerinin yerleşebileceği geniş bir arayüz sağlar [P3, P4]. Plazma zarı, bu çeper çıkıntılarına ve burada yer alan mikrotübüllere sıkı bir şekilde bağlanarak yapısal bütünlüğünü korur [P1]. Bu genişleyen plazma zarı yüzeyi, çözünmüş maddelerin taşınmasında görev alacak olan çok sayıda taşıma proteininin ve proton pompasının hücre zarında yer alabilmesi için fiziksel alan yaratır [P1]. Aktarım hücrelerinin etrafındaki bu yapısal ağ, moleküllerin taşınım verimliliğini maksimize ederken aynı zamanda hücrenin yüksek metabolik maliyetini de destekler [P3].\n\nBu yoğun madde taşınımı sırasında hücrenin metabolik gereksinimleri de buna paralel olarak artış gösterir [P3]. Çeper çıkıntılarının çevresindeki sitoplazma, kesintisiz solute akışının gerektirdiği yüksek enerjiyi karşılamak üzere çok sayıda **mitokondri** (mitochondrion) ve endomembran sekresyon sistemi organelleriyle yoğun bir şekilde doludur [P2, P3]. Buna karşın, bu bölgelerdeki **vakuol** (vacuole) yapıları küçülmüş veya tamamen ortadan kalkmıştır [P3]. Enerji üretiminin ve metabolik faaliyetin bu derece yüksek olması, hücrenin sürdürülebilir bir madde akışını finanse edebilmesi için zorunludur [P3].\n\nAktarım hücrelerinde gözlenen bu özelleşmiş yapısal mimari aksarsa, apoplast ve simplast arasındaki madde değişimi yavaşlar [P1]. Çeper çıkıntılarının oluşamaması veya madde taşınım yolaklarındaki kesintiler, kaynak-havuz dengesinin bozulmasına, yapraklarda nişasta birikimine ve nihayetinde bitkinin büyüme geriliğine yol açar [P15]. Bu durum, iletim parankimasından köken alan aktarım hücrelerinin bitkisel taşınım ağındaki verimliliğin sürdürülmesinde hayati bir rol oynamasını zorunlu kılar [P15]. [5] [6] [7] [8] [9]\n\n## Enerji Dinamiği ve Proton Gradyanları\nBitkisel taşınım ağında iletim parankiması hücrelerinin etkin bir şekilde madde alışverişi yapabilmesi, hücre zarındaki elektrokimyasal dengenin ve bu dengeden doğan enerji potansiyelinin sürekli kılınmasına bağlıdır. Bu süreçte zarın iç ve dış yüzeyleri arasında büyük potansiyel farkları oluşturulur ve bu fark maddelerin taşınması için gereken iteratif gücü sağlar. [10]\n\n\nHücre zarındaki bu elektriksel ve kimyasal süreklilik, plazma zarına gömülü olan elektrojenik pompalar aracılığıyla kurulur. Plazma zarına yerleşmiş bu **H+-ATPaz** enzimleri, ATP hidrolizinden elde ettikleri enerjiyi kullanarak sitoplazmadaki protonları hücre dışı alana (apoplast) doğru aktif olarak pompalar.  [11]\n\n\nBu proton pompalama faaliyeti sonucunda, iletim parankimasından köken alan özelleşmiş hücrelerin madde giriş bölgelerinde zarın iki yüzeyi arasında -150 ile -200 milivolt (mV) arasında değişen büyük **membran potansiyeli** farkları meydana gelir. Oluşan bu yüksek elektriksel ve kimyasal gradyan, hücrenin taşıma mekanizmalarını enerjilendiren temel itici gücü oluşturur. [12]\n\n\nZarın dışına pompalanan protonların biriken potansiyel enerjisi, proton eşliğinde gerçekleşen taşıma işlemlerini tetikler. Bu bağlamda, apoplastik alandaki besin maddeleri, protonlarla eşleşerek çalışan **simport** mekanizmaları aracılığıyla hücre içine doğru taşınır. [13]\n\n\nBu chemiosmotik model temelinde, fotosentetik dokulardan gelen **sükroz** (sucrose) ve protein sentezinin temel yapı taşları olan **amino asitler** gibi besin maddeleri, proton gradyanının yarattığı hareket enerjisiyle hücre zarından içeriye doğru eşzamanlı olarak aktarılır. [14]\n\n## Gelişimsel Köken ve Transdiferensiye Olma Süreci\nBitkisel dokulardaki özelleşmiş taşıma birimlerinin oluşumu, hâlihazırda farklılaşmış olan hücrelerin kimyasal ve yapısal bir değişim sürecinden geçmesiyle başlar. Bu bağlamda, epidermis, periskleris veya vasküler parankima gibi olgun hücreler, ilk olarak özelleşmiş durumlarını kaybederek **de-diferensiye olma** sürecine girer ve bölünme ile farklılaşma potansiyellerini yeniden kazanır. [15]\n\nKimlik değiştirme potansiyeli kazanan bu hücreler, daha sonra hücre çeperi inşa makinelerini tamamen yeniden programlar ve yapısal bir dönüşümle **trans-diferensiye olma** evresini tamamlar. Bu süreç, sadece normal gelişim programlarının bir parçası olarak değil, aynı zamanda abiyotik veya biyotik stres faktörlerinin etkisiyle de tetiklenebilir. [16]\n\nYeniden programlanan bu hücrelerin en temel yapısal değişimi, hücre içi madde alışverişini artırmak amacıyla çeperin iç yüzeyinde labirent benzeri çıkıntılar oluşturulmasıdır. Hücre çeperinin iç kısımlarına doğru örülen bu karmaşık **hücre çeperi çıkıntıları**, plazma zarının yüzey alanını katlarca genişleterek madde taşınım kapasitesini maksimize eder. [17]\n\nBu çeper ağının örülmesi ve mimari yapının korunması, hücre iskeleti elemanları ile plazma zarı arasındaki fiziksel köprüyü oluşturan dinamik hücre çeperinin koordineli çalışmasına dayanır. Birincil evreden sonra eklenen bu kalınlaşmalar, taşıma işlevinin en yoğun olduğu bölgelerde istisnai bir ağ yapısı meydana getirir. [18]\n\n## Genetik Kontrol ve Transkripsiyonel Düzenleyiciler\nİletim parankiması hücrelerinin özelleşmiş yapılarına dönüşebilmesi ve bu dokuya özgü genlerin okunabilmesi, karmaşık bir genetik kontrol ağına dayanır. Bu moleküler denetim merkezinde, **transkripsiyon faktörü** adı verilen özel proteinler DNA'nın belirli bölgelerine bağlanarak gen ifadesini açar veya kapatır. Mısır endosperminde bu sürecin en kritik anahtarlarından biri, ilk keşfedilen iletim parankimasına özgü transkripsiyonel aktivatör olan **Myb-related protein-1 (MRP-1)** proteinidir. Bu molekül, hücrenin kaderini tayin eden bir düzenleyici olarak işlev görür ve hedef genlerin promotör bölgeleriyle fiziksel etkileşime girerek yapısal değişimleri tetikler. [19]\n\nMRP-1 proteini yalnız başına çalışmaz; hedef genlerin kontrol bölgelerindeki özel DNA dizilerini tanıyarak bağlandığı bilinmektedir. Örneğin, iletim parankimasına özgü **BETL-1** (Basal Endosperm Transfer Layer-1) geninin promotöründe, TATA kutusunun yaklaşık baz çifti yukarı yönde yerleşmiş iki ardışık tekrar içeren 12 baz çiftlik bir motif tespit edilmiştir. MRP-1 bu sisteme doğrudan bağlanarak, normalde sessiz duran BETL-1 geninin transkripsiyonunu güçlü bir şekilde aktive eder ve bu özel DNA dizileri bilim literatüründe \"**transfer cell box**\" elemanları olarak adlandırılır. [20]\n\nBu genetik düzenleme mekanizması sadece BETL-1 ile sınırlı kalmayıp, iletim parankiması gelişiminde rol oynayan diğer anahtar genleri de kapsar. MRP-1; **BETL-2**, anne kaynaklı ifade edilen **Meg-1** (Maternally Expressed Gene 1) ve iki bileşenli sinyal iletim sisteminde yer alan **TCRR-1** (transfer cell response regulator 1) genlerinin promotörleriyle de etkileşime girerek bunların transkripsiyonunu tetikler. Bu durum, tek bir ana transkripsiyon faktörünün, hücre duvarı çıkıntılarının oluşumu ve şeker ile lipid taşınımından sorumlu çok sayıda farklı proteini aynı anda kodlayan gen ağını koordine edebildiğini gösterir. [21]\n\nGenetik kontrol mekanizmalarının işleyişinde, hücreler arası haberleşmeyi sağlayan **iki bileşenli sinyal sistemi (TCS)** de hayati bir rol üstlenir. Bu sistemde, zar üzerindeki **histidin kinaz (HK)** reseptörleri dış çevre veya hormon sinyallerini algılayarak kendi kendini fosforiller ve bu fosfat grubunu çözünür bir **histidin fosfo-transfer proteinine (HP)** aktarır. Nükleusa (çekirdeğe) göç eden bu HP proteini, çekirdek içindeki **tip-B yanıt düzenleyicilerini (RR)** aktive eder ve bu bileşenler de nihai hedef genlerin transkripsiyonunu denetler. [22]\n\nAksine, bu sinyal yolunun negatif düzenleyicileri olan ve fosfat transferi tabanlı sinyal transdüksiyonunda görev yapan tip-A RR sınıfına ait **ZmTCRR-1** gibi genler de iletim parankiması katmanında aktif olarak transkribe edilir. MRP-1 gibi MYB tipi transkripsiyon faktörleri heterolog sistemlerde ZmTCRR-1 promotörünü güçlü bir şekilde trans-aktive ederek sinyal döngüsünü pekiştirir. Eğer bu genetik kontrol ağlarındaki transkripsiyonel aktivatörler veya sinyal iletim bileşenleri gereğinden fazla ya da yanlış ifade edilirse, bitki gelişiminde pleiotropik (birden çok karakteri etkileyen) bozulmalar meydana gelebilir ve bu durum bitki için öldürücü sonuçlar doğurabilir. [23]\n\n## Biyotik Etkileşimler ve Paraziter Yeniden Düzenlenme\nBitkisel iletim parankiması hücreleri, azot sabitleyen bakteriler, mikorizal mantarlar ve bitki parazitleri gibi biyotik simbiyontlar ve patojenler ile karşılaştıklarında önemli yapısal değişikliklere uğrar. Özellikle hareketsiz kök mürekkep kurtları veya diğer adıyla **kök-ur nematotları (RKN)** ile kist nematotları (CN), bitki köklerinde özelleşmiş beslenme odakları oluşturmak amacıyla kök korteks ve iletim doku hücrelerini yeniden programlar. Nematotların stiletleri (iğعsi ağız yapıları) aracılığıyla salgıladığı henüz tam olarak tanımlanamamış ürünler, bu hücrelerin dönüşümünü tetikler ve oluşan bu modifiye yapılar parazitin tüm yaşam döngüsü boyunca güçlü birer besin havuzu (**metabolik lavabo**) görevi görür. [24]\n\n\nKök-ur nematotları enfekte ettikleri köklerde, **dev hücreler** adı verilen ve etrafları komşu hücrelerle çevrili olan çok çekirdekli yapıların oluşumuna yol açar ve bu durum kökte urleşme ile sonuçlanır. Dev hücrelerin gelişimi, sitokinez (sitoplazma bölünmesi) olmaksızın ardışık mitoz bölünmeler ve DNA replikasyon döngüleri yoluyla gerçekleşir; bu süreç sonucunda hücrelerde nükleer ve hücresel hipertrofi (aşırı büyüme) meydana gelir. Buna karşın kist nematotları, ilk beslenme hücresinin ardından yüzlerce komşu hücrenin birleşmesiyle oluşan **sinsityum** yapılarını tetikler ve bu çok çekirdekli durum mitotik aktiviteden ziyade komşu hücrelerin hücre duvarlarının erimesiyle elde edilir. [25]\n\n\nHer iki beslenme odağında da metabolik aktivitenin ve sitoplazmik yoğunluğun belirgin şekilde artması, büyük merkezi vakuolün yerini daha küçük çok sayıda vakuolün alması ve organellerin (Golgi yığınları, mitokondri, plastidler, ribozomlar, endoplazmik retikulum) çoğalması ortak özellikler olarak gözlenir. Bu yapısal değişimlerle eş zamanlı olarak hücre duvarları kalınlaşır ve çözünür maddelerin alım yüzeyini artırmak amacıyla parmak benzeri çıkıntılar olan **hücre duvarı içeri büyümeleri** meydana gelir; bu durum bu hücrelerin klasik transfer hücrelerine benzer bir mimari kazandığını gösterir. [26]\n\n\nSolüt taşınımında, hücreler arası sitoplazmik sürekliliği sağlayan sitoplazmik köprüler olan **plazmodesma (PD)** ağları kritik bir rol oynar ve dev hücrelerin duvarlarında sayıları oldukça fazladır. Kök-ur nematotlarının oluşturduğu dev hücreler arasındaki plazmodesmaların etrafında, iletim parankiması hücrelerinin yeniden farklılaşması sırasında oluşan stres kalloz birikimine yol açmadığından, bu yapılar işlevsel kalır ve dev hücreler arasında kitlesel **sempilastik taşınım** kesintisiz devam eder. Aksine, kist nematotlarının neden olduğu sinsityumlarda plazmodesmalar boyunca **kalloz** ($\\beta$-1,3-glukan) birikebilir; bu durum su ve solüt geçişini geçici veya geri dönüşümlü olarak bloke edebilse de, kalloz sentezini engelleyen mutasyonlar veya $\\beta$-1,3-glukanaz enzimi ile kallozun yıkılması sinsityum hacmini genişleterek nematodun büyümesine katkı sağlar. [27]\n\n\nSinsityum gelişiminin erken evrelerinde işlevsel plazmodesmaların bulunmadığı dönemlerde, floem öz suyu taşınımını ve ithalini sağlamak üzere **AtSUC2** ve **AtSUC4** gibi phloem-spesifik sükroz taşıyıcıları kritik bir rol oynar ve bu taşıyıcıların susturulması nematod gelişimini olumsuz etkiler. Dev hücrelerde ise başlıca bir osmolit olan sükrozun taşınmasında **AtSUC1** uyarılması devreye girerken, azot kaynağı olan amino asitlerin taşınması için amino asit permeaz ailesine ait **AtAAP3** ve **AtAAP6** gibi taşıyıcılar ile auxin taşıyıcı genleri olan **AtAUX1** ve **AtAUX4/LAX3** yoğun bir şekilde ifade edilir.  [28]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikipedi (Türkçe): İletim parankiması",
+    "u": "https://tr.wikipedia.org/wiki/Temel_doku",
+    "tur": "Kullanıldı",
+    "alinti": "İletim parankiması: İletim demetlerinin yapısında bulunan ve dokular arası madde taşınımını sağlayan dokudur."
+   },
+   {
+    "n": 2,
+    "ad": "Unraveling the puzzle of phloem parenchyma transfer cell wall ingrowth.",
+    "u": "https://europepmc.org/article/PMC/PMC7410174",
+    "tur": "Yorumlandı",
+    "alinti": "The transport of assimilated carbon, usually in the form of sucrose, from photosynthetic tissues such as leaves to heterotrophic tissues (e.g. roots, developing leaves, and reproductive structures) is an essential proces…"
+   },
+   {
+    "n": 3,
+    "ad": "Endosperm transfer cell-specific genes and proteins: structure, function and applications in biotechnology.",
+    "u": "https://europepmc.org/article/PMC/PMC3936200",
+    "tur": "Yorumlandı",
+    "alinti": "Considering the role of ETC as a principal gateway regulating flux of nutrient precursors for endosperm filling, there is a huge, yet un-realized potential for engineering this gateway to increase grain yield and improve…"
+   },
+   {
+    "n": 4,
+    "ad": "Unraveling the puzzle of phloem parenchyma transfer cell wall ingrowth.",
+    "u": "https://europepmc.org/article/PMC/PMC7410174",
+    "tur": "Kullanıldı",
+    "alinti": "From the time that Münch first proposed the bulk-flow hypothesis (Münch, 1930), the idea of osmotically driven transport of assimilated carbon from the photosynthetic source tissue to distal sink tissues has proven to be…"
+   },
+   {
+    "n": 5,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Yorumlandı",
+    "alinti": "Thus, the presence of wall ingrowths increases short-distance solute transport between the apoplast (cell wall compartment) and symplast (cytoplasmic compartment) in plant cells."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Transfer cell",
+    "u": "https://en.wikipedia.org/wiki/Transfer_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Their hallmark is a secondary wall that grows inward as a labyrinth of flange- or reticulate-shaped ingrowths, greatly enlarging the plasma membrane surface available for transport proteins."
+   },
+   {
+    "n": 7,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Yorumlandı",
+    "alinti": "The plasmalemma is tightly linked to cell wall protusions and microtubules localized along wall ingrowths (Berg et al., 2008)."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Transfer cell",
+    "u": "https://en.wikipedia.org/wiki/Transfer_cell",
+    "tur": "Yorumlandı",
+    "alinti": "The cytoplasm around these ingrowths is densely packed with mitochondria and elements of the secretory system, while vacuoles are reduced or absent, reflecting the high metabolic cost of sustained solute fluxes."
+   },
+   {
+    "n": 9,
+    "ad": "Unraveling the puzzle of phloem parenchyma transfer cell wall ingrowth.",
+    "u": "https://europepmc.org/article/PMC/PMC7410174",
+    "tur": "Yorumlandı",
+    "alinti": "Taken together, these results show that disruption of sucrose transport through the PPTC, either by disrupting SWEET-mediated export to the apoplastic space, or by blocking the symplastic flow of sucrose from bundle shea…"
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Transfer cell",
+    "u": "https://en.wikipedia.org/wiki/Transfer_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Much of that flux is driven by proton gradients."
+   },
+   {
+    "n": 11,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Kullanıldı",
+    "alinti": "Membrane potential variation results from the activity of H+-ATPases, and most of these membrane proteins have been identified in plasma membranes of different TC types"
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Transfer cell",
+    "u": "https://en.wikipedia.org/wiki/Transfer_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Electrogenic H+-ATPases in the infolded membrane establish membrane potentials of −150 to −200 mV, energising proton-coupled symporters for sucrose, amino acids and other nutrients."
+   },
+   {
+    "n": 13,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Kullanıldı",
+    "alinti": "Amino acid and sugar transport into plant cells is commonly assumed to be mediated by a proton force"
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Transfer cell",
+    "u": "https://en.wikipedia.org/wiki/Transfer_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Electrogenic H+-ATPases in the infolded membrane establish membrane potentials of −150 to −200 mV, energising proton-coupled symporters for sucrose, amino acids and other nutrients."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Transfer cell",
+    "u": "https://en.wikipedia.org/wiki/Transfer_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Transfer cells arise by trans-differentiation: a mature epidermal, pericycle or vascular parenchyma cell first de-differentiates, then re-programmes its wall-building machinery to lay down the ingrowth network."
+   },
+   {
+    "n": 16,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Kullanıldı",
+    "alinti": "The trans-differentiation process occurs either during the normal developmental course of a particular plant tissue or takes place in response to an abiotic or biotic stress."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Transfer cell",
+    "u": "https://en.wikipedia.org/wiki/Transfer_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Their hallmark is a secondary wall that grows inward as a labyrinth of flange- or reticulate-shaped ingrowths, greatly enlarging the plasma membrane surface available for transport proteins."
+   },
+   {
+    "n": 18,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Kullanıldı",
+    "alinti": "While most cells deposit a uniformly thickened secondary wall, some cells, e.g., tracheary elements (Hogetsu, 1991) and transfer cells (TCs; Gunning and Pate, 1974), build up an intricate secondary wall at restricted reg…"
+   },
+   {
+    "n": 19,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Yorumlandı",
+    "alinti": "Among these the Myb-related protein-1 (MRP-1) was the first TC-specific transcriptional activator identified in plants (Gómez et al., 2002) and was shown to be a key regulator of TCs differentiation process in maize endo…"
+   },
+   {
+    "n": 20,
+    "ad": "Endosperm transfer cell-specific genes and proteins: structure, function and applications in biotechnology.",
+    "u": "https://europepmc.org/article/PMC/PMC3936200",
+    "tur": "Kullanıldı",
+    "alinti": "A cis-element consisting of a 12 bp motif containing two consecutive repeats (2 × TATCTC) was situated approximately 100 bp upstream of the TATA box of the BETL-1 promoter."
+   },
+   {
+    "n": 21,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Kullanıldı",
+    "alinti": "In addition, MRP-1 regulates the expression of several TC-specific genes, like BETL-1 and BETL-2 (Gómez et al., 2002), Meg-1 (for Maternally Expressed Gene 1; Gutiérrez-Marcos et al., 2004), and TCRR-1 (for transfer cell…"
+   },
+   {
+    "n": 22,
+    "ad": "Endosperm transfer cell-specific genes and proteins: structure, function and applications in biotechnology.",
+    "u": "https://europepmc.org/article/PMC/PMC3936200",
+    "tur": "Yorumlandı",
+    "alinti": "In the nucleus, HP activates type-B response regulators (RR), which are a subfamily of MYB transcription factors (TF)."
+   },
+   {
+    "n": 23,
+    "ad": "Endosperm transfer cell-specific genes and proteins: structure, function and applications in biotechnology.",
+    "u": "https://europepmc.org/article/PMC/PMC3936200",
+    "tur": "Yorumlandı",
+    "alinti": "It may be that ectopic, constitutive overexpression of ZmMRP-1 or silencing of this gene leads to significant pleiotropic changes in plant development or is lethal."
+   },
+   {
+    "n": 24,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Kullanıldı",
+    "alinti": "Infection of plant roots by plant-parasitic nematodes also lead to the development of root swellings containing specialized host-derived feeding structures, with which nematodes acquire nutrients."
+   },
+   {
+    "n": 25,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Yorumlandı",
+    "alinti": "Root-knot nematodes induce galls composed of giant cells surrounded by neighboring cells (NCs), giving the root a shape of a knot."
+   },
+   {
+    "n": 26,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Kullanıldı",
+    "alinti": "Both nematode feeding sites share common features, such as the increase of metabolic activity and cytoplasmic density, the replacement of a large central vacuole by several smaller ones, the large nuclei number of increa…"
+   },
+   {
+    "n": 27,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Yorumlandı",
+    "alinti": "A second mutant line with a T-DNA insertion in the putative callose synthase gene GLUCAN SYNTHASE-LIKE5 (AtGSL5), although showing a strong reduction in wound callose and papillary callose formation after mechanical woun…"
+   },
+   {
+    "n": 28,
+    "ad": "On the track of transfer cell formation by specialized plant-parasitic nematodes.",
+    "u": "https://europepmc.org/article/PMC/PMC4017147",
+    "tur": "Yorumlandı",
+    "alinti": "Amino acid transporters of the amino acid permease (AAP) family were reported to be induced in syncytia (Szakasits et al., 2009; Hofmann et al., 2009)."
+   }
+  ],
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/Temel_doku",
+   "https://europepmc.org/article/PMC/PMC7410174",
+   "https://europepmc.org/article/PMC/PMC3936200",
+   "https://europepmc.org/article/PMC/PMC4017147",
+   "https://en.wikipedia.org/wiki/Transfer_cell"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
