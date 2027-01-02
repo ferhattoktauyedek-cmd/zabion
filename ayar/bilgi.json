@@ -25343,5 +25343,237 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n41": {
+  "baslik": "Miyelinli ve miyelinsiz sinir lifleri",
+  "baglanti": [
+   "Hücreler ve virüslerNöron",
+   "n38",
+   "n39",
+   "n40",
+   "n42",
+   "orhBeyin",
+   "orhOmurilik",
+   "orhSinirler",
+   "siSinir sistemi",
+   "siSinir sistemiBeyin",
+   "siSinir sistemiOmurilik",
+   "siSinir sistemiSinirler",
+   "MekanizmaSinir iletimi",
+   "MekanizmaDinlenme potansiyeli",
+   "MekanizmaAksiyon potansiyeli",
+   "MekanizmaSinaptik iletim"
+  ],
+  "metin": "## Miyelinli ve miyelinsiz sinir lifleri: Temel kavramlar ve genel işlev\nSinir sistemi; yapısal ve işlevsel olarak uyarıları alıp işleyen, bu doğrultuda vücudun farklı bölgeleri arasında hızlı ve eşgüdümlü bir iletişim ağı kuran özelleşmiş hücre topluluklarından oluşur. Bu geniş ağın sağlıklı çalışabilmesi için uzak mesafelerdeki hedef dokulara elektriksel sinyallerin kayıpsız ve yüksek hızla aktarılması hayati bir **elektrik akımı iletim gereksinimi** doğurur. Söz konusu gereksinimi karşılamak üzere evrimleşen sinir lifleri, morfolojik ve işlevsel özelliklerine göre iki temel gruba ayrılır: etrafı yalıtkan yapılarla sarılı olanlar ve bu yalıtımdan yoksun olanlar. [1]\n\n\nSinir liflerinin temel işlevsel ayrımları, bu yapıların uyarı iletim hızını ve metabolik organizasyonunu doğrudan belirler. **Miyelinli lifler** akson (sinir hücresinin elektrik sinyallerini taşıyan uzun uzantısı) etrafında çok katmanlı, zengin lipid (yağ) içeriğine sahip koruyucu ve yalıtkan bir kılıf barındırırken; **miyelinsiz lifler** bu özel hücre kılıfından yoksundur ve akson yüzeyi hücre dışı sıvıya doğrudan açıktadır. Bu yapısal ayrım, miyelinli liflerde elektriksel akımın yalıtılmasına ve akım kayıplarının en aza indirilmesine olanak tanır. [2]\n\n\nYalıtım kapasitesi sayesinde miyelinli lifler, sinirsel uyarıların (aksiyon potansiyellerinin) çok daha yüksek hızlarda ve etkinlikle iletilmesini sağlar. Buna karşın miyelinsiz liflerde iletim süreci kesintisiz dalgalar halinde ilerler ve miyelinli yapılara kıyasla daha yavaş gerçekleşir. Bu durum, organizmanın boyutlarının büyümesine paralel olarak uzak vücut kısımları arasında çevik ve eşzamanlı bir iletişimin sürdürülebilmesi için miyelinli liflerin varlığını zorunlu kılmaktadır. [3]\n\n## Miyelin kılıfın hücresel kökeni ve yapısal bileşimi\nMiyelin kılıf, akson çevresinde konumlanan ve elektriksel yalıtımı sağlayarak sinir iletiminin etkinliğini artıran özelleşmiş bir **hücre zarı** yapısıdır. Bu yapı, sinir sisteminin anatomik yerleşimine bağlı olarak farklı glial hücreler tarafından üretilir ve benzersiz bir biyokimyasal kompozisyona sahiptir.\n\nMerkezi sinir sisteminde (MSS) miyelin kılıfın üretimi ve organizasyonundan **oligodendrosit** adı verilen özelleşmiş glial hücreler sorumludur. Her bir oligodendrosit, uzantıları aracılığıyla birden fazla aksonu sararak eşzamanlı olarak çok sayıda miyelin segmenti oluşturabilir. Buna karşın, çevresel sinir sisteminde (ÇSS) miyelinizasyon sürecini **Schwann hücresi** üstlenir ve her bir Schwann hücresi yalnızca tek bir aksonun belirli bir bölümünü miyelinler. [4] [5] [6]\n\n\n\n\nHücresel zarların genelinden farklı olarak miyelin, kuru kütlesinin ağırlıklı olarak lipidlerden (yağlardan) oluşan aşırı zengin içeriğiyle dikkat çeker. Kuru kütlenin yaklaşık yüzde 60 ila 75'lik kısmı **lipid** bileşenlerinden oluşurken, yüzde 15 ila 25'lik kısmını ise **protein** molekülleri oluşturur; ayrıca yapıda yaklaşık yüzde 40 oranında su bulunur. Merkezi sinir sisteminde bu oran daha da belirgindir ve miyelin kütlesi yaklaşık yüzde 70 lipid ile yüzde 30 protein içerir. [7] [8]\n\n\n\nMiyelinin ana lipid bileşenini **galaktoserebrozid** adı verilen özel bir glikolipid oluştururken, yapıyı güçlendiren diğer temel lipidler arasında **kolesterol**, fosfolipidler ve **sfingomiyelin** yer alır. Kolesterol, miyelin zarının oluşumu için vazgeçilmezdir ve bu lipidlerin hidrokarbon zincirlerinin birbirine sarılması miyelin kılıfına mekanik kararlılık ile yalıtım özelliklerini kazandırır. [9] [10]\n\n\n\n\nMiyelin proteinleri, kılıfın kompakt yapısının korunmasında kritik roller üstlenir ve sinir sisteminin bölgesine göre çeşitlilik gösterir. Merkezi sinir sisteminde en bol bulunan protein **proteolipid protein (PLP)** olup, aynı zamanda **miyelin temel proteini (MBP)** kompakt miyelin oluşumunda vazgeçilmez bir işlev görür; **miyelin oligodendrosit glikoproteini (MOG)** ise yalnızca merkezi sinir sistemine özgüdür. Çevresel sinir sisteminde ise glial hücre zarlarının ardışık katmanlarını bir arada tutarak sıkı yapıyı sağlayan ana protein **miyelin protein sıfır (MPZ veya P0)** bileşenidir. [11] [12]\n\n## Miyelin biyokimyası ve moleküler organizasyon\nMiyelin kılıfı, kuru ağırlığının yaklaşık yüzde 60 ila 75'ini oluşturan lipidler ile yüzde 15 ila 25'ini oluşturan proteinlerden meydana gelen, istisnai düzeyde lipid zengini özelleşmiş bir çok katmanlı zar yapısıdır. Bu yapısal kompozisyon, miyeline kompakt (sıkı) yapısını ve elektriksel yalıtım özelliklerini kazandırarak hızlı atlamalı iletimin gerçekleştirilmesini sağlar. Miyelinin bütünlüğü; sıkı bir şekilde düzenlenen lipid sentezine, kolesterol geri dönüşümüne ve zar yeniden modellenmesine yüksek derecede bağımlıdır. [13]\n\nMiyelin zarlarında en bol bulunan proteinler arasında, merkezi sinir sisteminde kompakt miyelin oluşumunda kritik ve vazgeçilmez bir rol oynayan **miyelin temel proteini (MBP)** yer alır. Merkezi sinir sisteminde en bol bulunan yapısal protein ise **proteolipid protein (PLP)** olup, oligodendrositlerin ürettiği miyelin katmanlarının stabilizasyonuna katkıda bulunur; buna karşın **miyelin ilişkili glikoprotein (MAG)** ve yalnızca merkezi sinir sistemine özgü olan **miyelin oligodendrosit glikoproteini (MOG)** gibi diğer glikoproteinler de bu karmaşık moleküler organizasyonda yer alır. Bu proteinler, glia hücresi zarlarının ardışık konsantrik katmanlarını bir arada tutarak mekanik kararlılığı ve işlevsel mimariyi garanti eder. [14]\n\nLipid fraksiyonunun temel bileşenini **galaktoserebrozid** adı verilen özel bir glikolipid oluştururken, miyelin kuru ağırlığının yaklaşık yüzde 70'i lipidler tarafından domine edilir. Yapıyı ve mekanik dayanıklılığı güçlendiren diğer temel lipidler arasında **kolesterol**, sfingolipidler, sülfatidler ve fosfolipidler yer alırken, **sfingomiyelin** hidrokarbon zincirlerinin birbirine sarılması miyelin kılıfını güçlendirir. Bu lipidlerin hidrokarbon zincirlerinin birbirine sarılması ve kolesterolün varlığı, miyelin kılıfına gerekli olan mekanik kararlılığı ve yalıtım özelliklerini kazandırır. [15]\n\nKolesterol, miyelin zarlarının oluşumu ve devamlılığı için vazgeçilmez bir lipid bileşenidir; nitekim kolesterol olmadan miyelin oluşumu başarısız olur. Merkezi sinir sistemi kolesterolünün büyük bir kısmı miyelin kılıflarında depolanır ve serbest, esterleşmemiş formda bulunur. Differansiyasyon sürecinde kolesterol yalnızca yapısal bir bileşen olarak kalmaz, aynı zamanda zar eğriliğinin, hücre iskeleti yeniden modellenmesinin ve hücresel olgunlaşmanın bir regülatörü olarak işlev görür. [16]\n\n## Miyelinsiz sinir liflerinde sürekli iletim mekanizması\nMiyelinsiz sinir lifleri, elektriksel uyarı iletimini yalıtkan bir kılıf olmaksızın gerçekleştiren aksonlardır [P4]. Bu lifler, omurgalıların merkezi sinir sisteminde miyelinli liflerle karışık halde bulunurken ve astrosit süreçleri tarafından kısmen sarılıp sarmalanırken, çevresel sinir sisteminde Remak Schwann hücreleri olarak bilinen miyelin üreten olmayan Schwann hücreleri tarafından sarılarak **Remak demetleri** içinde düzenlenir [P21]. [17]\n\nMiyelinsiz aksonları çevreleyen aksolemma boyunca **voltaj kapılı sodyum kanalları**, miyelinli liflerdeki gibi sadece Ranvier düğümlerinde kümelenmek yerine, tüm zar boyunca sürekli bir dağılım gösterir. Bu kesintisiz dağılım, elektriksel uyarıların akson boyunca atlama yapmaksızın, her bir komşu zar segmentini sırayla uyararak ilerlemesine zemin hazırlar [P4].\n\nBu yapısal düzenin sonucunda **sürekli dalga yayılımı** gerçekleşir; yani aksiyon potansiyeli aksonun bir noktasında zarı depolarize ettiğinde, bu elektriksel akım bitişik aksolemma segmentindeki voltaj kapılı sodyum kanallarının açılmasını tetikler ve dalga kesintisiz bir biçimde tüm hat boyunca ilerler [P4]. [18]\n\nHer bir aksiyon potansiyeli sonrasında hücre içi ve dışı iyon dengesinin yeniden kurulması gerektiğinden, sürekli iletim mekanizması akson boyunca yoğun bir **enerji maliyeti** doğurur [P8]. Sodyum iyonlarının hücre dışına, potasyum iyonlarının ise hücre içine pompalanmasını sağlayan süreçlerin kesintisiz ve tüm zar boyunca gerçekleşmesi zorunluluğu, miyelinsiz liflerin metabolik yükünü artırır [P1, P8]. [19]\n\n## Miyelinli sinir liflerinde atlamalı iletim (Saltatuar iletim)\nMiyelin kılıf ile kaplı akson segmentleri **internod** olarak adlandırılır ve bu yalıtkan bölgeler düzenli aralıklarla kesintiye uğrayarak **Ranvier boğumları** adı verilen çıplak axolemma alanlarını oluşturur [P1]. Internod bölgeleri boyunca yalıtkan miyelin katmanları bulunduğu için bu alanlarda voltaj kapılı sodyum kanalları bulunmaz; bu kanallar yalnızca yaklaşık bir mikrometre uzunluğundaki Ranvier boğumlarında yüksek bir yoğunlukla ve sıklıkla kümelenmiştir [P1, P2]. Bu anatomik segregasyon, elektriksel uyarının akson boyunca kesintisiz bir dalga şeklinde ilerlemesini engeller ve bunun yerine **saltatuar iletim** adı verilen özel bir mekanizmanın ortaya çıkmasını sağlar [P1, P10].\n\nDİPNOT: P1 | KULLANILDI | The ensheathed segments are separated at regular short unmyelinated intervals, called nodes of Ranvier.\n\nSaltatuar iletim sürecinin temelini oluşturan geometrik ve yapısal bir parametre olan **g-oranı**, iç akson çapının miyelin kılıfı içeren toplam miyelinli lif dış çapına oranı olarak tanımlanır [P5]. Karşılaştırılabilir çaptaki aksonlar incelendiğinde, daha düşük bir g-oranı nispeten daha kalın bir miyelin kılıfına işaret ederken, daha yüksek bir g-oranı daha ince bir miyelin kılıfını gösterir; ancak g-oranı tek başına internod uzunluğunu veya düğüm organizasyonunu tam olarak betimlemez [P5]. Miyelin kılıfın kendisi aksolemma üzerindeki elektriksel kapasitansı düşürür ve elektriksel direnci artırır; bu durum, sinir lifinin çapıyla doğru orantılı olarak uyartı hızının ve eşiğinin optimize edilmesini sağlar [P10, P19].\n\nDİPNOT: P5 | KULLANILDI | A widely used structural parameter is the g-ratio, defined as the ratio of the inner axonal diameter to the outer diameter of the myelinated fiber, including the myelin sheath (Rushton, 1951).\n\nBir aksiyon potansiyeli bir Ranvier boğumuna ulaştığında, pozitif yüklü sodyum iyonları bu boğumdaki yoğun **voltaj kapılı sodyum kanalları** üzerinden akson içine girer ve membran potansiyelini yaklaşık +35 mV değerine kadar depolarize ederek bu noktada uyarının yeniden şarj olmasını sağlar [P2]. Sodyum iyonlarının akson içine girmesini takiben, hücre içindeki potasyum iyonlarının potasyum kanallarından dışarı çıkmasıyla istirahat membran potansiyeli hızla yeniden kurulur [P2]. Akson içerisine giren sodyum iyonları, akoplazma boyunca hızla diffüze olur; ancak bu yayılım doğası gereği akımın sönümlenmesine yol açan **dekremental yayılım** özelliğindedir [P2].\n\nDİPNOT: P2 | KULLANILDI | Myelinated fibers lack voltage-gated sodium channels along the myelinated internodes, exposing them only at the nodes of Ranvier.\n\nAkoplazmadaki sönümlenen iyon akımının bir sonraki boğumda etkili bir aksiyon potansiyeli tetikleyebilmesi için, Ranvier boğumlarının birbirine göre belirli bir yakınlıkta konumlanması zorunludur [P2]. Aksolemma boyunca hızla yayılan bu iyonlar bir sonraki distal Ranvier boğumuna ulaştığında, oradaki voltaj kapılı sodyum kanallarının açılmasını tetikler ve sodyum iyonu girişi yinelenerek uyarının sanki boğumlar arasında sıçrıyormuş gibi ilerlemesini sağlar [P1, P2]. Bu **akım sıçrama mekanizması**, elektriksel akımın her miyelinli internod segmentini baypas ederek doğrudan sonraki düğümde yeniden üretilmesine dayanır; böylece uyarı miyelinsiz liflerdeki gibi her milimetreyi ardışık olarak uyarmak zorunda kalmadan ilerler [P1].\n\nDİPNOT: P2 | KULLANILDI | The sodium ions inside the axon then diffuse rapidly through the axoplasm (axonal cytoplasm), to the adjacent myelinated internode and ultimately to the next (distal) node of Ranvier, triggering the opening of the voltage gated sodium channels and entry of sodium ions at this site.\n\nİletim hızının miyelinli liflerde miyelinsiz liflere kıyasla çarpıcı biçimde artmasının temel nedeni, aksolemmanın internod bölgelerinde iyon geçişine karşı yüksek direnç kazanması ve kapasitansın düşmesidir; bu sayede akım enerjisi membran boyunca dağılmadan eksen boyunca hızla ilerler [P1, P10]. Aksiyon potansiyelinin tüm akson zarı boyunca sürekli olarak yeniden üretilmesi yerine yalnızca dar boğumlarda yenilenmesi, iyon hareketlerinin kapladığı alan ve zaman maliyetini minimuma indirir [P1, P2]. Sonuç olarak, miyelinli sinir lifleri büyük beden boyutlarına sahip organizmalarda bile uzak vücut kısımları arasında son derece çevik, hızlı ve kesintisiz bir sinirsel iletişim kurulmasını mümkün kılmaktadır [P10].\n\nDİPNOT: P10 | KULLANILDI | The main purpose of myelin is to increase the speed at which electrical impulses (known as action potentials) propagate along the myelinated fiber.\n\n## Nodal ve paranodal membran mimarisi\nParanodal kavşaklar, akson ile miyelin kılıf arasındaki özelleşmiş membran temas bölgelerini oluşturarak aksonal membran alanlarının birbirinden ayrılmasını ve kararlı bir mimari kurulmasını sağlar [P1]. Bu özel bölgelerde, miyelin lamelleri aksona sıkıca tutunur ve böylece aksonal zar üzerinde farklı fonksiyonel alanların birbirine karışması engellenir [P1]. Aksonsal membranın yalıtılmış **internod** adı verilen miyelinli bölgeleri ile elektriksel sinyalin yenilendiği dar açıklıklar olan **Ranvier boğumu** arasındaki geçişi bu paranodal yapılar fiziksel olarak sınırlar [P1, P3, P14]. Bu mimari bütünlük aksarsa, iyon kanallarının zar üzerindeki normal dağılımı bozulur ve sinir iletiminin etkinliği ciddi biçimde düşer [P5]. [20]\n\nRanvier boğumlarında **voltaj kapılı sodyum kanalları** aşırı miktarda bulunur ve bu bölgede yoğun bir şekilde kümelenmiştir [P3, P6]. Miyelinsiz internod bölgeleri boyunca bu kanallar bulunmaz; bu nedenle sodyum girişleri yalnızca boğum adı verilen dar aralıklarda gerçekleşebilir [P3]. Pozitif yüklü sodyum iyonları bu boğumlardan hücre içine girerek aksolemmanın depolarizasyonuna yol açar [P3]. Boğum boyunca tetiklenen bu elektriksel yenilenme, akım enerjisinin zayıflamadan bir sonraki boğuma taşınmasını sağlar [P1, P3]. [21]\n\nMiyelin kılıfın akson etrafında yoğun lipid katmanları oluşturması, aksolemmanın **membran kapasitansı** değerini düşürür ve aynı zamanda elektriksel direnci artırır [P2, P10]. Kapasitansın düşük olması, zarda elektrik yükünün depolanmasını engeller ve akımın harcanmadan eksen boyunca hızla ilerlemesine olanak tanır. Elektriksel direncin artması ise iyonların miyelinli bölgelerden dışarı sızmasını önleyerek sinyal kayıplarını minimuma indirir. Bu iki temel fiziksel değişim birleştiğinde, sinir lifindeki iletim hızı miyelinsiz liflere kıyasla katbekat artar ve atlamalı iletim kusursuz bir şekilde gerçekleşir [P2]. [22]\n\n## Akson-glia etkileşimi ve metabolik destek\nOligodendrositler ve astrositler, aksonal bütünlüğün korunmasında ve sürdürülmesinde merkezi bir rol üstlenir. Merkezi sinir sisteminde oligodendrositler, aksonlara özellikle **monokarboksilat taşıyıcı 1** (MCT1) aracılığıyla laktat taşıyarak metabolik destek sağlarlar. Bu metabolik kuplaj aksarsa veya MCT1 işlevi azalırsa, motor aksonlara sağlanan destek zayıflar ve motor nöronların duyarlılığı artar. [23]\n\n\nAstrositler, **apolipoprotein E** (ApoE) içeren lipoproteinlerin ana üreticileri olarak beyinde merkezi lipid dağıtım merkezleri şeklinde görev yaparlar. Astrositler, LXR bağımlı yollarla ApoE, ABCA1, ABCG1 ve ilgili lipid işleme genlerini uyararak kolesterol ve fosfolipidleri HDL benzeri partiküller halinde paketlerler. Bu partiküller, **LDLR** (düşük yoğunluklu lipoprotein reseptörü) ve **LRP1** gibi reseptörler aracılığıyla nöronlara ve oligodendrositlere teslim edilir. Oligodendrositler bu lipid tedarikini, içsel sentez yollarıyla birleştirerek membran genişlemesini ve miyelin protein ekspresyonunu desteklemek için kullanırlar. [24]\n\n\nBeyindeki kolesterol homeostazı, SREBP2-HMGCR yolağı ile sıkı bir şekilde düzenlenir. **SREBP2** (sterol düzenleyici eleman bağlayıcı protein 2), hücre içi kolesterol seviyeleri düştüğünde aktive olan ve kolesterol sentezinde hız kısıtlayıcı basamağı katalize eden **HMGCR** (**HMG-CoA redüktaz**) enziminin transkripsiyonunu artıran temel bir transkripsiyon faktörüdür. Hücre içi kolesterol havuzu azaldığında SREBP2 çekirdeğe göç ederek HMGCR gen ekspresyonunu tetikler ve içsel kolesterol sentezini hızlandırır. Sentezlenen kolesterol, astrositler tarafından üretilen ApoE partiküllerinden gelen lipidlerle birleşerek oligodendrositlerin miyelin membranını genişletmesini sağlar. [25]\n\n\nHücre içi kolesterol fazlalığı durumunda ise **karaciğer X reseptörü** (**LXR**) devreye girer. LXR, oksisteroller tarafından aktive edilen ve **RXR** (retinoid X reseptörü) ile zorunlu bir heterodimer oluşturan bir **nükleer reseptör** ailesi üyesidir. LXR, **ABCA1** (ATP bağlayıcı kaset alt aile A üye 1) ve **ABCG1** gibi kolesterol dışa atım pompalarının transkripsiyonunu uyararak hücreden dışarı lipid akışını sağlar. Böylece SREBP2 ve LXR yolları zıt yönlü bir denge kurarak kolesterol sentezini, dağılımını ve eliminasyonunu koordine eder. [26]\n\n\nAksine bir süreç olarak, nöronlardaki fazla kolesterol **CYP46A1** enzimi aracılığıyla **24S-hidroksikolesterol** (24S-OHC) molekülüne dönüştürülür. Bu türev, kan-beyin bariyerini aşarak beyinden uzaklaştırılır ve aynı zamanda LXR için endojen bir ligand görevi görür. 24S-OHC mevcudiyetinin azalması, LXR bağımlı transkripsiyonu zayıflatarak ABCA1, ABCG1 ve ApoE gen ekspresyonunu düşürür. Bu durum aksarsa, glial hücrelerde aşırı lipid damlacığı birikimi meydana gelir ve miyelin bütünlüğü bozulur. [27]\n\n## Miyelinizasyon bozuklukları ve demiyelinizan patolojiler\nMerkezi sinir sisteminde miyelin kaybı, çeşitli nörodejeneratif ve otoimmün süreçlerin temel patolojik ortak paydasını oluşturur. Bu bağlamda, **multiple skleroz** (**MS**), merkezi sinir sistemini hedef alan prototipik bir immün aracılı **demiyelinizan hastalık** olarak öne çıkar. Hastalık süreci, periferik bağışıklık hücrelerinin aktivasyonu ve beyne taşınması ile başlar, bu aşamada **doğal katil hücreler** (**NK hücreleri**) miyelin proteolipid proteinine saldırmak üzere aktive olur. Bu hücresel saldırı, miyelin kılıfının, **oligodendrosit** hücrelerinin ve aksonların yıkımına yol açarak merkezi sinir sisteminde hem beyaz hem de gri maddede inflamatuar lezyonlar oluşturur.\n\n\nİnflamatuar sürecin tetiklenmesiyle birlikte, **mikroglia** ve **astrosit** gibi glial hücreler aktif hale gelir, T hücreleri ve B hücreleri lezyon bölgelerine göç eder. Bu **inflamatuar hücre aktivasyonu**, TNF-$\\alpha$, IL-1$\\beta$ ve IL-6 gibi pro-inflamatuar sitokinlerin salınımına neden olur; bu moleküler sinyaller oligodendrositlerin yaralanmasına ve **kompakt miyelin** kaybına zemin hazırlar. Miyelinin ortadan kalkması, tuzuklu iletimin bozulmasına, aksonal iletim hızının düşmesine ve motor ile duyusal yollardaki bozukluklar nedeniyle denge sorunları, kas güçsüzlüğü ve yürüme bozuklukları gibi klinik sonuçlara yol açar.\n\n\nMiyelin yıkımının ilerleyen aşamalarında, hasar sadece miyelin kılıfı ile sınırlı kalmayıp aksonal bütünlüğü doğrudan tehdit eder. Aktif lezyonlarda bol miktarda bulunan **terminal aksonal ovoidler**, **aksonal transeksiyon** süreçlerinin varlığını ve aksonların uç kısımlarının koptuğunu kanıtlar. Bu durum, MS'in sadece bir miyelin kaybı hastalığı olmadığını, aynı zamanda aksonal bütünlüğün geri dönülemez şekilde bozulduğu nörodejeneratif bir yıkım süreci olduğunu gösterir. [28]\n\n\nHasarlanan dokunun onarılması ve yeni miyelin kılıflarının üretilmesi için **oligodendrosit öncü hücreleri** (**OPC'ler**) lezyon alanına göç etse de, **remiyelinizasyon başarısızlığı** sıklıkla kaçınılmaz olur. Bu onarım yetersizliğinin temel nedenleri arasında kalıcı inflamasyon, hücre dışı matris değişiklikleri ve miyelin kalıntılarının varlığı yer alır; çünkü bu inhibitör yapılar OPC'lerin işlevsel miyelin üreten oligodendrositlere dönüşmesini engeller. Ayrıca, kolesterol açısından zengin olan miyelin debrisinin (kalıntılarının) makrofajlar tarafından etkin bir şekilde temizlenememesi, bozulmuş lipid metabolizması ve aksayan kolesterol yönetimi ile birleşerek inflamasyonu sürekli kılar ve remiyelinizasyonu sekteye uğratır.",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Yorumlandı",
+    "alinti": "The main purpose of myelin is to increase the speed at which electrical impulses (known as action potentials) propagate along the myelinated fiber."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Miyelin",
+    "u": "https://tr.wikipedia.org/wiki/Miyelin",
+    "tur": "Yorumlandı",
+    "alinti": "Miyelinli, etrafı Schwann hücreleri tarafından sarılmış olan aksonları tanımlamak için kullanılan bir terimdir."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Yorumlandı",
+    "alinti": "It has been suggested that myelin permits larger body size by maintaining agile communication between distant body parts."
+   },
+   {
+    "n": 4,
+    "ad": "Beyond Neurodegeneration: White Matter Vacuolation as a Primary Myelin Defect.",
+    "u": "https://europepmc.org/article/PMC/PMC13467524",
+    "tur": "Kullanıldı",
+    "alinti": "Myelin is produced by mature oligodendrocytes in the CNS and by Schwann cells in the peripheral nervous system (PNS)."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "In the central nervous system, myelination is formed by glial cells called oligodendrocytes, each of which sends out cellular extensions known as foot processes to myelinate multiple nearby axons."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "In the peripheral nervous system, myelin is formed by Schwann cells, which myelinate only a section of an axon."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "In terms of total mass, myelin comprises approximately 40% water; the dry mass comprises between 60% and 75% lipid and between 15% and 25% protein."
+   },
+   {
+    "n": 8,
+    "ad": "Beyond Neurodegeneration: White Matter Vacuolation as a Primary Myelin Defect.",
+    "u": "https://europepmc.org/article/PMC/PMC13467524",
+    "tur": "Kullanıldı",
+    "alinti": "While the composition of most cellular membranes is approximately 50% protein and 50% fat, mammalian CNS myelin is approximately 30% protein and 70% lipid."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "The intertwining hydrocarbon chains of sphingomyelin strengthen the myelin sheath."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "Cholesterol is an essential lipid component of myelin, without which myelin fails to form."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "Protein content includes myelin basic protein (MBP), which is abundant in the CNS where it plays a critical, non-redundant role in formation of compact myelin; myelin oligodendrocyte glycoprotein (MOG), which is specific…"
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "In the PNS, myelin protein zero (MPZ or P0) has a similar role to that of PLP in the CNS in that it is involved in holding together the multiple concentric layers of glial cell membrane that constitute the myelin sheath."
+   },
+   {
+    "n": 13,
+    "ad": "Therapeutic Targeting of the LXR Pathway for Improving Myelin Integrity in Neurodegeneration.",
+    "u": "https://europepmc.org/article/PMC/PMC13761998",
+    "tur": "Kullanıldı",
+    "alinti": "Myelin is a specialized multilayer membrane produced by oligodendrocytes in the CNS."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "Protein content includes myelin basic protein (MBP), which is abundant in the CNS where it plays a critical, non-redundant role in formation of compact myelin; myelin oligodendrocyte glycoprotein (MOG), which is specific…"
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "The primary lipid of myelin is a glycolipid called galactocerebroside."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "Cholesterol is an essential lipid component of myelin, without which myelin fails to form."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "In the CNS, non-myelinated axons (or intermittently myelinated axons, meaning axons with long non-myelinated regions between myelinated segments) intermingle with myelinated ones and are entwined, at least partially, by …"
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "In unmyelinated fibers, action potentials travel as continuous waves, but, in myelinated fibers, they \"hop\" or propagate by saltatory conduction."
+   },
+   {
+    "n": 19,
+    "ad": "Metabolic Symbiosis and Vulnerability in the CNS Axon-Myelin Unit.",
+    "u": "https://europepmc.org/article/PMC/PMC13184064",
+    "tur": "Kullanıldı",
+    "alinti": "Specifically, Na⁺/K⁺-ATPase actively expels Na⁺ into the periaxonal space, with subsequent release at the paranode, establishing a return pathway from the axon to the endoneurial space that helps sustain ionic gradients."
+   },
+   {
+    "n": 20,
+    "ad": "The axon-myelin unit in development, multiple sclerosis, and repair: an ultrastructural perspective.",
+    "u": "https://europepmc.org/article/PMC/PMC13911603",
+    "tur": "Yorumlandı",
+    "alinti": "Paranodal axon–glial junctions help maintain the segregation of axonal membrane domains."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "Myelinated fibers lack voltage-gated sodium channels along the myelinated internodes, exposing them only at the nodes of Ranvier."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Myelin",
+    "u": "https://en.wikipedia.org/wiki/Myelin",
+    "tur": "Kullanıldı",
+    "alinti": "Myelin decreases capacitance and increases electrical resistance across the axonal membrane (the axolemma)."
+   },
+   {
+    "n": 23,
+    "ad": "Therapeutic Targeting of the LXR Pathway for Improving Myelin Integrity in Neurodegeneration.",
+    "u": "https://europepmc.org/article/PMC/PMC13761998",
+    "tur": "Yorumlandı",
+    "alinti": "In motor pathways, oligodendrocytes provide metabolic support to axons through lactate transport, especially through monocarboxylate transporter 1 (MCT1)."
+   },
+   {
+    "n": 24,
+    "ad": "Therapeutic Targeting of the LXR Pathway for Improving Myelin Integrity in Neurodegeneration.",
+    "u": "https://europepmc.org/article/PMC/PMC13761998",
+    "tur": "Yorumlandı",
+    "alinti": "Astrocytes are major producers of ApoE-containing lipoproteins and serve as central lipid-distribution hubs in the brain."
+   },
+   {
+    "n": 25,
+    "ad": "Therapeutic Targeting of the LXR Pathway for Improving Myelin Integrity in Neurodegeneration.",
+    "u": "https://europepmc.org/article/PMC/PMC13761998",
+    "tur": "Kullanıldı",
+    "alinti": "Oligodendrocytes use this lipid supply, together with intrinsic lipid synthesis pathways such as SREBP2-HMGCR-mediated cholesterol biosynthesis, to support membrane expansion, lipid raft organization, and myelin protein …"
+   },
+   {
+    "n": 26,
+    "ad": "Therapeutic Targeting of the LXR Pathway for Improving Myelin Integrity in Neurodegeneration.",
+    "u": "https://europepmc.org/article/PMC/PMC13761998",
+    "tur": "Yorumlandı",
+    "alinti": "Cholesterol synthesis is regulated primarily through the SREBP2-HMGCR pathway, whereas excess cellular cholesterol activates LXR-dependent mechanisms that promote cholesterol efflux through ABCA1, ABCG1, and ApoE."
+   },
+   {
+    "n": 27,
+    "ad": "Therapeutic Targeting of the LXR Pathway for Improving Myelin Integrity in Neurodegeneration.",
+    "u": "https://europepmc.org/article/PMC/PMC13761998",
+    "tur": "Yorumlandı",
+    "alinti": "When cholesterol clearance and recycling pathways become overwhelmed, excessive and persistent lipid droplet accumulation can occur in glial cells, contributing to microglial activation, inflammatory signaling, and disru…"
+   },
+   {
+    "n": 28,
+    "ad": "The axon-myelin unit in development, multiple sclerosis, and repair: an ultrastructural perspective.",
+    "u": "https://europepmc.org/article/PMC/PMC13911603",
+    "tur": "Kullanıldı",
+    "alinti": "Terminal axonal ovoids were abundant in active lesions, and confocal optical reconstruction supported their interpretation as the ends of transected axons rather than non-specific swellings."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Myelin",
+   "https://tr.wikipedia.org/wiki/Miyelin",
+   "https://europepmc.org/article/PMC/PMC13467524",
+   "https://europepmc.org/article/PMC/PMC13761998",
+   "https://europepmc.org/article/PMC/PMC13184064",
+   "https://europepmc.org/article/PMC/PMC13911603"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
