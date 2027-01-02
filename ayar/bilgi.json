@@ -23214,5 +23214,183 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n33": {
+  "baslik": "Lenf",
+  "baglanti": [
+   "n32",
+   "xAkyuvar",
+   "orhTimus",
+   "orhDalak",
+   "orhLenf düğümü",
+   "orhBademcik",
+   "orhLenf damarları",
+   "orhKemik iliği",
+   "siDolaşım sistemi",
+   "siDolaşım sistemiKalp",
+   "siDolaşım sistemiAtardamar",
+   "siDolaşım sistemiToplardamar",
+   "siDolaşım sistemiKılcal damar",
+   "siBağışıklık sistemi",
+   "siBağışıklık sistemiTimus",
+   "siBağışıklık sistemiDalak",
+   "siBağışıklık sistemiLenf düğümü",
+   "siBağışıklık sistemiBademcik",
+   "siBağışıklık sistemiLenf damarları",
+   "siBağışıklık sistemiKemik iliği",
+   "MekanizmaBağışıklık yanıtı"
+  ],
+  "metin": "## Lenfatik Sistemin Temel Amacı ve Kardiyovasküler Sistemle İlişkisi\n**Lenf**, bağışıklık sisteminin hayati bir parçası olan ve dolaşım sistemini tamamlayan, büyük bir damar ağı, lenf düğümleri, lenfoid organlar, lenfoid doku ve lenften oluşan biyolojik bir sıvıdır. [1]\n\nKardiyovasküler sistem, kapiler filtrasyon adı verilen bir süreçle günde ortalama 20 litre kan işler ve bu süreç plazmanın kandan uzaklaştırılmasını sağlar. Bu filtrelenen kanın kabaca 17 litresi doğrudan kan damarlarına geri emilirken, kalan 3 litrelik sıvı interstisyel sıvıda bırakılır. [2]\n\nDolaşım sisteminden farklı olarak kapalı bir sistem olmayan **lenfatik sistem** açık bir sistemdir; lenf, dolaşım sistemindeki kandan dokulara sızan interstisyel sıvıdan köken alır. Bu akışkan, hücrelere besin taşır ve atık ürünleri, bakterileri ve hasarlı hücreleri toplar, ardından lenf olarak lenfatik damarlara drene olur. [3]\n\nLenfatik sistem, kapiler filtrasyon dengesi sonucunda dokularda kalan bu 3 litrelik interstisyel sıvı fazlalığına kana dönüş için ek bir dönüş rotası sağlar. [4]\n\n## Lenfatik Damar Ağının Yapısı ve Akış Dinamiği\nLenfatik sistemin damar ağı, dokularda biriken fazla sıvıyı ve maddeleri tek yönlü bir akışla uzaklaştırmak üzere özelleşmiştir. Bu ağın en uç noktalarında yer alan **lenf kılcalları** (lenf kapillerleri), tek bir hücre katmanından oluşan ve uçları kapalı formasyonda bulunan yapıdadır. Kapiler filtrasyon sonucunda dokularda kalan interstisyel sıvı, bu kör uçlu yapılardan içeri girerek **lenf** adı verilen sıvıya dönüşür. Bu kılcal damarların uçlarındaki valfler, sıvı girişini tek yönlü kılmak amacıyla özel hücre bağlantıları ve komşu bağ dokusuna uzanan ankraj filamanları kullanır.  [5]\n\nDokulardaki interstisyel sıvı miktarı artıp ödem veya şişmeye yol açtığında, bu durum komşu bağ dokusuna bağlı kolajen liflerini gerer. Gerilen bu lifler, lenf kılcallarının uçlarındaki tek yönlü valflerin mekanik olarak açılmasını tetikler. Valflerin açılması, fazla sıvı ile birlikte protein ve antijenlerin birincil damarlara geçişini ve sonraki drenaj sürecini kolaylaştırır. Bu mekanizma sayesinde, doku içi basınç artışı doğrudan sıvı drenajını hızlandıran bir geri bildirim döngüsü oluşturur. [6]\n\nGastrointestinal sistemin başlangıcında, özellikle ince bağırsakta yer alan özelleşmiş lenf damarlarına **laktealler** denir. İnce bağırsak villusları içerisinde başlayan bu yapılar, diğer besinlerin aksine diyetle alınan yağları ve yağ asitlerini emerek lenf sistemine aktarır. Lakteallerin emdiği yağlarca zenginleşmiş bu özel lenf sıvısına **şil** (keylüs, kilüs) adı verilir. Şil, bağırsaklardan toplanarak daha büyük lenfatik damarlar aracılığıyla yukarı taşınır. [7]\n\nBağırsak villuslarındaki laktealler ve diğer çevre lenfatikler birleşerek daha büyük lenfatik damarları oluşturur. Bu damarlar göğüs ve karın hizasında birleşerek **Peke sarnıcı** (Cysterna chyli / sisterna şili) adı verilen genişlemiş kesecik yapıya ulaşır. Burada toplanan sıvı, torasik kanal (göğüs kanalı) yoluyla ilerleyerek en nihayetinde subklavyen venler üzerinden sistemik dolaşıma ve kana karışır. Jean Pecquet, bir köpeğin kalbinde kanla karışan beyaz bir sıvıyı gözlemleyip karın basıncı uygulandığında akışın arttığını fark ederek bu sarnıcı ve torasik kanal bağlantısını keşfetmiştir. [8]\n\nMerkezden perifere doğru değil, periferden merkeze (kalbe doğru) ilerleyen bu akış sırasında sıvının geri akışını (reflüyü) önlemek hayati önem taşır. Damarların iç lümeninde bulunan çok sayıda intraluminal valf, yerçekimine ve basınç gradyanlarına karşı sıvının geriye kaçmasını engelleyerek tek yönlü bir lenf akışı sağlar. Bu bağlamda sistem, biri birincil diğeri ikincil valf sistemi olmak üzere iki valf mekanizması kullanır.  [9]\n\nLenf sıvısı, kalpteki gibi merkezi bir pompanın aktif itme gücü olmadan, büyük ölçüde iskelet kası pompası ve lenfatik kas hücrelerinin aktivitesiyle taşınır. Toplayıcı lenfatikler, intraluminal valflerin mekanik kısıtlamaları ile lenfatik kas hücrelerinin kasılmalarının bileşik hareketleri sayesinde lenfi ileriye doğru iter. Vücut hareketleri sırasında iskelet kaslarının kasılması komşu lenf damarlarını sıkıştırır; bu sıkışma sıvıyı iterken, damar içindeki tek yönlü kapakçıklar sıvının sadece kalbe doğru ilerlemesine izin verip geri kaçışını engeller.\n\n## Birincil Lenfoid Organlar ve Lenfosit Üretimi\nBirincil lenfoid organlar, antijenlerin yokluğunda olgunlaşmamış **hematopoietik progenitör hücre** (bağışıklık hücrelerinin kökenini oluşturan erken dönem kök hücreler) popülasyonlarından **lenfosit** (bağışıklık yanıtında kritik rol oynayan ana beyaz kan hücresi sınıfı) üretmekle görevli yapılardır. Kemik iliği ve timus, lenfosit dokularının üretiminden ve bu hücrelerin erken dönem klonal seçiminden sorumlu olan temel **birincil lenfoid organ** (merkezi bağışıklık organı) bileşenleridir. [10]\n\n\nÖzellikle kırmızı kemik iliği, T hücresi öncüllerinin oluşturulmasında ve bağışıklık sisteminin önemli hücre tipleri olan **B lenfosit** (kemik iliğinde üretilip olgunlaşan, antikor aracılı bağışıklığı yöneten hücre tipi) hücrelerinin üretim ve olgunlaşma süreçlerinde doğrudan rol oynar. Kırmızı kemik iliğinde üretimi tamamlanan B hücreleri, olgunlaşma sonrasında derhal dolaşım sistemine katılarak patojen arayışıyla ikincil lenfoid organlara göç eder. Buna karşılık, T hücresi öncülleri kemik iliğinden ayrılarak timusa göç eder ve burada **immunokompetans** (bağışıklık tepkisi oluşturabilme yeteneği) kazanmak üzere çok aşamalı bir gelişim sürecine girer. [11]\n\n\nTimus, hematopoietik progenitör hücrelerden gelişen T hücreleri için uygun bir indüktif ortam sağlarken, timik **stromal hücre** (bağışıklık hücrelerine fiziksel çatı ve destek sağlayan yapısal hücreler) yapıları da işlevsel ve öz-toleranslı bir T hücre repertuvarının seçilimini kolaylaştırır. Timusun en hayati rollerinden biri, bağışıklık sisteminin kendi dokularına saldırmasını önleyen **merkezi tolerans** (vücudun kendi moleküllerine karşı bağışıklık tepkisizliğinin merkezde geliştirilmesi süreci) mekanizmasını indüklemektir. T hücreleri timusta henüz immunokompetans kazanmadığı için, bu organ bir enfeksiyonla doğrudan mücadele edilen alan değil, hücrelerin eğitildiği merkezdir. [12]\n\n\nTimik korteks bölgesinde gelişmekte olan T hücreleri, T-hücresi reseptör **TCR** (T hücrelerinin yüzeyinde yer alan ve antijenleri tanıyan özgül reseptör molekülü) genlerini yeniden düzenler ve hücreler **pozitif seçilim** (yalnızca kendi MHC moleküllerini tanıyabilen T hücrelerinin hayatta kalmasını sağlayan denetim basamağı) sürecine tabi tutulur. Bu süreç, yalnızca vücudun kendi **MHC** (bağışıklık sisteminin hücreler üzerindeki molekülleri tanımasını sağlayan majör doku uyumluluk kompleksi) moleküllerini tanıyabilen T hücrelerinin hayatta kalmasını garanti eder; zayıf bağlanan hücreler ise apoptozla yok olur. Hayatta kalan T hücreleri daha sonra timik medullaya hareket eder ve burada yüksek afiniteyle öz-antijenlere bağlanan hücreleri elimine eden **negatif seçilim** (kendi doku antijenlerine güçlü bağlanan zararlı T hücrelerinin yok edildiği eleme basamağı) sürecinden geçerek otoimmün bozuklukları önler. [13]\n\n\nGelişen T hücrelerinin yüzde beşinden daha azı bu iki zorlu seçilim testini geçerek olgunlaşma aşamasına ulaşır; bu olgun T hücreleri daha sonra patojen arayışındaki B hücrelerine katılır. Doğum sonrasında postnatal antijen uyarımına yanıt olarak büyüme gösteren timus, neonatal ve ergenlik öncesi dönemlerde en yüksek aktivite düzeyine ulaşır. Ergenlik döneminden sonra ise timus körelmeye ve küçülmeye başlar; bu süreçte timik stroma büyük ölçüde **adipoz doku** (yağ hücrelerinden oluşan bağ dokusu) ile değiştirilir. [14]\n\n## Timusta T Hücresi Olgunlaşması ve Merkezi Tolerans\nTimus, hematopoietik progenitör hücrelerden (kan hücrelerini oluşturan kök hücreler) gelen T hücresi öncüllerine indüktif bir ortam sağlar. Bu özel organ, gelişen timositlerin (timustaki T hücresi öncüllerinin) bağışıklık yetkinliği kazanması için gerekli hücresel sinyalleri üretir. Timik stromal hücreler (timusun bağ dokusu ve destek hücreleri), işlevsel ve öz-toleranslı bir T hücre repertuvarının seçilmesini kolaylaştırır. Bu bağlamda timusun en temel rollerinden biri **merkezi tolerans** (kendi dokularına saldırmayan bağışıklık hücrelerinin gelişim sürecinde seçilmesi) mekanizmasının uyarılmasıdır.\n\n\nTimik korteks (timusun dış bölgesi), gelişen T hücrelerinin **T hücre reseptörü (TCR)** genlerini yeniden düzenlediği ilk alandır. Bu bölgede timositler **pozitif seçilim** (yalnızca vücudun kendi MHC moleküllerini tanıyabilen T hücrelerinin hayatta kalmasını sağlayan eleme basamağı) sürecine tabi tutulur. Bu süreç, majör doku uyumluluk kompleksi (MHC) moleküllerini tanıyabilen T hücrelerinin hayatta kalmasını garanti eder; zayıf bağlanan hücreler ise apoptozla (programlanmış hücre ölümü) yok olur. [15]\n\n\nPozitif seçilimi geçen hayatta kalan T hücreleri daha sonra timik medullaya (timusun iç kısmına) hareket eder. Medullada, yüksek afiniteyle (güçlü bağlayıcı kuvvetle) öz-antijenlere bağlanan hücreleri elimine eden **negatif seçilim** (kendi doku antijenlerine güçlü bağlanan zararlı T hücrelerinin yok edildiği eleme basamağı) süreci gerçekleşir. Bu eleme basamağı, otoimmün bozuklukların (bağışıklık sisteminin kendi dokularına saldırması durumu) önlenmesinde kritik bir rol oynar. [16]\n\n\nGelişen timositlerin yüzde beşinden daha azı bu iki zorlu seçilim testini başarıyla geçerek olgunlaşma aşamasına ulaşır. Bu seçilim süreçlerinin ardından olgunlaşan T hücreleri, patojen (hastalık yapıcı etken) arayışındaki B hücrelerine katılmak üzere timustan ayrılır. Timusun bu işlevsel olgunlaştırma kapasitesi, organın varlığının hayati önem taşıdığını gösterir; nitekim timusun konjenital (doğuştan) yokluğu veya cerrahi kaybı, şiddetli immün yetmezliğe (bağışıklık sisteminin zayıflamasına) ve enfeksiyonlara karşı yüksek duyarlılığa neden olur. [17]\n\n## İkincil Lenfoid Organlar ve Adaptif Bağışıklık\nİkincil (veya periferal) lenfoid organlar; lenf düğümleri ve dalak gibi yapıları kapsar, olgun saf lenfositleri korur ve adaptif bir bağışıklık tepkisinin başlatılmasını sağlar. Bu organlar, yabancı veya değiştirilmiş doğal moleküller olan antijenlerin lenfositlerle etkileşime girmesi için uygun ortamı oluşturur. Olgun lenfositler, spesifik antijenleriyle karşılaşana kadar kan ve çevresel lenfoid organlar arasında sürekli olarak dolaşır.\nDİPNOT: P1 | KULLANILDI | The secondary (or peripheral) lymphoid organs, which include lymph nodes and the spleen, maintain mature naive lymphocytes and initiate an adaptive immune response.\n\nLenf düğümleri, lenfin kana geri dönerken içinden geçtiği, organize lenfoid doku koleksiyonlarıdır. İnsan vücudundaki yaklaşık 800 lenf düğümünün yaklaşık 300'ü baş ve boyun bölgesinde yer alır ve bu düğümler patojen bulaşma ihtimali yüksek bölgelerin yakınında kümeler oluşturur. Bir lenf düğümünün maddesi, dış kısımdaki kortekste yer alan **lenfoid folikül** (yoğun lenfosit koleksiyonları) yapılarını içerir; foliküller yabancı bir antijenle karşılaştığında önemli ölçüde genişler. B hücrelerinin (B lenfositler) seçilimi lenf düğümlerinin germinal merkezinde gerçekleşirken, düğümün iç kısmı medulla olarak adlandırılır ve medullanın hemen etrafında parakorteks bulunur.\nDİPNOT: P2 | KULLANILDI | A lymph follicle is a dense collection of lymphocytes, the number, size, and configuration of which change in accordance with the functional state of the lymph node.\n\nDalak, antijenlerle savaşmak için bağışıklık hücreleri üretmek, partikül maddeyi ve yaşlanmış kan hücrelerini uzaklaştırmak ve fetal yaşam sırasında kan hücreleri üretmekle görevlidir. Kemik iliği doğumdan sonra hematopoezden sorumlu tek yer olsa da, dalak majör bir lenfoid organ olarak lenfosit üretme yeteneğini korur. Ayrıca dalak, kırmızı kan hücreleri ve lenfositleri depolar; akut kan kaybı durumunda kasılarak depolanan eritrositleri salıverir ve bu sayede kan hacmi ile oksijen iletiminin geçici olarak sürdürülmesine yardımcı olur.\nDİPNOT: P15 | KULLANILDI | As a major lymphoid organ and a central player in the reticuloendothelial system, the spleen retains the ability to produce lymphocytes.\n\nLenfoid doku, yapısal olarak lenf düğümleri gibi iyi organize olmuş formlarda bulunabileceği gibi, mukoza ile ilişkli lenfoid doku (**MALT**) olarak bilinen gevşek şekilde organize olmuş lenfoid foliküllerden de oluşabilir. Bu dokular; toniller (bademcikler), Peyer yamaları, adenoidler ve cilt gibi mukozalarla ilişkili alanlarda yer alır. Örneğin mide-bağırsak duvarında yer alan apandis, kolonunkine benzer bir mukozaya sahip olmakla birlikte yoğun bir şekilde lenfositlerle sızmıştır.\nDİPNOT: P9 | KULLANILDI | Secondary lymphoid tissue provides the environment for the foreign or altered native molecules (antigens) to interact with the lymphocytes.\n\nLenfositler spesifik antijenleriyle ikincil lenfoid organlarda karşılaştığında, antijen aktivasyonu gerçekleşir ve bu durum **klonal genişleme** (uyarılan lenfositlerin çoğalarak aynı özgüllükte çok sayıda hücre kopya havuzu oluşturması süreci) ve afinite olgunlaşmasına yol açar. Antijen tanındığında; daha fazla hücrenin aktivasyonunu ve alımını, antikor ve sitokin üretimini ve makrofajlar gibi diğer immünolojik hücrelerin alımını içeren bir immünolojik çağlayan (kaskad) başlar.\nDİPNOT: P10 | KULLANILDI | When an antigen is recognized, an immunological cascade begins involving the activation and recruitment of more and more cells, the production of antibodies and cytokines, and the recruitment of other immunological cells such as macrophages.\n\n## Lenfatik Sistem Patolojileri ve Klinik Yansımalar\nLenf damarlarının yangısı, **lenfanjitis** olarak adlandırılır. Bu durum, patojenlerin veya toksik maddelerin lenfatik damar ağına girmesiyle tetiklenir; damar duvarında inflamatuar bir yanıt başlar ve bu süreç lenf akışını olumsuz etkileyebilir. Benzer şekilde, lenf düğümlerinin yangısı **lenfadenitis** adını alır. Düğümler, lenf yoluyla taşınan bakteri ve hasarlı hücreler gibi istenmeyen maddeleri filtrelerken aşırı uyarılır; bu filtreleme çabası düğümlerde şişmeye ve iltihabi reaksiyona yol açar. [18]\n\n\nVücut sıvı ve sodyum dengesini korumakla sorumlu olan lenfatik sistem, artan interstisyel sıvı yüküne dinamik bir süreçle uyum sağlar. Sürekli artan lenfatik talep karşısında, post-gelişimsel **lenfangiogenez** (mevcut damarlardan yeni lenfatik damarların oluşum süreci) drenaj kapasitesini destekleyebilir; ancak bu adaptasyon mekanizmaları yetersiz kaldığında dokularda sıvı birikir ve **ödem** (vücut dokularında sıvı toplanması ve şişlik oluşumu) meydana gelir. Konjestif durumlarda geleneksel tedavi yaklaşımı diüretik kullanmaktır, ancak bazı hastalarda bu ilaçlara yanıt alınamaz ve **diüretik direnci** (loop diüretiklerine rağmen yeterli sodyum atılımı ve sıvı kaybı sağlanamaması durumu) ortaya çıkar; bu durum kalıcı interstisyel konjesyon ile ilişkilendirilmektedir. [19]\n\n\nPost-gelişimsel lenfangiogenez süreci temel olarak **VEGFR-3** (Vasküler Endotelyal Büyüme Faktörü Reseptörü-3; lenfatik endotel hücrelerinde bulunan ve damar büyümesini uyaran reseptör) ve onun bağlandığı **VEGF-C** (Vasküler Endotelyal Büyüme Faktörü-C; lenfangiogenezi tetikleyen ana ligand molekülü) arasındaki sinyalleşme aksı tarafından düzenlenir. Mekanik, inflamatuar ve ozmotik uyaranlar interstisyel mikroçevreden gelerek bu yolağı aktive eder ve **LEC**'lerin (lenfatik endotel hücreleri; lenfatik damarların iç yüzeyini döşeyen özelleşmiş hücreler) proliferasyonunu, göçünü ve damar yeniden şekillenmesini uyarır. Sürdürülebilir hemodinamik ve inflamatuar stres bu uyum mekanizmalarını tükettiğinde, uyumsuz lenfanjiyojenik yanıtlar ortaya çıkabilir ve lenfatik drenaj işlevi bozulur. [20]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "The lymphatic system, or lymphoid system, is a vital part of the immune system and complementary to the circulatory system."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "The circulatory system processes an average of 20 litres (5.3 US gal) of blood per day through capillary filtration, which removes plasma from the blood."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "Unlike the circulatory system, which is a closed system, the lymphatic system is open."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Yorumlandı",
+    "alinti": "Roughly 17 litres (4.5 US gal) of the filtered blood is reabsorbed directly into the blood vessels, while the remaining 3 litres (0.79 US gal) are left in the interstitial fluid."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "The capillaries are blind-ended; the valves at the ends of capillaries use specialised junctions together with anchoring filaments to allow a unidirectional flow to the primary vessels."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "When interstitial fluid increases, it causes swelling that stretches collagen fibers anchored to adjacent connective tissue, opening the unidirectional valves at the ends of these capillaries and facilitating the entry a…"
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Lenfatik sistem",
+    "u": "https://tr.wikipedia.org/wiki/Lenfatik_sistem",
+    "tur": "Kullanıldı",
+    "alinti": "Lakteals olarak adlandırılan lenf damarları, ağırlıklı olarak ince bağırsakta mide-bağırsak sisteminin (kısaca:GI) başlangıcındadır."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "Further investigations led him to find that lacteals' contents enter the venous system via the thoracic duct."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Lenfatik sistem",
+    "u": "https://tr.wikipedia.org/wiki/Lenfatik_sistem",
+    "tur": "Kullanıldı",
+    "alinti": "Damarlardaki çok sayıda intraluminal valf, reflü olmadan tek yönlü bir lenf akışı sağlar."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "The primary (or central) lymphoid organs, including the thymus, bone marrow, fetal liver, and yolk sac, are responsible for generating lymphocytes from immature progenitor cells in the absence of antigens."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "Bone marrow- specifically red bone marrow- is responsible for both the creation of T cell precursors and the production and maturation of B cells, which are known as lymphocytes, important cell types of the immune system…"
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "The thymus provides an inductive environment for developing T cells from hematopoietic progenitor cells."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "Within the thymic cortex, developing T cells rearrange their T-cell receptor (TCR) genes and are subjected to positive selection, which ensures that only T cells capable of recognizing self-major histocompatibility compl…"
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "The thymus increases in size from birth in response to postnatal antigen stimulation."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "Within the thymic cortex, developing T cells rearrange their T-cell receptor (TCR) genes and are subjected to positive selection, which ensures that only T cells capable of recognizing self-major histocompatibility compl…"
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Yorumlandı",
+    "alinti": "Surviving T cells then move to the thymic medulla, where negative selection removes T cells that bind self-antigens with high affinity, preventing autoimmune disorders."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Lymphatic system",
+    "u": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "tur": "Kullanıldı",
+    "alinti": "The absence of the thymus (whether congenital or due to loss of the thymus gland) results in severe immunodeficiency and subsequent high susceptibility to infection."
+   },
+   {
+    "n": 18,
+    "ad": "Vikipedi (Türkçe): Lenfatik sistem",
+    "u": "https://tr.wikipedia.org/wiki/Lenfatik_sistem",
+    "tur": "Kullanıldı",
+    "alinti": "Lenf düğümlerinin yangısına lenfadenitis, lenf damarlarının yangısına ise lenfanjitis denir."
+   },
+   {
+    "n": 19,
+    "ad": "The Emerging Role of VEGF-C and the Lymphatic System in Diuretic Resistance.",
+    "u": "https://europepmc.org/article/PMC/PMC13705914",
+    "tur": "Kullanıldı",
+    "alinti": "When increased lymphatic demand persists, post-developmental lymphangiogenesis may assist in sustaining drainage capacity [16]."
+   },
+   {
+    "n": 20,
+    "ad": "The Emerging Role of VEGF-C and the Lymphatic System in Diuretic Resistance.",
+    "u": "https://europepmc.org/article/PMC/PMC13705914",
+    "tur": "Kullanıldı",
+    "alinti": "Thus, rather than acting as an isolated pathway, VEGF-C/VEGFR-3 may integrate changes in interstitial fluid flow, inflammation, and sodium accumulation into an adaptive lymphatic response."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Lymphatic_system",
+   "https://tr.wikipedia.org/wiki/Lenfatik_sistem",
+   "https://europepmc.org/article/PMC/PMC13705914"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
