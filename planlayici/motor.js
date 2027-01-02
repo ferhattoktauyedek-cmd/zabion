@@ -27,7 +27,8 @@ function yer(bos, sure, en = 0, bitis = 1e9, tercih) {
 }
 
 function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
-  const uyarilar = [];
+  const uyarilar = []; let dunku = [];
+  const es = (k, x) => k.tur === 'rutin' && (k.rid && x.id ? k.rid === x.id : k.ad === x.ad);
   // Girdi temizliği: bozuk kayıt atlanır ve söylenir, diğerleri planlanır
   const gecerli = (L, kosul, tur) => (Array.isArray(L) ? L : []).filter(x => {
     const tamam = !!x && kosul(x);
@@ -75,8 +76,15 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       if (x.atla?.includes(gun) || x.bitis < gun || x.ayinGunu && t.getDate() !== x.ayinGunu) continue;
       if (!x.tarih && rutin.tatil?.includes(gun)) continue;
       if (x.tarih ? x.tarih !== gun : x.gunler && !x.gunler.includes(t.getDay())) continue;
-      if (i || bit(x) > bas) ekle(x.ad, dk(x.bas), bit(x), 'sabit', { hazirlik: sayi(x.hazirlik) });
+      if (i || bit(x) > bas) {
+        const xb = dk(x.bas), xs = bit(x), h = sayi(x.hazirlik);
+        for (const k of bloklar) if (k.tur === 'sabit' && xb - h < k.s && xs > k.b - (k.hazirlik || 0))
+          uyarilar.push(`${t.toLocaleDateString('tr-TR')}: ÇAKIŞMA: ${k.ad} (${saat(k.b)}–${saat(k.s)}) ile ${x.ad} (${x.bas}–${x.son}) üst üste biniyor (hazırlık dahil). Birini değiştirmeden bu gün geçerli değil.`);
+        for (const k of dunku) if (xb - h < k.s - 1440) uyarilar.push(`${t.toLocaleDateString('tr-TR')}: ÇAKIŞMA: gece süren ${k.ad} ile ${x.ad}.`);
+        ekle(x.ad, xb, xs, 'sabit', { hazirlik: h });
+      }
     }
+    dunku = bloklar.filter(k => k.tur === 'sabit' && k.s > 1440);
     const acik = id => gorevler.find(g => g.id === id && !g.bitti && g.yapildi !== gun && g.ertelendi !== gun && !(g.baslama > gun));
     const sabitle = (ad, b, s, id, hazirlik = 0) => {
       ekle(ad, b, s, 'gorev', { id, hazirlik });
@@ -87,7 +95,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       const b = eskiBas(k), s = eskiSon(k), h = sayi(k.hazirlik);
       if (b - h > bas || s <= bas || !bosMu(b - h, s)) continue;
       if (k.id !== undefined) { if (acik(k.id)) sabitle(k.ad, b, s, k.id, h) }
-      else if (k.tur === 'arge' || k.tur === 'rutin' && rutin.esnek.some(x => x.ad === k.ad)) ekle(k.ad, b, s, k.tur);
+      else if (k.tur === 'arge' || k.tur === 'rutin' && rutin.esnek.some(x => x.ad === k.ad)) ekle(k.ad, b, s, k.tur, { rid: k.rid });
     }
     // Onaylanan öneriler: görev duruyorsa ve yeri hâlâ boşsa
     for (const x of rutin.kabul) if (x.tarih === gun && (i || bit(x) > bas) && acik(x.id) && !bloklar.some(k => k.id === x.id && k.b === dk(x.bas))) {
@@ -97,8 +105,8 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     // "Kahvaltıdan sonra" gibi bağlı işler, bağlandığı iş yerleştikten sonra konur
     for (const x of [...(rutin.esnek || [])].sort((a, c) => !!a.sonra - !!c.sonra)) {
       // Zaten yerinde olan ya da bugün geçip giden rutin ikinci kez konmaz
-      if (bloklar.some(k => k.tur === 'rutin' && k.ad === x.ad)) continue;
-      if (!i && eski.some(k => k.tur === 'rutin' && k.ad === x.ad && eskiSon(k) <= bas)) continue;
+      if (bloklar.some(k => es(k, x))) continue;
+      if (!i && eski.some(k => es(k, x) && eskiSon(k) <= bas)) continue;
       if (x.atla?.includes(gun) || x.bitis < gun || x.gunler && !x.gunler.includes(t.getDay())) continue;
       if (!x.sonra && !i && dk(x.gec) < bas) continue;
       if (x.aralik > 1 && x.tbas && Math.round((t - new Date(x.tbas + 'T00:00')) / 864e5) % x.aralik !== 0) continue;
@@ -106,7 +114,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       if (x.sonra && !once) continue;
       // Önce istenen aralık; dolu ise aynı gün sonraki ilk boşluk
       const en = once ? once.s : dk(x.en);
-      const son = (once ? once.s + 90 : dk(x.gec)) + x.sure, onceki = tercih(k => k.tur === 'rutin' && k.ad === x.ad);
+      const son = (once ? once.s + 90 : dk(x.gec)) + x.sure, onceki = tercih(k => es(k, x));
       let sure = x.sure, b = yer(bos, sure, en, son, onceki);
       // Aralıkta yer yoksa süre en fazla %40 kısaltılır; aralık dışına taşınmaz
       const enKisa = Math.ceil(x.sure * 0.6 / 5) * 5;
@@ -114,7 +122,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       if (b === null) uyarilar.push(`${t.toLocaleDateString('tr-TR')}: ${x.ad} kendi saat aralığına sığmadı.`);
       else {
         if (sure < x.sure) uyarilar.push(`${t.toLocaleDateString('tr-TR')}: ${x.ad} ${sure} dakikaya kısaltıldı.`);
-        ekle(x.ad, b, b + sure, 'rutin');
+        ekle(x.ad, b, b + sure, 'rutin', { rid: x.id });
       }
     }
     // Uyku koruması: yatıştan önceki 1 saate ders ve Ar-Ge konmaz
@@ -150,7 +158,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
       const bosVakit = gunler.reduce((a, d) => {
         const sinir = (son - d.t) / 60000;
         const serbest = d.bos().reduce((c, [x, y]) => c + Math.max(0, Math.min(y, sinir) - x), 0);
-        return a + Math.min(serbest, d.kota);
+        return a + Math.min(serbest, d.kota, rutin.azami || 240);
       }, 0);
       // 7 günden uzak teslimler için kalan günleri de say
       const fazla = Math.max(0, (son - bugun) / 864e5 - gunSayisi);
@@ -159,17 +167,18 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     }
     const puan = (g.oncelik || 2) * 20 + Math.min(g.erteleme || 0, 5) * 4 +
       (son ? 100 / (Math.max(pay, 0) / 120 + 1) : 0) + (g.tip === 'gunluk' ? 10 : 0);
-    const gunAdet = son ? gunler.filter(d => d.t < son && d.bos().length).length + Math.max(0, Math.floor((son - bugun) / 864e5) - gunSayisi) : 1;
+    const gunAdet = son ? gunler.filter(d => (son - d.t) / 60000 >= dk(rutin.calBas || '09:00') + 30 && d.bos().length).length + Math.max(0, Math.floor((son - bugun) / 864e5) - gunSayisi) : 1;
     const tavan = son && tek ? Math.ceil(kalan / Math.max(1, gunAdet) / 10) * 10 : 1e9;
     // Teslim bu 7 günün ötesindeyse yalnız bu haftanın payı yerleştirilir, gerisi sonraki günlere kalır
     const simdilik = son && tek && son > ufuk
       ? Math.min(kalan, Math.max(30, Math.ceil(kalan * gunSayisi / Math.max(gunSayisi, gunAdet) / 10) * 10)) : kalan;
-    return { ...g, tip: tek ? 'tek' : g.tip, son, kalan: simdilik, sonraya: kalan - simdilik, puan, tavan, gunluk_dk: {} };
-  }).sort((a, b) => b.puan - a.puan || b.sure - a.sure || String(a.id).localeCompare(String(b.id)));
+    return { ...g, dar: tek && son && pay < 0, tip: tek ? 'tek' : g.tip, son, kalan: simdilik, sonraya: kalan - simdilik, puan, tavan, gunluk_dk: {} };
+  }).sort((a, b) => b.puan - a.puan || (a.son || 8e15) - (b.son || 8e15) || (b.erteleme || 0) - (a.erteleme || 0) || String(a.olusturma || a.id).localeCompare(String(b.olusturma || b.id)) || b.sure - a.sure || String(a.id).localeCompare(String(b.id)));
 
   // Uzak sınavların bu haftaki payı günlere eşit bölünür
   const hedef = Math.ceil(isler.filter(g => g.son > ufuk && g.tip === 'tek').reduce((a, g) => a + g.kalan, 0) / gunSayisi / 10) * 10;
   // 3) Yerleştir. Uzun işler 50 dakikalık parçalara bölünür.
+  const sikisik = isler.some(g => g.dar) || isler.reduce((a, g) => a + (g.son && g.tip === 'tek' ? g.kalan : 0), 0) > gunler.reduce((a, d) => a + Math.min(d.kota, rutin.azami || 240), 0);
   const AZAMI = rutin.azami || 240, TOPLAM = rutin.toplam || 360, calisma = {};
   gunler.forEach((d, i) => { calisma[d.t.toLocaleDateString('sv')] = d.bloklar.reduce((a, b) => a + (b.tur === 'gorev' ? b.s - b.b : 0), i ? 0 : sayi(rutin.yapilanDk)) });
   const yerlestir = (d, ek) => {
@@ -218,18 +227,22 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     };
     // Tarihsiz tek seferlik işler, teslimli işler yerleştikten sonra kalan yere girer
     const sonraya = g => g.tip === 'tek' && !g.son;
+    if (ek === 'diger') { const L = isler.filter(g => !sonraya(g) && !(g.son && g.tip === 'tek')); while (L.map(koy).includes(true)); return; }
     if (ek === null) { isler.filter(sonraya).forEach(koy); return; }
     if (ek) { while (isler.filter(g => g.son && g.tip === 'tek').map(koy).includes(true)); return; }
     isler.forEach(g => { if (g.tip === 'gunluk') g.gunKalan = g.sure - (g.gunYapilan?.tarih === d.t.toLocaleDateString('sv') ? g.gunYapilan.dk : 0) - d.sabitDk(g.id) });
+    // Yetişmesi tehlikedeki, teslimi 48 saatten yakın işler önce yerleşir
+    isler.filter(g => g.tip === 'tek' && g.son > simdi && g.son - simdi < 1728e5).sort((a, b) => a.son - b.son).forEach(g => { while (koy(g)); });
     // Önce her işe bir parça, sonra günlük ve sıkışan işlere devam
-    isler.filter(g => !sonraya(g)).forEach(koy);
+    isler.filter(g => !sonraya(g) && (!sikisik || g.son && g.tip === 'tek')).forEach(koy);
     let ilerledi = true;
     while (ilerledi) {
       ilerledi = false;
-      for (const g of isler) if ((g.tip === 'gunluk' || g.son) && koy(g)) ilerledi = true;
+      for (const g of isler) if ((g.tip === 'gunluk' || g.son) && (!sikisik || g.son && g.tip === 'tek') && koy(g)) ilerledi = true;
     }
   };
   for (let ek = 0; ek <= AZAMI; ek += 30) gunler.forEach(d => yerlestir(d, ek));
+  if (sikisik) gunler.forEach(d => yerlestir(d, 'diger'));
   gunler.forEach(d => yerlestir(d, null));
   // Bugüne sığmayan günlük işler
   for (const g of isler) if (g.tip === 'gunluk') {
@@ -249,7 +262,7 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
     gunler: gunler.map(d => ({
       tarih: d.t.toLocaleDateString('sv'),
       bloklar: d.bloklar.sort((a, b) => a.b - b.b).map(x => ({
-        ad: x.ad, tur: x.tur, id: x.id, bas: saat(x.b), son: saat(x.s), hazirlik: x.hazirlik || 0
+        ad: x.ad, tur: x.tur, id: x.id, rid: x.rid, bas: saat(x.b), son: saat(x.s), hazirlik: x.hazirlik || 0
       }))
     }))
   };
@@ -257,5 +270,6 @@ function planla(rutin, gorevler, simdi = new Date(), gunSayisi = 7) {
 kok.planla = planla;
 if (typeof module !== 'undefined') module.exports = planla;
 })(globalThis);
+
 
 
