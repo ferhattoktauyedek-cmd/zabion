@@ -28284,5 +28284,86 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n56": {
+  "baslik": "Kollenkima",
+  "baglanti": [
+   "g6",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerBitki hücresi",
+   "do",
+   "n43",
+   "n50",
+   "orb",
+   "orbGövde",
+   "FilogeniBitkiler âlemi"
+  ],
+  "metin": "## Kollenkima Dokusunun Genel Tanımı ve İşlevi\nBitkiler, karasal ortamda dikey yönde büyürken yerçekimi, rüzgâr ve dışarıdan gelen fiziksel yükler gibi sürekli mekanik streslere maruz kalırlar. Bu dinamik kuvvetler karşısında bitki organlarının formunu koruyabilmesi ve yapısal bütünlüğünü sürdürebilmesi için gelişmiş bir **mekanik destek** sistemine ihtiyacı vardır. Özellikle henüz uzamakta olan ve boyuna büyümesini tamamlamamış genç sürgünler ile yapraklarda, rijit (katı) dokular uzamayı engelleyeceği için bu destek esnek bir karakter taşımalıdır. [1]\n\n\nBitki gövdesinde dermalse ve vasküler olmayan tüm kısımları kapsayan temel doku sistemi içerisinde yer alan **kollenkima**, bitkiyi eğilme, bükülme ve çarpmaya karşı koruyan, mekanik destek sağlayan canlı hücrelerden oluşan özelleşmiş bir dokudur. Bu doku, özellikle büyümenin devam ettiği bölgelerde ve yeni organların çevresinde yoğunlaşarak artan yapısal destek ve bütünlük sağlar.  [2]\n\n\nKollenkimayı bitkinin yumuşak kısımlarını dolduran temel doku elemanı olan **parankima** dokusundan ayıran en temel yapısal fark, hücre çeperlerinin durumudur. Parankima hücreleri ince ve esnek primer çeperlere sahip olup genellikle olgunlaştıktan sonra bile canlı kalırken, kollenkima hücreleri çeperlerinde biriken maddeler nedeniyle oldukça kalınlaşmış hücre duvarlarına sahiptir. Bu kalınlaşma mekanizması, kollenkimaya parankimaya kıyasla çok daha yüksek bir dayanıklılık kazandırarak bitkinin genç ve dinamik kısımlarının mekanik strese direncini artırır. [3]\n\n## Kollenkima Hücre Çeperinin Kimyasal Yapısı\n\n\n## Mekanik Stres ve Çeper Kalınlaşma Mekanizması\nCell wall thickness is strongly affected by mechanical stress upon the plant, which acts as a primary environmental trigger for adaptive structural modifications in the tissue. When external physical forces such as wind act on the plant, the resulting mechanical agitation sets off cellular responses that dictate how much material is deposited. [4]\n\n\nTo mimic the effects of wind and similar environmental factors, controlled experiments where plants are artificially shaken demonstrate distinct physiological reactions. The physical perturbation forces the cells to alter their synthesis pathways, causing the walls of **kollenkima** in shaken plants to become significantly thicker compared to those of unshaken control groups. [5]\n\n\nThis localized increase in dimensions is a direct adaptation to physical strain, leading to walls that may measure 40 to 100 percent thicker than normal configurations. Consequently, this stress-induced thickening optimizes the mechanical performance of the tissue, enabling the plant organ to better withstand persistent dynamic loads without suffering structural failure. [6]\n\n## Kollenkima Çeşitleri ve Hücre İçi Yerleşimleri\nKöşeli (**angular**), teğetsel (**tangential**), halkasal (**annular**) ve boşluklu (**lacunar**) olmak üzere dört ana kollenkima tipi bulunur. Köşeli kollenkima hücreleri, hücreler arası temas noktalarında kalınlaşmıştır. Teğetsel kollenkima hücreleri düzenli sıralar halinde düzenlenmiş olup hücre çeperinin teğetsel yüzeyinde kalınlaşmıştır. Halkasal kollenkima, düzgün bir şekilde kalınlaşmış hücre çeperlerine sahiptir. Boşluklu kollenkima ise hücreler arası boşluklara sahip kollenkima olarak tanımlanır.\nDİPNOT: P1 | KULLANILDI | There are four main types of collenchyma: Angular collenchyma (thickened at intercellular contact points) Tangential collenchyma (cells arranged into ordered rows and thickened at the tangential face of the cell wall) Annular collenchyma (uniformly thickened cell walls) Lacunar collenchyma (collenchyma with intercellular spaces)\n\n## Kollenkimanın Canlılığı ve Bitki Fizyolojisindeki Yeri\nCollenchyma cells are usually living, and have only a thick primary cell wall made up of cellulose and pectin. [7]\n\nCollenchyma provides extra mechanical and structural support, particularly in regions of new growth. [8]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Collenchyma",
+    "u": "https://en.wikipedia.org/wiki/Ground_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "They provide structural support, particularly in growing shoots and leaves (as seen, for example, the resilient strands in stalks of celery)."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Collenchyma",
+    "u": "https://en.wikipedia.org/wiki/Ground_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Collenchyma cells are most often found adjacent to outer growing tissues such as the vascular cambium and are known for increasing structural support and integrity."
+   },
+   {
+    "n": 3,
+    "ad": "Vikipedi (Türkçe): Temel doku",
+    "u": "https://tr.wikipedia.org/wiki/Temel_doku",
+    "tur": "Kullanıldı",
+    "alinti": "Kollenkima hücrelerinin parankimadan ayrılan yönü hücre çeperlerinin çok kalın olmasıdır."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Collenchyma",
+    "u": "https://en.wikipedia.org/wiki/Ground_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Cell wall thickness is strongly affected by mechanical stress upon the plant."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Collenchyma",
+    "u": "https://en.wikipedia.org/wiki/Ground_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "The walls of collenchyma in shaken plants (to mimic the effects of wind etc.), may be 40–100% thicker than those not shaken."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Collenchyma",
+    "u": "https://en.wikipedia.org/wiki/Ground_tissue",
+    "tur": "Yorumlandı",
+    "alinti": "The walls of collenchyma in shaken plants (to mimic the effects of wind etc.), may be 40–100% thicker than those not shaken."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Collenchyma",
+    "u": "https://en.wikipedia.org/wiki/Ground_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Collenchyma cells are usually living, and have only a thick primary cell wall made up of cellulose and pectin."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Collenchyma",
+    "u": "https://en.wikipedia.org/wiki/Ground_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Collenchyma provides extra mechanical and structural support, particularly in regions of new growth."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Ground_tissue",
+   "https://tr.wikipedia.org/wiki/Temel_doku"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
