@@ -23602,5 +23602,278 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n35": {
+  "baslik": "İskelet kası",
+  "baglanti": [
+   "okaryot",
+   "g1",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "by",
+   "Organeller",
+   "OrganellerDüz ER",
+   "OrganellerRibozom",
+   "OrganellerSentrozom ve sentriyoller",
+   "OrganellerHücre iskeleti",
+   "OrganellerMitokondri",
+   "OrganellerHücre zarı",
+   "OrganellerSitoplazma",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "do",
+   "n0",
+   "n34",
+   "or",
+   "orh",
+   "orhDiyafram",
+   "orhKemik",
+   "orhEklem",
+   "orhKol kasları",
+   "orhBacak kasları",
+   "orhYüz kasları",
+   "orhGöğüs kasları",
+   "orhKarın kasları",
+   "orhSırt kasları",
+   "si",
+   "siSolunum sistemiDiyafram",
+   "siİskelet sistemi",
+   "siİskelet sistemiKemik",
+   "siİskelet sistemiEklem",
+   "siKas sistemi",
+   "siKas sistemiDiyafram",
+   "siKas sistemiKol kasları",
+   "siKas sistemiBacak kasları",
+   "siKas sistemiYüz kasları",
+   "siKas sistemiGöğüs kasları",
+   "siKas sistemiKarın kasları",
+   "siKas sistemiSırt kasları",
+   "Mekanizma",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaAktif taşıma",
+   "MekanizmaSodyum-potasyum pompası",
+   "MekanizmaMoleküler mekanizmalar",
+   "MekanizmaProtein sentezi",
+   "MekanizmaFizyolojik mekanizmalar",
+   "MekanizmaKas kasılması",
+   "MekanizmaKayan filament modeli",
+   "MekanizmaUyarılma-kasılma eşleşmesi",
+   "MekanizmaHücresel solunum",
+   "MekanizmaGlikoliz",
+   "MekanizmaKrebs döngüsü",
+   "MekanizmaElektron taşıma zinciri",
+   "MekanizmaOksijen taşınması",
+   "EkolojiEkolojik organizasyon"
+  ],
+  "metin": "## Makroskobik organizasyon ve bağ doku katmanları\nİskelet kası, omurgalı hareket sisteminin temelini oluşturan, istemli hareketleri ve duruşu sağlayan özelleşmiş bir dokudur. Kasın temel görevi kasılmaktır; bu mekanik kuvvet iskelet sistemi üzerinde kaldıraç etkisi yaratarak yer değiştirilmeyi mümkün kılar. Kasılan yapıların yanı sıra, her iskelet kası yoğun lifli bağ dokudan oluşan ve uçlarda **tendon** adı verilen yapıyı oluşturan kontraktil olmayan kısımlar barındırır. Tendonlar, kası kemiklere bağlayarak iskelet hareketini verir ve kasın toplam uzunluğuna dahildir; böylece kas hücrelerinde üretilen kuvvet iskelete güvenle aktarılır. Kuvvetin kas hücrelerindeki sarkomerlerden tendona geçtiği karmaşık ara yüzeye **myotendinous junction** (myotendinöz bileşke) adı verilir.\n\nDİPNOT: P1 | KULLANILDI | Apart from the contractile part of a muscle consisting of its fibers, a muscle contains a non-contractile part of dense fibrous connective tissue that makes up the tendon at each end.\n\nBu mekanik bütünlüğün sağlanması ve kuvvetin organize bir şekilde iletilmesi için kas dokusu, derin fasya tarafından hiyerarşik bağ doku katmanlarıyla sarılmıştır. Bağ dokunun en dıştaki tabakası olan **epimisyum**, tüm bireysel kası çevreler ve kasın bütünlüğünü korur. Epimisyumun altındaki bağ doku uzantıları, kas içindeki hücreleri demetler halinde gruplandırarak **perimisyum** katmanını oluşturur. Perimisyum ile çevrelenen bu yapıların her birine **fasciculus** (lif demeti) denir. En içte ise her bir kas hücresini tek tek saran ince bağ doku kılıfı olan **endomisyum** bulunur; bu katman hücrelerin arasındaki boşlukları doldurur.\n\nDİPNOT: P1 | KULLANILDI | Deep fascia specialises within muscles to enclose each muscle fiber as endomysium; each muscle fascicle as perimysium, and each individual muscle as epimysium.\n\nBu hiyerarşik organizasyon, kas içindeki hücrelerin ve lif demetlerinin düzenli bir mimariyle bir araya gelmesini sağlar. Kas lifleri (myofiberler) önce bir araya gelerek fasciculus adı verilen demetleri oluşturur, bu demetler de birleşerek epimisyum ile sarılı olan tüm iskelet kasını meydana getirir. Bağ doku katmanları yalnızca yapısal bir iskele sunmakla kalmaz; aynı zamanda sinirlerin ve kan damarlarının kasın içine, lif demetlerine ve en derin hücrelere kadar ulaşmasını sağlayan yolları barındırır. Örneğin arterler, oksijenli kanı perimisyum ve endomisyum içindeki kılcal damarlar aracılığıyla iletirken, sinirler epimisyumdan girerek endomisyumda sonlanır ve kas kontrolünü sağlar.\n\nDİPNOT: P3 | KULLANILDI | Myofibers are bundled in fascicles and bundles of fascicles.\n\n## Hücresel yapı ve çekirdek dağılımı\nİskelet kası lifi, biyolojik olarak **hücre** kavramının sınırlarını aşan, embriyonik gelişim sürecinde tek çekirdekli öncül hücrelerin birleşmesiyle oluşmuş devasa bir yapıdadır. Bu özelleşmiş hücrenin sınırlarını çevreleyen plazma zarına **sarkolemma** adı verilir ve bu zar, elektriksel uyarıların hücre boyunca iletilmesinden doğrudan sorumludur. Sarkolemmanın kușattığı hücre içi sıvı ise **sarcoplazm** olarak adlandırılır; bu jelimsi ortam kasın kasılmasını sağlayacak protein demetlerini ve metabolik organelleri barındırır. [1]\n\nBu hücrelerin alışılmışın dışındaki devasa boyutları ve sıra dışı yapıları, embriyogenez sırasında **myoblast** adı verilen tek çekirdekli kas öncül hücrelerinin uç uca gelerek kaynaşması (füzyon) süreciyle ortaya çıkar. Bu füzyon olayını, hücrelerin zar birleşmesini sağlayan **myomaker** ve **myomerger** adı verilen kas özgül füzojen proteinler tetikler. Her bir myoblast yapıya kendi çekirdeğini kattığı için, olgun kas lifi **çok çekirdeklilik (multinucleation)** özelliği kazanır ve tek bir hücre içinde yüzlerce hatta binlerce **myonükleus** (kas çekirdeği) barındırır. [2]\n\nTipik hücrelerin aksine, bu çok sayıda bulunan myonükleuslar hücrenin tam merkezinde yer almaz; bunun yerine yassılaşmış biçimde, doğrudan sarkolemmanın hemen iç yüzeyine basmış olarak boydan boya düzenli bir şekilde dizilir. Çekirdeklerin bu periferal ve düzenli yerleşimi, devasa sitoplazma hacminin homojen bir şekilde kontrol edilmesini zorunlu kılar; çünkü her bir myonükleus, kendine ait sitoplazma hacmini desteklemekle sorumlu olduğu **miyonükleer alan** adı verilen anatomik bölgeyi yönetir. Eğer bu çok çekirdekli mimari ve myonükleer alan dengesi bozulsaydı, dev hücrenin uzak bölgelerindeki protein sentezi ve enzim üretimi merkezi olarak denetlenemezdi. [3]\n\nSkeletal kas hücresinin normal işleyişini sürdürebilmesi ve metrelerce uzanan bu dev hacmin gerektirdiği muazzam miktarda protein ile enzimi üretebilmesi için tek bir çekirdek yetersiz kalır; bu yüzden çok çekirdeklilik hayati bir biyolojik çözümdür. İnsan biceps kasındaki 10 santimetrelik tek bir lifte bile yaklaşık 3.000 çekirdek bulunması, bu genetik kontrol birimlerinin hücre boyunca ne denli yoğun ve paylaştırılmış bir ağ kurduğunu kanıtlar. Bu eşsiz hücresel organizasyon, kas lifinin hem yapısal bütünlüğünü korumasını hem de metabolik talepleri anında karşılamasını güvence altına alır. [4]\n\n## Miyofibril ve sarkomer mimarisi\nİskelet kası liflerinin içerisinde, hücre eksenine paralel olarak uzanan ve çapları yaklaşık 1,2 mikrometre olan yüzlerce ila binlerce uzun silindirik protein demeti bulunur; bu yapılara **miyofibril** adı verilir. Miyofibriller, kas lifinin ucundan diğer ucuna kadar kesintisiz bir şekilde uzanır ve uç kısımlarında hücre zarını çevreleyen sarkolemmaya tutunur, böylece miyofibrillerin boyca kısalması doğrudan tüm kas hücresinin kasılmasına neden olur. Mikroskop altında incelendiğinde iskelet kası dokusunun çizgili görünüm vermesinin temel sebebi, miyofibrillerin boyu boyunca düzenli bir şekilde tekrarlayan protein bantlarıdır. [5]\n\nMiyofibrillerin mikroskobik incelemesinde ardışık olarak sıralanan açık ve koyu renkli bölgeler, içerdikleri protein liflerinin optik özelliklerinden kaynaklanır. Polarize mikroskop altında parlak görünen ve ışığı çift kıran **A bandı** koyu renkli kuşağı oluştururken, daha az ışık kıran ve sönük görünen **I bandı** açık renkli kuşağı meydana getirir. Bu iki bant tipi miyofibril boyunca düzenli bir sıra halinde tekrarlanarak iskelet kasına karakteristik çizgili mimarisini kazandırır. [6]\n\nHer bir I bandının ortasından dikey olarak geçen, protein yapısında yoğun ve koyu renkli bir çizgi bulunur; bu yapıya **Z diski** adı verilir. Z diskleri, iskelet kasının temel işlevsel ve kasılma birimleri olan sarkomerlerin yapısal sınırlarını oluşturur. İki ardışık Z diskinin arasında kalan boşluk bir **sarkomer** olarak tanımlanır ve bu birim tam bir A bandı ile her iki yanda yer alan iki yarım I bandını kapsar. [7]\n\nSarkomerler, iskelet kasının hem yapısal hem de işlevsel sınırlarını belirleyen en küçük mekanik birimlerdir. Miyofibriller uç uca eklenmiş çok sayıda sarkomerden meydana gelir; bu nedenle tek bir sarkomerin boyca kısalması, tüm miyofibrilin ve nihayetinde kas hücresinin kısalmasını sağlar. Z diskleri bu fonksiyonel birimlerin sınırlarını fiziksel olarak çizerken, miyofibrillerin kendi aralarındaki hizalanmasını da desmin adı verilen ara filamentler aracılığıyla birbirine bağlanarak garanti altına alır. [8]\n\n## Kalın ve ince filamentlerin moleküler bileşimi\nİskelet kasının kasılma birimini oluşturan sarkomer mimarisi, iki temel miyofilament tipinin organize etkileşimine dayanır; bu yapılar kalın filamentler ve ince filamentlerdir. Kalın filamentler, temel olarak **miyozin** proteininin bir araya gelmesiyle oluşurken, ince filamentlerin ana bileşenini **aktin** proteini oluşturur. Bu iki ana kontraktil proteinin yanı sıra, kasılmanın kontrolünü ve düzenlenmesini sağlayan **tropomiyozin** ve **troponin** gibi düzenleyici proteinler de bu filament yapılarına eşlik eder. Kalın ve ince filamentlerin moleküler bileşimi, kasın dinlenme durumunda birbirleriyle etkileşime girmesini engellerken, uyarı geldiğinde mekanik güç üretiminin temellerini atar. [9]\n\nKalın filamentlerin ana yapı taşını oluşturan miyozin molekülü, kendine özgü bir polariteye ve yapısal bölgelere sahiptir. Miyozin molekülünün kuyruk kısmı, diğer miyozin molekülleriyle uç uca ve yan yana bağlanarak kalın filamentin merkezî bölgesini (M çizgisine yakın olan kısmı) oluşturur. Miyozin başları ise kalın filamentin her iki yanına doğru hizalanır; bu yerleşim, ince filamentlerin kalın filamentlerle örtüştüğü bölgelerde miyozin ile aktin arasında köprü kurulabilmesini sağlar. Miyozin başları, aktine bağlanma bölgeleri barındırmasının yanı sıra, enzimatik aktiviteyle ATP'yi hidroliz ederek enerji açığa çıkaran bir ATPaz bölgesine de ev sahipliği yapar. [10]\n\nİnce filamentlerin omurgasını oluşturan temel bileşen aktin proteinidir ve bu protein küresel aktin birimlerinin polimerleşmesiyle ipliksi bir yapı kazanır. Aktin molekülleri, miyozin başlarının bağlanabileceği özel bağlanma bölgeleri içerir. Kasın dinlenme durumunda, bu bağlanma bölgelerinin miyozin ile temas etmesi tropomiyozin ipliksileri tarafından fiziksel olarak engellenir. Tropomiyozin, aktin sarmalı boyunca uzanarak miyozin bağlanma yüzeylerini örter ve böylece sinirsel uyarı olmaksızın istemsiz kasılmaların meydana gelmesini önler. [11]\n\nTropomiyozin moleküllerinin aktin üzerindeki bu koruyucu konumunu denetleyen ve sabitleyen bir diğer kritik düzenleyici protein **troponin**dir. Troponin, üç farklı globüler alt birimden oluşan karmaşık bir yapıya sahiptir; bu alt birimlerden biri tropomiyozine bağlanırken, ikincisi aktin molekülüne tutunur, üçüncü alt birim ise kalsiyum iyonlarını bağlama kapasitesi taşır. Kasılma tetiklendiğinde sarkoplazmadaki kalsiyum konsantrasyonunun artması ve kalsiyumun troponin üzerindeki bu özel alt birime bağlanması, troponin yapısında konformasyonel bir değişim yaratır. Bu değişim tropomiyozinin aktin üzerindeki konumunu kaydırarak miyozin bağlanma bölgelerini açığa çıkarır ve aktin–miyozin etkileşimine olanak tanır. [12]\n\n## Kayayan filamentler teorisi ve kasılma mekanizması\nKas lifinin kasılması, **sarkomer** adı verilen fonksiyonel birimlerin kısalmasıyla gerçekleşir. Bu süreçte kalın ve ince filamentler kısalmaz; bunun yerine birbirleri üzerinden kayarak sarkomerin boyunu kısaltır ve filamentlerin kendileri aynı uzunlukta kalır. Bu mekanizma, **kayayan filamentler teorisi** olarak adlandırılır ve farklı kasılma ile gevşeme derecelerinde sarkomerdeki bantlarda gözlenen farklılıkları açıklamak için geliştirilmiştir. [13]\n\nKasılmanın temel moleküler mekanizması, miyozinin aktine bağlanmasıyla **çapraz köprü** oluşturması ve bu köprülerin filament hareketini üretmesidir. Aktin üzerindeki miyozin bağlanma bölgeleri açığa çıktığında çapraz köprü kurulur; yani miyozin başı, aktin ile miyozin molekülleri arasındaki mesafeyi köprüler. Bu aşamada inorganik fosfat ($P_i$) serbest bırakılır ve miyozin, depolanan enerjiyi konformasyonel bir değişim (şekil değişikliği) için harcar. [14]\n\nKonformasyonel değişim sırasında miyozin başı M çizgisine doğru hareket eder ve aktini de beraberinde sürükler. Aktin çekilirken, filamentler M çizgisine doğru yaklaşık 10 nanometre hareket eder. Kuvvetin üretildiği bu adım **güç vuruşu** olarak adlandırılır ve aktin M çizgisine doğru çekilirken sarkomer kısalır, kas kasılır. [15]\n\nMiyozin başı \"kurulduğunda\" (cocked) enerji içerir ve yüksek enerjili bir konfigürasyondadır. Bu enerji, miyozin başı güç vuruşu boyunca hareket ederken harcanır; güç vuruşunun sonunda miyozin başı düşük enerjili bir pozisyona geçer. Güç vuruşunun ardından adenozin difosfat ($ADP$) serbest bırakılır; ancak oluşan çapraz köprü yerinde kalmaya devam eder ve aktin ile miyozin birbirine bağlı kalır. Daha sonra miyozine **adenozin trifosfat** ($ATP$) bağlanabilir; bu bağlanma, çapraz köprü döngüsünün yeniden başlamasını ve kasılmanın devam etmesini sağlar. [16]\n\nMiyozin başının aktine bağlanması ve miyozin başındaki enzimatik aktivite ($ATPaz$ aktivitesi), $ATP$'yi $ADP$ ve inorganik fosfata hidrolize ederek enerji açığa çıkarır. Bu hidroliz ve enerji salınımı süreci doğrudan miyozin başlarının hareketini ve çapraz köprü döngüsünün sürekliliğini sağlar. Eğer ortamda yeterli $ATP$ kalmazsa miyozin aktinden ayrılamaz ve kaslar kasılı kalır; canlılarda ölüm katılığı (**rigor mortis**) durumunun ortaya çıkma nedeni budur. [17]\n\n## Kasılma tetiklenmesi ve kalsiyum döngüsü\nKasılma tetiklenmesi, yüzey zarında üretilen elektriksel sinyalin kas içi kalsiyum salınımına dönüştürüldüğü kritik süreçtir; bu mekanizmaya **uyarma-kasılma eşleşmesi** denir. Nöronal sinyalle miyosit zarında oluşan elektriksel dalga, hücre içi depo membranlarına iletilerek büzülme proteinlerini aktifleyen iyonların serbest kalmasını sağlar. Eğer bu eşleşme basamağı kesintiye uğrasa, sinirsel uyarı gelse bile kas lifi mekanik yanıt oluşturamaz. [18]\n\nMotor nörondan salınan haberci molekül, zar üzerindeki özelleşmiş bölgeye tutunarak gerilim farkını tersine çevirir. Kas lifini saran hücre zarı olan **sarolemma** üzerinde yayılan elektriksel uyarı, hücre içi uzantılar boyunca ilerler. Bu yayılım, zarda yer alan voltaj duyarlı yapıların uyarılmasını tetikler ve sinyalin derin dokulara ulaşmasını garanti eder.\n\nAksiyon potansiyelinin derinlere iletilmesinde, hücre zarının içeriye doğru yaptığı minik tüpsü katlantılar olan **T tübülü** yapıları görev alır. T tübülleri boyunca ilerleyen elektriksel dalga, zarda konuşlanmış olan voltaj kapılı L tipi kalsiyum kanalları yani **dihidropiridin reseptörü** ($DHPR$) moleküllerini aktive eder. Bu reseptörler, komşu iç membran üzerindeki salınım kanallarıyla doğrudan fiziksel temas kurar. [19]\n\nDepolarizasyon dalgası T tübüllerine ulaştığında, buradaki $DHPR$ molekülleri konformasyonel bir değişim geçirir ve komşu zar yapısında bulunan **ryanodin reseptörü 1** ($RyR1$) adı verilen kalsiyum salınım kanallarıyla mekanik olarak etkileşir. İki uç kese ile bir T tübülünün oluşturduğu üçlü yapı olan **triad**, bu fiziksel etkileşimin ve sinyal iletiminin merkezidir. $DHPR$ ile $RyR1$ arasındaki bu sıkı mekanik kuplaj, elektriksel sinyalin kimyasal bir aracıya gerek kalmadan doğrudan salınım kanalını açmasını sağlar. [20]\n\nAktive olan $RyR1$ kanallarının kapıları açılır ve hücre içi depo organeli olan **sarkoplazmik retikulum** ($SR$) içerisinde yüksek konsantrasyonda saklanan kalsiyum iyonları ($Ca^{2+}$) sitoplazmaya akın eder. Depo içindeki kalsiyumu bağlayarak tamponlayan **kalsekstrin** proteini, iyonların serbest kalma dinamiklerini düzenler. Kanallardan hızla yayılan iyonlar, hücre genelinde bir kalsiyum dalgalanması oluşturarak büzülme filamentlerinin bulunduğu ortama ulaşır. [21]\n\nSitoplazmaya yayılan kalsiyum iyonları, ince filamentlerin yapısında bulunan düzenleyici protein komplekslerinden biri olan **troponin** molekülünün özgül bir alt birimine bağlanır. Kalsiyumun bağlanmasıyla troponin molekülü üç boyutlu yapısında bir bükülme (konformasyonel değişim) yaşar. Bu yapısal değişim, ince filament üzerindeki diğer bir engelleyici protein olan **tropomiyozin** iplikçiklerinin yer değiştirmesini tetikler. [22]\n\nTropomiyozin iplikçiklerinin kaymasıyla birlikte, aktin zinciri üzerinde miyozin başlarının tutunması için gereken moleküler bağlanma bölgeleri açıkta kalır. Normalde istirahat durumunda bu bölgeleri kapatarak kasılmayı önleyen düzenleyici proteinler, kalsiyum sinyali sayesinde etkisiz hâle gelmiştir. Açığa çıkan bu bölgelere miyozin başları bağlanarak çapraz köprü döngüsünü başlatır ve kas lifi kısalarak kuvvet üretimi gerçekleşir. [23]\n\n## Kas lifi tipleri ve metabolik çeşitlilik\nİskelet kası lifleri, yapısal, metabolik ve işlevsel özelliklerine göre temel olarak farklı sınıflara ayrılır; bu sınıflandırma genellikle **Tip I** yavaş oksidatif kas lifleri ile **Tip II** hızlı kas lifleri arasındaki ayrımla başlar. Geniş anlamda kas lifleri iki ana tipe ayrılır; bunlar yavaş kasılan Tip I ve hızlı kasılan Tip II lifleridir; Tip II ise oksidatif özellik gösteren Tip IIA ve glikolitik özellik gösteren Tip IIX olmak üzere iki alt bölüme ayrılır ve bu durum üç ana lif tipini ortaya çıkarır. Bu lifler, bireysel liflerin özelliklerine kısmen bağımlı olmakla birlikte, genellikle bireysel lif düzeyinden ziyade motor ünite düzeyinde anlam taşır ve ölçülür. İnsanlardaki iskelet kaslarının çoğunda bu üç tip lif, değişen oranlarda bir arada bulunur; örneğin insan quadriceps kasları yaklaşık %52 oranında Tip I lif içerirken, soleus kası yaklaşık %80 oranında Tip I içerir ve gözdeki orbicularis oculi kası ise sadece %15 oranında Tip I lif barındırır.\n\n**Tip I oksidatif yavaş kas lifleri**, kimyasal enerjiyi adenozin trifosfat (**ATP**) molekülüne dönüştürmek için uzun süreli bir aerobik enerji transfer sistemi kullanarak göreceli olarak yavaş kasılır ve aerobik solunum yapar. Geleneksel olarak lifler, ** miyoglobin** içeriğinin bir yansıması olan değişen renklerine göre kategorize edilmiştir; Tip I lifler, yüksek miyoglobin seviyeleri nedeniyle kırmızı görünür. Kırmızı kas lifleri, daha fazla **mitokondri** organeline ve daha yüksek yerel kılcal damar yoğunluğuna sahip olma eğilimindedir; bu da oksidatif metabolizma kullanarak ATP üretmelerini sağlar ve onları uzun süreli çalışmalara daha uygun hâle getirerek yorulmaya karşı yavaş kılar. Yavaş kasılan lifler, Tip II liflerle karşılaştırıldığında düşük miyozin adenozin trifosfataz (**ATPase**) aktivite hızlarına sahip oldukları için kısmen \"yavaş\" olarak nitelendirilir.\n\nBuna karşın **Tip II glikolitik hızlı kas lifleri**, kasılma yeteneklerine göre hızlı kasılan lifler olarak sınıflandırılır ve birincil olarak anaerobik glikoliz mekanizmasına güvenir. Hızlı kasılan bir lif, miyozinin ATP'yi çok hızlı bir şekilde hidrolize ederek parçalayabildiği bir lif olarak tanımlanır ve bunlar ağırlıklı olarak ATPase Tip II ile **miyozin ağır zinciri** (**MHC**) Tip II liflerini kapsar. Hızlı kasılan lifler aynı zamanda eylem potansiyellerinin elektrokimyasal iletimi için daha yüksek bir yetenek ile sarkoplazmik retikulum tarafından hızlı bir kalsiyum salımı ve geri alımı sergiler. Enerji transferi için iyi gelişmiş, anaerobik, kısa süreli, glikolitik bir sisteme güvenen bu lifler, yavaş kaslara kıyasla 2 ila 3 kat daha yüksek oranda kasılabilir ve gerilim geliştirebilir; kısa süreli güç veya hız patlamaları üretmede çok daha başarılıdır ancak diğerlerine kıyasla çok daha çabuk yorulur.\n\nKas liflerinin bu farklı metabolik profilleri, hücresel düzeyde enerji üretimi ve tüketim dengesini belirleyen enzimlerin dağılımını doğrudan etkiler. Az oksidatif özellik gösteren Tip II lifler, nispeten düşük miyoglobin içeriği ve glikolitik enzimlere olan bağımlılıkları nedeniyle beyaz renkte görünür. Tip I yavaş oksidatif kas lifleri, Tip II hızlı kas liflerine kıyasla daha yüksek O-GlcNAc protein seviyelerine ve daha yüksek O-GlcNAç transferaz (**OGT**), O-GlcNAc hidrolaz (**OGA**), glutamin:fruktoz-6-fosfat aminotransferaz 1 (**GFAT1**) ile glutamin:fruktoz-6-fosfat aminotransferaz 2 (**GFAT2**) ekspresyonuna sahiptir. Bu moleküler farklılıklar, her iki lif tipinin aynı egzersiz uyarısına karşı farklı metabolik tepkiler vermesini sağlar; örneğin Tip I lifler uzun süreli ve düşük yoğunluklu aerobik faaliyetlerde enerji devamlılığını oksidatif yolla sağlar.\n\nLif tiplerinin işlevsel farklılıkları, yaşlanma süreçlerinde ve patolojik durumlarda kas dokusunun sergilediği seçici kayıplarla da yakından ilişkilidir. Yaşlanan iskelet kasının en belirgin özelliği, kütle ve kuvvet düşüşlerine yol açan ilerleyici lif atrofisi, özellikle de seçici **Tip II hızlı lif kaybı**dır. Yaşlanma sürecinde hızlı kasılan liflerin kaybına eşlik eden mikroçevresel değişiklikler, uydu hücrelerinin (**SC**) havuzunun tükenmesine ve onarım kapasitesinin azalmasına neden olur. Buna karşılık, iskelet kası lif tipi kompozisyonu sadece genetik temele dayanmaz; aynı zamanda beslenme, egzersiz ve yaşam tarzı gibi çevresel faktörlere bağlı olarak esneklik gösterir. Aerobik egzersiz lif oranlarını yavaş kasılan liflere doğru kaydırırken, patlayıcı kuvvet kaldırarak ağırlık çalışma ve sprint gibi anaerobik egzersizler lifleri hızlı kasılan tipe doğru geçirir.\n\n## Kas lifi dönüşümü ve sinyal yolları\nEgzersiz ve inaktivite süreçlerinde iskelet kası liflerinin fenotipik dönüşümü, çok sayıda bağımsız sinyal yolunun ortak kontrolü altında gerçekleşir. Bu süreçte yer alan moleküler mekanizmalar arasında Ras/mitojen ile aktive olan protein kinaz (**MAPK**) yolu, kalsinörin, kalsiyum/kalmodulin bağımlı protein kinaz ve peroksizom proliferatör aktivatör receptor γ koaktivatör 1 (**PGC-1**) yer alır. Ras/MAPK sinyal yolağı, motor nöronlar ile sinyal sistemlerini birbirine bağlayarak eksitasyon ile transkripsiyon regülasyonunu kenetler ve yenilenen kaslarda sinir bağına bağlı yavaş programın indüksiyonunu destekler. Bu dinamik ağ, kasın maruz kaldığı işlevsel taleplere göre metabolik profilini ve kasılma özelliklerini yeniden şekillendirir. [24]\n\nKalsiyum iyonlarının hücre içi konsantrasyonu, lif tipi dönüşümlerinde merkezi bir anahtar rolü üstlenir. Tip I lifler yüksek bir hücre içi kalsiyum konsantrasyonunu (yaklaşık 100-300 nM) korurken, Tip IIb lifler çok daha düşük bir kalsiyum konsantrasyonuna (50 nM'den az) sahiptir. Kas lifi dönüşümleri kişinin egzersiz sıklığına bağlı olarak belirli bir hiyerarşik sırada ilerler; kişi sürekli egzersiz yaparsa kas lifleri Tip IIb'den Tip IId/x'e, oradan Tip IIa'ya ve nihayetinde Tip I'e doğru dönüşür. Tam tersi durumda, yani hiç egzersiz yapılmadığında bu miyofibril dönüşüm süreci tersine döner ve lifler Tip I'den Tip IIa'ya, Tip IId/x'e ve son olarak Tip IIb'ye geçer. [25]\n\nLif tipi dönüşümünün temel yapı taşlarından biri, bir protein fosfataz olan **kalsinörin** sinyallemesidir. Kalsinörin, kas spesifik genlerin ekspresyonunu teşvik eden bir protein fosfataz olup adenin-timin nükleotidlerinden zengin DNA dizilerini tanıyan bir transkripsiyon faktörü olan miyosit güçlendirici faktör 2 (**MEF2**) tarafından aktive edilir. MEF2'nin aktivitesi, bu faktöre bağlanarak onu inhibe eden ve kas spesifik genleri harekete geçirmesini engelleyen sınıf II **histon deasetilaz** (**HDAC**) sınıfı tarafından denetlenir. HDAC, MEF2'yi inhibe ettiği sürece kas genleri sessiz kalır; bu baskılanmanın ortadan kalkması için bir HDAC kinazın devreye girmesi gerekir. [26]\n\nAktivasyon sürecinde HDAC kinaz, sınıf II HDAC'yi fosforiller ve bu kimyasal modifikasyon moleküle çekirdekten ayrılıp MEF2'yi serbest bırakması yönünde bir sinyal iletir. Serbest kalan MEF2, kalsiyum/kalmodulin ile aktive edilen bir fosfataz olan kalsinörin ile işbirliği yaparak **NFAT** transkripsiyon faktörünün fosforilasyon durumunu doğrudan kontrol eder. Bu durum NFAT'ın çekirdeğe translokasyonuna izin verir ve yavaş tip kas proteinlerinin aktivasyonunu tetikler. Kalsiyum/kalmodulin bağımlı protein kinaz aktivitesi de yavaş motor nöron aktivitesiyle yukarı yönde düzenlenir; muhtemelen kalsinörin kaynaklı yavaş tip yanıtları MEF2 transaktivatör fonksiyonlarını teşvik ederek ve mitokondriyal biyogenezi artırarak amplifiye eder. [27]\n\nNükleer reseptörlerin transkripsiyonel bir koaktivatörü olan **PGC1-α**, oksidatif metabolizmaya katılan bir dizi mitokondriyal genin düzenlenmesinde hayati rol oynamaktadır. PGC1-α, seçici yavaş kasılan kas genlerini sinerjistik olarak aktive etmek için MEF2 ile doğrudan etkileşime girer ve aynı zamanda kalsinörin sinyallemesi için bir hedef görevi üstlenir. Benzer şekilde, aktive edilmiş bir form barındıran peroksizom proliferatör aktör reseptör δ (**PPARδ**) aracılı bir transkripsiyonel yolak da iskelet kası lifi fenotipinin düzenlenmesinde aktif rol oynar. Bu mekanizmaların ve PPARδ'nın işlevsel genomik aracılığıyla oluşturduğu sinyal ağı, iskelet kası lif tipi dönüşümünün yanı sıra insülin direncine ve obeziteye karşı koruma sağlayan metabolik profilleri de kontrol eder. [28]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The plasma membrane of a skeletal muscle fiber is called the sarcolemma."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Skeletal muscle fibers are multinucleated with the nuclei often referred to as myonuclei."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Unlike in a non-muscle cell where the nucleus is centrally positioned, the myonucleus is elongated and located close to the sarcolemma (membrane)."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Many nuclei are needed by the skeletal muscle cell for the large amounts of proteins and enzymes needed to be produced for the cell's normal functioning."
+   },
+   {
+    "n": 5,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Within each muscle fiber are myofibrils—long cylindrical structures that lie parallel to the muscle fiber."
+   },
+   {
+    "n": 6,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Dark A bands and light I bands repeat along myofibrils, and the alignment of myofibrils in the cell causes the entire cell to appear striated or banded."
+   },
+   {
+    "n": 7,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Each I band has a dense line running vertically through the middle called a Z disc or Z line."
+   },
+   {
+    "n": 8,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The Z discs mark the border of units called sarcomeres, which are the functional units of skeletal muscle."
+   },
+   {
+    "n": 9,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Thick and thin filaments are themselves composed of proteins."
+   },
+   {
+    "n": 10,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The tail of a myosin molecule connects with other myosin molecules to form the central region of a thick filament near the M line, whereas the heads align on either side of the thick filament where the thin filaments ove…"
+   },
+   {
+    "n": 11,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The primary component of thin filaments is the actin protein."
+   },
+   {
+    "n": 12,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Troponin consists of three globular subunits."
+   },
+   {
+    "n": 13,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "For a muscle cell to contract, the sarcomere must shorten. However, thick and thin filaments—the components of sarcomeres—do not shorten. Instead, they slide by one another, causing the sarcomere to shorten while the fil…"
+   },
+   {
+    "n": 14,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "If the actin binding sites are uncovered, a cross-bridge will form; that is, the myosin head spans the distance between the actin and myosin molecules. Pi is then released, allowing myosin to expend the stored energy as …"
+   },
+   {
+    "n": 15,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The myosin head moves toward the M line, pulling the actin along with it. As the actin is pulled, the filaments move approximately 10 nm toward the M line. This movement is called the power stroke, as it is the step at w…"
+   },
+   {
+    "n": 16,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "When the myosin head is “cocked,” it contains energy and is in a high-energy configuration. This energy is expended as the myosin head moves through the power stroke; at the end of the power stroke, the myosin head is in…"
+   },
+   {
+    "n": 17,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Myosin has another binding site for ATP at which enzymatic activity hydrolyzes ATP to ADP, releasing an inorganic phosphate molecule and energy."
+   },
+   {
+    "n": 18,
+    "ad": "The nuts and bolts of excitation-contraction coupling in skeletal muscle.",
+    "u": "https://europepmc.org/article/PMC/PMC13751737",
+    "tur": "Yorumlandı",
+    "alinti": "Excitation–Contraction coupling (EC coupling) is an essential step in the control of muscle contraction by action potential signals which are normally initiated in the central nervous system (CNS)."
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Excitation contraction coupling is the process by which a muscular action potential in the muscle fiber causes the myofibrils to contract."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Yorumlandı",
+    "alinti": "This process relies on a direct coupling between the sarcoplasmic reticulum calcium release channel RYR1 (ryanodine receptor 1), and voltage-gated L-type calcium channels (identified as dihydropyridine receptors, DHPRs)."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "As the ryanodine receptors open, Ca2+ is released from the sarcoplasmic reticulum into the local junctional space and diffuses into the bulk cytoplasm to cause a calcium spark."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Once a cell is sufficiently stimulated, the cell's sarcoplasmic reticulum releases ionic calcium (Ca2+), which then interacts with the regulatory protein troponin."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Calcium-bound troponin undergoes a conformational change that leads to the movement of tropomyosin, subsequently exposing the myosin-binding sites on actin."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Skeletal muscle fiber-type phenotype in adult animals is regulated by several independent signaling pathways."
+   },
+   {
+    "n": 25,
+    "ad": "Vikikitap (İngilizce): Skeletal muscle",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Signaling_Pathways/Skeletal_Muscle_Remodeling",
+    "tur": "Kullanıldı",
+    "alinti": "If a person exercises often: Type IIb --> type IId/x --> type IIa --> type I"
+   },
+   {
+    "n": 26,
+    "ad": "Vikikitap (İngilizce): Skeletal muscle",
+    "u": "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Signaling_Pathways/Skeletal_Muscle_Remodeling",
+    "tur": "Kullanıldı",
+    "alinti": "One of the main component responsible for the transformation of myofibers is the signaling of calcineurin."
+   },
+   {
+    "n": 27,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "Calcineurin, a Ca2+/calmodulin-activated phosphatase implicated in nerve activity-dependent fiber-type specification in skeletal muscle, directly controls the phosphorylation state of the transcription factor NFAT, allow…"
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Skeletal muscle",
+    "u": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "tur": "Kullanıldı",
+    "alinti": "PGC1-α (PPARGC1A), a transcriptional coactivator of nuclear receptors important to the regulation of a number of mitochondrial genes involved in oxidative metabolism, directly interacts with MEF2 to synergistically activ…"
+   }
+  ],
+  "kaynak": [
+   "https://openstax.org/details/books/biology-2e",
+   "https://en.wikipedia.org/wiki/Skeletal_muscle",
+   "https://europepmc.org/article/PMC/PMC13751737",
+   "https://en.wikibooks.org/wiki/Structural_Biochemistry/Cell_Signaling_Pathways/Skeletal_Muscle_Remodeling"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
