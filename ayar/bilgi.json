@@ -24804,5 +24804,275 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n39": {
+  "baslik": "Nöronlar",
+  "baglanti": [
+   "Hücreler ve virüslerNöron",
+   "n38",
+   "n40",
+   "n41",
+   "n42",
+   "orhBeyin",
+   "orhOmurilik",
+   "orhSinirler",
+   "orhBeyincik",
+   "orhBeyin sapı",
+   "siSinir sistemi",
+   "siSinir sistemiBeyin",
+   "siSinir sistemiOmurilik",
+   "siSinir sistemiSinirler",
+   "siSinir sistemiBeyincik",
+   "siSinir sistemiBeyin sapı",
+   "MekanizmaSodyum-potasyum pompası",
+   "MekanizmaSinir iletimi",
+   "MekanizmaDinlenme potansiyeli",
+   "MekanizmaAksiyon potansiyeli",
+   "MekanizmaSinaptik iletim"
+  ],
+  "metin": "## Nöronun Anatomik Organizasyonu ve Hücre Gövdesi\nNöron, çevreden gelen uyarıları alıp işleyen ve bu bilgiyi diğer hücrelere ileten sinir sisteminin temel birimini oluşturur. Bu hücresel sistemin merkezinde, bilginin toplanması, genetik şifrenin saklanması ve yaşamsal proteinlerin üretilmesi gibi kritik görevleri üstlenen **soma** (hücre gövdesi) yer alır. Somanın anatomik organizasyonu, hücrenin yoğun metabolik faaliyetlerini sürdürebilmesi için özelleşmiş iç yapılardan ve koruyucu bir sınırdan meydana gelir.\n\n\nSoma, nöronun kompakt gövde kısmıdır ve çapı genellikle 10 ila 25 mikrometre arasında değişir. Bu yapı, diğer tüm hücrelerde bulunan temel bileşenleri barındırmasının yanı sıra, nöronal iletişimi sağlayan özelleşmiş uzantıların çıkış merkezidir. Somayı dış çevreden ayıran yapı, çift katmanlı lipit moleküllerinden oluşan ve içinde özel fonksiyonlara sahip çeşitli protein molekülleri barındıran plazma membranından ibarettir. Bu lipid çift katmanı güçlü bir elektriksel yalıtkan görevi görürken, gömülü proteinler iyon geçişini ve sinyal alımını yönetir. Somanın içinde ise özelleşmiş küçük yapıları barındıran jölemsi bir madde olan sitoplazma bulunur. [1]\n\nSomanın en merkezi ve en büyük yapısı, çapı 3 ila 18 mikrometre arasında değişebilen **nüfus** (çekirdek) kısmıdır. Adını Latincede \"kabuklu yemiş\" anlamına gelen nucleustan alan çekirdek, içinde kromozomları barındırır. Kromozomlar uzun DNA dizilerinden oluşur ve protein yapmak için gerekli reçeteleri içermek gibi çok önemli bir işleve sahiptir. Her bir protein için reçeteye sahip olan kromozom kısımlarına gen denilmektedir. Çekirdek, genetik materyali koruyarak hücrenin protein sentezi talimatlarını merkezi bir noktadan yönetmesini tetikler. [2]\n\nHücre gövdesinde, sinir hücrelerinin çok yüksek metabolik aktifliğe sahip olması nedeniyle yoğun bir organel organizasyonu görülür. Nöronlar diğer hücrelerde bulunan çekirdek, mitokondri ve Golgi cisimciği gibi yapılara ek olarak özelleşmiş organellere sahiptir. Sitoplazmada bulunan mitokondri, glikoz gibi besinleri parçalayarak adenozin trifosfat (ATP) denilen kimyasalı üretir ve böylelikle hücrenin işlevlerini gerçekleştirmesi için gereken enerji sağlanmış olur. Ayrıca nöron hücresel gövdesinde, bazofilik boyalarla boyandığında mikroskobik yığınlar olarak görülen ve \"Nissl cisimcikleri\" (veya Nissl maddesi) adı verilen yapılar yer alır. Bu yapılar kaba endoplazmik retikulum ve ilişkili ribozomal RNA'dan oluşur; Franz Nissl'in adını taşıyan bu organeller protein sentezinde doğrudan görev yapar.\n\nNöronun yapısal bütünlüğü ve metabolizması, protein sentezi süreçlerinin kesintisiz işlemesine bağlıdır. Çekirdekteki genetik şifrenin transkripsiyonu ile başlayan süreç, somadaki kaba endoplazmik retikulum ve ribozomlar üzerinde (Nissl cisimciklerinde) yeni proteinlerin translasyonu ile devam eder. Bu proteinler, hücrenin yapısını oluşturmanın yanı sıra özel enzimler olarak da görev yapar; enzimler belli molekülleri birleştirir ya da ayırır. Ayrıca bu evrede sentezlenen yapısal proteinler, nöron gövdesini destekleyen karmaşık bir ağ oluşturan **nörofilamentler** ile nörotübülleri (nöronal mikrotübüller) meydana getirir. [3]\n\nSoma içerisinde üretilen bu moleküler yapılar ve proteinler, aksoplazmik taşıma adı verilen aktif bir süreçle mikrotübül adı verilen uzun protein dizileri vasıtasıyla somadan aksonun uçlarına doğru sevk edilir. Somadaki bu organize üretim ve paketleme mekanizması aksarsa, hücre içi madde nakli durur ve nöronun uç bölgelerindeki sinaptik iletim için gerekli hammaddeler tükenir. Bu durum, sinir hücresinin bilgi transfer etme ve diğer hücrelerle iletişim kurma temel işlevinin tamamen aksamasına yol açar. [4]\n\n## Sitoplazmik Yapılar ve Aksoplazmik Taşıma\nHücre, içinde özelleşmiş küçük yapıları barındıran jölemsi bir maddeyle dolu olup bu maddeye sitoplazma adı verilir. Sitoplazmanın içindeki özelleşmiş küçük yapılardan olan mitokondri, glikoz gibi besinleri parçalar ve böylelikle hücrenin işlevlerini gerçekleştirmesi için gereken enerji sağlanmış olur. Bu doğrultuda mitokondri, adenozin trifosfat (ATP) denilen kimyasalı üretir. [5]\n\nHücre içi madde naklinde proteinler de devreye girerek **mikrotübül** adı verilen uzun protein dizileri vasıtasıyla maddelerin aksonun bir ucundan diğerine sevk edilmesini gerektiren aktif bir süreç olan aksoplazmik taşımayı sağlarlar. Somadaki bu organize üretim ve paketleme mekanizması aksarsa, hücre içi madde nakli durur ve nöronun uç bölgelerindeki sinaptik iletim için gerekli hammaddeler tükenir. Bu durum, sinir hücresinin bilgi transfer etme ve diğer hücrelerle iletişim kurma temel işlevinin tamamen aksamasına yol açar.\n\n## Uzantılar: Dendritler ve Akson\nDendritler ve akson, nöronun bilgiyi almasını ve iletmesini sağlayan temel uzantılardır. Hücre gövdesinden dışarı doğru uzanan bu filamentler, nöronun diğer hücrelerle ağ kurmasını mümkün kılar. Bu uzantılardan dendritler genellikle ağaç gibi dallanarak sinyalleri toplarken, akson ise sinyalleri merkezden uzaklaştırır.\n\nDendritik yapılar, hücre gövdesinden yayılarak diğer nöronların aksonlarından gelen mesajları alan özelleşmiş dallardır. Bu yapılar üzerinde, yüzey alanını artırarak olası sinaptik bağlantı sayısını artıran **dendritik omur** adı verilen küçük çıkıntılar bulunur. Dendritik omurlar, gelişme süreçlerinde filopodia olarak adlandırılan lifli yapılar şeklinde başlar ve öğrenme sürecinde şekil değiştirerek boyunsuz tomurcuk, uzun boyunlu ve küçük başlı ince omur veya kısa boyunlu büyük başlı mantar omur formlarını alabilir.\n\nAkson tepeciği, aksonun hücre gövdesinden çıktığı şişkin bölgedir ve hücre gövdesi ile akson arasında bir köprü görevi görür. Bu özel bölge, birden fazla sinirsel girdiden gelen sinyalleri bütünleştirerek hücrenin uyarı eşiğine ulaşıp ulaşmadığını hesaplar. Akson tepeciği, yapısındaki yoğun voltaj bağımlı sodyum kanalları sayesinde nöronun en kolay uyarılabilen ve aksiyon potansiyelinin başlatıldığı bölgedir.\n\nAksonal morfoloji, aksonun ince, kablo benzeri yapısını ve dallanma biçimlerini kapsar. Hücre gövdesinden çıkan akson, bilgi iletimini uzağa taşımak için metrelerce uzunluğa erişebilir ve ilerlerken çapını genellikle sabit tutarak yan kollara ayrılabilir. Aksonun en uç noktalarında, hedef hücrelerle iletişimi kuran sinapsları içeren akson terminalleri yer alır.\n\n## İşlevsel Nöron Çeşitleri\nNöronlar, üstlendikleri fizyolojik görevlere ve bilgi akış yönlerine göre temel olarak üç işlevsel gruba ayrılırlar. Bu sınıflandırma, sinir sisteminin dış dünyadan bilgi almasını, bu bilgiyi işlemesini ve hedef organlarda uygun bir yanıt oluşturmasını sağlayan yönlü bilgi trafiğini açıklar. İşlevsel tipler arasındaki bu iş bölümü, karmaşık sinir devrelerinin düzenli çalışması için zorunludur.\n\nDuyusal nöronlar, dokunma, ses veya ışık gibi çevresel uyaranlara yanıt vererek bunları algılayan hücrelerdir ve bilgi akış yönüne göre **afferent nöron** olarak adlandırılırlar. Bu hücreler, dokulardan ve organlardan gelen bilgileri merkezi sinir sistemine iletirler. Duyusal reseptörlerle sarılmış olan bu nöronlar, iç ve dış çevredeki değişen özellikleri saptamakla görevlidir. [6]\n\n\nMotor nöronlar, merkezi sinir sisteminden aldıkları sinyalleri kaslar ve bezler gibi hedef yürütücü hücrelere ileterek kas kasılmalarından salgı bezlerinin çalışmasına kadar her şeyi kontrol ederler ve **efferent nöron** adıyla da bilinirler. Bilgiyi beyin ve omurilikten uzaklaştıran bu hücreler, tüm davranış biçimlerini yöneten motor aktivitelerin çıkış noktasını oluştururlar. [7]\n\n\nİnternöronlar ise nöronları, beyin veya omuriliğin aynı bölgesi içindeki diğer nöronlara bağlayan hücresel köprülerdir. Bu hücreler yalnızca basit refleksleri yönetmekle kalmaz, aynı zamanda beynin son derece karmaşık işlevlerinden de sorumludur. [8]\n\n## Hücre Zarı ve İyon Dağılımı\nHer hayvan hücresinde olduğu gibi nöronun da hücre gövdesi, lipid moleküllerinden oluşan bir **lipit çift katmanı** ile çevrilidir. Bu yapı, hücre içi ve dışı arasında bir bariyer görevi görürken, aynı zamanda güçlü bir elektriksel yalıtkan özelliği taşır. [9]\n\nLipit çift katmanı, elektrik yükü taşıyan moleküllerin veya iyonların doğrudan geçişine izin vermez; yani bu zar temel olarak yüklü moleküllere karşı geçirgersizdir. İyonların hücreye girmesi veya hücreden çıkması, yalnızca zarı baştan sona kat eden özelleşmiş protein yapılar aracılığıyla gerçekleşir. [10]\n\nZar boyunca yer alan bu elektriksel aktif protein yapıları arasında **iyon kanalları** bulunur; bu kanallar, elektrik yüklü iyonların zar boyunca akışına izin verir. Çoğu iyon kanalı kapılıdır ve yalnızca belirli türdeki iyonların geçişine seçici olarak izin verir. [11]\n\nZar yapısında bulunan bir diğer protein grubu ise **iyon pompaları**dır; bu yapılar iyonları zarın bir tarafındandan diğerine kimyasal olarak taşır. İyon kanalları ve iyon pompalarının karşılıklı etkileşimleri, hücre zarının her iki yanında farklı iyon derişimlerinin oluşmasını sağlar. [12]\n\nNöronlarda sodyum ($Na^+$), potasium ($K^+$), klorür ($Cl^-$) ve kalsiyum ($Ca^{2+}$) olmak üzere temel iyonlar görev alır. Hücre zarının seçirgenlik özellikleri ve taşıyıcı mekanizmaları sayesinde, potasyum iyonları hücre içinde yüksek derişimlerde tutulurken, sodyum iyonları hücre dışında yüksek derişimlerde tutulur. [13]\n\n## İstlak Zar Potansiyeli ve Oluşum Mekanizması\nİstirahat halindeki bir nöron, dış ortama kıyasla yaklaşık 70 milivolt daha negatif iç yüke sahiptir; bu voltaj **istirahat zar potansiyeli** olarak adlandırılır. Bu elektriksel durum, hücre içi ve dışındaki iyon derişimlerinin farklılığından kaynaklanır ve tüm nöronlarda temel bir elektrik gücü sağlar. Eğer hücre zarı tüm iyonlar için eşit derecede geçirgen olsaydı, her iyon türü zar boyunca akar ve sistem bir dengeye ulaşırdı. Ancak iyonlar zardan serbestçe geçemediği için, hücre içinde ve dışında farklı iyon derişimleri oluşur ve korunur. [14]\n\nHücre zarını çevreleyen lipid tabaka, yüklü moleküller veya iyonlar için geçirimsiz bir elektriksel yalıtkandır; bu yüzden iyonlar ancak zarı baştan sona kat eden özelleşmiş **iyon kanalları** aracılığıyla geçebilir. Hücre zarı, potasyum ve sodyum iyonlarının derişim gradyanları boyunca yayılmasına izin veren **sızıntı kanalları** barındırır. Nöronlar, sodyum sızıntı kanallarına kıyasla sayıca çok daha fazla potasyum sızıntı kanallarına sahiptir. Bu yapısal eşitsizlik nedeniyle, potasyum hücre dışına sodyumun içeri sızma hızından çok daha yüksek bir hızla yayılır. [15]\n\nZardan dışarıya giren katyon miktarı içeri giren katyon miktarından fazla olduğundan, bu net akış hücrenin iç kısmının dışına göre negatif yüklü olmasına neden olur. İstirahat zar potansiyelinin oluşumuna ve sürdürülmesine en büyük katkıyı, hücre içi ve dışındaki pozitif yüklü potasyum iyonlarının sayısal farkı sağlar. Ayrıca potasyum iyonları hücre içinde yüksek derişimlerde tutulurken, sodyum iyonları hücre dışında yüksek derişimlerde tutulur. Klorür iyonları ise negatif yüklü proteinler tarafından itildikleri için hücre dışında birikme eğilimi gösterir. [16]\n\n## Eşik Değer ve Aksiyon Potansiyelinin Başlaması\nBir duyusal hücreden ya da başka bir nörondan gelen bir uyarı, hedef nöronu **eşik potansiyeli** (-55 mV) değerine kadar **depolarizasyon** sürecine sokar. Bu uyarı süreci, hücre zarındaki voltaj değişimlerine duyarlı olan özelleşmiş **voltaj kapılı sodyum kanalları** yapılarının açılmasını tetikler. Kanalların açılmasıyla birlikte, dış ortamdaki pozitif yüklü iyonlar hücre içine doğru akış gösterir. [17]\n\n\nAksiyon potansiyelinin doğabilmesi için hücre zarının mutlak surette -55 milivolt olan bu kritik değere ulaşması şarttır. Bu aşamada akson tepeciği bölgesinde yoğun olarak bulunan **voltaj kapılı sodyum kanalları** aktif hale gelerek açılır ve pozitif iyonların hücreye girmesine izin verir. Sodyum iyonlarının içeriye girmesiyle birlikte nöron, zar potansiyelinde yaklaşık +40 mV değerine ulaşana kadar tamamen depolarize olur. [18]\n\n\nGerçekleşen bu elektriksel süreç \"hepsi ya da hiç\" kuralına göre işler; çünkü eşik potansiyeline ulaşıldığı anda nöron her defasında kesin olarak tam bir depolarizasyon yaşar. Eşik değerin aşılmasıyla birlikte tetiklenen bu mekanizma, bilginin akson boyunca kesintisiz bir şekilde iletilmesini sağlayan temel elektriksel sinyalin başlangıcını oluşturur. [19]\n\n## Repolarizasyon ve Refrakter Dönem\nAksiyon potansiyeli zirve noktasına ulaştıktan sonra, hücrenin zar voltajını yeniden dinlenim potansiyeline getirmek için sistemi sıfırlaması zorunludur. Bu amaçla, daha önce açılmış olan **voltaj kapılı sodyum kanalları** kapatılır ve bu kanallar açılamaz duruma getirilir. Sodyum kanallarının inaktif hale gelmesi, nöronun **refrakter dönem** evresine girmesini tetikler; bu süreçte hücre yeni bir aksiyon potansiyeli üretemez çünkü sodyum kanalları açılmayacaktır. [20]\n\nSodyum kanallarının kapanmasıyla eş zamanlı olarak **voltaj kapılı potasyum kanalları** açılır ve potasyum iyonlarının hücre dışına çıkmasına izin verir. Hücre dışına doğru hareket eden pozitif yüklü potasyum iyonları nedeniyle zar potansiyeli yeniden negatif değerlere döner ve **repolarizasyon** gerçekleşir. Potasyum iyonlarının dışarıya doğru difüzyonu, dinlenim potansiyelinin sağlandığı anın bir süre daha ötesine geçerek devam eder. [21]\n\nPotasyum kanallarının yavaş kapanma özelliği nedeniyle zar potansiyeli normal dinlenim potansiyelinden daha negatif bir seviyeye düşer ve zar **hiperpolarizasyon** durumuna geçer. Bu aşamada sodyum kanalları dinlenim durumuna geri döner ve zar potansiyeli yeniden eşik değerini aşarsa tekrar açılmaya hazır hale gelir. Son aşamada ise tüm potasyum kanalları kapanır ve hücre nihayet normal dinlenim zar potansiyeline geri döner. [22]\n\n## Miyelin Kılıf ve Atlamalı İletim\nİnce aksonlar ve nöronlar, aksiyon potansiyeli üretmek ve iletmek için daha az metabolik harcama gerektirirken, daha kalın aksonlar impulsları daha hızlı iletir [P1]. Metabolik harcamayı en aza indirirken hızlı iletimi sürdürmek amacıyla, birçok nöronun aksonlarının etrafında yalıtkan **miyelin** kılıfları bulunur [P1]. Miyelin, akson boyunca elektrik sinyalinin seyahat ederken sönümlenmesini en aza indirmek için bir yalıtkan olarak işlev gören ve iletim hızını büyük ölçüde artıran lipid açısından zengin bir zar yapısıdır [P2, P4]. Bu yalıtım, örneğin omuriliğin tabanından ayak parmaklarına kadar bir metre uzunluğunda olabilen insan motor nöronu aksonu için oldukça önemlidir [P2]. [23]\n\n\nMiyelin kılıfı aslında nöronun bir parçası olmayıp, **glia hücreleri** adı verilen nöron dışı destek hücreleri tarafından üretilir [P1, P2, P23]. Merkezi sinir sisteminde miyelin kılıflarını **oligodendrositler** adı verilen glia hücreleri oluştururken, periferik sinir sisteminde bu görevi **Schwann hücreleri** üstlenir [P1, P11]. Merkezi sinir sisteminde bir akson birkaç oligodendrosit tarafından miyelinlenebilir ve bir oligodendrosit birden fazla nörona miyelin sağlayabilir [P11]. Bu durum, tek bir Schwann hücresinin tümüyle aksonu çevreleyerek yalnızca tek bir aksona miyelin sağladığı periferik sinir sisteminden farklıdır [P11].\n\n\nAkson boyunca miyelin kılıfında periyodik boşluklar bulunur ve periferal sinirlerde miyelin kılıfı normalde yaklaşık 1 milimetre uzunluğunda bölümler halinde ilerler [P1, P2]. **Ranvier boğumları** olarak adlandırılan bu kılıfsız boşluklar, akson boyunca ilerleyen sinyalin yeniden şarj edildiği, yaklaşık bir mikrometre uzunluğundaki yalıtılmamış alanlardır [P2, P3]. Bu boğumlar, akson boyunca yüksek yoğunlukta **voltaj kapılı iyon kanalları** (özellikle voltaj kapılı sodyum ve potasyum kanalları) içermeleri nedeniyle kritik bir işleve sahiptir [P1, P3]. [24]\n\n\nMiyelin kılıf, akson içindeki akımın dışarı sızmasını önleyen bir yalıtkan gibi davranarak aksiyon potansiyeli iletim hızı üzerinde belirleyici bir rol oynar [P3]. Ranvier boğumlarındaki bu kanallardan, özellikle sodyum kanallarından iyon akışı gerçekleşmesi, aksiyon potansiyelinin akson boyunca tekrar tekrar yenilenmesini sağlar [P3]. Aksiyon potansiyelinin bir boğumdan diğerine sıçrayarak ilerlemesine **atlamalı iletim** adı verilir [P3]. Eğer Ranvier boğumları akson boyunca bulunmasaydı, sodyum ve potasyum kanallarının aksonun sadece belirli noktalarında değil her noktasında aksiyon potansiyellerini sürekli olarak yenilemek zorunda kalması nedeniyle aksiyon potansiyeli çok yavaş yayılırdı [P3]. [25]\n\n\nRanvier boğumları aynı zamanda iyon kanalları ve sodyum-potasyum pompalarının tüm akson boyunca değil, yalnızca boğumlarda bulunmasını gerektirdiği için nöron adına enerji tasarrufu sağlar [P13]. Merkezi sinir sisteminde aksonların miyelini kaybetmesi durumunda ortaya çıkan nörolojik bir bozukluk olan **multipl skleroz** (MS) gibi miyelinyal kaybı hastalıklarında, daha önceden yalıtılmış akson alanlarından akım sızdığı için aksiyon potansiyeli iletimi yavaşlar [P1, P3]. Aksonlar miyelinlerini yitirdiğinde sinyal iletimi zamanla bozulup yavaşlayabilir ve sinir sonunda zayıflayabilir [P8, P25]. [26]\n\n## Sinaptik İletişim ve Nörotransmitter Salınımı\nBilginin bir nörondan diğerine aktarımı, aksonun en uç kısımlarında bulunan küçük yumru şeklindeki **terminal butonlar** bölgesinde gerçekleşir. Akson boyunca ilerleyen aksiyon potansiyeli bu uçlara ulaştığında, hücre zarlarında bulunan **kalsiyum kanalları** (voltaj kapılı kalsiyum kanalları) açılır. Bu kanalların açılmasıyla birlikte hücre dışındaki kalsiyum iyonları terminal butonun sitoplazmasına doğru içeri akış yapar. Kalsiyum iyonlarının hücre içine girmesi, iç kısımdaki bir sinyal zincirini tetikler ve nörotransmitter molekülleri barındıran küçük membran kesecikleri olan **sinaptik vesiküller** (sinaptik kesecikler) presipitnik zara doğru hareket eder. [27]\n\nKalsiyum iyonlarının tetiklediği bu süreçte, sinaptik vesiküller hücre zarı ile kaynaşır ve içeriklerini **ekzositoz** mekanizmasıyla dışarı salıverir. Salınan bu kimyasal maddeler, verici hücrenin terminal butonu ile alıcı hücrenin membranı arasında kalan dar boşluk olan **sinaptik aralık** (sinaptik yarık) içine dökülür. Nörotransmitterler bu aralık boyunca difüzyonla yayılır ve karşı taraftaki postsinaptik nöronda bulunan özgül alıcılara bağlanarak yeni bir elektriksel ya da kimyasal süreci başlatır. [28]\n\nAyrıca, akson terminalindeki yüksek sitozolik kalsiyum seviyesi mitokondriyal kalsiyum alımını uyarır ve bu durum sürekli nörotransmitter salınımını destekleyecek ATP üretimini sağlamak üzere mitokondriyal enerji metabolizmasını aktive eder. Nörotransmitter moleküllerinin salınımı, kimyasal sinapslarda yaklaşık bir milisaniyelik bir gecikmeye yol açar çünkü sinyalin iletilmesi vesikül salınımına ve difüzyona bağlıdır. Bu sistem, kimyasal sinapsların tek yönlü çalışmasını garanti eder; çünkü sinyal yalnızca presipitnik uçtan salınan maddeler aracılığıyla karşı tarafa aktarılabilir. [29]\n\n## Postsinaptik Tepkiler ve Entegrasyon\nNörotransmitter molekülleri sinaptik aralığı geçip karşı taraftaki alıcı hücrenin zarında bulunan özgül reseptörlere bağlandığında, postsinaptik nöronda yeni bir elektriksel süreç başlar. Bu bağlama olayı, postsinaptik zarda bulunan **ligand-gated channels** (ligand kapılı iyon kanalları) adı verilen özel protein kanallarının açılmasını doğrudan tetikler. Kanalların açılmasıyla birlikte iyonlar, konsantrasyon ve elektriksel gradyanları doğrultusunda zarın karşılıklı tarafları arasında akış gösterir. Nörotransmitterlerin bu iyon kanalları üzerindeki nihai etkisi, kullanılan kanalın özgül sınıfına ve hücre içi ile dışındaki iyonların derişimine bağlı olarak **excitatory** (uyarıcı) ya da **inhibitory** (engelleyici) karakterde olabilir. [30]\n\nUyarıcı sinapslarda, salınan nörotransmitter özgül reseptörüne bağlandığında postsinaptik zarda sodyum iyonu kanallarının açılmasına yol açar. Örnek olarak, motor nöron ile kas arasındaki nöromüsküler kavşakta asetilkolin salındığında postsınaptik sodyum kanalları açılır ve pozitif yüklü **Na+** (sodyum iyonu) hücre içine girer. Hücre içine giren bu pozitif yükler, postsinaptik zarın potansiyelini sıfıra yaklaştırarak zarı **depolarization** (depolarizasyon - kutupsuzlaşma) sürecine sokar. Membranda meydana gelen bu geçici depolarizasyon potansiyeli **EPSP** (uyarıcı postsinaptik potansiyel) olarak adlandırılır ve bu değişim, alıcı nöronun bir aksiyon potansiyeli ateşleme olasılığını belirgin biçimde artırır. [31]\n\nBuna karşın, engelleyici sinapslarda salınan nörotransmitterler postsinaptik zarda farklı bir iyon akışını ve buna bağlı olarak **IPSP** (engelleyici postsinaptik potansiyel) adı verilen durumları tetikler. Örneğin, gama-aminobütirik asit yani **GABA** nörotransmitteri salındığında, bu molekül klor kanalına bağlanarak onun açılmasını sağlar ve negatif yüklü **Cl-** (klor iyonu) hücre içine girer. Klor iyonlarının hücre içine girişi zar potansiyelini daha negatif bir değere taşıyarak zarı **hyperpolarization** (hiperpolarizasyon - aşırı kutuplanma) durumuna sokar. Bu aşırı kutuplanma, hedef nöronun istirahat potansiyelinden daha uzaklaşmasına neden olarak hücrenin aksiyon potansiyeli ateşleme ihtimalini azaltır. [32]\n\nTek bir uyarıcı postsinaptik potansiyel bazen hücrede aksiyon potansiyeli oluşturmaya yetecek kadar güçlü olabilir, ancak genellikle hedef hücrenin eşik değerine ulaşması için çok sayıda presinaptik girdinin aynı zaman diliminde EPSP üretmesi gerekir. Hücre gövdesi ile aksonun birleştiği yerde bulunan **axon hillock** (akson tepeciği) bölgesi, gelen bu çok sayıdaki sinyali toplayarak net değişimi hesaplar ve bu bütünleşme işlemine **summation** (toplanma) adı verilir. Bir nöron aynı anda hem uyarıcı hem de engelleyici pek çok sinyal alabileceği için, EPSP'ler ve IPSP'ler birbirinin etkisini ortadan kaldırabilir. Sonuçta, postsinaptik zar voltajındaki net değişim, hücrenin aksiyon potansiyeli üretmek için gerekli olan **threshold of excitation** (uyarı eşiği) değerine ulaşıp ulaşmadığını belirler; bu mekanizma aynı zamanda sistemdeki rastgele gürültülerin iletilmesini önleyen bir filtre görevi görür. [33]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikipedi (Türkçe): Sinir hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi",
+    "tur": "Kullanıldı",
+    "alinti": "Çift katmanlı lipit moleküllerinden meydana gelen ve içinde özel fonksiyonlara sahip çeşitli protein molekülleri bulunan membran nöronun sınırını oluşturur."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Sinir hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi",
+    "tur": "Kullanıldı",
+    "alinti": "Hücrenin iç kısmında çekirdek (nucleus) bulunur."
+   },
+   {
+    "n": 3,
+    "ad": "Vikipedi (Türkçe): Sinir hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi",
+    "tur": "Kullanıldı",
+    "alinti": "Proteinler, hücrenin yapısını oluşturmanın dışında enzim olarak da görev yaparlar."
+   },
+   {
+    "n": 4,
+    "ad": "Vikipedi (Türkçe): Sinir hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi",
+    "tur": "Kullanıldı",
+    "alinti": "Proteinler, hücre içi madde naklinde de devreye girerek mikrotübül adı verilen uzun protein dizileri vasıtasıyla maddelerin aksonun bir ucundan diğerine sevk edilmesini gerektiren aktif bir süreç olan aksoplazmik taşımay…"
+   },
+   {
+    "n": 5,
+    "ad": "Vikipedi (Türkçe): Sinir hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi",
+    "tur": "Kullanıldı",
+    "alinti": "Sitoplazmanın içindeki özelleşmiş küçük yapılardan olan mitokondri, glikoz gibi besinleri parçalar ve böylelikle hücrenin işlevlerini gerçekleştirmesi için gereken enerji sağlanmış olur."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Neuron",
+    "u": "https://en.wikipedia.org/wiki/Neuron",
+    "tur": "Yorumlandı",
+    "alinti": "Sensory neurons respond to stimuli such as touch, sound, or light that affect the cells of the sensory organs, and they send signals to the spinal cord and then to the sensorial area in the brain."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Neuron",
+    "u": "https://en.wikipedia.org/wiki/Neuron",
+    "tur": "Kullanıldı",
+    "alinti": "Efferent neurons (motor neurons) transmit signals from the central nervous system to the effector cells."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Neuron",
+    "u": "https://en.wikibooks.org/wiki/Human_Anatomy/The_Neuron",
+    "tur": "Yorumlandı",
+    "alinti": "Interneurons not only arbitrate simple reflexes but are responsible for highly complex functions of the brain."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Neuron",
+    "u": "https://en.wikipedia.org/wiki/Neuron",
+    "tur": "Kullanıldı",
+    "alinti": "Like all animal cells, the cell body of every neuron is enclosed by a plasma membrane, a bilayer of lipid molecules with many types of embedded protein structures."
+   },
+   {
+    "n": 10,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The lipid bilayer membrane that surrounds a neuron is impermeable to charged molecules or ions."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Neuron",
+    "u": "https://en.wikipedia.org/wiki/Neuron",
+    "tur": "Kullanıldı",
+    "alinti": "These include ion channels that permit electrically charged ions to flow across the membrane and ion pumps that chemically transport ions from one side of the membrane to the other."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Neuron",
+    "u": "https://en.wikipedia.org/wiki/Neuron",
+    "tur": "Kullanıldı",
+    "alinti": "These include ion channels that permit electrically charged ions to flow across the membrane and ion pumps that chemically transport ions from one side of the membrane to the other."
+   },
+   {
+    "n": 13,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "In neurons, potassium ions are maintained at high concentrations within the cell while sodium ions are maintained at high concentrations outside of the cell."
+   },
+   {
+    "n": 14,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "A neuron at rest is negatively charged: the inside of a cell is approximately 70 millivolts more negative than the outside (−70 mV, note that this number varies by neuron type and by species)."
+   },
+   {
+    "n": 15,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "The cell possesses potassium and sodium leakage channels that allow the two cations to diffuse down their concentration gradient."
+   },
+   {
+    "n": 16,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The difference in the number of positively charged potassium ions (K+) inside and outside the cell dominates the resting membrane potential ()."
+   },
+   {
+    "n": 17,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "A stimulus from a sensory cell or another neuron depolarizes the target neuron to its threshold potential (-55 mV)."
+   },
+   {
+    "n": 18,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Na+ channels in the axon hillock open, allowing positive ions to enter the cell ( and )."
+   },
+   {
+    "n": 19,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Action potentials are considered an \"all-or nothing\" event, in that, once the threshold potential is reached, the neuron always completely depolarizes."
+   },
+   {
+    "n": 20,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Once depolarization is complete, the cell must now \"reset\" its membrane voltage back to the resting potential."
+   },
+   {
+    "n": 21,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "At the same time, voltage-gated K+ channels open, allowing K+ to leave the cell."
+   },
+   {
+    "n": 22,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The diffusion of K+ out of the cell actually continues for a short period of time past the time of the achievement of the resting potential, and the membrane hyperpolarizes, in that the membrane potential becomes more ne…"
+   },
+   {
+    "n": 23,
+    "ad": "OpenStax Biology 2e: Neurons and Glial Cells (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Some axons are covered with myelin, which acts as an insulator to minimize dissipation of the electrical signal as it travels down the axon, greatly increasing the speed of conduction."
+   },
+   {
+    "n": 24,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The nodes of Ranvier, illustrated in are gaps in the myelin sheath along the axon."
+   },
+   {
+    "n": 25,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "This ‘jumping’ of the action potential from one node to the next is called saltatory conduction."
+   },
+   {
+    "n": 26,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "In demyelinating diseases like multiple sclerosis, action potential conduction slows because current leaks from previously insulated axon areas."
+   },
+   {
+    "n": 27,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "When an action potential reaches the axon terminal it depolarizes the membrane and opens voltage-gated Na+ channels."
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Neuron",
+    "u": "https://en.wikipedia.org/wiki/Neuron",
+    "tur": "Kullanıldı",
+    "alinti": "Calcium causes synaptic vesicles filled with neurotransmitter molecules to fuse with the membrane, releasing their contents into the synaptic cleft."
+   },
+   {
+    "n": 29,
+    "ad": "Wikipedia: Neuron",
+    "u": "https://en.wikipedia.org/wiki/Neuron",
+    "tur": "Kullanıldı",
+    "alinti": "High cytosolic calcium in the axon terminal triggers mitochondrial calcium uptake, which, in turn, activates mitochondrial energy metabolism to produce ATP to support continuous neurotransmission."
+   },
+   {
+    "n": 30,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The binding of a specific neurotransmitter causes particular ion channels, in this case ligand-gated channels, on the postsynaptic membrane to open."
+   },
+   {
+    "n": 31,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "For example, when acetylcholine is released at the synapse between a nerve and muscle (called the neuromuscular junction) by a presynaptic neuron, it causes postsynaptic Na+ channels to open."
+   },
+   {
+    "n": 32,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "For example, when the neurotransmitter GABA (gamma-aminobutyric acid) is released from a presynaptic neuron, it binds to and opens Cl- channels."
+   },
+   {
+    "n": 33,
+    "ad": "OpenStax Biology 2e: How Neurons Communicate (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Sometimes a single EPSP is strong enough to induce an action potential in the postsynaptic neuron, but often multiple presynaptic inputs must create EPSPs around the same time for the postsynaptic neuron to be sufficient…"
+   }
+  ],
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi",
+   "https://en.wikipedia.org/wiki/Neuron",
+   "https://en.wikibooks.org/wiki/Human_Anatomy/The_Neuron",
+   "https://openstax.org/details/books/biology-2e"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
