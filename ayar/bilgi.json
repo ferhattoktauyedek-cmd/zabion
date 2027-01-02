@@ -25575,5 +25575,159 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n42": {
+  "baslik": "Sinapslar",
+  "baglanti": [
+   "Hücreler ve virüslerNöron",
+   "n38",
+   "n39",
+   "n41",
+   "orhBeyin",
+   "orhOmurilik",
+   "orhSinirler",
+   "orhBeyincik",
+   "orhBeyin sapı",
+   "siSinir sistemi",
+   "siSinir sistemiBeyin",
+   "siSinir sistemiOmurilik",
+   "siSinir sistemiSinirler",
+   "siSinir sistemiBeyincik",
+   "siSinir sistemiBeyin sapı",
+   "MekanizmaSinir iletimi",
+   "MekanizmaSinaptik iletim"
+  ],
+  "metin": "## Sinaps Kavramı ve Genel Tanımı\nSinir sisteminde sinaps, bir nöronun hemen yakınındaki diğer bir hücre ile sinyal alışverişi yapmasını (sinyal almasını veya göndermesini) sağlayan özelleşmiş bir **yapı**dır. Tarihsel süreçte Santiago Ramón y Cajal, nöronların tüm vücut boyunca kesintisiz bir şekilde devam etmediğini, ancak birbirleriyle iletişim kurduğunu öne sürmüş ve bu düşünce nöron doktrini olarak adlandırılmıştır. \"Sinaps\" terimi, 1897 yılında İngiliz nörofizyolog Charles Sherrington tarafından Michael Foster’ın fizyoloji ders kitabında tanıtılmıştır; Sherrington iki ayrı unsur arasındaki birleşmeyi vurgulayan bir terim ararken, bu kelime Foster’ın arkadaşı olan klasik filolog Arthur Woollgar Verrall tarafından önerilmiştir. Bu sözcük, Yunancada \"birlikte\" anlamına gelen \"syn\" ile \"bağlamak\" anlamına gelen \"haptein\" kelimelerinin birleşiminden türetilen ve \"kavnesiyon\" veya \"birleşme\" anlamına gelen \"synapsis\" kelimesinden türetilmiştir. Nöronlar arası iletişimde sinapslar, uyarıların bir nörondan sonrakine iletilmesinde temel bir rol oynayarak devreler oluşturmak suretiyle hızlı ve doğrudan iletişimi mümkün kılar. Aynı zamanda sinaps, hem bilgi aktarımının hem de bilginin işlenmesinin gerçekleştiği bir kavşak noktası olarak görev yapar ve bu özelliğiyle nöronlar arasında hayati bir iletişim aracı haline gelir.\n\nGenel beyin mimarisindeki yeri bağlamında sinapslar, beyin ağları içerisinde belirli topluluklar (ensembles) halinde işlev görerek nöronal aktivite miktarını kontrol eder ki bu durum hafıza, öğrenme ve davranış için zorunludur. Sinapslar sinir sistemindeki temel bilgi transfer birimidir ve gelişim sürecinde doğru sinaptik temasların kurulması normal beyin fonksiyonu için esastır. Bu mimaride sinapslar yalnızca nöronlar arasında değil, aynı zamanda bağışıklık hücreleri ve epitelyal hücreler gibi hücreler arasında da hücreler arası etkileşimler sağlamaktadır. Nöronal sinapslarda sinyalin kaynağı **presipnatik hücre** (sinyali veren hücre) her zaman bir nöron iken, hedef olan **postsipnatik hücre** (hedef hücre) bir nöron, bez veya kas hücresi gibi nöron olmayan bir hücre olabilmektedir. [1] [2] [3]\n\n## Sinaps Çeşitleri: Genel Bakış\nSinapslar, nöronların birbirleriyle veya hedef hücrelerle iletişim kurmasını sağlayan temel yapılardır ve sinyallerin iletim mekanizmalarına göre başlıca kimyasal ve elektriksel sinapslar olarak sınıflandırılır. Bu sınıflandırmanın yanı sıra, her iki sinaps türünün özelliklerini aynı anda barındıran karışık kimyasal-elektriksel sinapslar da bulunmaktadır ve bu yapılar sinyallerin hem hızlı hem de yavaş bileşenler içermesini sağlar.\n\nKimyasal sinapslarda, presipnatik hücreden salınan **nörotransmitter** (hücreler arası kimyasal haberci molekül) adı verilen kimyasal maddeler postsipnatik hücre üzerindeki reseptörlere bağlanarak sinyali iletir. Bu tür sinapslarda hücrelerin sitozolleri birbirine bağlı değildir; aksine aralarında bir boşluk bulunur ve elektriksel aktivite kimyasal bir sinyale dönüştürülür.\n\nElektriksel sinapslarda ise iki hücrenin zarını birleştiren özel kanallar bulunur ve bu sayede sitozoller doğrudan bağlanarak elektriksel akımın doğrudan geçişine izin verir. Elektriksel sinapslar, **gap junction** (hücreler arası doğrudan geçişi sağlayan özel kanal yapısı) adı verilen yapılar aracılığıyla sinyallerin nörotransmitterlere ihtiyaç duyulmaksızın çok hızlı bir şekilde aktarılmasını sağlar.\n\n## Elektriksel Sinapsların Yapısı ve İşleyişi\nElektriksel sinapslar, iki hücre zarının birbirine çok yaklaşarak özel kanallar oluşturması ve bu sayede **sitozol** (hücre sıvısı) içeriklerinin doğrudan bağlanmasıyla meydana gelir. Bu yapının merkezinde **koneksin** (gap junction kanallarını oluşturan protein alt birimi) adı verilen protein alt birimleri bulunur ve bu alt birimlerden altı tanesi birleşerek **konekson** (altı koneksin alt biriminin birleşmesiyle oluşan transmembran protein yapı) adı verilen bir transmembran yapıyı oluşturur.\n\nİki komşu hücreden gelen birer koneksonun karşılıklı olarak uç uca kenetlenmesiyle, hücreler arasında kesintisiz bir köprü kuran **gap junction** (hücreler arası doğrudan geçişi sağlayan özel kanal yapısı) yapısı meydana gelir; bu durum iki hücrenin sitozollerinin doğrudan bağlanmasını sağlar. Elektriksel sinapslar, aralarında kimyasal bir haberci molekül bulunmaksızın, iyonların doğrudan akışına izin veren çok sayıda gap junction kanalından oluşur.\n\nİki hücre arasında oluşan bu kesintisiz sitoplazmik süreklilik, elektriksel akımın ve küçük moleküllerin (örneğin kalsiyum) herhangi bir gecikme olmaksızın, sinyalleri nörotransmitterlere dönüştürme ihtiyacı duymadan doğrudan ve anlık olarak geçmesini sağlar. Kanallar açık olduğunda, akım iki hücre arasındaki voltaj farkına bağlı olarak her iki yönde de akabilir; bu nedenle sinyallerin yönü her zaman tek bir tarafla sınırlı kalmaz ve çift yönlü bir iletim gerçekleşir.\n\nBu çift yönlü ve kesintisiz akış mekanizması sayesinde, birbirine elektriksel olarak bağlı nöronlar aynı anda tepki vererek aktivitelerini senkronize eder; örneğin alt zeytindekine benzer nöronlar Purkinje hücrelerindeki eş zamanlı yanıtları tetikler ve bu durum hareketlerin doğru zamanlanması açısından kritik bir rol oynamasına neden olur. Aksine, bu mekanizma aksarsa nöronal ağlardaki eş zamanlı aktivite bozulabilir ve devrelerin fizyolojik talepleri karşılayacak şekilde hassas bir şekilde ayarlanması engellenir. [4]\n\n## Kimyasal Sinapsların Anatomik Mimarisi\nKimyasal sinapsların anatomik mimarisi, sinyali ileten **presipatik terminal**, sinyali alan **postsipatik membran** ve bu iki yapının arasında yer alan **sinaptik aralık** olmak üzere üç temel ana yapısal bileşenden oluşur. Bu mimari, sinyalin hücreler arasında fiziksel temas olmaksızın, kimyasal aracılar vasıtasıyla düzenli bir şekilde iletilmesini sağlayan son derece organize ve özelleşmiş bir uzamsal düzendir. [5]\n\n\nYapının en başında yer alan presipatik terminal, genellikle bir aksonun ucunda konumlanır ve sinyal iletim sürecini başlatan **moleküler makine** dizilerini barındırır. Bu terminalin ana görevi, elektriksel uyarıları algılayarak içeride depolanan kimyasal sinyalleri serbest bırakmak ve böylece sinaptik iletişimin ilk adımını tetiklemektir. [6]\n\n\nPresipatik terminal ile hedef hücrenin plazma membranı karşı karşıya gelerek birbirine çok yakın bir konuma yerleşir ve bu düzen, sinyalleşme süreçlerinin etkin bir şekilde gerçekleşmesine olanak tanır. Hedef hücre üzerindeki postsipatik membran ise nörotransmitterlerin bağlanacağı **reseptör** moleküllerini taşır ve bu membran üzerinden gelen kimyasal sinyal yeni bir elektriksel yanıta dönüştürülür. [7]\n\n\nPresipatik ve postsipatik membranlar arasında, yaklaşık 20 nanometre genişliğinde **sinaptik aralık** adı verilen sıvı dolu dar bir extracellular boşluk bulunur. Bu aralık, salınan moleküllerin hedefe ulaşana kadar serbestçe yayılmasını sağlayan pasif bir boşluk olmanın ötesinde, iki sinaptik membranı birbirine bağlayan yapısal proteinleri de içeren aktif bir alandır. [8]\n\n\nKimyasal sinapsların mimari bütünlüğünü korumak ve iki zarı birbirine sabitlemek için hem pre- hem de postsipatik nörondan uzanan **sinaptik adezyon molekülleri** (SAM) örtüşen bölgelerde birbirine yapışır. Bu adezyon molekülleri yalnızca sinapsların konumunu stabilize etmekle kalmaz, aynı zamanda farklı moleküler türlerin bir arada çalışmasıyla sinaptik bağlantıların olağanüstü özgüllüğünü koordine eder.\n\n## Kimyasal Sinapslarda Nörotransmitter Depolanması ve Hareketliliği\nAkson ucunda, sinaptik vezikül adı verilen zarla çevrili küçük organeller içinde saklanan kimyasal haberci moleküller, sinirsel iletişimin ana taşıyıcılarıdır. Bu veziküllerin temel deposu, akson ucunda bulunan ve **endozom** adı verilen büyük bir havuz yapısıdır; nörotransmitter talebi arttığında endozom zarı tomurcuklanarak yeni veziküller oluşturur. Oluşan bu **vezikül havuzları**, salınımın gerçekleşeceği aktif bölgelere doğru hareket ederek kullanılmayı bekler ve işlevi biten her vezikül tekrar endozom zarına alınarak yeniden değerlendirilir. [9]\n\nNörotransmitterlerin kesintisiz salınımını sürdürebilmek için sinaptik veziküller presinaptik uçta sürekli ve son derece verimli bir **vezikül döngüsü** sürecine girer. Veziküllerin hücre zarıyla birleşerek içeriklerini boşalttığı egzositoz olayının ardından, bu vezikül bileşenleri çeşitli yollarla geri alınır ve yeniden füzyona yetkin yeni sinaptik veziküllere dönüştürülür. Bu sürekli dönüşüm, yüksek frekanslı sinyalleşme sırasında bile nörotransmitter arzının güçlü kalmasını garanti eder. [10]\n\nGeri alım mekanizmalarından en yaygını olan **klatrin aracılı endositoz**, klatrin kaplı çukurların oluşmasıyla başlar ve klatrin molekülleri ile tomurcuklanan yapının zardan ayrılmasını sağlayan **dinamin** proteini aracılığıyla gerçekleşir. Hızlı bir mekanizma olan **\"fırlat ve kaç\"** (kiss-and-run) sürecinde ise vezikül zarı tam olarak çökmeden geçici bir füzyon gözenegi açılır, içerik salınır ve yaklaşık bir saniye içinde vezikül hızla geri alınır. Yoğun veya uzun süreli uyarılarda devreye giren **toplu endositoz** (bulk endocytosis) ise plazma zarının büyük kısımlarının büyük vakuoller halinde geri çekilmesini tetikler ve bu yapılardan klatrin aracılı tomurcuklanmayla yeni veziküller üretilir. [11]\n\nAkson ucunda salınımın gerçekleştiği özelleşmiş elektron-yoğun bölge olan **aktif bölge**, sinaptik iletimin hızlı ve etkin olması için hassas bir mimariyle organize edilmiştir. Bu bölgenin iskeletini oluşturan büyük iskele proteinleri **Bassoon** ve **Piccolo**, aktif bölgelerin bir araya gelmesini sağlar, voltaj kapılı kalsiyum kanallarını salınım noktalarına hassas bir şekilde konumlandırır ve sinaptik veziküllerin **kurulumu** (priming) sürecini yönetir. Ayrıca bu iskele yapıları, aktiviteye bağlı moleküler düzenlemeleri gen ekspresyonunun yeniden programlanmasıyla eşleştirerek sinaptik bütünlüğe katkıda bulunur. [12]\n\n## Aksiyon Potansiyeli ve Kalsiyum Bağımlı Salınım\nKimyasal sinapslarda sinyalin iletimi, akson ucuna ulaşan elektriksel uyarının kimyasal bir mesaja dönüştürülmesi sürecine dayanır. Bu dönüşümün ilk adımı, **aksiyon potansiyeli** adı verilen elektriksel impulsun presnaptik membrana ulaşmasıdır. Ulaşan bu elektriksel uyarı, nöronda sentezlenip küçük, küresel organeller olan **sinaptik vezikül**ler içinde paketlenen kimyasal sinyallerin serbest bırakılmasını tetikler. [P1, P3, P5]\n\nBu tetiklenme doğrudan zar potansiyeli değişimine duyarlı olan kanallar aracılığıyla gerçekleşir. Akson ucuna ulaşan aksiyon potansiyeli, presnaptik zarda bulunan **voltaj kapılı kalsiyum kanalları**nı açar. Bu kanalların açılmasıyla birlikte, hücre dışındaki yoğun kalsiyum iyonları hücre içine doğru bir **kalsiyum akışı** gerçekleştirir. Bu iyonik akış, sinaptik iletimin gerçekleşmesi için kesinlikle zorunludur. [P1, P2]\n\nHücre içine giren kalsiyum iyonları, salınım sürecini başlatmak için birincil kalsiyum sensörü olan **Synaptotagmin-1** proteinine bağlanır. Kalsiyum bağlanmasından önce bu sensör SNARE kompleksi ile zaten bağlıdır ve bu durum nörotransmitter salınımını engeller. Kalsiyumun bağlanması, Synaptotagmin-1 molekülünün zar üzerindeki yönelimini değiştirerek bir **kaldıraç** gibi davranmasını sağlar. Bu mekanik kaldıraç etkisi, SNARE kompleksine çekme kuvveti uygulayarak zar füzyonunu kolaylaştırır ve veziküllerin **ekzositoz**la salınım sürecini gerçekleştirir. [P1, P3, P4]\n\n## Sinaptik Aralıkta Yayılım ve Postsinaptik Reseptör Etkileşimi\n\n\n## Sinapsların Plastisitesi ve Beyin Gelişmesindeki Rolü\nMerkezi sinir sisteminin yerleşik bağışıklık hücreleri olan **mikroglia**, sinaptik plastisitenin dinamik düzenleyici ağında kritik bir rol oynamaktadır. Fizyolojik koşullar altında sinaptik mikroçevreyi sürekli olarak inceleyen mikroglia, yedek veya zayıflamış sinaptik yapıları tanıyıp yutarak sinir devrelerini düzenler; bu süreç **sinaptik budanma** olarak adlandırılır. Gelişim sırasında mikroglia, aşırı veya zayıf sinaptik bağlantıları ortadan kaldırmak için C1q/C3 sinyallemesi gibi komplemana bağımlı mekanizmalar kullanırken, yetişkinlikte homeostatik bir bakım moduna geçer ve yaşlanmış ya da işlevsiz sinapsları temizler. [13]\n\nMerkezi sinir sisteminin yerleşik bağışıklık hücreleri olarak mikroglia, nörogelişim ve sinirsel homeostazın korunması sırasında hem \"budayıcı\" hem de \"bekçi\" olarak ikili roller üstlenir. Temel işlevlerinden biri, yedek veya işlevsel olarak zayıf sinapsların tanınması, yutulması ve bozulması yoluyla sinir ağı bağlantısını optimize eden **sinaptik budanma** sürecidir. Erken gelişimin erken aşamalarında mikroglia, aşırı veya zayıflamış sinaptik bağlantıları aktif olarak tanımlayan ve ortadan kaldıran gelişmiş bir budama fenotipi sergiler. [14]\n\nSinaptik plastisite, sinir sisteminin nöronal bağlantı ve işlevde uyarlanabilir değişiklikler yapmasını sağlayan temel bir özelliğini temsil eder. Nöral aktivitedeki dalgalanmalara yanıt olarak kalıcı yapısal ve işlevsel değişikliklere uğrama kapasitesi, öğrenme, hafıza ve çevresel uyumun biyolojik temeli olarak kabul edilir. Bu süreç genellikle kısa süreli ve uzun süreli biçimler olarak sınıflandırılır; sıklıkla aktive olan yollar güçlendirilirken nadiren kullanılan bağlantılar sinaptik budanma yoluyla kademeli olarak elimine edilir. [15]\n\nİşlem, sinir ağlarının arıtılmasını ve optimize edilmesini sağlayan **\"use it or lose it\" (kullan ya da kaybet)** ilkesine dayanmaktadır. Bu ilke, beyin fonksiyonel devrelerini şekillendirirken aynı zamanda biliş, duygu ve davranışsal uyumu derinlemesine etkiler. Bilgi işleme kapasitesi, sinaps sayısının değişimi ve aktiviteye bağlı sinaptik güçlenme ile zayıflama dengesi üzerinden optimize edilir. [16]\n\nBilgisayar bilimindeki **ROM programlama (salt okunur bellek)** benzetmesi, sinaptik budanma ve plastisite ilişkisini somutlaştırmak için kullanılabilir; ancak bu benzetmenin sınırı, bilgisayar donanımının aksine beyin sinapslarının sürekli ve dinamik bir şekilde yıkılıp yeniden inşa edilebilmesi, yani canlı ve akışkan bir yapı arz etmesidir. Erken dönemde aşırı bağlantıların ortadan kaldırılması, tıpkı üreticinin ROM üzerindeki gereksiz kodları budayarak ana işlevselliği optimize etmesi gibi, sinir ağının verimli bilgi işlemesini sağlar. Yetersiz budama uygunsuz bağlantıların kalmasına neden olurken, aşırı budama devre mimarisini bozarak bilişsel bozukluklara yol açar. [17]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Synapse",
+    "u": "https://en.wikipedia.org/wiki/Synapse",
+    "tur": "Kullanıldı",
+    "alinti": "In the nervous system, a synapse is a structure that allows a neuron to exchange (receive or send) signals with another cell in its immediate vicinity."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Synapse",
+    "u": "https://en.wikipedia.org/wiki/Synapse",
+    "tur": "Kullanıldı",
+    "alinti": "Santiago Ramón y Cajal proposed that neurons are not continuous throughout the body, yet still communicate with each other, an idea known as the neuron doctrine."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Synapse",
+    "u": "https://en.wikipedia.org/wiki/Synapse",
+    "tur": "Kullanıldı",
+    "alinti": "The word \"synapse\" was introduced in 1897 by the English neurophysiologist Charles Sherrington in Michael Foster's Textbook of Physiology."
+   },
+   {
+    "n": 4,
+    "ad": "Vikikitap (İngilizce): Synapse",
+    "u": "https://en.wikibooks.org/wiki/Neuroscience/Cellular_Neurobiology/Synapses",
+    "tur": "Kullanıldı",
+    "alinti": "In the electrical synapse, there is a connection between the cytosol of one cell and the next, where as in the chemical synapse, the action potential is converted to a chemical signal which is then converted to an electr…"
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Synapse",
+    "u": "https://en.wikipedia.org/wiki/Synapse",
+    "tur": "Kullanıldı",
+    "alinti": "An electron microscope, which became available only in the 1950s, turned out to be necessary to show the finer structure of the synapse with its separate, parallel pre- and postsynaptic membranes and processes, and the c…"
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Synapse",
+    "u": "https://en.wikipedia.org/wiki/Synapse",
+    "tur": "Kullanıldı",
+    "alinti": "In many synapses, the presynaptic part is located on the terminals of axons and the postsynaptic part is located on a dendrite or soma."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Synapse",
+    "u": "https://en.wikipedia.org/wiki/Synapse",
+    "tur": "Kullanıldı",
+    "alinti": "At the synapse, the plasma membrane of the signal-passing neuron (the presynaptic neuron) comes into close apposition with the membrane of the target (postsynaptic) cell."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Synapse",
+    "u": "https://en.wikibooks.org/wiki/Neuroscience/Cellular_Neurobiology/Synapses",
+    "tur": "Kullanıldı",
+    "alinti": "In between the presynaptic membrane and the postsynaptic membrane is a space 20-50nm wide filled with fluid and structural proteins that hold the two synaptic membranes together."
+   },
+   {
+    "n": 9,
+    "ad": "Vikikitap (İngilizce): Synapse",
+    "u": "https://en.wikibooks.org/wiki/Neuroscience/Cellular_Neurobiology/Synapses",
+    "tur": "Kullanıldı",
+    "alinti": "In the axon terminal, neurotransmitters are first stored in a large 'pool' called the endosome."
+   },
+   {
+    "n": 10,
+    "ad": "Molecular Physiology of the Neuronal Synapse.",
+    "u": "https://europepmc.org/article/PMC/PMC12840169",
+    "tur": "Kullanıldı",
+    "alinti": "To sustain the high rates of neurotransmission characteristic of neuronal activity, synaptic vesicles (SVs) undergo a highly efficient and continuous recycling process within the presynaptic terminal."
+   },
+   {
+    "n": 11,
+    "ad": "Molecular Physiology of the Neuronal Synapse.",
+    "u": "https://europepmc.org/article/PMC/PMC12840169",
+    "tur": "Kullanıldı",
+    "alinti": "Clathrin-mediated endocytosis (CME) is the most prevalent pathway for SV retrieval."
+   },
+   {
+    "n": 12,
+    "ad": "Molecular Physiology of the Neuronal Synapse.",
+    "u": "https://europepmc.org/article/PMC/PMC12840169",
+    "tur": "Kullanıldı",
+    "alinti": "Large scaffolding proteins, Bassoon and Piccolo, are integral components of the cytomatrix at the active zone (CAZ), the specialized region where neurotransmitter release occurs."
+   },
+   {
+    "n": 13,
+    "ad": "Targeting the microglia-synapse interface in depression: molecular mechanisms and pharmacological perspectives from traditional Chinese medicine.",
+    "u": "https://europepmc.org/article/PMC/PMC13746877",
+    "tur": "Kullanıldı",
+    "alinti": "Within the dynamic regulatory network of synaptic plasticity, microglia, as the resident immune cells of the central nervous system, play a pivotal role."
+   },
+   {
+    "n": 14,
+    "ad": "Targeting the microglia-synapse interface in depression: molecular mechanisms and pharmacological perspectives from traditional Chinese medicine.",
+    "u": "https://europepmc.org/article/PMC/PMC13746877",
+    "tur": "Kullanıldı",
+    "alinti": "As resident immune cells of the central nervous system, microglia serve dual roles as “pruners” and “guardians” during neurodevelopment and in the maintenance of neural homeostasis."
+   },
+   {
+    "n": 15,
+    "ad": "Targeting the microglia-synapse interface in depression: molecular mechanisms and pharmacological perspectives from traditional Chinese medicine.",
+    "u": "https://europepmc.org/article/PMC/PMC13746877",
+    "tur": "Kullanıldı",
+    "alinti": "Synaptic plasticity represents a fundamental property of the nervous system that enables adaptive changes in neuronal connectivity and function."
+   },
+   {
+    "n": 16,
+    "ad": "Targeting the microglia-synapse interface in depression: molecular mechanisms and pharmacological perspectives from traditional Chinese medicine.",
+    "u": "https://europepmc.org/article/PMC/PMC13746877",
+    "tur": "Kullanıldı",
+    "alinti": "This principle of “use it or lose it” not only shapes the functional circuits of the brain but also profoundly influences cognition, emotion, and behavioral adaptation, highlighting the dynamic capacity of neural circuit…"
+   },
+   {
+    "n": 17,
+    "ad": "Targeting the microglia-synapse interface in depression: molecular mechanisms and pharmacological perspectives from traditional Chinese medicine.",
+    "u": "https://europepmc.org/article/PMC/PMC13746877",
+    "tur": "Yorumlandı",
+    "alinti": "Disruption of microglial pruning homeostasis in either direction may impair neural circuit function."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Synapse",
+   "https://en.wikibooks.org/wiki/Neuroscience/Cellular_Neurobiology/Synapses",
+   "https://europepmc.org/article/PMC/PMC12840169",
+   "https://europepmc.org/article/PMC/PMC13746877"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
