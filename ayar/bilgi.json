@@ -29248,5 +29248,137 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n63": {
+  "baslik": "İletim doku",
+  "baglanti": [
+   "g6",
+   "Hücreler ve virüslerBitki hücresi",
+   "n43",
+   "n50",
+   "n55",
+   "n64",
+   "n65",
+   "n66",
+   "n67",
+   "n68",
+   "n69",
+   "n70",
+   "n71",
+   "n72",
+   "n73",
+   "n74"
+  ],
+  "metin": "## Bitkisel İletim Doku Sistemine Giriş ve Temel Problem\nÇok hücreli kara bitkilerinin karasal ortama geçişiyle birlikte, artan boy ve hacim, yerçekimine karşı direnç ve genişleyen yüzeyler arası madde iletimi gibi yapısal ve fizyolojik sorunlar ortaya çıkmıştır. Küçük boyutlu ve köksüz bitkiler basit difüzyonla yetinebilirken, büyük yapılı bitkilerde bu pasif süreç yetersiz kalmaktadır; çünkü difüzyon mesafesi arttıkça madde iletim hızı üstel olarak düşer. Bu temel problemi çözmek için bitkiler, özelleşmiş hücre gruplarından oluşan **iletim doku** (vascular tissue) sistemini evrimleştirmiştir. İletim doku sistemi, maddelerin bitki içinde uzun mesafelere hızlı ve organize bir şekilde taşınmasını sağlayan karmaşık bir taşıma dokusudur ve temel bileşenleri ksilem ve floemden oluşur. Bitki boyunca uzanan bu dokular sayesinde su, mineraller ve organik besinler en üstteki organlara ve en derin köklere ulaştırılır. [1]\n\nKsilem, su ve minerallerin depolanması ve uzun mesafeli taşınmasının yanı sıra, suda çözünür büyüme faktörlerinin sentez organlarından hedef organlara aktarılmasından sorumlu olan bitkisel iletim dokusudur. [2]\n\nFloem, bitki genelinde şekerleri, proteinleri ve diğer çözünen maddeleri taşıyan ikinci tip iletim dokusudur. [3]\n\n## Ksilem ve Floem Temel Tanımları\nKsilem, su ve minerallerin depolanması ve uzun mesafeli taşınmasının yanı sıra, suda çözünür büyüme faktörlerinin sentez organlarından hedef organlara aktarılmasından sorumlu olan bitkisel iletim dokusudur.\n\nDİPNOT: P4 | KULLANILDI | Xylem is the tissue responsible for the storage and long-distance transport of water and nutrients, as well as the transfer of water-soluble growth factors from the organs of synthesis to the target organs.\n\nFloem, bitki genelinde şekerleri, proteinleri ve diğer çözünen maddeleri taşıyan ikinci tip iletim dokusudur.\n\nDİPNOT: P5 | KULLANILDI | Phloem is the second type of vascular tissue; it transports sugars, proteins, and other solutes throughout the plant.\n\n## Ksilemin Hücresel Bileşenleri ve İletim Mekanizması\nKsilemin yapısında bulunan **trakeid** ve boru şeklindeki **trake elementleri** (vessel elements), iletim işlevini yerine getiren ölü ve **lignin**leşmiş hücrelerdir. Bu hücrelerin olgunlaştıkça canlılıklarını yitirmesi ve hücre çeperlerine karmaşık bir polimer olan lignin maddesinin birikmesi, su iletimi için gerekli olan sert ve geçirimsiz boru hatlarının oluşmasını sağlar; eğer bu ligninleşme ve hücre ölüm süreci aksarsa, borular su basıncına karşı direnç gösteremez ve çöker. [4] [5]\n\n\n\nTrakeidler ve trake elementleri, köklerden yapraklara doğru su ve çözünmüş mineralleri tek yönlü olarak taşır ve aynı zamanda bitkiye mekanik destek sunarak onun dik durmasını sağlar. Bu su ve mineral taşınması **kohezyon-gerilim teorisi** (cohesion-tension theory) ile açıklanır; bu süreçte yapraklardan gerçekleşen terleme (transpirasyon), su sütununu yukarıya doğru çeken bir gerilim kuvveti oluşturur. [6] [7]\n\n\n\nSu moleküllerinin kendi aralarındaki hidrojen bağlarıyla oluşturduğu **kohezyon** (cohesion) kuvveti, su sütununun kopmadan bütün halinde yükselmesini sağlarken, suyun boru çeperlerine tutunmasını sağlayan **adezyon** (adhesion) kuvveti yerçekimine karşı direnç oluşturur. Transpirasyon çekiminin yarattığı bu negatif basınç köklere kadar iletilir ve toprakteki suyun kökler tarafından osmozla alınarak yukarı çekilmesini tetikler; bu mekanizma kesintiye uğrarsa su iletimi durur ve bitki kurur. [8]\n\n## Floemin Hücresel Bileşenleri ve İletim Mekanizması\nFloem, organik besin maddelerinin bitki genelinde taşınmasından sorumlu olan karmaşık bir iletim dokusudur; bu doku temel olarak şekerler ve proteinler gibi çözünen maddeleri iletir. Bu taşıma sisteminin yapısal temelini **sieve elements** (kalburlu boru elemanları) adı verilen özelleşmiş iletken hücreler oluşturur. Kalburlu boru elemanları, olgunlaşma süreçlerinde çekirdek, mitokondri ve plastit gibi belirli organellerini kaybeder ancak canlılıklarını sürdürmeye devam eder; bu durum, onların madde taşımacılığı için iç kısımlarında engelsiz bir alan kazanmasını tetikler. [9]\n\nCanlı kalburlu boru elemanlarının hayatta kalabilmesi ve işlevlerini yerine getirebilmesi için onlara metabolik destek sağlayan **companion cells** (arkadaş hücreleri) adı verilen komşu hücreler görev yapar. Arkadaş hücreleri, organellerini yitiren kalburlu boru elemanlarının ihtiyaç duyduğu moleküler ve metabolik süreçleri yöneterek sistemin aksamadan çalışmasını sağlar. Bu hücresel iş birliği, fotosentez ürünlerinin yani **photosynthates** (fotosürünatların) bitkinin üretim bölgeleri olan kaynak organlardan, tüketim veya depolama bölgeleri olan havuz organlara doğru taşınmasını mümkün kılar. [10]\n\nBu taşıma süreci, kalburlu boru sisteminde hidrostatik basınç farklarının oluşturduğu **pressure flow theory** (basınç akış teorisi) ile açıklanır; bu teoride şekerlerin kaynak organlarda yüklenmesiyle artan osmotik basınç su girişini tetikler ve oluşan hidrostatik basınç çözeltiyi havuz organlara doğru iter. Eğer bu metabolik ve basınç temelli akış mekanizması herhangi bir nedenle aksarsa, fotosürünatların dağılımı durur ve bitkinin büyüme ile gelişme süreçleri sekteye uğrar. [11]\n\n## İletim Demetlerinin Bitki Organlarındaki Düzenlenişi\nKsilem ve floem hücreleri kök, gövde ve yapraklarda **vascular bundles** (iletim demetleri) adı verilen ortak veya ayrı iplikçikler şeklinde organize olarak bitki bütünlüğünü korur. Bu organizasyon, su ve besin maddelerinin bitkinin tüm dokularına düzenli bir şekilde dağıtılmasını ve mekanik bütünlüğün sağlanmasını doğrudan tetikler.\n\nSaplarda ve köklerde, ksilem genellikle sapın iç kısmına daha yakın uzanırken, sapın dışına doğru da floem bulunur. Bu iç içe yerleşim düzeni, suyun iç kısımdan taşınmasını ve fotosürünatların dış bölgelere iletilmesini mekanik olarak optimize eder; eğer bu düzen aksarsa taşıma verimliliği düşer.\n\nYapraklarda ise iletim demetleri **spongy mesophyll** (süngerimsi mezofil) yapısının içinde konumlanır. Bu konumlanma, fotosentez için gerekli maddelerin hücrelere hızlıca ulaştırılmasını tetikler ve aksaması durumunda gaz değişimi ile besin üretimi durur.\n\nYapraklarda ksilem yaprağın adaksiyal yüzeyine (genellikle üst tarafa) yönlendirilir iken floem ise yaprağın abaksiyal yüzeyine doğru yönlendirilir. Bu polarize yerleşim, şeker üreten floemin alt yüzeye daha yakın olmasını sağlar; bu nedenle yaprak bitleri şeker tüketmek için genellikle yaprakların üstünde değil alt kısımlarında bulunur. [12]\n\n## Meristemler ve İkincil Büyüme (Vasküler Kambiyum ve Mantar Kambiyum)\nKsilem ve floem arasında **vasküler kambiyum** adı verilen bir meristem bulunur; bu doku, bitkinin boyuna değil çevresine büyümesini sağlayan yeni ksilem ve floem hücrelerini birbirinden ayırır. Vasküler kambiyum bölündükçe bitkinin çevresi genişler ve bu doku yeni hücreler üretmeye devam ettiği sürece bitki daha kalın bir yapı kazanır. Ağaçlarda ve odunsu yapı geliştiren diğer bitkilerde bu kambiyum, odunsu büyüme üreten damar dokusunun genişlemesine doğrudan izin verir. Eğer vasküler kambiyumun bu hücre üretimi aksarsa, bitkinin enine büyümesi durur ve odunsu doku genişleyemez. [13]\n\n\nBu enine büyüme süreci bitkinin dış yüzeyindeki epidermisi parçaladığından, odunsu bitkilerde floem içinde gelişen bir **mantar kambiyumu** da bulunur. Mantar kambiyumu, bitkinin yüzeyini korumak ve su kaybını azaltmak amacıyla kalınlaşmış mantar hücrelerini oluşturur. Hem odun üretimi hem de mantar üretimi bitkide **ikincil büyüme** olarak adlandırılan büyüme şeklini oluşturur; bu süreçler aksarsa bitki yüzeyi çatlar ve aşırı su kaybına uğrayarak zarar görür. [14]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Vascular tissue",
+    "u": "https://en.wikipedia.org/wiki/Vascular_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "The primary components of vascular tissue are the xylem and phloem."
+   },
+   {
+    "n": 2,
+    "ad": "OpenStax Biology 2e: Seedless Vascular Plants (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Xylem is the tissue responsible for the storage and long-distance transport of water and nutrients, as well as the transfer of water-soluble growth factors from the organs of synthesis to the target organs."
+   },
+   {
+    "n": 3,
+    "ad": "OpenStax Biology 2e: Seedless Vascular Plants (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Phloem is the second type of vascular tissue; it transports sugars, proteins, and other solutes throughout the plant."
+   },
+   {
+    "n": 4,
+    "ad": "How to explore what is hidden? A review of techniques for vascular tissue expression profile analysis.",
+    "u": "https://europepmc.org/article/PMC/PMC10659056",
+    "tur": "Yorumlandı",
+    "alinti": "In xylem, conductive (tracheary) elements are only vessels or tracheids, and analogically to phloem, xylem fibers, and parenchyma cells with different functions are present."
+   },
+   {
+    "n": 5,
+    "ad": "OpenStax Biology 2e: Seedless Vascular Plants (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Xylem conductive cells incorporate the compound lignin into their walls, and are thus described as lignified."
+   },
+   {
+    "n": 6,
+    "ad": "How to explore what is hidden? A review of techniques for vascular tissue expression profile analysis.",
+    "u": "https://europepmc.org/article/PMC/PMC10659056",
+    "tur": "Kullanıldı",
+    "alinti": "These tissues consist of tube-like cells that facilitate the transport of water and nutrients from roots to leaves (xylem) and the transport of sugars from leaves throughout the plant (phloem)."
+   },
+   {
+    "n": 7,
+    "ad": "OpenStax Biology 2e: Seedless Vascular Plants (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "With their rigid cell walls, the xylem cells provide support to the plant and allow it to achieve impressive heights."
+   },
+   {
+    "n": 8,
+    "ad": "OpenStax Biology 2e: Seedless Vascular Plants (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Xylem is the tissue responsible for the storage and long-distance transport of water and nutrients, as well as the transfer of water-soluble growth factors from the organs of synthesis to the target organs."
+   },
+   {
+    "n": 9,
+    "ad": "How to explore what is hidden? A review of techniques for vascular tissue expression profile analysis.",
+    "u": "https://europepmc.org/article/PMC/PMC10659056",
+    "tur": "Yorumlandı",
+    "alinti": "Phloem includes conductive sieve elements, but also companion cells, phloem parenchyma involved in radial transport and storage and dead fiber cells providing mechanical support."
+   },
+   {
+    "n": 10,
+    "ad": "How to explore what is hidden? A review of techniques for vascular tissue expression profile analysis.",
+    "u": "https://europepmc.org/article/PMC/PMC10659056",
+    "tur": "Yorumlandı",
+    "alinti": "Phloem includes conductive sieve elements, but also companion cells, phloem parenchyma involved in radial transport and storage and dead fiber cells providing mechanical support."
+   },
+   {
+    "n": 11,
+    "ad": "OpenStax Biology 2e: Seedless Vascular Plants (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Phloem is the second type of vascular tissue; it transports sugars, proteins, and other solutes throughout the plant."
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Damar dokusu",
+    "u": "https://tr.wikipedia.org/wiki/Damar_dokusu",
+    "tur": "Kullanıldı",
+    "alinti": "Yapraklarda, iletim demetleri süngerimsi mezofil yapısının içinde bulunur."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Vascular tissue",
+    "u": "https://en.wikipedia.org/wiki/Vascular_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Between the xylem and phloem is a meristem called the vascular cambium."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Vascular tissue",
+    "u": "https://en.wikipedia.org/wiki/Vascular_tissue",
+    "tur": "Yorumlandı",
+    "alinti": "Because this growth ruptures the epidermis of the stem, woody plants also have a cork cambium that develops among the phloem."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Vascular_tissue",
+   "https://openstax.org/details/books/biology-2e",
+   "https://europepmc.org/article/PMC/PMC10659056",
+   "https://tr.wikipedia.org/wiki/Damar_dokusu"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
