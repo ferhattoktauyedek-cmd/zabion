@@ -22915,5 +22915,304 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "xAkyuvar": {
+  "baslik": "Akyuvar",
+  "baglanti": [
+   "g1",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "n32",
+   "orhTimus",
+   "orhDalak",
+   "orhLenf düğümü",
+   "orhBademcik",
+   "orhLenf damarları",
+   "orhKemik iliği",
+   "siDolaşım sistemi",
+   "siBağışıklık sistemi",
+   "siBağışıklık sistemiLenf damarları",
+   "siBağışıklık sistemiKemik iliği",
+   "MekanizmaFagositoz",
+   "MekanizmaBağışıklık yanıtı"
+  ],
+  "metin": "## Akyuvarların Genel Tanımı ve Kökeni\nAkyuvarlar (bilimsel adıyla **lökosit**), enfeksiyon etkenleri ve yabancı moleküllerle mücadele ederek organizmanın bütünlüğünü koruyan bağışıklık sisteminin hücresel bileşenleridir. Bu hücreler, sağlıklı bir yetişkinde toplam kan hacminin yaklaşık yüzde birini oluşturur; bu oran eritrositlerin gerisinde kalsa da immünolojik savunma için hayati önem taşır. Tarihsel olarak renksiz veya beyaz görünmeleri nedeniyle \"beyaz kan hücresi\" olarak adlandırılmışlardır, ancak günümüzde temel işlevleri ve kökenleri üzerinden incelenirler. [1]\n\nTüm akyuvarlar, kökenini erişkin bireylerde **kemik iliği** (bone marrow) içerisinde yer alan **hematopoietik kök hücre** (hematopoietic stem cell - HSC) popülasyonundan alır. Bu multipotent kök hücreler, sürekli bir bölünme ve farklılaşma döngüsüyle tüm kan hücrelerinin öncülünü oluşturur. Kemik iliğindeki bu özelleşmiş mikro çevre, hem kök hücrelerin kendi kendini yenilemesini sağlar hem de olgunlaşan hücrelerin dolaşıma salıverilmesini tetikler. [2]\n\nAkyuvarların en temel yapısal özelliklerinden biri, kırmızı kan hücrelerinin ve trombositlerin aksine çekirdek içermeleridir. Bu **nükleus yapısı**, hücrenin genetik materyalini korumasının yanı sıra protein sentezi ve hücresel yönetimin merkezini oluşturur. Dolaşımdaki lökositler sadece kan damarlarında kalmaz; aynı zamanda vücudun savunma ağını oluşturan **lenf sistemi** boyunca da yayılım gösterir. [3]\n\nAkyuvar populasyonu, hücre içi granül varlığına ve hücresel soy hatlarına göre granülositler ve agranulositler olarak sınıflandırılır. Granülosit grubunda nötrofiller, eozinofiller ve bazofiller yer alırken; agranulosit grubunda monositler ile T ve B lenfositleri bulunur. Bu hücrelerin tamamı, enfeksiyonlara ve malignitelere karşı yürütülen bağışıklık reaksiyonlarında kritik bir rol üstlenir. [4]\n\n## Miyeloid ve Lenfoid Soy Hatları\nAkyuvar popülasyonu, köken aldıkları hücresel gelişim yollarına göre iki ana soy hattına ayrılır; bu sınıflandırma **miyeloid hücreler** ve lenfoid hücreler olarak belirlenir. Bütün akyuvarlar, kemik iliğinde bulunan ve multipotent özelliğe sahip olan **hematopoietik kök hücre** adı verilen ana hücrelerden üretilir ve türetilir. Bu kök hücrelerin farklılaşma basamakları, bağışıklık sisteminin hücresel çeşitliliğini doğrudan belirler. [5]\n\nMiyeloid soy hattı, kök hücrelerin miyelositik kökene yönelmesiyle şekillenir ve bu hat içinde nötrofiller, eozinofiller, mast hücreleri, bazofiller ile monositler yer alır. Monositler de kendi içinde daha alt gruplara ayrılarak dendritik hücreler ve makrofajları oluşturur. Bu miyeloid yapıların bir kısmı, özellikle monositler, makrofajlar ve nötrofiller **fagositik** özellik göstererek hücresel düzeyde temizlik ve savunma yürütür. [6]\n\nLenfoid soy hattı ise lenfositlerin gelişiminden sorumludur ve bu hücreler hücresel farklılaşma soy hattı bakımından miyeloid hücrelerden ayrılır. Lenfositler temel olarak T hücreleri, B hücreleri ve doğal katil hücreler olarak sınıflandırılır; T hücreleri kendi içinde yardımcı T hücreleri, hafıza T hücreleri ve sitotoksik T hücreleri şeklinde alt kollara ayrılır. B hücreleri ise plazma hücreleri ve hafıza B hücreleri olarak alt gruplara bölünür. [7]\n\nTarihsel süreçte akyuvarlar yapısal özelliklerine dayanarak granülositler ve **agranulositler** biçiminde ikili bir morfolojik sınıflandırma ile incelenmiştir. Granülositler sitoplazmalarında barındırdıkları granüller ve çok loblu çekirdek yapılarıyla ayırt edilirken, agranulositler daha düzgün çekirdeklere ve görünür granülsüz sitoplazmaya sahiptir. Günümüzde bu fiziksel sınıflandırma daha seyrek kullanılsa da, hücrelerin mikroskop altında incelenmesinde temel bir referans oluşturmaya devam eder. [8]\n\nGranülositler ve agranulositler arasındaki bu yapısal ayrım, hücrelerin çekirdek şekli ve sitoplazmik granül varlığı temeline dayanır. Granülositler polimorfonükleer yapı göstererek loblu çekirdeğe ve ışık mikroskobunda görünür granüllere sahip olurken, agranulositler mononükleer yapıda yuvarlak çekirdekler barındırır. Bu morfolojik sınıflandırma, hematopoietik farklılaşma basamaklarındaki **miyeloblast** veya **lenfoblast** gibi erken dönem öncül hücrelerin mikroskobik incelemelerinde kritik bir tanılama kriteridir. [9]\n\n## Nötrofillerin Yapısı ve Fagositoz Mekanizması\nNötrofiller, dolaşımdaki **lökosit** hücrelerinin yüzde 60 ila 70'ini oluşturarak en bol bulunan akyuvar tipini meydana getirir ve bu özellikleri nedeniyle mikrobiyal hastalıklara karşı vücudun en temel savunma hattını kurarlar. Bakteriyel ya da fungal etkenlerin yol açtığı enfeksiyonlarda en kısa sürede olay yerine intikal eden ilk yanıtçılar oldukları için, akut inflamasyon süreçlerinin en erken evrelerinde gözlemlenen baskın hücre popülasyonunu oluştururlar. [10]\n\nBu hücreler, teknik anlamda tüm granülositleri kapsasa da morfolojik özellikleri dolayısıyla yaygın biçimde **polimorfonükleer** lökositler olarak adlandırılırlar ve bu durum çekirdek yapılarının çok loblu görünümünden ileri gelir. Çekirdekleri, ince ipliksi uzantılarla birbirine bağlanan üç ila beş lobdan meydana gelir; bu yapı mikroskop altında birden fazla çekirdeğe sahipmiş gibi bir izlenim uyandırır. Sitoplazmaları ise boyandığında soluk lila rengini alan ince ve transparan granüller barındırır. [11]\n\nNötrofillerin temel savunma mekanizması olan **fagositoz**, hücrelerin patojen mikroorganizmaları aktif bir şekilde yutarak hücre içine almasını ve yok etmesini kapsayan kritik bir süreçtir. Bu süreç esnasında mikropları sindirmekle görevli olan **lizozom** organelleri tükenir ve nötrofiller birkaç patojeni fagositoz yoluyla etkisiz hâle getirdikten sonra lizozomlarını yenileyemedikleri için ölürler. Hücrelerin bu şekilde yoğun miktarda aktivite gösterip ölmesi, yara yerlerinde ve enfeksiyon odaklarında görülen irin (pus) oluşumunun temel sebebidir. [12]\n\n## Eozinofil ve Bazofillerin Rolü\nDolaşımdaki akyuvarların yaklaşık yüzde ikisi ile dördünü oluşturan **eozinofil** hücreleri, gün içinde, mevsimsel döngülerde ve menstruasyon sürecinde dalgalanmalar gösteren bir popülasyona sahiptir. Kan dolaşımında nadir olarak bulunmalarına karşın, solunum, sindirim ve alt üriner sistemlerin mukoza zarında yoğun biçimde yer alırlar. Genel olarak iki loblu bir çekirdeğe sahip olan bu hücrelerin lobları ince bir ipliksi uzantı ile birbirine bağlanır ve sitoplazmaları eozin boyası ile karakteristik pembe-turuncu bir renk alan granüllerle doludur. [13]\n\n\nEozinofillerin temel işlevi, tek bir akyuvarın **fagositoz** yapamayacağı kadar büyük olan çengelli solucanlar ve tenyalar gibi büyük parazitleri yok eden kimyasalları salgılamaktır. Bu hücreler aynı zamanda alerjik reaksiyonlarda rol oynayan baskın iltihabi hücreler olup, astım, saman nezlesi ve kurdeşen gibi alerjiler ile parazit enfeksiyonları eozinofil sayısının artışını tetikler. [14]\n\n\nKan dolaşımındaki en nadir akyuvar grubu olan **bazofil** hücreleri, toplam akyuvar sayısının yüzde yarısından daha azını oluşturur ve kan damarlarının genişlemesine yol açan **histamin** kimyasalını salgılayarak alerjik ve antijenik yanıtlardan sorumlu olur. Fizikokimyasal özellikleri diğer kan hücreleriyle benzerlik gösterdiği için incelenmeleri güç olan bu hücreler, üzerlerini gizleyen çok sayıda kaba ve koyu menekşe rengi granülleri sayesinde mavi bir tonla ayırt edilirler ve çekirdekleri iki ya da üç lobludur. [15]\n\n\nBazofillerin salgıladığı **heparin** ise kan pıhtılaşmasını engelleyen ve akyuvarların ilgili bölgeye hareketini destekleyen bir **antikoagülan** görevi üstlenir. Bu süreçte salgılanan histamin, kan damarlarını genişleterek yaralanan dokuya kan akışını artırır ve damar geçirgenliğini yükselterek nötrofiller ile pıhtılaşma proteinlerinin bağ dokuya daha kolay girmesini sağlar. [16]\n\n\nBazofiller ayrıca bir enfeksiyon bölgesine hem eozinofilleri hem de nötrofilleri çeken kimyasal sinyaller salgılayabilir ve bu hücreler ile eozinofillerin ortak aktivitesi bağışıklık yanıtının temel bileşenlerini oluşturur. [17]\n\n## Monositler ve Doku Makrofajları\n**monosit** (monocyte), dolaşımdaki akyuvar çeşitlerinin en büyüğü olup, çekirdekleri genellikle böbrek şeklindedir ve tipik olarak granülsüz bir yapı sergilerken bol miktarda **sitoplazma** (cytoplasm) barındırır. Bu hücreler, nötrofillerin sahip olduğu süpürge işlevini paylaşarak yabancı etkenleri fagositoz ile yutma yeteneği gösterir ancak ömürleri nötrofillere kıyasla çok daha uzundur çünkü lizozomal içeriklerini yenileyebilirler. [18]\n\nMonositler kan dolaşımını terk edip dokulara göç ettiklerinde **doku makrofajları** (tissue macrophages) haline gelirler; bu dönüşüm, onların ölü hücre artıklarını temizlemesini ve mikroorganizmaları etkili bir şekilde saldırmasını sağlar ki bu görevleri nötrofiller tek başına aynı başarıyla yürütemez. Dokulara kalıcı olarak yerleşen bu fagositik hücreler, yerleştikleri organa bağlı olarak özel isimler alabilirler; örneğin karaciğerde yerleşen sabit makrofajlar **Kupffer hücreleri** (Kupffer cells) olarak adlandırılır. [19]\n\nDoku makrofajları haline gelen monositler, patojen parçalarını **T hücreleri** (T cells) yapısına sunarak bu etkenlerin ileride yeniden tanınmasını ve öldürülmesini sağlarken, bu durum aynı zamanda bir **antikor yanıtı** (antibody response) oluşturulmasını tetikler. Fagositik sistemin temel halkalarından biri olan monositler ve makrofajlar, miyeloid soy hattından köken alarak vücudu enfeksiyonlara ve hastalıklara karşı koruma görevini sürdürürler. [20]\n\n## T ve B Lenfositlerin Gelişimi ile Adaptif Bağışıklık\nLenfositler lenf sisteminde kanda olduğundan çok daha yaygın biçimde bulunurlar, koyu boyanan ve genellikle dış merkezli yerleşim gösteren bir çekirdek ile nispeten az miktarda sitoplazmadan oluşan karakteristik fiziksel özellikleriyle ayırt edilirler. Bu hücreler, vücudun edinilmiş bağışıklık yanıtının temel taşıyıcıları olup T lenfositleri (T cells), B lenfositleri (**B hücreleri** - B cells) ve doğal katil hücreler olarak alt tiplere ayrılırlar. Gelişim süreçleri ve işlevsel yetkinlik kazanmaları, adaptif bağışıklığın özgül antijen tanıma ve bellek oluşturma mekanizmalarını doğrudan belirler. [21]\n\n\nT hücreleri yüzeylerinde taşıdıkları reseptörler ve yardımcı moleküllere göre iki ana gruba ayrılır; bunlardan CD4 molekülü bulunduranlar **CD4+ yardımcı T hücreleri** (CD4+ T helper cells) olarak adlandırılır. Bu hücreler üzerindeki T hücre reseptörleri ile CD4 molekülleri, antijen sunucu hücrelerin yüzeyindeki **başlıca doku uyum kompleksi** (major histocompatibility complex - MHC) sınıf II molekülleri tarafından sunulan antijenik peptidlere bağlanır. Yardımcı T hücreleri, immün yanıtı koordine etmeye yardımcı sitokinler üretir ve HIV enfeksiyonunda bireyin bağışıklık sistemi bütünlüğünü belirleyen temel indeks olarak kullanılır. [22]\n\n\nYüzeylerinde CD8 co-reseptörü bulunduran diğer grup ise **CD8+ sitotoksik T hücreleri** (CD8+ cytotoxic T cells) olarak adlandırılır ve bu yapılar virüs bulaşmış ya da tümör hücrelerinin MHC I kompleksi üzerinde sundukları antijenleri tanıyıp onları yok eder. Neredeyse tüm çekirdekli hücreler MHC I moleküllerini sergiler, bu da sitotoksik T hücrelerinin vücudun hemen her dokusundaki anormal hücreleri denetlemesini ve ortadan kaldırmasını sağlar. Bu mekanizma aksarsa, mutant veya enfekte hücreler bağışıklık denetiminden kaçarak malign projelere veya kronik enfeksiyonlara yol açabilir. [23]\n\n\nLenfosit soy hattının diğer bir temel elemanı olan B hücreleri, patojenlere bağlanabilen, onların istilasını bloke eden, kompleman sistemini aktive eden ve patojen yıkımını artıran antikorlar üretir. Bu üretim sürecinde B hücreleri, immünolojik uyarı sonrasında özelleşmiş **plazma hücreleri** (plasma cells) haline dönüşerek yüksek miktarda antikor salgılarlar. Antikor üretimi, bağışıklık sisteminin hedef patojeni moleküler düzeyde sararak etkisiz hâle getirmesini sağlayan en kritik adaptif yanıttır. [24]\n\n\nAdaptif bağışıklığın işleyişinde, vücuda giren sayısız farklı antijene karşı yalnızca o antijene özgü reseptör taşıyan lenfositlerin seçilip çoğaltılması süreci olan **klonal seleksiyon** (clonal selection) hayati önem taşır. Uyarılan lenfositler hızla çoğalarak belirli bir patojene karşı savaşacak orduyu kurarlar ve bu sürecin bir kısmı gelecekteki olası karşılaşmalar için **bellek B hücreleri** (memory B cells) ile bellek T hücrelerine dönüşerek uzun süreli bağışıklık hafızası sağlar. Bu seçilim ve çoğaltılma döngüsünün kusursuz işlemesi, vücudun daha önce karşılaştığı etkenlere karşı çok daha hızlı ve şiddetli bir ikincil yanıt vermesini garanti eder. [25]\n\n## Doğal Katil (NK) Hücreler ve Tümör Gözetimi\nDoğal katil hücreler, bağışıklık sisteminin doğuştan gelen (innat) kolunda yer alan ancak lenfoid soy hattından köken alan özel akyuvarlardır. Bu hücreler, vücutta virüs enfeksiyonuna uğramış veya kanserleşmiş hücreleri tespit edip ortadan kaldırarak tümör gözetimi yaparlar. Adaptif bağışıklığın aksine önceden antijen duyarlanmasına ihtiyaç duymazlar ve hedef hücreyi doğrudan tanıyıp imha etme kapasitesine sahiptirler. [26]\n\n\nHedef hücrelerin tanınmasında en temel mekanizma, sağlıklı hücrelerin yüzeyinde bulunan **MHC sınıf I** (major histocompatibility complex class I) moleküllerinin varlığı veya yokluğudur. Neredeyse tüm çekirdekli vücut hücreleri normal koşullarda MHC sınıf I moleküllerini taşır ve bu durum doğal katil hücreler için bir \"beni öldürme\" sinyali işlevi görür. Ancak bir hücre virüsle enfekte olduğunda veya kanserleştiğinde, bu moleküllerin ekspresyonu azalır ya da kaybolur. [27]\n\n\nMHC sınıf I moleküllerinin yüzeyde azalması, doğal katil hücrelerin üzerindeki inhibitory (baskılayıcı) sinyallerin ortadan kalkmasına neden olur. Buna ek olarak, stres altındaki hücreler yüzeylerinde **MIC-A** (MHC class I polypeptide-related sequence A) gibi stres belirteçleri yukarı regüle ederler. Baskılayıcı sinyalin kalkması ve stres belirteçlerinin artması, doğal katil hücreyi aktive eden uyarıcı bir sinyal dengesi oluşturur. [28]\n\n\nAktivasyon sinyalini alan doğal katil hücre, hedef hücreye yaklaşarak sitoplazmik granüllerinde sakladığı **perforin** adlı proteini salgılar. Perforin molekülleri hedef hücrenin zarında polimerize olarak delikler (porlar) açar ve bu fiziksel bozulma hücrenin bütünlüğünü sarsar. Açılan bu porlar, aynı granüllerden salgılanan diğer enzimlerin hücre içine girmesi için bir geçit oluşturur. [29]\n\n\nPerforin porlarından içeri giren **granzim** adı verilen proteolitik enzimler, hedef hücrenin içindeki kaspad kaskadlarını tetikler. Bu enzimatik süreç, hücreyi kontrollü bir intihara sürükleyen programlı hücre ölümünü yani **apoptoz** mekanizmasını başlatır. Apoptoz sayesinde hedef hücre içeriğini dışarı sızdırmadan, iltihabi bir reaksiyona yol açmadan güvenli bir şekilde parça parça yok edilir; bu süreç aksarsa virüsler ve mutant hücreler kontrolsiz şekilde çoğalmaya devam eder. [30]\n\n## Akyuvar Sayı Anomalileri ve Klinik Yansımaları\nKan dolaşımındaki akyuvarların toplam miktarının referans aralıkların üst sınırını aşması durumu **lökositoz** olarak adlandırılır. Bu artış çoğunlukla iltihaplanma (enflamasyon) süreçlerinden kaynaklanır ve kemik iliğinde üretim artışı, kemik iliğindeki depolardan kana salınımın hızlanması, damar duvarlarına tutunmanın azalması ya da dokular tarafından tüketimin düşmesi gibi dört temel mekanizmayla tetiklenir. [31]\n\nBuna karşın, lökosit sayısının alt sınırın altına düşmesi **lökopeni** olarak tanımlanır ve bağışıklık sisteminin zayıfladığını gösterir. Akyuvar alt tipleri arasında en bol bulunan nötrofillerin miktarındaki düşüş ise **nötropeni** (veya granülositopeni) adını alır. Nötrofil düzeylerinin azalması genellikle kemik iliğindeki üretim yetersizliğinden veya kandan uzaklaştırma hızının artmasından kaynaklanır; daha seyrek olarak lenfosit sayısının düşmesi ise lenfopeni olarak gözlenir. [32]\n\nEnfeksiyon yanıtı sürecinde vücut, etkenlerle savaşmak için akyuvarlarını hızla seferber eder. Sağlıklı bağışıklık yanıtlarının bir parçası olarak gelişen lökositoz normal kabul edilirken, neoplastik veya otoimmün kökenli olduğunda anormaldir. Nötrofil sayısının artmasıyla karakterize olan **nötrofilia**, sıklıkla enfeksiyonlar veya kronik iltihabi durumlar gibi ikincil nedenlerle ortaya çıkar ve kandaki mutlak nötrofil sayısının yükselmesini ifade eder. [33]\n\nAkyuvar sayılarındaki bu nicel sapmalar, kemik iliği yetmezliği gibi ciddi tablolara da zemin hazırlayabilir. Kemik iliğinin yeterli hücre üretememesi veya kan hücrelerinin işlev bozuklukları, akyuvar yapımını doğrudan aksatır. Bu durum, vücudu fırsatçı enfeksiyonlara karşı savunmasız bırakarak klinik açıdan ağır tabloların ortaya çıkmasına neden olur. [34]\n\n## Hematolojik Kanserler ve Akyuvar Patolojileri\nAkyuvarların sayısal veya işlevsel bozuklukları, kan ve lenf sisteminde çeşitli patolojik tablolara yol açabilir. Bu bozukluklar nicel olarak fazla sayıya neden olan çoğalma bozuklukları veya yetersiz sayıya neden olan lökopeniler şeklinde iki yaygın kategoride incelenir [P1]. Akyuvarların neoplazileri iyi huylu olabilmekle birlikte sıklıkla kötü huyludur ve kan ile lenf tümörleri arasında **lösemi** ve **lenfoma** olarak sınıflandırılır [P1]. Bu iki kategori birbiriyle örtüşebilir ve genellikle birlikte gruplandırılır [P1]. [35]\n\n\nAkyuvarların kontrolsüz biçimde çoğalması, özellikle lösemi ve lenfoma türlerinde açıkça görülmektedir [P5]. Bu süreç, hücrelerin normal büyüme ve bölünme döngülerinden çıkarak durmaksızın çoğalmasıyla karakterize edilir [P5]. Kontrolsüz çoğalma sonucunda kemik iliği ve lenfoid dokular işlevsel olmayan anormal hücrelerle dolar ve normal kan hücrelerinin üretimi baskılanır [P7]. [36]\n\n\nKemik iliğindeki bu anormal ve **kontrolsüz çoğalma** süreçleri, olgunlaşmamış öncül hücrelerin kana salınmasına neden olur [P7]. Mikroskop altında veya laboratuvar incelemelerinde sıklıkla **blast hücreleri** adı verilen bu olgunlaşmamış, işlev göremeyen erken evre hücreler periferik kandaki yaymalarda saptanır [P2]. Blast hücrelerinin kanda ve ilikte birikmesi, bağışıklık sisteminin normal savunma mekanizmalarını felç eder [P7]. [37]\n\n\nKan ve lenf sisteminin neoplastik hastalıkları arasında yer alan **miyeloproliferatif hastalıklar**, miyeloid soy hattına ait hücrelerin kemik iliğinde aşırı ve bağımsız bir şekilde çoğalmasıyla kendini gösterir [P3]. Bu gruptaki bozukluklardan biri olan kronik miyelojenöz lösemi, nötrofil sayısının birincil nedenlerle artış gösterdiği durumlar arasında da sınıflandırılır [P3]. Bu tür hastalıklarda miyeloid kökenli hücrelerin yapım mekanizmaları kontrolden çıkarak dolaşımdaki hücre profilini kökten değiştirir [P3]. [38]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "White blood cells (scientific name leukocytes), also called immune cells or immunocytes, are cells of the immune system that are involved in protecting the body against both infectious disease and foreign entities."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "All white blood cells are produced and derived from multipotent cells in the bone marrow known as hematopoietic stem cells."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "All white blood cells have nuclei, which distinguishes them from the other blood cells, the anucleated red blood cells (RBCs) and platelets."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Types of white blood cells are granulocytes (neutrophils, eosinophils, and basophils), and agranulocytes (monocytes, and lymphocytes (T cells and B cells))."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "All white blood cells are produced and derived from multipotent cells in the bone marrow known as hematopoietic stem cells."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Myeloid cells (myelocytes) include neutrophils, eosinophils, mast cells, basophils, and monocytes."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Lymphoid cells (lymphocytes) include T cells (subdivided into helper T cells, memory T cells, cytotoxic T cells), B cells (subdivided into plasma cells and memory B cells), and natural killer cells."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Historically, white blood cells were classified by their physical characteristics (granulocytes and agranulocytes), but this classification system is less frequently used now."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Granulocytes are distinguished from agranulocytes by their nucleus shape (lobed versus round, that is, polymorphonuclear versus mononuclear) and by their cytoplasm granules (present or absent, or more precisely, visible …"
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Neutrophils are the most abundant white blood cell, constituting 60–70% of the circulating leukocytes."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "They have a multi-lobed nucleus, which consists of three to five lobes connected by slender strands."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Neutrophils are active in phagocytosing bacteria and are present in large amount in the pus of wounds."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Eosinophils compose about 2–4% of white blood cells in circulating blood."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "They primarily deal with parasitic infections."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Basophils are chiefly responsible for allergic and antigen response by releasing the chemical histamine causing the dilation of blood vessels."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Heparin is an anticoagulant that inhibits blood clotting and promotes the movement of white blood cells into an area."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Basophils can also release chemical signals that attract eosinophils and neutrophils to an infection site."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Monocytes, the largest type of white blood cell, share the \"vacuum cleaner\" (phagocytosis) function of neutrophils, but are much longer lived as they have an extra role: they present pieces of pathogens to T cells so tha…"
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Monocytes eventually leave the bloodstream and become tissue macrophages, which remove dead cell debris as well as attack microorganisms."
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "they present pieces of pathogens to T cells so that the pathogens may be recognized again and killed."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Lymphocytes are much more common in the lymphatic system than in blood."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "T cells displaying co-receptor CD4 are known as CD4+ T cells."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "T cells displaying co-receptor CD8 are known as CD8+ T cells."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "B cells make antibodies that can bind to pathogens, block pathogen invasion, activate the complement system, and enhance pathogen destruction."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Lymphoid cells (lymphocytes) include T cells (subdivided into helper T cells, memory T cells, cytotoxic T cells), B cells (subdivided into plasma cells and memory B cells), and natural killer cells."
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Natural killer cells are able to kill cells of the body that do not display MHC class I molecules, or display stress markers such as MHC class I polypeptide–related sequence A (MIC-A)."
+   },
+   {
+    "n": 27,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Decreased expression of MHC class I and up-regulation of MIC-A can happen when cells are infected by a virus or become cancerous."
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Natural killer cells are able to kill cells of the body that do not display MHC class I molecules, or display stress markers such as MHC class I polypeptide–related sequence A (MIC-A)."
+   },
+   {
+    "n": 29,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Natural killer cells are able to kill cells of the body that do not display MHC class I molecules, or display stress markers such as MHC class I polypeptide–related sequence A (MIC-A)."
+   },
+   {
+    "n": 30,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Decreased expression of MHC class I and up-regulation of MIC-A can happen when cells are infected by a virus or become cancerous."
+   },
+   {
+    "n": 31,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "An increase in the number of white blood cells in circulation is called leukocytosis."
+   },
+   {
+    "n": 32,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "A range of disorders can cause decreases in white blood cells."
+   },
+   {
+    "n": 33,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Neutrophilia is an increase in the absolute neutrophil count in the peripheral circulation."
+   },
+   {
+    "n": 34,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Blood cell dysfunction – megaloblastic anemia, myelodysplasia, Bone marrow failure, Bone marrow transplant, acute leukemia"
+   },
+   {
+    "n": 35,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Neoplasia of white blood cells can be benign but is often malignant."
+   },
+   {
+    "n": 36,
+    "ad": "Vikipedi (Türkçe): Akyuvar",
+    "u": "https://tr.wikipedia.org/wiki/Akyuvar",
+    "tur": "Yorumlandı",
+    "alinti": "Lösemi ve lenfoma türlerinde akyuvarların kontrolsüz biçimde çoğalmasıdır."
+   },
+   {
+    "n": 37,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "An excess of white blood cells is usually due to infection or inflammation."
+   },
+   {
+    "n": 38,
+    "ad": "Wikipedia: White blood cell",
+    "u": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Leukemia (chronic myelogenous (CML)) and other myeloproliferative disorders"
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/White_blood_cell",
+   "https://tr.wikipedia.org/wiki/Akyuvar"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
