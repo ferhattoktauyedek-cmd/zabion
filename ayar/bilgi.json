@@ -24570,5 +24570,239 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n38": {
+  "baslik": "Sinir dokusu",
+  "baglanti": [
+   "Hücreler ve virüslerNöron",
+   "Hücreler ve virüslerKök hücre",
+   "do",
+   "n0",
+   "n39",
+   "n40",
+   "n41",
+   "n42",
+   "orhBeyin",
+   "orhOmurilik",
+   "orhSinirler",
+   "orhBeyincik",
+   "orhBeyin sapı",
+   "orhHipotalamus",
+   "siSinir sistemi",
+   "siSinir sistemiBeyin",
+   "siSinir sistemiOmurilik",
+   "siSinir sistemiSinirler",
+   "siSinir sistemiBeyincik",
+   "siSinir sistemiBeyin sapı",
+   "siEndokrin sistemiHipotalamus",
+   "siDuyu sistemi",
+   "siDuyu sistemiGöz",
+   "siDuyu sistemiKulak",
+   "siDuyu sistemiBurun",
+   "siDuyu sistemiDil",
+   "siDuyu sistemiDeri",
+   "MekanizmaSinir iletimi",
+   "MekanizmaDinlenme potansiyeli",
+   "MekanizmaAksiyon potansiyeli",
+   "MekanizmaSinaptik iletim",
+   "MekanizmaNörulasyon"
+  ],
+  "metin": "## Sinir Dokusunun Genel Mimarisi\nSinir dokusu, vücut fonksiyonlarını ve aktivitelerini düzenleyen ve kontrol eden sinir sisteminin ana doku bileşenidir. Bu sistemin temel işlevleri arasında duyusal girdilerin alınması, bilgilerin entegrasyonu, kas ve bezlerin kontrolü, homeostazisin sağlanması ve zihinsel aktivitelerin yürütülmesi yer alır. [1]\n\nYapısal ve anatomik olarak sinir sistemi iki ana bileşene ayrılır: Beyin ve omurilikten oluşan merkezi sinir sistemi ile dallanan çevresel sinirlerden oluşan çevresel sinir sistemi. Sinir dokusu, sinirsel uyarıları alan ve bunları merkeze ileten ya da merkezden uzaklaştıran **nöron** (sinir hücresi) ile bu uyarıların yayılımına yardımcı olan ve nöronlara besin sağlayan **nöroglia** (glial hücre veya glia) adı verilen hücrelerden oluşur. [2]\n\nSinir sisteminin yürüttüğü bu karmaşık iletişim ağı, doku genelinde elektriksel sinyallerin iletilmesi temeline dayanır. Dokunun temel işlevsel rolü, vücudun iç ve dış çevresinden gelen bilgileri işlemek ve organ sistemleri arasında kesintisiz bir koordinasyon kurmaktır. [3]\n\n## Nöron Yapısı ve Hücre Bileşenleri\nHücre gövdesi bir hücre membranı ile kaplıdır ve merkezinde çekirdek bulunur. Bu merkezi yapı, protein sentezi ve hücresel metabolizmanın yönetildiği ana yönetim merkezidir ve aksaması durumunda hücre yaşamsal faaliyetlerini sürdüremez. [4]\n\nNöronlar, elektrokimyasal sinyalleri almak ve iletmek için özelleşmiş **soma** (hücre gövdesi), **dendrit** ve **akson** bölgelerinden oluşur. Hücre gövdesinden çıkan ince ve dallanan uzantılar olan dendritler, elektrokimyasal sinyalleri alarak hücre içi voltaj değişikliği yaratır; aksonlar ise bu aksiyon potansiyelini hücre gövdesinden uzaklaştırarak bir sonraki hücreye taşır. Bu mekanizma aksarsa sinirsel iletişim kesintiye uğrar ve bilgi akışı durur. [5]\n\nHücre gövdesindeki sitoplazmada protein sentezinden sorumlu **Nissl cisimcikleri** bulunur ve hücre gövdesindeki **nörofilamentler** dendritlerden aksonlara doğru uzanır. Bu iskelet elemanları ve organeller, uzantıların yapısal bütünlüğünü koruyarak moleküler taşımayı sağlar; aksi takdirde uzun uzantıların beslenmesi ve yenilenmesi imkansız hale gelir. [6]\n\n## Nöron Sınıflandırması\nNöronlar, yapısal ve işlevsel olmak üzere iki temel kategoriye ayrılır ve bu sınıflandırma hücrelerin morfolojik özelliklerini doğrudan belirler. Yapısal sınıflandırmada hücre gövdesinden çıkan uzantıların sayısı esas alınırken, işlevsel kategoride hücrelerin sinyalleri taşıdığı yön ve oynadığı rol dikkate alınır; aksi takdirde sinir sistemi içindeki bilgi akışının yönü ve organizasyonu anlaşılmaz hale gelir. Bu sınıflandırmalar sayesinde, milyarlarca sinir hücresinin ağ içindeki özgül görevleri ve bağlantı biçimleri sistematik olarak incelenebilir.\n\nDİPNOT: P2 | KULLANILDI | Neurons are classified both functionally and structurally.\n\nYapısal olarak **multipolar nöron**, hücre gövdesinden çıkan üç veya daha fazla uzantıya sahip olan ve insanda en yaygın bulunan nöron türüdür. Bu grup, tüm nöronların yüzde doksan dokuzundan fazlasını oluşturur ve merkezi sinir sistemindeki **ara nöron** ile motor nöronları kapsar. Uzantı sayısının fazla olması, bu hücrelerin çok sayıda farklı sinyali aynı anda alıp bütünleştirmesini sağlar; aksi durumda karmaşık merkezi sinir sistemi işlevleri ve sinaptik ağ bağlantıları kurulamazdı.\n\nDİPNOT: P1 | KULLANILDI | Multipolar neurons: Have 3 or more processes coming off the soma (cell body). They are the major neuron type in the CNS and include interneurons and motor neurons.\n\nBir diğer yapısal tip olan **bipolar nöron**, hücre gövdesinden çıkan biri akson diğeri dendrit olmak üzere yalnızca iki uzantıya sahip, halkasal şekilli hücrelerdir. Bu gruptaki nöronlar çok hızlı büyür ve örneğin gözdeki ışık algılayan retinada yer alarak görsel duyusal bilgilenmeyi sağlar. Uzantıların bu ikili düzeni, sinyallerin doğrudan ve kesintisiz bir hat üzerinden hızla iletilmesine aracılık eder; bu yapı aksarsa duyusal girdilerin işlenme hızı ve netliği düşer.\n\nDİPNOT: P4 | KULLANILDI | Bipolar nöronlar halkasal şekillidirler. Bir akson ve bir dendritleri vardır. Gözdeki ışık algılayan retina buna örnek verilebilir.\n\nYapısal sınıflandırmanın üçüncü grubu olan **unipolar nöron** veya **pseudounipolar nöron**, hücre gövdesinden çıkarak akson ve dendrit kollarına ayrılan tek bir uzantıya sahip duyusal nöronlardır. Bu tek kök, iki kola ayrılarak çevreden gelen uyarıları doğrudan merkezi sinir sistemine iletir ve mesafe kaybetmeden hızlı bir iletim sağlar; aksi takdirde çevresel duyusal bilgilerin merkeze ulaşmasında gecikmeler yaşanırdı.\n\nDİPNOT: P1 | KULLANILDI | Pseudounipolar neurons: Sensory neurons that have one process that splits into two branches, forming the axon and dendrite\n\nİşlevsel sınıflandırmada ise ilk grup olan **duyusal nöron**, çevreden gelen duyusal bilgileri eferent sinir lifleri yerine aksiyon potansiyeli biçiminde çevresel sinir sisteminden merkezi sinir sistemine taşıyan afferent hücrelerdir. Bu iletim mekanizması, vücudun dış ve iç ortamdaki değişiklikleri algılamasını mümkün kılar; bu işlev aksarsa organizma çevresel uyarıları fark edemez ve duyusal bütünlük kaybolur.\n\nDİPNOT: P2 | KULLANILDI | Sensory neurons (afferent): Relay sensory information in the form of an action potential (nerve impulse) from the PNS to the CNS\n\nİşlevsel sınıflandırmanın son ayağını oluşturan **motor nöron**, aksiyon potansiyellerini merkezi sinir sisteminden dışarıya, kaslar ve bezler gibi uygun **efektör** organlara ileten eferent hücrelerdir. Bu hücreler hedeflenen dokularda kasılma veya salgı üretme gibi hareketleri başlatır; aksi takdirde merkezi sinir sisteminde üretilen komutlar kaslara ulaşamaz ve istemli ya da istemsiz hiçbir fiziksel hareket gerçekleştirilemezdi.\n\nDİPNOT: P2 | KULLANILDI | Motor neurons (efferent): Relay an action potential out of the CNS to the proper effector (muscles, glands)\n\n## Nöroglia Hücreleri ve Destek Dokular\nSinir dokusunun hücresel bileşenleri arasında yer alan **nöroglia** hücreleri, sinir dokusundaki nöron olmayan ve nöronlara çeşitli kritik destek işlevleri sağlayan hücrelerdir. Bu hücreler nöronlardan daha küçüktür ve işlevlerine göre yapılarda çeşitlilik gösterir. Nöronların düzgün çalışabilmesi ve metabolik dengesini koruyabilmesi bu destek hücrelerinin varlığına doğrudan bağlıdır. [7]\n\n\nMerkezi sinir sisteminde (MSS) bulunan temel glia tiplerinden biri olan **astrosit**, çok sayıda uzantıya sahip, yıldız biçimli bir makroglia hücresidir ve beyindeki en bol hücre tipidir. Bu hücreler, sağlıklı bir MSS için yapısal olarak vazgeçilmezdir ve hücre dışı alandaki iyonların ile nörotransmitterlerin temizlenmesi, nöronlara trofik ve metabolik destek sağlanması, kan akışının düzenlenmesi ile interstisyel sıvının drenajı gibi birçok homeostatik rolü yerine getirir. Bu homeostatik görevler aksarsa, nöronların çevresindeki kimyasal denge bozulur ve sinirsel iletim zarar görür. [8]\n\n\nMerkezi sinir sisteminde yer alan bir diğer önemli glia türü olan **oligodendrosit**, çok az uzantıya sahip merkezi sinir sistemi hücreleridir ve bir nöronun aksonları üzerinde lipid tabanlı bir yalıtım sağlayan **miyelin kılıf** oluşturur. Bu yalıtım, aksiyon potansiyelinin akson boyunca seyahat etme hızını artırır. Eğer bu hücreler bağışıklık sistemi tarafından saldırıya uğrayıp yok olursa miyelin kılıf kaybolur ve elektrik uyarıları akson boyunca çok daha yavaş hareket eder. [9]\n\n\nMerkezi sinir sistemindeki bir diğer hücre grubu olan **mikroglia** hücreleri, merkezi sinir sistemi için birincil bağışıklık sistemini oluşturan makrofaj hücreleridir ve tüm nöroglial hücreler arasındaki en küçük boyuta sahip olanlardır. Bu hücreler fizyolojik koşullarda beyin homeostazını korurken, patolojik durumlarda savunma tepkilerine katılarak hasarlı hücreleri veya artıkları temizler. Bu savunma mekanizması aksarsa dokuda hücresel artık birikimi artar ve patolojik süreçler derinleşir. [10]\n\n\nÇevresel sinir sisteminde (ÇSS) oligodendrositlerin işlevsel eşdeğeri olarak görev yapan **Schwann hücresi**, aksonların korunmasına yardımcı olur ve çevresel sinir sisteminde miyelin kılıfları oluşturur. Bu hücreler aksonların etrafını sararak çevresel sinirlerin bütünlüğünü ve iletim hızını destekler; bu durum aksarsa çevresel sinir iletimi ve motor işlevler bozulur. Çevresel sinir sistemindeki gangliyonlarda ise nöron hücre gövdelerinin yüzeyini **uydu glial hücre (satellite glial cell)** adı verilen hücreler kaplar ve bu hücreler nöronal gövdelerin çevresinde destekleyici bir mikroçevre kurar. [11]\n\n## Miyelinleşme ve Sinir Lifleri\nAksonların etrafını saran ve lipid tabanlı bir izolasyon sağlayan **miyelin kılıf**, sinir sistemi boyunca elektriksel sinyallerin (aksiyon potansiyelinin) iletim hızını artıran özelleşmiş bir yapıdır. Bu koruyucu kılıf, nöral filamentlerle yakın temas kurarak aksonları sarar ve eksiksiz “O” halkaları oluşturan katmanlı miyelin tabakaları meydana getirir. Merkezi sinir sisteminde oligodendrositler, çevresel sinir sisteminde ise Schwann hücreleri bu lipid tabanlı izolasyonun oluşumunu sağlar; bu mekanizma aksarsa elektrik sinyallerinin aktarımı bozulur ve iletim hızı belirgin biçimde yavaşlar. [12]\n\n\nMerkezi sinir sisteminde miyelin kılıfı üreten hücreler olan **oligodendrositler**, aksonların etrafında çok katmanlı lipidik bir membran oluşturan ve aksiyon potansiyellerinin etkin bir şekilde yayılmasına olanak tanıyan kritik hücrelerdir. Oligodendrositlerin sağlıklı işlev görmesi ve miyelin üretimi sinir hücrelerinin mesaj iletimi için zorunludur; bağışıklık sisteminin bu hücrelere saldırması sonucunda miyelin kılıfın kaybolması, elektrik impulslarının akson boyunca çok daha yavaş ilerlemesine yol açar. [13]\n\n\nAksonlar boyunca miyelin kılıfın kesintisiz devam etmediği, hücresel yapının kesintiye uğradığı noktalara **Ranvier boğumu** adı verilir. Bu boğumlar ve miyelinli bölgeler sayesinde sinir impulsları akson boyunca düz bir hat üzerinde yavaşça ilerlemek yerine boğumdan boğuma sıçrayarak yol alır; **tuzuksal iletim** olarak adlandırılan bu mekanizma sinir iletim hızını ve etkinliğini katbekat artırır. Bu iletim süreci aksarsa sinyallerin hedef organlara zamanında ulaşması engellenir ve motor ile duysal işlevlerde aksamalar meydana gelir. [14]\n\n## Sinapslar ve Nörotransmitter Salınımı\nSinir hücrelerinin birbirleriyle veya nöron olmayan hücrelerle yaptıkları bağlara **sinaps** denir. Bu yapılar, bir aksonun dallarının ucunda veya başka bir nöronun dendritlerinde bulunur; hücreler birbirleriyle oldukça yakın konumda yer almasına karşın aralarında doğrudan bir fiziksel temas bulunmaz. Bu anatomik süreksizlik, elektriksel sinyallerin doğrudan geçişini engellediği için iletişimin kimyasal aracılarla sürdürülmesini zorunlu kılar. [15]\n\nAksonun ampul biçimindeki son kısmına **akson terminali** adı verilir ve bu terminal, sonraki nöronun dendritinden küçük bir boşlukla ayrılır. **Sinaptik aralık** olarak adlandırılan bu dar extracellular (hücre dışı) boşluk, sinyalin kesintisiz bir sonraki hücreye aktarım yeridir. Aksiyon potansiyeli akson terminaline ulaştığı anda, bu elektriksel uyarı tetikleyici bir rol oynar ve sinaps üzerinden **nörotransmitter** adı verilen kimyasalların salınmasını sağlar. Salınan bu kimyasal aracılar sinaptik aralıktan karşıya geçerek hedef hücrenin zarındaki post-synaptic (postsinaptik) reseptörlere bağlanır ve böylece sinirsel impulsu sürdürür. [16]\n\nKimyasal iletim sürecinin kusursuz işleyebilmesi için sinaps çevresindeki moleküler ve hücresel bileşenlerin dengede olması gerekir. Astrositler, ince periferik uzantıları olan yaprakcıklar (leaflets) aracılığıyla sinapslarla doğrudan temas kurarak sinaptik aralığın homeostazının kontrolüne katılır. Bu mekanizma aksarsa, örneğin astrositlerdeki belirli moleküler yapılar tükenirse, astrosit uzantılarının sinaptik aralıkla etkileşimi bozulur; bu durum dendritik dikenlerin yoğunluğunun artmasına ve postsinaptik yoğunlukların boyutunun küçülmesine yol açar. [17]\n\n## Merkezi Sinir Sistemi Anatomisi ve Koruma Mekanizmaları\nMerkezi sinir sistemi, beyin ve omurilik yapılarından oluşur ve bu yapılar kafatası ile omurga kanalı gibi kemik yapılar tarafından mekanik olarak çevrelenmiştir. Bu koruyucu kemik kılıf, merkezi sinir sistemine azami düzeyde dışsal destek sağlar. Anatomik olarak beyin ve omurilik, vücudun geri kalanından büyük ölçüde ayrılmış durumdadır. [18]\n\nMerkezi sinir sistemini saran ve onu vücudun geri kalanından ayıran yapı, **meninges** adı verilen üç katmanlı koruyucu zarlar örtüsüdür. Bu zar zarfı; besleyici maddelerin ve kritik elektrolitlerin geçişini kontrol ederken, toksin, bakteri ve virüs gibi potansiyel olarak zararlı maddelerin girişini engeller. En dışta yer alan kalın katman **dura mater** olarak adlandırılır ve bu sert zar beyin ile omuriliği korumanın yanı sıra beyinden kalbe kan taşıyan damar benzeri yapılar barındırır. [19]\n\nMeninges katmanlarının ortasında ağsı bir yapıya sahip olan **arachnoid mater** yer alır ve bu tabakanın altında beyin omurilik sıvısı bulunur. En içte ise beyin ve omuriliği sıfır boşlukla streç film gibi saran ve doğrudan temas eden **pia mater** katmanı yer alır. Arachnoid mater ile pia mater arasındaki boşluk, **beyin-omurilik sıvısı (BOS)** ile doludur ve bu sıvı, **ventriküller** adı verilen sıvı dolu bölmelerdeki **koroid pleksus** adlı doku tarafından üretilir. [20]\n\nBeyin bu sıvının içerisinde yüzer; bu sayede BOS, bir yastık ve şok emici gibi işlev görerek beyni nötr olarak yüzer hale getirir. Beyin-omurilik sıvısının bir diğer temel işlevi ise kimyasal maddelerin beyin içerisinde ve omuriliğe doğru dolaşımını sağlamaktır. Bütün beyin yalnızca yaklaşık 8.5 yemek kaşığı miktarında BOS içermesine rağmen, bu sıvı ventriküllerde sürekli olarak üretilir. [21]\n\nVentriküllerden birinin tıkanması durumunda BOS birikerek şişmeye yol açar ve beyin kafatasına doğru itilir. **Hidrosefali** adı verilen bu şişme durumu; nöbetlere, bilişsel problemlere ve sıvı ile basıncın uzaklaştırılması için bir şant yerleştirilmediği takdirde ölüme neden olabilir. [22]\n\n## Çevresel Sinir Sistemi ve Bağ Dokusu Kılıfları\nÇevresel sinir sistemi, kafatası ve omurilik kanalını oluşturan kemik yapıların dışında kalan ve tüm vücuda yayılan geniş bir nöron ağından meydana gelir. Bu ağ, vücut işlevlerini bilinçli bir kontrol olmaksızın yöneten **otonom sinir sistemi** ile uyarıları deriden ve kaslardan merkezi sinir sistemine ileten ve oradan gelen motor komutları kaslara gönderen duyusal-somatik sinir sisteminden oluşur. Bu iki işlevsel bileşen, merkezi sinir sistemi ile vücudun geri kalanı arasındaki kesintisiz iletişimi sağlar; bu durum, merkezi sinir sistemini bir elektrik santraline ve çevresel sinir sistemini ise bireysel evlere giden kablolara benzetir. Bu benzetmenin sınırı, çevresel sinir sisteminin yalnızca pasif bir iletken olmayıp aynı zamanda yerel refleksleri ve otonom denetimleri de yöneten karmaşık bir ağ olmasıdır; kablo benzetmesi yalnızca iletim işlevini açıklar. Eğer bu iletim ağı kesintiye uğrarsa veya zarar görürse, merkezi sinir sisteminin ürettiği sinyaller hedefe ulaşamaz, bu da duyu kaybına, zayıflığa ve felce yol açar. [23]\n\n\nÇevresel sinirler, yapısal olarak miyelinli ve miyelinsiz akson demetleri ile çevrede bu aksonları destekleyen Schwann hücrelerinden ve onları saran özelleşmiş **bağ dokusu** kılıflarından oluşur. Bu sinirlerin organizasyonunda üç temel bağ dokusu katmanı bulunur ve bu katmanlar içten dışa doğru sırasıyla **endonöryum**, **perinöryum** ve **epinöryum** adını alır. Bu katmanlaşma, hassas sinir liflerinin mekanik gerilmelere karşı dayanıklılığını artırırken aynı zamanda metabolik alışverişi ve zararlı maddelerin geçişini kontrol eder. Aksama durumunda, bu koruyucu kılıfların hasar görmesi akson bütünlüğünün bozulmasına ve nöropatik ağrılara neden olur. [24]\n\n\nEn içteki katman olan **endonöryum**, her bir sinir aksonunu veya lifini doğrudan saran ince, zarif ve koruyucu bir bağ dokusu kılıfıdır; bu yapı aynı zamanda endonöryal tüp veya kanal olarak da adlandırılır. Bu katman, her bir aksonun çevresinde bireysel bir mikro çevre oluşturarak liflerin beslenmesini ve elektriksel yalıtımını destekler. Eğer endonöryum tabakası hasar görürse, içindeki akson dış etkenlere karşı savunmasız kalır ve rejenere olma yeteneği zayıflar. [25]\n\n\nBirden fazla aksonu içeren her bir sinir demeti ise **perinöryum** adı verilen, yedi veya sekiz eş merkezli katmandan oluşan lamel düzenine sahip bir bağ dokusuyla çevrelenmiştir. Bu özel yapı, sinir liflerinin korunmasında ve desteklenmesinde kritik bir rol oynar; aynı zamanda büyük moleküllerin epinöryumdan sinir demetinin içine geçişini engelleyen bir bariyer görevi görür. Perinöryal bariyerin işlevini yitirmesi, toksik maddelerin sinir demetine sızmasına ve iletim bozukluklarına yol açabilir. [26]\n\n\nTüm çevresel siniri en dıştan çevreleyen ve bir kılıf gibi kuşatan en dıştaki katman **epinöryum** olarak adlandırılır ve yoğun bağ dokusundan oluşur. Bu en dış tabaka, sinirin bükülme ve çekme gibi mekanik streslere karşı direncini artırarak içindeki tüm demetleri bütünlük içinde tutar. Epinöryumun zedelenmesi veya sıkışması, tüm sinir trunkusunun beslenmesini ve işlevini olumsuz yönde etkiler.",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "The nervous system regulates and controls body functions and activity."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "It consists of two parts: the central nervous system (CNS) comprising the brain and spinal cord, and the peripheral nervous system (PNS) comprising the branching peripheral nerves."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "The function of nervous tissue is to form the communication network of the nervous system by conducting electric signals across tissue."
+   },
+   {
+    "n": 4,
+    "ad": "Vikipedi (Türkçe): Sinir dokusu",
+    "u": "https://tr.wikipedia.org/wiki/Sinir_dokusu",
+    "tur": "Kullanıldı",
+    "alinti": "Hücre gövdesi bir hücre membranı ile kaplıdır ve merkezinde çekirdek bulunur."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Neurons are cells with specialized features that allow them to receive and facilitate nerve impulses, or action potentials, across their membrane to the next neuron."
+   },
+   {
+    "n": 6,
+    "ad": "Vikipedi (Türkçe): Sinir dokusu",
+    "u": "https://tr.wikipedia.org/wiki/Sinir_dokusu",
+    "tur": "Kullanıldı",
+    "alinti": "Nissl gövdesi, hücre gövdesindeki sitoplazmada bulunur. Hücre gövdesindeki nörofilametler dendritlerden aksonlara uzanır."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Neuroglia encompasses the non-neural cells in nervous tissue that provide various crucial supportive functions for neurons. They are smaller than neurons, and vary in structure according to their function."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Astrocytes: Star-shaped macroglial cells with many processes found in the CNS. They are the most abundant cell type in the brain, and are intrinsic to a healthy CNS."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Oligodendrocytes: CNS cells with very few processes. They form myelin sheaths on the axons of a neuron, which are lipid-based insulation that increases the speed at which the action potential, can travel down the axon."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Microglial cells: Microglia are macrophage cells that make up the primary immune system for the CNS. They are the smallest neuroglial cell."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Schwann cells: The PNS equivalent of oligodendrocytes, they help maintain axons and form myelin sheaths in the PNS."
+   },
+   {
+    "n": 12,
+    "ad": "Injectable Hydrogels for Nervous Tissue Repair-A Brief Review.",
+    "u": "https://europepmc.org/article/PMC/PMC10970171",
+    "tur": "Kullanıldı",
+    "alinti": "Figure 10A displays intimate contact between the neural filaments and the myelin sheath (Figure 10A), while Figure 8b shows images of a transversal section where the MBP+ myelin sheath displays entire “O” rings, encircli…"
+   },
+   {
+    "n": 13,
+    "ad": "OpenStax Biology 2e: Animal Primary Tissues (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "In multiple sclerosis, the immune system attacks the oligodendrocytes."
+   },
+   {
+    "n": 14,
+    "ad": "Vikipedi (Türkçe): Sinir dokusu",
+    "u": "https://tr.wikipedia.org/wiki/Sinir_dokusu",
+    "tur": "Kullanıldı",
+    "alinti": "Schwann hücreleri arasındaki boşluğa Ranvier boğumu denir."
+   },
+   {
+    "n": 15,
+    "ad": "Vikipedi (Türkçe): Sinir dokusu",
+    "u": "https://tr.wikipedia.org/wiki/Sinir_dokusu",
+    "tur": "Kullanıldı",
+    "alinti": "Sinir hücrelerinin (nöron) birbirleriyle veya nöron olmayan hücrelerle yaptıkları bağlara sinaps denir."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "The bulb-like end of the axon, called the axon terminal, is separated from the dendrite of the following neuron by a small gap called a synaptic cleft."
+   },
+   {
+    "n": 17,
+    "ad": "Expression of CD44 and Its Spliced Variants: Innate and Inducible Roles in Nervous Tissue Cells and Their Environment.",
+    "u": "https://europepmc.org/article/PMC/PMC12427760",
+    "tur": "Kullanıldı",
+    "alinti": "In particular, astrocytes contact synapses with thin peripheral processes known as leaflets, participating in the control of the homeostasis of the synaptic cleft [56,143]."
+   },
+   {
+    "n": 18,
+    "ad": "Vikikitap (İngilizce): Nervous tissue",
+    "u": "https://en.wikibooks.org/wiki/General_Anatomy/Nervous_System/Anatomical_compartmentalization",
+    "tur": "Kullanıldı",
+    "alinti": "The CNS is enclosed by bony structures – the skull (Cranium) and the vertebral canal (Canalis vertebralis) – in order to provide maximal mechanical shelter."
+   },
+   {
+    "n": 19,
+    "ad": "Vikikitap (İngilizce): Nervous tissue",
+    "u": "https://en.wikibooks.org/wiki/General_Anatomy/Nervous_System/Anatomical_compartmentalization",
+    "tur": "Kullanıldı",
+    "alinti": "Furthermore, at the microscopical level all parts of the CNS are ensheated with a specific tissue, the meninges, that almost completely separate the CNS from the rest of the body."
+   },
+   {
+    "n": 20,
+    "ad": "OpenStax Biology 2e: The Central Nervous System (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The middle layer is the web-like arachnoid mater."
+   },
+   {
+    "n": 21,
+    "ad": "OpenStax Biology 2e: The Central Nervous System (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "The brain floats in CSF, which acts as a cushion and shock absorber and makes the brain neutrally buoyant."
+   },
+   {
+    "n": 22,
+    "ad": "OpenStax Biology 2e: The Central Nervous System (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "This creates a problem when a ventricle is blocked—the CSF builds up and creates swelling and the brain is pushed against the skull."
+   },
+   {
+    "n": 23,
+    "ad": "Vikikitap (İngilizce): Nervous tissue",
+    "u": "https://en.wikibooks.org/wiki/General_Anatomy/Nervous_System/Anatomical_compartmentalization",
+    "tur": "Kullanıldı",
+    "alinti": "PNS is an extent network of neurons that spreads the whole body and is out of bony structures – the skull (Cranium) and the vertebral canal (Canalis vertebralis)."
+   },
+   {
+    "n": 24,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Nerves are composed of myelinated and unmyelinated axons, Schwann cells surrounded by connective tissue."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Each nerve axon, or fiber is surrounded by the endoneurium, which is also called the endoneurial tube, channel or sheath."
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: Nervous tissue",
+    "u": "https://en.wikipedia.org/wiki/Nervous_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Each nerve fascicle containing one or more axons, is enclosed by the perineurium, a connective tissue having a lamellar arrangement in seven or eight concentric layers."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Nervous_tissue",
+   "https://tr.wikipedia.org/wiki/Sinir_dokusu",
+   "https://europepmc.org/article/PMC/PMC10970171",
+   "https://openstax.org/details/books/biology-2e",
+   "https://europepmc.org/article/PMC/PMC12427760",
+   "https://en.wikibooks.org/wiki/General_Anatomy/Nervous_System/Anatomical_compartmentalization"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
