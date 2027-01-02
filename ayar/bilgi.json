@@ -22033,5 +22033,54 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n30": {
+  "baslik": "Fibröz kıkırdak",
+  "baglanti": [
+   "g1",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "do",
+   "n0",
+   "n22",
+   "n27",
+   "orhEklem",
+   "siİskelet sistemi",
+   "siİskelet sistemiEklem"
+  ],
+  "metin": "## Fibröz kıkırdağın genel tanımı, çözdüğü biyomekanik sorun ve hiyerarşik konumu\nFibröz kıkırdak, beyaz lifli doku ile kıkırdak dokunun değişen oranlardaki karışımından oluşan özel bir kıkırdak tipidir ve bu iki bileşenden ilkinden sertliğini ve dayanıklılığını, ikincisinden ise esnekliğini alır. [1]\n\n\nBu doku, omurgalar arası disklerde, pelvis kemikleri arasındaki pubik simfizde, manubriosternal eklemde ve tendon ile ligamentlerin kemiklere birleştiği noktalarda bulunarak mekanik gerilme ve basınca karşı direnç ihtiyacını moleküler ve dokusal düzeyde çözer.\n\n\nHiyalin kıkırdaktan farklı olarak fibröz kıkırdak, normal **Tip II kolajen** liflerinin yanı sıra bol miktarda **Tip I kolajen** içerir ve hücre dışı matrisi temel olarak **kondroblast** hücreleri tarafından salgılanan Tip I kolajenden kurulur. [2]\n\n\nYapısal ve işlevsel olarak hiyalin ve elastik kıkırdaktan ayrılan fibröz kıkırdak, yoğun kıkırdak doku ile hiyalin kıkırdak doku arasında bir karakter sergiler. [3]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Fibrocartilage",
+    "u": "https://en.wikipedia.org/wiki/Fibrocartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Fibrocartilage consists of a mixture of white fibrous tissue and cartilaginous tissue in various proportions."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Fibrocartilage",
+    "u": "https://en.wikipedia.org/wiki/Fibrocartilage",
+    "tur": "Kullanıldı",
+    "alinti": "It is the only type of cartilage that contains type I collagen in addition to the normal type II."
+   },
+   {
+    "n": 3,
+    "ad": "Vikipedi (Türkçe): Fibröz kıkırdak",
+    "u": "https://tr.wikipedia.org/wiki/K%C4%B1k%C4%B1rdak_doku",
+    "tur": "Kullanıldı",
+    "alinti": "Fibröz kıkırdağın yoğun kıkırdak doku ile hiyalin kıkırdak doku arasında bir karakteri vardır."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Fibrocartilage",
+   "https://tr.wikipedia.org/wiki/K%C4%B1k%C4%B1rdak_doku"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
