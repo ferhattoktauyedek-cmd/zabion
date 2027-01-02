@@ -25729,5 +25729,303 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n43": {
+  "baslik": "Bitki dokuları",
+  "baglanti": [
+   "g6",
+   "OrganellerKloroplast",
+   "OrganellerHücre duvarı",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerBitki hücresi",
+   "do",
+   "n44",
+   "n45",
+   "n46",
+   "n47",
+   "n48",
+   "n49",
+   "n50",
+   "n51",
+   "n52",
+   "n53",
+   "n54",
+   "n55",
+   "n56",
+   "n57",
+   "n58",
+   "n59",
+   "n60",
+   "n61",
+   "n62",
+   "n63",
+   "n64",
+   "n65",
+   "n66",
+   "n67",
+   "n68",
+   "n69",
+   "n70",
+   "n71",
+   "n72",
+   "n73",
+   "n74",
+   "n75",
+   "n76",
+   "n77",
+   "n78",
+   "n79",
+   "orb",
+   "orbKök",
+   "orbGövde",
+   "orbYaprak",
+   "orbÇiçek",
+   "orbMeyve",
+   "orbTohum",
+   "MekanizmaFotosentez",
+   "MekanizmaIşığa bağımlı tepkimeler",
+   "MekanizmaCalvin döngüsü",
+   "MekanizmaC4 ve CAM bitkileri",
+   "FilogeniBitkiler âlemi",
+   "EkolojiÜreticiler"
+  ],
+  "metin": "## Dokuların Evrimsel Kökeni ve Karasal Adaptasyon Sorunu\nSukul ortamlardan karaya geçiş süreci, bitkiler için köklü fizyolojik ve anatomik değişimleri zorunlu kılmıştır. Su ortamında hücrelerin etrafını sarmalayan sıvı ortam, madde taşınımını ve desteklenmeyi kolaylaştırırken, karasal ortam kuraklık, yerçekimi ve zararlı ışınım gibi çözülmesi gereken yeni engeller doğurmuştur. Bu geçişin başarılı olabilmesi için bitkiler, hücre zarından doku düzeyine kadar uzanan yeni hücresel adaptasyonlar geliştirmiştir.\n\n[P1] OpenStax Biology 2e: Early Plant Life (CC BY-NC-SA 4.0) | KULLANILDI | The most successful adaptation solution was the development of new structures that gave plants the advantage when colonizing new and dry environments.\n\nKarasal ekosistemlerde suyun havayla doğrudan temas etmesi, bitki hücrelerinde kuruma riskini sürekli kılmıştır. Hücre içi metabolik reaksiyonların gerçekleştiği ve küçük moleküllerin çözünüp dağıldığı sıvı ortamın korunması amacıyla, bitkiler yaprak ve gövdelerini dış etkenlerden koruyan **kutikula** adı verilen mumsu, suya dayanıklı tabakayı geliştirmiştir. Ancak bu tabaka aynı zamanda fotosentez için hayati önem taşıyan karbondioksitin hücre içine girişini engellediğinden, gaz ve su buharı alışverişini düzenleyen **stoma** gözenekleri evrimleşmiştir.\n\n[P9] OpenStax Biology 2e: Early Plant Life (CC BY-NC-SA 4.0) | KULLANILDI | In land plants, a waxy, waterproof cover called a cuticle protects the leaves and stems from desiccation.\n\nSu ortamında suyun kaldırma kuvveti sayesinde dik durabilen organizmalar, havaya geçtiklerinde aynı desteği bulamamıştır. Boyca uzayarak ışıktan daha fazla yararlanmak isteyen bitkiler, havada dik durabilmek ve gövdeyi desteklemek amacıyla hücre çeperlerinde **lignin** adı verilen sert molekülleri biriktirmiştir. Bununla birlikte, tek hücreli alglerde görülen basit difüzyon süreci büyük bitkilerde yetersiz kaldığından, su ve çözünmüş maddelerin taşınmasını sağlayan **iletim doku** evrimleşmiştir.\n\n[P3] OpenStax Biology 2e: Early Plant Life (CC BY-NC-SA 4.0) | KULLANILDI | Because air offers substantially less support than water, land plants incorporated more rigid molecules in their stems (and later, tree trunks).\n\nSu molekülleri ultraviyole ışınlarını filtrelerken, karasal ortamda bitkiler doğrudan güneş ışığı bombardımanına maruz kalmıştır. Bu fotodinamik zararları önlemek adına bitkiler, UV dalga boylarını emen koruyucu **flavonoidler** ve diğer pigmentlerin sentez yollarını geliştirmiştir. Ayrıca, üreme sürecinde yüzme yeteneğini kaybeden erkek gametlerin hedefe ulaşması ve hassas embriyonun çevresel tehlikelerden korunması için yeni üreme stratejileri ortaya çıkmıştır.\n\n[P8] OpenStax Biology 2e: Early Plant Life (CC BY-NC-SA 4.0) | KULLANILDI | The organism is also subject to bombardment by mutagenic radiation, because air does not filter out ultraviolet rays of sunlight.\n\n## Meristem Doku ve Hücresel Temeller\nBitkisel organizmaların yaşam döngüsü boyunca büyüme ve yeni doku oluşumunu sağlayan temel birimler, aktif olarak bölünebilen **meristem doku** hücreleridir. Bu dokuyu oluşturan hücreler, bitkinin tüm özelleşmiş yapılarına kaynaklık eden ve henüz farklılaşmamış **undifferansiye hücre** toplulukları olarak sürekli bir proliferasyon potansiyeli taşır. [1]\n\n\nBu hücrelerin yapısal karakteristiği, aralarında hiçbir boşluk bırakmayacak şekilde sıkı bir düzenle sıralanmaları ve hücreler arası boşluk içermemeleridir. Şekilsel olarak genellikle küresel, çok yüzlü (poligonal) veya dikdörtgen biçiminde olan bu birimlerin sınırlarını ince ve esnek yapılı **primer hücre çeperi** sınırlar ve bu çeper temel olarak **selüloz** molekülünden oluşur.  [2] [3]\n\n\nHücrelerin iç dinamiklerine bakıldığında, yoğun bir stoplazma ve belirgin bir hücre çekirdeği barındırdıkları görülür. Aktif bölünen bu protoplazma yapısının içinde madde depolama ihtiyacı bulunmadığından, kofullar ya çok küçük boyutludur ya da hiç bulunmaz. [4]\n\n\nMeristem hücreleri, sürekli olarak mitoz bölünme geçirerek çoğalır; bu bölünmeler sonucunda ortaya çıkan yeni hücreler başlangıçta yine meristematik karakteri korur. Ancak bu hücreler büyüyüp olgunlaştıkça fizyolojik özellikleri değişime uğrar ve farklılaşarak kalıcı dokuların bileşenleri haline gelir. [5]\n\n## Primer Meristem ve Boyuna Büyüme Dinamikleri\nBitkinin kök ve gövde uçlarındaki büyüme noktalarında, yani apikal meristem bölgelerinde, hücreler sürekli olarak mitoz bölünmeyle çoğalır ve bitkinin boyca uzamasını sağlar. Bu bölgelerde dıştan içe doğru üç farklı histolojik katman ayırt edilir ve bu katmanlar bitkinin temel doku sistemlerini oluşturmak üzere farklılaşma potansiyeli taşır.\n\n\nEn dışta yer alan ve sürekli dokulardan epidermisi oluşturan tabakaya **dermatogen** adı verilir. Dermatogen katmanındaki hücreler, bitkinin dış yüzeyini çevreleyerek koruyucu bir sınır oluşturmak üzere bölünür ve özelleşir; bu katman aksarsa bitki dış etkenlere karşı savunmasız kalır. [6]\n\n\nDermatogen tabakasının hemen altında yer alan ve bitkinin temel dokusunu oluşturan korteksi meydana getiren katmana **periblem** denir. Periblem hücreleri, aktif olarak çoğalarak korteks dokusunu oluşturur; bu bölge aksarsa bitkinin metabolik ve depolama faaliyetleri sekteye uğrar. [7]\n\n\nBüyüme noktasının en iç kısmında yer alan ve merkezi silindiri verecek olan tabakaya ise **pleurom** adı verilir. Pleurom katmanı, iletim demetlerini barındıran merkezi yapının oluşumunu tetikler; bu yapı aksarsa bitki içinde su ve besin maddelerinin taşınması imkânsız hale gelir. [8]\n\n## Sekonder Meristem ve Enine Kalınlaşma Mekanizmaları\nSürekli doku haline dönüşmüş hücrelerin yeniden bölünme yeteneği kazanmasıyla **sekonder meristem** oluşur; bu ikincil meristematik dokular bitkinin enine büyümesini ve organ çapının artmasını sağlar. Bu süreçte ağaç gövdelerini örten **mantar kambiyumu** ve iletim demetleri arasında yer alan **vasküler kambiyum** aktif rol oynar; bu yapılar aksarsa bitkinin radyal genişlemesi ve buna bağlı olarak mekanik desteği ile hidrolik kapasitesi sekteye uğrar. [9]\n\n\nVasküler kambiyumun aktivitesi, bitkilerde **sekonder büyüme** sürecini tetikler ve gövde ile köklerin enine genişlemesini sağlar. Bu mekanizmada vasküler kambiyum içeriye doğru **sekonder ksilem** (odun boruları), dışarıya doğru ise **sekonder floem** (soymuk boruları) üretir; bu hücre üretimi aksarsa bitki yeterli hidrolik kapasiteye ve mekanik desteğe ulaşamaz. [10]\n\n\nArabidopsis gibi bazı türlerde vasküler kambiyum, hem ksilem hem de floem ana hücrelerini oluşturan tek bir **bifasiyal inisiyal** tabakasından meydana gelir. Buna karşın Populus gibi odunsu türlerde, floem bölgesinde yer alan ve floem türevlerini üreten dikdörtgen şeklindeki **procambium benzeri hücreler** ile ksilem türevlerini üreten **fusiform kambiyal bölge hücreleri** olmak üzere daha karmaşık bir ikili organizasyon bulunur; bu organizasyon aksarsa kabuk ve odun dokuları arasındaki biyokütle dağılımı bozulur. [11]\n\n\nSekonder büyüme sürecinde yüksek **oksin sinyallemesi**, vasküler kambiyumun kök hücre düzenleyicisini belirler ve bu oksin maksimumu **giberellinler** tarafından modüle edilir. Bu hücrelerin aktivitesini **CLE peptid-reseptör çiftleri** düzenler; örneğin floem tarafından salgılanan ve hipokotil kambiyal hücrelerindeki **PXY** reseptörü tarafından algılanan **CLE41** ve **CLE44** peptidleri **TDIF** (tracheary element differentiation inhibitory factor) molekülünü kodlar. TDIF-PXY sinyallemesi, **WOX4** (wuschel-homeobox related 4) faktörleri aracılığıyla kambiyal hücre bölünmelerini tetiklerken ksilem farklılaşmasını engeller; bu sinyal yolağı aksarsa kambiyumun enine kalınlaşma dinamiği bozulur. [12]\n\n## Sürekli Doku ve Hücresel Farklılaşma\nMeristematik dokunun ürettiği yeni hücreler olgunlaşma sürecine girerken **cellular differentiation** (hücresel farklılaşma) adı verilen bir süreçle kalıcı form ve işlev kazanır. Bölünme yeteneklerini kalıcı olarak kaybeden bu hücreler bitki gövdesinde sabit konumlara yerleşerek **permanent tissues** (sürekli dokular) yapılarını oluşturur. Meristematik hücrelerin bu özelleşmiş yetkin dokulara dönüşmesi, bitkinin yapısal çeşitliliğini ve işlevsel bütünlüğünü tetikler; bu süreç aksarsa bitki organlarının histolojik organizasyonu ve metabolik devamlılığı sağlanamaz. [13]\n\n\nOluşan sürekli dokular yapısal homojenliklerine göre iki gruba ayrılır; bunlardan ilki olan **simple permanent tissues** (basit sürekli dokular) köken, yapı ve işlev bakımından benzer hücre gruplarından meydana gelir. Bu basit dokular kendi içinde temel olarak **parenchyma** (parenkima), kollenkima ve sklerankima olmak üzere üç alt gruba ayrılarak bitkinin farklı fizyolojik ihtiyaçlarını karşılar. Bu sınıflandırma mekanizması aksarsa hücrelerin özgül metabolik görevleri ve doku içi işbölümü sekteye uğrar. [14]\n\n\nParenkima dokusu, bitki gövdesinin büyük kısmını oluşturan, ince hücre çeperlerine sahip, nispeten özelleşmemiş canlı hücrelerden oluşur. Bu hücreler genellikle **isodiametric** (izodiametrik), yani her yönde benzer boyuta sahip şekillerde bulunur ve aralarındaki gevşek paketlenme nedeniyle hücreler arasında geniş **intercellular spaces** (hücreler arası boşluklar) yer alır. Bu yapısal esneklik, hücrelerin madde alışverişini ve depolama kapasitesini artırır; bu durum aksarsa bitkinin iç ortamındaki gaz değişimi ve besin rezervi yönetimi bozulur. [15]\n\n\nParenkima hücreleri, depolama ve destek işlevlerinin yanı sıra kloroplast taşıyan özelleşmiş bir formu olan **chlorenchyma** (klorenkima) aracılığıyla fotosentez gerçekleştirir. Ayrıca sucul bitkilerde bulunan ve büyük hava boşlukları içeren **aerenchyma** (aerenkima) dokusu bitkiye kaldırma kuvveti sağlayarak suda yüzmesini kolaylaştırır; kserofitlerde ise su depolama görevi üstlenir. Bu özelleşmiş parenkima varyasyonları aksarsa bitkinin fotosentez verimliliği, gaz regülasyonu ve su stresi direnci doğrudan zarar görür. [16]\n\n## Örtü Doku ve Kuraklık Direnci\nBitki organlarının dış yüzeyini kaplayan ve iç kısımdaki dokuları kuraklığa, aşırı su kaybına ve dış etkenlere karşı koruyan koruyucu sistem, ağırlıklı olarak **epidermis** ve odunsu yapılardaki mantar tabakalarından oluşur. Bu sistem, hücrelerin organların üstünü tabakalar halinde kesintisiz bir örtü oluşturacak şekilde kaplamasıyla, bitki ile dış ortam arasında seçici bir bariyer kurar. Bu koruyucu yapı aksarsa bitkinin iç dokuları mekanik zararlara, patojenlere ve kontrolsüz su kaybına karşı savunmasız kalır. [17]\n\n\nBitkinin tüm yüzeyini kaplayan ve bu nedenle yüzey dokusu olarak da adlandırılan epidermis, genellikle tek katlı hücre tabakasından meydana gelir. Epidermal hücrelerin büyük kısmı nispeten yassı olup, hücrelerin dış ve yan çeperleri iç çeperlerine kıyasla daha kalınlaşmıştır; ayrıca hücreler arasında **intercellular spaces** (hücreler arası boşluklar) bulunmaksızın sürekli bir tabaka oluşturur. Bu sıkı ve kesintisiz paketlenme, dışarıdan gelebilecek zararlı maddelerin geçişini engeller; bu durum aksarsa bitkinin patojen direncinde ve fiziksel bütünlüğünde zafiyet baş gösterir. [18]\n\n\nEpidermisin dış yüzeyi, su kaybını önlemek amacıyla **cuticle** (kütikula) adı verilen mumsu ve su geçirmez bir tabaka ile kaplanmıştır. Kara bitkilerinin kurak ortamda kurumasını (desikasyon) önleyen bu kütikula örtüsü, aynı zamanda fotosentez için gerekli olan karbondioksitin bitki içine alımını da sınırlar. Bu gaz değişim kısıtlamasını aşmak ve su buharı ile gaz trafiğini düzenlemek için epidermis üzerinde açılıp kapanabilen gözenekler olan **stoma** (stoma) yapıları evrimleşmiştir. [19]\n\n\nEpidermis tabakası üzerinde ayrıca hücrelerin dışa doğru oluşturduğu tüy ve kabartı gibi **trichome** (trikom) çıkışları da yer almaktadır. Bu yüzeysel yapılar, bitkinin transpirasyon oranını dengelemesine ve mikro iklim oluşturarak ışıktan korunmasına yardımcı olur. Bu yapılar ve stoma işlevleri aksarsa, bitki su dengesini koruyamaz, aşırı su kaybeder ve kuraklık stresine karşı direnci kırılır. [20]\n\n## Temel Doku ve Metabolik Merkezler\nBitkisel organların büyük bir kısmını kaplayan, asıl dokular olan **ground tissue** (temel doku) sistemleri, diğer doku sistemlerine kıyasla daha az farklılaşmış hücrelerden meydana gelmektedir. Bu doku sistemi, bitki bünyesinde besin maddesi üretimi ve yedek besinlerin depolanması gibi temel metabolik süreçleri yürütür. Bitkinin tüm organlarında yayılım gösterdiği için bu adı alan temel doku, yapısal ve işlevsel özelliklerine göre parankima, kollenkima ve sklerankima olmak üzere üç alt birime ayrılır. [21]\n\n\nTemel dokunun en yaygın bileşeni olan **parenchyma** (parankima), bitki bünyesinde dolgu maddesi görevi gören, nispeten az özelleşmiş canlı hücre topluluğudur. Bu hücreler genellikle çok yönlü, izodiametrik şekle sahip olup, ince hücre çeperleri arasında gaz alışverişini sağlayan hücreler arası boşluklar bulunur. Hücrelerin içerisinde normal hayvan hücrelerindekine kıyasla çok daha küçük vakuoller yer alır veya bazı durumlarda hiç vakuol bulunmaz; bu yapısal durum hücrelerin esnek kalmasını sağlar. [22]\n\n\nParankima dokusu, özelleşerek farklı metabolik görevler üstlenen çeşitli alt tiplere sahiptir. Klorofil pigmenti barındıran **chlorenchyma** (özümleme parankiması) ışık varlığında fotosentez yaparak organik madde üretirken, sucul bitkilerde bulunan geniş hava boşluklarına sahip **aerenchyma** (havalandırma parankiması) bitkinin su üstünde yüzmesini sağlayan kaldırma kuvveti oluşturur. Ayrıca su kaktüsü gibi kurakçıl bitkilerde su depolayan özel parankima hücreleri ile metabolik atıkları biriktiren **idioblast** (idiyoblast) hücreleri ve bitkiye destek sağlayan iğ şeklinde **prosenchyma** (prosenkima) lifleri de bu doku içinde bulunur. [23]\n\n\nParankima hücrelerinin bir diğer kritik alt grubu olan **depo parankiması**, bitkinin farklı organlarında su ve besin maddelerini yedek olarak saklama işlevini yerine getirir. Özümleme parankimasında üretilen besinler, **iletim parankiması** hücreleri aracılığıyla safha safha dar hücrelerden daha geniş iletim yollarına toplanır. Bu kademeli toplama mekanizması sayesinde iletim yolundaki çeper sayısı ve madde geçiş direnci azalır; bu süreç aksarsa bitkinin besin dağılım ağı verimsizleşir. [24]\n\n\nGenç bitki gövdelerinin hipodermis tabakasında ve yaprak kenarlarında yoğunlaşan **collenchyma** (kollenkima), bitkiye esneklik ve mekanik destek sağlayan canlı bir birincil dokudur. Bu hücreler ince çeperli olmasına rağmen, birden fazla hücrenin birleştiği köşe noktalarında selüloz, su ve pektin maddelerinin birleşmesiyle oluşan pektoselüloz kalınlaşmaları gösterir. Hücreler arası boşlukların yok denecek kadar az olduğu bu sıkı düzen, uzamakta olan organlara gerilme direnci kazandırarak rüzgarın yırtma etkisine karşı direnç oluşturur. [25]\n\n\nOlgunlaşmasını tamamlamış ve uzaması durmuş bitki organlarında yer alan **sclerenchyma** (sklerankima), protoplazması neredeyse tamamen kaybolmuş ölü hücrelerden oluşan bir destek dokudur. Bu hücreler, **lignin** (lignin) adı verilen hidrofobik ve dirençli polimerin hücre çeperlerine homojen olarak salgılanıp birikmesiyle aşırı derecede kalınlaşmış ikinci duvarlara sahip olur. Lignin birikimi hücre çeperlerini suya karşı geçirimsiz, çok güçlü ve sert hale getirdiğinden, bu doku bitkiye biniyormuş gibi ağır yükler altında bile dik durabilmesi için gereken mekanik desteği sağlar. [26]\n\n\nSklerankima dokusu esnek halatlar üretiminde kullanılan uzun ve dar **sclerenchyma fiber** (sklerankima lifi) ile sert kabuklar ve baklagillerde bulunan kırılgan **sclereids** (sklereid) olmak üzere iki ana biçimde bulunur. Lignin birikiminin aşırı derecede yoğunlaşması, hücreleri su ve gaz alışverişine tamamen kapalı taş hücrelerine dönüştürür; bu durum aksarsa bitkinin fiziksel bütünlüğü bozulur ve dış basınçlara karşı direnci düşer. Temel dokunun bu üç alt birimi, bitkinin metabolik ve mekanik bütünlüğünü ortaklaşa garanti eder. [27]\n\n## İletim Doko ve Madde Taşınımı\nBitkilerin kara ekosistemlerinde hayatta kalabilmesi ve dikey yönde büyümesi, su ve besin maddelerinin uzak organlar arasında taşınmasını zorunlu kılmıştır. Bu sorunu çözmek için bitki gövdesinde **vascular tissue** (iletim doku) adı verilen hidrolik ve organik taşıma sistemi evrimleşmiştir. İletim doku, özümleme organlarında üretilen organik bileşikleri harcanacakları veya depolanacakları bölgelere ileten **phloem** (floem) ile topraktan alınan su ve inorganik maddeleri yukarı yönde taşıyan **xylem** (ksilem) olmak üzere iki ana bileşenden oluşur; bu iki yapı bitki genelinde **vascular bundles** (iletim demetleri) adı verilen yapısal üniteleri meydana getirir. İletim dokunun aksaması durumunda, bitkinin su ve besin dengesi bozulur, uzak organlar arasındaki metabolik iletişim kopar ve organizmanın hayatsal faaliyetleri durur.\n\nKsilem, suyun ve suda çözünmüş inorganik maddelerin köklerden üst kısımlara doğru uzun mesafeli taşınmasından ve bitkiye mekanik destek sağlanmasından sorumludur. Bu dokunun yapı taşları arasında, uç kısımları sivri olan ve yan çeperlerindeki **pit pairs** (geçit çiftleri) aracılığıyla suyun hücreler arası geçişine izin veren **tracheids** (trakeitler) ile uç uça birleşerek kesintisiz uzun borular oluşturan **vessels** (trake veya borular) bulunur. Trakeitler ve trake elemanları olgunluk safhasında sitoplazmalarını kaybederek ölü hücreler haline gelir; çeperlerine biriken hidrofobik polimer olan **lignin** (lignin) ise su sızıntısını önler ve hidrolik basınç altında boruların çökmesini engeller. Bu lignifikasyon süreci aksarsa ksilem boruları iç basınç nedeniyle çöker, su taşınması durur ve bitki ağırlığını taşıyamayarak yere yığılır.\n\nFloem ise fotosentez ürünleri olan şekerleri, proteinleri ve diğer çözünmüş organik solütleri bitki içinde yukarı ve aşağı yönde taşıyan ikinci iletim sistemidir. Floem dokusunun ana iletken elemanları, uç uca dizilerek **sieve tubes** (kalburlu borular) oluşturan ve olgunlukta çekirdeklerini kaybeden ancak canlı kalan **sieve-tube members** (kalburlu boru elemanları) ile bu hücrelerin işlevlerini sürdürmesine yardımcı olan **companion cells** (arkadaş hücreleri)dir. Kalburlu boruların uç çeperlerinde sitoplazmik uzantıların hücreler arasında devam etmesini sağlayan gözenekli **sieve plates** (kalburlu plaklar) yer alır; bu plaklar üzerinde hücre içerikleri basınç altındayken çözelti halinde kalan **callose** (kalloz) adı verilen karbonhidrat polimeri birikerek **callus pad** (kalloz yastığı) oluşturur. Floem elemanlarının yan çeperlerinde ikincil çeper bulunmaz ve bu doku sistemi **phloem parenchyma** (floem parankiması) ile **phloem fibre** (floem lifleri) gibi destekleyici hücrelerle birlikte çalışır; bu mekanizma aksarsa özümleme ürünleri hedef organlara ilesterilemez ve bitkinin büyüme uçları ile kökleri enerji yoksunluğundan ölür. [28] [29] [30]\n\n## Salgı Doku ve Metabolik Ürünler\nBitkilerde metabolizma sonunda meydana gelip tekrar metabolizmaya girmeyen maddeler **salgı maddeleri** olarak adlandırılır. Bu maddeler sıvı veya katı halde bulunur ve su, alkaloit, glikozit, bal özü, müsilaj, lateks, reçine, eterik yağ ve kristaller gibi çok çeşitli bileşikleri kapsar. Her ne kadar bu maddeler metabolizma artığı iseler de, bitki için değişik yönlerde fayda sağlamakta rol oynarlar. [31]\n\n\nSalgı maddeleri ya hücre içinde depo edilir ya da hücreden dışarı atılır. Hücre içinde depo edilen salgılara hücre içi salgı, dışarı atılanlara ise hücre dışı salgı denir. Salgı hücreleri ve bu hücrelerin bir araya gelerek meydana getirdikleri salgı bezlerinin belli bir kökeni yoktur; bitkinin herhangi bir organında ve herhangi bir doku içinde bulunabilirler. [32]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikikitap (İngilizce): Plant tissue",
+    "u": "https://en.wikibooks.org/wiki/Botany/Plant_tissues",
+    "tur": "Kullanıldı",
+    "alinti": "Tissues composed of cells that remain undifferentiated and supply, by their divisions, cells to form new tissues and organs, are called meristems."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Cells of this type of tissue are roughly spherical or polyhedral to rectangular in shape, with thin cell walls."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "The cells of meristematic tissue are similar in structure and have a thin and elastic primary cell wall made of cellulose. They are compactly arranged without intercellular spaces between them."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Each cell contains a dense cytoplasm and a prominent cell nucleus. The dense protoplasm of meristematic cells contains very few vacuoles. Normally the meristematic cells are oval, polygonal, or rectangular in shape."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "New cells produced by meristem are initially those of meristem itself, but as the new cells grow and mature, their characteristics slowly change and they become differentiated as components of meristematic tissue, being …"
+   },
+   {
+    "n": 6,
+    "ad": "Vikipedi (Türkçe): Doku",
+    "u": "https://tr.wikipedia.org/wiki/Doku",
+    "tur": "Kullanıldı",
+    "alinti": "Bu bölgeler sürekli dokulardan epidermisi oluşturan \"dermatogen\", korteksi oluşturan \"periblem\", merkezi silindiri verecek olan \"pleurom\"dur."
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Doku",
+    "u": "https://tr.wikipedia.org/wiki/Doku",
+    "tur": "Kullanıldı",
+    "alinti": "Bu bölgeler sürekli dokulardan epidermisi oluşturan \"dermatogen\", korteksi oluşturan \"periblem\", merkezi silindiri verecek olan \"pleurom\"dur."
+   },
+   {
+    "n": 8,
+    "ad": "Vikipedi (Türkçe): Doku",
+    "u": "https://tr.wikipedia.org/wiki/Doku",
+    "tur": "Kullanıldı",
+    "alinti": "Bu bölgeler sürekli dokulardan epidermisi oluşturan \"dermatogen\", korteksi oluşturan \"periblem\", merkezi silindiri verecek olan \"pleurom\"dur."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Doku",
+    "u": "https://tr.wikipedia.org/wiki/Doku",
+    "tur": "Yorumlandı",
+    "alinti": "Sürekli doku haline dönüşmüş hücrelerin yeniden bölünme yeteneği kazanması ile sekonder meristemler oluşur."
+   },
+   {
+    "n": 10,
+    "ad": "Evolution of molecular networks underlying plant tissue patterning: insights from conducting tissues.",
+    "u": "https://europepmc.org/article/PMC/PMC13415961",
+    "tur": "Kullanıldı",
+    "alinti": "The cambium generates secondary xylem toward the inside and secondary phloem toward the outside, enabling radial expansion of stems and roots, and enhancing both mechanical support and hydraulic capacity (Wang et al., 20…"
+   },
+   {
+    "n": 11,
+    "ad": "Evolution of molecular networks underlying plant tissue patterning: insights from conducting tissues.",
+    "u": "https://europepmc.org/article/PMC/PMC13415961",
+    "tur": "Kullanıldı",
+    "alinti": "In Arabidopsis, the vascular cambium consists of a single layer of bifacial initials that generate both xylem and phloem mother cells (Smetana et al., 2019)."
+   },
+   {
+    "n": 12,
+    "ad": "Evolution of molecular networks underlying plant tissue patterning: insights from conducting tissues.",
+    "u": "https://europepmc.org/article/PMC/PMC13415961",
+    "tur": "Kullanıldı",
+    "alinti": "Meanwhile, during secondary growth high auxin signaling defines the stem-cell organizer of vascular cambium in Arabidopsis, and this auxin maximum is modulated by gibberellins (Smetana et al., 2019; Mäkilä et al., 2023)."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Permanent tissues may be defined as a group of living or dead cells formed by meristematic tissue and have lost their ability to divide and have permanently placed at fixed positions in the plant body."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Simple permanent tissue is a group of cells that are similar in origin, structure, and function."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "In plants, it consists of relatively unspecialized living cells with thin cell walls that are usually loosely packed so that intercellular spaces are found between cells of this tissue."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Yorumlandı",
+    "alinti": "Chlorenchyma is a special type of parenchyma that contains chlorophyll and performs photosynthesis."
+   },
+   {
+    "n": 17,
+    "ad": "Vikipedi (Türkçe): Doku",
+    "u": "https://tr.wikipedia.org/wiki/Doku",
+    "tur": "Kullanıldı",
+    "alinti": "Organların dışında bulunan ve iç kısımdaki dokuları her bakımdan, mesela; kuraklığa, çok fazla su kaybına, dış tesirlere karşı koruyan dokudur."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "The entire surface of the plant consists of a single layer of cells called epidermis or surface tissue."
+   },
+   {
+    "n": 19,
+    "ad": "OpenStax Biology 2e: Early Plant Life (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "In land plants, a waxy, waterproof cover called a cuticle protects the leaves and stems from desiccation."
+   },
+   {
+    "n": 20,
+    "ad": "Vikipedi (Türkçe): Doku",
+    "u": "https://tr.wikipedia.org/wiki/Doku",
+    "tur": "Yorumlandı",
+    "alinti": "Yine epidermis üzerinde epidermisin dışa doğru meydana getirdiği tüy, kabartı gibi çıkıntılar bulunur."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Ground tissue is less differentiated than other tissues. Ground tissue manufactures nutrients by photosynthesis and stores reserve nutrients."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Parenchyma (Greek, para – 'beside'; enchyma– infusion – 'tissue') is the bulk of a substance. In plants, it consists of relatively unspecialized living cells with thin cell walls that are usually loosely packed so that i…"
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Chlorenchyma is a special type of parenchyma that contains chlorophyll and performs photosynthesis."
+   },
+   {
+    "n": 24,
+    "ad": "Vikipedi (Türkçe): Doku",
+    "u": "https://tr.wikipedia.org/wiki/Doku",
+    "tur": "Kullanıldı",
+    "alinti": "Parankima hücreleri bazen gerek su olmak üzere farklı besin maddelerini yedek olarak saklama görevini yapabilir."
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Collenchyma (Greek, Colla means gum; enchyma means infusion) is a living tissue of primary body like Parenchyma."
+   },
+   {
+    "n": 26,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Sclerenchyma (Greek, Sclerous means hard; enchyma means infusion) consists of thick-walled, dead cells and protoplasm is negligible."
+   },
+   {
+    "n": 27,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Sclerenchyma fiber cells have a narrow lumen and are long, narrow and unicellular."
+   },
+   {
+    "n": 28,
+    "ad": "OpenStax Biology 2e: Seedless Vascular Plants (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Yorumlandı",
+    "alinti": "Phloem is the second type of vascular tissue; it transports sugars, proteins, and other solutes throughout the plant."
+   },
+   {
+    "n": 29,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Tracheids have thick secondary cell walls and are tapered at the ends."
+   },
+   {
+    "n": 30,
+    "ad": "Wikipedia: Plant tissue",
+    "u": "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "tur": "Kullanıldı",
+    "alinti": "Sieve tubes are formed from sieve-tube members laid end to end."
+   },
+   {
+    "n": 31,
+    "ad": "Vikipedi (Türkçe): Doku",
+    "u": "https://tr.wikipedia.org/wiki/Doku",
+    "tur": "Kullanıldı",
+    "alinti": "Bitkilerde metabolizma sonunda meydana gelip tekrar metabolizmaya girmeyen maddeler salgı maddeleridir."
+   },
+   {
+    "n": 32,
+    "ad": "Vikipedi (Türkçe): Doku",
+    "u": "https://tr.wikipedia.org/wiki/Doku",
+    "tur": "Kullanıldı",
+    "alinti": "Salgı maddeleri ya hücre içinde depo edilir ya da hücreden dışarı atılır."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikibooks.org/wiki/Botany/Plant_tissues",
+   "https://en.wikipedia.org/wiki/Tissue_(biology)",
+   "https://tr.wikipedia.org/wiki/Doku",
+   "https://europepmc.org/article/PMC/PMC13415961",
+   "https://openstax.org/details/books/biology-2e"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
