@@ -21203,5 +21203,343 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n25": {
+  "baslik": "Yağ dokusu",
+  "baglanti": [
+   "g1",
+   "Canlılar AtlasıOrganizasyon düzeyleri",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerKök hücre",
+   "do",
+   "n0",
+   "n22",
+   "siÖrtü sistemi",
+   "siÖrtü sistemiDeri",
+   "MekanizmaHomeostazi",
+   "MekanizmaVücut sıcaklığı düzenlenmesi"
+  ],
+  "metin": "## Yağ Dokusunun Tanımı, Evrimsel Rolü ve Genel Mimarisi\nYağ dokusu, enerji homeostazında merkezi bir role sahip olan, yüksek düzeyde plastik ve heterojen bir organdır. Bu dokunun temel fizyolojik işlevi, enerjinin **trigliserit** formunda depolanması ve gerektiğinde mobilize edilmesidir. Trigliserit, üç yağ asidi molekülünün bir gliserol molekülüne ester bağlarıyla bağlanmasıyla oluşan ve yüksek enerji yoğunluğuna sahip bir nötral lipid molekülüdür. Yağ dokusu bu sayede, değişen enerji mevcudiyetine yanıt olarak önemli yapısal ve işlevsel uyarlamalar geçirebilmektedir. [1]\n\n\nBiçimsel olarak yağ dokusu, fibroblast veya gerçek bir hücre dışı matris içermemesine rağmen özelleşmiş bir gevşek bağ dokusu olarak kabul edilir. Bu dokunun ana hücreleri olan **adiposit**, sitoplazmalarının büyük kısmını kaplayan tek bir büyük lipid damlacığı ile karakterize edilen yağ depolama hücreleridir. Tarihsel olarak hormonal açıdan inaktif bir depo olarak değerlendirilen bu doku, günümüzde leptin ve östrojen gibi hormonlar ile tümör nekroz faktör alfa (TNFα) gibi sitokinleri üreten majör bir endokrin organ olarak kabul edilmektedir. [2]\n\n\nEnerji depolamanın yanı sıra, yağ dokusu canlıların endotermik olmasını sağlayan bir ısı yalıtımı işlevi görür ve vücut organlarını mekanik hasarlara karşı koruyan bir yastıklama görevi üstlenir. Materyalin mikroskobik inceleme için işlenmesi sırasında yağın çözünerek uzaklaşması nedeniyle, histolojik kesitlerde adipositler boş görünümlü yapılar olarak izlenir. Bu görünümde hücre zarları ince çizgiler halinde seçilirken, hücrelerin kenarlarında yer alan çekirdekler küçük ve koyu noktalar şeklinde dikkati çeker. [3]\n\n\nMatür adipositler, adiposit öncül hücreleri, bağışıklık hücreleri, vasküler ve nöral ağlar ile **hücre dışı matris (ECM)** bileşenlerinden oluşan karmaşık bir stromal çevrede bulunur. ECM; dokuya mekanik destek sağlayan, hücreler arası boşluğu dolduran ve lifli proteinler ile zemin maddesinden oluşan dinamik bir ağdır. Bu matrisin ana yapısal bileşenleri arasında yer alan **kollajen**, gerilmeye karşı dirençli ve yüksek çekme mukavemetine sahip esnek olmayan bir fibröz proteindir; **retiküler lifler** ise kollajene benzer kimyasal yapısıyla doku içinde ince, destekleyici bir ağ kuran liflerdir. [4]\n\n\nYağ dokusunun işlevselliğini sürdürebilmesi ve metabolik gereksinimlere yanıt verebilmesi için gelişmiş bir damarlanma ve sinir ağına gereksinimi vardır. Dokunun genel vaskülarizasyonu, mikrodolaşımın adiposit kümelerini doğrudan sararak besin ve oksijen iletimini optimize etmesi ilkesine dayanır. Benzer şekilde, doku içi innervasyon prensipleri, sinir ağlarının metabolik sinyalleri ve enerji mobilizasyonunu koordine etmesine olanak tanır. [5]\n\n## Hücresel Bileşim ve Stromal Vasküler Fraksiyon (SVF)\nYağ dokusu, büyük oranda matür adipositler adı verilen özelleşmiş lipid depolama hücrelerinden oluşan gevşek bir bağ dokusudur; ancak yapısında yalnızca bu hücreler bulunmaz. Dokunun işlevsel bütünlüğünü koruyabilmesi için karmaşık bir stromal çevre gerekir ve bu çevre, **stromal vasküler fraksiyon (SVF)** olarak adlandırılan heterojen bir hücre topluluğunu barındırır. Bu fraksiyon; ileride yağ hücresine dönüşecek olan preadipositleri, dokunun yapısal çatı proteinlerini sentezleyen fibroblastları, mikrodolaşımı oluşturan vasküler endotel hücrelerini ve bağışıklık yanıtlarını yöneten doku içi bağışıklık hücrelerini kapsar. [6]\n\nMatür adipositler, dokunun hacim olarak en büyük kısmını oluşturan ve ana işlevi trigliserit formunda enerji depolamak olan terminal farklılaşmış hücrelerdir. Bu hücrelerin çevresinde yer alan **preadipositler**, adiposit havuzunu yenilemek ve gerektiğinde yeni yağ hücreleri oluşturmak üzere farklılaşma potansiyeli taşıyan mezenkimal kökenli öncül hücrelerdir. Dokunun mekanik direncini ve hücresel mimarisini destekleyen **fibroblastlar** ise ekstraselüler matris bileşenlerini üreterek dokunun çatısını sürekli günceller. [7]\n\nMikrodolaşımın devamlılığını sağlayan **vasküler endotel hücreleri**, damar duvarını döşeyerek oksijen ve besin iletimini düzenlerken aynı zamanda parakrin sinyallerle anjiyogenezi kontrol eder. Dokunun bağışıklık bileşenini oluşturan **doku içi bağışıklık hücreleri** (özellikle makrofajlar ve lenfositler), lipid temizliği, doku onarımı ve inflamatuar süreçlerin koordinesinde aktif rol oynar. Bu hücre popülasyonlarının tamamı, sürekli bir sinyalleşme ağı kurarak dokunun enerji metabolizmasına ve çevresel uyaranlara yanıt vermesini sağlar. [8]\n\nStromal vasküler fraksiyon içindeki bu farklı hücre fraksiyonları, metabolik fonksiyon, inflamatuar durum ve reseptör ekspresyonu açısından belirgin bir işlevsel ayrım gösterir. Örneğin adipositler enerji depolamaya odaklanırken, endotel hücreleri vasküler geçirgenliği ve madde alışverişini yönetir, bağışıklık hücreleri ise doku içi inflamasyon ve onarım döngülerini denetler. Bu hücresel heterojenlik, bağırsak mikrobiyotasından veya dolaşımdan gelen sinyallerin farklı hücre alt grupları tarafından farklı şekillerde algılanmasına ve dokunun bütüncül bir metabolik yanıt oluşturmasına zemin hazırlar. [9]\n\n## Yağ Dokusu Tipleri: Beyaz, Kahverengi ve Bej Adipositlerin Biyolojisi\nİnsan vücudunda en bol bulunan adipoz doku türü olan **beyaz yağ dokusu** (WAT), temel olarak enerji depolama ve endokrin sinyalleşme süreçlerini yönetir. Bu dokuyu oluşturan beyaz adipositler, hücre hacminin yaklaşık yüzde doksanını kaplayan devasa, tek ve küresel bir lipid damlacığı barındırır. Bu büyük lipid damlacığı ağırlıklı olarak trigliseritlerden oluşur ve hacim genişledikçe hücrenin sitoplazmasını ile çekirdeğini hücre periferine doğru iter. Bu durum hücreye, tek damlacıklı anlamına gelen **uniloküler** morfolojik görünümü kazandırır. [10]\n\nKahverengi adipositlerle karşılaştırıldığında beyaz adipositler, nispeten az sayıda mitokondri içerir ve daha düşük bir damarlanma derecesine sahiptir. Kalori alımı metabolik talebi aştığında fazlalık enerji trigliserit formunda bu hücrelerde depolanırken, enerji yetersizliği dönemlerinde bu trigliseritler hidrolize edilerek serbest yağ asitlerine ve gliserole dönüştürülür. Vücut genelinde yaygın olarak bulunan beyaz yağ dokusu; karın duvarı, kalçalar, uyluklar, kollar ve meme dokularında deri altında (subkütan) yer aldığı gibi karaciğer, pankreas, böbrekler ve kalp gibi iç organları çevreleyen viseral depolarda da bulunur.\n\n\nBeyaz yağ dokusunun aksine, **kahverengi yağ dokusu** (BAT) enerjiyi depolamak yerine mitokondri ve titremesiz termojenez aracılığıyla ısı olarak harcar. Bu dokunun hücreleri, beyaz yağ hücrelerindeki devasa tek damlacığın aksine, çok sayıda küçük lipid damlacığı içeren **multiloküler** morfolojiye sahiptir. Ayrıca bu hücreler, oksidatif fosforilasyon kapasitesini ve ısı üretimini destekleyen çok yüksek bir mitokondri yoğunluğuna ve güçlü vaskülarizasyona sahiptir. [11]\n\nMoleküler düzeyde kahverengi adipositler, termojenez ve mitokondriyal biyogenez ile ilişkili genleri eksprese ederken; beyaz adipositler lipid depolama ve endokrin sinyalleşme genlerini öne çıkarır. Kahverengi yağ hücrelerinde eksprese edilen **UCP1** (unopening protein 1 / ayrıştırıcı protein 1), mitokondriyal iç zarda yer alarak solunum zincirini oksidatif fosforilasyondan ayırır ve protonların ısıye dönüşmesini sağlar. Bu süreci ve kahverengi adiposit farklılaşmasını düzenleyen kilit moleküller arasında **PGC-1α** (peroksisom proliferatör ile aktive edilen reseptör gama koaktivatör 1-alfa) ve **PRDM16** (PR domain containing 16) transkripsiyon regülatörleri yer alır. [12]\n\n\nİnsan fizyolojisinde klasik beyaz ve kahverengi adipositlerin yanı sıra, beyaz yağ dokusu depoları içinde ortaya çıkan **bej adipositler** (brite adipositler) adı verilen üçüncü bir indüklenebilir termojenerik hücre popülasyonu bulunur. İskelet kası ile ortak bir soy paylaşan klasik kahverengi adipositlerden farklı olarak, bej adipositler genellikle iskelet kası soy belirteci olan Myf5'i taşımayan prekürsörlerden köken alır. Bu hücrelerin gelişimi, kronik soğuğa maruz kalma ve adrenerjik aktivasyon gibi çevresel ve fizyolojik uyarılara karşı son derece duyarlıdır. [13]\n\nSoğuk maruziyeti veya beta-adrenerjik sinyalleşme, beyaz yağ dokusu içinde geniş çaplı bir transkripsiyonel yeniden programlama ve mitokondriyal yeniden biçimlenmeyi tetikler. Bu dönüşüm **browning** (esmerleşme) süreci olarak adlandırılır; bu mekanizma, normalde beyaz fenotip gösteren adipositlerin UCP1 gibi termojenerik genleri eksprese etmeye başlamasına yol açar. Esmerleşen bu bej adipositler dikkate değer bir plastisite sergiler; uyarıcı sinyal ortadan kalktığında termojenerik fenotipleri gerileyebilir, bu durum kalıcı bir soy dönüşümünden ziyade geri dönüşümlü bir adaptasyona işaret eder. [14]\n\n\nBeyaz yağ dokusu içinde bej adipositlerin ortaya çıkmasını sağlayan hücresel dönüşüm yollarından biri de **transdiferansiyasyon** sürecidir; bu kavram, olgun bir hücre tipinin doğrudan bölünmeksizin fenotipik ve işlevsel olarak başka bir olgun hücre tipine dönüşmesini ifade eder. Mikroyapısal düzeyde, yetişkin insan supraklavikular (köprücük kemiği üstü) yağ depolarının incelenmesi, bu bölgelerin klasik kahverengi ve bej adipositlerin bir karışımını barındırdığını ve bunun dokuda belirgin bir **işlevsel heterojenite** yarattığını göstermiştir. Bu çeşitlilik, tek hücreli transkriptomik analizlerle doğrulanarak adiposit soy taahhüdünün yerel mikroçevresel faktörler ve sempatik sinir sistemi tonusu tarafından şekillendirildiğini kanıtlamıştır. [15]\n\n## Adipogenez: Mezenkimal Öncüllerden Matür Yağ Hücresine Farklılaşma\nMezenkimal kökenli doku yerleşik stromal hücreler, yağ dokusunun stromal vasküler fraksiyonunda yer alan ve farklılaşma yeteneğine sahip olan çok potansiyelli öncüllerdir. Bu hiyerarşinin en erken basamağında, yüksek çoğalma kapasitesine sahip olan ve henüz bir soya bağlanmamış **interstisyel öncül hücreler** bulunur; bu hücreler dipeptidil-peptidaz 4 (DPP4), peptidaz inhibitörü 16 (PI16) ve CD55 yüzey belirteçlerini eksprese ederler. Erken öncüllerin ilerlemesiyle, interselüler adezyon molekülü 1 (ICAM1), integrin alt birimi beta 1 (ITGB1), CD44 ve pıhtılaşma faktörü III (F3) taşıyan **ara preadipositler** meydana gelir. Bu ara hücreler henüz nihai bir soya taahhüt vermemiş olup metabolik stres veya hipoksi gibi mikroçevresel baskılar altında profibrotik ya da proinflamatuar fenotiplere de sapabilmektedir. [16]\n\nYağ hücresi soyuna taahhüt süreci, ara basamaktaki öncüllerin **farklılaşmaya adanmış preadipositler** evresine geçişiyle kesinleşir. Bu özgülleşme adımını, çinko parmak proteini-423 (ZNF423) faktörünün ekspresyonundaki artış tetikler; ZNF423 erken stromal hücrelerde adipojenik taahhüdü yönlendiren temel bir üst regülatördür. ZNF423 sinyali, adipogenezin ana transkripsiyonel yürütücüsü olan peroksizom proliferatörü ile aktive olan reseptör gama (**PPARG**) geninin aktivasyonunu doğrudan uyarır. Soy taahhüdünü tamamlayan bu hücreler ayrıca delta benzeri kanonik olmayan çentik ligandı 1 (DLK1), CD38 ve gama-glutamiltransferaz 5 (GGT5) ekspresyonu sergileyerek olgunlaşma evresine hazırlanır. [17]\n\nFarklılaşma sürecinde bir sonraki basamağı, lipid depolama aygıtını inşa etmeye başlayan **prematür adipositler** oluşturur. Bu aşamada PPARG ekspresyonu korunurken, transkripsiyon faktörü CCAAT/güçlendirici bağlayıcı protein beta (**CEBPB**) ve kompleman faktör D (CFD), apolipoprotein D (APOD) ile yağ asidi taşıyıcısı CD36 genlerinin ifadesi devreye girer. PPARG aktivitesi aynı zamanda terminal yağ hücresi farklılaşmasının diğer merkezi düzenleyicisi olan **C/EBPα** transkripsiyon faktörünün ekspresyonunu indükler. Terminal adipogenez sürecinde PPARG ve C/EBPα arasındaki bu eşgüdümlü transkripsiyonel ağ, hücrelerin hücresel döngüden çıkarak lipit biriktirme kapasitesine sahip matür morfolojiye yönelmesini kesinleştirir. [18]\n\nFarklılaşmanın son basamağında hücreler, lipogenez ve enerji depolama mekanizmalarını tam anlamıyla çalıştıran **matür adiposit** formuna ulaşır. Bu nihai aşamada hücreler, lipid damlacıklarını stabilize eden perilipin 1 (PLIN1) ile endokrin işlev gören adiponektin (ADIPOQ) ve leptin (LEP) gibi karakteristik belirteçleri sentezlemeye başlar. Hücrelerin besin ve yağ asidi alımını yöneten lipoprotein lipaz (LPL) ve glukoz taşıyıcı tip 4 (SLC2A4/GLUT4) genlerinin aktivasyonuyla lipit birikimi en üst düzeye çıkar. Adipojenik farklılaşma kapasitesi dokunun anatomik kaynağına göre de değişmekte olup deri altı depolarından izole edilen öncüller, iç organ depolarına kıyasla daha yüksek PPARG, FABP4 ve C/EBPα ekspresyonu sergileyerek daha fazla lipit biriktirir. [19]\n\nAdipogenez sürecinin düzenli ilerleyişi aksadığında, yeni yağ hücresi üretiminin yetersiz kalması dokuda maladaptif değişiklikleri tetikler. Obezite ve metabolik stres durumlarında adipojenik öncüllerin tükenmesinden ziyade, bu hücrelerin kalıcı hücre döngüsü duraklamasına girmesi yani **hücresel yaşlanma** fenotipine uğraması farklılaşmayı engeller. Yaşlanan öncüller, salgıladıkları proinflamatuar sitokinler ve matriks düzenleyici proteinlerden oluşan **SASP** faktörleri aracılığıyla komşu öncüllerin de adipojenik potansiyelini parakrin yolla baskılar. Doku içindeki bu işlev bozukluğuna artmış oksidatif stres ve **p53** tümör baskılayıcı proteini aktivasyonu eşlik etmekte, p53 aktivitesinin yükselmesi yağ dokusu yenilenmesini durdurarak insülin direncini ve sistemik metabolik bozulmayı derinleştirmektedir. [20]\n\n## Anatomik Yağ Depoları ve Fonksiyonel Heterojenite\nYağ depoları; gelişimsel kökenleri, hücresel kompozisyonları, vasküler organizasyonları ve metabolik fonksiyonları açısından belirgin farklılıklar gösteren dinamik ve heterojen yapılardır. Bu anatomik farklılıklar, total yağ kütlesinden bağımsız olarak bölgesel yağlanmanın kardiyometabolik riski neden daha etkili bir şekilde öngördüğünü açıklamaktadır.\n\nDeri altında yer alan **subkutan** yağ dokusu, vücut ısısına karşı yalıtım sağlarken trigliserid rezervi olarak görev yapar ve derin düzeyde birikir. Buna karşılık, iç organların arasında ve karın boşluğunda paketlenen **viseral** yağ dokusu; omental, mezenterik ve perirenal depoları içermekte olup yarı akışkan bir yapı sergiler. Viseral yağ depoları, metabolik stres altında renin-angiotensin-aldosteron sistemini (RAAS) aktive ederek oksidatif stresi tetikler; subkutan adipositler ise lipid metabolizması, veziküler taşınma ve salgılama proteinleri açısından zengindir.\n\nKan damarlarını çevreleyen **perivasküler** yağ dokusu (PVAT), düz kas benzeri mezenkimal bir soyundan köken alır ve anatomik olarak değişkendir. Fizyolojik koşullarda adiponektin, nitrik oksit (NO), anjiyotensin-(1-7) ve hidrojen sülfür salgılayarak vazodilatasyonu destekleyen PVAT, hipertansiyon durumunda iltihaplanarak NO biyoyararlanımını düşürür ve oksidatif stresi artırır. Kalp ile miyokardiyum arasında yer alan viseral bir depo olan **epikardiyal** yağ dokusu (EAT) ise koroner dolaşımı paylaşır ve miyokardiyum ile doğrudan sinyalleşmeyi mümkün kılan fasiyal bir bariyer içermez. Sağlıklı koşullarda adiponektin ve omentin-1 üreterek vazodilatasyonu teşvik eden EAT, disfonksiyonel hale geldiğinde TNF-α, IL-6, MCP-1 ve anjiyotensin II salgılayarak vasküler direnci artırır.\n\nCinsiyet hormonları, yağ dokusunun anatomik dağılımını doğrudan belirleyen kritik faktörlerdir. Kadın cinsiyet hormonu olan **östrojen**, yağın kalçalarda, uyluklarda ve kalça çevresinde depolanmasına neden olur; menopoz sonrasında yumurtalıklardan üretilen östrojenin azalmasıyla yağ dokusu bel bölgesine ve daha sonra batına göç eder. Buna karşılık erkeklerde, cinsiyet hormonu farklılıkları nedeniyle yağın karın bölgesinde depolanma eğilimi daha yüksektir. [21]\n\n## Enerji Depolama Süreci: Lipogenez ve Lipid Damlacığı Biyogenezi\nKarbonhidrat tüketiminin ardından yükselen kan şekeri, temel anabolik tokluk sinyali olan **insülin** salgılanmasını tetikler. Dolaşımda artan insülin seviyeleri, leptin ile birlikte dokuya olan serbest yağ asidi akış yönünü belirleyerek yağ asitlerinin net olarak adiposit içine girmesini sağlar. İnsülin reseptörüne bağlanan bu hormon, hücre içi **IRS–PI3K–AKT** sinyal kaskadını harekete geçirerek besin ve hormonal uyarıları metabolik yanıta dönüştürür. Besin bolluğuna paralel olarak aktive olan **mTORC1** kompleksi ise anabolik yolakları uyararak hücreyi enerji depolamaya ve lipid sentezine yönlendirir. [22]\n\nKandaki lipitlerin hücre içine alınabilmesi için dolaşımdaki lipoproteinlerin hidroliz edilmesi gerekir ve bu basamağı **lipoprotein lipaz** (LPL) enzimi yürütür. LPL, lipoproteinlerin yapısındaki lipidleri parçalayarak serbest yağ asitlerini serbest bırakır ve bunların kandan temizlenerek adiposit içerisine taşınmasını sağlar. Hücreye alınan **serbest yağ asitleri**, dokuyu aşırı glukoz yükünden ve dolaşımı lipotoksisiteden korumak amacıyla gliserol omurgası üzerine esterleştirilerek yeniden birleştirilir. LPL ve yağ asidi temizleme mekanizmaları aksadığında, klerens yetersizliği nedeniyle sistemik lipid yükü artar ve substratlar karaciğer gibi diğer organlara yönelir. [23]\n\nYağ dokusunda lipid birikimi yalnızca dışarıdan alınan yağ asitleriyle sınırlı kalmayıp, karbonhidrat kökenli substratlardan yeni yağ asitlerinin sentezlendiği **de novo lipogenez** yolağıyla da desteklenir. Bu anabolik süreç, transkripsiyonel düzeyde **SREBP-1c** faktörü ve hız kısıtlayıcı **asetil-koenzim A karboksilaz** (ACC) enzimi tarafından yönetilir. Hücre içi enerji azaldığında artan AMP/ATP oranı katabolik sensör olan AMPK'yi aktive eder; AMPK ise ACC ve SREBP-1c mekanizmalarını baskılayarak gereksiz lipogenezi durdurur. Bu depolama kapasitesi, nehirdeki fazla suyun taşkını önlemek üzere bent arkasında tutulduğu bir hidroelektrik baraj rezervuarına benzetilebilir; ancak rezervuardan farklı olarak yağ hücresinin depolama esnekliği sınırsız değildir ve aşırı dolum patolojik hücre büyümesine yol açar. [24]\n\nAlınan ve yeni sentezlenen yağ asitlerinin nihai kimyasal depoya dönüştürülmesi, üç yağ asidi zincirinin bir gliserol molekülüne bağlanmasıyla oluşan **trigliserit** sentezi ile gerçekleşir. Farklılaşmış matür adipositlerdeki DNA hipometilasyonu, trigliserit sentez basamağında görevli **GPAM** (gliserol-3-fosfat açiltransferaz 1) geninin aktif kalmasını temin eder. Trigliserit birikimi, insan yağ dokusunun yüzde 61 ila 94'ünü oluşturan temel lipid kütlesinin meydana gelmesini sağlar. Depolanan trigliserit miktarının artması adiposit hipertrofisine yol açarak hücrenin hacimce genişlemesini sağlar. [25]\n\nSentezlenen trigliseritler sitoplazma içinde serbest bırakılmayıp, yüzeyi özgül yapısal koruyucular olan **perilipin** proteinleri ile kaplanan lipid damlacıkları içerisinde toplanır. İnsülin, güçlü antilipolitik etkisini göstermek üzere **PDE3B** (fosfodiesteraz 3B) enzimini aktive eder ve siklik adenozin monofosfatın (cAMP) yıkımını sağlar. cAMP seviyesinin düşmesi, **PKA** (protein kinaz A) enziminin baskılanmasına ve dolayısıyla perilipin proteininin fosforillenmesinin önlenmesine yol açar. Fosforillenmemiş formda kalan perilipin, lipid damlacığının etrafında koruyucu bir bariyer kurarak hücre içi lipazların damlacığa erişmesini engeller; bu mekanizma bozulduğunda kontrolsüz hidroliz başlar ve hücre dışına toksik yağ asidi kaçağı gerçekleşir. [26]\n\n## Enerji Mobilizasyonu: Lipoliz ve Serbest Yağ Asidi Salınımı\nAçlık, egzersiz, soğuğa maruz kalma ve yanık yaralanması gibi dış uyaranlar sempatik sinir tonusunu artırır ve noradrenalin (norepinefrin) gibi hormonların salınımını tetikler. Salınan bu katekolaminler, adipositlerin plazma zarında yer alan ve en bol bulunan **beta-adrenerjik reseptör** ($\\beta_3$-AR) yapılarına bağlanarak uyarır. Reseptör aktivasyonu, G-proteinlerinden Gs alt biriminin adenilat siklaz (AC) ile etkileşime girmesini sağlar ve siklik adenozin monofosfat (**cAMP**) üretimini hızlandırır. [27]\n\nArtan cAMP seviyeleri, hücre içi birincil sinyal ileticisi olan cAMP bağımlı protein kinaz (**PKA**) enzimini aktive eder ve bu kinaz lipoliz sürecinin kritik düzenleyicisi olarak işlev görür. Aktive olan PKA, lipid damlacığını çevreleyen koruyucu perilipin 1 (**Plin1**) proteinini fosforiller. Bu fosforilasyon olayı, perilipin ile sıkı bağdaşım kuran **CGI-58** (karşılaştırmalı gen tanımlama-58) proteininin serbest kalmasını tetikler. Serbest kalan CGI-58, **ATGL** (adipoz trigliserit lipaz) enzimini aktive ederek saklı trigliseritlerin hidroliz sürecini başlatır. [28]\n\nHidroliz kaskadı, üç ardışık enzim basamağıyla gerçekleşir; ilk basamakta ATGL, trigliseritleri (TAG) katalize ederek diasilgliserol (**DAG**) ve serbest yağ asitlerine dönüştürür. İkinci basamakta, diasilgliserol üzerine on kat daha fazla substrat spesifisitesine sahip olan **HSL** (hormona duyarlı lipaz) enzimi devreye girer. HSL, DAG molekülünü hidroliz ederek monoasilgliserol (**MAG**) ve serbest yağ asidi açığa çıkarır. Son aşamada ise **MGL** (monoasilgliserol lipaz) enzimi, MAG molekülünü hidroliz ederek gliserol ve serbest yağ asidi oluşumunu tamamlar. [29]\n\nOluşan serbest yağ asitleri, sitozolik yağ asidi bağlayıcı protein 4 (**FABP4**) moleküllerine tutunarak hücre dışına taşınır ve kana verilir. Kan dolaşımına geçen serbest yağ asitleri burada serum **albumin** proteinine bağlanır ve başta karaciğer ile kas dokusu olmak üzere vücudun diğer organlarına enerji substratı olarak sevk edilir. Lipolizin son ürünü olan gliserol de dolaşıma katılarak sistemik enerji dengesine katkı sağlar. [30]\n\n## Titremesiz Termojenez Mekanizması ve Kahverengi Yağ Dokusu Fonksiyonu\nKahverengi yağ dokusu (**BAT**), insanlarda ve diğer memelilerde adaptif termojenez için hayati önem taşıyan, özelleşmiş bir yağ dokusu formudur. Bu doku, boyun bölgesi ve toraksın büyük kan damarlarının etrafında yoğunlaşarak yer alır ve etkili bir ısı değişim mekanizması oluşturur. Memelilerde soğuk maruziyeti yaşandığında sempatik sinir sistemi (**SNS**) aktif hale gelir ve sempatik sinir uçlarından katekolamin salınımı tetiklenir. Salınan katekolaminler, hedef hücreler üzerindeki **beta-3 adrenerjik reseptörler** ($\\beta_3\\text{-AR}$) ile etkileşime girer. Bu reseptör uyarımı, hücre içinde siklik AMP (**cAMP**)-protein kinaz A (**PKA**) sinyal yolağını aktive ederek nükleer transkripsiyon coactivator'ü olan PGC-1$\\alpha$ indüksiyonuna ve uncoupling protein 1 (**UCP1**) geninin yukarı regülasyonuna yol açar. [31]\n\n\n$\\beta_3\\text{-AR}$ uyarımı ve buna bağlı gelişen cAMP/PKA sinyalizasyonu, mitokondriyal **UCP1** (termogenin) proteininin sentezini doğrudan tetikler. Klasik kahverengi adipositler; multisloküler (çoklu küçük) lipid damlacıklarına, yüksek oksidatif kapasiteye, solunum zinciri bileşenlerinin ve UCP1'in güvenilir ifadesine ve bol miktarda mitokondri varlığına sahip olmalarıyla tanımlanır. Memelilerde kahverengi ve bej yağ dokusunun sistemik metabolik faydaları öncelikle UCP1 aracılı mitokondriyal uncoupling mekanizması üzerinden gerçekleşir; bu süreç vücut ısısının düzenlenmesinde kritik bir rol oynar. Klasik non-shivering termojenez (titremesiz termojenez, **NST**), temel olarak UCP1 varlığına mutlak bir biçimde bağımlıdır. [32]\n\n\n**UCP1**, mitokondriyal iç zarda yer alan bir taşıyıcı protein ailesinin üyesidir ve proton gradyanını dağıtma görevi üstlenir. Normal hücresel solunumda elektron taşıma zinciri, protonları mitokondri matriksindenler arası alana pompalayarak bir proton gücü oluşturur ve bu potansiyel ATP sentezaz (ATP sentaz) üzerinden ATP üretmekte kullanılır. UCP1 ise mitokondriyal proton hareket kuvvetini (proton motive force) kullanarak protonların zardan tekrar matriksine sızmasını kolaylaştırır ve böylece oksidatif fosforilasyonu ATP sentezinden ayırır (**uncoupling**). Bu ayrışma süreci, substrat oksidasyonunun enerjisini kimyasal enerji (ATP) yerine doğrudan ısı olarak açığa çıkarır.\n\n\nÜretilen ısı, kahverengi yağ dokusunu çevreleyen zengin damar ağı sayesinde hızla ısıtılan kan dolaşımına aktarılır ve böylece tüm vücuda dağıtılarak termoregülasyon sağlanır. UCP1 proteininin bu işlevi sadece bir ısı üretim mekanizmasıyla sınırlı kalmaz; aynı zamanda mitokondriyal reaktif oksijen türlerini (**ROS**), metabolik homeostazı, glikoz algılanmasını ve açlığa karşı adaptif yanıtları da düzenler. İnsanlarda kahverengi yağ dokusunun varlığı ve aktivitesi, kardiyometabolik hastalık riskleri ile ters orantılıdır; bu durum dokunun enerji harcanmasındaki ve obezite yönetimindeki temel rolünü açıkça ortaya koymaktadır. [33]\n\n## Bir Endokrin Organ Olarak Yağ Dokusu ve Adipokinler\nYağ dokusu artık yalnızca pasif bir enerji deposu olarak görülmemekte, enerji homeostazı, glikoz-lipit metabolizması ve tüm vücut endokrin sinyalleşmesinde kilit bir düzenleyici olarak kabul edilmektedir. Beyaz yağ dokusu, kahverengi yağ dokusu ve bej adipositler gibi farklı formlarda var olan bu doku, dolaşımdaki serbest yağ asitlerini tamponlamanın ötesinde leptin, adiponektin, resistin ve visfatin gibi çok sayıda **adipokin** (yağ dokusu sitokinleri) salgılayarak iştah düzenlemesini, insülin duyarlılığını, vasküler tonusu ve üreme fonksiyonunu koordine eder. [34]\n\n\nAdiposit kaynaklı hormonlardan biri olan leptin, hipotalamik iştah merkezlerini ve gonadotropin salgılanmasını düzenleyerek enerji depolarını üreme yeterliliği ile birbirine bağlar. Normal koşullarda **leptin** hipotalamik nöronları kisspeptin yolları aracılığıyla uyarır; ancak polikistik over sendromu gibi patolojik durumlarda gelişen leptin direnci, bu geri bildirimin bozulmasına ve merkezi tokluk sinyalleşmesinin aksamasına yol açar. Yanı sıra, adipositlerden salgılanan visfatin ile birlikte leptin, ovaryumdaki theca hücrelerinin androjen sentezini uyararak üreme disfonksiyonuna katkı sunar.\n\n\nİnsülin duyarlılığı ve anti-enflamatuar etki açısından merkezi bir rol oynamakta olan adiponektin, karaciğer ve kas dokusunda insülin duyarlılığını artırarak glikoz homeostazını destekler. Koruyucu bir metabolik mekanizma olan **AMPK** (adenozin monofosfatla aktive olan protein kinaz) yolu adiponektin tarafından aktive edilir; bu aktivasyon yağ asidi oksidasyonunu artırır, hepatik glukoneogenezi inhibe eder ve enflamatuar yanıtları zayıflatır. Buna karşın, adiponektin düzeylerinin azalması (hipoadiponectinemi) AMPK aktivasyonunu körler, nükleer faktör kappa B (**NF-kappa B**) aktivitesini baskılayamayarak tümör nekroz faktörü alfa salınımını artırır ve metabolik esneksizlikle oksidatif stresi kalıcılaştırır.\n\n\nAdipokinler arasında yer alan resistin, visfatin ve çemerin ile birlikte pro-enflamatuar sitokin ağları sinerjistik ve antagonistik etkileşimler yoluyla doku hasarını tetikler. Örneğin leptin, makrofajlar ve adipositlerden interlökin-6 salgılanmasını uyararak enflamasyonu pekiştirir; interlökin-6 ise Janus kinaz - sinyal dönüştürücü ve transkripsiyon aktivatörü (**JAK-STAT**) sinyalleşmesini bozarak leptin direncini tetikler ve tokluk düzenlemesini körletir. Öte yandan adiponektin ile tümör nekroz faktörü alfa zıt bir düzenleme sergiler; adiponektin tümör nekroz faktörü alfa salınımını azaltırken, tümör nekroz faktörü alfa da adiponektin ekspresyonunu inhibe eder.\n\n\nEnflamatuar sitokinlerden tümör nekroz faktörü alfa, interlökin-6 ve interlökin-1 beta, patolojik yağ dokusu yeniden biçimlenmesi sırasında artarak sistemik enflamasyon ve insülin direncini güçlendirir. Bu sitokin sinyallerindeki eksiklikler veya aşırılıklar; nükleer faktör kappa B, c-Jun N-terminal kinaz (**JNK**) ve **NLRP3 enflamazomu** (NOD benzeri reseptör protein 3 enflamazomu) yollarını aşağı akımda aktive ederek fibrozisi ve sistemik insülin direncini şiddetlendirir. Sitokinlerin ve adipokinlerin bu dengesiz sinyal profili uzak organlara yayılır; karaciğerde glukoneogenezi ve lipojenezi artırarak metabolik disfonksiyon ile ilişkili steatotik karaciğer hastalığına zemin hazırlar, over mikro ortamında ise granüloza hücrelerinin östradiol sentezini bozarak foliküler arrest ve anovulasyona neden olur.\n\n## Doku Yeniden Biçimlenmesi (Remodelling) ve Obezite Patofizyolojisi\nPozitif enerji dengesi süresince yağ dokusu, artan lipid depolama talebini karşılamak amacıyla hacimsel olarak büyür. Bu büyüme, matür adipositlerin hacmen büyümesi olan **hipertrofi** veya prekürsel hücrelerden yeni adipositlerin türetilmesi olan hiperplazi yollarıyla gerçekleşir. Sağlıklı bir adaptasyon sürecinde bu genişleme koordine bir şekilde ilerlerken, obezite durumunda süreç sıklıkla uyumsuz bir nitelik kazanarak doku plastisitesini sınırlar. [35]\n\n\nHacim artışı hızla gerçekleşirken, vasküler adaptasyonun yetersiz kalması doku içi oksijen sunumunu kısıtlar. Bu durum, oksijen yoksunluğunun tetiklediği lokal **hipoksi** durumunu ortaya çıkarır. Hipoksi koşulları, **HIF-1alfa** (hipoksi ile indüklenebilir faktör 1 alfa) transkripsiyon faktörünün indüklenmesini sağlayarak anjiyogenez, enflamasyon ve ekstrasellüler matriks yeniden biçimlenmesi ile ilgili genlerin ekspresyonunu yukarı yönlü düzenler. [36]\n\n\nOksijen yoksunluğu ve artan depolama talebi, ekstrasellüler matriks bileşenlerinin aşırı birikmesine yol açarak matriksin sertleşmesine neden olur. Bu ilerleyici fibrotik birikim ve matriks birimi, adipositlerin genişlemesini mekanik olarak kısıtlayan katı bir yapı oluşturur. Bu yapısal kısıtlılık, hücre plastisitesini düşürerek metabolik disfonksiyona ve insülin direncine zemin hazırlar. [37]\n\n\nGenişleme kapasitesi sınırı aşınan ve katı matriks içinde sıkışan adipositlerde hücre ölümünün tetiklenmesi, bağışıklık hücrelerinin dokuya göçünü hızlandırır. Bu süreçte dokuya infiltre olan **M1 tipi pro-enflamatuar makrofaj** popülasyonları, ölmüş adipositlerin etrafını sararak karakteristik taç benzeri yapılar (**crown-like structures**) oluşturur ve kronik düşük dereceli metaflamasyonu körükler. [38]\n\n## Metabolik Uyumsuzluk: Ektopik Yağlanma, Lipodistrofi ve Kardiyometabolik Hastalıklar\nYağ dokusunun sürekli bir enerji fazlasını barındırma yeteneği, adiposit adı verilen yağ hücrelerinin büyümesi ve sayısının artması ile ekstrasellüler matriksin, mikrovaskülatürün ve bağışıklık hücre kompartmanlarının eş zamanlı olarak yeniden biçimlenmesine dayanır. Bu uyum korunduğunda, yağ dokusu büyük miktardaki enerji fazlasını güvenli bir şekilde depolayabilir ve lipitlerin yağ dokusu dışındaki organlarda birikmesini sınırlandırabilir. Ancak bu uyum sağlama kapasitesi sınırlıdır; adipogenez bozukluğu, kısıtlayıcı ekstrasellüler matriks yeniden biçimlenmesi, yetersiz vasküler adaptasyon, kalıcı enflamasyon ve hücresel yaşlanma, dokunun daha fazla genişlemesini aşamalı olarak kısıtlar. Depolama talebi dokunun yeniden biçimlenme kapasitesini aştığında, adiposit stresi ve disfonksiyonu gelişir; bunun sonucunda lipitler giderek viseral ve ektopik alanlara yeniden dağılır ve sistemik insülin direnci ile kardiyovasküler hastalık tetiklenir.\n\nGeleneksel yağ depolarında lipitlerin bozulmuş bir şekilde barındırılması, lipitlerin karaciğer, iskelet kası ve diğer lipit olmayan dokularda birikmesini kolaylaştırır; bu durum, karaciğerde ve kaslarda lipit birikiminin temel mekanizmasını oluşturur. İnsan genetik çalışmaları, elverişli adipozite gen varyantlarının daha büyük yağ kütlesi ancak daha düşük kardiyometabolik risk ile ilişkili olduğunu, genetik olarak sınırlı periferik depolamanın ise ektopik yağ birikimi ve insülin direnci ile bağlantılı olduğunu göstererek bu kavramı destekler. Yağ dokusunun trigliserid depolama kapasitesi azaldığında, dolaşımdaki yağ asidi akışı artar ve karaciğer gibi lipit olmayan dokularda ektopik lipit birikimi teşvik edilir, böylece hepatik lipit birikimine ve insülin direncine katkıda bulunulur. [39]\n\nEktopik yağlanma, karaciğer, iskelet kası, kalp ve pankreas gibi normalde sadece küçük miktarlarda yağ içermesi gereken dokularda trigliseridlerin depolanmasıdır; bu durum hücre fonksiyonlarını ve dolayısıyla organ fonksiyonunu bozarak tip 2 diyabette insülin direnci ile ilişkilendirilir. Karaciğer fibrozisi veya steatoz süreçlerinde, dolaşımdaki esterleşmemiş yağ asitleri ile hepatik de novo lipojenez birlikte rol oynayarak intrahepatik lipit birikimine katkıda bulunur. Fizyolojik koşullar altında insülin, AKT-FOXO1 ilişkili sinyalizasyon yoluyla karaciğer glikoz üretimini baskılarken, mTORC1 ve SREBP-1c gibi yollarla lipojenezi teşvik eder. [40]\n\nYağ dokusunun tamponlama kapasitesinin aşılması ve lipidlerin ektopik olarak birikmesi, hücresel düzeyde lipotoksisite mekanizmasını tetikleyerek organ fonksiyonlarını bozar. Yetersiz adipoz lipit depolaması, artan dolaşımdaki serbest yağ asitleri ve değişen hepatik lipojenez, karaciğerde lipit birikimine katkıda bulunan muhtemel aşağı akış süreçlerini temsil eder. Bu metabolik uyumsuzluk, yağ dokusu disfonksiyonunun sadece yerel bir sorun kalmayıp, sistemik glikoz ve lipit metabolizmasını bozarak insülin direnci gelişimini tetiklediğini gösterir. [41]\n\nYetersiz yağ depolama kapasitesinin sistemik sonuçlarını en net gösteren klinik durum lipodistrofi modelleridir; bu durum, yağ depolama yeteneğinin en az depolanan lipit miktarı kadar hayati olduğunu kanıtlar. Genetik veya edinilmiş etkenlerle ortaya çıkan lipodistrofi durumlarında, periferik yağ dokusunun yetersiz kalması, lipitlerin hızla karaciğer ve kas gibi dokulara yönlenmesine neden olarak şiddetli insülin direnci ve ektopik yağlanmayı tetikler. Benzer şekilde, DNA onarım defektleri veya genetik mutasyonlarla karakterize edilen bazı primordial cücelik modellerinde görülen ilerleyici yağ dokusu kayıpları, lipodistrofis BENZERİ bir klinik tablo oluşturarak metabolik komplikasyonlara zemin hazırlar. [42]\n\nMetabolik sendrom ve ateroskleroz bağlantısı, yağ dokusundan salınan pro-enflamatuar adipokinlerin kronik salınımı ve ektopik lipit birikiminin oluşturduğu sistemik zemin üzerinden gelişir. Obezite ve ilişkili metabolik bozukluklarda, yağ dokusu tümör nekroz faktör alfa gibi pro-enflamatuar belirteçleri kronik olarak salgılayarak tip 2 diyabet, kardiyovasküler hastalık ve ateroskleroz gibi hastalıkların bir araya geldiği metabolik sendrom tablosunun gelişiminden sorumlu tutulur. Uzun süreli diyet örüntüleri ve bunların indüklediği metabolik değişiklikler de konak metabolik homostazını ve enflamasyonu etkileyerek aterosklerozun ilerlemesinde kritik bir düzenleyici rol oynamaktadır. [43]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Adaptive and Maladaptive Adipose Tissue Remodelling in Cardiometabolic Disease.",
+    "u": "https://europepmc.org/article/PMC/PMC13858581",
+    "tur": "Kullanıldı",
+    "alinti": "Adipose tissue (AT) is a highly plastic and heterogeneous organ that has a central role in energy homeostasis."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Adipose tissue",
+    "u": "https://en.wikipedia.org/wiki/Adipose_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Adipose tissue (also known as body fat or simply fat) is a loose connective tissue composed mostly of adipocytes."
+   },
+   {
+    "n": 3,
+    "ad": "OpenStax Biology 2e: Animal Primary Tissues (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Adipose tissue, or fat tissue, is considered a connective tissue even though it does not have fibroblasts or a real matrix."
+   },
+   {
+    "n": 4,
+    "ad": "Adaptive and Maladaptive Adipose Tissue Remodelling in Cardiometabolic Disease.",
+    "u": "https://europepmc.org/article/PMC/PMC13858581",
+    "tur": "Yorumlandı",
+    "alinti": "Mature adipocytes exist within a complex stromal environment comprising adipocyte progenitor cells, immune cells, vascular and neural networks and extracellular matrix (ECM), the composition and function of which vary co…"
+   },
+   {
+    "n": 5,
+    "ad": "Adaptive and Maladaptive Adipose Tissue Remodelling in Cardiometabolic Disease.",
+    "u": "https://europepmc.org/article/PMC/PMC13858581",
+    "tur": "Yorumlandı",
+    "alinti": "Mature adipocytes exist within a complex stromal environment comprising adipocyte progenitor cells, immune cells, vascular and neural networks and extracellular matrix (ECM), the composition and function of which vary co…"
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Adipose tissue",
+    "u": "https://en.wikipedia.org/wiki/Adipose_tissue",
+    "tur": "Yorumlandı",
+    "alinti": "It also contains the stromal vascular fraction of cells including preadipocytes, fibroblasts, vascular endothelial cells and a variety of immune cells such as adipose tissue macrophages."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Adipose tissue",
+    "u": "https://en.wikipedia.org/wiki/Adipose_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "In addition to adipocytes, which comprise the highest percentage of cells within adipose tissue, other cell types are present, collectively termed stromal vascular fraction (SVF) of cells."
+   },
+   {
+    "n": 8,
+    "ad": "Adaptive and Maladaptive Adipose Tissue Remodelling in Cardiometabolic Disease.",
+    "u": "https://europepmc.org/article/PMC/PMC13858581",
+    "tur": "Yorumlandı",
+    "alinti": "Mature adipocytes exist within a complex stromal environment comprising adipocyte progenitor cells, immune cells, vascular and neural networks and extracellular matrix (ECM), the composition and function of which vary co…"
+   },
+   {
+    "n": 9,
+    "ad": "Potential links between diet-associated gut microbiota and perivascular adipose tissue in atherosclerosis: microbial signals, adipose tissue remodeling, and vascular effects",
+    "u": "https://europepmc.org/article/PMC/PMC13866036",
+    "tur": "Yorumlandı",
+    "alinti": "These cell populations differ markedly in metabolic function, inflammatory status, and receptor expression (Chen et al., 2026; Fu et al., 2023)."
+   },
+   {
+    "n": 10,
+    "ad": "Comparative anatomy and metabolic profiles of brown and white adipose tissue in humans.",
+    "u": "https://europepmc.org/article/PMC/PMC13160772",
+    "tur": "Kullanıldı",
+    "alinti": "WAT is the most abundant adipose tissue in humans."
+   },
+   {
+    "n": 11,
+    "ad": "Comparative anatomy and metabolic profiles of brown and white adipose tissue in humans.",
+    "u": "https://europepmc.org/article/PMC/PMC13160772",
+    "tur": "Kullanıldı",
+    "alinti": "Structural comparison of white and brown adipocytes."
+   },
+   {
+    "n": 12,
+    "ad": "Comparative anatomy and metabolic profiles of brown and white adipose tissue in humans.",
+    "u": "https://europepmc.org/article/PMC/PMC13160772",
+    "tur": "Kullanıldı",
+    "alinti": "At the molecular level, white and BAT display distinct gene expression profiles that reflect their divergent roles."
+   },
+   {
+    "n": 13,
+    "ad": "Comparative anatomy and metabolic profiles of brown and white adipose tissue in humans.",
+    "u": "https://europepmc.org/article/PMC/PMC13160772",
+    "tur": "Kullanıldı",
+    "alinti": "Beige adipocytes represent a distinct, inducible thermogenic cell population that emerges within WAT depots under specific physiological conditions."
+   },
+   {
+    "n": 14,
+    "ad": "Comparative anatomy and metabolic profiles of brown and white adipose tissue in humans.",
+    "u": "https://europepmc.org/article/PMC/PMC13160772",
+    "tur": "Kullanıldı",
+    "alinti": "The process of “browning” involves extensive transcriptional reprogramming and mitochondrial remodeling."
+   },
+   {
+    "n": 15,
+    "ad": "Comparative anatomy and metabolic profiles of brown and white adipose tissue in humans.",
+    "u": "https://europepmc.org/article/PMC/PMC13160772",
+    "tur": "Yorumlandı",
+    "alinti": "Recent human studies suggest that beige adipocyte recruitment is more dynamic than previously believed."
+   },
+   {
+    "n": 16,
+    "ad": "Cellular remodeling of lipedema affected subcutaneous adipose tissue",
+    "u": "https://europepmc.org/article/PMC/PMC13670023",
+    "tur": "Yorumlandı",
+    "alinti": "Among these, early-stage uncommitted interstitial progenitors (UMPs) show a high degree of stemness and are marked by expression of dipeptidyl-peptidase 4 (DPP4; also: CD26), peptidase inhibitor 16 (PI16) and CD55 and ha…"
+   },
+   {
+    "n": 17,
+    "ad": "Cellular remodeling of lipedema affected subcutaneous adipose tissue",
+    "u": "https://europepmc.org/article/PMC/PMC13670023",
+    "tur": "Yorumlandı",
+    "alinti": "ZNF423 is an upstream regulator of PPARG, controlling the adipogenic commitment of early stromal progenitor cells (Table 2; Figure 3)."
+   },
+   {
+    "n": 18,
+    "ad": "Adaptive and Maladaptive Adipose Tissue Remodelling in Cardiometabolic Disease.",
+    "u": "https://europepmc.org/article/PMC/PMC13858581",
+    "tur": "Yorumlandı",
+    "alinti": "Subsequent experimental systems established PPARγ and C/EBPα as central regulators of terminal adipocyte differentiation, although the cellular hierarchy and regulatory environment of human adipose tissue are considerabl…"
+   },
+   {
+    "n": 19,
+    "ad": "Cellular remodeling of lipedema affected subcutaneous adipose tissue",
+    "u": "https://europepmc.org/article/PMC/PMC13670023",
+    "tur": "Yorumlandı",
+    "alinti": "In this line, SAT-derived progenitors accumulate more lipids during adipogenic differentiation, have higher proliferation rates and express higher levels of typical adipogenic marker genes like PPARG, FABP4 and C/EBPα co…"
+   },
+   {
+    "n": 20,
+    "ad": "Adaptive and Maladaptive Adipose Tissue Remodelling in Cardiometabolic Disease.",
+    "u": "https://europepmc.org/article/PMC/PMC13858581",
+    "tur": "Yorumlandı",
+    "alinti": "Genetic inhibition of adipose p53 attenuated inflammation and improved insulin sensitivity, whereas increased p53 activity exacerbated metabolic dysfunction [38]."
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Adipose tissue",
+    "u": "https://en.wikipedia.org/wiki/Adipose_tissue",
+    "tur": "Yorumlandı",
+    "alinti": "Men are more likely to have fat stored in the abdomen due to sex hormone differences."
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Adipose tissue",
+    "u": "https://en.wikipedia.org/wiki/Adipose_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "The net direction of this flux is controlled by insulin and leptin—if insulin is elevated, then there is a net inward flux of FFA, and only when insulin is low can FFA leave adipose tissue."
+   },
+   {
+    "n": 23,
+    "ad": "Wikipedia: Adipose tissue",
+    "u": "https://en.wikipedia.org/wiki/Adipose_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Free fatty acids (FFAs) are liberated from lipoproteins by lipoprotein lipase (LPL) and enter the adipocyte, where they are reassembled into triglycerides by esterifying them onto glycerol."
+   },
+   {
+    "n": 24,
+    "ad": "Adipose Tissue Browning in MASLD and Its Molecular Mechanisms and Metabolic Crosstalk.",
+    "u": "https://europepmc.org/article/PMC/PMC13427956",
+    "tur": "Kullanıldı",
+    "alinti": "AMPK is activated by increased adenosine monophosphate to adenosine triphosphate (AMP/ATP) ratios and promotes catabolic processes such as fatty acid oxidation while inhibiting lipogenesis through suppression of acetyl-c…"
+   },
+   {
+    "n": 25,
+    "ad": "Wikipedia: Adipose tissue",
+    "u": "https://en.wikipedia.org/wiki/Adipose_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "This hypomethylation is associated with the activation of genes involved in triglyceride synthesis, such as glycerol‑3‑phosphate acyltransferase 1 (GPAM)."
+   },
+   {
+    "n": 26,
+    "ad": "Adipose Tissue Browning in MASLD and Its Molecular Mechanisms and Metabolic Crosstalk.",
+    "u": "https://europepmc.org/article/PMC/PMC13427956",
+    "tur": "Kullanıldı",
+    "alinti": "Insulin exerts a strong antilipolytic effects by activating phosphodiesterase 3B (PDE3B) [43], leading to degradation of cyclic adenosine monophosphate (cAMP) and suppression of protein kinase A (PKA)-mediated phosphoryl…"
+   },
+   {
+    "n": 27,
+    "ad": "Lipolysis-driven communication between adipose tissue and liver: a key axis in metabolic regulation.",
+    "u": "https://europepmc.org/article/PMC/PMC13755464",
+    "tur": "Yorumlandı",
+    "alinti": "External stimuli like cold, exercise, fasting, and burn injury increase sympathetic tone and raise hormones like nor-adrenaline (nor-epinephrine) that activate the β3-adrenergic receptor (β3-AR)."
+   },
+   {
+    "n": 28,
+    "ad": "Lipolysis-driven communication between adipose tissue and liver: a key axis in metabolic regulation.",
+    "u": "https://europepmc.org/article/PMC/PMC13755464",
+    "tur": "Yorumlandı",
+    "alinti": "These conditions increase cAMP levels and activate PKA, leading to phosphorylation of Plin1, releasing CGI-58 to activate ATGL to start the hydrolysis of triglycerides (TAG) to release diacylglycerol (DAG) and FA."
+   },
+   {
+    "n": 29,
+    "ad": "Lipolysis-driven communication between adipose tissue and liver: a key axis in metabolic regulation.",
+    "u": "https://europepmc.org/article/PMC/PMC13755464",
+    "tur": "Kullanıldı",
+    "alinti": "Hormone-sensitive lipase (HSL) and Monoacylglycerol Lipase (MGL) then hydrolyze DAG and monoacylglycerol (MAG), respectively."
+   },
+   {
+    "n": 30,
+    "ad": "Lipolysis-driven communication between adipose tissue and liver: a key axis in metabolic regulation.",
+    "u": "https://europepmc.org/article/PMC/PMC13755464",
+    "tur": "Yorumlandı",
+    "alinti": "Fatty acids released then adhere to cytosolic fatty acid binding protein 4 (FABP4) and are released into circulation where they adhere to albumin."
+   },
+   {
+    "n": 31,
+    "ad": "Wikipedia: Adipose tissue",
+    "u": "https://en.wikipedia.org/wiki/Adipose_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "Brown fat or brown adipose tissue (BAT) is a specialized form of adipose tissue important for adaptive thermogenesis in humans and other mammals."
+   },
+   {
+    "n": 32,
+    "ad": "Beyond brown adipose tissue: Avian thermogenesis without UCP1 - mechanisms, evidence gaps and implications for metabolic health and sustainable poultry production.",
+    "u": "https://europepmc.org/article/PMC/PMC13756111",
+    "tur": "Kullanıldı",
+    "alinti": "Classical brown adipocytes are defined by multilocular small lipid droplets, high oxidative capacity, reliable expression of electron transport chain components and UCP1, and abundant mitochondria."
+   },
+   {
+    "n": 33,
+    "ad": "Beyond brown adipose tissue: Avian thermogenesis without UCP1 - mechanisms, evidence gaps and implications for metabolic health and sustainable poultry production.",
+    "u": "https://europepmc.org/article/PMC/PMC13756111",
+    "tur": "Kullanıldı",
+    "alinti": "In humans, the presence and activity of brown adipose tissue (BAT) are inversely correlated with the risk of cardiometabolic diseases, underscoring its pivotal role in energy expenditure and obesity management."
+   },
+   {
+    "n": 34,
+    "ad": "Pathological remodeling of adipose tissue in polycystic ovary syndrome (PCOS): Adipokine-Cytokine crosstalk at the interface of metabolism and reproduction",
+    "u": "https://europepmc.org/article/PMC/PMC13898623",
+    "tur": "Kullanıldı",
+    "alinti": "Beyond its role in buffering circulating free fatty acids (FFAs), WAT secretes a wide array of adipokines, including leptin, adiponectin, resistin, and visfatin, which orchestrate appetite regulation, insulin sensitivity…"
+   },
+   {
+    "n": 35,
+    "ad": "The Serpin Superfamily in Adipose Tissue Remodeling: Molecular Drivers of Immune-Metabolic Crosstalk and Insulin Sensitivity.",
+    "u": "https://europepmc.org/article/PMC/PMC13359619",
+    "tur": "Kullanıldı",
+    "alinti": "In contrast, adipose tissue remodeling in obesity is typically maladaptive."
+   },
+   {
+    "n": 36,
+    "ad": "The Serpin Superfamily in Adipose Tissue Remodeling: Molecular Drivers of Immune-Metabolic Crosstalk and Insulin Sensitivity.",
+    "u": "https://europepmc.org/article/PMC/PMC13359619",
+    "tur": "Kullanıldı",
+    "alinti": "Hypoxic conditions activate hypoxia-inducible factors (HIFs), which regulate the transcription of genes involved in angiogenesis, inflammation, and extracellular matrix remodeling [11]."
+   },
+   {
+    "n": 37,
+    "ad": "The Serpin Superfamily in Adipose Tissue Remodeling: Molecular Drivers of Immune-Metabolic Crosstalk and Insulin Sensitivity.",
+    "u": "https://europepmc.org/article/PMC/PMC13359619",
+    "tur": "Kullanıldı",
+    "alinti": "Instead of supporting healthy expansion, the tissue develops a state of chronic low-grade inflammation, inadequate vascular adaptation, progressive fibrotic extracellular matrix accumulation, and localized hypoxia."
+   },
+   {
+    "n": 38,
+    "ad": "The Serpin Superfamily in Adipose Tissue Remodeling: Molecular Drivers of Immune-Metabolic Crosstalk and Insulin Sensitivity.",
+    "u": "https://europepmc.org/article/PMC/PMC13359619",
+    "tur": "Kullanıldı",
+    "alinti": "The expansion of pro-inflammatory macrophage populations and the dysregulated release of inflammatory cytokines constitute early and functionally critical events in dysfunctional adipose remodeling, driving impaired insu…"
+   },
+   {
+    "n": 39,
+    "ad": "SMC5/6-Related Primordial Dwarfism and Associated Metabolic Complications: A Review of Genome Instability and Adipose Tissue Dysfunction.",
+    "u": "https://europepmc.org/article/PMC/PMC13770402",
+    "tur": "Kullanıldı",
+    "alinti": "Reduced capacity of adipose tissue to store triglycerides can increase the flux of circulating fatty acids and promote ectopic lipid deposition in nonadipose tissues such as the liver, thereby contributing to hepatic lip…"
+   },
+   {
+    "n": 40,
+    "ad": "SMC5/6-Related Primordial Dwarfism and Associated Metabolic Complications: A Review of Genome Instability and Adipose Tissue Dysfunction.",
+    "u": "https://europepmc.org/article/PMC/PMC13770402",
+    "tur": "Kullanıldı",
+    "alinti": "Under physiological conditions, insulin suppresses hepatic glucose production through AKT–FOXO1-related signaling while promoting lipogenesis through pathways that include mTORC1/SREBP-1c."
+   },
+   {
+    "n": 41,
+    "ad": "SMC5/6-Related Primordial Dwarfism and Associated Metabolic Complications: A Review of Genome Instability and Adipose Tissue Dysfunction.",
+    "u": "https://europepmc.org/article/PMC/PMC13770402",
+    "tur": "Kullanıldı",
+    "alinti": "Accordingly, insufficient adipose lipid storage, increased delivery of circulating fatty acids, and altered hepatic lipogenesis represent plausible downstream processes contributing to hepatic lipid accumulation."
+   },
+   {
+    "n": 42,
+    "ad": "SMC5/6-Related Primordial Dwarfism and Associated Metabolic Complications: A Review of Genome Instability and Adipose Tissue Dysfunction.",
+    "u": "https://europepmc.org/article/PMC/PMC13770402",
+    "tur": "Kullanıldı",
+    "alinti": "The progressive adipose tissue loss, insulin resistance, and dyslipidemia observed in these syndromes closely resemble the clinical manifestations of lipodystrophy."
+   },
+   {
+    "n": 43,
+    "ad": "Wikipedia: Adipose tissue",
+    "u": "https://en.wikipedia.org/wiki/Adipose_tissue",
+    "tur": "Kullanıldı",
+    "alinti": "In obesity, adipose tissue is implicated in the chronic release of pro-inflammatory markers known as adipokines, which are responsible for the development of metabolic syndrome—a constellation of diseases including type …"
+   }
+  ],
+  "kaynak": [
+   "https://europepmc.org/article/PMC/PMC13858581",
+   "https://en.wikipedia.org/wiki/Adipose_tissue",
+   "https://openstax.org/details/books/biology-2e",
+   "https://europepmc.org/article/PMC/PMC13866036",
+   "https://europepmc.org/article/PMC/PMC13160772",
+   "https://europepmc.org/article/PMC/PMC13670023",
+   "https://europepmc.org/article/PMC/PMC13427956",
+   "https://europepmc.org/article/PMC/PMC13755464",
+   "https://europepmc.org/article/PMC/PMC13756111",
+   "https://europepmc.org/article/PMC/PMC13898623",
+   "https://europepmc.org/article/PMC/PMC13359619",
+   "https://europepmc.org/article/PMC/PMC13770402"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
