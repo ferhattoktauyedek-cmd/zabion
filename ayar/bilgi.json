@@ -25074,5 +25074,274 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n40": {
+  "baslik": "Nöroglia hücreleri",
+  "baglanti": [
+   "Hücreler ve virüslerNöron",
+   "n38",
+   "n39",
+   "siSinir sistemi"
+  ],
+  "metin": "## Nöroglia Hücrelerine Giriş ve Temel İlkeler\nSinir sistemi, temel işlevini yerine getirebilmek için iki ana hücre popülasyonuna dayanır: elektriksel sinyalleri alan, işleyen ve ileten **nöron** hücreleri ile bu hücrelerin işlevselliğini doğrudan destekleyen **nöroglia** hücreleri. Tarihsel olarak yirminci yüzyılın çoğunda bilim insanları, nöroglia hücrelerini nöronlar için yalnızca fiziksel birer iskele olarak görmüş ve onları göz ardı etmiştir. Ancak bu nöron merkezli bakış açısı günümüzde yerini, glial hücreleri de kapsayan daha holistik bir beyin görüşüne bırakmıştır. [1]\n\nNöroglia hücreleri, merkezi sinir sistemi ile çevresel sinir sisteminde bulunan ve elektriksel impuls üretmeyen nöron dışı hücreler olarak tanımlanır. Bu hücrelerin keşfi 1856 yılında patolog Rudolf Virchow tarafından beyinde bir bağ dokusu arayışı sırasında gerçekleştirilmiş olup, Yunancadaki tutkal anlamına gelen terimden türetilerek sinir sisteminin tutkalı oldukları izlenimini uyandırmıştır. [2]\n\nSinir sistemindeki glia-nöron oranı bölgelere göre ciddi farklılıklar gösterir; geçmişte bu oranın 10:1 olduğu düşünülse de güncel nicel kanıtlar genel oranın 1:1'den az olduğunu ortaya koymaktadır. Örneğin serebral kortekste bu oran gri ve beyaz madde birlikte 3.76 iken, beyincikte yalnızca 0.23, bazal gangliya, diensefalon ve beyin sapı toplamında ise 11.35'tir. [3]\n\nEvrimsel ve işlevsel olarak nöroglianın tanımı, pasif destek elemanı olmaktan çıkıp bilişsel süreçleri aktif olarak yönlendiren bir yapıya evrilmiştir. Güncel kanıtlar, özellikle astrogliar hücrelerinin öğrenme ve hafıza gibi bilişsel süreçlerde aktif rol oynadığını ve bir türün zekasının beyindeki glial hücre sayısı ile korelasyon gösterdiğini kanıtlamaktadır. [4]\n\n## Astrositlerin Yapısı ve Kan-Beyin Bariyeri\nAstrositler, ektodermal sinir kök hücrelerinden köken alan ve insanlarda doğum sonrası dönemde radyal glia hücrelerinden üretilen, merkezi sinir sisteminin en büyük glia hücreleridir. Bu hücreler, morfolojik olarak yıldız biçimli **stellate** yapılara sahiptir ve beyin ile omurilikte toplam glial hücrelerin yüzde 20 ila yüzde 40'ını oluşturur. Astrositlerin temel yapı taşları arasında birincil uzantılar yer alır; bu uzantılar dallanarak nihayetinde sinapslara yakın bölgelerde sonlanan çıkıntılara dönüşür. Her bir astrosit, çok sayıda özelleşmiş uç uzantısı aracılığıyla yüz binlerce sinapsla ilişki kurarak sinaptik çevrenin korunmasında kritik rol oynar.\n\nAstrositlerin damarlarla olan ilişkisi, hücresel uzantıların kan damarlarıyla temas etmesiyle kurulur ve bu temas eden özel uzantılara perivasküler uzantılar adı verilir. Bu perivasküler uzantılar, çeşitli vazoaktif moleküller salgılayarak yerel kan akışını modüle eder ve böylece kan akışını nöronal aktiviteye uyarlayacak şekilde değiştirir. Bu mekanizma, sinir dokusunun anlık enerji gereksinimlerinin karşılanmasında hayati bir hidrodinamik ve metabolik uyum sağlar. [5]\n\nAstrositler, merkezi sinir sisteminin en önemli koruyucu yapılarından biri olan **kan-beyin bariyeri**nin (BBB) kontrolünde ve oluşumunda merkezi bir rol oynamaktadır. Bu bariyer, dolaşımdaki zararlı maddelerin ve patojenlerin beyin parankimine geçişini engelleyen seçici bir sınır oluşturur. Ancak bu durum, merkezi sinir sistemi hastalıklarının tedavisinde kullanılan büyük moleküllü ilaçlar için önemli bir engel teşkil edebilir. Bu nedenle astrositler, farmakoterapide etkin ilaç iletim sistemlerinin geliştirilmesinde dikkate alınması gereken temel bir hedef konumundadır. [6]\n\nKan-beyin bariyerinin moleküler seçiciliği ve bütünlüğü, hücresel düzeydeki mitokondriyal dinamikler ve hücreler arası organel transferi ile doğrudan ilişkilidir. Örneğin, Dmp1 ifade eden astrositler, mitokondriyal füzyon proteini olan Mitofusin 2 (MFN2) proteinine bağlı bir mekanizma aracılığıyla, kan-beyin bariyerinin bütünlüğünü korumak üzere endotel hücrelerine mitokondri transferi gerçekleştirir. Yaşlanma sürecinde astrositlerin bu mitokondri sağlama kapasitesinde meydana gelen değişimler, endotel hücrelerinin stres durumundaki gereksinimleri ile bağlam oluşturarak bariyer geçirgenliğini etkileyebilir. [7]\n\n## Astrositlerin İyonik Denge ve Metabolik Desteği\nHücre dışı potasyum ($\\text{K}^+$) tamponlaması, sinir sisteminin elektriksel kararlılığını korumak için hayati bir süreçtir. Nöronlar aksiyon potansiyeli üreterek çalıştıkça, hücre dışı mesafeye yoğun miktarda $\\text{K}^+$ salınır ve bu durum iyonik dengesizliğe yol açabilir. Bu birikimi engellemek amacıyla **astrositler**, hücre zarındaki özelleşmiş **$\\text{K}^+$ kanalları** (örneğin $\\text{Kir4.1}$) aracılığıyla fazla potasyumu hızla içlerine alırlar. Potasyumun astrosit içine girmesini tetikleyen temel etken, hücre dışındaki artmış $\\text{K}^+$ derişim gradyanıdır. Astrosit içine giren $\\text{K}^+$, hücrelerin birbirine **gap junction** (yarık geçit) adı verilen stoplazmik köprülerle bağlı olması sayesinde daha az iyon içeren komşu astrositlere doğru yayılır. Bu sürece mekânsal tamponlama denir; aksi takdirde kontrolsüz kalan $\\text{K}^+$ birikimi nöronlarda depolarizasyon yaratarak istemsiz nöbetlere ve epileptik deşarjlara neden olur. [8]\n\nGlutamat-glutamin döngüsü, sinaptik iletimin sonlandırılması ve nörotoksititenin önlenmesi için astrositler ile nöronlar arasında kurulan metabolik bir iş birliğidir. Sinaptik aralığa salınan **glutamat** (ana uyarıcı nörotransmitter), aşırı salındığında nöron ölümüne yol açan eksitotoksisiteye sebep olur. Bu tehlikeyi önlemek için astrositlerin uzantıları olan **PAP (peri-synaptic astrocytic processes)** yapıları sinapsları sararak ortamdaki glutamatı hücre içine çeker. Astrosit içine alınan glutamat, **glutamin sentetaz** enzimi aracılığıyla zararsız bir molekül olan **glutamin** maddesine dönüştürülür. Üretilen glutamin, taşıyıcılar aracılığıyla nörona geri verilir; nöron da onu yeniden glutamata çevirerek sinaptik veziküllerde depolar. Bu döngü aksarsa, sinaps boşluğunda biriken glutamat nöronları zehirler ve kronik nörodejeneratif süreçleri tetikler. [9]\n\nLaktat üretimi ve nöronlara transferi, beynin yüksek enerji gereksinimini karşılayan temel mekanizmalardan biridir. Beyin, tüm vücut glikoz tüketiminin çok büyük bir kısmını harcadığı için yoğun bir metabolik desteğe ihtiyaç duyar; bu bağlamda astrositler glikozu alıp işleyerek nöronları besler. Astrositler içlerinde depoladıkları glikozu glikoliz yoluyla parçalayarak **laktat** molekülünü üretirler. Üretilen laktat, monokarboksilat taşıyıcılar aracılığıyla hücre dışına salınır ve enerji açığı çeken nöronlar tarafından alınarak Krebs döngüsünde ATP üretimi için kullanılır. Bu süreç, aktif nöronların kesintisiz bir şekilde elektriksel iletişim kurabilmesi için gerekli olan metabolik desteği sağlar. Eğer astrositlerin bu laktat sağlama kapasitesi bozulursa, nöronlar enerji krizine girerek adenozin trifosfat (ATP) sentezleyemez ve hücresel canlılıklarını kaybeder. [10]\n\n## Oligodendrositler ve Merkezi Sinir Sisteminde Miyelinizasyon\nMerkezi sinir sisteminde (MSS) yer alan aksonları, özelleşmiş hücre zarları ile bir miyelin kılıfı için sararak aksonun yalıtılmasını ve elektrik sinyalinin daha verimli iletilmesine olanak tanıyan temel hücreler **oligodendrosit** olarak adlandırılır [13]. Bu hücreler, merkezi sinir sistemindeki gliyal hücre popülasyonunun en sık görülen kısmını oluşturur ve yaklaşık olarak yüzde kırk beş ila yetmiş beş oranında bulunur [10]. Yapısal olarak ahtapota benzeyen bu hücreler, şişkin bir hücre gövdesine ve bu gövdeden çıkan on beş ila yirmi kadar kol benzeri uzantıya sahiptir [3]. [11]\n\nOligodendrositlerin her bir uzantısı bir aksona ulaşarak etrafında spiral çizer ve böylece **miyelin kılıfı** oluşturur [3]. Schwann hücrelerinden farklı olarak tek bir oligodendrosit, çok sayıda uzantısı sayesinde aynı akson üzerinde veya birbirinden tamamen farklı pek çok farklı akson üzerinde birden fazla miyelin segmenti yaratma kapasitesine sahiptir [1]. Hücre gövdesinden yayılan bu çoklu uzantılar, merkezi sinir sisteminde aksonların etrafını sararak onların büyümesine ve yenilenmesine destek olur [5]. Bu yaygın sarma kapasitesi, tek bir oligodendrositin merkezi sinir sistemindeki geniş bir akson ağını aynı anda yalıtabilmesini sağlar. [12]\n\nOluşan miyelin kılıf, sinir lifini hücre dışı sıvıdan yalıtan ve sinir lifi boyunca sinyal iletim hızını artıran yağlı bir yalıtkan maddedir [1, 3]. Bu yapı, özel bir oligodendrosit kaynaklı protein olan ve miyelin kılıfında bulunan **CNP** (2’,3’-siklik nükleotid 3’-fosfodiesteraz) proteini sayesinde aksonal hayatta kalma ve bütünlüğün korunmasında kritik bir rol oynar [6]. CNP genindeki işlev kaybı mutasyonları, miyelin ve akson bütünlüğünün bozulmasına yol açarak ağır nöropsikiyatrik bozukluklara zemin hazırlar [6, 9]. [13]\n\nMiyelinizasyon süreci, aksonlar boyunca elektriksel uyarıların çok daha hızlı ve etkili bir biçimde iletilmesini sağlayan **saltatorik iletim** mekanizmasını hayata geçirir [1, 3, 9]. Bu iletim biçiminde aksiyon potansiyeli miyelinli bölgeleri atlayarak sadece miyelin kılıfları arasındaki çıplak alanlar olan Ranvier boğumlarından diğerine sıçrar, böylece impuls iletim hızı ve enerji verimliliği maksimum seviyeye çıkar [3]. Eğer bu süreç kesintiye uğrarsa veya miyelin kılıfı zarar görürse, sinir hücreleri arasındaki bağlantısallık kopar ve ciddi kognitif ile nöropsikiyatrik bozukluklar ortaya çıkar [9]. [14]\n\n## Schwann Hücreleri ve Çevresel Sinir Sisteminde Miyelinizasyon\n**Schwann hücresi**, çevresel sinir sistemi (**ÇSS**) içinde yer alan ve aksonların etrafını sararak miyelin üretilmesinden sorumlu olan temel glial hücre tipidir. Merkezi sinir sisteminde miyelin kılıfını oluşturan oligodendrositlerden farklı olarak, her bir Schwann hücresi akson boyunca yalnızca tek bir miyelin segmenti oluşturur. Bu benzersiz yapısal özellik, ÇSS'deki sinir liflerinin organizasyonunu ve onarım kapasitesini doğrudan belirler. [15]\n\nÇevresel sinir sistemindeki sinir lifleri morfolojik olarak miyelinli ve miyelinsiz lifler olmak üzere iki gruba ayrılır. Miyelinli hücreler terimi, etrafı Schwann hücreleri tarafından sarılan aksonları tanımlamak için kullanılırken; miyelinsiz liflerde de Schwann hücreleri bulunur ancak bu hücreler aksonları sarmalamakla birlikte kalın miyelin katmanları oluşturmazlar. Schwann hücreleri sinir liflerini defalarca sararak bir **miyelin kılıfı** yaratır ve bu kılıf hem elektrik iletkenliğini artırır hem de hasarlı liflerin onarımına yardımcı olur. [16]\n\nMerkezi sinir sisteminde akson hasarı meydana geldiğinde astrositler büyüyüp çoğalarak bir skar dokusu oluşturur ve büyüme engeli moleküller salgılayarak onarımı baskılar. Buna karşılık çevresel sinir sisteminde Schwann hücreleri (neurilemmocyteler olarak da bilinir) aksine onarımı teşvik eder ve yaralanma sonrasında aksonun yeniden büyümesini desteklemek için daha erken bir gelişimsel duruma geriler. Bu hücresel farklılık, sinir dokusunun onarımı açısından periferik sistem ile merkezi sistem arasında kritik bir tezat oluşturur.\n\nAkson hasarını izleyen süreçte, Schwann hücreleri ile aksonlar arasında tünel benzeri hücreler (**TNT** - tünel oluşturan nanotüpler) oluşur ve bu yapılar hücreler arası iletişim ile nörotrofik faktörlerin, proteinlerin, mitokondrilerin ve RNA'nın transferini kolaylaştırır. Bu kritik süreç küçük GTPazlar olan Rab8a ve Rab11a tarafından düzenlenir; bu moleküllerin baskılanması nanotüp oluşumunu ve vezikül transferini bozar. Bunun sonucunda Schwann hücresinin hayatta kalması tehlikeye girer ve dorsal kök gangliyon nöronlarından aksonal uzama engellenir. [17]\n\n## Mikrogliya ve Merkezi Sinir Sisteminin İmmün Yanıtı\n**Mikrogliya**, merkezi sinir sisteminin sinir hücrelerini koruyan makrofaj benzeri hücreleridir. Diğer makrogliya hücrelerinden farklı olarak, embriyonik gelişim sırasında ektodermal dokudan değil, erken dönemde yolk kesesinin kan adacıklarından köken alan **hematopoietik öncüller**den türetilirler. Beyin ve omuriliğin tüm bölgelerinde yer alan bu hücreler, merkezi sinir sistemi hücrelerinin yaklaşık olarak yüzde on ila on beşini oluştururlar. Yapısal olarak makrogliyalardan daha küçük olan mikrogliya hücreleri, dikdörtgen çekirdeklere sahiptir ve şekilleri sürekli olarak değişebilmektedir. [18]\n\n\nSağlıklı bir merkezi sinir sisteminde **dinlenme hali**nde (ramifiye halde) bulunan mikrogliya, hareketsiz değildir; süreçleri ile sinir hücrelerini, makrogliyaları ve kan damarlarını sürekli olarak denetler ve örnekler. Bu gözetim işlevi, patolojik uyaranlara ve mikroçevredeki değişimlere dinamik bir şekilde yanıt verilmesini sağlar. Beyin hasar gördüğünde veya iltihaplanma meydana geldiğinde, mikrogliya hücreleri hızla çoğalır ve **aktif hal**e geçer; bu süreçte karmaşık mekanizmalarla pro-inflamatuar veya düzenleyici bir karaktere bürünerek aşırı aktivasyonu ve iltihap aracılarıyla oluşabilecek sinirsel hasarı sınırlar. [19]\n\n\nMikrogliyanın temel işlevlerinden biri, özelleşmiş membran reseptörleri aracılığıyla **fagositoz** mekanizmalarını yürütmektir. Sitokin reseptörleri gibi immün-spesifik reseptörlerin yanı sıra nörotransmitter ve nöropeptid reseptörlerine de sahip olan bu hücreler, özellikle hızlı nöronal gelişim dönemlerinde ve postnatal gelişimde aşırı sinapsları ortadan kaldırarak normal beyin bağlantısallığına katkıda bulunur. Ayrıca apoptoza uğramış hücresel kalıntıların temizlenmesinde de fagositoz hayati bir rol oynamaktadır. [20]\n\n\nMerkezi sinir sisteminde hasar meydana geldiğinde, mikrogliya ve nöronlar veya diğer glial yapılar arasında hücresel kalite kontrolü kapsamında karşılıklı mitokondri alışverişi gerçekleşebilir. Mikrogliya, stres koşulları altında nöronlara işlevsel mitokondri bağışlayarak hayatta kalmalarını destekler; ancak hastalıklı durumlarda, nörodejeneratif süreçlerde nöronal fonksiyonu tehlikeye atan fragmante veya disfonksiyonel mitokondri de aktarabilir. Bu glia-nöron mitokondri değişimi ve **transmitofaji** süreçleri, bozulmuş mitokondrinin kabul edilip degrase edilmesini sağlayan hücresel bir direnç mekanizması oluşturur. [21]\n\n## Ependim Hücreleri ve Beyin-Omurilik Sıvısı Dinamiği\nMerkezi sinir sisteminde **ependim hücresi**, beyinde yer alan ventriküler sistem ile omurilikte bulunan canalis centralisi çevreleyen ince bir **nöroepitel** astardır. Bu hücreler, beyin ventrikülleri ile beyin parankimi arasındaki arayüzde konumlanan özelleşmiş bir nöroglia türü olarak görev yapar. Yapısal olarak **silialı hücre** sınıfına giren bu yapılar, beyin-omurilik sıvısının (BOS) hareketine ve temizlenmesine doğrudan katkı sağlar. [22]\n\nMorfolojik ve işlevsel olarak epandim hücreleri, **beyin-omurilik sıvısı (BOS)** üretiminde rol oynar ve aynı zamanda yetişkin beyninde nöral kök hücreler için bir rezarvuar niteliği taşır. Gelişimsel köken olarak, nöral tüpün ventriküler zonundan türeyen bu hücreler, beyin parankimindeki metabolitlerin yanı sıra su ve metal iyonlarının taşınmasında da çeşitli roller üstlenir. Bu taşıma ve akış mekanizmalarının sürekliliği, sinir dokusunun iç ortam dengesinin korunması açısından zorunludur. [23]\n\nYapısal ve işlevsel alterasyonlar, epandim hücrelerinin dinamiklerini doğrudan etkileyen faktörler arasındadır. Bu hücrelerde meydana gelen bozulmalar, değişmiş BOS dinamiklerinin ve stres kaynaklı depresyonun temelinde yatan etkenler arasında gösterilmektedir. Ayrıca, insan hastalarında ve fare modellerinde yapılan çalışmalar, bu hücresel değişimlerin nörolojik ve psikiyatrik durumlarla doğrudan ilişkili olduğunu kanıtlamaktadır. [24]\n\n## Satellit Hücreler ve Enterik Glia\nÇevresel sinir sisteminde yer alan duyusal, sempatik veya parasempatik gangliyaların etrafını saran küçük hücrelere **satellit hücresi** adı verilir. Bu hücreler, nöron gövdelerini fiziksel olarak kuşatarak dış ortamın kimyasal yapısını titizlikle regüle ederler. Yapısal olarak astrositlerin merkezi sinir sistemindeki rollerine benzer biçimde, satellit hücreler de gangliya içindeki iyonik ve kimyasal dengenin korunmasında temel bir görev üstlenir. Aksama durumunda, nöronların dış ortamındaki moleküler kararsızlık sinir iletiminde bozulmalara yol açabilir. [25]\n\nBu hücreler, **gap junction** adı verilen özelleşmiş hücreler arası sitoplazmik köprüler aracılığıyla birbirlerine doğrudan bağlı bulunmaktadır. Bu kesintisiz ağ yapısı, uyarıların veya moleküler sinyallerin hücreler arasında hızla yayılmasını mümkün kılar. Hücresel düzeyde, satellit hücreler **adenozin trifosfat (ATP)** molekülüne maruz kaldıklarında hücre içi kalsiyum iyon konsantrasyonunu yükselterek tepki verirler. Kalsiyum seviyesindeki bu ani artış, gangliya içindeki metabolik ve kimyasal yanıtların tetiklenmesinde anahtar rol oynamaktadır. [26]\n\nSindirim sisteminin karmaşık yapısı içerisinde yer alan gangliyalarda ise **enterik glia hücresi** adı verilen özel bir glia popülasyonu bulunur. Bu hücreler, sindirim kanalının kendi içindeki işleyişi ve **homeostaz** yani iç dengeyi koruma mekanizmalarında doğrudan etkindir. Enterik gliyanın temel rollerinden biri, bağırsak kaslarının kasılmasına bağlı olarak gerçekleşen sindirim hareketlerine destek olmaktır. Bu süreç aksarsa, sindirim kanalının motor fonksiyonlarında ve yerel doku bütünlüğünde düzensizlikler meydana gelebilir. [27]\n\n## Nöroglialar Arası Mitokondri Transferi ve Hücresel Kalite Kontrolü\nMerkezi sinir sisteminde hücreler arası iletişim, yalnızca kimyasal sinyallerle sınırlı kalmayarak organel düzeyinde bir madde ve yapı alışverişini de kapsayacak şekilde evrilmiştir. Bu bağlamda, hücreler arasında doğrudan bir köprü vazifesi gören **tünel oluşturan nanotüp yapıları** (TNT), organel ve vezikül değişimi için yenilikçi bir mekanizma sunmaktadır. Bu özel yapılar sayesinde, tam mitokondri değişimi gerçekleştirilebilmekte ve hücrelerin aerobik solunum yetersizliğine bağlı olarak yaşadığı **adenozin trifosfat** (ATP) açlığı giderilebilmektedir. [28]\n\nSinir sisteminin temel destek elemanlarından biri olan astrositler, zarar görmüş nöronlardan salınan işlevsiz mitokondrileri içselleştirip parçalayabilme yeteneğine sahiptir. Hasarlı mitokondrilerin ortadan kaldırılması amacıyla yaralı nöronlardan astrositlere aktarılması süreci **transmitofaji** olarak adlandırılmaktadır. Bu durum, glia hücrelerinin sadece metabolik destek sağlamakla kalmayıp, aynı zamanda komşu nöronların hasarlı hücresel bileşenlerini fagosite ederek karmaşık bir hücresel kalite kontrol mekanizmasında aktif rol oynadığını gösterir. [29]\n\nMerkezi sinir sisteminde astrositler ve mikrogliya hücreleri, sağlıklı mitokondrilerin başlıca vericileri konumundayken aynı zamanda nöronlardan aktarılan hasarlı mitokondrilerin de alıcılarıdır. Astrositler, nöronal gövdelere ve sinapslara çok yakın temas eden yaprakçık adı verilen ayrıntılı uç uzantılara sahiptir ve bu uzantılar nöronal homeostatik ile metabolik ihtiyaçları desteklemek üzere stratejik olarak konumlanmıştır. Beynin yerleşik bağışıklık hücreleri olan **mikrogliya**, patolojik uyaranlara ve mikroçevresel değişikliklere dinamik bir şekilde yanıt vererek çok sayıda fizyolojik işlevi yerine getirir. [30]\n\nBu iki temel glia hücre tipi, hipoksi, iskemi, dış kaynaklı toksin maruziyeti ve patolojik protein birikimi gibi stres koşulları altında nöronlara işlevsel mitokondri bağışlayabilir veya bozulmuş mitokondrileri transmitofaji yoluyla kabul edip degrade edebilir. Glia ile nöronlar arasındaki bu mitokondri alışverişi, geleneksel metabolik eşleşme kavramlarının ötesine geçerekoptimal olmayan bir ortamda hücrelerin hayatta kalma direncini artıran belirgin bir mekanizmayı temsil eder. Bu mekanizma, sinir sisteminde hücresel dayanıklılığın sürdürülmesinde kritik bir rol oynamaktadır. [31]\n\n## Nöroglia Patolojileri ve Klinik Yansımalar\nMerkezi sinir sistemi, hipoksi, iskemi, dış kaynaklı toksin maruziyeti ve patolojik protein birikimi gibi stres koşullarıyla karşılaştığında nörogliyal hücreler tabaka bütünlüğünü korumak ve doku hasarını sınırlamak amacıyla **gliyozis** sürecini tetikler. Bu süreçte mature gliyal hücrelerin mitoz yeteneğine ilişkin tartışmalar sürerken, omurilik yaralanmalarında (SCI) astrositlerin sayısının ve yoğunluğunun artarak **glial skar** oluşturduğu ve hasarlı aksonların yeniden büyümesini engelleyen moleküller ürettiği bilinmektedir. Çevresel sinir sisteminde ise durum farklıdır; **Schwann hücreleri** (veya neurilemmositler) hasar sonrasında daha erken bir gelişimsel duruma gerileyerek aksonun yeniden büyümesini destekler ve onarımı teşvik eder. [32]\n\n\nOmurilik yaralanmalarından sonra astrosit proliferasyonu tarihsel olarak incelenmiş ve fare model deneylerinde, çoğalan BrdU+ astrositlerin glial skar etrafındaki tüm Gfap+ ve/veya Aldh1l1 soy hattına ait astrositlerin yaklaşık %60-80'ini oluşturduğu saptanmıştır. Yaralanmayı takip eden ilk 14 gün içinde, astrositler içinde Mki67/Ki67 ve Top2a gibi replikatif genlerin aktif transkripsiyonu gerçekleşir ve bu durum reaktif astrositlerin yaralanma sonrasında aktif olarak bölündüğünü gösterir. Ancak sıçan omurilik yaralanması modellerinde BrdU+ astrosit oranının daha düşük bulunması, bu proliferasyonun evrensel bir gözlem olmayıp incelenen türe ve yaralanma modeline bağlı olduğunu ortaya koymaktadır. [33]\n\n\nHastalıkla ilişkili mikroçevrede artan oksidatif stres, inflamasyon ve beta-amiloid kümelenmesi, **glia disfonksiyonu** tablosunu tetikleyerek ciddi mitokondriyal hasara yol açar ve bu durum Drp1/Fis1 aracılığı **fisyon** ile bunu izleyen **mitofaji** sürecini başlatır. Teoride bu mekanizma hasarlı mitokondriyal parçaları uzaklaştırarak geride kalan sağlıklı parçaların füzyon ile yeni işlevsel mitokondriler oluşturmasını sağlar; ancak aşırı parça birikimi iç membran bütünlüğünün bozulmasına ve sitokrom c salınımına neden olur. Bu bozulmuş fragmanlar ATP üretme yeteneğini kaybeder, **hasar ile ilişkili moleküler örüntüler** (DAMP'ler) gibi işlev görerek mikrogliya ve komşu astrositlerde steril innate bağışıklık yanıtlarını tetikler ve TNF-alpha, IL-1beta, IL-6 ile IL-1alpha salınımıyla karakterize reaktif astrogliyozu körükler. [34]\n\n\nNörodejeneratif hastalıklar ve akut nörolojik durumlar sırasında glia hücreleri ile nöronlar arasında kurulan hücresel etkileşimler patolojinin seyrini doğrudan belirler. Astrositler, iskemik nöronlara işlevsel mitokondri içeren hücre dışı veziküller salarak nöronal bütünlüğü korurken, mikrogliya gibi hücreler de hastalık koşullarında nöronal işlevi tehlikeye atan parçalanmış veya disfonksiyonel mitokondriler bağışlayabilir. Bu bağlamda, glia hücrelerinin mitokondri transferi veya mitokondriyal kalite kontrol mekanizmalarındaki aksamalar, Alzheimer ve Parkinson gibi patolojilerde enerji arzı kıtlığını derinleştirerek nöronal kaybı hızlandırmaktadır. [35]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Neuroglia",
+    "u": "https://en.wikipedia.org/wiki/Glia",
+    "tur": "Kullanıldı",
+    "alinti": "For the majority of the twentieth century, scientists had disregarded glial cells as mere physical scaffolds for neurons."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Neuroglia",
+    "u": "https://en.wikipedia.org/wiki/Glia",
+    "tur": "Kullanıldı",
+    "alinti": "Glia were discovered in 1856, by the pathologist Rudolf Virchow in his search for a \"connective tissue\" in the brain."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Neuroglia",
+    "u": "https://en.wikipedia.org/wiki/Glia",
+    "tur": "Kullanıldı",
+    "alinti": "The ratio of the basal ganglia, diencephalon and brainstem combined is 11.35."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Neuroglia",
+    "u": "https://en.wikipedia.org/wiki/Glia",
+    "tur": "Kullanıldı",
+    "alinti": "Moreover, evidences are demonstrating the active role of glia, in particular astroglia, in cognitive processes like learning and memory."
+   },
+   {
+    "n": 5,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Kullanıldı",
+    "alinti": "Finally, astrocytic processes that are in contact with blood vessels are called perivascular processes."
+   },
+   {
+    "n": 6,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Kullanıldı",
+    "alinti": "They are also considered to be central to the blood brain barrier, which can be a significant roadblock in pharmacotherapy, making astrocytes an important consideration in the development of drug delivery systems."
+   },
+   {
+    "n": 7,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Kullanıldı",
+    "alinti": "For instance, Dmp1-expressing astrocytes transfer mitochondria to endothelial cells via their endfeet for maintaining BBB integrity in Mitofusin 2 (MFN2)-dependent manner [149]."
+   },
+   {
+    "n": 8,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Yorumlandı",
+    "alinti": "Astrocytes interact with one another through connections between their processes, i.e., gap junctions."
+   },
+   {
+    "n": 9,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Yorumlandı",
+    "alinti": "The prevailing concept of the tripartite synapse includes pre-synaptic and post-synaptic neuronal terminals, along with the PAPs."
+   },
+   {
+    "n": 10,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Yorumlandı",
+    "alinti": "Indeed, the adult brain consumes ~ 20–25% of total body glucose intake despite constituting only 2% of body mass [4]."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Neuroglia",
+    "u": "https://en.wikipedia.org/wiki/Glia",
+    "tur": "Kullanıldı",
+    "alinti": "Oligodendrocytes are found in the CNS and resemble an octopus: they have a bulbous cell body with up to fifteen arm-like processes."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Neuroglia",
+    "u": "https://en.wikibooks.org/wiki/Biological_Psychology/Nerve_Cells_and_Nerve_Impulses",
+    "tur": "Kullanıldı",
+    "alinti": "Oligodendrocytes can create multiple myelin along the same or many different axons of neurons."
+   },
+   {
+    "n": 13,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Kullanıldı",
+    "alinti": "This gene encodes a specific oligodendrocyte-derived protein found in the myelin sheath, which is necessary for axonal survival and integrity."
+   },
+   {
+    "n": 14,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Kullanıldı",
+    "alinti": "Needless to mention, myelination is necessary for rapid impulse conduction and therefore, connectivity between different brain regions, disruption of which produces significant cognitive and neuropsychiatric abnormalitie…"
+   },
+   {
+    "n": 15,
+    "ad": "Vikikitap (İngilizce): Neuroglia",
+    "u": "https://en.wikibooks.org/wiki/Biological_Psychology/Nerve_Cells_and_Nerve_Impulses",
+    "tur": "Kullanıldı",
+    "alinti": "The first two classes of neuroglia are oligoendrocytes and schwann cells."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Neuroglia",
+    "u": "https://en.wikipedia.org/wiki/Glia",
+    "tur": "Kullanıldı",
+    "alinti": "In the peripheral nervous system, Schwann cells are responsible for myelin production."
+   },
+   {
+    "n": 17,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Kullanıldı",
+    "alinti": "Following sciatic nerve injury, TNTs form between Schwann cells and axons, facilitating intercellular communication and transfer of neurotropic factors, proteins, mitochondria, and RNA [142]."
+   },
+   {
+    "n": 18,
+    "ad": "Vikipedi (Türkçe): Glia hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Glia_h%C3%BCcresi",
+    "tur": "Kullanıldı",
+    "alinti": "Mikrogliya, merkezi sinir sisteminin (MSS) sinir hücrelerini koruyan makrofajların fagositoz yapabilen hücreleridir."
+   },
+   {
+    "n": 19,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Kullanıldı",
+    "alinti": "Whereas microglia have been known as the resident CNS macrophages, being largely quiescent, performing surveillance functions, and being activated by injury and inflammation, through complex mechanisms."
+   },
+   {
+    "n": 20,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Kullanıldı",
+    "alinti": "Microglial phagocytosis is also essential for clearance of apoptotic cellular debris, particularly in periods of rapid neuronal development."
+   },
+   {
+    "n": 21,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Kullanıldı",
+    "alinti": "Both cell types can accept and degrade compromised mitochondria through transmitophagy and donate functional mitochondria to neurones under stress conditions, including hypoxia, ischaemia, exogenous toxin exposure, and p…"
+   },
+   {
+    "n": 22,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Kullanıldı",
+    "alinti": "Ependymal cells are a type of neuroglia that sit at the interface of the ventricles and brain parenchyma."
+   },
+   {
+    "n": 23,
+    "ad": "Vikipedi (Türkçe): Glia hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Glia_h%C3%BCcresi",
+    "tur": "Yorumlandı",
+    "alinti": "Ependim hücrelerinin beyin-omurilik sıvısı üretiminde rol aldığı ve nörorejenerasyon için bir rezarvuar niteliği taşıdığı kaydedilmiştir."
+   },
+   {
+    "n": 24,
+    "ad": "Deciphering Mental Illness: Neurons vs. Neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13506203",
+    "tur": "Kullanıldı",
+    "alinti": "Structural and functional alterations in ependymal cells have been shown to underlie altered CSF dynamics and stress-induced depression, in human patients and mouse models."
+   },
+   {
+    "n": 25,
+    "ad": "Vikipedi (Türkçe): Glia hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Glia_h%C3%BCcresi",
+    "tur": "Kullanıldı",
+    "alinti": "Satellit veya uydu hücreleri, duyusal, sempatik veya parasempatik gangliyaların etrafını saran küçük hücrelerdir."
+   },
+   {
+    "n": 26,
+    "ad": "Vikipedi (Türkçe): Glia hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Glia_h%C3%BCcresi",
+    "tur": "Kullanıldı",
+    "alinti": "Dış ortamın kimyasal yapısını regüle eden hücreler, astrositler gibi gap junctionlar aracılığıyla birbirlerine bağlı bulunmaktadır."
+   },
+   {
+    "n": 27,
+    "ad": "Vikipedi (Türkçe): Glia hücresi",
+    "u": "https://tr.wikipedia.org/wiki/Glia_h%C3%BCcresi",
+    "tur": "Kullanıldı",
+    "alinti": "Enterik glia sindirim sistemi içerisinde yer alan gangliyalarda bulunmaktadır."
+   },
+   {
+    "n": 28,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Kullanıldı",
+    "alinti": "The foundation was laid in 2004 with the discovery of tunnelling nanotubes (TNTs), which revealed a novel mechanism for organelle and vesicle exchange between cells [19]."
+   },
+   {
+    "n": 29,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Kullanıldı",
+    "alinti": "A decade later, astrocytes were found to internalise and degrade mitochondria from retinal ganglion cells after injury, suggesting dysfunctional mitochondria can be transferred from injured neurones to astrocytes for eli…"
+   },
+   {
+    "n": 30,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Kullanıldı",
+    "alinti": "In the central nervous system (CNS), neuroglial cells appear as the primary donors of healthy mitochondria and acceptors of damaged mitochondria transferred from the neurones."
+   },
+   {
+    "n": 31,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Kullanıldı",
+    "alinti": "Both cell types can accept and degrade compromised mitochondria through transmitophagy and donate functional mitochondria to neurones under stress conditions, including hypoxia, ischaemia, exogenous toxin exposure, and p…"
+   },
+   {
+    "n": 32,
+    "ad": "Wikipedia: Neuroglia",
+    "u": "https://en.wikipedia.org/wiki/Glia",
+    "tur": "Kullanıldı",
+    "alinti": "Glial cells known as astrocytes enlarge and proliferate to form a scar and produce inhibitory molecules that inhibit regrowth of a damaged or severed axon."
+   },
+   {
+    "n": 33,
+    "ad": "Glia Are Bussin': How Single-Cell and Spatial Transcriptomics Enlighten the Role of Neuroglia in Spinal Cord Injury and Regeneration.",
+    "u": "https://europepmc.org/article/PMC/PMC13049364",
+    "tur": "Kullanıldı",
+    "alinti": "Several histological studies quantified astrocyte proliferation with systemic application of the thymidine analog bromo‐deoxyuridine (BrdU) and found that in mouse crush models of SCI, proliferated, BrdU+ astrocytes make…"
+   },
+   {
+    "n": 34,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Kullanıldı",
+    "alinti": "In disease-associated microenvironment, increased oxidative stress, inflammation, and β-amyloid aggregation can cause severe mitochondrial damage, which induces Drp1/Fis1-mediated fission and subsequent mitophagy."
+   },
+   {
+    "n": 35,
+    "ad": "Mitochondria transfer in neurological disorders: the key role of neuroglia.",
+    "u": "https://europepmc.org/article/PMC/PMC13371259",
+    "tur": "Kullanıldı",
+    "alinti": "The neuroprotective potential of mitochondria transfer was first highlighted by studies demonstrating that astrocytes release extracellular vesicles (EVs) containing functional mitochondria delivered subsequently to isch…"
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Glia",
+   "https://europepmc.org/article/PMC/PMC13506203",
+   "https://europepmc.org/article/PMC/PMC13371259",
+   "https://en.wikibooks.org/wiki/Biological_Psychology/Nerve_Cells_and_Nerve_Impulses",
+   "https://tr.wikipedia.org/wiki/Glia_h%C3%BCcresi",
+   "https://europepmc.org/article/PMC/PMC13049364"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
