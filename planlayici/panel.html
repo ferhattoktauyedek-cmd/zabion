@@ -1304,6 +1304,12 @@ const gonder=async()=>{
    const n=(S[x[1]]??+x[1].replace(',','.'))+(x[2]?.5:0),t=Date.now()+Math.round(n*(x[3]==='saat'?60:1)+ +(x[4]||0))*6e4;
    (V.hatirlat??=[]).push({zaman:Date.now(),t,ad:c});$('istek').value='';degisti('hatırlatma');
    de('Hatırlatma kuruldu: '+new Date(t).toLocaleString('tr-TR',{weekday:'short',hour:'2-digit',minute:'2-digit'}));return}}
+{// "en yoğun günüm", "boş günüm var mı": yapay zekâsız, plandan
+  const q=$('istek').value.toLocaleLowerCase('tr');
+  if(hazir&&/(en (çok )?(yoğun|dolu|boş|rahat)|(daha )?az yoğun|boş (bir )?gün)/.test(q)&&/(gün|hangi)/.test(q)&&!/ekle|koy|taşı|planla|sil/.test(q)){
+   const m=x=>+x.slice(0,2)*60+ +x.slice(3),G=plan().gunler.slice(1).map(d=>({ad:new Date(d.tarih+'T12:00').toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'}),dk:d.bloklar.filter(b=>b.tur==='gorev'||b.tur==='sabit').reduce((a,b)=>a+(m(b.son)-m(b.bas)+1440)%1440,0)})).sort((a,b)=>a.dk-b.dk);
+   const y=g=>g.ad+' ('+(g.dk/60).toLocaleString('tr-TR',{maximumFractionDigits:1})+' saat ders ve iş)',bos=G.filter(g=>!g.dk);
+   $('istek').value='';de(/en (çok )?(yoğun|dolu)/.test(q)?'En yoğun gün: '+y(G[G.length-1]):/boş (bir )?gün/.test(q)?(bos.length?'Boş gün: '+bos.map(g=>g.ad).join(', '):'Tam boş gün yok. En hafifi: '+y(G[0])):'En az yoğun gün: '+y(G[0]));return}}
 const t=$('istek').value.trim();if(!t||!hazir||kocta)return;$('istek').value='';$('anlasilan').textContent='';de('Cümle okunuyor…');
  if(await silOku(t)||await yerelKomut(t))return de('Hazır.');
  const degisim=/(^| )(al|taşı|iptal|ertele|değiştir|kaydır|yok|koyma|mi|mı|mu|mü)( |\?|\.|$)/.test(kucuk(t));
