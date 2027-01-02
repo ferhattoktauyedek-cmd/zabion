@@ -26709,5 +26709,150 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n47": {
+  "baslik": "Lateral meristem",
+  "baglanti": [
+   "g6",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerBitki hücresi",
+   "n43",
+   "n44",
+   "n45",
+   "n46",
+   "n48",
+   "n49",
+   "orb",
+   "orbKök",
+   "orbGövde",
+   "orbYaprak",
+   "MekanizmaHücre bölünmesi",
+   "MekanizmaMitoz",
+   "MekanizmaHücre farklılaşması",
+   "FilogeniBitkiler âlemi"
+  ],
+  "metin": "## Lateral meristemin tanımı ve varlık gerekçesi\nBitkilerde **primer büyüme** (birincil büyüme), kök ve gövdenin uçlarında bulunan **apikal meristem** (uç meristem) faaliyetleriyle gerçekleştirilir ve bitkinin boyca uzamasını sağlar. Ancak bu dikey uzama süreci, bitkinin kütlesi arttıkça ve yeni yaprak, dal ve çiçekler oluştukça gövdenin taşıması gereken mekanik yükü tehlikeli biçimde artırır. Yalnızca boyuna uzayan bir bitki yapısı, artan ağırlığı ve rüzgâr gibi dış çevresel kuvvetleri kaldıramaz; bu durum mekanik direncin yetersiz kalmasına ve bitkinin bükülüp kırılmasına yol açar.\nDİPNOT: P3 | KULLANILDI | Apical meristems, also known as the primary meristem, give rise to the primary plant body and are responsible for primary growth, or an increase in length or height.\n\nBu mekanik dezavantajı aşmak ve artan biyokütleyi desteklemek için bitkilerde **lateral meristem** (yanal meristem) devreye girer. Yanal meristem, çevreye paralel bölünmeler gerçekleştirerek organların enine büyümesini sağlayan ve odunsu bitkilerde ikincil büyümeden sorumlu olan bir meristem doku türüdür. Bu enine kalınlaşma süreci gerçekleşmezse, iletim demetlerinin taşıma kapasitesi ile bitkinin artan hacmi arasındaki fizyolojik denge bozulur ve su ile besin maddelerinin iletimi yetersiz hale gelir.\nDİPNOT: P1 | KULLANILDI | Yanal (lateral) meristem: Çevreye paralel bölünerek organların enine büyümesini sağlayan meristem dokuya ise lateral meristem denir.\n\nAyrıca bu enine genişleme mekanizması, çok yıllık dikotiledon (çenekli) bitkilerin yıllar boyunca hayatta kalabilmesi için zorunlu bir fizyolojik adaptasyondur. Eğer lateral meristem faaliyeti aksarsa veya hiç gerçekleşmezse, bitki gövdesi yeterli çapa ulaşamaz; bu da hem iletim dokularının yenilenmesini engeller hem de bitkinin mekanik bütünlüğünün zamanla çökmesine neden olur.\nDİPNOT: P9 | KULLANILDI | Lateral meristems, the form of secondary plant growth, add growth to the plants in their diameter. This is primarily observed in perennial dicots that survive from year to year.\n\n## Vasküler kambiyumun yapısı ve kökeni\nBirincil büyüme ile boyca uzayan bitki gövdesi, zamanla artan mekanik yükü ve su-besin maddesi taşıma ihtiyacını karşılamak için enine büyüme süreçlerine girişir; bu kritik dönüşüm, **primer meristem** dokusunun kalıntıları olan **procambium** yapıları ile gövde içi parankima hücrelerinin iş birliğiyle şekillenir. Uç meristemin türevi olan procambium, ana iletim demetlerinin merkezinde yer alarak birincil ksilem ve birincil floem dokularını oluştururken, aynı zamanda **vasküler kambiyum** yapısının da temel kaynağını teşkil eder. Bu süreç, bitkinin ilk gelişim evresinde kurulan taşıma hatlarının ilerleyen yıllarda enine genişleyebilmesi için yapısal bir zemin hazırlar. [1]\n\nVasküler kambiyumun inşası, iletim silindirleri arasında ve içinde yer alan hücrelerin özelleşmiş bir düzen kazanmasıyla tamamlanır. İletim demetlerinin içinde bulunan **fascicular cambium**, pro-kambiyal kalıntıların varlığını sürdürmesiyle oluşur; bu tabaka daha sonra kortikal parankima hücrelerinin yeniden bölünme yeteneği kazanarak **interfascicular cambium** oluşturmasıyla kesintisiz bir halka haline gelir. Bu halkasal yapılanma, bitkinin gövde çapı boyunca kesintisiz bir ikincil büyüme potansiyeli üretmesini sağlar. [2]\n\nBu dokuyu oluşturan hücreler, enine bölünme dinamiğini ve yönelimini belirleyen özel morfolojik özelliklere sahiptir. Vasküler kambiyum hücreleri, boyuna eksene paralel uzanan **ipliksi hücre yapıları** gösterir ve bu yapılar, bölünme esnasında yeni hücrelerin çeper oluşturma düzlemini doğrudan optimize eder. Bu ipliksi ve dar morfoloji, hücrelerin bölünürken iç basıncı dengede tutmasını ve enine genişleme vektörüne dik veya paralel yeni tabakalar (ikincil ksilem ve ikincil floem) örmesini mekanik olarak mümkün kılar. [3]\n\n## Vasküler kambiyumun çalışması ve hücre bölünme dinamiği\nVasküler kambiyum halkası, çevresel eksene paralel ilerleyen **periklinal bölünmeler** gerçekleştirerek iç yönde ikincil ksilem, dış yönde ise ikincil floem hücreleri üretir. Bu bölünme düzlemi, yeni oluşan hücrelerin gövdenin merkezinden dışına doğru katmanlar oluşturmasını sağlayarak gövdenin enine yönde genişlemesine doğrudan katkıda bulunur.\n\nHer bir bölünme döngüsünde, kambiyum halkasındaki **meristematik hücreler** mitoz geçirerek iki yavru hücre meydana getirir; bu hücrelerden biri meristematik özelliğini korurken diğeri iletim demetlerinin yeni bileşenlerine dönüşmek üzere farklılaşır. Bu asimetrik bölünme dinamiği, meristem dokunun tükenmeden sürekli bir hammadde kaynağı sağlamasını ve bitkinin ömrü boyunca enine büyüme kapasitesini sürdürmesini garanti eder. [4]\n\nÜretilen ikincil ksilem hücreleri merkeze doğru birikerek odun dokusunu oluştururken, ikincil floem hücreleri dış tarafa itilerek mevcut primer floem ve korteks dokularını çevreye doğru baskılar. İç kısımdaki bu yoğun hücre birikimi ve **radyal büyüme**, gövdenin çapını sürekli olarak artırırken, dış çeperdeki mekanik gerilmelerin ve baskının dengelenmesi için ikincil meristematik katmanların eş zamanlı olarak uyum içinde çalışmasını zorunlu kılar. [5]\n\n## Odun oluşumu ve yıllık halkaların fizyolojisi\nBüyüme mevsimi boyunca **vasküler kambiyum** aktivitesi, çevresel faktörlerin ve su bulma imkânlarının değişmesine bağlı olarak farklı hızlarda gerçekleşir. İlkbahar aylarında günlerin uzaması ve su kaynaklarının bollaşması, bitkide hızlı bir metabolik faaliyeti ve yoğun hücre üretimini tetikler; bu dönemde üretilen ikincil ksilem hücreleri geniş lümenli ve ince çeperli olur.\n\nİlkbahar odunu olarak adlandırılan bu doku, su ve mineral iletim kapasitesini maksimize etmek amacıyla dar ve kalın çeperli elemanlar yerine geniş çaplı **trakeid** ve **damar elemanları** üretir. Yaz mevsimine geçildiğinde ise suyun azalması ve sıcaklığın artması büyüme hızını yavaşlatır; bu durum, daha dar lümenli ve kalın ikincil çeperli hücrelerden oluşan yaz odununun sentezlenmesine neden olur. [6]\n\nYaz odununun ardından mevsimsel döngünün durması veya kesintiye uğraması, bir önceki yılın yaz odunu ile yeni yılın ilkbahar odunu arasında belirgin bir yoğunluk ve renk farkı yaratır. Her yıl tekrarlanan bu ilkbahar ve yaz odunu değişimi, gövdenin enine kesitinde **yıllık halka** adı verilen, bitkinin yaşı ve iklim geçmişi hakkında kesin veriler sunan halkasal yapıları meydana getirir. [7]\n\n## Mantar kambiyumu (fellogen) ve periderm tabakası\nGövde ve köklerin enine büyümesiyle birlikte, en dışta yer alan ve birincil büyüme dönemine ait olan epidermis tabakası, iç kısımdaki hacim artışının yarattığı mekanik gerilime karşı direnç gösteremez ve çatlayarak parçalanır. Bu yırtılma, bitkinin iç dokularını dış ortamın kurutucu etkilerine, patojen mikroorganizmalara ve fiziksel zararlara açık hale getirir; bu durumun aksaması bitkinin su dengesinin bozulmasına ve hayatta kalamamasına yol açar. Bu kritik açıklığı kapatmak ve koruyucu bariyeri yeniden tesis etmek amacıyla, korteks parankima hücreleri veya perisikl hücreleri yeniden farklılaşma yeteneği kazanarak ikincil bir lateral meristem olan **mancar kambiyumu** veya diğer adıyla **fellogen** dokusunu kurar. [8]\n\nKurulan bu fellogen tabakası, periklinal yani gövde yüzeyine paralel yönlü hücre bölünmeleri gerçekleştirerek dışarıya doğru mantar hücrelerini, içeriye doğru ise felloderm hücrelerini üretir. Fellogenin dışarıya doğru oluşturduğu **mantar** tabakası, hücre çeperlerinde biriken lipid bazlı **suberin** maddesi sayesinde suya ve gazlara tamamen geçirimsiz bir nitelik kazanır ve bu sayede bitki içi suyun buharlaşmasını önler. İçeriye doğru üretilen canlı parankimatik hücreler ise **felloderm** tabakasını oluşturarak mantar kambiyumunun beslenmesini ve metabolik devamlılığını destekler; bu üç yapı, yani fellogen, mantar tabakası ve felloderm birlikte **periderm** tabakasını meydana getirir. [9]\n\n## Periderm tabakasının bileşenleri ve gaz alışverişi\nOluşturulan periderm tabakasının dış kısmında yer alan ve **phellem** olarak adlandırılan mantar hücreleri, hücre çeperlerinde biriken lipid bazlı **suberin** maddesi nedeniyle suya ve gazlara tamamen geçirimsiz bir nitelik kazanır. Bu geçirimsizlik özelliği, bitkinin iç dokularını dış ortamdan koruyarak su kaybını önlerken, aynı zamanda iç dokuların dış çevre ile yapması gereken gaz alışverişini de fiziksel olarak engeller. [10]\n\nBu gaz alışverişi engelini aşmak ve canlı iç dokuların oksijen alıp karbondioksit atabilmesini sağlamak üzere, mantar kambiyumu üzerinde özel gözenek yapıları gelişir. **Lentiseller** adı verilen bu yapılar, mantar tabakasının yer yer kesintiye uğradığı, hücreler arası boşlukların fazla olduğu gevşek dokulu açıklıklar olarak işlev görür. [11]\n\nLentiseller sayesinde dış atmosferdeki gazlar serbestçe içeri girebilir ve içerideki canlı parankimatik hücreler ile felloderm tabakasının solunum için gereksinim duyduğu gaz alışverişi kesintisiz biçimde sürdürülür. [12]\n\n## Lateral meristem aktivitesini kontrol eden hormonlar\nBitkisel dokularda sekonder büyümenin enine gerçekleşmesini sağlayan lateral meristemin, özellikle vasküler kambiyumun hücre bölünme dinamiği, bitkisel büyüme düzenleyicileri olan fitohormonlar tarafından sıkı bir moleküler kontrol altında tutulur. Bu hormonal koordinasyon, bitkinin çevresel uyaranlara yanıt vermesini, iletim demetlerinin işlevsel devamlılığını ve odunlaşma sürecinin mevsimsel olarak tetiklenmesini sağlar. [13]\n\nBitkisel büyüme ve gelişmenin temel uyarıcılarından biri olan **oksin** molekülü, gövde ucundaki apikal meristem tarafından sentezlenir ve kambiyal bölgeye doğru taşınarak hücre bölünmesini doğrudan tetikler. Oksinin kambiyum dokusuna ulaşması, inaktif haldeki kambiyal hücrelerin mitoz döngüsüne girmesini sağlar; bu durum aksarsa enine kalınlaşma durur ve bitki sekonder büyüme gerçekleştiremez. [14]\n\nOksinin yanı sıra **sitokinin** hormonu, hücre bölünme hızını artırarak ve hücrelerin farklılaşma süreçlerini düzenleyerek kambiyum aktivitesini sinerjik olarak destekler. Sitokinin varlığı, özellikle hücre döngüsünün ilerlemesi için gerekli olan genetik programların aktifleşmesini tetikler; bu hormonal sinyal döngüsü aksarsa hücreler bölünme yeteneğini kaybeder ve sekonder iletim dokularının üretimi kesintiye uğrar. [15]\n\nBir diğer önemli büyüme regülatörü olan **gibberellin** ise kambiyal hücrelerin enine bölünme oranını artırmanın yanı sıra, yeni oluşturulan hücrelerin hızla genişlemesini ve farklılaşarak sekonder ksilem ile sekonder floem elemanlarına dönüşmesini koordine eder. Gibberellin ve oksin moleküllerinin karşılıklı etkileşimi, bitkinin iletim sistemi yapısının enine kesitte düzenli bir silindir oluşturmasını sağlar; bu koordinasyon bozulursa iletim demetlerinin işlevsel bütünlüğü bozulur ve odun dokusu düzensiz gelişir. [16]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "Procambium: lies just inside of the protoderm and develops into primary xylem and primary phloem. It also produces the vascular cambium, and cork cambium (part of the secondary meristems but descendants of apical meriste…"
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "The two are connected through a thin layer of parenchymal cells which are differentiated into the fascicular cambium."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "The fascicular cambium divides to create the new secondary phloem and xylem."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "As they divide, they generate new cells, some of which remain meristematic cells while others differentiate into specialized cells that typically lose the ability to divide or produce new cell types."
+   },
+   {
+    "n": 5,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "Vascular cambium, which produces secondary xylem and secondary phloem. This is a process that may continue throughout the life of the plant."
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Lateral meristem",
+    "u": "https://en.wikibooks.org/wiki/IB_Biology/Plant_Science",
+    "tur": "Yorumlandı",
+    "alinti": "Coniferophytes (conifers): Shrubs to very large trees."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Yorumlandı",
+    "alinti": "Lateral meristems, the form of secondary plant growth, add growth to the plants in their diameter."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "Cortical parenchymal cells differentiate into cork cambium near the epidermis which lays down new cells called phelloderm and cork cells."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "Cortical parenchymal cells differentiate into cork cambium near the epidermis which lays down new cells called phelloderm and cork cells."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "The cork cambium further differentiates into the phelloderm, or bark, (to the inside) and the phellem, or cork (to the outside)."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Yorumlandı",
+    "alinti": "The cork cambium further differentiates into the phelloderm, or bark, (to the inside) and the phellem, or cork (to the outside)."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Yorumlandı",
+    "alinti": "The cork cambium further differentiates into the phelloderm, or bark, (to the inside) and the phellem, or cork (to the outside)."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "Lateral meristems, the form of secondary plant growth, add growth to the plants in their diameter."
+   },
+   {
+    "n": 14,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "The mechanism of apical dominance is based on auxins, types of plant growth regulators."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "The function of WUS in the shoot apical meristem is linked to the phytohormone cytokinin."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Lateral meristem",
+    "u": "https://en.wikipedia.org/wiki/Meristem",
+    "tur": "Kullanıldı",
+    "alinti": "Vascular cambium, which produces secondary xylem and secondary phloem."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Meristem",
+   "https://en.wikibooks.org/wiki/IB_Biology/Plant_Science"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
