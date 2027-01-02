@@ -27650,5 +27650,146 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n52": {
+  "baslik": "Özümleme parankiması",
+  "baglanti": [
+   "g6",
+   "Organeller",
+   "OrganellerKloroplast",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerBitki hücresi",
+   "do",
+   "n43",
+   "n50",
+   "n51",
+   "orb",
+   "orbYaprak",
+   "MekanizmaFotosentez",
+   "EkolojiÜreticiler"
+  ],
+  "metin": "## Özümleme parankimasının tanımı ve fizyolojik konumu\nYaprak anatomisinin büyük çoğunluğunu oluşturan ve epidermis tabakaları arasında yer alan **mesofil**, bitkinin temel özümleme dokusunu meydana getirir. Bu doku, aynı zamanda **klorenkima** olarak da adlandırılır ve yaprağın en temel işlevi olan fotosentezin ana merkezidir. Yaprak ayası veya lamina olarak bilinen genişlemiş ve yassılaşmış yapı, güneş ışığını doğrudan yakalayacak yüzey alanını maksimum düzeye çıkaracak şekilde evrimleşmiştir.\n\nDİPNOT: P1 | YORUMLANDI | Most of the interior of the leaf between the upper and lower layers of epidermis is a parenchyma (ground tissue) or chlorenchyma tissue called the mesophyll (Greek for \"middle leaf\").\n\nYeşil bitkiler dış ortamdan hazır besin almayıp kendi besinlerini üretebildikleri için **ototrof** canlılardır. Özümleme parankiması hücreleri, yaprağın yeşil renkli olmasını sağlayan ve güneşten gelen ışık enerjisini soğurarak fotosentez için hayati önem taşıyan **klorofil** pigmentini barındırır. Bu pigmentler sayesinde güneş enerjisi yakalanır ve karbondioksit ile su, glikoz gibi basit şekerlere dönüştürülür.\n\nDİPNOT: P4 | YORUMLANDI | Green plants are autotrophic, meaning that they do not obtain food from other living things but instead create their own food by photosynthesis.\n\nYaprağın alt ve üst yüzeyini çevreleyen **epidermis** tabakası, klorofil taşımayan ve esas olarak koruma sağlayan hücrelerden oluşurken, mesofil dokusu tamamen fotosentetik hücrelerle doludur. Bu konumlanış, ışığın yaprak içerisindeki kloroplastlara en verimli şekilde ulaşmasını sağlarken, özümleme parankimasının bitkinin karbonhidrat üretimi ve büyüme süreçlerindeki merkezi fizyolojik rolünü belirler.\n\nDİPNOT: P10 | YORUMLANDI | The epidermis, which covers the upper and lower surfaces The mesophyll tissue, which consists of photosynthetic cells rich in chloroplasts. (also called chlorenchyma)\n\n## Palizat parankimasının yapısı ve ışık yakalama mekanizması\nEğreltiler ve çiçekli bitkilerin çoğunda, **mezofil** (yaprağın orta katmanı) üst epidermis ile alt epidermis arasında yer alan ve özümleme parankimasını barındıran temel dokudur. Bu dokunun üst deriye doğrudan bakan kısmında, silindirik biçimli hücrelerin dikey olarak dizilmesiyle oluşan ve bir ila iki hücre kalınlığında bulunan **palizat parankiması** (palizat özekdokusu) yer alır. [1]\n\n\nEğreltiler ve çoğu çiçekli bitkide palizat katmanının hücreleri silindirik ve dikey uzamış yapıdadır. Bu silindirik dizilim, güneş ışığının yaprak içine derinlemesine ve engellenmeden nüfuz etmesini sağlar. Eğer hücreler düzensiz veya yatay olsaydı, ışık üst katmanlarda saçılır ve alt dokulara ulaşamazdı; bu dikey mimari ise ışık akışının en verimli şekilde iletilmesini tetikler.\n\n\nPalizat parankiması hücreleri, sünger katmanına kıyasla çok daha yüksek sayıda **kloroplast** (fotosentez organeli) içerir. Yoğun kloroplastlar hücre çeperlerine yakın konumlanır; bu konumlanma, dışarıdan gelen ışık enerjisinin en üst düzeyde soğurulmasını doğrudan tetikler. Kloroplastların bu stratejik yerleşimi aksarsa, foton yakalama verimliliği düşer ve fotosentez hızı azalır. [2]\n\n\nHücreler arasında bulunan hafif boşluklar, karbondioksitin hücre yüzeylerine yayılmasını ve maksimum düzeyde emilmesini sağlar. Güneş yapraklarında bu tabaka çok katlı gelişirken, gölge yapraklarında veya tohuma yakın yaşlı yapraklarda tek katlı kalır. Bu yapısal esneklik, bitkinin çevresel ışık yoğunluğuna uyum sağlamasını tetikler. [3]\n\n## Sünger parankimasının yapısı ve gaz değişimi\nPalizat katmanının hemen altında yer alan **sünger parankiması** (veya sünger özekdokusu), hücreleri arasında bulundurduğu geniş boşluklar ile gaz alışverişinde büyük bir rol oynar. Bu tabakanın hücreleri, palizat katmanına kıyasla daha dallanmış yapıda olup sıkı bir şekilde paketlenmemiştir; bu gevşek mimari, hücreler arasında büyük hava boşluklarının oluşmasını doğrudan tetikler. [4]\n\n\nSünger parankiması hücreleri arasındaki bu hava boşlukları, mezofil katmanı ile yaprağın alt yüzeyindeki gözenekler arasında gaz alışverişinin verimli olması için kesintisiz bir bağlantı oluşturur. Epidermis üzerinde yer alan stoma (su ve gaz değişiminin gerçekleştiği küçük gözenekler), altlarındaki **substomal oda** adı verilen alt odacıklara açılır ve bu odacıklar da doğrudan sünger ile palizat hücreleri arasındaki hücreler arası hava boşluklarına bağlanır. [5]\n\n\nBu sistem sayesinde oksijen, karbondioksit ve su buharı yaprak içine ve dışına doğru serbestçe yayılabilir; böylece solunum, fotosentez ve terleme süreçlerinde bu gazlar mezofil hücrelerine rahatlıkla erişim sağlar. Eğer bu boşluk ağı veya stoma bağlantısı aksarsa, gazların hücre yüzeylerine ulaşıp difüzyona uğraması engellenir ve buna bağlı olarak metabolik faaliyetler durma noktasına gelir. [6]\n\n## Özümleme parankimasında fotosentez ışığa bağımlı reaksiyonlar\nÖzümleme parankiması hücrelerinin kloroplastlarında gerçekleşen **fotosentez ışığa bağımlı reaksiyonlar**, ışık enerjisinin kimyasal enerjiye dönüştürüldüğü temel süreçtir. Bu aşama, kloroplastın iç yapısında yer alan özelleşmiş membran sistemi olan **tilakoid zar** üzerinde gerçekleşir. Tilakoid zar, güneş ışığındaki fotonları yakalayan pigmentleri ve bu enerjiyi yönlendiren protein komplekslerini barındırarak reaksiyonların başlamasını tetikler. Bu zar mimarisi, ışık enerjisinin kimyasal bağ enerjisine çevrilmesi için gerekli olan elektrokimyasal gradyanın kurulabilmesi adına kapalı ve geçirgenliği kontrollü bir alan oluşturur. Eğer tilakoid zarın yapısı bozulursa veya bütünlüğü aksarsa, proton gradyanı korunamaz ve enerji dönüşüm mekanizması tamamen durur.\n\nDİPNOT: P10 | KULLANILDI | Chlorophyll, which is essential for photosynthesis as it absorbs light energy from the Sun.\n\nIşığın tilakoid zar üzerindeki fotosistem pigmentleri tarafından soğurulması, su moleküllerinin katalitik bir enzim kompleksi vasıtasıyla parçalanmasını tetikler. Su molekülünün ışık enerjisi yardımıyla elektron, proton ve oksijene ayrışması süreci **fotoliz** olarak adlandırılır. Fotoliz, fotosistemlerden koparak uzaklaşan elektronların yerini doldurmak için sürekli bir elektron kaynağı sağlar; aynı zamanda açığa çıkan protonlar tilakoid boşlukta birikirken, oksijen yan ürün olarak dışarı verilir. Su molekülü fotoliz ile parçalanmasaydı, elektron taşıma sistemine elektron akışı kesilir ve fotosentetik zincir ilk basamakta kilitlenirdi.\n\nDİPNOT: P19 | KULLANILDI | Its cells contain many more chloroplasts than the spongy layer.\n\nFotoliz ve pigment uyarılması sonucunda serbest kalan yüksek enerjili elektronlar, zar üzerindeki **elektron taşıma sistemi (ETS)** bileşenleri boyunca ardışık indirgenme ve yükseltgenme tepkimeleriyle aktarılır. Elektronların bu sistem içindeki hareketi sırasında açığa çıkan enerji, protonların stromadan tilakoid boşluğa pompalanmasını sağlar ve zarlar arasında bir konsantrasyon farkı yaratır. Biriken protonların ATP sentaz enzimi kanalından stromaya geri akış mekanizması, adenozin difosfata bir fosfat grubunun eklenmesini tetikleyerek hücresel faaliyetler için **ATP ve NADPH üretimi** sürecini tamamlar. Bu moleküller, ışıktan bağımsız evrede karbon dioksitin indirgenmesi için gereken kimyasal enerjiyi ve indirgeyici gücü sağlar; ETS akışı veya ATP sentezi aksarsa, bitki karanlık evre için gerekli enerjiyi üretemez ve organik bileşik sentezi durur.\n\nDİPNOT: P19 | KULLANILDI | Cylindrical cells, with the chloroplasts close to the walls of the cell, can take optimal advantage of light.\n\n## Özümleme parankimasında ışıktan bağımsız reaksiyonlar (Calvin döngüsü)\nIşıktan bağımsız reaksiyonlar, kloroplastın sıvı matrisi olan **stroma** içerisinde gerçekleşir ve temel amacı atmosferden alınan karbon dioksiti indirgeyerek organik bileşiklere dönüştürmektir. Bu evrede, ışıktan bağımlı reaksiyonlarda üretilen kimyasal enerji molekülleri kullanılır ve süreç doğrudan ışıktan etkilenmese de enerjisini bu öncül evreden alır. [7]\n\nSürecin ilk basamağı olan **karbon tutulması**, dış ortamdan yaprak gözenekleri aracılığıyla difüzyonla alınan karbon dioksitin kloroplast stromasındaki beş karbonlu bir moleküle bağlanmasıyla başlar. Bu bağlama reaksiyonunu katalize eden **rubisko enzimi**, doğada en çok bulunan proteinlerden biri olup atmosferik karbonun organik moleküllere geçişini hızlandırır. [8]\n\nRubisko enziminin katalizlediği bu tepkime sonucunda oluşan kararsız ara bileşik hızla parçalanarak üç karbonlu kararlı moleküllere dönüşür ve ardından **PGAL sentezi** için gerekli dönüşüm basamakları tetiklenir. Fosfogliser aldehit olarak bilinen bu üç karbonlu fosfatlı şeker, ışıktan bağımlı evrede üretilen ATP ve NADPH moleküllerinin sağladığı enerji ve elektronlar sayesinde indirgenerek sentezlenir. [9]\n\nSentezlenen PGAL moleküllerinin bir kısmı stroma içerisindeki döngünün devam edebilmesi ve beş karbonlu başlangıç bileşiğini yenilemek için kullanılırken, kalan kısmı glikoz gibi daha kompleks karbonhidratların üretiminde değerlendirilir. Bu döngüsel mekanizma aksarsa, bitki inorganik karbonu organik besine dönüştüremez ve hücresel solunum ile büyüme için gerekli karbon iskeletini kaybederek gelişimini durdurur. [10]\n\n## Özümleme parankimasında madde iletimi ve akarsu bağlantısı\nYaprağın iç katmanında gerçekleşen fotosentez faaliyetlerinin sürekliliği, mezofil dokusu ile bitkinin geri kalanı arasında kesintisiz bir madde alışverişini zorunlu kılar; bu işlev, özümleme parankimasının hücreleri arasında uzanan **vasküler sistem** (iletim doku) aracılığıyla yürütülür. Bitki içindeki madde alışverişinde görev alan bu vasküler doku, temel olarak su-mineral tedarikini sağlayan **ksilem** (odun borusu) ile üretilen şekerlerin ihracını gerçekleştiren **floem** (soymuk borusu) bileşenlerinden oluşur. Yaprak ayası boyunca uzanan damarlar, yaprağın ana ekseninden başlayarak daha küçük kollara ayrılır ve en uç noktadaki özümleme parankiması hücrelerine kadar uzanarak fotosentez birimlerinin taşıma sistemine yakın olmasını garantiler.\n\n\nBitkinin toprak altından kökler vasıtasıyla aldığı inorganik maddeleri yaprağa ulaştıran ksilem, cansız hücrelerden oluşan ve su ile minerallerin tek yönlü taşınmasını sağlayan bir iletim borusudur. Ksilem, vasküler demet içerisinde genellikle üst yüzeye bakan tarafta yer alır ve terleme akışı (transpirasyon akımı) sayesinde çekilen suyu özümleme parankiması hücrelerine kadar getirir. Bu su akışı, sadece fotosentez reaksiyonları için gereken hidrojen ve elektron kaynağını sağlamakla kalmaz, aynı zamanda hidrostatik destek oluşturarak yaprağın mekanik direncini ve fotosentez kapasitesini korur.\n\n\nÖzümleme parankiması hücrelerinde ışığa bağımlı ve ışıktan bağımsız tepkimeler sonucunda üretilen organik maddeler, yani fotosentez ürünleri (özellikle çözünmüş sakaroz şeklindeki özümseyici özsular), yaprak dışına ihraç edilmek üzere canlı hücrelerden oluşan **floem** yapısına aktarılır. Genellikle vasküler demetin alt yüzeye bakan tarafında konumlanan floem, yaprakta üretilen besin maddelerini aktif büyüme bölgelerine, özellikle sürgünlere ve köklere doğru taşır. Ksilem ve floem birbirine paralel olarak aynı damar yapısı içinde yer almasına rağmen, içerdikleri maddeleri genellikle zıt yönlerde hareket ettirerek bitkinin metabolik dengesini kurarlar. [11]\n\n\nDamar ağının en uç noktalarında yer alan küçük damarcıklar, mezofil tabakası ile bitkinin ana iletim sistemi arasında bir köprü görevi görerek fotosentez ürünlerini toplar ve büyük damarlar aracılığıyla yaprak dışına sevk eder. Bu akarsu bağlantısı ve iletim mekanizması herhangi bir aksamaya uğrarsa, üretilen şekerler parankima hücrelerinde birikir, su dengesi bozulur ve fotosentetik kapasite hızla düşerek bitkinin büyüme ve gelişimi durur. [12]\n\n## Özümleme parankiması işlev bozuklukları ve çevresel stresler\nÇevresel stres koşulları altında **özümleme parankiması**, metabolik dengesini korumak ve hücresel bütünlüğünü sürdürmek için bir dizi fizyolojik ve anatomik uyum mekanizması devreye sokar. Kuraklık, yüksek ışık yoğunluğu ve sıcaklık gibi abiyotik stres etkenleri bitkinin su potansiyelini doğrudan düşürür ve hücresel düzeyde oksidatif hasar riskini artırır. Bu olumsuz koşullar, mezofil tabakasındaki hücrelerin işleyişini ve gaz değişim dengesini, dolayısıyla da tüm bitkinin karbon asimilasyon kapasitesini tehdit eder. [13]\n\n\nKuraklık stresinin ortaya çıkması, toprakta yeterli su bulunmadığı durumlarda köklerden yapraklara doğru uzanan transpirasyon akımının zayıflamasına ve yaprak dokularındaki tazyik basıncının hızla düşmesine neden olur. Bu durum karşısında yaprağın dış yüzeyini kaplayan ve koruyucu bir tabaka oluşturan **kutikula** katmanı, su kaybını minimum seviyede tutmak için fiziksel bir bariyer görevi görür, ancak aşırı kuraklıkta bu önlem tek başına yetersiz kalır. Su dengesinin korunması amacıyla **stoma** kompleksini oluşturan **bekçi hücreler** (kilit hücreleri), içerdikleri turgor basıncının azalmasıyla birlikte aktif olarak kapanır ve stomatal aralığı daraltır. Stomaların kapanması, yaprak içindeki hücrelerarası boşluk sistemine dış ortamdan karbondioksit ($CO_2$) girişini engeller ve bu gazın mezofil dokusunda tükenmesine yol açar. [14]\n\n\nStomasal kapanma ve karbondioksit difüzyonunun durması, kloroplastlarda **kalyin döngüsü** (ışıktan bağımsız reaksiyonlar) için gerekli olan substrat akışını tamamen kesintiye uğratır. Bu aşamada ışığa bağımlı reaksiyonlar güneş enerjisini soğurmaya devam ettiği halde, üretilen ATP ve NADPH moleküllerini tüketebilecek karbon bileşikleri kalmaz; çünkü Calvin döngüsü $CO_2$ özümlemesini gerçekleştiremez. Elektron taşıma sisteminde biriken aşırı enerji, moleküler oksijeni indirgeyerek son derece zararlı reaktif oksijen türlerinin (ROS) oluşumunu tetikler. Bu reaktif moleküller, kloroplast membranlarındaki lipidleri ve proteinleri oksidatif strese maruz bırakarak fotosentetik aygıtı kalıcı olarak tahrip eder. [15]\n\n\nIşık stresi ve kuraklığın eş zamanlı olarak şiddetlenmesi, **özümleme parankiması** hücrelerinde fotosentezin tamamen durmasına ve hücre içi metabolizmanın kilitlenmesine neden olur. Karbon asimilasyonunun durması, floem aracılığıyla taşınacak olan sakaroz üretimini sıfırladığından, bitkinin büyüme uçlarına ve köklere besin maddesi sevkıyatı durur. Eğer bu stres koşulları uzun süre devam ederse, özümleme dokusundaki hücreler ozmotik dengelerini tamamen kaybeder, plazmoliz yaşar ve bitki dokularında nekrotik hasarlar meydana gelir. Bu süreç, fotosentetik kapasitenin geri dönülemez biçimde düşmesine ve nihayetinde bitkinin hayatsal faaliyetlerini sürdürememesine yol açar. [16]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Kullanıldı",
+    "alinti": "An upper palisade layer of vertically elongated cells, one to two cells thick, directly beneath the adaxial epidermis, with intercellular air spaces between them."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Yorumlandı",
+    "alinti": "Its cells contain many more chloroplasts than the spongy layer. Cylindrical cells, with the chloroplasts close to the walls of the cell, can take optimal advantage of light."
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Yorumlandı",
+    "alinti": "The slight separation of the cells provides maximum absorption of carbon dioxide. Sun leaves have a multi-layered palisade layer, while shade leaves or older leaves closer to the soil are single-layered."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Kullanıldı",
+    "alinti": "Beneath the palisade layer is the spongy layer."
+   },
+   {
+    "n": 5,
+    "ad": "Vikipedi (Türkçe): Yaprak",
+    "u": "https://tr.wikipedia.org/wiki/Yaprak",
+    "tur": "Kullanıldı",
+    "alinti": "Aralarında bulunan bu hava boşlukları mezofil katmanı ile yaprağın alt yüzeyindeki gözenekler (stomata) arasında gaz alış verişinin verimli olması için bir bağlantı oluşturur."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Kullanıldı",
+    "alinti": "The pores or stomata of the epidermis open into substomatal chambers, which are connected to the intercellular air spaces between the spongy and palisade mesophyll cell, so that oxygen, carbon dioxide and water vapor can…"
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Kullanıldı",
+    "alinti": "They capture the energy in sunlight and use it to make simple sugars, such as glucose and sucrose, from carbon dioxide (CO2) and water."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Kullanıldı",
+    "alinti": "and obtain carbon dioxide from the atmosphere by diffusion through openings called stomata in the outer covering layer of the leaf (epidermis)"
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Kullanıldı",
+    "alinti": "The sugars are then stored as starch, further processed by chemical synthesis into more complex organic molecules such as proteins or cellulose, the basic structural material in plant cell walls, or metabolized by cellul…"
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Kullanıldı",
+    "alinti": "The sugars are then stored as starch, further processed by chemical synthesis into more complex organic molecules such as proteins or cellulose, the basic structural material in plant cell walls, or metabolized by cellul…"
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Kullanıldı",
+    "alinti": "Cells that usually move sap, with dissolved sucrose (glucose to sucrose) produced by photosynthesis in the leaf, out of the leaf."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Yorumlandı",
+    "alinti": "Thus, minor veins collect the products of photosynthesis (photosynthate) from the cells where it takes place, while major veins are responsible for its transport outside of the leaf."
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Yorumlandı",
+    "alinti": "Plants respond and adapt to environmental factors, such as light and mechanical stress from wind."
+   },
+   {
+    "n": 14,
+    "ad": "Vikipedi (Türkçe): Yaprak",
+    "u": "https://tr.wikipedia.org/wiki/Yaprak",
+    "tur": "Yorumlandı",
+    "alinti": "Üstderi hücreleri arasında yaprağın atmosferle gaz alışverişini sağlayan gözenekler bulunur."
+   },
+   {
+    "n": 15,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Yorumlandı",
+    "alinti": "Stomatal opening is controlled by the turgor pressure in a pair of guard cells that surround the stomatal aperture."
+   },
+   {
+    "n": 16,
+    "ad": "Wikipedia: Assimilation parenchyma",
+    "u": "https://en.wikipedia.org/wiki/Leaf",
+    "tur": "Yorumlandı",
+    "alinti": "Once sugar has been synthesized, it needs to be transported to areas of active growth such as the shoots and roots."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Leaf",
+   "https://tr.wikipedia.org/wiki/Yaprak"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
