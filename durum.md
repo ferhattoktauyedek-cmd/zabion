@@ -1,4 +1,5 @@
 ZABION GÜNLÜK (otomatik, en yeni üstte)
+- 02.01.2027 21:12:13 · güncellendi: planlayici/yz.js · Sabah incelemesi için koç sorusu dışarı açıldı.
 - 02.01.2027 21:01:29 · güncellendi: planlayici/panel.html · Birleştirmeli eşitleme, süre önerisi, sade simgeler.
 - 02.01.2027 18:59:14 · güncellendi: planlayici/panel.html · Birleştirmeli eşitleme, süre önerisi, sade simgeler.
 - 02.01.2027 18:28:00 · güncellendi: planlayici/panel.html · Birleştirmeli eşitleme, süre önerisi, sade simgeler.
@@ -38,4 +39,3 @@ ZABION GÜNLÜK (otomatik, en yeni üstte)
 - 31.12.2026 16:00:35 · güncellendi: core/core.html · Soyu tükenmişlere Fosil, sistemlere Anatomi, beş organele Mikroskop ve mikroplara Yapı şeması çerçevesi eklendi (telefonda denenmedi).
 - 31.12.2026 15:22:58 · güncellendi: index.html · 31.12.2026: core/core.html’de kalan çerçeve türlerine puanlama ve beş çerçeveye elle seçilmiş görsel eklendi (telefonda denenmedi). İstek: görselleri yapay zekâ seçsin, kalanlarda puanlama da olsun. Açık: seçim yalnız ilk parti; dolu çerçeveye dokunmaz.
 - 31.12.2026 15:22:46 · güncellendi: core/core.html · Kalan çerçeve türlerine puanlama ve beş çerçeveye elle seçilmiş görsel eklendi (telefonda denenmedi).
-- 31.12.2026 15:07:28 · güncellendi: core/core.html · Görsel motorundaki Doldur artık GitHub’da kapalıyken de çalışıyor, görseller yaklaşık 10 saniyede bir kaydedilip motorda canlı görünüyor (denenmedi).
