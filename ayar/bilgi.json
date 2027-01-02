@@ -20230,5 +20230,284 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-01"
+ },
+ "n21": {
+  "baslik": "Duyu epiteli",
+  "baglanti": [
+   "do",
+   "n0",
+   "n1",
+   "n38",
+   "n39",
+   "n42",
+   "orhBurun",
+   "orhGöz",
+   "orhKulak",
+   "orhDil",
+   "siSinir sistemi",
+   "siDuyu sistemi",
+   "siDuyu sistemiGöz",
+   "siDuyu sistemiKulak",
+   "siDuyu sistemiBurun",
+   "siDuyu sistemiDil",
+   "MekanizmaHücre sinyalleşmesi",
+   "MekanizmaReseptörler",
+   "MekanizmaSinir iletimi",
+   "MekanizmaDinlenme potansiyeli",
+   "MekanizmaAksiyon potansiyeli",
+   "MekanizmaSinaptik iletim"
+  ],
+  "metin": "## Duyu Epitelinin Tanımı, Genel Mimarisi ve Hücresel Bileşenleri\nDuyu epiteli ya da **nöroepitel**, çevreden gelen fiziksel ve kimyasal uyarıları alarak bunları sinir sisteminin anlayabileceği elektriksel sinyallere dönüştüren özelleşmiş bir doku tipidir. Bu yapı, klasik örtü epitellerinden hem yapısal hem de işlevsel olarak belirgin biçimde ayrılır; çünkü örtü epitelleri temel olarak mekanik koruma ve salgılama sağlarken, nöroepitel doğrudan sinirsel iletimin ilk basamağını oluşturur ve merkezi sinir sisteminin kafatası dışındaki doğrudan bir uzantısı gibi işlev görür. [1]\n\n\nBu dokunun temel mimarisi, üçlü bir hücresel organizasyon üzerine kurulmuştur ve bu yapı **alıcı hücreler**, **destek (sustentaküler) hücreleri** ile **bazal kök hücreler** olmak üzere üç ana gruptan oluşur. Alıcı hücreler olan çift kutuplu **olfaktör nöron** hücreleri, çevresel dünyadaki uçucu moleküllerle doğrudan temas kurarak koku alma sürecini başlatır; bu nöronlar dendritlerinin ucunda özelleşmiş silialar taşır ve aksonları kafatasındaki kalbiform plaktan geçerek koku soğancığına ulaşır. Destek hücreleri ise bu nöronları sarmalayarak onlara yapısal ve metabolik destek sağlar, koku maddelerinin işlenmesine ve epitel bütünlüğünün korunmasına doğrudan katkıda bulunur. [2]\n\n\nHücresel organizasyonun üçüncü bileşeni olan bazal kök hücreler ise dokunun sürekli yenilenmesini sağlayan iki alt popülasyondan oluşur: yatay bazal hücreler (**HBC**) ve küresel bazal hücreler (**GBC**). GBC'ler, normal doku döngüsünde ve hafif hasarlardan sonra hızla bölünüp farklılaşarak ömrü tükenen nöronları sürekli yenilerken, HBC'ler bir rezerv kök hücre havuzu gibi sessiz kalır ve ancak şiddetli epitel hasarlarında uyarılıp çoğalarak dokunun onarımına katılır. [3]\n\n\nNöroepitel dokusunun kararlı bir şekilde çalışabilmesi, hücrelerin **apikobazal polarite** adı verilen yönelimsel ve işlevsel kutupsallığa sahip olmasına bağlıdır. Bu polarite, hücrelerin dış ortamla temas eden yüzü ile alt dokulara bakan bazal yüzü arasında moleküler ve yapısal farklılıklar yaratır; apikal yüzde sıkı bağlantı kompleksleri (**tight junctions**) bulunarak hücreler arası sızdırmazlık sağlanır, bazal yüzde ise integrin alfa 6 gibi moleküller hücreyi bazal lamina tabakasına sabitler. [4]\n\n\nÇevresel fiziksel ve kimyasal uyarıların elektriksel sinyallere dönüştürülmesi süreci olan **transdüksiyon**, bu mimari içinde gerçekleşir. Örneğin koku veya mekanik kuvvet gibi uyarılar, alıcı hücrelerin apikal uzantılarındaki özel reseptörler ve iyon kanalları aracılığıyla hücre içi iyon dengesini değiştirir; bu değişim hücre membran potansiyelini depolarize ederek kalsiyum akışını tetikler ve nihayetinde sinir ucuna nörotransmitter salınımını sağlayarak sinyalin beyne iletilmesini başlatır. [5]\n\n## Embriyolojik Gelişim Sürecinde Nöroepitel Dinamikleri\nEmbriyolojik gelişimin erken evrelerinde, embriyonun dış tabakası olan ektodermin özelleşmesiyle **nöroektoderm** adı verilen ve merkezi sinir sisteminin kökenini oluşturacak olan bölge belirginleşir. Bu evrede, nöroektodermal hücrelerin oluşturduğu tabaka katlanma mekanizmalarıyla şekil değiştirerek önce nöral plak adını alan kalınlaşmış bir yapıya evrilir ve ardından bu plak içe doğru katlanarak kapalı bir silindirik yapı olan nöral tüpü meydana getirir. [6]\n\nNöral tüpün duvarı, baştan sona tüpün kalınlığını kat eden ve tüpün lümen yüzeyi ile dış pial yüzeyi arasında uzanan **nöroepitel hücreleri**nden oluşan yalancı çok katlı (pseudostratifiye) bir epitel tabakasıyla kaplanır. Bu erken evre mimarisinde, hücrelerin apikal yüzeyleri tüpün iç boşluğuna bakan lümen tarafında sıkı bağlantı kompleksleriyle bir arada tutulurken, bazal yüzeyleri ise gelişen beynin dış yüzeyini saran pial tabakaya tutunur. [7]\n\nHücrelerin bu kararlı polaritesinin kurulması ve sürdürülmesi, hücre içi ve dışı moleküllerin hassas organizasyonuna dayanır; apikal plazma membranında yer alan **prominin-1** molekülü ve sıkı bağlantı proteinlerinden biri olan **okludin**, hücreler arası sızdırmazlığı sağlayarak apikobazal polaritenin temelini oluşturur. Bununla birlikte, apikal yüzde **PARD3** proteini ile kolokalize olan **N-kadherin** molekülü, apikal alanın bütünlüğünü korumada kritik rol oynar; bazal yüzde ise **integrin alfa 6**, nöroepitel hücrelerini bazal lamina tabakasına sabitleyen temel adezyon molekülü olarak görev yapar. [8]\n\nNöroepitel tabakası hızla çoğalırken hücrelerin yoğun paketlenme düzenini bozmadan bölünebilmesini sağlamak için **interkinetik nükleer göç** adı verilen dinamik bir süreç gerçekleşir; hücre çekirdeği G1 evresinde bazal tarafa göç eder ve S evresini burada geçirirken, G2 evresinde apikal tarafa doğru yer değiştirir ve bu mekansal hareket mirotübüller ile aktin filamentlerinin ortak yardımıyla yürütülür. [9]\n\nGelişimin başlangıcında nöroepitel hücreleri, **simetrik proliferatif bölünme** geçirerek kendileriyle özdeş iki yeni nöroepitel hücresi üretir ve bu sayede kök hücre havuzunu genişleterek dokunun büyümesini sağlar. Beyin gelişiminin ilerleyen evrelerinde ise antiproliferatif bir gen olan **Tis21** geninin ekspresyonu tetiklenir; bu moleküler anahtar, hücrenin simetrik çoğalma modundan çıkıp asimetrik nörojenik bölünmeye geçmesini sağlar. [10]\n\nBu geçiş evresinde nöroepitel hücreleri, epitelyal özelliklerini kademeli olarak azaltmak amacıyla sıkı bağlantı proteini olan okludinin ekspresyonunu durdurur; okludinin kaybı, klasik sıkı bağlantı sızdırmazlığının ortadan kalkmasına ve hücrelerin polarite profilinde kısmi bir değişime yol açarak onların **radyal glial progenitörler** adı verilen daha kısıtlı kaderli kök hücrelere dönüşmesini tetikler. Bu dönüşüm sırasında apikal yüzde kalmaya devam eden PARD3 ve N-kadherin, hücrenin apikal yüzünün bütünlüğünü korumasına rağmen nöroepitel hücrelerinin radyal glia hücrelerine farklılaşmasını tamamlar; böylece oluşan radyal glial progenitörler daha sonra postmitotik nöronları, ara progenitör hücreleri veya gliogenez sürecinde astrositleri üretmek üzere özelleşir. [11]\n\n## İç Kulak Mekanosensör Duyu Epiteli: Vestibüler ve İşitsel Sistemler\nİç kulak; işitme ve denge gibi iki hayati mekanik duyuyu yöneten, kemik ve zar yapılardan oluşan karmaşık bir sistemdir. Bu sistemin temelini, kemik labirent adı verilen sert koruyucu boşlukların içine yerleşmiş olan ve **membranöz labirent** adı verilen bir dizi sıvı dolu zar borucuk ve kese sistemi oluşturur.  [12]\n\n\nMembranöz labirent sisteminin içini ve dışını dolduran sıvılar, duyu hücrelerinin elektriksel potansiyellerini düzenlemek için özelleşmiş benzersiz iyonik kompozisyonlara sahiptir. Bu bağlamda, kemik labirent ile zar borucuklar arasındaki boşluğu **perilenf** adı verilen sıvı doldururken, zar labirentin içini ise **endolenf** adı verilen farklı bir sıvı doldurur. Endolenfin elektriksel potansiyeli, perilenfe kıyasla yaklaşık +80 mV daha pozitiftir ve bu potansiyel farkı, duyusal mekanoreseptörlerin çalışması için gerekli olan elektrokimyasal sürüş kuvvetini sağlar. [13]\n\n\nVücudumuzun hareketleri doğrusal ivmelenmeler ile açısal dönüşlerin birleşiminden oluştuğu için, vestibüler sistem bu iki fiziksel uyarıyı ayrı ayrı algılayacak iki ana kısımdan meydana gelir. Başın yerçekimine göre konumunu ve çizgisel ivmelenmeleri algılayan **otolit organlar** ile başın dönme hareketlerini (açısal ivmelenmeleri) algılayan **semisirküler kanallar** bu sistemin yapı taşlarını oluşturur. Her iki kulakta da üçer adet bulunan semisirküler kanallar, endolenf dolu, birbirine bağlı yarım daire şeklindeki zar borulardır ve üç dik düzlemde (ortogonal düzlemlerde) açısal ivmelenmeleri algılarlar. [14]\n\n\nSemisirküler kanalların her biri, bir ucunda **ampulla** adı verilen genişlemiş bir bölge barındırır; her membranöz ampulla içinde ise yandan yana uzanan eyer şeklindeki doku çıkıntısı olan **krista ampullaris** yer alır. Kristalar, duyu hücreleri ve destek hücrelerinden oluşan duyu epiteli ile kaplıdır ve bu çıkıntının üzerinden ampullanın tavanına kadar uzanan, içi dolduran jelatinimsi **kupula** yapısı yükselerek ampullanın içini iki eşit parçaya böler. Öte yandan, utrikül ve sakkül adlı iki zar kese içinde yer alan otolit organlar ise sırasıyla yatay ve dikey ivmeleri algılar; bu keselerin merkezinde **makula** adı verilen kalınlaşmış epitelyal bölge ve bunun üzerinde yer alan, kalsiyum karbonat kristalleri içeren mikroskobik taşların (**otolitler**) gömülü olduğu jelatinimsi bir otolitik membran bulunur.\n\n\nHem otolit organlar hem de semisirküler kanallar içindeki bu mekanik uyarıları yakalayan ana sensörler **tüy hücresi** (hair cell) adı verilen özelleşmiş mekanoreseptörlerdir. Bu hücreler, dış dünyadaki fiziksel ivme kuvvetlerini elektriksel bir sinyale dönüştürerek dünya ile beyin arasında köprü kuran arayüzü oluşturur. Tüy hücrelerinin apikal yüzeyinden dışarı doğru uzanan, boyları kademeli olarak değişen bir demet **stereosilyum** (stereocilia) bulunur; bu demet içindeki en kalın ve en uzun silyum ise **kinosilyum** (kinocilium) olarak adlandırılır.\n\n\nStereosilyum demetinin bükülmesi, tüm tüy hücrelerinin mekanik kuvvetleri dönüştürdüğü temel mekanizmadır. Demet içerisindeki stereosilyumlar, daha uzun olan bir silyumun yan yüzünden komşu daha kısa silyumun ucuna kadar uzanan ve **uç bağlantı** (**tip link**) adı verilen protein iplikçikleriyle birbirine bağlanmıştır. Demet saptığında, tip linkler birer kapı yayı (gating spring) gibi davranarak mekanik olarak duyarlı iyon kanallarının açılıp kapanmasını sağlar.\n\n\nTüm silyumlar kinosilyuma doğru büküldüğünde kapılar açılır ve potasyum açısından zengin endolenf sıvısından gelen potasyum iyonları da dahil olmak üzere katyonlar hücre içine akar; bunun sonucunda tüy hücresinin membran potansiyeli daha pozitif hale gelerek **depolarizasyon** gerçekleşir. Tüy hücresinin kendisi aksiyon potansiyeli üretmez; bunun yerine meydana gelen depolarizasyon, hücrenin bazalateral bölgesindeki voltaj duyarlı kalsiyum kanallarını aktive eder. İçeri giren kalsiyum iyonları, ağırlıklı olarak **glutamat** olmak üzere nörotransmitterlerin salınımını tetikler; salınan glutamat tüy hücresi ile sinir ucu arasındaki dar aralıktan difüzyonla geçerek reseptörlere bağlanır ve sinir telindeki aksiyon potansiyeli ateşleme hızını artırır. [15]\n\n\nStereosilyumların kinosilyumun aksi yönüne bükülmesi ise afferent sinir inhibitokini tetikleyen **hiperpolarizasyon** sürecini başlatır ve sinir ateşleme hızını düşürür. Tüy hücreleri kronik olarak kalsiyum sızdırdığı için istirahat halindeki vestibüler afferent sinir aktif olarak ateşlemeye devam eder; bu sürekli sızıntı, hem ateşleme hızındaki artışın hem de düşüşün algılanmasına olanak tanır. Yaklaşık 100 µV'luk bir eşik reseptör potansiyeline yanıt olarak nörotransmitterleri güvenilir bir şekilde salabilmeleri gereken tüy hücreleri, bu nedenle son derece hassas ve hızlı çalışan mekanoreseptörlerdir. [16]\n\n\nİşitme sistemindeki afferent tüy hücreleri oldukça homojen bir yapı sergilerken, vestibüler sistemdeki tüy hücreleri geniş ölçüde iki gruba ayrılır: **düzenli birimler** (regular units) ve **düzensiz birimler** (irregular units). Düzenli tüy hücreleri yaklaşık olarak sabit atım aralıklarına (interspike interval) sahiptir ve yer değiştirmeleriyle orantılı olarak sürekli ateşleme yaparlar. Buna karşılık, düzensiz tüy hücrelerinin atım aralıkları oldukça değişkendir ve deşarj oranları artan frekansla birlikte yükselir; böylece bu hücreler yüksek frekanslarda birer olay dedektörü (event detector) olarak işlev görürler. [17]\n\n## Kemosensör Duyu Epiteli: Koku (Olfaktör) Epiteli Mimarisi ve İletim Mekanizması\nOlfaktör mukoza, burun boşluğunun dorsal bölümünde yer alan, uçucu koku moleküllerinin yakalanmasını ve sinirsel sinyallere dönüştürülmesini sağlayan özelleşmiş bir yapı sunar. Bu dokunun mimarisi, dış dünya ile doğrudan temas kuran karmaşık bir katmanlanma sergiler. [18]\n\nHistolojik olarak bu bölge, yalancı katlı epitel özelliği gösteren ve işlevsel hücre tiplerini barındıran yapısal katmanlardan meydana gelir. Epitelin temel bileşenleri arasında iki kutuplu (bipolar) **koku nöronları**, **destek hücreleri** (sustentacular cells) ve rejeneratif kapasiteye sahip **bazal hücreler** yer alır. [19]\n\nBu nöronlar, epitel yüzeyine doğru uzanan bir dendrit ve tabana doğru ilerleyen tek bir akson çıkararak polarize bir mimari sergiler. Dendritin uç kısımları, dış ortamla doğrudan temas halindeki özelleşmiş ve çok sayıda uzun **silia** (silialar) taşıyan apikal dentritik topuzlar ile sonlanır. [20]\n\nOlfaktör duyusal nöronların silia yüzeyinde, uçucu molekülleri bağlama kapasitesine sahip **G-proteini kenetli koku reseptörleri** (GPCR) bulunur. Koku molekülünün bu reseptörlere bağlanması, hücre içindeki **adenilat siklaz** enziminin aktivasyonunu tetikleyerek siklik AMP (cAMP) üretimini hızlandırır. Artan cAMP molekülleri, hücre zarındaki cAMP kapılı iyon kanallarını açar; bu kanallardan içeri giren katyonlar hücre zarını depolarize ederek bir aksiyon potansiyeli üretilmesine yol açar. [21]\n\nOlgun koku nöronları, epitel boyunca onları saran destek hücreleri tarafından sarılarak korunur; bu hücreler yapısal destek sağlamanın yanı sıra metabolik süreçleri düzenleyerek epitel bütünlüğünü ve koku işleme mekanizmalarını korur. Epitelin altındaki dokuda bulunan **Bowman bezleri** ise salgıladıkları mukus ile koku moleküllerinin çözünmesini sağlayan ve mikroçevreyi koruyan sıvı ortamı oluşturur. [22]\n\nHer bir koku nöronunun uzattığı tekil akson, epitelin bazalinden çıkarak **lamina propria** katmanını aşar ve kafatası tabanındaki kalbursu kemiğin deliklerinden (**kribriform plaka**) geçiş yapar. Bu sinir lifleri, kribriform plakayı geçtikten sonra koku soğancığındaki glomerüler yapılara ulaşarak ikinci derece nöronlarla sinaps kurar. [23]\n\n## Kemosensör Duyu Epiteli: Tat Tomurcuklarının Hücresel Organizasyonu ve Sinyal İletimi\nDil papillalarında yerleşik tat tomurcukları, **tat tomurcuğu** (gemma gustatoria), kadeh biçimli özel bir morfolojiye sahiptir ve bu yapıları sayesinde çözünmüş kimyasal uyarıları yakalayarak sinirsel sinyallere dönüştüren özelleşmiş kemosensör birimler olarak işlev görür. Bu kadeh benzeri yapı, tat maddelerinin geçişini sağlayan küçük bir açıklık olan tat poru aracılığıyla oral kavitenin lumenine açılır ve bu sayede mukavva sıvısında çözünen moleküller reseptör hücrelerin apikal mikrovillusları ile doğrudan temas kurabilir. P1 | YORUMLANDI | Post-mortem brain analysis remains the gold standard for identifying tissue, cellular, and molecular pathology in major psychiatric disorders, consistently demonstrating reduced cortical thickness and synaptic density in SCZ and BD, with reductions in dendritic spine density correlating with in vivo MRI evidence of grey matter volume loss.\n\nTat tomurcuğunun içindeki hücreler işlevsel olarak üç ana gruba ayrılır; bunlar Tip I (destek), Tip II (reseptör) ve Tip III (presinaptik) hücrelerdir, ve bu hücreler görev dağılımı sayesinde tat algısının hem kodlanmasını hem de merkezi sinir sistemine iletilmesini sağlar. **Tip I hücreler** (destek hücreleri), epitel bütünlüğünü koruyan, iyon homeostazını sağlayan ve sinaptik aralıktaki nörotransmitterleri uzaklaştıran glial benzeri yapılardır; **Tip II hücreler** (reseptör hücreler), tatlı, acı ve umami gibi tatları algılayan G protein kenetli reseptörleri barındırır ve klasik anlamda özelleşmiş sinapslara sahip olmasalar da **ATP** (adenozin trifosfat) salgılayarak sinyal iletirler; **Tip III hücreler** (presinaptik hücreler) ise ekşi ve tuzlu duyularından sorumlu olup, klasik sinaps yapısı içerir ve nörotransmitter olarak **serotonin** salgılar. P2 | YORUMLANDI | Hair cells have a tuft of stereocilia that project from their apical surface.\n\nTuzlu ve ekşi duyularının algılanmasında, uyarıcı kimyasal moleküller doğrudan iyon kanalları üzerinden hücre içine girerek membran potansiyelini değiştirir ve böylece hızlı bir elektriksel yanıt oluşturur. Tuzlu tat algısında, oral kavitedeki sodyum iyonları **amilorid duyarlı sodyum kanalları** (ENaC) aracılığıyla hücre içine akış yapar, bu pozitif yük girişi hücre zarını **depolarizasyon** (zariçi potansiyelinin pozitifleşmesi) sürecine sokar; ekşi tat algısında ise hidrojen iyonları (protonlar) **Otop1** gibi özel proton kanalları yoluyla sitoplazmaya girerek hücre içi asidifikasyon yaratır ve potasyum kanallarını bloke ederek benzer bir depolarizasyona yol açar. P3 | YORUMLANDI | The advent of induced pluripotent stem cell (iPSC) technology has overcome several ethical and practical limitations associated with hESCs and has provided an unprecedented platform for neuropsychiatric research.\n\nTatlı, acı ve umami duyuları ise doğrudan iyon kanalları yerine karmaşık bir moleküler kaskad kullanan **GPCR** (**G proteinine kenetli reseptör**) sistemleri ve PLC-beta2/IP3/TRPM5 yolağı aracılığıyla işlenir. Tatlandırıcı moleküller, acı bileşenler veya amino Asitler (umami) ilgili T1R ve T2R ailesi GPCR'leri aktive eder; bu aktivasyon heterotrimerik G proteinlerinin ayrışmasını tetikleyerek **fosfolipaz C-beta2** (PLC-beta2) enzimini uyarır ve bu enzim membran fosfolipitlerini hidrolize ederek **IP3** (inositol trifosfat) üretimini hızlandırır. P4 | YORUMLANDI | Duyu epiteli ya da nöroepitel, örtü epiteli içine yerleşmiş bulunan duyu hücreleri (reseptör hücreler=alıcı hücreler) ile, dış ortamdan gelen fiziksel, kimyasal ve mekanik uyarıları alıp, sinir uyarısı haline çevirebilen özelleşmiş bir epitel dokusudur.\n\nOluşan IP3 molekülleri endoplazmik retikulum üzerindeki reseptörlerine bağlanarak hücre içi kalsiyum depolarının boşalmasını tetikler, artan sitoplazmik kalsiyum ise **TRPM5** (Geçici Reseptör Potansiyeli Melastatin 5) katyon kanallarını açarak sodyum girişine ve hücrenin güçlü bir şekilde depolarize olmasına neden olur. Bu depolarizasyon dalgası, hücre zarındaki voltaj bağımlı kanalları tetiklemeden, özel bir **CALHM1/3** iyon kanalı kompleksi üzerinden sitoplazmaya biriken ATP moleküllerinin hücre dışına salınmasına aracılık eder. P5 | YORUMLANDI | Together with the cochlea, the vestibular system is carried by a system of tubes called the membranous labyrinth.\n\nTat tomurcuklarında sinyal iletimi, hücre tiplerine bağlı olarak ATP ve serotonin moleküllerinin afferent sinir uçlarına salınmasıyla gerçekleşir ve bu kimyasallar sinir liflerindeki aksiyon potansiyeli frekansını belirler. Tip II hücrelerde salınan ATP molekülleri, komşu afferent sinir lifleri üzerindeki **P2X2/P2X3 purinerjik reseptörleri** uyararak sinirsel uyarımı başlatırken; Tip III hücrelerde depolarizasyon voltaj kapılı kalsiyum kanallarını açar, içeri giren kalsiyum iyonları vezikül füzyonunu tetikler ve salınan **serotonin** (5-hidroksitriptamin) sinir ucundaki reseptörlere bağlanarak sinyali beyne taşır. P6 | YORUMLANDI | The sensors within both the otolith organs and the semicircular canals are the hair cells.\n\n## Duyu Epitelinde Hücresel Yenilenme, Kök Hücreler ve Erişkin Nörogenezi\nKoku duyusal nöronları yaklaşık otuz günlük bir yarılanma ömrüne sahiptir ve koku nöroepitelinin bütünlüğü kesintisiz bir hücresel yenilenme faaliyetiyle sürdürülür. Burun boşluğunun dorsal-posterior bölgesinde yer alan koku nöroepiteli, kranial kavitenin dışına uzanan özelleşmiş bir doku olarak erişkin yaşam boyunca yeni koku reseptör nöronları üretme potansiyeline sahiptir. Memeli organizmasında kök hücre temelli bu **erişkin nörogenezi** periferik sinir sisteminde nöroepitelyal hücreler barındırılmazken; lateral ventriküllerin **subventriküler zon** tabakası ile hipokampusun **dentat girus** bölgesi gibi sınırlı intrakranial nişlerde varlığını korur. [24]\n\nKoku nöroepitelindeki devamlı nöronal yenilenme, bazal katmanda konumlanan kök ve progenitör hücre popülasyonlarının dinamik işbölümüne dayanır. Epitel tabanında aktif olarak prolifere olan **küresel bazal hücreler**, normal homeostatik koşullarda koku nöronlarının döngüsel yenilenmesini ve hafif düzeydeki seçici doku hasarlarının tamirini üstlenen birincil hücre grubudur. Bu aktif öncül hücreler, bölünerek doğrudan koku duyusal nöronlarına dönüşür ve nöroepitelin duyusal işlevinin kesintiye uğramasını engeller. [25]\n\nBazal laminaya komşu olan **yatay bazal hücreler** ise doku homeostazı sırasında sessiz kalarak mitoza girmeyen bir kök hücre rezervuarı işlevi görür. Şiddetli epitel hasarlarında ya da destekleyici sustantaküler hücrelerin ortadan kalkması durumunda bu hücreler sessiz evreden çıkarak hızla aktive olur. Aktivasyon sürecinde yatay bazal hücreler multipotan bir fenotipe geçip küresel bazal hücrelere farklılaşır; böylece hem koku reseptör nöronlarının hem de sustantaküler hücrelerin yeniden üretilmesini sağlar. [26]\n\nKoku epitelinde kök hücrelerin çoğalma ve farklılaşma kararları, mikroçevredeki destek hücreleri ve moleküler sinyaller tarafından yönlendirilir. Sustantaküler hücreler, koku nörojenezinde kritik rol oynayan **CXCR4** reseptör sinyalini, bu reseptörün ligandı olan **CXCL12** seviyelerini belirleyerek düzenler. Ancak kronik solunum yolu enflamasyonu şartlarında, **NF-κB** transkripsiyon faktörü aracılığıyla yatay bazal hücrelerin gen ifadesi bağışıklık savunmasına öncelik verecek şekilde kaydırılır; bu durum hücrelerin çoğalmasını ve nöron üretmesini baskılayarak kalıcı koku kaybına zemin hazırlar. [27]\n\nErişkin merkezi sinir sistemindeki nörojenik nişlerde yer alan nöroepitelyal progenitörlerin kader tayini, mitotik bölünme simetrisi üzerinden kontrol edilir. Hücre merkezinde konumlanan mitotik iğ iplikleri aracılığıyla gerçekleşen **simetrik bölünme**, ana hücreyle tamamen özdeş iki yeni nöroepitelyal kök hücre meydana getirerek progenitör havuzunu genişletir. Mitotik iğ ipliklerinin hücrenin anterior veya posterior kutbuna yerleştiği **asimetrik bölünme** ise bir kök hücre ile birlikte radyal glial hücre veya nöronal/glial öncüllere dönüşecek farklılaşmış bir yavru hücre üretir. [28]\n\nOluşan öncül hücrelerin nöron veya glia yönündeki nihai kader seçimi, hücre dışı mikroçevrede yer alan özgül büyüme faktörleri tarafından yönetilir. Progenitör ve radyal glial hücreler, nörogenezi ve gliogenezi yönlendiren **siliyer nörotrofik faktör** veya bir neuregulin proteini olan **nöregülin-1** gibi moleküllerin oluşturduğu sinyal yollarına yanıt verir. Bu moleküler sinyal ağının denetiminde üretilen yeni nöronlar, hedef dokularla sinaptik bağlantılar kurup fonksiyonel devreye entegre olduklarında canlılıklarını korur ve duyusal iletimi sürdürür. [29]\n\n## Duyu Epiteli Patolojileri, İnflamasyon Dinamikleri ve Translasyonel Modeller\nNazal ve paranazal sinüs mukozasını etkileyen üst solunum yolu hastalıkları, koku alma yetisinde kısmi veya tam kayba neden olan inflamatuar süreçlerle seyreder. Bu patolojilerde gelişen immün yanıtlar, hücre ve sitokin profillerine göre iki temel endotip olan **Tip 2 inflamasyon** ve non-Tip 2 inflamasyon olarak sınıflandırılır. Tip 2 inflamasyon; yardımcı T hücreleri ile tip 2 doğal lenfoid hücrelerden salınan interlökin-4 (IL-4), interlökin-5 (IL-5) ve interlökin-13 (IL-13) sitokinleri, epitel kaynaklı alarminler, dokudaki immünoglobulin E artışı ve eozinofillerin bölgeye toplanıp uyarılmasıyla yürütülür. Buna karşılık non-Tip 2 yanıtlar grubundaki **Tip 1 inflamasyon** interferon-gama (IFN-γ) salınımıyla şekillenirken, Tip 3 inflamasyon ise interlökin-17 ve interlökin-22 aracılığıyla nötrofillerin dokuya çekilmesine ve epitel harabiyetine yol açar. [30]\n\nÜst solunum yolunun yaygın patolojilerinden biri olan **kronik rinosinüzit**, nazal poliplerin varlığına veya yokluğuna bağlı fenotipleriyle koku epitelinde yapısal yıkım oluşturur. Özellikle nazal polipli vakalarda baskın görülen Tip 2 yanıt, doku ve kanda belirgin bir **eozinofili** meydana getirerek koku mukozasındaki hasarı şiddetlendirir ve koku kaybının tekrarlamasına neden olur. Viral kökenli akut enfeksiyonlarda ya da post-viral durumlarda ise IFN-γ salgılayan lenfositlerin tetiklediği immün yanıtlar, koku epiteli destek hücreleri olan sustentaküler hücrelerin ve olgun koku nöronlarının kaybına yol açar. Gelişen bu yerel bağışıklık baskısı koku iletimiyle ilişkili genlerin susturulmasına neden olarak duyusal epiteldeki fonksiyon kaybının uzun süre devam etmesini tetikler. [31]\n\nSağlıklı bir koku epitelinde duyusal fonksiyonun korunması, bazal kök hücrelerin hasar gören koku nöronlarını sürekli yenilemesiyle mümkündür. Ancak kronik rinosinüzit zemininde süregiden iltihabi ortam, koku bazal kök hücrelerinin, bilhassa yatay bazal hücrelerin doğrudan inflamasyon sürecine katılmasına yol açar. Bu kök hücreler, nöron ürettikleri olağan nöro-rejeneratif döngüyü durdurup doğrudan bağışıklık savunmasına katılan savunmacı bir hücre tipine dönüşür (**kök hücre fenotip değişimi**). Kök hücrelerin nörogenezden çekilip savunmaya yönelmesi yeni koku reseptör nöronlarının üretimini engeller ve nöronal yenilenmenin durmasıyla birlikte dokuda **kalıcı anosmi** tablosu ortaya çıkar. [32]\n\nİnsan koku epiteli, canlı bireylerden biyopsi yoluyla doğrudan elde edilebilen nöronal bir doku olması nedeniyle psikiyatri ve nöroloji araştırmalarında kritik bir translasyonel hücresel model sunar. Şizofreni, bipolar bozukluk ve majör depresyon gibi hastalıklarda post-mortem beyin dokusu analizlerinin taşıdığı agonal durum veya ilaç maruziyeti gibi kısıtlılıkları aşmak için **olfaktör nöroepitel** hücre modelleri kullanılmaktadır. Bipolar bozukluk hastalarından türetilen bu hücrelerde morfoloji ve lityum tedavisine hücresel yanıt farklılıkları gösterilirken, majör depresyon kaynaklı hücrelerde nöroplastisite azalması ile IL-6 ve IL-8 gibi inflamatuar belirteçlerin arttığı saptanmaktadır. Hastaya özgü genetik ve hücresel profili koruyan bu canlı hücre platformları, karmaşık nörogelişimsel bozuklukların laboratuvar ortamında aydınlatılmasına zemin hazırlar. [33]\n\nMerkezi sinir sistemini etkileyen Parkinson, Huntington ve Alzheimer gibi nörodejeneratif hastalıklarda da koku duyusundaki azalma ile erişkin nörogenez süreçlerindeki değişimler paralellik gösterir. Kök hücre kaynaklı nöronlar ile glial hücrelerin birleştirilmesiyle üretilen **nöral kimer** modelleri, nöroepitelyal öncül hücrelerin hücre onarımı ve rejenerasyon dinamiklerini deneysel olarak inceleme olanağı tanır. Bu kimerik modeller sayesinde, kontrollü hayvan sistemlerinde insan nöron ve glial hücrelerinin gelişimi takip edilerek öncüllerin kader tayinini belirleyen moleküler etkenler araştırılmaktadır. Nöroepitelyal kök hücrelerin çevresel faktörlerle doğru hücre tipine yönlendirilmesi, nörolojik hastalıklarda klinik hücre nakli ve sinir sistemi onarımı çalışmalarına kuramsal temel sağlar. [34]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Human-Derived Cellular Models in Psychiatry: A Focus on the Olfactory Neuroepithelium.",
+    "u": "https://europepmc.org/article/PMC/PMC13204064",
+    "tur": "Kullanıldı",
+    "alinti": "In contrast, the olfactory neuroepithelium (ONE) is a specialised pseudostratified epithelium that, located in the dorsal–posterior region of the nasal cavity, represents a direct extension of the central nervous system …"
+   },
+   {
+    "n": 2,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Kullanıldı",
+    "alinti": "The OE contains three major cells types including bipolar olfactory neurons (ONs), sustentacular cells, and basal cells."
+   },
+   {
+    "n": 3,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Kullanıldı",
+    "alinti": "GBCs are the main actively proliferating cell population in the OE, being not only responsible for the self-renewal of ONs, but they also are the main cells for regeneration of ONs after minor and selective injury."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Kullanıldı",
+    "alinti": "As part of this polarity, neuroepithelial cells express prominin-1 in the apical plasma membrane as well as tight junctions to maintain the cell polarity."
+   },
+   {
+    "n": 5,
+    "ad": "Vikikitap (İngilizce): Neuroepithelium",
+    "u": "https://en.wikibooks.org/wiki/Sensory_Systems/Vestibular_Anatomy",
+    "tur": "Kullanıldı",
+    "alinti": "Hair cells have a tuft of stereocilia that project from their apical surface."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Yorumlandı",
+    "alinti": "Neuroepithelial cells, or neuroectodermal cells, form the wall of the closed neural tube in early embryonic development."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Yorumlandı",
+    "alinti": "The neuroepithelial cells span the thickness of the tube's wall, connecting with the pial surface and with the ventricular or lumenal surface."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Kullanıldı",
+    "alinti": "As part of this polarity, neuroepithelial cells express prominin-1 in the apical plasma membrane as well as tight junctions to maintain the cell polarity."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Kullanıldı",
+    "alinti": "During neuroepithelial cell division, interkinetic nuclear migration allows the cells to divide unrestricted while maintaining a dense packing."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Expression of Tis21, an antiproliferative gene, causes the neuroepithelial cell to make the switch from proliferative division to neuronic division."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Kullanıldı",
+    "alinti": "To make this change, neuroepithelial cells begin to downregulate their epithelial features, by stopping the expression of occludin, a tight junction protein."
+   },
+   {
+    "n": 12,
+    "ad": "Vikikitap (İngilizce): Neuroepithelium",
+    "u": "https://en.wikibooks.org/wiki/Sensory_Systems/Vestibular_Anatomy",
+    "tur": "Kullanıldı",
+    "alinti": "Together with the cochlea, the vestibular system is carried by a system of tubes called the membranous labyrinth."
+   },
+   {
+    "n": 13,
+    "ad": "Vikikitap (İngilizce): Neuroepithelium",
+    "u": "https://en.wikibooks.org/wiki/Sensory_Systems/Vestibular_Anatomy",
+    "tur": "Kullanıldı",
+    "alinti": "A fluid called perilymph fills the space between the bone and the membranous labyrinth, while another one called endolymph fills the inside of the tubes spanned by the membranous labyrinth."
+   },
+   {
+    "n": 14,
+    "ad": "Vikikitap (İngilizce): Neuroepithelium",
+    "u": "https://en.wikibooks.org/wiki/Sensory_Systems/Vestibular_Anatomy",
+    "tur": "Kullanıldı",
+    "alinti": "Since our movements consist of a combination of linear translations and rotations, the vestibular system is composed of two main parts: The otolith organs, which sense linear accelerations and thereby also give us inform…"
+   },
+   {
+    "n": 15,
+    "ad": "Vikikitap (İngilizce): Neuroepithelium",
+    "u": "https://en.wikibooks.org/wiki/Sensory_Systems/Vestibular_Anatomy",
+    "tur": "Kullanıldı",
+    "alinti": "Afferent nerve excitation works basically the following way: when all cilia are deflected toward the kinocilium, the gates open and cations, including potassium ions from the potassium rich endolymph, flow in and the mem…"
+   },
+   {
+    "n": 16,
+    "ad": "Vikikitap (İngilizce): Neuroepithelium",
+    "u": "https://en.wikibooks.org/wiki/Sensory_Systems/Vestibular_Anatomy",
+    "tur": "Kullanıldı",
+    "alinti": "On the other hand, afferent nerve inhibition is the process induced by the bending of the stereocilia away from the kinocilium (hyperpolarization) and by which the firing rate is decreased. Because the hair cells are chr…"
+   },
+   {
+    "n": 17,
+    "ad": "Vikikitap (İngilizce): Neuroepithelium",
+    "u": "https://en.wikibooks.org/wiki/Sensory_Systems/Vestibular_Anatomy",
+    "tur": "Kullanıldı",
+    "alinti": "While afferent haircells in the auditory system are fairly homogeneous, those in the vestibular system can be broadly separated into two groups: \"regular units\" and \"irregular units\". Regular haircells have approximately…"
+   },
+   {
+    "n": 18,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Yorumlandı",
+    "alinti": "The olfactory neuroepithelium (OE) is a pseudostratified epithelium located in the dorsal part of the nasal cavity."
+   },
+   {
+    "n": 19,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Yorumlandı",
+    "alinti": "The OE contains three major cells types including bipolar olfactory neurons (ONs), sustentacular cells, and basal cells."
+   },
+   {
+    "n": 20,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Kullanıldı",
+    "alinti": "Bipolar ONS extends a dendrite, which ends in multiple and long specialized cilia in contact with the outside world, being covered with odorant receptors."
+   },
+   {
+    "n": 21,
+    "ad": "Vikipedi (Türkçe): Duyu epiteli",
+    "u": "https://tr.wikipedia.org/wiki/Duyu_epiteli",
+    "tur": "Yorumlandı",
+    "alinti": "Koku alımında görevli olan ise, burunda salgı epiteli içine yerleşmiş olan, iki kutuplu (bipolar) sinir hücresidir."
+   },
+   {
+    "n": 22,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Kullanıldı",
+    "alinti": "Mature ONs are enwrapped by sustentacular cells, which play key roles in odor processing and preservation of epithelial integrity, providing structural and metabolic support to OSNs impacting the way that ONs detect odor…"
+   },
+   {
+    "n": 23,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Kullanıldı",
+    "alinti": "Moreover, each ON extends a single axon that crosses the cribriform plate reaching the glomerular structure of the olfactory bulb, where they synapse with the second-order neurons that in turn project into the olfactory …"
+   },
+   {
+    "n": 24,
+    "ad": "Human-Derived Cellular Models in Psychiatry: A Focus on the Olfactory Neuroepithelium.",
+    "u": "https://europepmc.org/article/PMC/PMC13204064",
+    "tur": "Yorumlandı",
+    "alinti": "Seminal studies demonstrated that neurogenesis persists in discrete regions of the adult mammalian brain, notably the hippocampal dentate gyrus and the subventricular zone of the lateral ventricles, which supplies neuron…"
+   },
+   {
+    "n": 25,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Yorumlandı",
+    "alinti": "GBCs are the main actively proliferating cell population in the OE, being not only responsible for the self-renewal of ONs, but they also are the main cells for regeneration of ONs after minor and selective injury."
+   },
+   {
+    "n": 26,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Yorumlandı",
+    "alinti": "HBCs are considered to be a reservoir for stem cells that remain inactive in OE homeostasis, being activated by direct and severe epithelial injury and differentiated, mainly into GBCs, which differentiate into almost al…"
+   },
+   {
+    "n": 27,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Yorumlandı",
+    "alinti": "Thus, during chronic inflammation in order to enhance pathogen removal, NF-κB-mediated transcription in HBCs may prioritize immune-related functions rather than proliferation, maintaining the HBCs in an undifferentiated …"
+   },
+   {
+    "n": 28,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Yorumlandı",
+    "alinti": "This effect is caused by the orientation of the mitotic spindle, which is located in either the posterior or anterior area of the mitotic cell, rather than the center where it is found during symmetric division."
+   },
+   {
+    "n": 29,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Yorumlandı",
+    "alinti": "The progenitor cells and radial glial cells respond to extracellular trophic factors - like ciliary neurotrophic factor (CNTF), cytokines or neuregulin 1 (NRG1) -  that can determine whether the cells will differentiate …"
+   },
+   {
+    "n": 30,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Kullanıldı",
+    "alinti": "Type 2 inflammation is characterized by the presence of increased levels of proinflammatory Th2 cytokines as interleukin (IL)-4, IL-5, and IL-13 derived from T-helper 2 (Th2) cells and type 2 innate lymphoid cells (ILC2)…"
+   },
+   {
+    "n": 31,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Kullanıldı",
+    "alinti": "Recently, localized immune cell responses driving phenotypic changes in sustentacular cells and ONs leading to loss of ONs, especially mature neurons, have been described in OE from hyposmic post-COVID-19 patients [54••]…"
+   },
+   {
+    "n": 32,
+    "ad": "Type 2 and Non-type 2 Inflammation in the Upper Airways: Cellular and Molecular Alterations in Olfactory Neuroepithelium Cell Populations.",
+    "u": "https://europepmc.org/article/PMC/PMC11008081",
+    "tur": "Kullanıldı",
+    "alinti": "A functional switch away from a neuro-regenerative phenotype to one contributing to immune defense, a process that induces a deficient replacement of olfactory neurons, has been described in horizontal basal cells."
+   },
+   {
+    "n": 33,
+    "ad": "Human-Derived Cellular Models in Psychiatry: A Focus on the Olfactory Neuroepithelium.",
+    "u": "https://europepmc.org/article/PMC/PMC13204064",
+    "tur": "Kullanıldı",
+    "alinti": "Beyond SCZ, ONE-based models have provided insights into BD and MDD."
+   },
+   {
+    "n": 34,
+    "ad": "Wikipedia: Neuroepithelium",
+    "u": "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+    "tur": "Kullanıldı",
+    "alinti": "These neural chimeras give researchers a comprehensive way of studying the molecular mechanisms behind cell repair and regeneration via neuroepithelial precursor cells and will hopefully shed light on possible nervous sy…"
+   }
+  ],
+  "kaynak": [
+   "https://europepmc.org/article/PMC/PMC13204064",
+   "https://europepmc.org/article/PMC/PMC11008081",
+   "https://en.wikipedia.org/wiki/Neuroepithelial_cell",
+   "https://en.wikibooks.org/wiki/Sensory_Systems/Vestibular_Anatomy",
+   "https://tr.wikipedia.org/wiki/Duyu_epiteli"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
