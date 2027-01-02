@@ -21541,5 +21541,166 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n27": {
+  "baslik": "Kıkırdak dokusu",
+  "baglanti": [
+   "do",
+   "n22",
+   "n28",
+   "n29",
+   "n30",
+   "siİskelet sistemi",
+   "siİskelet sistemiKemik",
+   "siİskelet sistemiEklem"
+  ],
+  "metin": "## Kıkırdak Dokusuna Genel Bakış ve Fiziksel Özellikler\nKıkırdak dokusu; eklemlerde yük taşıma, sürtünmeyi azaltma ve mekanik şokları sönümleme görevlerini üstlenen özelleşmiş bir bağ dokusudur. Bu dokunun en temel yapısal özelliklerinden biri **avasküler** (damarsız), **aneural** (sinirsiz) ve **alymphatic** (lenf damarsız) olmasıdır; yani yapı içerisinde kan damarları, sinirler ve lenf kanalları bulunmaz. Bu durum, dokunun beslenme ve metabolik atık uzaklaştırma süreçlerini doğrudan etkileyerek hücrelerin mikroçevresine tam bir bağımlılık geliştirmesine neden olur. Kıkırdak dokusunun bu özgün yapısı, dışarıdan gelen mekanik yükleri güvenle karşılayabilmesini ve iskelet sisteminin dinamik hareketlerini desteklemesini sağlar.\n\nDışarıdan uygulanan mekanik yükler karşısında kıkırdak, katı bir lif ağı ile akışkan bir bileşenin bir araya gelmesiyle oluşan **biphasic material** (çift fazlı malzeme) özelliği gösterir. Bu yapının kalbinde yer alan **hücre dışı matris** (**ECM** - extracellular matrix), karmaşık bir lifli biyopolimer ağı ile viskoz sıvının ortak çalışmasını sağlar. Canlı dokularda ve **ECM** içerisinde gözlenen bu çift fazlı etkileşim, dokuya **viscoelasticity** (viskoelastisite; strese karşı hem elastik direnç hem de viskoz enerji dağılımı gösterme yeteneği) kazandırır. Sürekli yüklenme altında bu viskoelastik davranış; **creep** (zamanla kalıcı deformasyon veya sabit yük altında dokunun yer değiştirmesi) ve **stress relaxation** (sabit deformasyon altında uygulanan kuvvetin zamanla azalması) gibi zamana bağlı mekanik tepkilerin ortaya çıkmasını tetikler.\n\nMekanik stres altında **ECM**, gerilim ve sıkıştırma bileşenlerini içeren mekanik gerilmeler üretir; bu durum matrisin deforme olmasına yol açar. Kıkırdak dokusunun ana yapı taşlarından olan tip II kollajen dokuya çekme mukavemeti sağlarken, **proteoglikan** (protein çekirdeğine kovalent bağlı sülfatlı glikozaminoglikan zincirleri içeren makromoleküller) molekülleri sıkıştırmaya karşı direnç gösterir. Proteoglikanların yapısında bulunan sülfatlı glikozaminoglikanlardan en önemlisi **sGAG** (sülfatlı glikozaminoglikan), yüksek oranda negatif yük taşır. Bu negatif yükler, pozitif yüklü katyonları çekerek yüksek bir ozmotik basınç ortamı oluşturur ve dokunun büyük miktarda su tutmasını sağlayarak sıkıştırma direncini artırır.\n\nDoku sıkıştırıldığında interstisyel sıvı basıncı hızla yükselir ve sıvı **ECM** dışına doğru hareket eder; basınç kalktığında ise sıvı yeniden dokuya girer. Sıkıştırma sırasında negatif yüklü bölgeler birbirine yaklaşır, aralarındaki karşılıklı itme kuvveti artar ve bu durum kartilajın sıkıştırma sertliğini (kompresif modülünü) doğrudan yükseltir. Ayrıca, kollajen lif ağının ve proteoglikanların oluşturduğu bu yapısal direnç, eklem yüzeylerindeki yüklerin dengeli bir şekilde dağılmasına zemin hazırlar.\n\nKıkırdak dokusunun mekanik davranışları yalnızca statik dirençle sınırlı kalmayıp, eklem hareketleri sırasında maruz kalınan kayma, çekme ve hidrostatik basınç gibi çoklu uyaranlarla dinamik bir denge kurar. Bu mekanik uyarılar, hücrelerin yüzey reseptörleri aracılığıyla algılanır ve biyokimyasal sinyallere dönüştürülerek dokunun kendi kendini yenileme süreçlerini tetikler. Viskoelastik davranışların aksaması veya uzun süreli aşırı yüklenmeler, matris dengesinin bozulmasına ve mekanik bütünlüğün zarar görmesine yol açar.\n\n## Hücresel Bileşenler ve Matris Sentezi\nKıkırdak dokusunun temel işlevsel birimini oluşturan hücreler, **kondrosit** adı verilen özelleşmiş hücrelerdir ve bu hücreler matris sentezi ile dokunun devamlılığında kritik rol oynar. Kondrositler, embriyogenez sırasında kondrifikasyon süreciyle yoğunlaşmış mezenkim dokusundan farklılaşan öncül hücreler olan **kondroblast** tarafından üretilen molekülleri salgılayarak hücre dışı matrisi oluşturur. [1]\n\n\nEmbriyogenezde iskelet sistemini oluşturan mezoderm germ tabakasından köken alan kondrogenez sırasında, kondroblastlar agresikan ve tip II kollajen gibi hücre dışı matris moleküllerini salgılamaya başlar. [2]\n\n\nYetişkin dokuda kondrositler **lakuna** adı verilen küçük boşluklar içerisinde hapsolmuş durumda bulunur; bu hapsolma hali, hücrelerin hasarlı bölgelere göç etmesini engeller ve dokunun iyileşme kapasitesini sınırlar. [3]\n\n\nKondrositler ve çevrelerindeki matris birbirlerinin idamesi için karşılıklı olarak bağımlıdır; kondrositler matrisin makromoleküllerini sentezlerken, matris de kondrositleri mekanik hasardan koruyarak onların şeklini ve fenotipini korumasına yardımcı olur. [4]\n\n\nArtiküler kıkırdağın hücre dışı matrisi üç ayrı bölgeye ayrılır; bunlardan ilki hücre yüzeyini örten, proteoglikanlar, anchorin C-II ve tip VI kollajen gibi fibriler olmayan kollajenler açısından zengin olan ve sitoplazmik uzantıların uzandığı **perisellüler matris** (perisellüler bölge) bölgesidir. [5]\n\n\nPerisellüler bölgeyi çevreleyen ve bireysel ya da kümeler halindeki kondrositleri kapsayarak onlara koruma sağlayan alan **teritoryal matris** olarak adlandırılır. [6]\n\n\nEn dışta yer alan ve aralarındaki küçük boşluklarda proteoglikanların gömülü olduğu en büyük kollajen lif kolonlarını barındıran yapı ise **interteritoryal matris** olarak tanımlanır. [7]\n\n## Hücre Dışı Matrisin Moleküler Bileşenleri\nKıkırdak dokusunun mekanik bütünlüğünü ve basınca karşı direncini sağlayan temel yapı, hücre dışı matrisin lifli bileşenini oluşturan **tip II kollajen**dir. Bu protein, dokunun kuru ağırlığının büyük kısmını oluşturur ve çapraz bağlı lifler meydana getirerek gerilme direncini artırır. Ayrıca matrisin diğer moleküllerini sıkıştırarak hapseden sıkı bir ağ yapısı kurar; böylece yapısal kohezyon sağlanır. [8]\n\nBu lifli ağın içerisinde, dokunun esnekliğini ve su tutma kapasitesini doğrudan belirleyen **aggrekan** adı verilen büyük agrege edici proteoglikan monomerleri yer alır. Bu makromoleküller, matrisin lifler arası boşluklarını büyük oranda doldurur ve dokuya etki eden sıkıştırma kuvvetlerine karşı osmotik direnç kazandırır. [9]\n\nProteoglikanların ana omurgasına dik açılarla bağlı olan uzun polisakkarit zincirleri **glikozaminoglikanlar (GAG)** olarak adlandırılır ve bunlar dokunun su içeriğini korumasında kritik rol oynar. Bu moleküller yoğun şekilde negatif yüklüdür; bu durum, doku sıvısındaki yüksek katyon konsantrasyonunu dengeleyerek osmotik bir ortam yaratır. [10]\n\nNegatif yüklü bu GAG zincirleri ve aggrekan kompleksleri, suya karşı yüksek bir afinite göstererek moleküler düzeyde su tutma mekanizmalarını tetikler. Çekilen bu su, dokunun %70-80 oranında sıvı içermesini sağlar; bu sayede kıkırdak üzerine binen mekanik yükler absorbe edilir ve basınç altında ezilme önlenir. [11]\n\nEğer bu moleküler bileşenler degradasyona uğrar veya yapıları bozulursa, matris su tutma yeteneğini kaybeder ve mekanik yük taşıma kapasitesi düşer. Bu durum, dokunun erken yıpranmasına ve osteoartrit gibi patolojik süreçlerin ilerlemesine zemin hazırlar. [12]\n\n## Morfoloji, Beslenme ve Yaşlanma Süreçleri\nEklem kıkırdağının en yüzeyel tabakası olan ve tamamen hücresiz bir yapı sergileyen **lamina splendens**, yaklaşık 4 ila 8 mikron kalınlığındadır. Bu özel tabaka, sinovyal zora daha çok benzeyen bir kolajen tipinden oluşur; bu sayede proteoglikanların eklem yüzeyinden sızmasını engeller ve dokuyu zararlı enzimlerin etkilerinden korur. [13]\n\n\nAteşli damar ağı, sinir sistemi ve lenfatik damarları bulunmayan kıkırdak dokusu, erişkin dönemde gereksinim duyduğu beslenmeyi büyük ölçüde eklem boşluğunu dolduran **sinovyal sıvı** aracılığıyla sağlar. Besin maddelerinin bu sıvından kıkırdak hücrelerine ulaşabilmesi için sinovyal doku ve sinovyal sıvının kendisinden oluşan çift katmanlı bir difüzyon bariyerini aşması zorunludur. [14]\n\n\nKıkırdak dokusunun kalınlığı ile besin maddelerinin doku içindeki ilerleme mesafesi arasında doğrudan bir ilişki bulunur ve bu durum **sınırlayıcı derinlik (limiting depth)** kavramı ile açıklanır. Sınırlayıcı derinlik, glikoz ve oksijen gibi temel besinlerin kıkırdak içine difüzyonla ulaşabileceği maksimum mesafeyi ifade eder; bu mesafe, besinlerin difüzyon katsayısı ve sinovyal sıvıdaki konsantrasyonu tarafından desteklenirken kıkırdak hücrelerinin metabolik tüketim hızı tarafından kısıtlanır. [15]\n\n\nHareketsiz eklemlerde sinovyal sıvının çalkalanamaması, konvektif taşınımın gerçekleşmemesine ve besin maddelerinin difüzyon yoluyla yeterince iletilememesine neden olur. Bu durum, özellikle diz ve kalça gibi kalın kıkırdağa sahip ağırlık taşıyan eklemlerde derin bölgedeki hücrelerin besin yoksunluğu çekmesine, hücresel aktivitenin düşmesine ve nihayetinde kıkırdak dejenerasyonuna zemin hazırlar. [16]\n\n\nİlerleyen yaşla birlikte ve osteoartrit süreçlerinde kıkırdak dokusunda belirgin yapısal değişimler meydana gelirken, en erken bozulmalar genellikle dokunun en yumuşak ve kaygan kısmı olan yüzeyel bölgede görülür. Yaşlanmanın ilerlemesiyle kolajen lifler arasındaki çapraz bağların artması dokunun genel olarak daha sertleşmesine yol açar; bu durum kıkırdağın esnekliğini kaybetmesine ve yorulma temelli hasarlara karşı daha duyarlı hale gelmesine neden olur. [17]\n\n## Kıkırdak Tipleri ve Klinik Yansımalar\nHiyalin kıkırdak, eklem yüzeylerini örten, basıncı azaltan ve sürtünmeyi en aza indiren temel kıkırdak tipidir. Elastik kıkırdak, esneklik sağlayan yapısal bir bileşendir; fibröz kıkırdak ise yüksek mekanik yükleri taşıyan, kolajen zengini dayanıklı bir dokudur. Bu üç doku tipi, içerdikleri kolajen ve proteoglikan oranlarına göre birbirinden ayrılır.\n\nKıkırdak dokusunun kendine has yapısı nedeniyle doğal iyileşme kapasitesi oldukça düşüktür. Hücrelerin **lakün** adı verilen boşluklara hapsolmuş olması, bu hücrelerin hasarlı bölgelere göç etmesini engeller. Ayrıca dokunun kan damarı içermemesi, yeni hücre dışı matris birikimini ve dolayısıyla iyileşme sürecini yavaşlatır.\n\nDoku hasar gördüğünde vücut genellikle **fibrokıkırdak** veya skar benzeri bir doku üretir. Bu onarım dokusu, değişmiş bir matris bileşimine, bozulmuş zonsal organizasyona ve düşük uzun süreli mekanik performansa sahiptir. Bu durum, kusurun sadece \"doldurulması\" ile işlevin tam olarak geri kazandırılması arasındaki uyumsuzluğu gösterir.\n\nGeleneksel kemik iliği stimülasyon teknikleri, altındaki kemiğin delinmesiyle çalışır ancak genellikle mekanik özellikleri zayıf olan fibrokıkırdak onarımıyla sonuçlanır. Alternatif bir cerrahi yaklaşım olan parçalanmış kıkırdak implantasyonu, otolog kıkırdak dokusunun mekanik olarak parçalanıp yaşayabilir kondrositler ve hücre dışı matris ile birlikte doğrudan kusurlu bölgeye uygulanmasını sağlar. [18]\n\n\nCerrahi yaklaşımlarda dokunun kalitesini artırmak için biyolojik ve hücresel eklemeler kullanılır. Donör hücrelerin kalitesi ve fitness kapasitesi, inflamatuar ortamlarda hayatta kalma ve fenotip koruma yetenekleriyle belirlenir. Bu doğrultuda, doku mühendisliği uygulamaları ve mikroçevre mühendisliği, fibrotik onarım yerine dayanıklı hyalin benzeri doku oluşumunu desteklemeyi amaçlar. [19]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Cartilage",
+    "u": "https://en.wikipedia.org/wiki/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Cartilage is composed of specialized cells called chondrocytes that produce a large amount of collagenous extracellular matrix, abundant ground substance that is rich in proteoglycan and elastin fibers."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Cartilage",
+    "u": "https://en.wikipedia.org/wiki/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Chondrification (also known as chondrogenesis) is the process by which cartilage is formed from condensed mesenchyme tissue, which differentiates into chondroblasts and begins secreting the molecules (aggrecan and collag…"
+   },
+   {
+    "n": 3,
+    "ad": "Wikipedia: Cartilage",
+    "u": "https://en.wikipedia.org/wiki/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Because chondrocytes are bound in lacunae, they cannot migrate to damaged areas."
+   },
+   {
+    "n": 4,
+    "ad": "Vikikitap (İngilizce): Cartilage",
+    "u": "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Chondrocytes and the matrix are interdependent on each other for maintenance. Chondrocytes secrete the macromolecules that make up the matrix and the matrix in turn protects the ch0ndrocytes from mechanical damage helpin…"
+   },
+   {
+    "n": 5,
+    "ad": "Vikikitap (İngilizce): Cartilage",
+    "u": "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "This rim of pericellular matrix covers cell surface. It is rich in proteoglycans, anchorin C-II and non-fibrillar collagens such as Type VI collagen. Cytoplasmic extension from chondrocytes extend into this part of the m…"
+   },
+   {
+    "n": 6,
+    "ad": "Vikikitap (İngilizce): Cartilage",
+    "u": "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Surrounding the pericellular region is the territorial matrix which encloses individual or clusters of   chondrocytes. In the radial zone it may even envelop each column of chondrocytes. It renders protection to the chon…"
+   },
+   {
+    "n": 7,
+    "ad": "Vikikitap (İngilizce): Cartilage",
+    "u": "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Interterritorial Region: It has the largest column of collagen fibres. Proteoglycans are embedded between their small little spaces."
+   },
+   {
+    "n": 8,
+    "ad": "Vikikitap (İngilizce): Cartilage",
+    "u": "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "The main collagen is type II accounting for 90-95%."
+   },
+   {
+    "n": 9,
+    "ad": "Collagen type II: From biosynthesis to advanced biomaterials for cartilage engineering.",
+    "u": "https://europepmc.org/article/PMC/PMC9934443",
+    "tur": "Kullanıldı",
+    "alinti": "For example, under physiological conditions, the major PG found in cartilage is aggrecan that interacts with hyaluronan to occupy the interfibrillar space of the cartilage ECM and provide cartilage with its osmotic prope…"
+   },
+   {
+    "n": 10,
+    "ad": "Vikikitap (İngilizce): Cartilage",
+    "u": "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "They have a linear protein core to which are attached at right angles long chains of polysaccharides known as glycosaminoglycans."
+   },
+   {
+    "n": 11,
+    "ad": "Vikikitap (İngilizce): Cartilage",
+    "u": "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Water contributes to 70-80% of the net weight of the articular cartilage."
+   },
+   {
+    "n": 12,
+    "ad": "Collagen type II: From biosynthesis to advanced biomaterials for cartilage engineering.",
+    "u": "https://europepmc.org/article/PMC/PMC9934443",
+    "tur": "Kullanıldı",
+    "alinti": "On the other hand, in arthritis, PGs and GAGs are significantly degraded by matrix metalloproteinases and their breakdown products are released into synovial fluid, eliciting an inflammatory response."
+   },
+   {
+    "n": 13,
+    "ad": "Vikikitap (İngilizce): Cartilage",
+    "u": "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "The most superficial layer of articular cartilage known as the lamina splendens is acellular measures 4 to 8 microns in thickness and consists of collagen, of a type more characteristic of synovium than articular cartila…"
+   },
+   {
+    "n": 14,
+    "ad": "Vikikitap (İngilizce): Cartilage",
+    "u": "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Adult cartilage derives its nutrition from the synovial fluid. Nutrition to reach the chodrocytes must go through double diffusion barriers. synovial tissue and synovial fluid"
+   },
+   {
+    "n": 15,
+    "ad": "Thick or Thin? Implications of Cartilage Architecture for Osteoarthritis Risk in Sedentary Lifestyles.",
+    "u": "https://europepmc.org/article/PMC/PMC12292503",
+    "tur": "Kullanıldı",
+    "alinti": "This limiting depth refers to the maximum distance nutrients such as glucose and oxygen can diffuse into the cartilage before they are consumed, and is mathematically expressed by the equation:[d = √(2PCo/Q)](1) where d …"
+   },
+   {
+    "n": 16,
+    "ad": "Thick or Thin? Implications of Cartilage Architecture for Osteoarthritis Risk in Sedentary Lifestyles.",
+    "u": "https://europepmc.org/article/PMC/PMC12292503",
+    "tur": "Kullanıldı",
+    "alinti": "In immobilized large joints, such as the knee and hip, the lack of joint movement-induced stirring of synovial fluid provides a plausible explanation for the premature degradation of cartilage."
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Cartilage",
+    "u": "https://en.wikipedia.org/wiki/Cartilage",
+    "tur": "Kullanıldı",
+    "alinti": "Osteoarthritis and natural aging both have negative effects on cartilage as a whole as well as the proper function of the materials gradient within."
+   },
+   {
+    "n": 18,
+    "ad": "Favorable Short-Term Outcomes for Minced Cartilage Implantation in Cartilage Defects of the Knee: A Systematic Review.",
+    "u": "https://europepmc.org/article/PMC/PMC13755706",
+    "tur": "Yorumlandı",
+    "alinti": "A range of surgical cartilage repair strategies has been developed with the goal of alleviating symptoms, restoring joint function, and delaying degenerative change."
+   },
+   {
+    "n": 19,
+    "ad": "Overcoming Fibrotic Repair in Articular Cartilage Regeneration: Multidimensional Bioengineering to Restore Hyaline Cartilage.",
+    "u": "https://europepmc.org/article/PMC/PMC13832673",
+    "tur": "Yorumlandı",
+    "alinti": "Finally, cell-source quality is defined not only by identity but also by fitness, the capacity to survive, migrate, and maintain phenotype in hostile OA microenvironments."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Cartilage",
+   "https://en.wikibooks.org/wiki/Orthopaedic_Surgery/Cartilage",
+   "https://europepmc.org/article/PMC/PMC9934443",
+   "https://europepmc.org/article/PMC/PMC12292503",
+   "https://europepmc.org/article/PMC/PMC13755706",
+   "https://europepmc.org/article/PMC/PMC13832673"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
