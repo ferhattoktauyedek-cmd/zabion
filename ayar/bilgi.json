@@ -22692,5 +22692,228 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "xAlyuvar": {
+  "baslik": "Alyuvar",
+  "baglanti": [
+   "okaryot",
+   "g1",
+   "by",
+   "OrganellerHücre iskeleti",
+   "OrganellerHücre zarı",
+   "OrganellerSitoplazma",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "Hücreler ve virüslerKök hücre",
+   "do",
+   "n0",
+   "n22",
+   "n32",
+   "or",
+   "orh",
+   "orhAkciğer",
+   "orhAlveoller",
+   "orhKalp",
+   "orhAtardamar",
+   "orhToplardamar",
+   "orhKılcal damar",
+   "orhBöbrek",
+   "orhDalak",
+   "orhKemik iliği",
+   "si",
+   "siSolunum sistemi",
+   "siSolunum sistemiAkciğer",
+   "siSolunum sistemiAlveoller",
+   "siDolaşım sistemi",
+   "siDolaşım sistemiKalp",
+   "siDolaşım sistemiAtardamar",
+   "siDolaşım sistemiToplardamar",
+   "siDolaşım sistemiKılcal damar",
+   "siBoşaltım sistemiBöbrek",
+   "siBağışıklık sistemiDalak",
+   "siBağışıklık sistemiKemik iliği",
+   "Mekanizma",
+   "MekanizmaHücresel mekanizmalar",
+   "MekanizmaPasif taşıma",
+   "MekanizmaBasit difüzyon",
+   "MekanizmaKolaylaştırılmış difüzyon",
+   "MekanizmaOsmoz",
+   "MekanizmaFizyolojik mekanizmalar",
+   "MekanizmaHomeostazi",
+   "MekanizmaHücresel solunum",
+   "MekanizmaGlikoliz",
+   "MekanizmaFermantasyon",
+   "MekanizmaOksijen taşınması",
+   "MekanizmaGelişimsel mekanizmalar",
+   "MekanizmaHücre farklılaşması"
+  ],
+  "metin": "## Alyuvarın Fizyolojik Rolü ve Dolaşım Dinamiği\nOmurgalı organizmaların dolaşım sistemi içerisinde **alyuvar** (eritrosit), vücut dokularına oksijen ($O_2$) ulaştırılmasında temel araç olarak görev yapar. Akciğerlerde veya solungaçlarda oksijeni bünyesine alan bu hücreler, dolaşım sistemi yoluyla taşınarak doku oksijenlenmesini sağlar. İnsan vücudundaki yaklaşık 20 ila 30 trilyon alyuvar, tam bir dolaşım döngüsünü ortalama 60 saniyede tamamlar. Bu fizyolojik süreç, gazların taşınmasını ve hücresel solunum için gerekli çevresel koşulların sürekliliğini garanti eder. [1]\n\nOksijen taşınması, solunum yüzeylerinden alınan gazın **hemoglobin** (demir içeren ve oksijen bağlayabilen biyomolekül) molekülleri aracılığıyla en uca iletilmesini kapsar. Vücuttaki oksijenin %98'den fazlası alyuvarlar içindeki hemoglobin tarafından taşınırken, kalan az miktardaki oksijen kan plazmasında çözünmüş olarak taşınır. Hemoglobin yapısındaki demir iyonları, akciğerlerdeki yüksek oksijen kısmi basıncı nedeniyle oksijen moleküllerini geçici olarak bağlar ve doku seviyesindeki düşük kısmi basınçla karşılaşıldığında bu oksijeni serbest bırakır. [2]\n\nDoku oksijenlenmesi, yalnızca arteriyel kanın oksijen içeriğine bağlı olmayıp, sistemik oksijen sunumu ($DO_2$) ile dokusal tüketim ($VO_2$) arasındaki dinamik dengenin bir sonucudur. Sitoplazmasında yaklaşık 270 milyon hemoglobin molekülü barındıran alyuvarlar, kılcal damar ağı boyunca ilerlerken oksijeni çevre dokulara aktarır. Bu aktarım sırasında doku hücrelerinin oksijen tüketimi, geniş bir fizyolojik aralıkta oksijen ekstraksiyon oranı ($O_2ER$) yardımıyla telafi edilir ve oksijen sunumu kritik bir eşiğin altına düşmediği sürece doku oksijenlenmesi kararlılığını korur. [3]\n\nKılcal damar geçişi sırasında alyuvarlar, çapları kendi genişliklerinden daha küçük olan dar mikrodamarlardan deforme olarak geçerler. Memeli alyuvarlarının ortalama genişliği kılcal damar çapından yaklaşık %25 daha büyük olmasına rağmen, hücre zarının esneklik ve kararlılık özellikleri bu geçişi olanaklı kılar. Bu dar damar ağındaki geçiş esnasında hücrelerin gösterdiği mekanik direnç ve şekil değişimi, oksijenin alyuvarlardan dokulara difüzyon mesafesini kısaltarak gaz transfer verimliliğini maksimize eder. [4]\n\n## Hücresel Mimari ve Çekirdeksizleşme Süreci\nMemeli alyuvarları, olgunlaşma evrelerinde çekirdeklerini ve hücresel organellerini kaybederek özelleşmiş bir **bikonkav disk** (iki tarafı içe çökük disk) formu kazanır. Bu mimari yapı, hücrenin merkezinde basık ve çökük bir alan oluştururken kenarlarda halka şeklinde kalın bir çevre yaratır ve hücreye dambıl biçimli bir enine kesit kazandırır. Bu özel geometri, tek bir hücrenin iç hacmine oranla sahip olduğu dış yüzey alanını maksimuma çıkararak gazların hücre zarından geçişini kolaylaştırır. Tipik bir insan alyuvarı yaklaşık 6,2 ila 8,2 mikrometre çapında, en kalın yerinde 2 ila 2,5 mikrometre, merkezdeki en ince yerinde ise 0,8 ila 1 mikrometre kalınlığındadır.\n\nDİPNOT: P1 | KULLANILDI | The red blood cells of mammals are typically shaped as biconcave disks: flattened and depressed in the center, with a dumbbell-shaped cross section, and a torus-shaped rim on the edge of the disk.\n\nMemelilerin olgun alyuvarları, omurgalılar arasında çekirdeksiz olmalarıyla benzersiz bir özellik gösterir; hücreler **eritropoez** (yeni alyuvarların üretilme süreci) adı verilen erken evrelerinde çekirdeğe sahipken, olgunlaşma sürecinde bu çekirdeği dışarı atarlar. Çekirdeğin dışarı atılması, hücre içinde **hemoglobin** (oksijen taşıyan temel protein) moleküllerinin depolanması için daha fazla alan yaratılmasını sağlar. Çekirdeğini kaybeden bu öncül hücreler retikülosit olarak adlandırılır ve süreç ilerledikçe mitokondri, Golgi aygıtı ve endoplazmik retikulum gibi diğer tüm hücresel organellerini de kaybederler.\n\nDİPNOT: P2 | KULLANILDI | Red blood cells in mammals are unique amongst vertebrates as most species do not have nuclei when mature.\n\nBu radikal hücresel dönüşüm sonucunda olgun insan alyuvarları, plazma zarından ibaret, içi hemoglobin dolu birer kese gibi işlev görür ve ortalama 90 femtolitrelik hacme karşılık yaklaşık 136 mikrometrekarelik bir yüzey alanı sunar. Hücre zarında gerilme olmaksızın, içerdiği hacmi 150 femtolitrelere çıkararak küresel bir forma şişebilme kapasitesine sahiptir. Bu morfolojik esneklik ve çekirdeksizlik durumu, gaz değişim etkinliğini artırırken, hücrenin yapısının aksaması durumunda oksijen taşıma kapasitesinin sürdürülebilmesi engellenir.\n\nDİPNOT: P5 | YORUMLANDI | In humans, mature red blood cells are flexible biconcave disks.\n\nBiyolojik sistemlerde geometrik olarak bir hücrenin boyutu arttıkça, yüzey alanının hacme oranı (**yüzey alanı/hacim oranı**) matematiksel olarak azalır. Küresel bir cisimde yüzey alanı yarıçapın karesiyle artarken, hacim yarıçapın küpüyle çok daha hızlı büyür; bu durum hücre büyüdükçe plazma zarının içerideki hacmin gerektirdiği difüzyon hızını desteklemekte yetersiz kalmasına neden olur. Alyuvarların küçük ve bikonkav yapısı, bu dezavantajı ortadan kaldırarak yüzey alanı/hacim oranını yüksek tutar ve hücre içi hacim ile dış ortam arasındaki gaz alışverişinin verimli bir şekilde yürütülmesini sağlar.\n\nDİPNOT: P3 | KULLANILDI | Thus, as the radius of a cell increases, its surface area increases as the square of its radius, but its volume increases as the cube of its radius (much more rapidly).\n\n## Hemoglobin Yapısı ve Gaz Taşınımı Mekanizmaları\nTek bir insan alyuvarı yaklaşık 270 milyon **hemoglobin** molekülü ve her bir hemoglobin molekülü ise dört adet **hem grubu** içerir. Oksijeni bağlayan yapı hem grubudur ve her hem grubu bir oksijen molekülü bağlayabilir, yani her hemoglobin molekülü dört adet oksijen molekülü bağlayabilir. [5]\n\nHer hem grubunun merkezinde bir **demir atomu** yer alır ve bu demir iyonlarının spektral özellikleri kanın kırmızı rengini belirler. Dört tane oksijen molekülü bağlayan hemoglobin bütünüyle doymuş hale gelir ve **oksihemoglobin** olarak adlandırılır; bu bileşik parlak kırmızı renktedir. [6]\n\nOksihemoglobin bağladığı dört oksijen molekülünden bir veya daha fazlasını yitirdiğinde, **deoksihemoglobin** olarak adlandırılır. Deoksihemoglobin koyu kırmızı burgonya rengindedir ve toplardamarlardaki kanda daha çok deoksihemoglobin bulunması nedeniyle venöz kan, arteryel kandan daha koyu renktedir. [7]\n\nHücresel solunum, tüketilen oksijen miktarına yakın oranda karbondioksit üretir ve bu gazın taşınması dolaşım sistemi için oksijen kadar hayjatiseldir. Alyuvarlar, hücre zarlarının içerisinde yüksek sayıda bulunan **karbonik anhidraz** enzimi sayesinde karbondioksit ile karbonik asit arasındaki değişimi katalize eder.\n\nKarbonik anhidraz enzimi bir katalizör olduğundan çok sayıda karbondioksit molekülüne etki edebilir ve bu sayede karbondioksitin çoğu kan plazmasında çözünmüş **bikarbonat** iyonu olarak taşınmasını güvenceye alır. Fizyolojik pH değerinde denge karbonik asit lehinedir ve bu asit hızla bikarbonat iyonu ile hidrojen iyonuna ayrışır. [8]\n\nKılcal damarlarda bu hızlı tepkime sonucunda serbest kalan hidrojen iyonları, hemoglobinin oksijen bağlama afinitesini düşürür; bu duruma **Bohr etkisi** adı verilir. Karbondioksitin bir diğer taşıma yolu ise globin protein bileşenleriyle doğrudan reaksiyona girerek **karbaminohemoglobin** bileşiklerini oluşturmasıdır. [9]\n\nDokularda oksijen serbest bırakıldıkça daha fazla karbondioksit hemoglobine bağlanır; akciğerde ise oksijen bağlandıkça bağlı karbondioksit yerinden uzaklaştırılır ve bu mekanizma **Haldane etkisi** olarak adlandırılır. Karbondioksit alyuvara difüze olduğunda karbonik anhidraz tarafından hızla bikarbonat iyonuna dönüştürülür. [10]\n\nOluşan bikarbonat iyonları, alyuvar zarmda yer alan **band 3** anyon taşıma proteini aracılığıyla plazmadan gelen klorür iyonlarıyla yer değiştirerek dışarı çıkar. Bu bikarbonat iyonları akciğere taşınır ve alveollerdeki düşük kısmi basınç sayesinde karbondioksit hızla kılcal damardan alveole difüze olurken, karbonik anhidraz dengeyi korumak için bikarbonatı yeniden karbondioksite dönüştürür. [11]\n\n## Memeli Alyuvarlarında Enerji Metabolizması\nMemeli alyuvarları, evrimsel süreçte içerdikleri **mitokondri** (hücrenin enerji santrali görevi gören çift zarlı organel) yapılarını tamamen kaybetmiştir. Bu yoksunluğun temel nedeni, hücrenin taşıdığı oksijeni kendi solunumu için harcamasını önlemek ve bu gazı eksiksiz şekilde dokulara ulaştırmaktır. Mitokondrinin bulunmayışı, hücre içi oksijen tüketimini sıfırlarken oksidatif fosforilasyon ile enerji üretim yolunu da ortadan kaldırır. [12]\n\n\nMitokondrisi olmayan bu hücreler, gereksinim duydukları kimyasal enerjiyi sağlamak için glikozu parçalama süreci olan **glikoliz** (glikozun sitoplazmada basamak basamak enzimler yardımıyla pirüvata dönüştürüldüğü metabolik yol) mekanizmasına başvurur. Glikoliz reaksiyonları sonucunda elde edilen pirüvat, mitokondri içindeki Krebs döngüsüne giremediği için **laktik asit fermentasyonu** (pirüvatın laktik aside indirgenerek NAD+ havuzunun yinelendiği metabolik süreç) yoluyla laktik aside dönüştürülür. Bu metabolik organizasyon, hücrenin oksijene bağımlı kalmadan kısa süreli enerji taşıyıcısı olan **adenozin trifosfat** (ATP - hücre içi hayati işlevleri ve pompa sistemlerini finanse eden yüksek enerjili fosfat bileşiği) sentezlemesine olanak tanır. [13]\n\n\nÜretilen ATP molekülleri, alyuvar zarındaki sodyum-potasyum pompaları gibi enerji gerektiren mekanizmaların çalışması, hemoglobin allosterisi ve hücre iskeleti bütünlüğünün korunması için hayati önem taşır. Ancak glikoliz akışı, hücre zarındaki **band 3** (sitoplazmik ucunda glikolitik enzimler için hedef bölge barındıran en bol zar proteini) proteininin oksijen doygunluğuna bağlı olarak gösterdiği konformasyonel değişimler ile sıkı bir şekilde düzenlenir. Yüksek oksijen doygunluğunda band 3 proteininin asidik amino terminal ucu glikolitik enzimleri tutarak onları bloke ederken, düşük oksijen varlığında deoksihemoglobin bu enzimlerle yarışarak onları zardan uzaklaştırır ve hipoksi koşullarında glikoliz hızını artırarak ATP üretimini tetikler. [14]\n\n\nKan bankası koşullarında uzun süreli soğuk depolama durumlarında ise sıcaklığa duyarlı iyon pompaları işlevini yitirir ve bu durum hücrenin ATP talebini tehlikeli biçimde artırarak glikoliz mekanizmasını üzerindeki yükü katlar. Kapalı torba sisteminde laktik asidin birikmesi hücre içi ve dışı pH seviyesini düşürür; bu asitleşme, glikolizin hız kısıtlayıcı basamaklarında görev alan pH duyarlı enzimleri yavaşlatarak ATP sentez hızının düşmesine ve hücrenin enerji krizine girmesine yol açar.\n\n## Hücre Zarı ve Esneklik Mekanizmaları\nAlyuvar hücre zarı, dış yüzde yer alan ve karbonhidrattan zengin **glikokaliks**, ortada çok sayıda geçiş proteini barındıran fosfolipit ve kolesterol içeren **lipid çift tabakası** ve iç yüzde yer alan **protein iskeleti** olmak üzere üç katmandan oluşur. [15]\n\nİnsan ve memeli alyuvarlarında zar kütlesinin yaklaşık yarısını proteinler, diğer yarısını ise fosfolipitler ile kolesterol oluşturur. [16]\n\nLipid çift tabakası, zar geçirgenliği ve akışkanlığı gibi birçok fiziksel özelliği belirlerken, zardaki birçok proteinin aktivitesi de bu tabakadaki lipitlerle etkileşimleri sonucunda düzenlenir. [17]\n\nAlyuvarların hücre zarında, esneklik ve sağlamlık gibi fizyolojik işlevleri sağlayan zar proteinleri ve lipidler özel bir mimariyle bir araya gelir. [18]\n\nZarın esnekliği ve dayanıklılığı, hücrenin kendisinden yarısından daha dar kılcal damarlardan geçebilmesini ve sıkıştırma kuvvetleri kalktığı anda kauçuk bir nesne gibi diskoid şekline geri dönmesini sağlar. [19]\n\nMembran iskelet proteinleri, alyuvarın deformasyon yeteneği, esnekliği ve dayanıklılığından doğrudan sorumludur. [20]\n\n## Üretim, Ömür ve Makrofaj Yoluyla Geri Dönüşüm\nYeni alyuvarların üretimi, **eritropoez** adı verilen ve yaklaşık 7 gün süren bir süreçle büyük kemiklerin kırmızı kemik iliğinde sürekli olarak gerçekleştirilir. Bu üretim süreci, böbrek tarafından sentezlenen **eritropoietin (EPO)** hormonu tarafından uyarılabilir ve kemik iliğinden ayrılmadan hemen önce ve sonra gelişen hücreler **retikülositler** olarak bilinerek dolaşımdaki kırmızı kan hücrelerinin yaklaşık %1'ini oluşturur.\n\nOlgunlaştıklarında, sağlıklı bir bireyde bu hücreler kan dolaşımında yaklaşık 100 ila 120 gün yaşar ve ömürlerinin sonunda dolaşımdan çıkarılırlar. Fonksiyonel yaşam süresi boyunca alyuvarlar dolaşım sisteminde sürekli olarak hareket eder ve birçok kronik hastalıkta bu hücrelerin ömrü azalır.\n\nYaşlanan alyuvar plazma zarında değişikliklere uğrar, bu durum hücrelerin makrofajlar tarafından seçici olarak tanınmasını ve mononükleer fagosit sistemde (dalak, karaciğer ve lenf düğümleri) fagosite edilmesini sağlar; böylece eski ve kusurlu hücreler uzaklaştırılarak kan sürekli olarak temizlenir. Bu süreç, alyuvar programlı hücresel ölümü anlamına gelen **eryptoz** olarak adlandırılır ve bu süreç normalde eritropoez ile aynı hızda gerçekleşerek toplam dolaşımdaki alyuvar sayısını dengeler. [21]\n\nDolaşımdan çıkarılan hücrelerin bileşenleri makrofajlar tarafından geri dönüştürülür. Bu makrofaj yoluyla geri dönüşüm mekanizması, hücrelerin yapı taşlarının ve içeriğinin vücutta yeniden kullanılmasını sağlayarak demir ve diğer moleküllerin metabolik dengesine katkıda bulunur. [22]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Erythrocytes take up oxygen in the lungs, or in fish the gills, and release it into tissues while squeezing through the body's capillaries."
+   },
+   {
+    "n": 2,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Hemoglobin is responsible for the transport of more than 98% of the oxygen in the body (the remaining oxygen is carried dissolved in the blood plasma)."
+   },
+   {
+    "n": 3,
+    "ad": "Beyond hemoglobin thresholds: A physiology-guided framework for red blood cell transfusion in non-bleeding critically ill patients.",
+    "u": "https://europepmc.org/article/PMC/PMC13067254",
+    "tur": "Kullanıldı",
+    "alinti": "Importantly, tissue oxygen consumption (VO2) remains independent of oxygen delivery (DO2) across a broad physiological range because of compensatory increases in oxygen extraction (O2ER)."
+   },
+   {
+    "n": 4,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The size of red blood cells varies widely among vertebrate species; red blood cell width is on average about 25% larger than capillary diameter, and it has been hypothesized that this improves the oxygen transfer from re…"
+   },
+   {
+    "n": 5,
+    "ad": "Vikipedi (Türkçe): Alyuvar",
+    "u": "https://tr.wikipedia.org/wiki/Alyuvar",
+    "tur": "Kullanıldı",
+    "alinti": "Tek bir insan alyuvarı yaklaşık 270 milyon hemoglobin molekülü ve her bir hemoglobin molekülü ise dört hem grubu içerir."
+   },
+   {
+    "n": 6,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "The blood's red color is due to the spectral properties of the hemic iron ions in hemoglobin."
+   },
+   {
+    "n": 7,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "when combined with oxygen the resulting oxyhemoglobin is scarlet, and when oxygen has been released the resulting deoxyhemoglobin is of a dark red burgundy color."
+   },
+   {
+    "n": 8,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "Because it is a catalyst, it can affect many CO2 molecules, so it performs its essential role without needing as many copies as are needed for O2 transport by hemoglobin."
+   },
+   {
+    "n": 9,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The H+ ions released by this rapid reaction within RBC, while still in the capillary, act to reduce the oxygen binding affinity of hemoglobin, the Bohr effect."
+   },
+   {
+    "n": 10,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "As oxygen is released in the tissues, more CO2 binds to hemoglobin, and as oxygen binds in the lung, it displaces the hemoglobin bound CO2, this is called the Haldane effect."
+   },
+   {
+    "n": 11,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The bicarbonate ions in turn leave the RBC in exchange for chloride ions from the plasma, facilitated by the band 3 anion transport protein colocated in the RBC membrane."
+   },
+   {
+    "n": 12,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "As a result of not containing mitochondria, red blood cells use none of the oxygen they transport"
+   },
+   {
+    "n": 13,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "instead they produce the energy carrier ATP by the glycolysis of glucose and lactic acid fermentation on the resulting pyruvate."
+   },
+   {
+    "n": 14,
+    "ad": "Red Blood Cell Metabolism In Vivo and In Vitro.",
+    "u": "https://europepmc.org/article/PMC/PMC10386156",
+    "tur": "Yorumlandı",
+    "alinti": "Similarly, the most abundant RBC membrane protein, band 3 (or, equivalently, anion exchanger 1—AE1) has a very acidic N-terminus cytosolic domain that can serve as an inhibitory docking site for glycolytic enzymes at hig…"
+   },
+   {
+    "n": 15,
+    "ad": "Vikipedi (Türkçe): Alyuvar",
+    "u": "https://tr.wikipedia.org/wiki/Alyuvar",
+    "tur": "Kullanıldı",
+    "alinti": "İnsan alyuvar zarında dışta karbonhidatça zengin glikokaliks, ortada fosfolipit-ve-kolesterol içeren lipid çift tabakası (çok sayıda geçiş proteini barındırır) ve içte hücreye esneklik sağlayan protein iskeleti olmak üze…"
+   },
+   {
+    "n": 16,
+    "ad": "Vikipedi (Türkçe): Alyuvar",
+    "u": "https://tr.wikipedia.org/wiki/Alyuvar",
+    "tur": "Kullanıldı",
+    "alinti": "İnsan alyuvar zarında dışta karbonhidatça zengin glikokaliks, ortada fosfolipit-ve-kolesterol içeren lipid çift tabakası (çok sayıda geçiş proteini barındırır) ve içte hücreye esneklik sağlayan protein iskeleti olmak üze…"
+   },
+   {
+    "n": 17,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The lipid composition is important as it defines many physical properties such as membrane permeability and fluidity."
+   },
+   {
+    "n": 18,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The cell membrane is composed of proteins and lipids, and this structure provides properties essential for physiological cell function such as deformability and stability of the blood cell while traversing the circulator…"
+   },
+   {
+    "n": 19,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The proteins of the membrane skeleton are responsible for the deformability, flexibility and durability of the red blood cell, enabling it to squeeze through capillaries less than half the diameter of the red blood cell …"
+   },
+   {
+    "n": 20,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The proteins of the membrane skeleton are responsible for the deformability, flexibility and durability of the red blood cell, enabling it to squeeze through capillaries less than half the diameter of the red blood cell …"
+   },
+   {
+    "n": 21,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Kullanıldı",
+    "alinti": "The aging red blood cell undergoes changes in its plasma membrane, making it susceptible to selective recognition by macrophages and subsequent phagocytosis in the mononuclear phagocyte system (spleen, liver and lymph no…"
+   },
+   {
+    "n": 22,
+    "ad": "Wikipedia: Red blood cell",
+    "u": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "tur": "Yorumlandı",
+    "alinti": "The cells develop in the bone marrow and circulate for about 100–120 days in the body before their components are recycled by macrophages."
+   }
+  ],
+  "kaynak": [
+   "https://en.wikipedia.org/wiki/Red_blood_cell",
+   "https://europepmc.org/article/PMC/PMC13067254",
+   "https://tr.wikipedia.org/wiki/Alyuvar",
+   "https://europepmc.org/article/PMC/PMC10386156"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
