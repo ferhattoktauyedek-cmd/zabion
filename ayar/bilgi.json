@@ -23875,5 +23875,280 @@
   "surum": 3,
   "onay": true,
   "tarih": "2027-01-02"
+ },
+ "n36": {
+  "baslik": "Kalp kası (Miyokard)",
+  "baglanti": [
+   "g1",
+   "OrganellerMitokondri",
+   "Hücreler ve virüsler",
+   "Hücreler ve virüslerÖkaryot hücreler",
+   "Hücreler ve virüslerHayvan hücresi",
+   "do",
+   "n0",
+   "n34",
+   "or",
+   "orh",
+   "orhKalp",
+   "si",
+   "siDolaşım sistemi",
+   "siDolaşım sistemiKalp",
+   "siKas sistemi",
+   "Mekanizma",
+   "MekanizmaKas kasılması",
+   "MekanizmaKayan filament modeli",
+   "MekanizmaUyarılma-kasılma eşleşmesi"
+  ],
+  "metin": "## Kalp kasının genel mimarisi ve tabakalaşma\nKalp duvarı, işlevsel gereksinimleri karşılamak üzere üç ana tabakadan oluşan özelleşmiş bir mimariye sahiptir. Bu yapının en dış kısmında, kalbi çevreleyen, koruyan ve mekanik sürtünmeyi azaltan perikardiyal kesenin visseral yaprağını oluşturan **epikardiyum** yer alır. Kalp duvarının en kalın orta katmanını ise, kalbin asıl pompa işlevini yürüten ve kas dokusunun büyük kısmını teşkil eden **miyokard** (kalp kası) oluşturur. İç yüzde ise kalbin tüm odacıklarını ve kapakçıklarını kaplayan, ayrıca kalbe bağlanan kan damarlarının iç yüzeyini döşeyen endotel ile kesintisiz bir şekilde birleşen **endokardiyum** bulunur. [1]\n\n\nMiyokardın sürekli ve yüksek verimle çalışabilmesi, kesintisiz bir enerji ve oksijen arzına bağlıdır; bu gereksinim **koroner dolaşım** tarafından karşılanır. Miyokadı besleyen **koroner arterler**, doğrudan aort kökünden başlar ve kalbin dış yüzeyinde, yani epikardiyumun altında seyreder. Bu arterler aracılığıyla dokuya gelen kan, hücrelerin metabolik atıklarını ve karbondioksiti uzaklaştıran koroner venler sistemi vasıtasıyla toplanarak sağ kulakçığa boşaltılır. [2]\n\n\nHücresel düzeyde miyokard, üç boyutlu karmaşık bir kasılma geometrisi sergiler ve miyokardın içinde birden fazla kardiyomiyosit tabakası bulunur. Özellikle sol ventrikül duvarında, endokardiyuma en yakın konumda yer alan kas tabakaları, epikardiyuma en yakın dış tabakalara dik açı oluşturacak biçimde yönlenmiştir. Bu ortogonal (dik açılı) düzenlenme sayesinde, ventrikül kasıldığında üç farklı eksende aynı anda koordineli bir mekanik sıkışma gerçekleşir. [3]\n\n\nBu çok yönlü mimari; ventrikülün tepeden tabana doğru kısalmasıyla gerçekleşen uzunlamasına (radyal olmayan) daralmayı, bir yandan diğer yana yaklaşmayı sağlayan radyal sıkışmayı ve nemli bir kumaş bezini sıkar gibi dönme hareketini (bükülme hareketi) aynı anda mümkün kılar. Bu eş zamanlı üç boyutlu hareket paterninin varlığı, her bir kalp atımında odacık içindeki kanın en yüksek verimle ve mümkün olan maksimum hacimde dışarı pompalanmasını garantiler. [4]\n\n## Hücrelerarası bağlantılar ve interkalatlı diskler\nKardiyomiyositlerin uç uca eklenme biçimi, embriyonik gelişim sırasında çok hücreli tek bir **sinsityum** (sitoplazma bölünmeksizin birden fazla çekirdeğin bulunduğu yapı) haline gelen iskelet kasının aksine, tekil kalp kası hücrelerini elektrokimyasal bir bütünlüğe bağlayan karmaşık yapıların varlığıyla sağlanır. Bu bağlayıcı yapılar, **interkalatlı disk** (ara disk) olarak adlandırılır ve mikroskop altında komşu kalp kası hücrelerini bölen ince, genellikle koyu lekeli çizgiler veya kıvrımlı elektron yoğun yapılar şeklinde görülür; kas liflerinin yönüne dik olarak uzanırlar. [5] [6]\n\n\n\n\nInterkalatlı disklerin temel yapısal bileşenlerinden biri olan **desmozom**, ara filamentleri sabitleyen bağlantı noktalarıdır ve kas kasılması sırasında hücrelerin birbirinden kopmasını engelleyerek mekanik bütünlük sağlar. Bir diğer kritik bileşen ise aktin filamentini sabitleyen **fasya adherens** (fasyayı sabitleyen bağlantı noktası) yapılarıdır; bu üç farklı hücre-hücre bağlantı tipi (desmozomlar, fasya adherens ve boşluk bağlantıları) tek bir alan bileşimi olarak birlikte hareket eder. [7] [8]\n\n\n\n\nİnterkalatlı diskler içinde yer alan **gap junction** (boşluk bağlantısı / gap junction yapıları), iyonların komşu hücreler arasında serbestçe geçişine izin veren çok az elektrik direncine sahip membran kanallarıdır. Bu sayede, aksiyon potansiyelleri bir kalp kası hücresinden diğerine yalnızca hafif bir dirençle karşılaşarak seyahat edebilir ve kalp kasının **depolarizasyon** (hücre içi elektriksel yükün pozitifleşmesi) dalgası tüm dokuya hızla yayılarak koordineli bir elektriksel iletim oluşturur. [9] [10] [11]\n\n\n\n\nAksarsa ne olur sorusunun yanıtı olarak; eğer bu hücrelerarası elektriksel ve mekanik koordinasyon bozulursa, tek tek hücrelerin kasılmasına rağmen ventriküler fibrilasyon gibi anormal kalp ritimleri meydana gelebilir veya kalp hiç kan pompalayamayacak duruma gelebilir. [12]\n\n## Uyarılma-Kasılma Eşleşmesi ve Kalsiyum Kaynaklı Kalsiyum Salınımı (CICR)\nKardiyak aksiyon potansiyeli adı verilen elektriksel uyarı, hücre yüzeyinden hücrenin çekirdeğine hızla iletilmekle kalmaz, aynı zamanda uyarılma-büzülme eşleşmesi adlı işlemle hücredeki kalsiyum konsantrasyonunun düzenlenmesinde de rol oynar. Bu iletim sürecinde **T-tübülleri** (transvers tübüller / hücre yüzeyinden hücrenin derinliklerine uzanan mikroskobik tüpler), hücre zarı ile devamlılık göstererek ve aynı fosfolipid çift katmanından oluşarak hücreyi çevreleyen hücre dışı sıvıya açık bir şekilde derine ilerler. İskelet kasındakilerden daha büyük ve geniş olan bu tübüller, hücrenin merkezinde birleşerek çapraz eksenel bir ağ oluşturur ve iç kalsiyum deposu olan **sarkoplazmik retikulum** (SR / hücrenin iç kalsiyum deposu) ile yakın temas kurar. Burada tek bir tübül, terminal sarnıç denilen sarkoplazmik retikulumun bir kısmı ile eşleşerek **diad** (diyad / T-tübülü ile sarkoplazmik retikulumun terminal sarnıcının oluşturduğu ikili birleşim yapıları) adı verilen kombinasyonu meydana getirir. [P1] [P4]\n\nAksiyon potansiyeli hücre zarından içeri ilerlerken, sitozol içindeki kalsiyum konsantrasyonlarının yükselme mekanizması iskelet kasından farklı olarak hem sodyum hem de kalsiyum iyonlarının içe doğru akışını içerir. Sodyum iyonlarının akışı hızlı ancak çok kısa süreli olurken, **L tipi kalsiyum kanalları** (DHPR / dihidropiridin reseptörleri olarak da bilinen ve aksiyon potansiyelinin plato fazını oluşturan voltaj kapılı kalsiyum kanalları) üzerinden gerçekleşen kalsiyum akışı süreklidir ve kalp kası aksiyon potansiyellerine plato fazı özelliğini kazandırır. Bu kanallar üzerinden hücre içine giren nispeten küçük kalsiyum miktarı, iskelet kasındaki doğrudan fiziksel etkileşim mekanizmasından farklı olarak, kalp kasında kalsiyumun uyardığı kalsiyum salınımı sürecini tetikleyen birincil kıvılcımı oluşturur. Eğer bu süreçte T-tübül ağı veya L tipi kalsiyum kanallarının işleyişi bozulursa, elektriksel uyarı hücre derinliğine zamanında iletilemez ve uyarılma-kasılma eşleşmesi kesintiye uğrayarak etkili bir mekanik kasılma üretilemez. [P3] [P4] [P13] [13] [14] [15] [16]\n\n\n\n\n\n\nL tipi kalsiyum kanallarından içeri giren kalsiyum iyonları, diad bölgesinde sarkoplazmik retikulum zarında yer alan **ryanodin reseptörleri** (RyR2 / SR kalsiyum salınım kanalları) ile buluşur ve bu moleküler etkileşim **kalsiyumun uyardığı kalsiyum salınımı** (CICR / kalsiyum iyonlarının tetiklediği devasa kalsiyum salınım mekanizması) sürecini başlatır. Bu mekanizmada, az miktardaki tetikleyici kalsiyum, ryanodin reseptörlerini aktive ederek sarkoplazmik retikulumun uç sarnıçlarında depolanan devasa kalsiyum rezervinin hücre içi sıvıya (sitozola) boşalmasını sağlar. İskelet kasından farklı olarak kalp kası liflerinin kasılması, hücreyi çevreleyen dış çözeltide kalsiyumun bulunmasını ve bu tetikleyici akışın gerçekleşmesini zorunlu kılar. [P3] [P9] [P13]\n\nSitozolik kalsiyum konsantrasyonundaki bu ani ve büyük artış, miyofilament proteinlerinden biri olan troponine bağlanarak troponin-tropomiyozin kompleksinde konformasyonel değişiklikler yaratır ve aktin üzerindeki miyozin bağlanma bölgelerini açığa çıkarır. Bu durum, kalın filament ile ince filamentin birbirinin üzerinden kaymasına ve kasılma kuvvetinin üretilmesine olanak tanır. Eğer bu aşamada ryanodin reseptörleri genetik mutasyonlar veya aşırı uyarılma nedeniyle kontrolsüz şekilde açılırsa, sarkoplazmik retikulum kalsiyum depoları tükenir ve hücre içi kalsiyum dalgaları tetiklenerek yaşamı tehdit eden aritmilere zemin hazırlanır. [P2] [P7] [P11] [P13] [17] [18] [19]\n\n\n\n\n\n\nBilgisayar modelleri, CICR gibi güçlü pozitif geri besleme sistemlerinin kararsız osilasyonlara (tekrarlayan salınımlara) ve düzensiz sinyallere yol açması gerektiğini öngörmüş, ancak normal kalp kasında bu denli kontrolsüz yayılımların görülmemesi **kardiyak kalsiyum sinyalleşme paradoksu** olarak bilinen çelişkiyi doğurmuştur. Bu paradoks, Michael Stern ve diğer araştırmacılar tarafından tek bir ortak kalsiyum havuzu varsayımının terk edilip yerine **kuplon** (couplon / hücre içinde sarkoplazmik retikulum kalsiyum salınım terminallerinin zardan zara özelleşmiş alt hücresel anatomik yapıları) adı verilen yerel kontrol birimlerinin konulmasıyla çözülmüştür. Kuplon yapısı, salınım sinyallerinin komşu terminallerden sarp konsantrasyon gradyanları ve sitozolik tamponlama ile yalıtılmasını sağlayarak sinyalin tüm hücreye yayılmasını engeller. [P9] [P15]\n\nBu yerel kontrol sistemi sayesinde, tetikleyici kalsiyum akışı yalnızca karşısındaki tekil ryanodin reseptör kümesini uyararak **kalsiyum kıvılcımı** (calcium spark / kuplon düzeyinde gerçekleşen ilksel ve uzamsal olarak sınırlı temel kalsiyum salınım olayı) adı verilen mikroskobik ve bağımsız paketler üretir. Kalp kasının toplam kalsiyum transienti (anlık kalsiyum sinyali) ve buna bağlı kasılma kuvveti, tekil L tipi kalsiyum kanallarının açılma sayısına bağlı olarak bu kıvılcımların aljinik (rekrüman) bir süreçle toplanmasıyla derecelendirilir. Eğer bu ince yalıtım ve yerel kontrol mekanizmaları bozulursa veya ortadan kalkarsa, bağımsız kıvılcımlar zincirleme reaksiyonlara dönüşerek hücre boyunca yayılan yıkıcı kalsiyum dalgaları oluşturur ve kardiyak aritmileri tetikler. [P15] [P16] [20]\n\n## Sarkomer düzeyinde kayan filamentler teorisi\nKalp kası hücresinin kasılması, hücrenin uzunluğunca yönlendirilen uzun protein miyofilamentlerin, **kayan filament teorisi** (kalp kası hücresinin kasılmasında hücrenin uzunluğunca yönlendirilen uzun protein miyofilamentlerin birbiri üzerinde kayması mekanizması) olarak bilinen şekilde birbiri üzerinde kaymasıyla gerçekleşir. Bu süreçte miyozin proteininden oluşan **kalın filament** (miyozin proteininden oluşan miyofilament) ve aktin, troponin ve tropomiyozin proteinlerinden oluşan **ince filament** (aktin, troponin ve tropomiyozin proteinlerinden oluşan miyofilament) olmak üzere iki tür miyofilament görev yapar. Kalın ve ince filamentler birbirinin üzerinden geçtikçe hücre kısalır ve kalınlaşır. [21]\n\nKalın filamentler miyozin proteininden oluşur ve kuyruk kısımlarıyla birbirine bağlanarak M çizgisine yakın merkezi bölgeyi oluştururken, baş kısımları ince filamentlerin örtüştüğü her iki tarafta hizalanır. İnce filamentlerin birincil bileşeni **aktin** (ince filamentlerin yapısında yer alan ve miyozin bağlanma bölgelerini barındıran birincil protein) proteinidir ve üzerinde miyozin bağlanma bölgeleri bulunur. İnce filamentin diğer iki bileşeni olan **tropomiyozin** (kaslar dinlenme durumundayken aktin üzerindeki miyozin bağlanma bölgelerini bloke eden ipliksi protein) ve **troponin** (tropomiyozin ile konumlanan, aktine ve kalsiyum iyonlarına bağlanan üç globüler alt birimden oluşan düzenleyici protein), kaslar dinlenirken aktin-miyozin etkileşimini engeller. [22]\n\nKasılmanın gerçekleşebilmesi için sitoplazmada aşırı düşük konsantrasyonda tutulan kalsiyumun artması ve tropomiyozinin konformasyon değiştirerek aktin üzerindeki miyozin bağlanma bölgesini açığa çıkarması gerekir. Ortamda bulunan kalsiyum iyonları troponine bağlanarak bu proteinde konformasyon değişikliklerine yol açar ve tropomiyozinin aktin üzerindeki bağlanma bölgelerinden uzaklaşmasını sağlar. Tropomiyozin ortadan kalktığında aktin ile miyozin arasında **çapraz köprü** (aktin ve miyozin arasında kurularak kasılmayı tetikleyen moleküler bağlantı) oluşur ve bu durum kasılmayı tetikler. [23]\n\nAktin ile miyozin arasında çapraz köprü döngüsünün sürmesi ve filamentlerin kayması **ATP** (hücre için gereken enerjiyi sağlayan adenozin trifosfat molekülü) tarafından sağlanan enerjiye dayanır. Kalsiyum iyonları veya ATP tükenene kadar **çapraz köprü döngüsü** (aktin ve miyozin arasında çapraz köprülerin kurulup çözülmesiyle filamentlerin birbiri üzerinden kaymasını sağlayan mekanizma) devam eder ve tropomiyozin yeniden aktin üzerindeki bağlanma bölgelerini kaplar. Hücre içindeki kalsiyum konsantrasyonu azaldığında troponin ve tropomiyozin eski konumuna dönerek hücrenin gevşemesini sağlar. [24]\n\n## Gevşeme ve kalsiyum geri alım mekanizmaları\nKasılma evresinin ardından kalp kası hücresinin gevşeyebilmesi için sitozol içinde bulunan kalsiyum iyonlarının uzaklaştırılması gerekir. Bu amaçla hücre içi kalsiyum konsantrasyonunu düşüren iki temel sistem devreye girer. Bunlardan biri kalsiyumun hücrenin iç deposuna geri pompalanması, diğeri ise simport veya antiport mekanizmalarıyla hücre dışına atılmasıdır. [25]\n\n\nSitozolik kalsiyumun yaklaşık yüzde yetmişi veya daha fazlası, **SERCA** (sarkoplazmik retikulum kalsiyum ATPaz pompası; ATP hidrolizi ile kalsiyum iyonlarını sarkoplazmik retikuluma pompalayan enzim) adı verilen pompa aracılığıyla sarkoplazmik retikuluma geri pompalanır. Bu pompa, ATP enerjisini kullanarak kalsiyum iyonlarını konsantrasyon gradyanına karşı depolarına geri taşır. Bu geri alım süreci, sarkoplazmik retikulum içerisindeki kalsiyum yükünü artırırken sitoplazmik kalsiyum miktarını hızla azaltır. [26]\n\n\nSitozolde kalan kalsiyum iyonlarının bir kısmı ise **NCX** (sodyum-kalsiyum değiştiricisi; sodyumun hücre içine giriş enerjisini kullanarak kalsiyumu hücre dışına çıkaran antiport taşıyıcı protein) aracılığıyla hücre dışına taşınır. Bu simport veya antiport mekanizmaları, hücre zarındaki elektrokimyasal sodyum gradyanından faydalanarak kalsiyumun hücre dışına atılmasını sağlar. Böylece sitoplazmadaki serbest kalsiyum iyonu derişimi dinlenme düzeyine iner. [27]\n\n\nSERCA pompasının aktivitesi normal koşullarda **fosfolamban** (PLB; SERCA pompasını inhibe ederek kalsiyum geri alım hızını sınırlayan düzenleyici protein) adı verilen bir düzenleyici protein tarafından baskılanır. Hücre içi kalsiyum seviyelerinin düşmesi ve ilgili kinazların devreye girmesiyle bu baskılama ortadan kalkabilir veya azalsın diye SERCA fonksiyonu serbest bırakılır. Bu mekanizmalar aksarsa hücre içinde kalsiyum birikimi olur, gevşeme bozulur ve diastolik yetmezlik ile aritmik olaylar tetiklenebilir.\n\n## Otomatitiye ve elektriksel iletim sistemi\nKalp kası, dışarıdan sinirsel bir uyarı almaksızın kendi elektriksel uyarısını üretebilme yeteneğine sahiptir ve bu durum kasın istemsiz çalışmasını sağlar. Bu sürecin temelinde, **kalp pili hücreleri** (kalbin atışından sorumlu elektriksel uyarıları kendiliğinden üreten, sarkomer içermediği için zayıf kasılan özelleşmiş kardiyomiyositler) yatar. Dinlenme fazında miyokardiyal hücre zarı polarizedir ve sodyum, potasyum ile kalsiyum iyonlarını hücre içi ile dışı arasında ayrıştırarak **dinlenme potansiyeli**ni korur. Kalp pili hücrelerinin en belirgin özelliği, dışarıdan bir uyarı beklemeksizin **spontan depolarizasyon** (hücre zarının istirahat potansiyelinden pozitif değerlere doğru kendiliğinden yönelmesi) gerçekleştirebilmesidir. Bu durum, eşik değerine ulaşılıncaya kadar sodyum iyonlarının hücre içine yavaşça girmesine izin veren zar özelliklerinin bir sonucudur. Sodyum girişini takiben kalsiyum iyonları içeri doğru hareket ederek depolarizasyonu daha da genişletir ve derinleştirir. Kalsiyumun içeriye doğru hareketi durduğunda, potasyum iyonları yeniden kutuplanma (repolarizasyon) yapmak üzere yavaşça dışarı doğru hareket eder. Bu iyon hareketlerinin yavaş gerçekleşmesi, kalp kası hücre zarının çok yavaş yeniden kutuplanmasına ve buna bağlı olarak uzun bir **refrakter dönem** (hücrenin yeni bir uyarıya karşı geçici olarak tepki veremediği dinlenme süresi) oluşmasına yol açar. [28]\n\n\nElektriksel uyarıların kalbin tamamına düzenli ve eşgüdümlü bir şekilde yayılması, özelleşmiş odak noktalarından oluşan bir iletim sistemiyle gerçekleşir. Bu sistemin birincil merkezi, sağ atriyum duvarında, süperior vena kavanın girişine yakın bir konumda yer alan **sinoatriyal düğüm**dür (birincil kalp pili). Sinoatriyal düğümdeki kalp pili hücreleri daha küçük yapıdadır ve uyarıları hücreler arasında nispeten yavaş bir hızda iletir. Bu düğümde üretilen elektriksel uyarılar, atriyumlar boyunca yayılarak atriyal kasılmayı tetikler. Sinoatriyal düğümden çıkan uyarılar daha sonra **atriyoventriküler düğüm**e (ikincil kalp pili) ulaşır. Atriyoventriküler düğüm de benzer şekilde küçük kalp pili hücrelerine ev sahipliği yapar ve uyarıyı ventriküllere aktarmadan önce çok kısa bir gecikme yaratarak atriyumların kanı ventriküllere tamamen pompalamasına olanak tanır. [29]\n\n\nAtriyoventriküler düğümden çıkan elektriksel sinyaller, kalbin karıncıkları arasında hızla ilerlemesini sağlamak üzere özelleşmiş iletken yollara aktarılır. Bu aşamada **His demeti** (atriyoventriküler düğümden gelen elektriksel uyarıları ventriküllere ileten özelleşmiş iletken hücre topluluğu) devreye girer. His demetini takip eden **Purkinje lifleri** (kalp karıncıklarının iç duvarlarında yer alan, sinyalleri çok hızlı ileterek ventriküllerin aynı anda kasılmasını sağlayan büyük çaplı özelleşmiş iletken hücreler) sinyalleri miyokarda hızla dağıtır. His demeti ve Purkinje liflerindeki bu özel iletken hücreler, kalp pili hücrelerinin aksine daha büyük çapa sahiptir ve sinyalleri yüksek bir hızla iletir. Bu yüksek iletim hızı, ventriküler miyokardın her noktasının neredeyse aynı anda uyarılmasını sağlayarak koordineli ve güçlü bir pompalama döngüsü oluşturur. Purkinje lifleri aynı zamanda kas hücrelerine besin taşıyan koroner arterlere ve atık ürünleri uzaklaştıran kılcal ağa bu elektriksel sinyalleri ileterek doku bütünlüğünü destekler. [30]\n\n## Otonom sinir sistemi ve hormonsal regülasyon\nKalp kasılma gücü ve kalp atım hızı otonom sistem tarafınca kontrol edilmektedir. Bu sistem ise nörohumoral bir mekanizmadır ve hormonların da kalp atımı üzerine olan etkisi otonom sinir sistemi tarafından regüle edildiği gibi, epinefrin gibi hormonlar direkt olarak kalbin frekansını artırabilir.\n\nDİPNOT: P1 | KULLANILDI | Kalp kasılma gücü ve kalp atım hızı otonom sistem tarafınca kontrol edilmektedir.\n\nSöz konusu otonom denetim, hücre yüzeyinde yer alan ve G proteini (**G-protein (Gs) coupled**, hücre dışından gelen sinyalleri hücre içine ileten kenetli bir protein ailesi) ile kenetlenmiş olan **beta-adrenerjik reseptör** (kalp kası hücre zarında bulunan ve sempatik sinir sistemi uyarıları ile katekolaminleri algılayan özel reseptör protein) yapıları aracılığıyla yürütülür. Bu reseptörler uyarıldığında, hücre içindeki ** adenilat siklaz** (ATP'yi ikincil haberci olan siklik AMP'ye dönüştüren zar bağlı enzim) enzimi devreye girer. Adenilat siklaz aktivasyonu sonucunda sitoplazmada **cAMP** (hücre içi sinyal iletiminde rol oynayan siklik adenozin monofosfat ikincil habercisi) molekülleri üretilir.\n\nDİPNOT: P5 | YORUMLANDI | Subsequent to G-protein (Gs) coupled β-adrenergic receptor (β-AR) stimulation, the adenylate cyclase (AC) generates cAMP to activate the c-AMP dependent protein kinase (PKA)\n\nÜretilen bu cAMP molekülleri, **PKA** (cAMP'ye bağımlı protein kinaz, hedef proteinlere fosfat grupları ekleyerek işlevlerini değiştiren enzim) enzimini aktive eder. Aktifleşen PKA, hücresel mekanizmalarda kritik rol oynayan çeşitli yapıları fosforile eder. Bu süreçte hem **ryanodine reseptörleri** (sarkoplazmik retikulumdan sitoplazmaya kalsiyum salınımını sağlayan ana kanal proteinleri) hem de **L-tipi kalsiyum kanalları** (hücre zarında yer alan ve aksiyon potansiyeli sırasında dışarıdan içeriye kalsiyum girişine izin veren voltaj kapılı kanallar) fosforilasyona uğrar.\n\nDİPNOT: P5 | KULLANILDI | Activated protein kinases phosphorylate (P) the RyRs, the LTCC, and the SERCA regulatory protein phospholamban (PLB).\n\nBenzer şekilde, sarkoplazmik retikulum kalsiyum pompasının düzenleyici proteini olan **fosfolamban** (SERCA pompasının aktivitesini baskılayarak durdıran veya frenleyen düzenleyici protein) da PKA tarafından fosforile edilir. Bu posttansiyonel modifikasyon, fosfolambanın **SERCA** (sarkoplazmik-endoplazmik retikulum kalsiyum ATPaz pompası, kalsiyumu depolarına geri taşıyan enzim) üzerindeki baskısını ortadan kaldırır. Böylece SERCA uyarılır ve kalsiyumun hücre içi depolara geri alım hızı belirgin şekilde artar.\n\nDİPNOT: P6 | KULLANILDI | After β-AR stimulation, PLB also becomes phosphorylated, predominantly by cAMP-dependent protein kinase A (PKA).\n\n## Enerji metabolizması ve mitokondriyal dinamikler\nKardiyomiyositler, sürekli ve kesintisiz bir pompa işlevi görebilmek amacıyla çok yüksek miktarda oksijen ve adenozin trifosfat (ATP) gereksinimi duyarlar. Bu yoğun enerji ihtiyacını karşılamak üzere her bir kalp kası hücresi çok sayıda mitokondri içerir; bu durum hücrelerin yorgunluğa karşı son derece dirençli olmasını sağlar.\n\nDİPNOT: P28 | KULLANILDI | Cardiac muscle cells contain many mitochondria which provide the energy needed for the cell in the form of adenosine triphosphate (ATP), making them highly resistant to fatigue.\n\nMitokondriler, hücre içinde oksidatif fosforilasyon süreçlerini gerçekleştirerek adenozin trifosfat (ATP) sentez eder ve böylece mekanik kasılma ile iyon pompalarının çalışması için gereken kimyasal enerjiyi sağlar. Kasılan kalp kası çok fazla enerji harcar ve bu nedenle oksijen ve besin sağlamak için sürekli kan akışına ihtiyaç duyar.\n\nDİPNOT: P3 | KULLANILDI | Kasılan kalp kası çok fazla enerji harcar ve bu nedenle oksijen ve besin sağlamak için sürekli kan akışına ihtiyaç duyar.\n\nKan, koroner arterler aracılığıyla miyokardiyuma getirilir ve bu damarlar aort kökünden kaynaklanarak kalbin dış yüzeyinde yer alır. Sağlanan bu sürekli oksijen ve besin akışı kesintiye uğradığında, oksidatif fosforilasyon durur ve hücre içi adenozin trifosfat (ATP) seviyeleri hızla düşer.\n\nDİPNOT: P3 | KULLANILDI | Kan, koroner arterler aracılığıyla miyokardiyuma getirilir. Bunlar aort kökünden kaynaklanır ve kalbin dış veya epikardiyal yüzeyinde bulunur.\n\nEnerji yetersizliği durumunda, adenozin trifosfat (ATP) bağımlı iyon pompaları (özellikle kalsiyum ve sodyum pompaları) işlevini yitirir ve bu durum hücre içi homeostazın bozulmasına yol açar. Bu metabolik kriz, kardiyomiyositlerde ciddi hücresel strese, iyon dengesizliklerine ve nihayetinde iskemik hasar ile nekrotik süreçlerin tetiklenmesine neden olur.\n\nDİPNOT: P4 | KULLANILDI | Bunlar anjina ve miyokard enfarktüsü gibi kaslara sınırlı kan akışının neden olduğu iskemik durumları içerir.\n\n## Patolojik durumlar, iskemik hasar ve kalsiyum sızıntısı\nKoroner arterler aterosklerotik plakların oluşumu nedeniyle daraldığında, bu daralmalar kan akışını kısmen kısıtlayacak kadar şiddetli hale gelirse efor sırasında göğüs ağrısına neden olan ve dinlenmeyle hafifleyen anjina pektoris sendromu ortaya çıkabilir. Koroner arter aniden çok daralırsa veya tamamen tıkanırsa, damardaki kan akışı kesintiye uğrar veya ciddi şekilde azalırsa **miyokard enfarktüsü** veya kalp krizi oluşur. Tıkanıklık ilaçla, perkütan koroner müdahaleyle veya ameliyatla derhal giderilmezse, kalp kası bölgesinde kalıcı yara izi ve hasar meydana gelebilir; kalp kası hücrelerinde bu tür önemli hasarlara pıhtılaşma veya kollikatif olarak tanımlanan bir tür hücresel nekroz olarak kabul edilen miyositoliz denir. [31]\n\nOksijen ve besin akışının kesilmesiyle birlikte miyokardiyumda oksidatif fosforilasyon durur ve hücre içi adenozin trifosfat (ATP) seviyeleri hızla düşer. Bu enerji yetersizliği durumunda ATP bağımlı iyon pompaları işlevini yitirir, hücre içi homeostaz bozulur ve kardiyomiyositlerde ciddi hücresel stres, iyon dengesizlikleri ile nekrotik süreçler tetiklenir. Normal kan akışına rağmen, çoğunlukla viral enfeksiyonların veya bazen vücudun kendi bağışıklık sisteminin neden olduğu **miyokardit**, ayrıca alkol, uzun süreli yüksek tansiyon, ilaçlar veya kalıcı anormal kalp atışları da kalp kasına zarar verebilir.\n\nBu zararlı durumlar yeterince şiddetli olduğunda kalbin pompalama işlevi azalır ve eğer kalp artık vücudun ihtiyaçlarını karşılayacak kadar kan pompalayamıyorsa bu durum **kalp yetmezliği** olarak tanımlanır. Bu patofizyolojik süreçler sırasında, sarkoplazmik retikulumdan kalsiyum sızıntısına odaklanan moleküler mekanizmalar da hasarı derinleştirir. RyR yani **ryanodin reseptörü**, hem iskelet hem de kalp kasında çeşitli patofizyolojik koşullar altında bir sarkoplazmik retikulum kalsiyum sızıntı kanalı olarak görev yapar. [32]\n\nRyanodin reseptörü aracılı kalsiyum sızıntısına ek olarak, **Mitsugumin 23** (MG23), TMEM109 geni tarafından kodlanan ve iskelet kası ile kalp kasında sarkoplazmik retikulum boyunca kalsiyum sızıntısına katkıda bulunabilen bir diğer proteindir. Çizgili kaslarda nükleusa ve sarkoplazmik retikuluma eşdeğer düzeyde lokalize olan MG23 proteininin bu belirli lokalizasyonu, hücresel işlevler üzerinde önemli fizyolojik ve patolojik sonuçlar doğurabilir. Sarkoplazmik retikulumdan yaşanan bu anormal iyon sızıntıları, hücre içi kalsiyum dengesini bozarak mitokondriyal dinamikleri ve enerji üretimini olumsuz yönde etkiler. [33]\n\nMitokondriyal işlev bozukluğunun bir sonucu olarak artan mitokondriyal reaktif oksijen türleri (**ROS**) üretimi, hücre içi stresi katlanarak artırır. Bu durum, kalp kası hücrelerinin enerji metabolizmasını ve kontraktil kapasitesini daha da zayıflatarak kalp yetmezliği tablosunu ilerletir. Kas dokusunun sürekli oksijen ve enerji ihtiyacı göz önüne alındığında, iskemik hasar ve kalsiyum sızıntıları miyokardiyal hücre ölümünün ve kalıcı organ hasarının temel moleküler tetikleyicileri arasında yer alır. [34]",
+  "dipnot": [
+   {
+    "n": 1,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Kalp duvarı, iç endokardiyum ve dış epikardiyum (aynı zamanda visseral perikard da denir) arasına sıkıştırılmış kalın bir miyokard tabakasından oluşan üç katmanlı bir yapıdır."
+   },
+   {
+    "n": 2,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Kan, koroner arterler aracılığıyla miyokardiyuma getirilir."
+   },
+   {
+    "n": 3,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Endokardiyuma en yakın olan sol ventrikülün etrafını saran kas tabakaları, epikardiyuma en yakın olanlara dik olarak yönlendirilmiştir."
+   },
+   {
+    "n": 4,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Bu tabakalar koordineli şekilde kasıldığında, her kalp atışında kalpten mümkün olan maksimum miktarda kanı dışarı atmak için ventrikülün aynı anda uzunlamasına (tepeden tabana doğru kısalır), radyal (bir yandan diğer yan…"
+   },
+   {
+    "n": 5,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Işık mikroskobu altında, interkalat diskler, bitişik kalp kası hücrelerini bölen ince, genellikle koyu lekeli çizgiler olarak görünür."
+   },
+   {
+    "n": 6,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Interkale diskler kas liflerinin yönüne dik olarak uzanır."
+   },
+   {
+    "n": 7,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Birleştirilmiş diskler üç farklı tipte hücre-hücre bağlantılarından oluşur: fasyayı sabitleyen aktin filamentini, bağlantı noktalarını, ara filamenti sabitleyen desmozomları ve boşluk bağlantılarını içerir."
+   },
+   {
+    "n": 8,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Üç bağlantı türü, tek bir alan bileşimi olarak birlikte hareket eder."
+   },
+   {
+    "n": 9,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "İyonların hücreler arasında geçişine izin vererek kalp kasının depolarizasyonunu sağlayarak aksiyon potansiyellerinin kalp hücreleri arasında yayılmasına izin verirler."
+   },
+   {
+    "n": 10,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Ara katlanmış disklerin elektriksel direnci çok azdır dolayısıyla iyonların serbest yayılmasına izin verir."
+   },
+   {
+    "n": 11,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Kalp kası liflerinin eksenleri boyunca iyon hareketinin kolaylığı, aksiyon potansiyellerinin bir kalp kası hücresinden diğerine yalnızca hafif dirençle karşılaşarak seyahat edebilmesini sağlayacak şekildedir."
+   },
+   {
+    "n": 12,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Eğer bu koordinasyon bozulursa, o zaman tek tek hücrelerin kasılmasına rağmen, ventriküler fibrilasyon gibi anormal kalp ritimleri meydana gelebileceği gibi kalp hiç kan pompalamayabilir."
+   },
+   {
+    "n": 13,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Yorumlandı",
+    "alinti": "T-tübüllerinin işlevleri, aksiyon potansiyelleri denilen elektriksel uyarıları hücre yüzeyinden hücrenin çekirdeğine hızla iletmeyi ve uyarılma-büzülme eşleşmesi adlı işlemle hücredeki kalsiyum konsantrasyonunun düzenlen…"
+   },
+   {
+    "n": 14,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Yorumlandı",
+    "alinti": "T-tübülleri, hücre yüzeyinden hücrenin derinliklerine kadar uzanan mikroskobik tüplerdir."
+   },
+   {
+    "n": 15,
+    "ad": "Predicted Role of Mitsugumin 23 in Skeletal and Cardiac Muscle.",
+    "u": "https://europepmc.org/article/PMC/PMC12732242",
+    "tur": "Kullanıldı",
+    "alinti": "In skeletal muscle, the type-1 ryanodine receptor (RyR1; SR Ca2+ release channel) opens by direct physical interaction with the dihydropyridine receptor (DHPR) within the transverse tubular (T-tubular) system [2]."
+   },
+   {
+    "n": 16,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Yorumlandı",
+    "alinti": "L tipi kalsiyum kanalları boyunca nispeten küçük kalsiyum akışı, kalsiyumun uyardığı kalsiyum salınımı denilen bir olayda sarkoplazmik retikulumdan çok daha büyük kalsiyum salınımını tetikler."
+   },
+   {
+    "n": 17,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Yorumlandı",
+    "alinti": "L tipi kalsiyum kanalları boyunca nispeten küçük kalsiyum akışı, kalsiyumun uyardığı kalsiyum salınımı denilen bir olayda sarkoplazmik retikulumdan çok daha büyük kalsiyum salınımını tetikler."
+   },
+   {
+    "n": 18,
+    "ad": "Ca2+ signalling in cardiac muscle: the importance of balances.",
+    "u": "https://europepmc.org/article/PMC/PMC13008502",
+    "tur": "Kullanıldı",
+    "alinti": "The Ca2+ signal elicited by the Ca2+ inward current is subsequently amplified by Ca2+-induced Ca2+ release (CICR) via SR Ca2+ release channels (also known as ryanodine receptors, RyRs, or RyR2s in cardiac tissue)."
+   },
+   {
+    "n": 19,
+    "ad": "Predicted Role of Mitsugumin 23 in Skeletal and Cardiac Muscle.",
+    "u": "https://europepmc.org/article/PMC/PMC12732242",
+    "tur": "Kullanıldı",
+    "alinti": "In cardiac muscle, a localized increase in [Ca2+] mediated through DHPR opening is sufficient to directly activate the type-2 ryanodine receptor (RyR2)."
+   },
+   {
+    "n": 20,
+    "ad": "Ca2+ signalling in cardiac muscle: the importance of balances.",
+    "u": "https://europepmc.org/article/PMC/PMC13008502",
+    "tur": "Kullanıldı",
+    "alinti": "This oddity was subsequently scrutinized and finally resolved by exploring a range of mechanistically distinct regenerative designs for such Ca2+ signals (and corresponding computer models). These models were generally r…"
+   },
+   {
+    "n": 21,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Kalp kas hücresinin kasılmasında, hücrenin uzunluğunca yönlendirilen uzun protein miyofilament, kayan filament teorisi olarak bilinen şekilde birbiri üzerinde kayar."
+   },
+   {
+    "n": 22,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "Thick filaments are composed of the protein myosin."
+   },
+   {
+    "n": 23,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "To enable a muscle contraction, tropomyosin must change conformation, uncovering the myosin-binding site on an actin molecule and allowing cross-bridge formation."
+   },
+   {
+    "n": 24,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Yorumlandı",
+    "alinti": "Çapraz köprü döngüsü olarak bilinen bir mekanizmada, kalsiyum iyonları troponin proteinine bağlanır ve tropomiyozin ile birlikte aktin üzerindeki önemli bağlanma bölgelerini ortaya çıkarır."
+   },
+   {
+    "n": 25,
+    "ad": "OpenStax Biology 2e: Muscle Contraction and Locomotion (CC BY-NC-SA 4.0)",
+    "u": "https://openstax.org/details/books/biology-2e",
+    "tur": "Kullanıldı",
+    "alinti": "If present, calcium ions bind to troponin, causing conformational changes in troponin that allow tropomyosin to move away from the myosin binding sites on actin."
+   },
+   {
+    "n": 26,
+    "ad": "Ca2+ signalling in cardiac muscle: the importance of balances.",
+    "u": "https://europepmc.org/article/PMC/PMC13008502",
+    "tur": "Yorumlandı",
+    "alinti": "Subsequent to its release Ca2+ is pumped back into the store by the SR-ER Ca2+ ATPase (SERCA) and removed from the intracellular space by Na + -Ca2+ exchange (NCX)."
+   },
+   {
+    "n": 27,
+    "ad": "Ca2+ signalling in cardiac muscle: the importance of balances.",
+    "u": "https://europepmc.org/article/PMC/PMC13008502",
+    "tur": "Kullanıldı",
+    "alinti": "Subsequent to its release Ca2+ is pumped back into the store by the SR-ER Ca2+ ATPase (SERCA) and removed from the intracellular space by Na + -Ca2+ exchange (NCX)."
+   },
+   {
+    "n": 28,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Miyokardiyal hücrelerin otonom veya spontan depolarizasyon özelliği vardır."
+   },
+   {
+    "n": 29,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Sağ atriyum'un duvarında, süperior vena kava'nın girişine yakın bir yerde bulunan sinoatriyal düğüm'de (birincil kalp pili) bulunurlar."
+   },
+   {
+    "n": 30,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "His demetindeki ve Purkinje liflerindeki özel iletken hücrelerin çapı daha büyüktür ve sinyalleri hızlı şekilde iletir."
+   },
+   {
+    "n": 31,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Kullanıldı",
+    "alinti": "Koroner arter aniden çok daralırsa veya tamamen tıkanırsa, damardaki kan akışı kesintiye uğrar veya ciddi şekilde azalırsa, miyokard enfarktüsü veya kalp krizi oluşur."
+   },
+   {
+    "n": 32,
+    "ad": "Predicted Role of Mitsugumin 23 in Skeletal and Cardiac Muscle.",
+    "u": "https://europepmc.org/article/PMC/PMC12732242",
+    "tur": "Kullanıldı",
+    "alinti": "RyR has been shown to act as a SR Ca2+-leak channel under various pathophysiological conditions in both skeletal [14,15,16] and cardiac [17,18] muscles."
+   },
+   {
+    "n": 33,
+    "ad": "Predicted Role of Mitsugumin 23 in Skeletal and Cardiac Muscle.",
+    "u": "https://europepmc.org/article/PMC/PMC12732242",
+    "tur": "Yorumlandı",
+    "alinti": "MG23 is expressed in a wide variety of cells, and its localization varies depending on the cell type."
+   },
+   {
+    "n": 34,
+    "ad": "Vikipedi (Türkçe): Kalp kası",
+    "u": "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+    "tur": "Yorumlandı",
+    "alinti": "Kasılan kalp kası çok fazla enerji harcar ve bu nedenle oksijen ve besin sağlamak için sürekli kan akışına ihtiyaç duyar."
+   }
+  ],
+  "kaynak": [
+   "https://tr.wikipedia.org/wiki/Kalp_kas%C4%B1",
+   "https://europepmc.org/article/PMC/PMC12732242",
+   "https://europepmc.org/article/PMC/PMC13008502",
+   "https://openstax.org/details/books/biology-2e"
+  ],
+  "yontem": "otomatik",
+  "surum": 3,
+  "onay": true,
+  "tarih": "2027-01-02"
  }
 }
